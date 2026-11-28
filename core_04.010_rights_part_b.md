@@ -131,7 +131,12 @@ flowchart TB
 
 The principles of this Article constrain all interpretation, design, and operation of systems under this constitution. Domain-specific articles may add stronger safeguards or narrower conditions for lawful restriction, but may not reduce the minimums this Article sets.
 
-This Article states **constitutional floors** for equal basic rights across **Articles VI-A through VI-D**. **Article VI-A** (*Dignity and Equal Moral Standing*) states who holds equal standing: every sentient. **Article VI-B** (*Sentience-Status Adjudication Floor*) states how that threshold is decided where it is disputed. Three requirements apply throughout **Article VI** (*Equal Basic Rights*) and throughout imposition, review, and carrying out of restrictions, containment, restorative-accountability measures, emergency measures, Adoption Transition plans, standing effects, amendments, implementation decisions, contracts, and comparable constitutional processes:
+This Article states **constitutional floors** for equal basic rights across **Articles VI-A through VI-D**:
+
+- **Article VI-A** (*Dignity and Equal Moral Standing*) states who holds equal standing: every sentient.
+- **Article VI-B** (*Sentience-Status Adjudication Floor*) states how that threshold is decided where it is disputed.
+
+Three requirements apply throughout **Article VI** (*Equal Basic Rights*) and throughout imposition, review, and carrying out of restrictions, containment, restorative-accountability measures, emergency measures, Adoption Transition plans, standing effects, amendments, implementation decisions, contracts, and comparable constitutional processes:
 
 - **[Dignity Principles](core_02.020_interaction_interpretation.md#dignity-principles)** — the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) and the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle)
 - **Article VI-C** (*Nondiscrimination*)
