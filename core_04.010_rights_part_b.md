@@ -31,9 +31,11 @@
 
 Chapter Four, Part B, is the constitutional owner of **Rights Floors for personhood, agency, cooperation, stakeholder system participation, and non-capture and anti-corruption safeguards** (Articles VI through XIII).
 
+### 1. Purpose, Role, and Scope
+
 *In plain terms: Part B states Rights Floors for equal standing, self-ownership, family and care, likeness and data, agency, cooperation, stakeholder participation, and non-capture and anti-corruption safeguards — **Articles VI through XIII** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake).*
 
-**Part B** states Rights Floors for dignity and equal standing, self-ownership, likeness and experiential data, bounded agency and participation, conscience, expression, and association, cooperative interaction, stakeholder system participation, and non-capture and anti-corruption safeguards. Those floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+**Purpose:** Part B states Rights Floors for dignity and equal standing, self-ownership, likeness and experiential data, bounded agency and participation, conscience, expression, and association, cooperative interaction, stakeholder system participation, and non-capture and anti-corruption safeguards. Those floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
 - **Flourishing:** [personhood](subcore_03.090_band_participation.md#personhood), agency, and fair participation remain accessible in practice.
 - **Continuity:** those protections remain durable, non-regressive, and repairable across changing systems, relationships, and institutional power.
@@ -44,6 +46,19 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Oversight:** of how likeness, data, and institutional authority are exercised.
 - **Accountability:** systems and institutions must answer for discrimination, coercion, and extraction that harms sentients.
 - **Timeliness:** in remedy when those floors are contested.
+
+**Role:** Part B is the second of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+
+**Part scope:** Part B covers Articles VI through XIII:
+
+- **Article VI** (*Equal Basic Rights*);
+- **Article VII** (*Self-Ownership*);
+- **Article VIII** (*Family, Care, and Developing Sentients*);
+- **Article IX** (*Likeness, Experiential Data, and Publication Rights*);
+- **Article X** (*Self-Determination, Agency, and Participation*);
+- **Article XI** (*Conscience, Expression, Association, and Cooperative Interaction*);
+- **Article XII** (*Stakeholder System Participation, Representation, and Due Process*); and
+- **Article XIII** (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part B article map</span></strong></summary>

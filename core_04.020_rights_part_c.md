@@ -21,7 +21,22 @@
 
 Chapter Four, Part C, is the constitutional owner of **Rights Floors for trustworthy systems, security and force limits, information integrity, verification, lifecycle, and sandboxed innovation** (Articles XIV through XIX).
 
+### 1. Purpose, Role, and Scope
+
 *In plain terms: Part C covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XIV through XIX.*
+
+**Purpose:** Part C carries the trustworthy-systems, security, information-integrity, verification, lifecycle, and sandboxed-innovation floors.
+
+**Role:** Part C is the third of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+
+**Part scope:** Part C covers Articles XIV through XIX:
+
+- **Article XIV** (*Right to Reliable and Trustworthy Systems*);
+- **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*);
+- **Article XVI** (*Info-Sphere Integrity*);
+- **Article XVII** (*Audit, Transparency, and Independent Verification*);
+- **Article XVIII** (*System Lifecycle, Environments, and Reversibility*); and
+- **Article XIX** (*Innovation, Experimentation, and Creative Freedom*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part C article map</span></strong></summary>
@@ -69,7 +84,7 @@ flowchart TB
     style C6 fill:none,stroke:#16a34a,color:#ffffff
 ```
 
-**Articles XIV–XIX** below state these floors in full. Part C carries the trustworthy-systems, security, information-integrity, verification, lifecycle, and sandboxed-innovation floors.
+**Articles XIV–XIX** below state these floors in full.
 
 ### Article XIV: Right to Reliable and Trustworthy Systems
 
