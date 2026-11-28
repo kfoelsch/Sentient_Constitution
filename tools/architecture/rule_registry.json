@@ -502,6 +502,13 @@
       "status": "blocking"
     },
     {
+      "id": "PLAIN-TERMS-FIRST-01",
+      "legacy_ref": "the plain-terms gloss is the first thing a reader meets in its unit",
+      "summary": "Under any heading in the binding corpus, an *In plain terms* gloss comes before the unit's first prose, list, table, chart, or quote; only the opening-stack widgets, their inline one-item forms, and the owner sentence may come before it.",
+      "make_target": "plain-terms-first-audit",
+      "status": "blocking"
+    },
+    {
       "id": "VIOLATION-FINDING-01",
       "legacy_ref": "violation finding wording",
       "summary": "On a line about violations, locks, holds, sanctions, or misconduct, a bare \"finding\" says \"violation finding\" when a finding of violation is meant; other findings are qualified.",

@@ -620,9 +620,9 @@ Per-class Trace and citation homes remain on [§8.6 Scaled Duties](#86-scaled-du
 
 ### 8. Class A: Survival-Critical, Foundational, and Irreplaceable Systems
 
-**Impact posture:** Highest applicable survival-critical class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
-
 *In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties.*
+
+**Impact posture:** Highest applicable survival-critical class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
 
 Comparative home: [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)–[§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity) (Class A columns).
 
@@ -681,9 +681,9 @@ See **§7.5** (*Reclassification Edges*) — **Into A** row.
 
 ### 9. Class B: Critical, High-Dependency, Systemically Significant Systems
 
-**Impact posture:** High-assurance infrastructure-dependency class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
-
 *In plain terms: dependents cannot keep core function without this system, but survival is not immediately lost if it fails and substitution remains possible within survival-relevant time — still strict, continuously validated duties.*
+
+**Impact posture:** High-assurance infrastructure-dependency class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
 
 For classification purposes, **"systemic"** in this Class B catalog uses the [§7 local “systemic”](#cs-local-systemic-classification-language) posture (cross-domain [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) capacity across dependents), not Continuity [Systemic](subcore_03.075_band_continuity.md#systemic) / [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) alone and not Chapter Twenty-Three forum tiers.
 
@@ -744,9 +744,9 @@ See **§7.5** (*Reclassification Edges*) — **B → A** / **Into A** rows.
 
 ### 10. Class C: Coordinated, High-Dependency, Non-Critical Systems
 
-**Impact posture:** Strong coordination-layer class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
-
 *In plain terms: the system shapes coordination at scale but is not an operational prerequisite for Class A/B function — still fully enforceable duties, proportional to impact and dependency.*
+
+**Impact posture:** Strong coordination-layer class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
 
 Comparative home: [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)–[§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity) (Class C columns).
 
@@ -804,9 +804,9 @@ See **§7.5** (*Reclassification Edges*) — **C → B** and **Into A** rows.
 
 ### 11. Class L: Local, Limited-Impact, and Non-Critical Systems
 
-**Impact posture:** Proportionate bounded-external-impact class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
-
 *In plain terms: effects go beyond a private unit but stay local, replaceable, and containable — real accountability at a lighter scale, with reclassification when coordination or dependency grows.*
+
+**Impact posture:** Proportionate bounded-external-impact class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
 
 Comparative home: [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)–[§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity) (Class L columns).
 
@@ -864,9 +864,9 @@ See **§7.5** (*Reclassification Edges*) — **L → C or higher** row.
 
 ### 12. Class P: Personal, Private-Use, Isolated, and Experimental Systems
 
-**Impact posture:** Contained private-unit class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
-
 *In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) also stays Class P, and it must show that.*
+
+**Impact posture:** Contained private-unit class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
 
 Comparative home: [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)–[§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity) (Class P columns).
 

@@ -25,9 +25,9 @@ Subcore 21-C is the constitutional owner of the **full rules of governance-votin
 - [§7 Political-Equality Floor](#7-political-equality-floor): equal weight in foundational choice; and
 - [§8 Durable Political-Voice Floor and Restoration](#8-durable-political-voice-floor-and-restoration): withholding and restoring durable political voice after a final designation of anti-constitutional misconduct.
 
-[Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) states each guarantee in one line; this file holds the full text.
-
 *In plain terms: Chapter Twenty-One says who gets a vote and that no one can be silenced for good. This file gives the exact counting rules and the exact steps for getting a vote back.*
+
+[Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) states each guarantee in one line; this file holds the full text.
 
 ### 2. Why Voting Entitlement Is the Same for Every Adopter
 

@@ -31,10 +31,10 @@
 
 Chapter Three, Constitutional Performance band, is the constitutional owner of the **Constitutional Performance measurement family** — questions about whether systems actually deliver constitutional results without pointless waste. The detailed definitions themselves are **not here**. They all live in the [Continuity band](subcore_03.075_band_continuity.md).
 
+*In plain terms: this file is the home for questions about whether systems actually deliver constitutional results without pointless waste. The detailed definitions live in the Continuity band.*
+
 - Why: those definitions belong with Continuity stewardship topics — lasting capacity, waste, and getting real results for the resources spent. See the [efficiency / capacity / burden topic group](subcore_03.075_band_continuity.md#constitutional-efficiency) and the [proportionality–burden–efficiency cluster](subcore_03.070_band_accountability.md#proportionality).
 - The questions still serve both constitutional aims ([**Flourishing**](core_00.000_preamble.md#flourishing) and [**Continuity**](core_00.000_preamble.md#continuity)).
-
-*In plain terms: this file is the home for questions about whether systems actually deliver constitutional results without pointless waste. The detailed definitions live in the Continuity band.*
 
 ### 2. Why Constitutional Performance Is Measured
 
