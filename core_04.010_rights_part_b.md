@@ -151,7 +151,18 @@ The three requirements are:
 - **Article VI-C** (*Nondiscrimination*)
 - **Article VI-D** (*Accessibility*)
 
-These principles are requirements for ongoing [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) of any materially impactful system that sorts, ranks, prices, screens, or excludes sentients, or decides which of them bear which burdens and receive which benefits, whether through eligibility rules, model features, ranking logic, platform policies, adjudication or enforcement processes, or any similar way of making decisions. Certification verifies alignment. It cannot substitute for or shrink the floors stated in this Article, and it does not replace challenge and audit rights under **Articles XIV-A** (*Reliability and Trustworthiness Baseline*) and **XVII** (*Audit, Transparency, and Independent Verification*) or non-foreclosure protections under **Article XX-B** (*Contestability and Proportional Restriction Limits*).
+These principles are requirements for ongoing [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) of any materially impactful system that:
+
+- sorts, ranks, prices, screens, or excludes sentients; or
+- decides which of them bear which burdens and receive which benefits.
+
+That holds whether the system does so through eligibility rules, model features, ranking logic, platform policies, adjudication or enforcement processes, or any similar way of making decisions.
+
+Certification verifies alignment. It:
+
+- cannot substitute for or shrink the floors stated in this Article;
+- does not replace challenge and audit rights under **Articles XIV-A** (*Reliability and Trustworthiness Baseline*) and **XVII** (*Audit, Transparency, and Independent Verification*); and
+- does not replace non-foreclosure protections under **Article XX-B** (*Contestability and Proportional Restriction Limits*).
 
 These floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
