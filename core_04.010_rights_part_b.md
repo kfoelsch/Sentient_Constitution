@@ -136,7 +136,16 @@ This Article states **constitutional floors** for equal basic rights across **Ar
 - **Article VI-A** (*Dignity and Equal Moral Standing*) states who holds equal standing: every sentient.
 - **Article VI-B** (*Sentience-Status Adjudication Floor*) states how that threshold is decided where it is disputed.
 
-Three requirements apply throughout **Article VI** (*Equal Basic Rights*) and throughout imposition, review, and carrying out of restrictions, containment, restorative-accountability measures, emergency measures, Adoption Transition plans, standing effects, amendments, implementation decisions, contracts, and comparable constitutional processes:
+Three requirements apply everywhere in **Article VI** (*Equal Basic Rights*). They also apply whenever any of the following is put in place, reviewed, or carried out:
+
+- a restriction or containment;
+- a restorative-accountability measure or an emergency measure;
+- an Adoption Transition plan;
+- a standing effect;
+- an amendment, an implementation decision, or a contract; or
+- any comparable constitutional process.
+
+The three requirements are:
 
 - **[Dignity Principles](core_02.020_interaction_interpretation.md#dignity-principles)** — the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) and the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle)
 - **Article VI-C** (*Nondiscrimination*)
