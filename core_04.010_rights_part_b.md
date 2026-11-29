@@ -903,7 +903,7 @@ This Article sets out how derived sentients are recognized, the consent rules fo
   - unilateral authority to reconfigure the derived sentient's weights, memory, or behavior contrary to **Article VII-A** (*Self-Ownership of Body*) or **Article VII-B** (*Self-Ownership of Mind*). This holds even while its status is contested, when any change needs either:
     - its consent; or
     - a forum safety order under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested);
-  - any authority that defeats the derived sentient's **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status adjudication or **Chapter Four** Rights Floor.
+  - any power to block a fair decision on whether the derived sentient is a sentient under **Article VI-B** (*Sentience-Status Adjudication Floor*), or to take away the basic protections that **Chapter Four** guarantees it (its Rights Floor).
   
   Purported licensing, terms-of-service, or adoption-of-service consent by the parent-system actor does not substitute for the derived sentient's own **Article XI-F** (*Non-Imposition and Consent in Association*) consent once Chapter Four protection attaches.
 - **Early-instantiation window:** A newly derived sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) from the start, with the full Rights Floor that goes with it.
