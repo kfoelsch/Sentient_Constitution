@@ -238,7 +238,7 @@ The Rights Floor is the same for every sentient, including one with a verified v
   - imprisonment where verified violence makes it necessary to protect others, and never deprivation of life as a justice measure.
 - **What every restriction must meet:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-justice-after-verified-violation) (*Justice After Verified Violation*) and the joint requirements of **Article XXI-B** (*Restriction Floors*): material safety necessity, proportionate restitution or remediation, rehabilitation where feasible, and evidence anyone can audit.
 - **No back door:**
-  - Closing a gated pathway may not be used to cut off the protections in the first bullet.
+  - Closing a gated pathway may not be used to cut off the protections in the first provision of this list.
   - A lock or separation that leaves a sentient no ordinary place to live, operate, or go is a liberty restriction, whatever it is called, and must meet the liberty-restriction floors.
   - A restriction that breaks these rules shrinks the Rights Floor and is not valid.
 

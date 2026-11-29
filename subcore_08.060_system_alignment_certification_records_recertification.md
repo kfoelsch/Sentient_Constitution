@@ -441,7 +441,7 @@ Where the misalignment is design-caused:
 - a **component evaluation** (one component's part of a certification pass, as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) defines it) made before the redesign is verified does not count toward the clean total, however clean it is; and
 - a change to how the system is run does not meet this step.
 
-This adds to the step-down bullets above and does not replace them. The operator or any affected sentient may ask the forum to review the cause finding, and if the cause is changed, these rules stop applying.
+This adds to the step-down provisions above and does not replace them. The operator or any affected sentient may ask the forum to review the cause finding, and if the cause is changed, these rules stop applying.
 
 <a id="434-tier-windows"></a>
 

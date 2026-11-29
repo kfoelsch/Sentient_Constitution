@@ -13,7 +13,7 @@
 > - **Constitutional owner:** amendment and adoption procedure; Procedural Tests 2–4; review triggers; provisional effect; invalid-change handling; referral of serious bad-faith conduct; ratification documents; amendment procedure requirements.
 > - **Substantive non-regression:** **Chapter Twenty-Two**. **Supremacy** and **external legal orders:** **Chapter Twenty-Four**.
 >
-> **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and bullet lists for that section or subsection. Reader-facing gloss only.
+> **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Reader-facing gloss only.
 
 </details>
 
@@ -380,7 +380,7 @@ No amendment process may suspend constitutional supremacy, auditability, challen
 
 - Upstream: [§1](#validity-floor)–[§10](#10-provisional-effect-rule) validity and timing rules.
 - Subsections: [§11.1](#111-effect-of-an-invalidity-finding)–[§11.3](#113-serious-misconduct-referral).
-- Downstream: Referral-style obligations in operative bullets route per [Chapter Twenty-Two §7](core_22.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (22.000 §7)(*Work This Chapter Leaves to Other Chapters*).
+- Downstream: Referral-style obligations in the operative text route per [Chapter Twenty-Two §7](core_22.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (22.000 §7)(*Work This Chapter Leaves to Other Chapters*).
 - Read with: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)forum-family and jurisdiction routing where invalidity determinations implicate forum role.
 </details>
 

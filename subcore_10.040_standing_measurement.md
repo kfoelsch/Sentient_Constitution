@@ -457,7 +457,7 @@ The Chapter Four Rights Floor applies in full, with every Article the verified f
 
 *In plain terms: **Table 2** places verified contribution and verified violation on the same proportional impact scale. Higher slots mean greater integrated constitutional benefit or loss. The Standing Records and axes remain separate: the common scale compares magnitude, not moral worth, and never permits help to cancel harm.*
 
-The chart follows one slot assignment from start to finish. It shows the order the steps are worked in, which is not the order of the bullets below; the bullets state each rule.
+The chart follows one slot assignment from start to finish. It shows the order the steps are worked in, which is not the order of the list below; the list states each rule.
 
 ```mermaid
 flowchart TB

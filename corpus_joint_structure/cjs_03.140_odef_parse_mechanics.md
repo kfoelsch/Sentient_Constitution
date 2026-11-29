@@ -63,7 +63,7 @@ This file is the joint-structure implementation home for **CJS-3.140 §13** (*Op
 
 That format uses a titled entry (optionally preceded by an HTML anchor whose `id` is the entry slug), an optional italic `*In plain terms: …*` gloss, then:
 
-- `- **What it is**` — Ontological (O) scope, with mandatory `**In scope:**` and `**Out of scope:**` sub-bullets (optional `**Depends on:**` only when constitutive prerequisites must be separated),
+- `- **What it is**` — Ontological (O) scope, with mandatory `**In scope:**` and `**Out of scope:**` sub-items (optional `**Depends on:**` only when constitutive prerequisites must be separated),
 - `- **How to measure and assess**` — Measurement (M) interwoven with Assessment (A), introduced by an HTML anchor whose `id` is the entry slug plus `-a`, with layered `**Primary measure:**` / `**Primary assessment:**` pairing (and secondary/tertiary layers only when the entry states them),
 - `- **What must hold**` — Compliance (C), introduced by an HTML anchor whose `id` is the entry slug plus `-c`, with `**Primary failure:**` (and secondary/tertiary failure labels when layers apply).
 
