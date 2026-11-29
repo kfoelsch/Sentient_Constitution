@@ -14,7 +14,8 @@ What counts as one reference:
 
 - an Article cite (**Article VI-A**, with or without its title gloss; "**Article VII-A /
   VII-B**" counts as one cite);
-- a Chapter or Subcore section cite (Chapter Two §7.1, Subcore 10-D §3.2, Subcore 8-A);
+- a Chapter or Subcore section cite (Chapter Two §7.1, Subcore 10-D §3.2, Subcore 8-A); a
+  subcore file's bare cite of itself ("Subcore 4-B is the owner of ...") is not counted;
 - a corpus implementation ID (CI-4.240, CS-8.305, CJS-3.140, CF-16.415);
 - a Markdown link to a corpus file or anchor whose text is a cite or an italic or bold
   title (the link counts once, whatever cite its text holds). A plain glossary link on a
@@ -96,13 +97,20 @@ def _norm(ref: str) -> str:
     return re.sub(r"[\s*]+", " ", ref).strip().lower()
 
 
-def sentence_refs(sentence: str) -> list[str]:
-    """Distinct references in one sentence, in order of appearance."""
+_OWN_SUBCORE = re.compile(r"^#\s+SUBCORE\s+(\d+-[A-Z])\b", re.MULTILINE | re.IGNORECASE)
+
+
+def sentence_refs(sentence: str, own: str = "") -> list[str]:
+    """Distinct references in one sentence, in order of appearance.
+
+    ``own`` is the file's own Subcore label ("subcore 4-b"); a bare cite of it names the
+    file itself, not another part of the corpus, and is not counted.
+    """
     refs: list[str] = []
 
     def add(ref: str) -> None:
         key = _norm(ref)
-        if key and key not in refs:
+        if key and key != own and key not in refs:
             refs.append(key)
 
     def link(match: re.Match) -> str:
@@ -131,6 +139,8 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
     if rel_path in EXEMPT:
         return []
     findings: list[Finding] = []
+    own_match = _OWN_SUBCORE.search(text)
+    own = f"subcore {own_match.group(1).lower()}" if own_match else ""
     in_fence = False
     details = 0
     for idx, raw in enumerate(text.splitlines(), start=1):
@@ -149,7 +159,7 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
             continue
         line = _INLINE_CODE.sub(" ", raw)
         for sentence in split_sentences(line):
-            refs = sentence_refs(sentence)
+            refs = sentence_refs(sentence, own)
             if len(refs) >= THRESHOLD:
                 findings.append(Finding(rel_path, idx, len(refs), tuple(refs), sentence.strip()))
     return findings

@@ -70,6 +70,14 @@ class ReferenceDensityTests(unittest.TestCase):
         self.assertEqual(scan_text("core_x.md", f"It follows {refs}. <!-- ref-density: inline -->"), [])
         self.assertEqual(scan_text("doc_architecture.md", f"It follows {refs}."), [])
 
+    def test_own_subcore_cite_does_not_count(self) -> None:
+        text = (
+            "# SUBCORE 4-B: INTEGRITY TRIGGERS\n\n"
+            "Subcore 4-B carries **Article XIII-C** (*Conflicts*) and **Article XIII-D** (*Funding Integrity*).\n"
+        )
+        self.assertEqual(scan_text("subcore_04.060_x.md", text), [])
+        self.assertEqual(len(scan_text("core_x.md", text.split("\n", 2)[2])), 1)
+
     def test_inline_code_does_not_count(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Use `Article VI-A`, `Article VI-B`, and `Article VI-C` as keys."), [])
 

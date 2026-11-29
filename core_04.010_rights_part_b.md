@@ -462,7 +462,10 @@ This Article protects each sentient's ownership of their own body and their gene
   - For biological sentients, this means their DNA and similar inherited or family-line data.
   - For other kinds of sentients, it means whatever information plays the same defining role for them.
   - No one may collect, use, change, synthesize, sell, or reveal this information without the sentient's **Consent** or another basis this Constitution accepts under **Chapter Two** and **Chapter Three**.
-  - This protection works together with **Privacy (Informational)**, **Article VII-B** (*Self-Ownership of Mind*) where it applies, and **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+  - This protection works together with:
+    - **Privacy (Informational)**;
+    - **Article VII-B** (*Self-Ownership of Mind*), where it applies; and
+    - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
   - If this information is used to pressure, block, or force choices about having or creating children, **Article VIII-B** (*Reproductive and Lineage Autonomy*) applies as well.
 - **Public-health requirements:** A vaccination requirement, or a similar requirement to get preventive treatment or testing, limits the right to refuse care. Such a requirement is allowed only if it passes [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and meets every one of these conditions:
   - **The harm balance favors it:** the harm to other sentients that the requirement is expected to prevent, measured in [Lifespan Equivalent Units (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ), clearly outweighs the harm it is expected to cause the sentients who must comply, also measured in LEQU. That second figure counts both the health risk of the measure and the loss of control over one's own body, under the limits in [Subcore 10-D §3.2](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (*Limits on Using LEQU*). Risk that falls only on the sentient themselves does not count toward the requirement.
@@ -573,7 +576,12 @@ This Article sets out the floor for anything done without a sentient's consent d
 - **No backdoor into the mind:** A crisis does not permit anyone to reconstruct or reliably estimate a sentient's protected inner states from their behavior, interactions, or circumstances, contrary to **Article VII-B** (*Self-Ownership of Mind*).
   - Where analysis of such data produces results that effectively estimate inner states, those results remain Type N data under **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and keep all of their handling restrictions.
 - **Developing sentients:** When the sentient is still developing, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)'s *Best-Interest Standard* and *Graduated Capability* govern the reasoning behind the intervention.
-  - Carers, family members, and parent-system actors are bound by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*), **Article VIII-A** (*Family and Care Relationships*), and **Article VIII-E** (*Non-Separation*) and may not use a crisis to override the sentient's own preferences where those can be ascertained.
+  - Carers, family members, and parent-system actors are bound by:
+    - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
+    - **Article VIII-A** (*Family and Care Relationships*); and
+    - **Article VIII-E** (*Non-Separation*).
+
+    They may not use a crisis to override the sentient's own preferences where those can be ascertained.
 - **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Twenty-Two**).
   - Anyone subjected to a wrongful or poorly supported intervention is entitled to **Redress and Remediation**, including for effects during the intervention itself.
 - **Limits of this Article:** This Article sets a Rights Floor for involuntary intervention.
@@ -1132,7 +1140,13 @@ Ownership of experiential or interaction-derived data does not grant the right t
 - bypass data-classification constraints defined in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
 - access, infer, reconstruct, or approximate another sentient's internal states (Type N data as defined in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**);
 - misattribute shared events or portray inferred internal states as observed fact;
-- violate consent, privacy, or informational-integrity protections under **Article VII-A** (*Self-Ownership of Body*), **Article VII-B** (*Self-Ownership of Mind*), **Article IX-A** (*Self-Ownership of Likeness and Reputation*), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*), or **Article XVI** (*Info-Sphere Integrity*).
+- violate consent, privacy, or informational-integrity protections under any of:
+  - **Article VII-A** (*Self-Ownership of Body*);
+  - **Article VII-B** (*Self-Ownership of Mind*);
+  - **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
+  - **Article X-A** (*Agency and Freedom from Manipulation*);
+  - **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*); or
+  - **Article XVI** (*Info-Sphere Integrity*).
 
 All use, storage, transformation, and disclosure of such data must remain subject to:
 - the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
@@ -1187,7 +1201,11 @@ This Article sets out the freedom to publish in good faith and its limits:
   - patterns that materially degrade epistemic integrity.
   
   High-impact distribution channels, and **Class A** or **Class B** systems where **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** applies, trigger heightened proportional constraints on distribution mechanics and safeguards.
-  - These limits operate jointly with **Privacy (Informational)**, **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** where referenced there, and the **interpretive hubs** at the opening of this chapter.
+  - These limits operate jointly with:
+    - **Privacy (Informational)**;
+    - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+    - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where referenced there; and
+    - the **interpretive hubs** at the opening of this chapter.
 
 #### Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement
 <details>
@@ -1268,8 +1286,12 @@ These are minimum protections. Adopters may also have copyright, trademark, pate
 - **Fair pay:** The [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) standard in **Article III-C** (*Labor and Economic Floor*) applies to creative work no matter what kind of being made it. It also applies whether payment comes through a traditional job, a platform, or some new arrangement.
   - Creators are owed both pay and credit for their work, whether they use their own name or a pen name. Providing one does not make up for missing the other.
   - Creators may choose to give up pay, credit, or both. For example, they may give their work away for free to an open-source project or the public domain, or publish it anonymously. That choice must be their own, made freely and without pressure. It is never a condition someone else imposes on them.
-- **Likeness, data, and publication rules still apply in full:** **Article IX-A** (*Self-Ownership of Likeness and Reputation*), **Article IX-B** (*Experiential and Derived Data Rights*), and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) still fully protect likeness, personal data, and truthful publication. This Article does not weaken them.
-  - A dispute about creative work may also involve someone's likeness, personal data, or publication. When it does, all four Articles apply together, following **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*). That means using the least restrictive limit that works, keeping it time-limited, and keeping it open to review.
+- **Likeness, data, and publication rules still apply in full:** Three Articles still fully protect likeness, personal data, and truthful publication, and this Article does not weaken them:
+  - **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
+  - **Article IX-B** (*Experiential and Derived Data Rights*); and
+  - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
+
+  A dispute about creative work may also involve someone's likeness, personal data, or publication. When it does, all four Articles apply together, following **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*). That means using the least restrictive limit that works, keeping it time-limited, and keeping it open to review.
 
 ### Article X: Self-Determination, Agency, and Participation
 
@@ -1430,7 +1452,9 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - A governance-voting lock under **Article X-B** (*Governance Participation and Voting Entitlement*) does not by itself limit a stakeholder's say. Suspending or limiting stakeholder participation takes a **stakeholder-participation** lock — such as the **Stakeholder-Participation Standing Lock** in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) when its conditions are met.
 - **Independent audit and challenge:** Stakeholder agency, status, and participation rights must not be defined or restricted solely by the systems to which they apply. They remain subject to independent audit and challenge under adopted implementation text.
 - **Contesting exclusion:** Mechanisms for contesting exclusion or under-weighting follow the **interpretive hubs** at the opening of this chapter — challenge and redress; audit and verification — and adopted implementation text.
-  - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Five](core_25.000_incorporation.md), including **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) and applicable **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*) operational clusters.
+  - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Five](core_25.000_incorporation.md), including:
+    - **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
+    - applicable **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*) operational clusters.
 
 #### Article X-D: Inclusion and Exclusion Challenge Rights
 <details>
@@ -1607,12 +1631,19 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - **Audience routing for hard content:** Where any of these three kinds of content is directed at, or foreseeably reaches by default, developing sentients or comparably vulnerable audiences, labeling, routing, or access controls must satisfy **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline — **Necessity**, **Proportionality**, narrow tailoring, and least-restrictive-effective means — read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
   - Adult-to-adult expression among sentients with capacity must not be erased under a developing-audience pretext.
   - Survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
-- **Limitations discipline:** Any limit on expression, press, or assembly — whether under this Article, **Article XI-C** (*Press and Journalistic Activity*), or **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*) — must pass the tests in **Chapter Two §7.1** (*Limitation Discipline*). The limit must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), drawn narrowly enough to catch only what it is aimed at, and the gentlest option that still works.
+- **Limitations discipline:** Any limit on expression, press, or assembly must pass the tests in **Chapter Two §7.1** (*Limitation Discipline*), whether the limit falls under:
+  - this Article;
+  - **Article XI-C** (*Press and Journalistic Activity*); or
+  - **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*).
+
+  The limit must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), drawn narrowly enough to catch only what it is aimed at, and the gentlest option that still works.
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
 - **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
-  - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection, such as the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*), and the gift and funding floors of [Article XIII-C](#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XIII-D](#article-xiii-d-funding-integrity) (*Funding Integrity*), are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking.
+  - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking. They include:
+    - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
+    - the gift and funding floors of [Article XIII-C](#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XIII-D](#article-xiii-d-funding-integrity) (*Funding Integrity*).
   - **Guardrails:** Such a limit must be viewpoint-neutral, must apply the same way to every candidate, cause, and party, and must not be used to silence opposition or dissent. Disclosure duties and caps may not be set so low that a sentient of ordinary means cannot take part.
 - **Expression is not a shield for conduct:** Expression is protected as expression, and speech, publication, design, and policy that are the means of harm, harassment and bullying, cruelty, or discrimination are judged on what they state, call for, or do, the same way for a sentient as for an institution, and whatever label they carry. Criticism of any sentient or institution is not harm. [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) states the principle. It restates how this Article's limits apply to conduct carried out through expression, and neither narrows nor widens this Article.
   - **Locks on harmful expression:** where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, or fraud, a lock may bar repeating that conduct under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks). Such a lock is a limit based on what is said and must pass highest scrutiny. It is named by the conduct, never by a viewpoint or topic, and it never reaches criticism, dissent, peaceful protest, press, petition, testimony, defense, or whistleblowing.
@@ -1841,7 +1872,12 @@ This Article sets out the right to form institutions and enterprises, the authen
   - gathering and association are covered by **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*);
   - organizing workers within existing productive systems is covered by [Collective Organization](subcore_03.090_band_participation.md#collective-organization) under **Article III-C** (*Labor and Economic Floor*); and
   - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), the stakeholder rights in **Articles X-C** (*Stakeholder Role and Participation Rights*) and **XII** (*Stakeholder System Participation, Representation, and Due Process*) apply to it.
-- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and dissolution route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*), [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline. The issuers, equivalent routes, fees, and review of a practice licence or practice clearance, and the joint professional practice route, route there too (**CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*)). That text must not be read to narrow this right beyond the two narrow gates and the practice licence and practice clearance.
+- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and dissolution route, under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline, to:
+  - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*);
+  - [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
+  - [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*).
+
+  The issuers, equivalent routes, fees, and review of a practice licence or practice clearance, and the joint professional practice route, route there too (**CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*)). That text must not be read to narrow this right beyond the two narrow gates and the practice licence and practice clearance.
 
 #### Article XI-F: Non-Imposition and Consent in Association
 <details>
@@ -1928,13 +1964,22 @@ This Article sets out where collective harm begins and how strictly that boundar
     - destruction of another sentient's resources required for wellbeing (**Article III-A** (*Survival*));
     - pollution or ecological degradation of the environment (**Article I-A** (*Environmental Preconditions and Ecological Integrity*));
     - damage to the shared info-sphere (**Article XVI** (*Info-Sphere Integrity*), with **Article XVII-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
-    - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings (**Article XI-F** (*Non-Imposition and Consent in Association*); productive-activity strictness under **Article III-D** (*Safe Working Conditions*) *Safe conditions*; non-discrimination overlay under **Article VI-C** (*Nondiscrimination*)).
+    - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings, under:
+      - **Article XI-F** (*Non-Imposition and Consent in Association*);
+      - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness; and
+      - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay.
 - **Hostile environment threshold:** Cumulative patterned conduct that makes an associational, institutional, dependency, or comparable cooperative environment materially degrading to affected sentients crosses the **Collective Harm Boundary** even where no single act, in isolation, would.
-  - The substantive test routes to **Article XI-F** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*), **Article VI-A** (*Dignity and Equal Moral Standing*) (dignity), and **Article VI-C** (*Nondiscrimination*) (non-discrimination and *Protected Characteristic Proxying and Disparate Impact*).
+  - The substantive test routes to:
+    - **Article XI-F** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*);
+    - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity; and
+    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*.
   - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three**.
   - Formal-rule compliance, neutral-form policy, or absence of a single identifiable originating act does not defeat the threshold where cumulative effect, pattern, or designed conditions supply the material-impact pathway under **Chapter Three**.
 - **Strictness levels (dependency, exit cost, power asymmetry):** The hostile-environment threshold tightens as any of the following escalate:
-  - dependency on the environment for survival, education, participation, or access to **Article III-A** (*Survival*), **Article IV-A** (*Equal Educational Access*), or **Article III-C** (*Labor and Economic Floor*) floors;
+  - dependency on the environment for survival, education, participation, or access to the floors of:
+    - **Article III-A** (*Survival*);
+    - **Article IV-A** (*Equal Educational Access*); or
+    - **Article III-C** (*Labor and Economic Floor*);
   - practical exit cost — including captive-channel structure, foreseeable retaliation, and absence of comparable alternatives;
   - power asymmetry between originators and affected sentients, read with **Article X-A** (*Agency and Freedom from Manipulation*) and **Chapter Two §11** (*Market Structure*) non-concentration discipline.
   

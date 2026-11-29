@@ -37,7 +37,9 @@ This Subcore implements:
 
 - **How data is typed**
   - **Data typing** — every material dataset is assigned one or more types defined in **[§10 Data Classifications](#10-data-classifications)** (**Type E**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**)
-  - **Most-restrictive rule** — where more than one type applies, the strongest applicable protections govern ([§3](#most-restrictive-applicable-classification-governs) *When it is unclear*), subject to proportionality (**CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*))
+  - **Most-restrictive rule** — where more than one type applies, the strongest applicable protections govern ([§3](#most-restrictive-applicable-classification-governs) *When it is unclear*), subject to proportionality under:
+    - **CJS-3.125 §11** (*distributed and proportional authority terms*)
+    - **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)
   - **Classification integrity** — type follows the **functional nature of the data** and the **effects it enables**, not format, origin, or pipeline stage; systems may not evade typing by fragmentation, re-labeling, or indirection ([§3 Determination of Classification](#3-determination-of-classification)–[§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification))
   - **Class scaling** — higher-impact systems get stricter data rules. How strict depends on the system's class under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*)
 - **Who may see each type**
@@ -47,7 +49,12 @@ This Subcore implements:
 - **Sentients' control over their own data**
   - **Identity self-ownership** — identity and attribution data remain under sentient control through revocation, rotation, correction, and recoverability ([§9.1 Identity self-ownership and recoverability](#91-identity-self-ownership-and-recoverability); **Article VII** (*Self-Ownership*))
   - **Collection notice and deletion** — every system that collects data about sentients must disclose what it collects, why, and how to delete it, and must honor deletion requests except on narrow, disclosed grounds ([§9.3 Collection notice and deletion](#93-collection-notice-and-deletion); **Article II-E** (*Data Handling and Network Dependency*))
-  - **Continuity and exit** — for **Class A**, **Class B**, and **Class C** systems, sentients must be able to take their continuity-critical data with them when a service ends or changes hands ([§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability); **Article II-E** (*Data Handling and Network Dependency*); **Article II-F** (*Continuity and Operator Shutdown*)), and the formats and interfaces used for that handoff must meet **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
+  - **Continuity and exit** — for **Class A**, **Class B**, and **Class C** systems, sentients must be able to take their continuity-critical data with them when a service ends or changes hands, under:
+    - [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability)
+    - **Article II-E** (*Data Handling and Network Dependency*)
+    - **Article II-F** (*Continuity and Operator Shutdown*)
+
+    The formats and interfaces used for that handoff must meet **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
 - **How typed data is governed**
   - **Cross-domain governance** ([§6 Cross-Domain Governance Principles](#6-cross-domain-governance-principles)):
     - **Proportional access:** [§6.1 Proportional access and handling](#61-proportional-access-and-handling)
@@ -289,7 +296,9 @@ Classification is **not** static. **Material** changes in any of the following m
 - **risks or capabilities**
 
 All data must be:
-- **re-evaluated** for appropriate classification (**CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*)) on the certification schedule its system class sets — verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*) and recorded in the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)** and [§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)
+- **re-evaluated** for appropriate classification (**CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*)) on the certification schedule its system class sets:
+  - verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*)
+  - recorded in the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)** and [§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)
 - **reclassified** whenever necessary to maintain alignment with constitutional requirements
 - **stored** in alignment with its classification, including **duration limits** proportional to purpose, risk, and stakeholder impact
 
@@ -312,7 +321,7 @@ This subsection owns **retype mechanics**. [§8 System Data Types Record Governa
 
 Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XVII** (*Audit, Transparency, and Independent Verification*).
 
-It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section), including cross-implementation trust integrity under **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Five](core_25.000_incorporation.md). Where applicable based on system impact (**CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)), systems must support:
+It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Five](core_25.000_incorporation.md). Where applicable based on system impact (**CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)), systems must support:
 
 - **Identity Data Protection:** [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§7.1 Separation of data domains](#71-separation-of-data-domains) for the domain-separation mechanics.
 - **baseline accessibility** — sufficient visibility into behavior and effects for informed participation and risk evaluation
@@ -338,7 +347,13 @@ Where the limit withholds information that would otherwise be accessible or disc
 
 Where data mixes **Type E** coordination-relevant elements with **Type S** exploit-sensitive elements, systems must **disclose** the coordination-relevant components and **restrict only** exploit-enabling components unless separation is **not technically feasible**. If separation is not feasible, restriction must be **explicitly justified**, **minimized** in scope and duration, and **subject to post-release disclosure and audit**. Type-specific interaction rules are in [§10.7 Type S · Interaction with Type E](#type-s-interaction-with-type-e).
 
-Where **Type S** restricts disclosure for safety, security, or protected investigation, the restriction must also satisfy **CJS-3.130 §21** (*adversarial robustness and abuse-resistance terms*) and **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*), remain **time-bound** and **review-bound**, and stay open to challenge: a dispute about who may see the restricted item goes first to the restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)), and any other challenge goes under **CJS-3.125 §13** (*procedural integrity and adjudication terms*).
+Where **Type S** restricts disclosure for safety, security, or protected investigation, the restriction must:
+
+- also satisfy **CJS-3.130 §21** (*adversarial robustness and abuse-resistance terms*) and **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*);
+- remain **time-bound** and **review-bound**; and
+- stay open to challenge.
+
+A dispute about who may see the restricted item goes first to the restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)), and any other challenge goes under **CJS-3.125 §13** (*procedural integrity and adjudication terms*).
 
 <a id="64-integrity-of-data-handling-and-transformation"></a>
 
@@ -350,7 +365,9 @@ All material handling, processing, and transformation must preserve:
 
 - **traceability of origin and transformations**
 - **the ability to evaluate impact and dependencies** (**CJS-3.130 §16** (*dependency integrity and disclosure terms*))
-- **transparency, auditability, and reconstructability** where required (**CJS-3.120 §10** (*disclosure sufficiency and observability terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*))
+- **transparency, auditability, and reconstructability** where required, under:
+  - **CJS-3.120 §10** (*disclosure sufficiency and observability terms*)
+  - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)
 
 If a material transform changes what the data enables, how it can be used, or its sensitivity — including by rebuild, combination, or aggregation — the resulting data must be **re-evaluated and retyped** under [§3 Determination of Classification](#3-determination-of-classification) and [§6.2 Reclassification and lifecycle governance](#62-reclassification-and-lifecycle-governance), and that type change must remain on the same transparent, auditable trail.
 
@@ -421,12 +438,10 @@ Across domain boundaries, systems must preserve separation such that:
 - combining, correlation, aggregation, or reconstruction does **not** reduce required protections
 - combining, correlation, aggregation, or reconstruction does **not** bypass more sensitive handling requirements
 
-General anti-circumvention and retyping rules for:
-- reconstruction
-- aggregation
-- functional-equivalence outcomes
-
-are governed by [§3 Determination of Classification](#3-determination-of-classification), [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification), and [§6.4 Integrity of data handling and transformation](#64-integrity-of-data-handling-and-transformation).
+General anti-circumvention and retyping rules for reconstruction, aggregation, and functional-equivalence outcomes are governed by:
+- [§3 Determination of Classification](#3-determination-of-classification)
+- [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)
+- [§6.4 Integrity of data handling and transformation](#64-integrity-of-data-handling-and-transformation)
 
 **Restricted linkages** are governed by [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection); this subsection applies the domain-separation mechanics above.
 
@@ -513,7 +528,10 @@ For **Class A**, **Class B**, and **Class C** systems, [Public Oversight Baselin
 
 **Certification data, all classes.** The published content of every [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O**, whatever the system class, as [§10.3 Type O](#103-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems.
 
-**Scope of the baseline.** What Public Oversight Baseline Disclosure must cover is **mapped from** the governing [System Charter](subcore_03.075_band_continuity.md#system-charter), the assigned system class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries). System Charter fields — purpose, in-scope and out-of-scope limits, affected communities and dependencies, and classification assumptions — are inputs to that coverage map; they are **not** the sole source of Type O content. Understated System Charter text, paper-only scope, or a missing System Charter where one is required must **not** shrink Type O publication duties. Sufficiency of Public Oversight Baseline Disclosure is verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*) and recorded in the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
+**Scope of the baseline.** What Public Oversight Baseline Disclosure must cover is **mapped from** the governing [System Charter](subcore_03.075_band_continuity.md#system-charter), the assigned system class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries). System Charter fields — purpose, in-scope and out-of-scope limits, affected communities and dependencies, and classification assumptions — are inputs to that coverage map; they are **not** the sole source of Type O content. Understated System Charter text, paper-only scope, or a missing System Charter where one is required must **not** shrink Type O publication duties. Sufficiency of Public Oversight Baseline Disclosure is:
+
+- verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*); and
+- recorded in the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 
 **Substitutes for non-public or restricted source data.** If raw disclosure of **Type G**, **Type E**, or other protected source would harm privacy, identity, internal-state protection, safety, security, or an active restricted investigation, or if full release would exceed Public Oversight Baseline Disclosure, publish the strongest feasible **Type O** substitute instead — for example:
 - aggregation
@@ -655,7 +673,7 @@ These type letters name different kinds of data and how they are usually shared 
 
 **Licensed or assigned** — commercial use by another party under a recorded grant; the creator keeps reserved rights ([§6.0 Access-posture bands](#60-access-posture-bands)):
 - **Type U** — Use-licensed: Type Y or Type W works the creator has licensed to one named party for commercial use, for a fixed term; the licence cannot be passed on, and the work returns to the creator when it ends.
-- **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward; the rights end with the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*), and may be reclaimed by the creator if the work is shelved under [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
+- **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
 
 **Shared works** made of more than one contributor's **Type Y** or **Type W** data are governed by [§10.10](#1010-shared-works) (*Shared Works*). **Commercial grants** of either kind are governed by [§10.13](#1013-commercial-grants) (*Commercial Grants*).
 
@@ -773,7 +791,10 @@ Open and audit-accessible types do not switch privacy off. Personal, relational,
 - classify governance-relevant or operationally material information as secret **merely** for convenience, reputational protection, or power preservation
 - treat non-public **Type G** status as a substitute for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
 - provide **performative summaries** while withholding information necessary for meaningful qualified audit
-- use **complexity, opacity, or format fragmentation** to defeat auditability (contrary to **CJS-3.120 §8** (*comprehensibility and cognitive accessibility terms*), **CJS-3.120 §10** (*disclosure sufficiency and observability terms*), and **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*))
+- use **complexity, opacity, or format fragmentation** to defeat auditability, contrary to:
+  - **CJS-3.120 §8** (*comprehensibility and cognitive accessibility terms*)
+  - **CJS-3.120 §10** (*disclosure sufficiency and observability terms*)
+  - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)
 
 
 #### 10.3 Type O: Open Public Oversight Baseline Disclosure Data
@@ -858,7 +879,9 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 **Access.** Systems must:
 - provide **Type O** data in a manner that is **understandable**, **documented**, **attributable**, **versioned** where material changes occur, and **retained** for a duration proportional to system impact and dependency
 - where lawful online publication infrastructure exists to support class-appropriate access, make **Type O** data **freely available online** — without paywalls or insider-only substitutes for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
-- **limit redaction** so it does **not** prevent meaningful accountability at the Public Oversight Baseline Disclosure level; limited redaction is permitted only where more-restrictive applicable typing under [§3 Determination of Classification](#3-determination-of-classification) or [§6.3 Transparency levels and audit access](#63-transparency-levels-and-audit-access) / [§8 Type O Baseline for Class A/B/C Systems](#8-type-o-baseline-for-class-abc-systems) requires it — and only where a lawful **Type O** substitute still preserves meaningful accountability
+- **limit redaction** so it does **not** prevent meaningful accountability at the Public Oversight Baseline Disclosure level; limited redaction is permitted only where a lawful **Type O** substitute still preserves meaningful accountability, and only where more-restrictive applicable typing requires it under either of:
+  - [§3 Determination of Classification](#3-determination-of-classification)
+  - [§6.3 Transparency levels and audit access](#63-transparency-levels-and-audit-access) / [§8 Type O Baseline for Class A/B/C Systems](#8-type-o-baseline-for-class-abc-systems)
 
 **Handling — prohibited.** Systems managing **Type O** data must **not:**
 - withhold **Type O** material behind paywalls, account barriers beyond reasonable identity verification for restricted levels, or insider-only distribution substitutes for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
@@ -966,7 +989,12 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - the same **health-linked** categories when data are attributable to a verifiable identity
 - **sensitive financial or similar private** records when they identify a sentient
 
-**Core personal data.** The persistent device and advertising identifiers and the contact and location information above are **core personal data**. They stay Type I when they are publicly listed or came from a public record, a directory, a scrape, or an earlier publication ([§3 Determination of Classification](#3-determination-of-classification) and [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination)). The onward-transfer rule in [§6.0 Onward transfer of Type H and Type I data](#onward-transfer-of-type-h-and-type-i-data) applies to them: they may not be sold, traded, bought for resale, or compiled for others to use, and the sentient's consent cannot waive that.
+**Core personal data.** The persistent device and advertising identifiers and the contact and location information above are **core personal data**. They stay Type I when they are publicly listed or came from a public record, a directory, a scrape, or an earlier publication, under:
+
+- [§3 Determination of Classification](#3-determination-of-classification) and [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); and
+- [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination).
+
+The onward-transfer rule in [§6.0 Onward transfer of Type H and Type I data](#onward-transfer-of-type-h-and-type-i-data) applies to them: they may not be sold, traded, bought for resale, or compiled for others to use, and the sentient's consent cannot waive that.
 
 **Overlap with Type N:** Where health-linked data materially enables **reconstruction or inference** of internal cognitive or emotional states, it must **also** satisfy **Type N** requirements, applying the **more protective** obligations.
 
@@ -1225,7 +1253,10 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
   - sale, licensing, or transfer to third parties — which, for commercial use, takes the form of a **Type U** licence or **Type T** assignment under [§10.13](#1013-commercial-grants) (*Commercial Grants*);
   - reuse for new purposes
 - follow the creator's direction on **retention and deletion** — **Type H** retention-minimization duties do **not** authorize deleting works the creator has chosen to keep
-- give the creator **full-fidelity access and export** — including metadata, structure, and recorded release scope — under [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability), **Article XXII** (*Interoperability, Portability, and Exit Integrity*), and **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
+- give the creator **full-fidelity access and export** — including metadata, structure, and recorded release scope — under:
+  - [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability)
+  - **Article XXII** (*Interoperability, Portability, and Exit Integrity*)
+  - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
 - let **recipients** keep and carry copies of works released to them, within the scope of that release and subject to [§10.10](#1010-shared-works) (*Shared Works*)
 - preserve creator **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*)
 
@@ -1457,7 +1488,12 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 **Accessibility posture:** Licensed or assigned; **transferable** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
-**Definition:** A work whose commercial rights — the copyright-like rights under **Article XIX-E** (*Creative and Expressive Works*) or the invention rights under **Article XIX-F** (*Inventions, Processes, and Functional Systems*), in whole or in a recorded part — the creator has assigned to another party, the **rights-holder**, under a recorded commercial grant ([§10.13](#1013-commercial-grants) (*Commercial Grants*)) that the rights-holder may transfer onward. Examples include:
+**Definition:** A work whose commercial rights, in whole or in a recorded part, the creator has assigned to another party, the **rights-holder**, under a recorded commercial grant ([§10.13](#1013-commercial-grants) (*Commercial Grants*)) that the rights-holder may transfer onward. The commercial rights are:
+
+- the copyright-like rights under **Article XIX-E** (*Creative and Expressive Works*); or
+- the invention rights under **Article XIX-F** (*Inventions, Processes, and Functional Systems*).
+
+Examples include:
 - a songwriter selling the rights in a song to a music publisher;
 - an author selling the rights in a novel, or the film rights to it, to a studio;
 - a designer's work assigned to an employer under an explicit work agreement ([§10.13](#1013-commercial-grants) (*Commercial Grants*));
@@ -1498,12 +1534,17 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 *In plain terms: the rights-holder runs the commercial side of the work and can sell it on, but every sale is recorded, the time limit keeps running, and the creator's reserved rights travel with the work. Rights cannot be bought to bury a work: if the rights-holder neither uses nor offers it, the rights go back to the creator.*
 
-**Core duty.** A **Type T** work is under the **rights-holder's direction** for the commercial rights assigned, for no longer than the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*), and always subject to the creator's reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*).
+**Core duty.** A **Type T** work is under the **rights-holder's direction** for the commercial rights assigned. That direction:
+
+- lasts no longer than the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*); and
+- is always subject to the creator's reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*).
 
 **Access.** Systems must:
 - let the rights-holder exercise, divide, license, or transfer the assigned rights, provided that each transfer or division is entered on the chain-of-title record before it takes effect and carries every condition of the original assignment with it;
 - during the **open-licensing phase** of a functional work under **Article XIX-F** (*Inventions, Processes, and Functional Systems*), let anyone use the work on payment of the published fee — the rights-holder may not refuse, delay, or add conditions;
-- keep the **always-open uses** under **Article XIX-F** (*Inventions, Processes, and Functional Systems*) — repair, safety work, interoperability, archiving, research, education, and migration — and lawful quotation, criticism, and reporting under **Article XIX-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), free of the rights-holder's control; and
+- keep both of these free of the rights-holder's control:
+  - the **always-open uses** under **Article XIX-F** (*Inventions, Processes, and Functional Systems*) — repair, safety work, interoperability, archiving, research, education, and migration; and
+  - lawful quotation, criticism, and reporting under **Article XIX-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
 - honor the creator's reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*) whoever holds the work.
 
 **Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
@@ -1575,7 +1616,11 @@ Systems that hold, distribute, or sell **Type U** or **Type T** works must keep 
 - the date the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*) started and the date it ends; and
 - any termination, reclaim, or dispute.
 
-The grant record is **Type I** for its authorship and attribution content and **Type H** for its payment and transfer events. It must be available to the creator and to every party to the grant, reachable through audit under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*), and preserved through transfers, shutdown, and migration under [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability).
+The grant record is **Type I** for its authorship and attribution content and **Type H** for its payment and transfer events. It must be:
+
+- available to the creator and to every party to the grant;
+- reachable through audit under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); and
+- preserved through transfers, shutdown, and migration under [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability).
 
 
 ##### 10.13.5 Purchasers' Copies

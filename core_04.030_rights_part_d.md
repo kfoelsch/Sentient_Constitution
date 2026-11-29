@@ -219,7 +219,10 @@ This Article sets out how standing differs from competency bars, competency clea
   - LEQU scores;
   - substrate labels (the kind of body or hardware a being runs on) or product classifications.
 
-  That question is decided only under **Article VI-B** (*Sentience-Status Adjudication Floor*), [**Def.P1**](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status) (*Animal Life, Sentient Life, and Sentience Status*), and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Escalation and Questions for Ruling*).
+  That question is decided only under:
+  - **Article VI-B** (*Sentience-Status Adjudication Floor*);
+  - [**Def.P1**](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status) (*Animal Life, Sentient Life, and Sentience Status*); and
+  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Escalation and Questions for Ruling*).
 
 #### Article XX-B: Contestability and Proportional Restriction Limits
 <details>
@@ -264,7 +267,10 @@ This Article sets out the contestability and proportionality limits on standing 
   - **set a bad record aside on challenge**.
 - **Forum boundary:** A filed case is not standing by itself.
   - What parties claim, file, or argue while a dispute is still open does not, on its own, count as verified help or harm on anyone's Standing Record (see [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), which owns this rule).
-  - That limit never weakens your right to challenge a decision, get it fixed, get temporary protection while the case is pending, or get a fair process under **Article XIV-A** (*Reliability and Trustworthiness Baseline*), **Article XIV-B** (*Right to Redress and Remedy*), and **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*).
+  - That limit never weakens your right to challenge a decision, get it fixed, get temporary protection while the case is pending, or get a fair process under:
+    - **Article XIV-A** (*Reliability and Trustworthiness Baseline*);
+    - **Article XIV-B** (*Right to Redress and Remedy*); and
+    - **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*).
 - **Procedural reviewability:** These rules apply whenever standing is materially restricted, downgraded, or suspended, for any reason, including:
   - a [standing lock](subcore_03.070_band_accountability.md#standing-lock) after a verified violation finding ([Article XX-D](#article-xx-d-violations-and-standing-locks) (*Violations and Standing Locks*));
   - a competency clearance limited or withdrawn after failed retesting or a verified change in role-relevant capacity, where no wrongdoing is involved ([Article XX-C](#article-xx-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*));
@@ -280,7 +286,10 @@ This Article sets out the contestability and proportionality limits on standing 
 - **Rights-Floor minimums and non-foreclosure:** Participant standing, competency bars, competency clearances, and standing locks govern role eligibility and gated pathways only. They must not:
   - suspend, waive, extinguish, or reduce the **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle);
   - foreclose survival-critical access or **Article III-A** (*Survival*) resource-allocation and dependency floors where materially implicated; or
-  - foreclose constitutionally required audit, challenge, or remedy pathways — including under **Article XIV-A** (*Reliability and Trustworthiness Baseline*) and **Article XIV-B** (*Right to Redress and Remedy*), **Article XVI-B** (*Transparency, Auditability, and Contestability*), and **Article XVII** (*Audit, Transparency, and Independent Verification*) — absent adequate justification under **Chapter Two**, **Chapter Three**, and applicable incorporated procedure.
+  - foreclose constitutionally required audit, challenge, or remedy pathways absent adequate justification under **Chapter Two**, **Chapter Three**, and applicable incorporated procedure, including those under:
+    - **Article XIV-A** (*Reliability and Trustworthiness Baseline*) and **Article XIV-B** (*Right to Redress and Remedy*);
+    - **Article XVI-B** (*Transparency, Auditability, and Contestability*); and
+    - **Article XVII** (*Audit, Transparency, and Independent Verification*).
 
 <a id="article-xix-c-good-standing-responsibility-and-continuous-audit"></a>
 <a id="article-xix-c-pathway-eligibility-responsibility-and-continuous-audit"></a>
@@ -881,7 +890,11 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Systems-exit floor:** **Article XXII** (*Interoperability, Portability, and Exit Integrity*).
-- **Rights detail:** **Article XXIII-A** (*Movement and Relocation*), **Article XXIII-B** (*Refuge from Non-Compliance*), **Article XXIII-C** (*Non-Statelessness*), and **Article XXIII-D** (*Limitation, Custody, and Emergency Discipline*).
+- **Rights detail:**
+  - **Article XXIII-A** (*Movement and Relocation*);
+  - **Article XXIII-B** (*Refuge from Non-Compliance*);
+  - **Article XXIII-C** (*Non-Statelessness*); and
+  - **Article XXIII-D** (*Limitation, Custody, and Emergency Discipline*).
 - **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
 
@@ -985,7 +998,10 @@ This Article sets out the grounds for refuge and the duties of receiving regimes
 This Article sets out the non-statelessness floor:
 
 - **Purpose:** A right is only as real as a regime bound to honor it. Non-Statelessness guarantees that every sentient always has at least one such regime.
-  - It is the backstop that keeps the refusals permitted under **Article XXIII-B** (*Refuge from Non-Compliance*), the custody permitted under **Article XXIII-D** (*Limitation, Custody, and Emergency Discipline*), and the standing locks permitted under **Article XX** (*Standing and Participation Status*) from ever leaving a sentient with no one responsible for them.
+  - It is the backstop that keeps the following from ever leaving a sentient with no one responsible for them:
+    - the refusals permitted under **Article XXIII-B** (*Refuge from Non-Compliance*);
+    - the custody permitted under **Article XXIII-D** (*Limitation, Custody, and Emergency Discipline*); and
+    - the standing locks permitted under **Article XX** (*Standing and Participation Status*).
   - It holds across structural change — collapse, withdrawal, and exit — because adoption of this Constitution is voluntary and regimes can end.
 - **The guarantee:** No sentient may be rendered without a regime that will:
   - recognize their baseline Rights-Floor;
@@ -1270,7 +1286,10 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** responders must answer for treating symptoms alone, suppressing root-cause inquiry, overstating confidence, or failing to apply proportionate correction once causes are known.
 - **Timeliness:** in opening diagnosis, interim containment, monitoring, and corrective work before delay would let harm spread, evidence degrade, or the same failure repeat.
 
-Diagnostic rigor must remain auditable and challengeable. It must be consistent with **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*), and with testing and verification environments under **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) and **Article XVII-A** (*Auditability and Observable Evidence*).
+Diagnostic rigor must remain auditable and challengeable. It must be consistent with:
+
+- **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*); and
+- testing and verification environments under **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) and **Article XVII-A** (*Auditability and Observable Evidence*).
 
 *Article neighbors:*
 
@@ -1310,7 +1329,10 @@ This Article sets out the documentation and challenge floors for root-cause find
   - materially plausible rejected alternatives;
   - resulting actions.
 - **Openness to challenge:** They must remain open to:
-  - challenge, independent verification, and correction under **Article XIV-A** (*Reliability and Trustworthiness Baseline*), **Article XIV-B** (*Right to Redress and Remedy*), and **Article XVII** (*Audit, Transparency, and Independent Verification*);
+  - challenge, independent verification, and correction under:
+    - **Article XIV-A** (*Reliability and Trustworthiness Baseline*);
+    - **Article XIV-B** (*Right to Redress and Remedy*); and
+    - **Article XVII** (*Audit, Transparency, and Independent Verification*);
   - contestability obligations in **Article XVI** (*Info-Sphere Integrity*) where epistemic integrity is implicated.
 #### Article XXV-B: Auditability, Challenge, and Reversibility Preference
 <details>
