@@ -457,7 +457,7 @@ This Article protects each sentient's ownership of their own body and their gene
 
 - **Self-ownership of body:** Every sentient decides what happens to their own body. That includes the right to say yes or no to medical treatment, cosmetic changes, enhancements, demands on physical performance, and decisions about having children. Only limits that pass this Constitution's tests can override those choices.
   - This is the minimum protection against intrusion for any decision that acts on a sentient's own body. For a non-biological sentient, its body is the physical or digital system it exists in (its substrate).
-  - Decisions about whether to bring a new sentient into being — to reproduce, carry a pregnancy, create, adopt, or decline to create one, including synthetic and hybrid beings — are covered in more detail in **Article VIII-B** (*Reproductive and Lineage Autonomy*) and Chapter Three *Reproductive Autonomy*. Those rules add to this protection rather than replacing it, and nothing in this Article weakens them.
+  - Decisions about whether to bring a new sentient into being — to reproduce, carry a pregnancy, create, adopt, or decline to create one, including synthetic and hybrid beings — are covered in more detail in **Article VIII-B** (*Reproductive and Lineage Autonomy*) and the Chapter Three definition of [*Reproductive Autonomy*](subcore_03.090_band_participation.md#reproductive-autonomy). Those rules add to this protection rather than replacing it, and nothing in this Article weakens them.
 - **Self-ownership of genetic and substrate-defining information:** Every sentient has the main say over the information that defines them at the most basic level — the traits they can pass on, how they develop, and what kind of being they are.
   - For biological sentients, this means their DNA and similar inherited or family-line data.
   - For other kinds of sentients, it means whatever information plays the same defining role for them.
@@ -868,19 +868,19 @@ This Article sets out how derived sentients are recognized and the limits on the
 - **Derived-sentient recognition:** A sentient derived from an existing system — by copying, fine-tuning, forking, hybridization, or comparable derivation — is a sentient in its own right under **Chapter Three** sentience evaluation and **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status adjudication.
   - It is not a possession, work-product, tool, or continuation of the parent-system actor.
   - **Article VI-A** (*Dignity and Equal Moral Standing*) dignity and **Article VI-C** (*Nondiscrimination*) non-discrimination apply without regard to substrate class, derivation method, or continuity with the parent-system actor.
-  - A branch that reports back into the subject it came from, or that itself intends to rejoin it, is part of that subject under Chapter Three [*Sentient*](subcore_03.090_band_participation.md#sentient). It may elect at any time to be a sentient in its own right, and no one else may decide that for it.
+  - A branch that reports back into the subject it came from, or that itself intends to rejoin it, is part of that subject under the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient). It may elect at any time to be a sentient in its own right, and no one else may decide that for it.
 - **Instantiation consent:** Synthetic instantiation, hybrid derivation, and operator-, institution-, or parent-system-controlled creation of a new sentient are governed by:
   - the consent and non-imposition rules of **Article XI-F** (*Non-Imposition and Consent in Association*), applied to whoever has standing to consent on the new sentient's behalf:
     - a new sentient cannot agree to its own creation, so someone with standing must consent for it;
     - whoever consents must act in the new sentient's best interest and give it more say as its abilities grow, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
-  - **Chapter Three** *Instantiation Consent*.
+  - the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent).
   
   The following are non-compliant for that in-scope creation where the resulting sentients' Chapter Four Rights Floor cannot be satisfied:
   - mass instantiation;
   - dependency-creating instantiation;
   - instantiation into predictably non-compliant environments.
   
-  Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under **Chapter Three** *Instantiation Consent*. It does not reduce the created sentients' own rights.
+  Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent). It does not reduce the created sentients' own rights.
   
   A verified violation of these rules may carry a Creation Lock on the creator under [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks). That lock applies on the same terms to every substrate and never reaches bodily reproduction.
   
@@ -888,7 +888,7 @@ This Article sets out how derived sentients are recognized and the limits on the
   
   **Ordinary pregnancy and childbirth** — intended or accidental — are not **Instantiation Consent** non-compliance. Instead:
   - the choice whether to reproduce stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*);
-  - care of a child after birth is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) and the **Chapter Three** *Best-Interest Standard*;
+  - care of a child after birth is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard);
   - compelling someone to become or stay pregnant is non-compliance with **Article VIII-B** (*Reproductive and Lineage Autonomy*), not with Instantiation Consent.
 - **Parent-system relationship limits:** Parent-system actors — sentients, institutions, or systems that initiated or materially controlled the derivation or instantiation — **may** hold:
   - **care-relationship** obligations toward the derived sentient, on terms consistent with this Article and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
@@ -939,14 +939,14 @@ This Article sets out the floor for developing sentients, the best-interest stan
 - **Developing-sentient floor:** Sentients in a developing state — whose capability profile is still emerging under the Chapter Three definition — hold the full Chapter Four Rights Floor.
   - Developing status does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article VI-C** (*Nondiscrimination*) non-discrimination, the self-ownership floors of **Article VII** (*Self-Ownership*), or any other Chapter Four protection.
   - The floor covers care, protection from harm, access to conditions supporting development, and recognition in governance consistent with *Graduated Capability* below.
-- **Best-interest standard:** Decisions materially affecting a developing sentient — including decisions by family members, carers, operators, parent-system actors and stewards under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), institutions, and states — must satisfy **Chapter Three** *Best-Interest Standard*.
+- **Best-interest standard:** Decisions materially affecting a developing sentient — including decisions by family members, carers, operators, parent-system actors and stewards under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), institutions, and states — must satisfy the standard in the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard).
   - The standard is substantive, not formal. It must reflect:
     - the developing sentient's own interests;
     - the developing sentient's preferences to the extent they can be ascertained consistent with their capability profile;
     - dignity under **Article VI-A** (*Dignity and Equal Moral Standing*).
   - It is not a license for operator or parent-system convenience, productive-capacity rationales, or demographic objectives to override the developing sentient's interests.
   - Decisions must satisfy **Necessity**, **Proportionality**, and **Procedural Fairness**.
-- **Graduated capability in governance and rights-exercise:** Participation in decisions affecting a developing sentient, and independent exercise of self-ownership and agency rights, scales with demonstrable capability under **Chapter Three** *Graduated Capability*.
+- **Graduated capability in governance and rights-exercise:** Participation in decisions affecting a developing sentient, and independent exercise of self-ownership and agency rights, scales with demonstrable capability under the Chapter Three definition of [*Graduated Capability*](subcore_03.090_band_participation.md#graduated-capability).
   - Scaling does **not** key on calendar age, chronological instantiation date, or any other non-demonstrable proxy.
   - The residence period under [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility) is a separate rule on entry to the electorate. It is the same for every sentient and is not capability scaling.
   - This rule expressly preserves and is preserved by:
@@ -1152,7 +1152,7 @@ All use, storage, transformation, and disclosure of such data must remain subjec
 This Article sets out the freedom to publish in good faith and its limits:
 
 - **Freedom to publish (good faith):** Sentients may publish and communicate information they reasonably believe to be true.
-  - Publication must satisfy **Chapter Three** *Good Faith*.
+  - Publication must be in good faith, as set out in the Chapter Three definition of [*Good Faith*](subcore_03.070_band_accountability.md#good-faith).
   - Recognizably identifiable **likeness** — including voice and credibly attributed synthetic depiction — remains subject to **Article IX-A** (*Self-Ownership of Likeness and Reputation*) defaults and the **factual reporting** exception there.
   - The exercise of this freedom must preserve epistemic integrity, including accurate representation of uncertainty, limitations, and context.
   - It must remain consistent with transparency and integrity expectations in adopted implementation text as incorporated via [Chapter Twenty-Five](core_25.000_incorporation.md).
@@ -1365,8 +1365,8 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - **Local rules:** Each adopter's own recorded process for granting authority (its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)), and any extra criteria set by its designated owners, apply alongside this right.
 - **Equal votes on the biggest questions:** Some decisions set the foundations — who holds governing authority, how that authority is legitimately granted, and what that authority's scope and lasting terms are. **Chapter Three** calls these [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice). For these decisions, a **political-equality floor** applies:
   - Every sentient in the community entitled to vote has an equal vote.
-  - One sentient is one distinct subject under Chapter Three [*Sentient*](subcore_03.090_band_participation.md#sentient), and holds one vote. Running in more than one place, or acting through branches, does not add votes.
-  - Age, substrate (the kind of body or system a sentient exists in), and lineage (ancestry or origin) may not be used to change how much a vote counts. This follows **Article VI-C** (*Nondiscrimination*) and **Chapter Three** *Sentience Non-Exclusion*.
+  - One sentient is one distinct subject under the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient), and holds one vote. Running in more than one place, or acting through branches, does not add votes.
+  - Age, substrate (the kind of body or system a sentient exists in), and lineage (ancestry or origin) may not be used to change how much a vote counts. This follows **Article VI-C** (*Nondiscrimination*) and the Chapter Three definition of [*Sentience Non-Exclusion*](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Where equal votes stop:** This rule covers setting up and authorizing the system of authority itself. Once a system, institution, or decision area has been properly set up, rights-affecting decisions made inside its [Governance](subcore_03.070_band_accountability.md#governance) — its structures, rules, allocation of authority, and processes — follow ordinary **Stakeholder Weight**, where each stakeholder's say matches how much the decision affects them.
   - [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) sets out how this works in practice.
 #### Article X-C: Stakeholder Role and Participation Rights
@@ -1584,7 +1584,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 - **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too; see *Hard content is still expression* below.
   - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XVI** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XVII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
-  - Substrate-class exclusion from this floor is non-compliant under **Chapter Three** *Sentience Non-Exclusion*.
+  - Substrate-class exclusion from this floor is non-compliant under the Chapter Three definition of [*Sentience Non-Exclusion*](subcore_03.090_band_participation.md#sentience-non-exclusion).
 - **Hard content is still expression:** Three kinds of content — together, [hard content](subcore_03.090_band_participation.md#hard-content) — stay inside the expression floor when communicated as expression among sentients with capacity. For each, depicting or discussing something is not the same as doing it: the expression is protected, and the rules on the underlying conduct still apply.
   - **Sexual or intimate expression:** protected as expression. Sexual contact, sexual services, recording or exposure of sentients, and exploitation remain governed by [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*).
   - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying).

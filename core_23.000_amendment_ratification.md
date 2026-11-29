@@ -26,7 +26,7 @@
   - [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) (21.000) legitimacy context for collective change.
 - Subsections: [§§ 3–12](#3-amendment-procedure-requirements) amendment procedure, procedural and custody validity suite (Procedural Tests 2–4), and ratification.
 - Downstream:
-  - Adoption documents and edition custody tie to [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L).
+  - Adoption documents and edition custody tie to the Chapter Three definition of [*Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L).
   - The [Corpus and Authority Stack](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack) defines the related authority cluster (Def.I1).
   - Invalidity remediation interfaces with owner implementation layers.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) publication, burden, and traceability requirements invoked in Procedural Test 2 and §3.
@@ -288,10 +288,10 @@ A proposed amendment is invalid unless its publication meets [Publication Integr
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§6](#6-procedural-test-2--procedural-validity-and-publication-integrity) Procedural Test 2 publication integrity.
-- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L) consistency requirements.
+- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three definition of [*Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L).
 - Read with:
   - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity), the general tests this section applies.
-  - [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L) and [README.md](README.md) for edition identifiers.
+  - the Chapter Three definition of [*Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L) and [README.md](README.md) for edition identifiers.
   - [Corpus and Authority Stack](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack) (Def.I1 cluster).
 </details>
 
@@ -508,7 +508,7 @@ This Constitution binds a steward, organization, federation of bodies, or jurisd
 Adopters must maintain an identifiable adoption document. Examples include **joining** by additional parties (with recorded assent), treaty or compact ratification, corporate or intergovernmental resolution, federated registry entry, or equivalent. The adoption document must state the adopting entity, scope of adoption, and effective date. It must:
 
 - identify the custodian of the authoritative edition of this Constitution and its integrated implementation files.
-- be consistent with document-control expectations in [README.md](README.md) and [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) (authoritative corpus, edition identifier, custody chain).
+- be consistent with document-control expectations in [README.md](README.md) and the Chapter Three definition of [*Corpus*](subcore_03.080_band_integrative.md#corpus) (authoritative corpus, edition identifier, custody chain).
 - be consistent with **Corpus** in Chapter Three ([core_03.000_definitions_home.md](subcore_03.080_band_integrative.md#corpus)).
 - where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) is in adoption scope, name the reduction, cap, or interruption measures required by that Article in the adoption document or in incorporated implementation it pins — not a core-chosen numeric target.
 - point to the adopter's published [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) and, once it is published, its [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), so a reader can find them ([§12.4 Adoption Transition Record and Adoption Charter](#124-adoption-transition-record-and-adoption-charter)).

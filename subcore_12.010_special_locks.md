@@ -356,13 +356,13 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - **Gated pathway:**
   - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
-  - consenting on a new sentient's behalf under Chapter Three *Instantiation Consent*.
+  - consenting on a new sentient's behalf under the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent).
 - **Does not by itself restrict:**
   - supervised contact that the reviewing forum finds safe and in the dependent's best interest;
   - bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*), or other creation of sentients, which only the Creation Lock in [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) may reach on its own integration record; or
   - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
 - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
-- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three *Best-Interest Standard* governs for the dependent.
+- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard) governs for the dependent.
 - **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Eighteen §4.4.7 Capacity Locks applies to this lock.
 - **Risk:** renewed harm to the same sentient or to another developing or dependent sentient.
 - **Protected subjects or interests:** the harmed sentient, and other developing or dependent sentients in the subject's care or likely to come into it.
@@ -371,7 +371,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - correction offered on fair terms is completed and independently verified;
   - an independent reviewer finds that restored authority is safe and in the best interest of each dependent concerned; and
   - restoration proceeds in stages, beginning with supervised contact.
-- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under Chapter Three *Graduated Capability*.
+- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three definition of [*Graduated Capability*](subcore_03.090_band_participation.md#graduated-capability).
 - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
 
 <a id="38-financial-authority-standing-lock"></a>

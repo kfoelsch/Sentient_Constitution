@@ -798,7 +798,7 @@ The four locks fill the gated-pathway and risk fields as follows:
 
 - **Creation Lock:**
   - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, or commissioning or controlling instantiation, and inducing a branch to elect to be distinct.
-  - **Finding:** a violation of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or Chapter Three *Instantiation Consent*, including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, and creating sentients to change the outcome of a governance vote.
+  - **Finding:** a violation of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or of the consent rules in the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, and creating sentients to change the outcome of a governance vote.
   - **Risk:** the same sentient again creating sentients whose Rights Floor cannot be met, or creating them as a means to an end.
   - **Limits:** this lock does not reach bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*) for every sentient. It does not reduce the rights of any sentient already created.
   - **For example:** a laboratory director who commissioned mass instantiation is barred from commissioning or controlling instantiation; a sentient that forked itself to change a vote is denied the outside computing resources a new fork needs.
