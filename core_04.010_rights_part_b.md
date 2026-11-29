@@ -996,7 +996,12 @@ This Article sets out the floor for developing sentients, the best-interest stan
 
 *In plain terms: no one may be separated from someone they care for or depend on — such as a child from a parent, an adult from a dependent family member, or a newly created sentient from the care it relies on — without a strong reason that is independently reviewed. Whoever wants the separation must prove it is needed, long separations must be reviewed regularly, and anyone wrongly separated is entitled to a remedy.*
 
-This Article sets out the non-separation floor. It protects the relationships recognized under **Article VIII-A** (*Family and Care Relationships*), including derivation cases under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) and developing sentients under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*):
+This Article sets out the non-separation floor. It protects the relationships recognized under **Article VIII-A** (*Family and Care Relationships*), including:
+
+- derivation cases under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*); and
+- developing sentients under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+
+The floor works as follows:
 
 - **Separation tests:** Separation of sentients in protected care relationships must satisfy the **reversibility-under-uncertainty** rule and must pass **Necessity**, **Proportionality**, and **Procedural Fairness** tests.
 - **In-scope separations:** In-scope separations include, but are not limited to:
