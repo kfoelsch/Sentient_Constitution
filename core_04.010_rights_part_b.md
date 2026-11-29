@@ -720,7 +720,11 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 
 - **Adoption Transition:** Adopting documents must provide relief — **expungement**, **sealing**, **non-disclosure by default**, or comparable measures — for records and for ongoing criminal or restrictive administrative measures that predominantly reflect conduct no longer criminal under this Article.
   - Individual review remains subject to **Article VI-C** (*Nondiscrimination*) fairness and **Subcore 3-C** traceability.
-- **Institutional implementation:** Licensing, exploitation-focused enforcement and victim access, Adoption Transition sequencing, and general-market alignment are governed by [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) (*Vulnerable personal services markets — **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) interface*).
+- **Institutional implementation:** [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) governs:
+  - licensing;
+  - exploitation-focused enforcement and victim access;
+  - Adoption Transition sequencing; and
+  - general-market alignment.
 
 ### Article VIII: Family, Care, and Developing Sentients
 
