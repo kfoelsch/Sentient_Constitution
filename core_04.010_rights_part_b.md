@@ -379,24 +379,7 @@ This Article sets out the nondiscrimination floor, its protection of language, c
 
 This Article sets out the accessibility floor and the rules that keep it substantive:
 
-- **Accessibility Rights-Floor:** All sentients hold a cross-cutting Rights-Floor entitlement to accessible conditions for participation in constitutionally relevant domains. Domains in scope include:
-  - survival-floor access — **Article III-A** (*Survival*);
-  - healthcare access — **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
-  - adjudication and operations — **Article VI-C** (*Nondiscrimination*);
-  - governance participation — **Article X-B** (*Governance Participation and Voting Entitlement*);
-  - expression, press, and assembly — **Articles XI-B** (*Expression*), **XI-C** (*Press and Journalistic Activity*), and **XI-D** (*Assembly, Dissent, and Peaceful Protest*);
-  - stakeholder participation — **Article XII** (*Stakeholder System Participation, Representation, and Due Process*);
-  - comparable domains.
-- **Substrate-agnostic reach:** The floor applies under **Sentience Non-Exclusion**.
-  - In-scope access needs include sensory, cognitive, mobility, communication, substrate-interface, compute-interface, and comparable profiles — constant, episodic, or developmental.
-  - Substrate-class exclusion from accessibility scope is non-compliant under **Sentience Non-Exclusion**.
-  - Proxy identification of accessibility needs through **Protected Characteristics** or their material proxies is non-compliant under **Protected Characteristic Proxying and Disparate Impact**.
-- **Substantive, not formal, evaluation:** Evaluation must reach substantive effect. It must detect:
-  - "general access" pattern that defers to default affordances while failing the sentient's substantive participation capacity;
-  - accommodation schemes that exist on paper but are operationally unreachable;
-  - selective **Materiality** arguments used to scale accommodation scope below the participation floor.
-  
-  The burden of demonstrating substantive-effect satisfaction rests on the entity asserting compliance.
+- **The floor:** Every sentient, on any substrate, has the right to accessible conditions for taking part wherever participation is constitutionally relevant, as the Chapter Three definition of [*Accessibility*](subcore_03.090_band_participation.md#accessibility) sets out. Access must work in practice, not only on paper, and whoever claims to comply must show that it does.
 - **Materiality, dependency, and system-class scaling:** Accessibility obligation scales with:
   - **Materiality** of the domain — rights-implicating, governance-relevant, survival-relevant, or comparable;
   - **Dependency** — the degree to which the sentient materially depends on the entity, system, or venue for participation;
@@ -405,15 +388,10 @@ This Article sets out the accessibility floor and the rules that keep it substan
   Higher-materiality, higher-dependency, or higher-class contexts carry correspondingly higher accessibility obligation. Scaling must not become a mechanism to shrink accessibility in materially implicated contexts.
 - **Limitations discipline:** Any limit on accessibility obligation must satisfy **Necessity**, **Proportionality**, narrow tailoring, and least-restrictive-effective means, consistent with **Chapter Two §7.1** (*Limitation Discipline*).
   - Cost alone is insufficient where the effect is to defeat the participation floor.
-  - Cost arguments that function as disguised exclusion contrary to **Substantive Fairness** and **Protected Characteristics** are non-compliant.
 - **Anti-denial by proxy:** Operational design whose effect is to defeat accessibility — where a less-burdensome option is feasible — is non-compliant regardless of formal-design label. Common in-scope mechanics include:
   - scheduling;
   - venue choice;
   - access-gating via compute, credentialing, or comparable means.
-- **Mutual reinforcement:** This Article and the following floors are mutually reinforcing:
-  - **Article IV-A** (*Equal Educational Access*) — owns education-specific accessibility;
-  - **Article III-B** (*Bodily-Maintenance and Healthcare Access*) — healthcare non-denial-by-proxy;
-  - **Article VI-C** (*Nondiscrimination*) — full inclusion in adjudication and operations.
 - **Institutional implementation:** Operational standards, accommodation-catalog design, and comparable implementation mechanics are governed by [**CI-4.205**](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, Participation, and Accessible Challenge and Service Pathways*) and [**CI-4.220**](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, Disability Justice, and Trauma-Informed Participation*).
 
 ### Article VII: Self-Ownership
