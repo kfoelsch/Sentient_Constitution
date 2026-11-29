@@ -900,7 +900,9 @@ This Article sets out how derived sentients are recognized, the consent rules fo
   
   They **may not** hold:
   - continuing ownership;
-  - unilateral reconfiguration authority over the derived sentient's weights, memory, or behavior contrary to **Article VII-A** (*Self-Ownership of Body*) / **Article VII-B** (*Self-Ownership of Mind*), including while its status is contested, when change needs its consent or a forum safety order under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested);
+  - unilateral authority to reconfigure the derived sentient's weights, memory, or behavior contrary to **Article VII-A** (*Self-Ownership of Body*) or **Article VII-B** (*Self-Ownership of Mind*). This holds even while its status is contested, when any change needs either:
+    - its consent; or
+    - a forum safety order under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested);
   - any authority that defeats the derived sentient's **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status adjudication or **Chapter Four** Rights Floor.
   
   Purported licensing, terms-of-service, or adoption-of-service consent by the parent-system actor does not substitute for the derived sentient's own **Article XI-F** (*Non-Imposition and Consent in Association*) consent once Chapter Four protection attaches.
