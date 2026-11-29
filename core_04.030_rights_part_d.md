@@ -21,7 +21,23 @@
 
 Chapter Four, Part D, is the constitutional owner of **Rights Floors for standing, justice, interoperability, movement and refuge, comprehensibility, root-cause review, and constitutional interpretation** (Articles XX through XXVI).
 
+### 1. Purpose, Role, and Scope
+
 *In plain terms: Part D covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XX through XXVI.*
+
+**Purpose:** Part D carries the standing, justice-after-violation, interoperability, movement-and-refuge, comprehensibility, root-cause, and interpretive-review floors.
+
+**Role:** Part D is the fourth of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+
+**Part scope:** Part D covers Articles XX through XXVI:
+
+- **Article XX** (*Standing and Participation Status*);
+- **Article XXI** (*Justice After Verified Violation*);
+- **Article XXII** (*Interoperability, Portability, and Exit Integrity*);
+- **Article XXIII** (*Movement, Migration, Refuge, and Non-Statelessness*);
+- **Article XXIV** (*Comprehensibility and Complexity Stewardship*);
+- **Article XXV** (*Root Cause Analysis and Adaptive Response*); and
+- **Article XXVI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D article map</span></strong></summary>
@@ -75,7 +91,7 @@ flowchart TB
     style D7 fill:none,stroke:#ea580c,color:#ffffff
 ```
 
-**Articles XX–XXVI** below state these floors in full. Part D carries the standing, justice-after-violation, interoperability, movement-and-refuge, comprehensibility, root-cause, and interpretive-review floors, including **Article XXVI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) in the current source layout.
+**Articles XX–XXVI** below state these floors in full.
 
 <a id="article-xx-standing-reputation-and-participation-status"></a>
 <a id="article-xx-standing-and-participation-status"></a>
@@ -453,7 +469,6 @@ This Article states the justice floors that apply once a violation has been veri
 - **Standing:** [**Article XX** (*Standing and Participation Status*)](core_04.030_rights_part_d.md#article-xx-standing-and-participation-status) governs standing. Justice measures under this Article are separate and are not a standing-label workaround.
 - **Timely redress:** Read with [**Article XIV-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*timely redress access*).
 
-Adopted governance implementation may add detail. It must not narrow the justice objective or the restriction floors under this Article.
 <a id="article-xxi-a-justice-objective-and-scope"></a>
 #### Article XXI-A: Justice Objective and Scope
 <details>

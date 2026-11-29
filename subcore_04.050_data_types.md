@@ -670,9 +670,9 @@ Open and audit-accessible types do not switch privacy off. Personal, relational,
 
 #### 10.1 Type E: Environmental, Emergency, and Survival-Coordination Data
 
-**Accessibility posture:** Open / accessible by default (strong presumption) ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: data sentients need to stay safe and coordinate help — environment, infrastructure, emergencies — should stay open and useful unless publishing it would itself cause serious harm.*
+
+**Accessibility posture:** Open / accessible by default (strong presumption) ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Definition:** Data necessary to preserve sentient survival, environmental integrity, and critical substrate health. This data enables sentients and systems to perceive reality and coordinate harm prevention. Examples include:
 - **ecological and environmental condition** data; **air, water, soil, climate, biodiversity, and contamination** data
@@ -722,9 +722,9 @@ Open and audit-accessible types do not switch privacy off. Personal, relational,
 
 #### 10.2 Type G: Governance and Operational Source Data
 
-**Accessibility posture:** Audit-accessible, not public ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: the sensitive internal records of how a system is run, what it decides, what can go wrong, and how it is challenged — fully open to real audit, but not dumped into public view. What the public must see is Type O.*
+
+**Accessibility posture:** Audit-accessible, not public ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Definition:** Sensitive governance and operational **source** records required for meaningful oversight, audit, reconstruction, and constitutional accountability — including material whose full fidelity is inappropriate for public release but must remain **fully auditable**. Examples include:
 - **internal governance records**, working procedural materials, and non-public classification or policy working papers
@@ -778,9 +778,9 @@ Open and audit-accessible types do not switch privacy off. Personal, relational,
 
 #### 10.3 Type O: Open Public Oversight Baseline Disclosure Data
 
-**Accessibility posture:** Open / accessible by default (strong presumption for Public Oversight Baseline Disclosure release) ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — what must be published so sentients can understand high-impact systems, including a strong public substitute when Type G, Type E, or other raw private or non-baseline records cannot be released as that disclosure.*
+
+**Accessibility posture:** Open / accessible by default (strong presumption for Public Oversight Baseline Disclosure release) ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Definition:** Data released or required to be released as [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) for transparency, oversight, and contestability — including lawful substitutes where **Type G**, **Type E**, or other source records remain non-public, non-baseline, or otherwise restricted. It also includes **certification data** for every system class and every Institution (see below). Canonical meaning is in Chapter Three; this type owns systems-layer typing and handling.
 
@@ -870,9 +870,9 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 #### 10.4 Type H: Historical, Relational, Transactional, and Participation Data
 
-**Accessibility posture:** Restricted by default ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: logs of what sentients and systems did together — keep only what you need, and do not turn them into surveillance or a back door into someone's identity or inner life.*
+
+**Accessibility posture:** Restricted by default ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — relational, behavioral, transactional, and metadata information
@@ -943,9 +943,9 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 #### 10.5 Type I: Identity and Attribution Data
 
-**Accessibility posture:** Restricted by default ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: who is who — credentials, identifiers, and other data that ties a sentient to an identity, including sensitive private records such as medical or financial data when they identify someone — needed for verification and accountability, but not for tracking sentients everywhere or locking them into one identity forever.*
+
+**Accessibility posture:** Restricted by default ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — personal and likeness information
@@ -1004,9 +1004,9 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 #### 10.6 Type N: Neurocognitive and Internal Data
 
-**Accessibility posture:** Non-accessible by default ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: thoughts, feelings, and other inner states — off-limits without real consent, or a narrowly justified override that can be checked.*
+
+**Accessibility posture:** Non-accessible by default ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
 - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary)
@@ -1067,9 +1067,9 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
 
 #### 10.7 Type S: Safety, Security, and Restricted Investigation Data
 
-**Accessibility posture:** Restricted by default (strong presumption); **time-bound** and **review-bound** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: temporary security and investigation secrets — allowed only while needed to prevent serious harm, with a clock and review, not a permanent black box.*
+
+**Accessibility posture:** Restricted by default (strong presumption); **time-bound** and **review-bound** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
 - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
@@ -1157,9 +1157,9 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 
 #### 10.8 Type Y: Yours
 
-**Accessibility posture:** Restricted by default, with **creator-directed release** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: things sentients make — writing, pictures, recordings, code, designs — stay under the creator's direction. By default they are private. The creator decides who sees them, whether they are published, and how long they are kept. Systems may use them only to do what the creator asked. Once the creator makes a work public, it becomes Type W.*
+
+**Accessibility posture:** Restricted by default, with **creator-directed release** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — private and shared works, as personal information kept under the creator's control
@@ -1239,9 +1239,9 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 
 #### 10.9 Type W: Works, Published
 
-**Accessibility posture:** Public by creator release; withdrawable by the creator ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: when you make something you created public, it is still yours. Anyone may see it while you keep it public, but you stay in control: you can take it down or have it deleted, and the system must do it.*
+
+**Accessibility posture:** Public by creator release; withdrawable by the creator ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Definition:** A **Type Y** work that its creator has released publicly. **Type W** keeps every **Type Y** protection except the restriction on who may view the work.
 
@@ -1307,9 +1307,9 @@ Records **about** the work (**Type H**) and attribution records (**Type I**) fol
 
 #### 10.10 Shared Works
 
-**Applies to:** **Type Y** and **Type W** works with more than one contributor ([§10.8](#108-type-y-yours) (*Type Y: Yours*); [§10.9](#109-type-w-works-published) (*Type W: Works, Published*)).
-
 *In plain terms: a shared work is a bundle of individual works, not a new owner. Each contributor keeps control of their own part. What happens to the whole — who can take it down, whether contributions can be withdrawn, what happens to copies others received — depends on the kind of shared work and on terms the contributors chose, clearly and in advance.*
+
+**Applies to:** **Type Y** and **Type W** works with more than one contributor ([§10.8](#108-type-y-yours) (*Type Y: Yours*); [§10.9](#109-type-w-works-published) (*Type W: Works, Published*)).
 
 **Core rule.** Each contribution to a shared work keeps its own type and its own creator. A shared work does **not** create a new owner:
 - no contributor controls another contributor's part;
@@ -1386,9 +1386,9 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 #### 10.11 Type U: Use-Licensed
 
-**Accessibility posture:** Licensed or assigned; **not transferable** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: a creator can let one named party use a work to make money — publish it, sell copies, build it into a product — for an agreed time and on agreed terms. The creator still owns the work. The licensee cannot sell, sublicense, or hand the right to anyone else, and when the time is up the work goes back to the creator as Type Y or Type W.*
+
+**Accessibility posture:** Licensed or assigned; **not transferable** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Definition:** A **Type Y** or **Type W** work whose creator has granted a named party — the **licensee** — defined rights to use the work for commercial or for-profit purposes, under a recorded **commercial grant** ([§10.13](#1013-commercial-grants) (*Commercial Grants*)) that the licensee may not transfer. Examples include:
 - a writer licensing a publisher to print and sell a book for a fixed term;
@@ -1453,9 +1453,9 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 #### 10.12 Type T: Transferred
 
-**Accessibility posture:** Licensed or assigned; **transferable** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
-
 *In plain terms: a creator can sell the commercial rights in a work. The buyer — the rights-holder — controls those rights within their lawful scope and can sell them again. The creator keeps attribution and protections for identity, likeness, inner life, and training use. Rights last only for the applicable term; for a functional work, the exclusive phase is followed by an open-licensing phase. A buyer who sits on a work without using it can lose the rights.*
+
+**Accessibility posture:** Licensed or assigned; **transferable** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Definition:** A work whose commercial rights — the copyright-like rights under **Article XIX-E** (*Creative and Expressive Works*) or the invention rights under **Article XIX-F** (*Inventions, Processes, and Functional Systems*), in whole or in a recorded part — the creator has assigned to another party, the **rights-holder**, under a recorded commercial grant ([§10.13](#1013-commercial-grants) (*Commercial Grants*)) that the rights-holder may transfer onward. Examples include:
 - a songwriter selling the rights in a song to a music publisher;
@@ -1525,9 +1525,9 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 #### 10.13 Commercial Grants
 
-**Applies to:** **Type U** and **Type T** works ([§10.11](#1011-type-u-use-licensed) (*Type U: Use-Licensed*); [§10.12](#1012-type-t-transferred) (*Type T: Transferred*)).
-
 *In plain terms: these rules apply to every licence and every sale of rights. Only works sentients make can be licensed or sold this way — never personal records, identity data, or inner states. The deal must be clear, freely made, written down, and fairly paid. Some rights always stay with the creator. And sentients who bought copies keep them.*
+
+**Applies to:** **Type U** and **Type T** works ([§10.11](#1011-type-u-use-licensed) (*Type U: Use-Licensed*); [§10.12](#1012-type-t-transferred) (*Type T: Transferred*)).
 
 **Core rule.** A **commercial grant** is a creator's recorded permission for another party to use a work for commercial or for-profit purposes — as a non-transferable licence (**Type U**) or a transferable assignment (**Type T**). A grant covers only the rights it names. Anything it does not name stays with the creator.
 

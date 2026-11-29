@@ -23,9 +23,9 @@ Subcore 21-F is the constitutional owner of the **full rules for binding collect
 - [§5 Charter Pointer Rule](#5-charter-pointer-rule): how a System Charter or Institutional Charter points to those rules; and
 - [§6 Related Rules Elsewhere](#6-related-rules-elsewhere): where voting rules meet other chapters and implementation text.
 
-[Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
-
 *In plain terms: Chapter Twenty-One says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
+
+[Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
 
 ### 2. Why Binding Collective Choice Is the Same for Every Adopter
 

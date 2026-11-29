@@ -21,7 +21,22 @@
 
 Chapter Four, Part C, is the constitutional owner of **Rights Floors for trustworthy systems, security and force limits, information integrity, verification, lifecycle, and sandboxed innovation** (Articles XIV through XIX).
 
+### 1. Purpose, Role, and Scope
+
 *In plain terms: Part C covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XIV through XIX.*
+
+**Purpose:** Part C carries the trustworthy-systems, security, information-integrity, verification, lifecycle, and sandboxed-innovation floors.
+
+**Role:** Part C is the third of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+
+**Part scope:** Part C covers Articles XIV through XIX:
+
+- **Article XIV** (*Right to Reliable and Trustworthy Systems*);
+- **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*);
+- **Article XVI** (*Info-Sphere Integrity*);
+- **Article XVII** (*Audit, Transparency, and Independent Verification*);
+- **Article XVIII** (*System Lifecycle, Environments, and Reversibility*); and
+- **Article XIX** (*Innovation, Experimentation, and Creative Freedom*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part C article map</span></strong></summary>
@@ -69,7 +84,7 @@ flowchart TB
     style C6 fill:none,stroke:#16a34a,color:#ffffff
 ```
 
-**Articles XIV–XIX** below state these floors in full. Part C carries the trustworthy-systems, security, information-integrity, verification, lifecycle, and sandboxed-innovation floors.
+**Articles XIV–XIX** below state these floors in full.
 
 ### Article XIV: Right to Reliable and Trustworthy Systems
 
@@ -129,7 +144,7 @@ If the system meets the importance threshold in **Article XIV** (*Right to Relia
 - the right to have it audited and independently checked under **Article XVII** (*Audit, Transparency, and Independent Verification*)
 - the protection of the trustworthy-systems Rights Floors in this Article
 
-**Status is not proof:** A system being certified, officially recognized, or widely relied on does not mean it meets the minimum protections in this Article. It also cannot lower them.
+**Status is not proof:** A system being certified, officially recognized, or widely relied on does not mean it meets the minimum protections in this Article.
 
 *Article neighbors:*
 
@@ -180,8 +195,7 @@ This Article sets out the trust guarantee for systems that materially affect sen
 - **Contestability guarantee:** Systems that materially affect sentients must stay open to challenge for as long as sentients rely on them. That requires:
   - a usable path to challenge the system's behavior, outputs, or representations and have the challenge reviewed;
   - audit and independent verification proportionate to impact and dependency under [**Article XVII** (*Audit, Transparency, and Independent Verification*)](#article-xvii-audit-transparency-and-independent-verification);
-  - no narrowing of any of these because the system is certified, officially recognized, or widely relied on;
-  - no narrowing by adopted implementation text, which says how to run challenge, review, and redress in a domain and must satisfy this Article: convenience, deadline, and local policy are lower-kind limits and cannot close challenge, review, or redress.
+  - no closing of challenge, review, or redress for convenience, deadline, or local policy, which are lower-kind limits.
 - **Right to challenge and review:** Sentients have the right to:
   - challenge the reliability, integrity, or trustworthiness of systems that materially affect them;
   - access appropriate mechanisms for review and audit;
@@ -400,7 +414,6 @@ This Article sets out the recovery baseline, from detection through root-cause c
 
 - **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. This follows [**10 Resilience and Self-Healing Design**](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) in **Chapter Two** and [**Self-Healing**](subcore_03.075_band_continuity.md#self-healing) in **Chapter Three**.
   - The detailed technical rules for how recovery must be built are in the implementation text: [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), [**CS-4.325**](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*), and [**CS-4.330**](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md#cs-4330-decentralized-continuity-and-partition-resilience) (*Decentralized continuity and partition resilience*).
-  - That implementation text can add detail, but it cannot weaken this Article.
 - **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XVII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)). This applies to the recovery process itself, not only to normal operation.
 - **Keep the damage contained:** Recovery must limit how far a failure spreads. While recovering, a system must not:
   - pass the failure on to other parts or other systems (see [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure));
@@ -1012,7 +1025,7 @@ This Article sets out the floors for scientific publication, review, replication
 
 <a id="audit-three-layers"></a>
 
-One set of audit rules, in three layers. Oversight means someone outside can rebuild what happened. System alignment certification is not the only kind of audit. Adopted implementation text does not replace the floor. Do not create another place where audit rules live.
+One set of audit rules, in three layers. Oversight means someone outside can rebuild what happened. System alignment certification is not the only kind of audit. Do not create another place where audit rules live.
 
 | Layer | Job | Where it lives | What it is not |
 |---|---|---|---|
@@ -1022,9 +1035,9 @@ One set of audit rules, in three layers. Oversight means someone outside can reb
 
 **Chapter Eight is not a fourth layer.** [Subcore 8-B — System alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one large process, supervised by a forum, that **uses** these three layers. It must meet layers 1 and 2. Other kinds of audit use them too: audits of a system's classification record or data-types record, checks of claims, and ongoing monitoring. None of them is a new place where audit rules live.
 
-**Adopted implementation text applies the floor; it does not replace it.** CS, CI, CF, and the CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*) through CJS-3.110 §5 (*Oversight: Independent Verification and Claim-Integrity Terms*) annexes say how to run audits (layer 3) in a particular area. They must meet layers 1 and 2. Deadlines, secrecy, and local policy rank below the floor.
+CS, CI, CF, and the CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*) through CJS-3.110 §5 (*Oversight: Independent Verification and Claim-Integrity Terms*) annexes say how to run audits (layer 3) in a particular area. They must meet layers 1 and 2. Deadlines, secrecy, and local policy rank below the floor.
 
-Steward pointer (process support; cannot narrow this Article): [`implementation/STEWARD_ENTRY_DOORS.md`](implementation/STEWARD_ENTRY_DOORS.md#audit).
+Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](implementation/STEWARD_ENTRY_DOORS.md#audit).
 
 </details>
 
@@ -1088,7 +1101,6 @@ This Article covers audit, transparency, and independent verification:
     - complexity audits; and
     - claim verification.
   - Each mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
-  - Certification does not absorb or replace this Article.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
 - **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
 

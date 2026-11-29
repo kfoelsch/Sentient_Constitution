@@ -925,6 +925,11 @@
       "run": "auto",
       "writes": false
     },
+    "plain-terms-first-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false
+    },
     "ch10-duplication-audit": {
       "category": "alignment",
       "run": "auto",
@@ -936,6 +941,11 @@
       "writes": false
     },
     "chapter-s1-purpose-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "plain-terms-first-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

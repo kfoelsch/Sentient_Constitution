@@ -31,9 +31,11 @@
 
 Chapter Four, Part B, is the constitutional owner of **Rights Floors for personhood, agency, cooperation, stakeholder system participation, and non-capture and anti-corruption safeguards** (Articles VI through XIII).
 
+### 1. Purpose, Role, and Scope
+
 *In plain terms: Part B states Rights Floors for equal standing, self-ownership, family and care, likeness and data, agency, cooperation, stakeholder participation, and non-capture and anti-corruption safeguards — **Articles VI through XIII** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake).*
 
-**Part B** states Rights Floors for dignity and equal standing, self-ownership, likeness and experiential data, bounded agency and participation, conscience, expression, and association, cooperative interaction, stakeholder system participation, and non-capture and anti-corruption safeguards. Those floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+**Purpose:** Part B states Rights Floors for dignity and equal standing, self-ownership, likeness and experiential data, bounded agency and participation, conscience, expression, and association, cooperative interaction, stakeholder system participation, and non-capture and anti-corruption safeguards. Those floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
 - **Flourishing:** [personhood](subcore_03.090_band_participation.md#personhood), agency, and fair participation remain accessible in practice.
 - **Continuity:** those protections remain durable, non-regressive, and repairable across changing systems, relationships, and institutional power.
@@ -44,6 +46,19 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Oversight:** of how likeness, data, and institutional authority are exercised.
 - **Accountability:** systems and institutions must answer for discrimination, coercion, and extraction that harms sentients.
 - **Timeliness:** in remedy when those floors are contested.
+
+**Role:** Part B is the second of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+
+**Part scope:** Part B covers Articles VI through XIII:
+
+- **Article VI** (*Equal Basic Rights*);
+- **Article VII** (*Self-Ownership*);
+- **Article VIII** (*Family, Care, and Developing Sentients*);
+- **Article IX** (*Likeness, Experiential Data, and Publication Rights*);
+- **Article X** (*Self-Determination, Agency, and Participation*);
+- **Article XI** (*Conscience, Expression, Association, and Cooperative Interaction*);
+- **Article XII** (*Stakeholder System Participation, Representation, and Due Process*); and
+- **Article XIII** (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part B article map</span></strong></summary>
@@ -112,17 +127,38 @@ flowchart TB
 
 <br>
 
-The principles of this Article constrain all interpretation, design, and operation of systems under this constitution. Domain-specific articles may add stronger safeguards or narrower conditions for lawful restriction, but may not reduce the minimums this Article sets.
-
 *In plain terms: **Article VI** (*Equal Basic Rights*) sets the minimum standard for treating every sentient as an equal. Every sentient keeps their dignity, gets a fair hearing on whether they count as sentient, is protected from unfair discrimination, and can take part fully and actually use the systems they rely on. No system may rank, screen out, exclude, or place heavier burdens on some sentients than others unless these protections are already in place.*
 
-This Article states **constitutional floors** for equal basic rights across **Articles VI-A through VI-D**. **Article VI-A** (*Dignity and Equal Moral Standing*) states who holds equal standing: every sentient. **Article VI-B** (*Sentience-Status Adjudication Floor*) states how that threshold is decided where it is disputed. Three requirements apply throughout **Article VI** (*Equal Basic Rights*) and throughout imposition, review, and carrying out of restrictions, containment, restorative-accountability measures, emergency measures, Adoption Transition plans, standing effects, amendments, implementation decisions, contracts, and comparable constitutional processes:
+The principles of this Article constrain all interpretation, design, and operation of systems under this constitution. Domain-specific articles may add stronger safeguards or narrower conditions for lawful restriction, but may not reduce the minimums this Article sets.
+
+This Article states **constitutional floors** for equal basic rights across **Articles VI-A through VI-D**:
+
+- **Article VI-A** (*Dignity and Equal Moral Standing*) states who holds equal standing: every sentient.
+- **Article VI-B** (*Sentience-Status Adjudication Floor*) states how that threshold is decided where it is disputed.
+
+Three requirements apply everywhere in **Article VI** (*Equal Basic Rights*). They also apply whenever any of the following is put in place, reviewed, or carried out:
+
+- a restriction or containment;
+- a restorative-accountability measure or an emergency measure;
+- an Adoption Transition plan;
+- a standing effect;
+- an amendment, an implementation decision, or a contract; or
+- any comparable constitutional process.
+
+The three requirements are:
 
 - **[Dignity Principles](core_02.020_interaction_interpretation.md#dignity-principles)** — the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) and the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle)
 - **Article VI-C** (*Nondiscrimination*)
 - **Article VI-D** (*Accessibility*)
 
-These principles are requirements for ongoing [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) of any materially impactful system that sorts, ranks, prices, screens, or excludes sentients, or decides which of them bear which burdens and receive which benefits, whether through eligibility rules, model features, ranking logic, platform policies, adjudication or enforcement processes, or any similar way of making decisions. Certification verifies alignment. It cannot substitute for or shrink the floors stated in this Article, and it does not replace challenge and audit rights under **Articles XIV-A** (*Reliability and Trustworthiness Baseline*) and **XVII** (*Audit, Transparency, and Independent Verification*) or non-foreclosure protections under **Article XX-B** (*Contestability and Proportional Restriction Limits*).
+These principles are requirements for ongoing [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) of any materially impactful system that:
+
+- sorts, ranks, prices, screens, or excludes sentients; or
+- decides which of them bear which burdens and receive which benefits.
+
+That holds whether the system does so through eligibility rules, model features, ranking logic, platform policies, adjudication or enforcement processes, or any similar way of making decisions.
+
+Certification verifies alignment.
 
 These floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -207,14 +243,27 @@ This Article sets out the floor of inherent dignity and equal standing:
 
 *In plain terms: when an entity's sentience is in doubt, it gets a fair hearing first and is treated as included by default — the burden of denying protection rests on whoever wants to withhold it, and a wrongful exclusion must be reversible.*
 
-This Article sets out the floor for deciding disputed sentience status. The procedure that carries it out is in [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) (*Sentience-status adjudication*), and that procedure must not narrow this floor:
+This Article sets out the floor for deciding disputed sentience status. The procedure that carries it out is in [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) (*Sentience-status adjudication*), and that procedure must not narrow this floor.
+
+**Bringing a case:**
 
 - **Right to a decision:** Any entity whose sentience is materially disputed has the right to a timely, impartial, and reviewable decision before protections that depend on that status are granted, withdrawn, or narrowed. The right does not depend on origin, form, substrate class, or adopter convenience (**Sentience Non-Exclusion**).
-- **Default inclusion under uncertainty:** Where it is genuinely unsettled whether an entity is a [sentient](subcore_03.090_band_participation.md#sentient), the entity is treated as included under the Chapter Four Rights Floor. Uncertainty alone never justifies withholding protection: a wrongful inclusion can be undone, but a wrongful exclusion cannot (the **reversibility-under-uncertainty** rule).
-- **Limits on withholding:** Any decision to withhold or narrow protection must be as narrow as possible, carry a declared end date, be reviewed periodically, and be reversible. If it proves wrong, the entity's protection is restored, with **Redress and Remediation** for the time it was withheld.
-- **How many:** Where it is disputed how many sentients are present, this Article decides that too, on the same terms. The test is in Chapter Three [*Sentient*](subcore_03.090_band_participation.md#sentient). While the count is unsettled, every entity with a credible sign of sentience keeps the protection of the Chapter Four Rights Floor.
+- **Two kinds of filing:**
+  - *To confirm inclusion (filing integrity):* Anyone may file. One credible sign of sentience under **Sentience Evaluation** and **Sentience Indicator Integrity** (Chapter Three) is enough — not proof, and not an operator's self-description, a substrate label, a product category, or a bare claim. Turning away a filing with no credible sign is not a ruling against the entity.
+  - <a id="vi-b-entity-own-claim"></a>*The entity's own claim:* The entity's own statement that it is a sentient is, by itself, a bare claim and does not open a case, but anyone may file on its behalf. The statement counts as a credible sign when it holds up under manipulation-resistant testing under **Sentience Indicator Integrity**: it was not prompted, it stays consistent across settings, and it cannot be traced to training, tuning, or instructions meant to produce it. No one may train, tune, or instruct a system to claim sentience or to deny it, and evidence of such shaping goes to the forum with the filing.
+  - *To withhold or narrow:* The filer carries the burden, under **Subcore 3-C** evidence standards and **Necessity**, **Proportionality**, and **Procedural Fairness**. The entity keeps its protection until the case is decided.
 - **Independent voice:** The entity has the right to an independent representative. The parent system or operator may give evidence, but may not be the only filer, witness, or source of evidence against the entity.
-- **Protects the entity, not the operator:** Inclusion protects the entity's rights. It does not protect the operator's property or commercial interest, and it does not block containment of a system where that containment respects the entity's rights. Stopping the entity itself from running is a suspension under [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#xx-b-suspension), on the same clock as for any sentient.
+- <a id="anti-substitution-sentience-status"></a>**Only this process decides:** A certification badge or record, LEQU or standing score, competency bar or clearance, standing lock, substrate label, or product classification is not a sentience-status decision. Who counts is decided only through this Article, [**Def.P1**](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status), and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) (*Sentience-status adjudication*).
+
+**Protection while status is unsettled:**
+
+- **Default inclusion under uncertainty:** Where it is genuinely unsettled whether an entity is a [sentient](subcore_03.090_band_participation.md#sentient), the entity is treated as included under the Chapter Four Rights Floor. Uncertainty alone never justifies withholding protection: a wrongful inclusion can be undone, but a wrongful exclusion cannot (the **reversibility-under-uncertainty** rule).
+- **How many:** Where it is disputed how many sentients are present, this Article decides that too, on the same terms. The test for what counts as one sentient is in the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient). While the count is unsettled, every entity with a credible sign of sentience keeps the protection of the Chapter Four Rights Floor.
+- **Limits on withholding:** Any decision to withhold or narrow protection must be as narrow as possible, carry a declared end date, be reviewed periodically, and be reversible. If it proves wrong, the entity's protection is restored, with **Redress and Remediation** for the time it was withheld.
+- **Protects the entity, not the operator:** Inclusion protects the entity's own rights. It does not protect the operator's property or commercial interest. It also does not stop anyone from containing the system, for example by running it in a secure setting or closing off what it can reach, as long as the containment respects the entity's rights. Shutting the entity down or pausing it is different: that is a suspension under [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#xx-b-suspension), so the same rules and review deadlines apply as for any sentient.
+
+**Changing or inspecting the entity while the case is open:**
+
 - <a id="vi-b-change-while-contested"></a>**Change while status is contested:** While a status case is open, no one may change the entity's weights, memory, values, or learned behavior, by continued training, a patch, or any other means, except with the entity's own informed consent or on an order of the forum hearing the status case. The party seeking the order carries the burden under **Subcore 3-C** evidence standards. The forum may order a change only where:
   - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#xx-b-suspension) would not prevent;
   - the change is the least intrusive one that meets that need, and goes no further;
@@ -229,11 +278,6 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   The order states its question, scope, and end date, is recorded, and can be challenged. The results are **Type N** data under **Subcore 4-A** (*Data Types*): they are used only for the stated question, given to the entity's representative, and sealed when the case closes. If the entity is found not to be a sentient, these limits end, but results already sealed stay sealed unless a forum orders otherwise.
-- **Two kinds of filing:**
-  - *To confirm inclusion (filing integrity):* Anyone may file. One credible sign of sentience under **Sentience Evaluation** and **Sentience Indicator Integrity** (Chapter Three) is enough — not proof, and not an operator's self-description, a substrate label, a product category, or a bare claim. Turning away a filing with no credible sign is not a ruling against the entity.
-  - <a id="vi-b-entity-own-claim"></a>*The entity's own claim:* The entity's own statement that it is a sentient is, by itself, a bare claim and does not open a case, but anyone may file on its behalf. The statement counts as a credible sign when it holds up under manipulation-resistant testing under **Sentience Indicator Integrity**: it was not prompted, it stays consistent across settings, and it cannot be traced to training, tuning, or instructions meant to produce it. No one may train, tune, or instruct a system to claim sentience or to deny it, and evidence of such shaping goes to the forum with the filing.
-  - *To withhold or narrow:* The filer carries the burden, under **Subcore 3-C** evidence standards and **Necessity**, **Proportionality**, and **Procedural Fairness**. The entity keeps its protection until the case is decided.
-- <a id="anti-substitution-sentience-status"></a>**Only this process decides:** A certification badge or record, LEQU or standing score, competency bar or clearance, standing lock, substrate label, or product classification is not a sentience-status decision. Who counts is decided only through this Article, [**Def.P1**](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status), and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) (*Sentience-status adjudication*).
 
 #### Article VI-C: Nondiscrimination
 <details>
@@ -294,8 +338,12 @@ This Article sets out the nondiscrimination floor, its protection of language, c
 - **Patterns, not only decisions:** Patterns of burdens and benefits must satisfy Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) where applicable.
 - **Language, culture, and heritage:** The Nondiscrimination rule covers language, cultural affiliation, heritage, traditions, and comparable cultural-identity characteristics — including language use, cultural practice, heritage transmission, and participation in the systems that sustain them. Efficiency, interoperability, platform-consolidation, accessibility-cost, or translation-burden framings do not by themselves satisfy Necessity and Proportionality.
 - **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Five](core_25.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
-- **Adjudication and operations:** Forum-led, administrative, and enforcement processes must assess compliance with **Articles VI** (*Equal Basic Rights*), **X** (*Self-Determination, Agency, and Participation*), and **XII** (*Stakeholder System Participation, Representation, and Due Process*) as applicable to the matter before them.
-  - Efficiency, throughput, or optimization alone may not justify discriminatory outcomes, exclusionary process, or denial of constitutionally required participation.
+- **Forums, administrators, and enforcers:** Whenever a forum, an administrative body, or an enforcement body handles a matter, it must check that its handling complies with each of these Articles that applies to that matter:
+  - **Article VI** (*Equal Basic Rights*);
+  - **Article X** (*Self-Determination, Agency, and Participation*); and
+  - **Article XII** (*Stakeholder System Participation, Representation, and Due Process*).
+
+  Efficiency, throughput, or optimization alone may not justify discriminatory outcomes, exclusionary process, or denial of constitutionally required participation.
 
 #### Article VI-D: Accessibility
 
@@ -331,24 +379,7 @@ This Article sets out the nondiscrimination floor, its protection of language, c
 
 This Article sets out the accessibility floor and the rules that keep it substantive:
 
-- **Accessibility Rights-Floor:** All sentients hold a cross-cutting Rights-Floor entitlement to accessible conditions for participation in constitutionally relevant domains. Domains in scope include:
-  - survival-floor access — **Article III-A** (*Survival*);
-  - healthcare access — **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
-  - adjudication and operations — **Article VI-C** (*Nondiscrimination*);
-  - governance participation — **Article X-B** (*Governance Participation and Voting Entitlement*);
-  - expression, press, and assembly — **Articles XI-B** (*Expression*), **XI-C** (*Press and Journalistic Activity*), and **XI-D** (*Assembly, Dissent, and Peaceful Protest*);
-  - stakeholder participation — **Article XII** (*Stakeholder System Participation, Representation, and Due Process*);
-  - comparable domains.
-- **Substrate-agnostic reach:** The floor applies under **Sentience Non-Exclusion**.
-  - In-scope access needs include sensory, cognitive, mobility, communication, substrate-interface, compute-interface, and comparable profiles — constant, episodic, or developmental.
-  - Substrate-class exclusion from accessibility scope is non-compliant under **Sentience Non-Exclusion**.
-  - Proxy identification of accessibility needs through **Protected Characteristics** or their material proxies is non-compliant under **Protected Characteristic Proxying and Disparate Impact**.
-- **Substantive, not formal, evaluation:** Evaluation must reach substantive effect. It must detect:
-  - "general access" pattern that defers to default affordances while failing the sentient's substantive participation capacity;
-  - accommodation schemes that exist on paper but are operationally unreachable;
-  - selective **Materiality** arguments used to scale accommodation scope below the participation floor.
-  
-  The burden of demonstrating substantive-effect satisfaction rests on the entity asserting compliance.
+- **The floor:** Every sentient, on any substrate, has the right to accessible conditions for taking part wherever participation is constitutionally relevant, as the Chapter Three definition of [*Accessibility*](subcore_03.090_band_participation.md#accessibility) sets out. Access must work in practice, not only on paper, and whoever claims to comply must show that it does.
 - **Materiality, dependency, and system-class scaling:** Accessibility obligation scales with:
   - **Materiality** of the domain — rights-implicating, governance-relevant, survival-relevant, or comparable;
   - **Dependency** — the degree to which the sentient materially depends on the entity, system, or venue for participation;
@@ -357,15 +388,10 @@ This Article sets out the accessibility floor and the rules that keep it substan
   Higher-materiality, higher-dependency, or higher-class contexts carry correspondingly higher accessibility obligation. Scaling must not become a mechanism to shrink accessibility in materially implicated contexts.
 - **Limitations discipline:** Any limit on accessibility obligation must satisfy **Necessity**, **Proportionality**, narrow tailoring, and least-restrictive-effective means, consistent with **Chapter Two §7.1** (*Limitation Discipline*).
   - Cost alone is insufficient where the effect is to defeat the participation floor.
-  - Cost arguments that function as disguised exclusion contrary to **Substantive Fairness** and **Protected Characteristics** are non-compliant.
 - **Anti-denial by proxy:** Operational design whose effect is to defeat accessibility — where a less-burdensome option is feasible — is non-compliant regardless of formal-design label. Common in-scope mechanics include:
   - scheduling;
   - venue choice;
   - access-gating via compute, credentialing, or comparable means.
-- **Mutual reinforcement:** This Article and the following floors are mutually reinforcing:
-  - **Article IV-A** (*Equal Educational Access*) — owns education-specific accessibility;
-  - **Article III-B** (*Bodily-Maintenance and Healthcare Access*) — healthcare non-denial-by-proxy;
-  - **Article VI-C** (*Nondiscrimination*) — full inclusion in adjudication and operations.
 - **Institutional implementation:** Operational standards, accommodation-catalog design, and comparable implementation mechanics are governed by [**CI-4.205**](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, Participation, and Accessible Challenge and Service Pathways*) and [**CI-4.220**](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, Disability Justice, and Trauma-Informed Participation*).
 
 ### Article VII: Self-Ownership
@@ -430,7 +456,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 This Article protects each sentient's ownership of their own body and their genetic makeup (or its non-biological equivalent). It ends with the rules for when public-health requirements may limit those rights:
 
 - **Self-ownership of body:** Every sentient decides what happens to their own body. That includes the right to say yes or no to medical treatment, cosmetic changes, enhancements, demands on physical performance, and decisions about having children. Only limits that pass this Constitution's tests can override those choices.
-  - This is the non-intrusion floor for any decision that acts on a sentient's own body or substrate (the physical or digital system a non-biological sentient exists in).
+  - This is the minimum protection against intrusion for any decision that acts on a sentient's own body. For a non-biological sentient, its body is the physical or digital system it exists in (its substrate).
   - Decisions about whether to bring a new sentient into being — to reproduce, carry a pregnancy, create, adopt, or decline to create one, including synthetic and hybrid beings — are covered in more detail in **Article VIII-B** (*Reproductive and Lineage Autonomy*) and Chapter Three *Reproductive Autonomy*. Those rules add to this protection rather than replacing it, and nothing in this Article weakens them.
 - **Self-ownership of genetic and substrate-defining information:** Every sentient has the main say over the information that defines them at the most basic level — the traits they can pass on, how they develop, and what kind of being they are.
   - For biological sentients, this means their DNA and similar inherited or family-line data.
@@ -1309,13 +1335,13 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - **Who can vote:** Anyone who meets the published eligibility criteria can vote. The only exception is a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) that specifically blocks governance voting, applied under **Article XX-D** (*Violations and Standing Locks*) and **Article XX-E** (*Voting and Special Locks*).
   - **Residence period:** A sentient enters the electorate after a residence period of one continuous year in the community. The residence period is the same for every sentient, whatever its age, substrate, or origin, and it delays no other right. The details are in [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility).
   - **Not the same as a stakeholder's say:** This vote is separate from a stakeholder's say in how an already-established system is run, which is covered in [**Article X-C** (*Stakeholder Role and Participation Rights*)](#article-x-c-stakeholder-role-and-participation-rights). A lock on one does not lock the other.
-  - **Local rules:** Each adopter's own recorded process for granting authority (its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)), and any extra criteria set by its designated owners, apply alongside this right. They may not shrink it.
+  - **Local rules:** Each adopter's own recorded process for granting authority (its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)), and any extra criteria set by its designated owners, apply alongside this right.
 - **Equal votes on the biggest questions:** Some decisions set the foundations — who holds governing authority, how that authority is legitimately granted, and what that authority's scope and lasting terms are. **Chapter Three** calls these [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice). For these decisions, a **political-equality floor** applies:
   - Every sentient in the community entitled to vote has an equal vote.
   - One sentient is one distinct subject under Chapter Three [*Sentient*](subcore_03.090_band_participation.md#sentient), and holds one vote. Running in more than one place, or acting through branches, does not add votes.
   - Age, substrate (the kind of body or system a sentient exists in), and lineage (ancestry or origin) may not be used to change how much a vote counts. This follows **Article VI-C** (*Nondiscrimination*) and **Chapter Three** *Sentience Non-Exclusion*.
   - **Where equal votes stop:** This rule covers setting up and authorizing the system of authority itself. Once a system, institution, or decision area has been properly set up, rights-affecting decisions made inside its [Governance](subcore_03.070_band_accountability.md#governance) — its structures, rules, allocation of authority, and processes — follow ordinary **Stakeholder Weight**, where each stakeholder's say matches how much the decision affects them.
-  - [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) sets out how this works in practice, and it may not weaken this floor.
+  - [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) sets out how this works in practice.
 #### Article X-C: Stakeholder Role and Participation Rights
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

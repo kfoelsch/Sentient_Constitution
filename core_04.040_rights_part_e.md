@@ -21,7 +21,19 @@
 
 Chapter Four, Part E, is the constitutional owner of **Rights Floors for conflict resolution, review, constitutional evolution, and Adoption Transition** (Articles XXVII through XXIX).
 
+### 1. Purpose, Role, and Scope
+
 *In plain terms: Part E covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXVII through XXIX, including re-baselining under **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*).*
+
+**Purpose:** Part E carries the floors for conflict resolution, review, constitutional evolution, and Adoption Transition, including re-baselining.
+
+**Role:** Part E is the fifth of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+
+**Part scope:** Part E covers Articles XXVII through XXIX:
+
+- **Article XXVII** (*Timely Retrospective Review and Restorative Alignment*);
+- **Article XXVIII** (*Constitutional Evolution and Non-Entrenchment*); and
+- **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E article map</span></strong></summary>
@@ -57,7 +69,7 @@ flowchart TB
     style D3 fill:none,stroke:#9333ea,color:#ffffff
 ```
 
-**Articles XXVII–XXIX** below state these floors in full. Part E begins with **Article XXVII** (*Timely Retrospective Review and Restorative Alignment*) in the current source layout.
+**Articles XXVII–XXIX** below state these floors in full.
 
 ### Article XXVII: Timely Retrospective Review and Restorative Alignment
 
