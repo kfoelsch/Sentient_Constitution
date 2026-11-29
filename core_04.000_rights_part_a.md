@@ -313,7 +313,7 @@ flowchart TB
 
 <strong><span style="color: #2563eb;">Definition:</span></strong> [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions) · [O](subcore_03.075_band_continuity.md#environmental-preconditions) · [M](subcore_03.075_band_continuity.md#environmental-preconditions-constitutional-a) · [A](subcore_03.075_band_continuity.md#environmental-preconditions-constitutional-a) · [C](subcore_03.075_band_continuity.md#environmental-preconditions-constitutional-c)
 
-*In plain terms: **Article I** (*Environmental Survival*) is the planet-first Rights Floor — Earth's life-support systems must hold so **Flourishing** and **Continuity** remain possible for every sentient, and later governance cannot shrink that floor through certification, classification, or implementation choices.*
+*In plain terms: **Article I** (*Environmental Survival*) is the planet-first Rights Floor — Earth's life-support systems must hold so **Flourishing** and **Continuity** remain possible for every sentient.*
 
 Every sentient depends on Earth's physical environment and living systems. Protecting and restoring them is therefore a shared constitutional interest. This Article states the Rights Floor for environmental survival under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 

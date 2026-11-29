@@ -469,7 +469,6 @@ This Article states the justice floors that apply once a violation has been veri
 - **Standing:** [**Article XX** (*Standing and Participation Status*)](core_04.030_rights_part_d.md#article-xx-standing-and-participation-status) governs standing. Justice measures under this Article are separate and are not a standing-label workaround.
 - **Timely redress:** Read with [**Article XIV-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*timely redress access*).
 
-Adopted governance implementation may add detail. It must not narrow the justice objective or the restriction floors under this Article.
 <a id="article-xxi-a-justice-objective-and-scope"></a>
 #### Article XXI-A: Justice Objective and Scope
 <details>
