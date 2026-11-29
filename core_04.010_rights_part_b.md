@@ -158,11 +158,7 @@ These principles are requirements for ongoing [System Alignment Certification](s
 
 That holds whether the system does so through eligibility rules, model features, ranking logic, platform policies, adjudication or enforcement processes, or any similar way of making decisions.
 
-Certification verifies alignment. It:
-
-- cannot substitute for or shrink the floors stated in this Article;
-- does not replace challenge and audit rights under **Articles XIV-A** (*Reliability and Trustworthiness Baseline*) and **XVII** (*Audit, Transparency, and Independent Verification*); and
-- does not replace non-foreclosure protections under **Article XX-B** (*Contestability and Proportional Restriction Limits*).
+Certification verifies alignment.
 
 These floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
