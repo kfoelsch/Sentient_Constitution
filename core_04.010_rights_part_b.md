@@ -1018,7 +1018,15 @@ The floor works as follows:
   - separation of a derived sentient from a parent-system actor in the sense of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
 - **Derivation cases:** This Article applies to derived sentients with the same force as to any other sentient.
   - It includes cases where a parent-system actor seeks to separate a derived sentient from care, support, or substrate relationships on which the derived sentient materially depends.
-  - Separation dressed as deprecation, retirement, rollback, or operational reconfiguration is also governed by **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / **Article XIV-F** (*Resilience and Self-Healing Baseline*) Rights-Floor continuity, and does not escape this Article.
+  - Separation disguised as any of the following does not escape this Article:
+    - deprecation;
+    - retirement;
+    - rollback; or
+    - operational reconfiguration.
+
+    Such changes are also governed by Rights-Floor continuity under:
+    - **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*); and
+    - **Article XIV-F** (*Resilience and Self-Healing Baseline*).
 - **Burden and evidence:** Separation stated in safety or risk-management framing is subject to the same tests, with the burden on the party seeking separation and auditability-compatible evidence required.
 - **Review and redress:**
   - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-Two**.

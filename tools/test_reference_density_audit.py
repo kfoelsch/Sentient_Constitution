@@ -78,6 +78,26 @@ class ReferenceDensityTests(unittest.TestCase):
         self.assertEqual(scan_text("subcore_04.060_x.md", text), [])
         self.assertEqual(len(scan_text("core_x.md", text.split("\n", 2)[2])), 1)
 
+    def test_slash_joined_titled_pair_flags(self) -> None:
+        line = (
+            "- It is also governed by **Article XIV-E** (*High-Autonomy Systems*) / "
+            "**Article XIV-F** (*Resilience and Self-Healing Baseline*) continuity."
+        )
+        found = scan_text("core_x.md", line)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0].refs[0], "slash-joined pair")
+
+    def test_slash_between_bare_labels_passes(self) -> None:
+        self.assertEqual(scan_text("core_x.md", "It falls under **Article VII-A / VII-B** (*Self-Ownership*)."), [])
+
+    def test_and_joined_titled_pair_passes(self) -> None:
+        line = "It falls under **Article VII-A** (*Body*) and **Article VII-B** (*Mind*)."
+        self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_listed_pair_passes(self) -> None:
+        text = "It falls under:\n- **Article VII-A** (*Body*); and\n- **Article VII-B** (*Mind*).\n"
+        self.assertEqual(scan_text("core_x.md", text), [])
+
     def test_inline_code_does_not_count(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Use `Article VI-A`, `Article VI-B`, and `Article VI-C` as keys."), [])
 

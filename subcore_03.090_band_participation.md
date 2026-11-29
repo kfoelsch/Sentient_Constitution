@@ -1713,7 +1713,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Parent-System Relationship](subcore_03.090_band_participation.md#parent-system-relationship),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), and
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-- Boundary: general bodily and mind self-ownership remains under **Article VII-A** (*Self-Ownership of Body*) / **Article VII-B** (*Self-Ownership of Mind*). This entry does not restate or narrow those floors.
+- Boundary: general bodily and mind self-ownership remains under:
+  - **Article VII-A** (*Self-Ownership of Body*); and
+  - **Article VII-B** (*Self-Ownership of Mind*).
+
+  This entry does not restate or narrow those floors.
 </details>
 
 <br>
@@ -1727,7 +1731,9 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - substrate-agnostic forms of that decision — birth, synthetic instantiation, hybrid derivation, or comparable creation — consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) and with the created sentient's own Chapter Four Rights Floor.
     Subject to the Constitution's consent, sentience, best-interest, non-separation, and rights-collision limits.
   - **Out of scope:**
-    - general bodily, medical, or substrate choices that are not reproductive or lineage-creation decisions — those route to **Article VII-A** (*Self-Ownership of Body*) / **Article VII-B** (*Self-Ownership of Mind*);
+    - general bodily, medical, or substrate choices that are not reproductive or lineage-creation decisions, which route to:
+      - **Article VII-A** (*Self-Ownership of Body*); or
+      - **Article VII-B** (*Self-Ownership of Mind*);
     - chosen family and care relationship formation as such — that sits under [Family and Care Relationships](subcore_03.090_band_participation.md#family-and-care-relationships);
     - third-party preferences about someone else's reproductive or lineage choices; or
     - synthetic, hybrid, or operator-controlled creation rules under [Instantiation Consent](subcore_03.090_band_participation.md#instantiation-consent) — ordinary pregnancy and childbirth are not Instantiation Consent offenses.

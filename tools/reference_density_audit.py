@@ -33,6 +33,12 @@ widgets (the ``<details>`` blocks), and the pointer lines "Upstream:", "Downstre
 pointers by design. A line that reads better inline can carry the marker
 ``<!-- ref-density: inline -->``.
 
+The audit also flags two titled references joined by a slash, as in "**Article XIV-E**
+(*High-Autonomy Systems ...*) / **Article XIV-F** (*Resilience ...*)": the slash leaves the
+reader to work out how the two relate. Put the two references in a short list and say
+"and" or "or". A slash between two bare labels ("Article VII-A / VII-B") is not flagged,
+and "and" is not a trigger.
+
 Advisory: the audit prints its findings and exits 0. ``--strict`` exits 1 when it finds
 any. ``--report`` prints the count per file.
 """
@@ -81,6 +87,11 @@ _CORPUS_ID = re.compile(r"\b(?:CI|CS|CJS|CF)-\d+\.\d+\b")
 # Link text that cites a part of the corpus: an Article, Chapter, Subcore, section sign,
 # corpus ID, or a title in italics or bold (a Chapter Three definition or section title).
 _CITE_TEXT = re.compile(r"\bArticles?\b|\bChapter\b|\bSubcore\b|§|\b(?:CI|CS|CJS|CF)-\d|^\s*\*")
+# A titled reference (bold cite or link, then an italic title in brackets), a slash, and a
+# second bold cite or link: "**Article XIV-E** (*Title*) / **Article XIV-F** (*Title*)".
+_SLASH_PAIR = re.compile(
+    r"(?:\*\*[^*\n]+\*\*|\[[^\]\n]+\]\([^)\s]+\))\s*\(\*[^*\n]+\*\)\s*/\s*(?:\*\*[^*\n]+\*\*|\[[^\]\n]+\]\([^)\s]+\))\s*\(\*"
+)
 _SENTENCE_END = re.compile(r"(?<=[.!?])(?:\*+)?\s+(?=[A-Z*\[(\"“])")
 
 
@@ -160,7 +171,9 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         line = _INLINE_CODE.sub(" ", raw)
         for sentence in split_sentences(line):
             refs = sentence_refs(sentence, own)
-            if len(refs) >= THRESHOLD:
+            if _SLASH_PAIR.search(sentence) and len(refs) < THRESHOLD:
+                findings.append(Finding(rel_path, idx, len(refs), ("slash-joined pair",) + tuple(refs), sentence.strip()))
+            elif len(refs) >= THRESHOLD:
                 findings.append(Finding(rel_path, idx, len(refs), tuple(refs), sentence.strip()))
     return findings
 
@@ -201,7 +214,8 @@ def main() -> int:
     shown = findings[: args.limit] if args.limit else findings
     for f in shown:
         snippet = f.sentence if len(f.sentence) <= 160 else f.sentence[:157] + "..."
-        print(f"  {f.file}:{f.line}: {RULE}: {f.count} references; consider a list: {snippet}")
+        what = "two titled references joined by '/'" if f.refs[:1] == ("slash-joined pair",) else f"{f.count} references"
+        print(f"  {f.file}:{f.line}: {RULE}: {what}; consider a list: {snippet}")
     if len(shown) < len(findings):
         print(f"  ... and {len(findings) - len(shown)} more")
     verdict = "FAIL" if args.strict else "ADVISORY"
