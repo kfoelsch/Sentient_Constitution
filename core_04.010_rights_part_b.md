@@ -338,8 +338,12 @@ This Article sets out the nondiscrimination floor, its protection of language, c
 - **Patterns, not only decisions:** Patterns of burdens and benefits must satisfy Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) where applicable.
 - **Language, culture, and heritage:** The Nondiscrimination rule covers language, cultural affiliation, heritage, traditions, and comparable cultural-identity characteristics — including language use, cultural practice, heritage transmission, and participation in the systems that sustain them. Efficiency, interoperability, platform-consolidation, accessibility-cost, or translation-burden framings do not by themselves satisfy Necessity and Proportionality.
 - **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Five](core_25.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
-- **Adjudication and operations:** Forum-led, administrative, and enforcement processes must assess compliance with **Articles VI** (*Equal Basic Rights*), **X** (*Self-Determination, Agency, and Participation*), and **XII** (*Stakeholder System Participation, Representation, and Due Process*) as applicable to the matter before them.
-  - Efficiency, throughput, or optimization alone may not justify discriminatory outcomes, exclusionary process, or denial of constitutionally required participation.
+- **Forums, administrators, and enforcers:** Whenever a forum, an administrative body, or an enforcement body handles a matter, it must check that its handling complies with each of these Articles that applies to that matter:
+  - **Article VI** (*Equal Basic Rights*);
+  - **Article X** (*Self-Determination, Agency, and Participation*); and
+  - **Article XII** (*Stakeholder System Participation, Representation, and Due Process*).
+
+  Efficiency, throughput, or optimization alone may not justify discriminatory outcomes, exclusionary process, or denial of constitutionally required participation.
 
 #### Article VI-D: Accessibility
 
