@@ -154,6 +154,10 @@ The following limits apply whenever LEQU is used.
   - misleading proxies;
   - loss of contestability; or
   - unreviewable aggregation.
+- **One coercive use, for public health only:** The one coercive use of LEQU this Constitution permits is the harm balance for a public-health requirement under [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*). There LEQU compares the harm a requirement is expected to prevent for other sentients with the harm it is expected to cause those who must comply. The same comparison sizes any exposure limits placed on sentients who decline.
+  - The harm to those who must comply counts both the health risk of the measure and the loss of control over one's own body. Loss of bodily control is never counted as zero.
+  - The estimates are published and open to challenge, so the comparison is reviewable aggregation, not the unreviewable aggregation barred above.
+  - The comparison stays subject to every condition **Article VII-A** (*Self-Ownership of Body*) sets. It sets nothing on the Contribution Axis or the Violation Axis, and it does not loosen any other limit in this section.
 
 #### 3.3 Question 2 Only — Scope and Routing
 
