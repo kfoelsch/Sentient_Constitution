@@ -456,7 +456,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 This Article protects each sentient's ownership of their own body and their genetic makeup (or its non-biological equivalent). It ends with the rules for when public-health requirements may limit those rights:
 
 - **Self-ownership of body:** Every sentient decides what happens to their own body. That includes the right to say yes or no to medical treatment, cosmetic changes, enhancements, demands on physical performance, and decisions about having children. Only limits that pass this Constitution's tests can override those choices.
-  - This is the non-intrusion floor for any decision that acts on a sentient's own body or substrate (the physical or digital system a non-biological sentient exists in).
+  - This is the minimum protection against intrusion for any decision that acts on a sentient's own body. For a non-biological sentient, its body is the physical or digital system it exists in (its substrate).
   - Decisions about whether to bring a new sentient into being — to reproduce, carry a pregnancy, create, adopt, or decline to create one, including synthetic and hybrid beings — are covered in more detail in **Article VIII-B** (*Reproductive and Lineage Autonomy*) and Chapter Three *Reproductive Autonomy*. Those rules add to this protection rather than replacing it, and nothing in this Article weakens them.
 - **Self-ownership of genetic and substrate-defining information:** Every sentient has the main say over the information that defines them at the most basic level — the traits they can pass on, how they develop, and what kind of being they are.
   - For biological sentients, this means their DNA and similar inherited or family-line data.
