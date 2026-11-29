@@ -618,7 +618,14 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
   - "Voluntary" framing is non-compliant where:
     - the **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation floor is not satisfied;
     - the **Article XI-F** (*Non-Imposition and Consent in Association*) consent norms are not satisfied.
-- **No care-substitute framing:** Voluntary discontinuation is not valid where it is presented, offered, or operationalized as a substitute for constitutionally required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Article III-A** (*Survival*), **Article III-B** (*Bodily-Maintenance and Healthcare Access*), **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), or comparable Chapter Four floors.
+- **No care-substitute framing:** Voluntary discontinuation is not valid where it is presented, offered, or operationalized as a substitute for constitutionally required mental-health care, physical healthcare, disability support, housing, or other survival essentials under any of these floors:
+  - **Article III-A** (*Survival*);
+  - **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
+  - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*); or
+  - comparable Chapter Four floors.
+
+  In applying this rule:
+
   - Non-compliant patterns include steering sentients toward discontinuation because adequate care is unavailable, unaffordable, delayed beyond constitutional timeliness, or withheld through eligibility gates, wait-lists, administrative bottlenecks, or dependency-rich systems.
   - Cost, allocation, austerity, or convenience rationales do not satisfy **Necessity** or **Proportionality** where discontinuation functions as the cheaper, faster, or administratively easier alternative to meeting those floors.
   - Where a sentient's stated reason materially implicates unmet care, support, or survival needs, review must determine whether those floors are being satisfied first; "voluntary" framing does not erase upstream denial.
