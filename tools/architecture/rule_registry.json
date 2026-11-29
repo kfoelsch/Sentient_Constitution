@@ -544,6 +544,13 @@
       "status": "blocking"
     },
     {
+      "id": "REF-DENSITY-01",
+      "legacy_ref": "reference density",
+      "summary": "Advisory: a sentence that names three or more other parts of the corpus inline (Article cites, Chapter or Subcore section cites, corpus IDs such as CI-4.240, and corpus links whose text is a cite or a title) should put them in a list or sub-items after a lead-in ending in a colon. Headings, tables, code, the Trace and Definitions widgets, and Upstream / Downstream / Read with / Cluster component pointer lines are not read; plain glossary links on a word do not count; a line may carry <!-- ref-density: inline --> where inline reads better. Prints findings and exits 0.",
+      "make_target": "reference-density-audit",
+      "status": "advisory"
+    },
+    {
       "id": "SCOPE-QUALIFIED-01",
       "legacy_ref": "scope wording",
       "summary": "The noun \"scope\" says whose or which scope it is (chartered scope, admission scope, release scope, enforceability scope) or \"scope of ...\"; a bare \"the scope\", \"that scope\", \"its scope\", \"a scope\", \"own scope\" or \"whole scope\" fails. The In scope, Out of scope and Admission scope field labels, a following pointer or relative clause (\"the scope above\", \"the scope each cluster states\"), scope as a modifier (scope document, scope cap) and the verb are not matched. Chapter Three has no exemption. The baseline is empty: every older use was qualified in the 311th to 314th moves.",

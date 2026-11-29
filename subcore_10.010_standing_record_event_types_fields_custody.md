@@ -195,7 +195,7 @@ A System Charter or Institutional Charter that leaves a required record seat or 
 
 For Standing Records, this section adds:
 
-- **Who may not act:** While a required seat is vacant and the System Charter or Institutional Charter names no valid replacement, no one may perform that seat's function, except by the route in the next bullet.
+- **Who may not act:** While a required seat is vacant and the System Charter or Institutional Charter names no valid replacement, no one may perform that seat's function, except by the route in the next provision.
 - **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), as [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) provides, and the lane map does not stand in. Each Standing Record stays whole with one custodian.
 - **Standing Records already held:**
   - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's Material Control Line moves to the Backup Record Custodian with its full trail.

@@ -51,6 +51,8 @@ Front doors (README, START_HERE, ANNOUNCEMENT, `llms.txt`, `docs/index.md`): whe
 
 Translations: Anthropic models (Claude) are not currently related to the translation work (steward note, 2026-10-20). Do not assume that files under `translations/`, translation work, or `project/translation_drafts/` come from a Claude session, and do not edit, sync, or commit them as part of English edits. Translations are paused (see `project/MEMLOG.md`, Standing Decisions). When translation work is authorized, draft each document in all 19 supported languages unless the custodian scopes the work otherwise. Keep drafts in `project/translation_drafts/` until separately authorized for synchronization.
 
+Spelling: new and rewritten English text uses American spelling; older British spellings change when their text is edited or in a sweep the custodian asks for (**SPELLING-US-01** in [doc_architecture.md](doc_architecture.md)).
+
 Renumbering or renaming Articles: also update the Mermaid charts that list them (**VIS-CHART-SYNC-03** in [doc_architecture.md](doc_architecture.md#chart-sync-on-renumbering-vis-chart-sync-03)).
 
 Files named like another file plus ` 2` before the extension (`core_07_charters 2.md`) are copy artifacts, not corpus, and may be deleted freely when the original exists and git does not track the copy (run `make install-hooks` once per checkout and the pre-commit hook deletes them before each commit, or run `make copy-suffix-clean`; **FILE-COPY-SUFFIX-01** in [doc_architecture.md](doc_architecture.md#copy-suffixed-duplicate-files-file-copy-suffix-01)).

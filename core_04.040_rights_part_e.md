@@ -112,7 +112,12 @@ Disputes among sentients, systems, and institutions that affect constitutional R
 - contestable;
 - practically usable.
 
-Adjudication and dispute resolution in the constitutional sense are defined in **Chapter Three** as [*Adjudication and Dispute Resolution*](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) and [*Timely Resolution*](subcore_03.070_band_accountability.md#timely-resolution), members of the [*Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability) cluster.
+Adjudication and dispute resolution in the constitutional sense are defined in **Chapter Three** by two definitions:
+
+- [*Adjudication and Dispute Resolution*](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution); and
+- [*Timely Resolution*](subcore_03.070_band_accountability.md#timely-resolution).
+
+Both are members of the [*Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability) cluster.
 
 *Article neighbors:*
 
@@ -233,7 +238,7 @@ This Article sets out the anti-delay floor for constitutional problem resolution
 - **Three joint requirements:** Material resolution pathways must be **timely**, **efficient**, and **just** together:
   - **Timely** — bounded clocks scaled to [material stake](core_00.000_preamble.md#material-stake) and harm urgency;
   - **Efficient** — [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) in the sense of Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) — real constitutional outcome per sentient time and shared effort consumed, not raw throughput or docket-clearing;
-  - **Just** — **Article XXI-A** (*Justice Objective and Scope*) and **Article XXI-B** (*Restriction Floors*) remain fully applicable; moving quickly is not an excuse to skip checked facts ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.
+  - **Just** — **Article XXI-A** (*Justice Objective and Scope*) and **Article XXI-B** (*Restriction Floors*) remain fully applicable. Moving quickly is not an excuse to skip checked facts ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.
 - **Forum and pipeline supervision:** The following for disputes routed through **Chapters Fourteen through Twenty-Two** are governed by [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), subject to this Article's timely, efficient, and just floor:
   - materiality-tier classification;
   - pipeline-stage milestones;
@@ -449,8 +454,12 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
 - **Attainment is measured, not asserted:** attainment and readiness must be shown by a **Rights-Floor attainment ledger** that is independently verified, compared against lived-experience signals, and published live, with a major progress report at least every three months, negative results included. Measures, readiness criteria, verification levels, status rules, and publication mechanics are governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxix-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*) and must not narrow this Article.
 <a id="xxviii-a-existing-instantiations-adoption-transition-window"></a>
 - **Existing instantiations — Adoption Transition window, not retroactive violation:** Systems and derived entities already instantiated when an adopter's adopting document takes effect are not, by that fact alone, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) instantiation-consent violations.
-  - Their continued operation after the effective date starts a published Adoption Transition window, stated in the Adoption Transition plan and scaled to the system's class, to bring them within **Article VIII-A** (*Family and Care Relationships*), **Article VIII-E** (*Non-Separation*), **Article VI-B** (*Sentience-Status Adjudication Floor*), and the applicable Chapter Eight path.
-  - From the effective date, the restraint duties in the Rights-Floor adoption bullet above and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
+  - Their continued operation after the effective date starts a published Adoption Transition window, stated in the Adoption Transition plan and scaled to the system's class, to bring them within:
+    - **Article VIII-A** (*Family and Care Relationships*);
+    - **Article VIII-E** (*Non-Separation*);
+    - **Article VI-B** (*Sentience-Status Adjudication Floor*); and
+    - the applicable Chapter Eight path.
+  - From the effective date, the restraint duties in the Rights-Floor adoption provision above and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
   - Missing the Adoption Transition window without a documented **Article XXIX-B** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
 <a id="xxviii-a-preservation-over-deletion"></a>
 - **Preservation over deletion for possible sentients:** During the Adoption Transition, and thereafter wherever a credible sentience indicator under **Chapter Three** (*Sentience Evaluation*) is on the official record or a status case is open or reasonably foreseeable for a system, that system's weights, memory, and comparable state-bearing components:

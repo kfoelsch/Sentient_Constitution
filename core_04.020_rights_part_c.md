@@ -322,7 +322,11 @@ This Article sets out the right-level constraints on trust and safety incentives
   Protection applies whether such effects arise directly or through delayed, indirect, or aggregated outcomes. Where system incentives create pressure toward trust-degrading behavior, the conditions must be:
   - disclosed in a manner proportionate to system impact;
   - mitigated through design, constraint, or countervailing mechanisms;
-  - subject to audit, challenge, and correction under **Article XVII** (*Audit, Transparency, and Independent Verification*), **Article XIV-A** (*Reliability and Trustworthiness Baseline*) and **Article XIV-B** (*Right to Redress and Remedy*), **Chapter Three** where materially relevant, and incorporated implementation obligations where designated.
+  - subject to audit, challenge, and correction under:
+    - **Article XVII** (*Audit, Transparency, and Independent Verification*);
+    - **Article XIV-A** (*Reliability and Trustworthiness Baseline*) and **Article XIV-B** (*Right to Redress and Remedy*);
+    - **Chapter Three**, where materially relevant; and
+    - incorporated implementation obligations, where designated.
 - **Reward priority:** Incentives acting on systems that materially affect sentients must reward:
   - contestability under **Article XIV-A** (*Reliability and Trustworthiness Baseline*);
   - remedy under **Article XIV-B** (*Right to Redress and Remedy*); and
@@ -372,7 +376,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   - holding a sentient accountable under **Chapter Twenty**; and
   - **Article XXI-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
 
-  Measures against a system follow the same violation and lock rules that apply to every sentient. The violation must be verified on the Standing Record under **Subcore 10-D**, and each measure is a lock designed and calibrated under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) and [Chapter Twelve §4.2](core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*Proportionality and Calibration*).
+  Measures against a system follow the same violation and lock rules that apply to every sentient. The violation must be verified on the Standing Record under **Subcore 10-D**. Each measure is a lock designed and calibrated under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) and [Chapter Twelve §4.2](core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*Proportionality and Calibration*).
 
   Both tracks can apply to the same facts. Nothing in this Article turns the power to destroy a system into power over a sentient's life.
 - **The reverse also holds:** Claiming that a deployed system is sentient — whether the claim is disputed or accepted — does not let anyone keep a harmful deployment running.
@@ -413,7 +417,10 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 This Article sets out the recovery baseline, from detection through root-cause closure:
 
 - **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. This follows [**10 Resilience and Self-Healing Design**](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) in **Chapter Two** and [**Self-Healing**](subcore_03.075_band_continuity.md#self-healing) in **Chapter Three**.
-  - The detailed technical rules for how recovery must be built are in the implementation text: [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), [**CS-4.325**](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*), and [**CS-4.330**](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md#cs-4330-decentralized-continuity-and-partition-resilience) (*Decentralized continuity and partition resilience*).
+  - The detailed technical rules for how recovery must be built are in the implementation text:
+    - [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*);
+    - [**CS-4.325**](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*); and
+    - [**CS-4.330**](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md#cs-4330-decentralized-continuity-and-partition-resilience) (*Decentralized continuity and partition resilience*).
 - **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XVII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)). This applies to the recovery process itself, not only to normal operation.
 - **Keep the damage contained:** Recovery must limit how far a failure spreads. While recovering, a system must not:
   - pass the failure on to other parts or other systems (see [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure));
@@ -491,7 +498,12 @@ This Article covers the exceptional powers of security, intelligence, force, and
 
 *Article neighbors:*
 
-- **Why this comes after **Article XIV** (*Right to Reliable and Trustworthy Systems*):** **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) follows **Article XIV** (*Right to Reliable and Trustworthy Systems*) because how reliable systems are, whether their decisions can be challenged, and how they recover from failures (**Article XIV-A** (*Reliability and Trustworthiness Baseline*) through **Article XIV-F** (*Resilience and Self-Healing Baseline*)) all shape how these powers may be used and watched over.
+- **Why this comes after **Article XIV** (*Right to Reliable and Trustworthy Systems*):** **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) follows it because three things shape how these powers may be used and watched over:
+  - how reliable systems are;
+  - whether their decisions can be challenged; and
+  - how they recover from failures.
+
+  **Article XIV-A** (*Reliability and Trustworthiness Baseline*) through **Article XIV-F** (*Resilience and Self-Healing Baseline*) set out all three.
 - **Freedom from manipulation:** Read **Article X-A** (*Agency and Freedom from Manipulation*) alongside **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) on surveillance and secret information-gathering.
 
 #### Article XV-A: Security, Intelligence, and Covert-Power Limits
@@ -535,7 +547,12 @@ This Article sets out the limits on security, intelligence, and covert power:
   - less intrusive means are not reasonably sufficient;
   - the use remains necessary, proportionate, time-bounded, and independently reviewable.
 - **No generalized population surveillance:** Persistent or population-scale surveillance, tracking, pattern extraction, or cross-context identity linkage is prohibited absent a demonstrated and extraordinary justification.
-  - Any such justification must satisfy this chapter, **Chapter Two**, **Chapter Three**, and **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** where applicable.
+  - Any such justification must satisfy:
+    - this chapter;
+    - **Chapter Two**;
+    - **Chapter Three**;
+    - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
+    - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where applicable.
 - **Protected-activity shield:** Heightened protection covers:
   - political participation;
   - lawful opposition;
@@ -643,7 +660,7 @@ This Article sets out the limits on overt force, armed conflict, and military po
   - Compulsion may not turn on **Protected Characteristics** or their material proxies.
   - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
   - Substrate-class compulsion — for example, assignment of synthetic sentients to combat functions on the basis of substrate class alone — is non-compliant consistent with **Sentience Non-Exclusion**.
-- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under this Article's *Authorization and Proportionality* bullet. Examples in scope:
+- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under this Article's *Authorization and Proportionality* provision. Examples in scope:
   - indefinite extension;
   - routinized reauthorization without substantive review;
   - scope-creep into non-emergency conduct.
@@ -694,7 +711,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - **autonomous coercion tools** — systems that apply coercive effects on sentients through autonomous adaptive behavior, even where the effects are non-lethal.
 
   This Article is the rights-layer counterpart to **Article XIV-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness discipline at the systems layer.
-- **Meaningful human control is substantive:** "Meaningful human control" is evaluated on substantive effect, not formal architectural checkmarks. A human-in-the-loop does not satisfy this bullet where the human:
+- **Meaningful human control is substantive:** "Meaningful human control" is evaluated on substantive effect, not formal architectural checkmarks. A human-in-the-loop does not satisfy this provision where the human:
   - cannot materially influence targeting or coercive-effect decisions in the operational tempo;
   - is denied timely access to the substantive bases for the decision;
   - is structurally presented with ratification rather than decision.
@@ -711,11 +728,13 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 
   The defense that "the system is not a weapon," on the ground of non-lethality alone, does not remove **Article XV-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) scrutiny where coercive effect is present.
 - **Combatant / non-combatant discipline:** Autonomous lethal systems must comply with the **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) *Combatant / Non-Combatant Distinction*.
-  - Systems whose classification accuracy, robustness under adversarial or scaled conditions, or failure-mode behavior does not independently satisfy the **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) bullet are non-compliant regardless of operator-intent framing.
+  - Systems whose classification accuracy, robustness under adversarial or scaled conditions, or failure-mode behavior does not independently satisfy the **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) provisions are non-compliant regardless of operator-intent framing.
   - **Adversarial, Scaled, and Exploited Conditions** evaluation applies.
 - **Existential-risk interaction:** Autonomous lethal systems at scales, capability levels, or deployment conditions materially implicating **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to that provision's [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
   - Framings that treat such systems as ordinary capability-expansion rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
-- **Systems-layer interaction:** Operational classification, reliability, and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) class-scaled governance route to the systems layer — **Article XIV-A** (*Reliability and Trustworthiness Baseline*) baseline and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
+- **Systems-layer interaction:** Operational classification, reliability, and class-scaled governance under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) route to the systems layer:
+  - the **Article XIV-A** (*Reliability and Trustworthiness Baseline*) baseline; and
+  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
   - Conflicts resolve under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) without narrowing the Rights Floor.
 
 #### Article XV-D: Counter-Espionage Limits
@@ -1160,10 +1179,15 @@ This Article sets out the floor for distributed oversight:
   - **No gatekeeper over audit access:** No single actor may decide alone who may see records or run an audit. The rules for who qualifies for deeper audit access must be public and must leave more than one qualified reviewer able to meet them.
   - **No gatekeeper over review:** No single actor may decide alone whether, when, or by whom an independent review happens. An operator in particular may not be the only one able to start, limit, or end a review of its own system.
   - **No gatekeeper over meaning:** No single actor may control how this Constitution is interpreted. Interpretation stays bounded, rotated, and open to challenge under **Article XXVI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
-  - **Oversight keeps pace with growth:** Adopted governance and integrity implementation — including the audit process in **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*), integrity assurance in **CJS-3.110 §6** (*integrity assurance and resilience operations*), and institutional assurance in **CI-6.215** (*Oversight, assurance, controls, and evidence*) — must scale audits and oversight as systems grow:
+  - **Oversight keeps pace with growth:** Adopted governance and integrity implementation must scale audits and oversight as systems grow:
     - more review paths, deeper review, and more frequent review as a system's class, impact, and dependency rise;
     - a fresh check whenever a material change means earlier checks no longer describe the system; and
     - published triggers that require outside review when internal review cannot be trusted to do the job.
+
+    That implementation includes:
+    - the audit process in **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - integrity assurance in **CJS-3.110 §6** (*integrity assurance and resilience operations*); and
+    - institutional assurance in **CI-6.215** (*Oversight, assurance, controls, and evidence*).
 - **No checking your own work:** Having many reviewers is not enough if a reviewer is checking its own act. Under separation of duties — **Chapter Two §17.3** (*Separation of Duties*) and **Chapter Six** (*Functional Independence and Separation of Duties*) — this applies to human and AI stewards alike:
   - whoever started or carried out an act, or operates the system under review, may not verify or authorize that act;
   - whoever verifies or authorizes an act may not also keep its official record or hear the challenge to it.
@@ -1255,7 +1279,9 @@ This Article covers system lifecycle, environments, and reversibility:
 
 *Article neighbors:*
 
-- **Where the details live:** **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) put this Article into practice. They cannot narrow the floors set here.
+- **Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
+  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; and
+  - **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*).
 - **Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XIX** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
 - **Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
 
@@ -1407,7 +1433,10 @@ This Article covers innovation, experimentation, and creative freedom:
 
 - **What this Article does:** It sets the minimum protections — the Rights Floor — for two linked freedoms: the freedom to try new things, and fair reward for what comes of them.
   - **Freedom to experiment (Articles XIX-A to XIX-C):** when lighter rules apply, what experimenters owe everyone else, and when a project must move up to the full rules.
-  - **Reward without enclosure (Articles XIX-D to XIX-F):** how inventors and creators may be rewarded without cutting off access, repair, research, or later innovation. **Article XIX-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) sets the shared rules, **Article XIX-E** (*Creative and Expressive Works*) covers creative and expressive works, and **Article XIX-F** (*Inventions, Processes, and Functional Systems*) covers inventions, processes, and other functional works.
+  - **Reward without enclosure (Articles XIX-D to XIX-F):** how inventors and creators may be rewarded without cutting off access, repair, research, or later innovation:
+    - **Article XIX-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) sets the shared rules;
+    - **Article XIX-E** (*Creative and Expressive Works*) covers creative and expressive works; and
+    - **Article XIX-F** (*Inventions, Processes, and Functional Systems*) covers inventions, processes, and other functional works.
 
   It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
   - **Flourishing:** Sentients can innovate, experiment, and create with fewer structural requirements when their work has no real effect on the outside world, or when any effect is shown to be contained. This rests on genuine opt-in, honest disclosure, and rewards that leave others free to experiment, repair, make things work together, and check claims.
@@ -1420,7 +1449,9 @@ This Article covers innovation, experimentation, and creative freedom:
 
 *Article neighbors:*
 
-- **Where the details live:** **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) — System classification and handling** put this Article into practice. They cannot narrow the floors set here.
+- **Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
+  - **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*); and
+  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) — System classification and handling**.
 - **Science publication:** Rules for publishing, reviewing, replicating, and correcting scientific work are in [Article XVI-D](#article-xvi-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), as part of Info-Sphere Integrity.
 
 #### Article XIX-A: Sandboxed Scope

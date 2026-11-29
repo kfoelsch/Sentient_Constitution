@@ -14,7 +14,7 @@
 > - **Implementation owner:** designated **implementation text** files (`corpus_*.md` and further listings in the **Chapter Three** [**Corpus**](subcore_03.080_band_integrative.md#corpus) entry) supply the operating detail; this chapter **does not** copy that layer into a second constitutional source.
 > - **Anti-relocation rule:** adopters must not satisfy incorporated obligations through [**Safety (Constitutional Constraint)**](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [**Truth (Constitutional Constraint)**](subcore_03.085_band_oversight.md#truth-constitutional-constraint) violations; implementation-file obligations apply **together with Chapter Two** and remain subject to **Chapter Two** proportionality, necessity, systemic evaluation, and interaction rules where those govern.
 >
-> **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and bullet lists for that section. Reader-facing gloss only.
+> **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section. Reader-facing gloss only.
 
 </details>
 

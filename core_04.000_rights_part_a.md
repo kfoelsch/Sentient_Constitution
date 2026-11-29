@@ -159,7 +159,11 @@ Every part is read with the chapter-wide constraints stated above. Later governa
 
 #### 2.1 Practical Enforcement
 
-The Rights Floor must work in real life, not just on paper. This section covers what that means for essentials ([§2.1.1 Essentials in Practice](#211-essentials-in-practice)), the checks that enforce it ([§2.1.2 Enforcement Checks](#212-enforcement-checks)), and where recurring issues are routed ([§2.1.3 Interpretive Hubs](#213-interpretive-hubs)).
+The Rights Floor must work in real life, not just on paper. This section covers:
+
+- what that means for essentials ([§2.1.1 Essentials in Practice](#211-essentials-in-practice));
+- the checks that enforce it ([§2.1.2 Enforcement Checks](#212-enforcement-checks)); and
+- where recurring issues are routed ([§2.1.3 Interpretive Hubs](#213-interpretive-hubs)).
 
 ##### 2.1.1 Essentials in Practice
 
@@ -200,8 +204,14 @@ Unless a more specific article supplies a different rule, recurring issues route
 
 **Disputes and timely process**
 - **Justice, restitution, and restriction boundaries** — **Article XXI** (*Justice After Verified Violation*)
-- **Conflict resolution, rights collisions, and emergencies** — **Article XXVII** (*Timely Retrospective Review and Restorative Alignment*); **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*); [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
-- **Key Practical Process Pipelines** — **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*); [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
+- **Conflict resolution, rights collisions, and emergencies**
+  - **Article XXVII** (*Timely Retrospective Review and Restorative Alignment*)
+  - **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*)
+  - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
+- **Key Practical Process Pipelines**
+  - **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*)
+  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+  - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
 Shorter cross-references to those themes elsewhere in this chapter incorporate these anchors.
 
@@ -238,13 +248,15 @@ The Rights Floor is the same for every sentient, including one with a verified v
   - imprisonment where verified violence makes it necessary to protect others, and never deprivation of life as a justice measure.
 - **What every restriction must meet:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-justice-after-verified-violation) (*Justice After Verified Violation*) and the joint requirements of **Article XXI-B** (*Restriction Floors*): material safety necessity, proportionate restitution or remediation, rehabilitation where feasible, and evidence anyone can audit.
 - **No back door:**
-  - Closing a gated pathway may not be used to cut off the protections in the first bullet.
+  - Closing a gated pathway may not be used to cut off the protections in the first provision of this list.
   - A lock or separation that leaves a sentient no ordinary place to live, operate, or go is a liberty restriction, whatever it is called, and must meet the liberty-restriction floors.
   - A restriction that breaks these rules shrinks the Rights Floor and is not valid.
 
 Under [§2.2 Owner Non-Relocation](#22-owner-non-relocation), the operating rules stay with their owners:
 
-- **Locks and liberty restrictions:** lock design, the special locks, and liberty-restricting safeguards in [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (including [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards)) and [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
+- **Locks and liberty restrictions:** lock design, the special locks, and liberty-restricting safeguards are in:
+  - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement), including [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards); and
+  - [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 - **Expression locks:** [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks).
 - **Emergency measures:** emergency measures and their continuation burden in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
 - **Standing:** Chapter Ten.

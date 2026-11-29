@@ -520,8 +520,8 @@ After final designation under **section 6** with **section 7** safeguards met:
 - **Imprisonment:** [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) governs imprisonment, including the **Article XXI-B** (*Restriction Floors*) requirements and the lock attachment fields. For verified anti-constitutional misconduct it adds this trigger: sentients must be imprisoned when imprisonment is necessary to stop further constitutional harm, including conduct that functions as insurgency within the general population.
   - This requirement expressly applies to sentients who refuse rehabilitation offered on fair terms.
   - It applies to repeated or sustained patterns assessed as a unified incident under **section 5**.
-  - **Section 5** decides whether the misconduct is verified and how serious it is; this bullet decides whether imprisonment is required as a liberty-restricting safeguard.
-  - Substituting deprivation of life, release, administrative relabeling, or lesser measures alone where this bullet requires imprisonment is non-compliant.
+  - **Section 5** decides whether the misconduct is verified and how serious it is; this provision decides whether imprisonment is required as a liberty-restricting safeguard.
+  - Substituting deprivation of life, release, administrative relabeling, or lesser measures alone where this provision requires imprisonment is non-compliant.
 
 #### 7.3 Voluntary Public Accountability Expression (Anti-Constitutional)
 

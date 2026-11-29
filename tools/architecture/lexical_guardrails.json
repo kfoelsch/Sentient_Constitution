@@ -123,6 +123,10 @@
       "prefer": "resolve, resolved (for cured: resolved; for curing: resolving)"
     },
     {
+      "avoid": "bullet, bullets, sub-bullet",
+      "prefer": "name the thing itself: the rule, condition, provision, or list (formatting is not substance)"
+    },
+    {
       "avoid": "verifier",
       "prefer": "verifying authority (the body or sentient that verifies, authorizes, or decides)"
     },

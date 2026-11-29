@@ -13,7 +13,7 @@
 > - **Constitutional owner:** how this Constitution fits with other rules and outside law: additive expansion of protection, supremacy relative to other binding norms, and the relation to applicable external law and external tribunals. The tests for valid change are in **Chapter Twenty-Two** and **Chapter Twenty-Three**; the incorporation bridge is in **Chapter Twenty-Five**.
 > - **Non-regression:** substantive floors remain in **Chapter Twenty-Two**. Ratification, custody documents, and procedural amendment validity remain in **Chapter Twenty-Three**.
 >
-> **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and bullet lists for that section or subsection. Reader-facing gloss only.
+> **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Reader-facing gloss only.
 
 </details>
 
@@ -169,7 +169,7 @@ Where valid external law, regulation, or treaty obligation applicable to the ado
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) hierarchy and stricter-external rule.
-- Downstream: [§6](#6-disputes-involving-external-legal-orders) cooperation and preserved internal review pathways; **CS-4.320** (*Justice safeguards, restitution, and rehabilitation*) and [Chapter Thirteen §5 — *Enforcement realism*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)as cited in operative bullets.
+- Downstream: [§6](#6-disputes-involving-external-legal-orders) cooperation and preserved internal review pathways; **CS-4.320** (*Justice safeguards, restitution, and rehabilitation*) and [Chapter Thirteen §5 — *Enforcement realism*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)as cited in the operative text.
 - Read with: **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Justice safeguards, restitution, and rehabilitation*) cross-jurisdiction and anti-evasion controls referenced in operative text.
 </details>
 
