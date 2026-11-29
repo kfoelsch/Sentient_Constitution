@@ -1014,6 +1014,16 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "reference-density-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false
+    },
+    "reference-density-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

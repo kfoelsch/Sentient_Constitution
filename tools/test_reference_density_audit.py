@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Tests for REF-DENSITY-01 (three or more cross-references in one sentence)."""
+
+from __future__ import annotations
+
+import unittest
+
+from reference_density_audit import scan_text, sentence_refs
+
+
+class ReferenceDensityTests(unittest.TestCase):
+    def test_three_article_cites_flag(self) -> None:
+        line = (
+            "- Developing status does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, "
+            "**Article VI-C** (*Nondiscrimination*) non-discrimination, the self-ownership floors of "
+            "**Article VII** (*Self-Ownership*), or any other Chapter Four protection."
+        )
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
+    def test_listed_form_passes(self) -> None:
+        text = (
+            "- Developing status does not narrow any of these protections:\n"
+            "  - dignity under **Article VI-A** (*Dignity and Equal Moral Standing*);\n"
+            "  - non-discrimination under **Article VI-C** (*Nondiscrimination*);\n"
+            "  - the self-ownership floors of **Article VII** (*Self-Ownership*); or\n"
+            "  - any other Chapter Four protection.\n"
+        )
+        self.assertEqual(scan_text("core_x.md", text), [])
+
+    def test_two_references_pass(self) -> None:
+        self.assertEqual(scan_text("core_x.md", "Read **Article VI-A** (*Dignity*) and **Article VI-C** (*Nondiscrimination*)."), [])
+
+    def test_counts_per_sentence(self) -> None:
+        line = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It also follows **Article VI-C** (*C*)."
+        self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_section_cites_and_ids(self) -> None:
+        refs = sentence_refs("See Chapter Two §7.1, Subcore 10-D §3.2, and CI-4.240 for the rule.")
+        self.assertEqual(len(refs), 3)
+
+    def test_slash_pair_is_one_cite(self) -> None:
+        self.assertEqual(len(sentence_refs("under **Article VII-A / VII-B** (*Self-Ownership*)")), 1)
+
+    def test_link_with_cite_counts_once(self) -> None:
+        refs = sentence_refs("under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested)")
+        self.assertEqual(len(refs), 1)
+
+    def test_plain_glossary_links_do_not_count(self) -> None:
+        line = "It protects [wellbeing](a.md#wellbeing), [safety](a.md#safety), and [truth](a.md#truth)."
+        self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_titled_links_count(self) -> None:
+        line = (
+            "It reads with the Chapter Three definition of [*Corpus*](a.md#corpus), "
+            "[*Subcore*](a.md#subcore), and [*Edition*](a.md#edition)."
+        )
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
+    def test_external_links_do_not_count(self) -> None:
+        line = "See [*A*](https://a.example), [*B*](https://b.example), and [*C*](https://c.example)."
+        self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_skips_pointer_lines_widgets_headings_and_marker(self) -> None:
+        refs = "**Article VI-A** (*A*), **Article VI-B** (*B*), **Article VI-C** (*C*)"
+        self.assertEqual(scan_text("core_x.md", f"- Read with: {refs}."), [])
+        self.assertEqual(scan_text("core_x.md", f"- Upstream: {refs}."), [])
+        self.assertEqual(scan_text("core_x.md", f"<details>\n- {refs}.\n</details>\n"), [])
+        self.assertEqual(scan_text("core_x.md", f"#### {refs}"), [])
+        self.assertEqual(scan_text("core_x.md", f"| {refs} |"), [])
+        self.assertEqual(scan_text("core_x.md", f"It follows {refs}. <!-- ref-density: inline -->"), [])
+        self.assertEqual(scan_text("doc_architecture.md", f"It follows {refs}."), [])
+
+    def test_inline_code_does_not_count(self) -> None:
+        self.assertEqual(scan_text("core_x.md", "Use `Article VI-A`, `Article VI-B`, and `Article VI-C` as keys."), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

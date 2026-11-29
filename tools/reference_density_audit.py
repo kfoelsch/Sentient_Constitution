@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Flag sentences that pack three or more cross-references, so they can become a list.
+
+Rule ID: REF-DENSITY-01 (advisory)
+
+A sentence that names three or more other parts of the corpus inline, for example
+"does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*) dignity,
+**Article VI-C** (*Nondiscrimination*) non-discrimination, the self-ownership floors of
+**Article VII** (*Self-Ownership*), or any other Chapter Four protection", is hard for a
+human reader to follow. Put the references in a list or a list of sub-items, one per
+item, after a lead-in that ends with a colon.
+
+What counts as one reference:
+
+- an Article cite (**Article VI-A**, with or without its title gloss; "**Article VII-A /
+  VII-B**" counts as one cite);
+- a Chapter or Subcore section cite (Chapter Two §7.1, Subcore 10-D §3.2, Subcore 8-A);
+- a corpus implementation ID (CI-4.240, CS-8.305, CJS-3.140, CF-16.415);
+- a Markdown link to a corpus file or anchor whose text is a cite or an italic or bold
+  title (the link counts once, whatever cite its text holds). A plain glossary link on a
+  word in running text ("[wellbeing](...)") is not a cross-reference, and links to outside
+  sites do not count.
+
+The audit reads every line of the constitutional text (AUDIT-SCOPE-01): the numbered
+``core_*`` and ``subcore_*`` files and the ``corpus_*`` implementation files. It splits each
+line into sentences and reports a sentence with three or more distinct references. A list
+item is its own line, so a list that already puts one reference on each item passes.
+
+Not read: headings, table rows, fenced code, inline code, the Trace and Definitions
+widgets (the ``<details>`` blocks), and the pointer lines "Upstream:", "Downstream:",
+"Read with:", "Cluster component:" and "Topic-group home:", which are lists of
+pointers by design. A line that reads better inline can carry the marker
+``<!-- ref-density: inline -->``.
+
+Advisory: the audit prints its findings and exits 0. ``--strict`` exits 1 when it finds
+any. ``--report`` prints the count per file.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from collections import Counter
+from dataclasses import dataclass
+from pathlib import Path
+
+_TOOLS = Path(__file__).resolve().parent
+if str(_TOOLS) not in sys.path:
+    sys.path.insert(0, str(_TOOLS))
+
+from corpus_paths import binding_corpus_scope  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+RULE = "REF-DENSITY-01"
+THRESHOLD = 3
+MARKER = "<!-- ref-density: inline -->"
+EXEMPT = frozenset({"doc_architecture.md"})
+
+_POINTER_LINE = re.compile(
+    r"^\s*(?:[-*]\s+)?(?:\*\*)?(?:Upstream|Downstream|Read with|Cluster component|Topic-group home)\b",
+    re.IGNORECASE,
+)
+_INLINE_CODE = re.compile(r"`[^`]*`")
+# [text](target): a corpus link unless the target is an outside site.
+_LINK = re.compile(r"!?\[((?:[^\[\]]|\[[^\]]*\])*)\]\(([^)\s]+)\)")
+_EXTERNAL = re.compile(r"^(?:https?:|mailto:)", re.IGNORECASE)
+_ROMAN = r"[IVXL]+"
+_ARTICLE = re.compile(
+    rf"\bArticles?\s+(?:\*\*)?{_ROMAN}(?:-[A-Z])?(?:\s*(?:/|and|or|,)\s*(?:Article\s+)?{_ROMAN}(?:-[A-Z])?)*\b"
+)
+_NUMWORD = (
+    r"(?:One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Thirteen|Fourteen|Fifteen|"
+    r"Sixteen|Seventeen|Eighteen|Nineteen|Twenty(?:-(?:One|Two|Three|Four|Five|Six|Seven|Eight|Nine))?)"
+)
+_SECTION = re.compile(
+    rf"\b(?:Chapter\s+{_NUMWORD}\s*§\s*\d+(?:\.\d+)*|Subcore\s+\d+-[A-Z](?:\s*§\s*\d+(?:\.\d+)*)?|§\s*\d+(?:\.\d+)+)"
+)
+_CORPUS_ID = re.compile(r"\b(?:CI|CS|CJS|CF)-\d+\.\d+\b")
+# Link text that cites a part of the corpus: an Article, Chapter, Subcore, section sign,
+# corpus ID, or a title in italics or bold (a Chapter Three definition or section title).
+_CITE_TEXT = re.compile(r"\bArticles?\b|\bChapter\b|\bSubcore\b|§|\b(?:CI|CS|CJS|CF)-\d|^\s*\*")
+_SENTENCE_END = re.compile(r"(?<=[.!?])(?:\*+)?\s+(?=[A-Z*\[(\"“])")
+
+
+@dataclass(frozen=True)
+class Finding:
+    file: str
+    line: int
+    count: int
+    refs: tuple[str, ...]
+    sentence: str
+
+
+def _norm(ref: str) -> str:
+    return re.sub(r"[\s*]+", " ", ref).strip().lower()
+
+
+def sentence_refs(sentence: str) -> list[str]:
+    """Distinct references in one sentence, in order of appearance."""
+    refs: list[str] = []
+
+    def add(ref: str) -> None:
+        key = _norm(ref)
+        if key and key not in refs:
+            refs.append(key)
+
+    def link(match: re.Match) -> str:
+        if _EXTERNAL.match(match.group(2)):
+            return match.group(1)
+        if not _CITE_TEXT.search(match.group(1)):
+            # A plain glossary link ("[wellbeing](...)") is a defined word in running text,
+            # not a cross-reference. Keep its text for the other patterns.
+            return match.group(1)
+        add("link:" + match.group(2).split("#")[-1] if "#" in match.group(2) else "link:" + match.group(2))
+        return " ⟨ref⟩ "
+
+    rest = _LINK.sub(link, sentence)
+    for pattern in (_ARTICLE, _SECTION, _CORPUS_ID):
+        for match in pattern.finditer(rest):
+            add(match.group(0))
+        rest = pattern.sub(" ⟨ref⟩ ", rest)
+    return refs
+
+
+def split_sentences(line: str) -> list[str]:
+    return [s for s in _SENTENCE_END.split(line) if s.strip()]
+
+
+def scan_text(rel_path: str, text: str) -> list[Finding]:
+    if rel_path in EXEMPT:
+        return []
+    findings: list[Finding] = []
+    in_fence = False
+    details = 0
+    for idx, raw in enumerate(text.splitlines(), start=1):
+        stripped = raw.strip()
+        if stripped.startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        details += stripped.count("<details") - stripped.count("</details>")
+        if details > 0 or stripped.startswith("</details>"):
+            continue
+        if not stripped or stripped.startswith(("#", "|", "<")) or MARKER in raw:
+            continue
+        if _POINTER_LINE.match(stripped):
+            continue
+        line = _INLINE_CODE.sub(" ", raw)
+        for sentence in split_sentences(line):
+            refs = sentence_refs(sentence)
+            if len(refs) >= THRESHOLD:
+                findings.append(Finding(rel_path, idx, len(refs), tuple(refs), sentence.strip()))
+    return findings
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--paths", nargs="*", help="Scan only these corpus files.")
+    parser.add_argument("--report", action="store_true", help="Print the count of findings per file.")
+    parser.add_argument("--strict", action="store_true", help="Exit 1 when there is any finding.")
+    parser.add_argument("--limit", type=int, default=0, help="Print at most this many findings (0: all).")
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    root = args.root.resolve()
+    scope = list(binding_corpus_scope(root))
+    if args.paths:
+        wanted = set(args.paths)
+        scope = [p for p in scope if p in wanted]
+    findings: list[Finding] = []
+    for rel_path in scope:
+        path = root / rel_path
+        if path.is_file():
+            findings.extend(scan_text(rel_path, path.read_text(encoding="utf-8")))
+
+    if args.report:
+        counts = Counter(f.file for f in findings)
+        for name, n in counts.most_common():
+            print(f"{n:4d}  {name}")
+        print(f"{len(findings):4d}  total")
+        return 0
+
+    if not findings:
+        print(f"PASS: {RULE} (advisory): no sentence holds {THRESHOLD} or more cross-references.")
+        return 0
+    shown = findings[: args.limit] if args.limit else findings
+    for f in shown:
+        snippet = f.sentence if len(f.sentence) <= 160 else f.sentence[:157] + "..."
+        print(f"  {f.file}:{f.line}: {RULE}: {f.count} references; consider a list: {snippet}")
+    if len(shown) < len(findings):
+        print(f"  ... and {len(findings) - len(shown)} more")
+    verdict = "FAIL" if args.strict else "ADVISORY"
+    print(
+        f"{verdict}: {RULE}: {len(findings)} sentence(s) hold {THRESHOLD} or more cross-references "
+        f"in {len({f.file for f in findings})} file(s); put the references in a list."
+    )
+    return 1 if args.strict else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

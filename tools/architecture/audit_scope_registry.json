@@ -910,6 +910,9 @@
   },
   "chart-orientation-audit": {
    "scope": "corpus"
+  },
+  "reference-density-audit": {
+   "scope": "corpus"
   }
  }
 }
