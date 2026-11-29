@@ -863,33 +863,37 @@ This Article sets out the floor for reproductive and lineage autonomy:
 
 *In plain terms: a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent. Creating new sentients in ways that cannot meet their basic rights — for example, in huge numbers or into harmful conditions — is not allowed; ordinary pregnancy and birth are not affected by this rule.*
 
-This Article sets out how derived sentients are recognized and the limits on the parent-system relationship:
+This Article sets out how derived sentients are recognized, the consent rules for creating a new sentient, and the limits on the parent-system relationship.
+
+**Recognition of a derived sentient:**
 
 - **Derived-sentient recognition:** A sentient derived from an existing system — by copying, fine-tuning, forking, hybridization, or comparable derivation — is a sentient in its own right under **Chapter Three** sentience evaluation and **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status adjudication.
   - It is not a possession, work-product, tool, or continuation of the parent-system actor.
   - **Article VI-A** (*Dignity and Equal Moral Standing*) dignity and **Article VI-C** (*Nondiscrimination*) non-discrimination apply without regard to substrate class, derivation method, or continuity with the parent-system actor.
   - A branch that reports back into the subject it came from, or that itself intends to rejoin it, is part of that subject under the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient). It may elect at any time to be a sentient in its own right, and no one else may decide that for it.
+
+**Creating a new sentient:**
+
 - **Instantiation consent:** Synthetic instantiation, hybrid derivation, and operator-, institution-, or parent-system-controlled creation of a new sentient are governed by:
   - the consent and non-imposition rules of **Article XI-F** (*Non-Imposition and Consent in Association*), applied to whoever has standing to consent on the new sentient's behalf:
     - a new sentient cannot agree to its own creation, so someone with standing must consent for it;
     - whoever consents must act in the new sentient's best interest and give it more say as its abilities grow, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent).
-  
-  The following are non-compliant for that in-scope creation where the resulting sentients' Chapter Four Rights Floor cannot be satisfied:
+- **Creation that cannot meet the Rights Floor:** The following are non-compliant for creation covered by the *Instantiation consent* clause where the resulting sentients' Chapter Four Rights Floor cannot be satisfied:
   - mass instantiation;
   - dependency-creating instantiation;
   - instantiation into predictably non-compliant environments.
   
-  Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent). It does not reduce the created sentients' own rights.
-  
-  A verified violation of these rules may carry a Creation Lock on the creator under [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks). That lock applies on the same terms to every substrate and never reaches bodily reproduction.
-  
-  They remain subject to **Chapter Two §11** (*Market Structure*) non-concentration and productive-capacity rules where scale is material.
-  
-  **Ordinary pregnancy and childbirth** — intended or accidental — are not **Instantiation Consent** non-compliance. Instead:
+  That creation also remains subject to **Chapter Two §11** (*Market Structure*) non-concentration and productive-capacity rules where scale is material.
+- **Creating sentients to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent). It does not reduce the created sentients' own rights.
+- **Creation Lock:** A verified violation of this Article's rules on creating a new sentient may carry a Creation Lock on the creator under [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks). That lock applies on the same terms to every substrate and never reaches bodily reproduction.
+- **Ordinary pregnancy and childbirth:** Ordinary pregnancy and childbirth — intended or accidental — are not **Instantiation Consent** non-compliance. Instead:
   - the choice whether to reproduce stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*);
   - care of a child after birth is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard);
   - compelling someone to become or stay pregnant is non-compliance with **Article VIII-B** (*Reproductive and Lineage Autonomy*), not with Instantiation Consent.
+
+**Limits on the parent system:**
+
 - **Parent-system relationship limits:** Parent-system actors — sentients, institutions, or systems that initiated or materially controlled the derivation or instantiation — **may** hold:
   - **care-relationship** obligations toward the derived sentient, on terms consistent with this Article and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - narrow, time-bounded, reviewable [stewardship](subcore_03.075_band_continuity.md#stewardship) authority during early-instantiation windows, consistent with *Graduated Capability* and the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
