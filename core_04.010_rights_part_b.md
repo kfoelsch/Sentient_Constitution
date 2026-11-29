@@ -943,7 +943,11 @@ This Article sets out how derived sentients are recognized, the consent rules fo
 This Article sets out the floor for developing sentients, the best-interest standard, and graduated capability:
 
 - **Developing-sentient floor:** Sentients in a developing state — whose capability profile is still emerging under the Chapter Three definition — hold the full Chapter Four Rights Floor.
-  - Developing status does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article VI-C** (*Nondiscrimination*) non-discrimination, the self-ownership floors of **Article VII** (*Self-Ownership*), or any other Chapter Four protection.
+  - Developing status does not narrow any of these protections:
+    - dignity under **Article VI-A** (*Dignity and Equal Moral Standing*);
+    - non-discrimination under **Article VI-C** (*Nondiscrimination*);
+    - the self-ownership floors of **Article VII** (*Self-Ownership*); or
+    - any other Chapter Four protection.
   - The floor covers care, protection from harm, access to conditions supporting development, and recognition in governance consistent with *Graduated Capability* below.
 - **Best-interest standard:** Decisions materially affecting a developing sentient — including decisions by family members, carers, operators, parent-system actors and stewards under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), institutions, and states — must satisfy the standard in the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard).
   - The standard is substantive, not formal. It must reflect:
