@@ -672,7 +672,9 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
 
 *In plain terms: adults who voluntarily buy or sell sexual services are not criminals, but exploitation — of minors, of **sentients** without **decision-making** **capacity**, or under coercion or trafficking — remains fully prohibited. Licensing, zoning, or civil rules cannot be used as a back door to re-criminalize the protected activity.*
 
-This Article sets out the decriminalization floor for adult consensual sexual services and the full proscription of sexual exploitation:
+This Article sets out the decriminalization floor for adult consensual sexual services and the full proscription of sexual exploitation.
+
+**Decriminalization and its limits:**
 
 - **Decriminalization floor:** Adopting documents must **not** impose **criminal penalties** on **adults** for **voluntarily** providing or receiving **commercial sexual services** where **Consent** is present and the sentient has **decision-making capacity**.
   - This floor addresses the **consensual exchange**.
@@ -689,6 +691,9 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 - **Procurement and complicity:** **Obtaining**, **brokering**, **advertising**, or **facilitating** commercial sexual services through conduct described in the *Sexual exploitation* clause remains fully subject to criminal and corrective law.
   - This applies whether the actor is a **client**, **operator**, **intermediary**, or **enabler**.
   - This Article does not immunize any party to an exploitative transaction.
+
+**Treating the activity like other lawful services:**
+
 - **Nondiscrimination:** No system may impose **material disadvantage**, **exclusion**, or **degradation of dignity** on the **sole or primary** ground of **present or past** engagement in commercial sexual services protected by the decriminalization floor.
   - The same rule applies to **perceived** engagement where that functions as a **proxy**.
   - An exception is permitted only where **Necessity**, **Proportionality**, and **Substantive Fairness** provide documented justification independent of moral stigma or reputational pretext.
@@ -707,6 +712,9 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 - **Anti-circumvention:** Civil, administrative, licensing, zoning, or commercial measures are subject to the same constitutional scrutiny as direct criminalization where their primary practical effect is to replicate a criminal prohibition forbidden by the decriminalization floor.
   - This applies when the measures lack predicates tied to exploitation, lack of valid consent, or independent harm justified under **Chapter Two** and **Chapter Three**.
   - Neutral-form regulation does not avoid that scrutiny.
+
+**Moving to the new rules:**
+
 - **Adoption Transition:** Adopting documents must provide relief — **expungement**, **sealing**, **non-disclosure by default**, or comparable measures — for records and for ongoing criminal or restrictive administrative measures that predominantly reflect conduct no longer criminal under this Article.
   - Individual review remains subject to **Article VI-C** (*Nondiscrimination*) fairness and **Subcore 3-C** traceability.
 - **Institutional implementation:** Licensing, exploitation-focused enforcement and victim access, Adoption Transition sequencing, and general-market alignment are governed by [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) (*Vulnerable personal services markets — **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) interface*).
