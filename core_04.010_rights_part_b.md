@@ -1980,7 +1980,9 @@ This Article sets out the right to form institutions and enterprises, the authen
     - the institution or enterprise the gate concerns;
     - for an outstanding lock, a successor (see *What counts as a successor* below);
     - for a gate on a sentient, a controlled entity or nominee-held form through which the sentient would hold the gated authority; or
-    - for a lock on an Operating Party, any other entity that lock's gated pathway reaches. Under a Dissolution Reformation Lock, that includes an Operating Party that is one operation with the dissolved one under the common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
+    - for a lock on an Operating Party, any other entity the lock covers. For the lock on a dissolved Operating Party (the Dissolution Reformation Lock), that includes any Operating Party that is really one operation with the dissolved one. The common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) decides that. It asks whether either of these is true:
+      - the same sentients, office, or Operating Party can direct or override what both do; or
+      - both run the same activity as parts of one service.
   - **Forming is not holding authority:** Forming an Operating Party does not lift a gate. A sentient under an outstanding lock or an Interim Hold still may not take or exercise authority in it that the lock's gated pathway or the Interim Hold covers.
   - **Under an Interim Hold:** An Interim Hold does not bar forming a successor. It bars moving the held authority into one, as *Grounds for an Interim Hold* states.
 
