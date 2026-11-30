@@ -233,9 +233,14 @@ Where more than one type applies, the **most-restrictive** applicable protection
 
 This rule applies to **core personal data**: the Type I contact and location information and persistent device and advertising identifiers named in [§10.5 Type I: Identity and Attribution Data](#105-type-i-identity-and-attribution-data), and the Type H purchase, payment, browsing, search, reading, viewing, listening, location, movement, contact-list, social-graph, and device and app histories, and the inferences, scores, classifications, and audience segments derived from them, named in [§10.4 Type H: Historical, Relational, Transactional, and Participation Data](#104-type-h-historical-relational-transactional-and-participation-data). It applies wherever the data came from, including public records, directories, scraping, and earlier publication ([§3 Determination of Classification](#3-determination-of-classification), [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
 
+**What a holder may not do:**
+
 - **No sale or trade:** No holder may sell, license, trade, or exchange core personal data for money, services, or any other value. [§10.13.1 What Can Be Granted](#10131-what-can-be-granted) already keeps it out of a commercial grant. This rule closes every other route to sale.
 - **No acquisition for resale or compilation:** No system may acquire, collect, or hold core personal data about sentients in order to sell, license, or disclose it onward, or to compile it into a stock or profile for others to use. That is data brokerage, and it is barred whatever the source of the data.
 - **No transfer as an asset:** Core personal data does not pass as a business asset. A merger, acquisition, reorganization, sale of a business, or insolvency sale does not move it to the successor or buyer. A successor may keep what it needs to keep serving a sentient who stays with it, after notice and a fair chance to leave and have the data deleted. Everything else is deleted or returned to the sentient. A successor that takes data without this takes it under every limit that bound the seller.
+
+**Disclosure, consent, and sharing:**
+
 - **Disclosure to serve the sentient:** A holder may disclose core personal data to another party only as far as needed to serve the sentient, at the sentient's direction or with consent that meets the shared consent-integrity standard above, and for a purpose named when it is given. A courier receives the delivery address. A payment processor receives payment details. The recipient:
   - uses it only for that purpose;
   - keeps it no longer than the purpose needs; and
@@ -251,6 +256,9 @@ This rule applies to **core personal data**: the Type I contact and location inf
   - the sentient it concerns is told, may contest it, and has a wrong indicator removed;
   - it expires; and
   - it is never the only ground for denying Rights-Floor access, and access to the shared set is never sold.
+
+**What the rule reaches:**
+
 - **No workaround:** Intermediaries, affiliates, subsidiaries, and data that has been de-identified but can be re-identified do not escape this rule ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle)).
 - **Aggregates:** Statistics and counts with no identified sentient or persistent identifier behind them are not core personal data, and this rule does not bar them. Data that can be re-identified is not an aggregate.
 - **What it does not bar:** Disclosure to a forum, auditor, or authority under a justified, documented override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), and the handling each type already allows for its own justified purpose. An override never authorizes sale or compilation for onward private use.

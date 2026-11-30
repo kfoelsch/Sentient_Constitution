@@ -256,12 +256,17 @@ This Article sets out how standing differs from competency bars, competency clea
 
 This Article sets out the contestability and proportionality limits on standing restrictions:
 
+**What a decision on standing may rest on:**
+
 - **Verified-input gate and record contestability:** Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from axis-pure **contribution Standing Records** or **violation Standing Records** under [Subcore 10-B — §4 Question 1 — What Happened?](subcore_10.020_standing_assessment.md#4-question-1--what-happened). Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply violation nature or contribution nature for standing by themselves (rule owned by [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)).
   - Every Standing Record must state how to challenge it, which forum or authority reviews it, and the conditions for correction, restoration, expiration, or scheduled review under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
   - Linked contribution and violation records must cross-reference one another where required, remain auditable and open to challenge, and must not collapse into a merged score, blended merits answer, or undifferentiated standing label.
 - **Pluralism and contestability:** Evaluations of standing must remain pluralistic, auditable, transparent enough for meaningful review, and contestable.
   - No single authority, dataset, reputation channel, or opaque algorithmic system may unilaterally determine standing in a manner that forecloses meaningful review.
   - Eligibility criteria, competency bars, competency clearances, standing locks, and positive standing recognition must remain contestable, reviewable, and non-monopolistic, and remain subject to continuous audit under this Article and designated implementation text.
+
+**Forums and review:**
+
 - **Forum supervision and record challenge:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forum families supervise accessible challenge and, when the facts are verified under Subcores 3-A to 3-C, may (rule owned by [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)):
   - **open, update, or correct** Standing Records under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents); or
   - **set a bad record aside on challenge**.
@@ -282,6 +287,9 @@ This Article sets out the contestability and proportionality limits on standing 
   - provide a **working path** to challenge the decision, get it reviewed, fix what is wrong, and ask for another look.
 
   While a challenge is pending, any temporary limits must stay only as broad — and only as hard to undo — as safety, integrity, or fair process actually require.
+
+**Limits on restrictions:**
+
 - **Proportionality:** Restrictions on standing must remain necessary and proportionate under **Necessity**, **Proportionality**, **Article XXI-B** (*Restriction Floors*), and **Article XXI-B** (*Restriction Floors*). How standing locks are fitted to the harm is stated in [Article XX-D](#article-xx-d-violations-and-standing-locks) (*Violations and Standing Locks*).
 - **Rights-Floor minimums and non-foreclosure:** Participant standing, competency bars, competency clearances, and standing locks govern role eligibility and gated pathways only. They must not:
   - suspend, waive, extinguish, or reduce the **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle);
@@ -547,6 +555,8 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
 
 This Article sets the floors for restrictions. The operating rules live in the chapters named beside each floor.
 
+**What every restriction must meet:**
+
 - **Non-trivial restriction floor:** Non-trivial deprivations and restrictions include limitations on:
   - freedom;
   - access;
@@ -570,6 +580,9 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - indefinite severe restrictions;
   - irreversible restrictive measures where reversible restitution, remediation, or protection is feasible;
   - restrictions lacking auditable re-evaluation triggers.
+
+**Equal dignity and review:**
+
 - **Equal basic rights and dignity:** Restrictions, exclusions, and comparable justice measures must comply with **Article VI** (*Equal Basic Rights*) and the [**Dignity Principles**](core_02.020_interaction_interpretation.md#dignity-principles) (the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) and the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle)) throughout imposition, review, and carrying out of any restriction, containment, or restorative-accountability measure.
 - **Escalation and review:** Affected parties must have access to escalation paths proportionate to impact.
   - Access includes appeal or multi-layer review where material interests are at stake.
@@ -579,7 +592,16 @@ This Article sets the floors for restrictions. The operating rules live in the c
     - practical access to the official record sufficient to use those escalation and review pathways.
 
   Narrow, justified restrictions under **Chapter Two** are the only permissible limit on the above. Forum routing and certification are governed by [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
-- **Imprisonment for violence:** Imprisonment is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)). It must satisfy every floor in this Article, including explicit duration limits, review cadence, and restoration conditions. Sentients who commit verified violence or pose a continuing threat of violence must be imprisoned when imprisonment is necessary to protect others from further harm. Substituting deprivation of life, or failing to impose imprisonment when this floor requires it, is non-compliant. Conditions are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Required imprisonment for verified violence*). Imprisonment for verified anti-constitutional misconduct is governed on the same terms by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — anti-constitutional locks*; imprisonment specialization).
+
+**Imprisonment and custody:**
+
+- **Imprisonment for violence:**
+  - Imprisonment is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)).
+  - Imprisonment must satisfy every floor in this Article, including explicit duration limits, review cadence, and restoration conditions.
+  - Sentients who commit verified violence or pose a continuing threat of violence must be imprisoned when imprisonment is necessary to protect others from further harm.
+  - Substituting deprivation of life, or failing to impose imprisonment when this floor requires it, is non-compliant.
+  - Conditions are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Required imprisonment for verified violence*).
+  - Imprisonment for verified anti-constitutional misconduct is governed on the same terms by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — anti-constitutional locks*; imprisonment specialization).
 - **Conditions of custody and restriction:** <a id="xx-b-conditions-of-custody"></a> While imprisonment, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps:
   - healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and the resources needed to keep operating without degradation;
   - access to counsel, an advocate, or an independent representative for any rights-affecting process;
@@ -594,6 +616,9 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - for synthetic and hybrid sentients, deleting, overwriting, copying, forking, or altering memory, values, or other state-bearing components, or intruding into internal state contrary to **Article VII-A** (*Self-Ownership of Body*) and **Article VII-B** (*Self-Ownership of Mind*).
 
   Stopping a restricted sentient's experience and decision-making is a suspension and follows the **Suspension** floor below.
+
+**Suspension and deprivation of life:**
+
 - **Suspension:** <a id="xx-b-suspension"></a> A suspension is any measure that stops a sentient's experience and decision-making without its consent. Sedation, an induced coma, and pausing or suspending a synthetic or hybrid sentient's operation are suspensions. This floor applies in the same way to every substrate, and it applies while sentience status is contested under **Article VI-B** (*Sentience-Status Adjudication Floor*). Sleep, rest, and time not running that the sentient chooses for itself are not suspensions.
   - **A liberty restriction, and a bridge only:** A suspension is itself a liberty restriction from the moment it starts. It is allowed only where closing pathways, or holding the sentient awake or running in a secure setting, would not prevent serious harm to others. A suspension imposed at once to prevent imminent serious harm is an emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
   - **Clock:** Elapsed time counts in full, even though the suspended sentient does not experience it. This floor adds no second clock table:
@@ -997,6 +1022,8 @@ This Article sets out the grounds for refuge and the duties of receiving regimes
 
 This Article sets out the non-statelessness floor:
 
+**What is guaranteed:**
+
 - **Purpose:** A right is only as real as a regime bound to honor it. Non-Statelessness guarantees that every sentient always has at least one such regime.
   - It is the backstop that keeps the following from ever leaving a sentient with no one responsible for them:
     - the refusals permitted under **Article XXIII-B** (*Refuge from Non-Compliance*);
@@ -1010,6 +1037,9 @@ This Article sets out the non-statelessness floor:
 
   Each function must be real, not merely formal: reachable by the sentient, through a forum that will hear them. This is a **no-zero-regime recognition floor**, and it applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
 - **Recognition is not hosting or citizenship:** Recognition means a regime answers for the three functions above. It does not by itself entitle the sentient to reside in, be hosted by, or hold full political franchise in that regime, consistent with Chapter Three [recognition vs hosting](subcore_03.090_band_participation.md#movement-refuge-recognition-vs-hosting).
+
+**Who answers, and when:**
+
 - **Order of responsibility:**
   - **First in line:** Where an origin, expelling, collapsing, withdrawing, or exiting regime still exists and can recognize the sentient, that regime keeps **primary** recognition responsibility.
   - **Backup:** Where that regime is gone, refuses, or otherwise leaves a gap, shared or federation interim recognition must be arranged consistent with **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxiii-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*), so the sentient never hits zero recognition.
@@ -1018,6 +1048,9 @@ This Article sets out the non-statelessness floor:
 - **Restricted-status recognition:** Where documented anti-constitutional conduct, constitutional hostility, or contempt or repudiation of the constitutional community is present, regimes may impose conditions, monitoring, or restricted status on recognition.
   - These must not extinguish core Rights-Floor, **Redress and Remediation**, and **Procedural Fairness** protections.
   - Restricted status must not be fabricated or applied under a mislabeled basis.
+
+**What is left out:**
+
 - **Out of scope:** This floor does not secure:
   - a preferred citizenship or a choice among regimes;
   - full political franchise beyond baseline Rights-Floor recognition;
