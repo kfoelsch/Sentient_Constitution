@@ -1680,8 +1680,11 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
   - attaches to the act of offering something to others;
   - asks only for verifiable facts about it;
-  - rests on a finding of credible harm; and
-  - passes the four questions in that entry.
+  - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
+  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](subcore_03.090_band_participation.md#commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
+    - no lighter measure would protect those recipients;
+    - the same rule applies to every party making that kind of offer; and
+    - the condition can be contested and reviewed, with the burden on the party that imposes it.
 
   Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
