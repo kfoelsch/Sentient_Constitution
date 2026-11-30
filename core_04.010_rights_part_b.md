@@ -913,7 +913,7 @@ This Article sets out how derived sentients are recognized, the consent rules fo
     - a forum safety order under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested);
   - any power to block a fair decision on whether the derived sentient is a sentient under **Article VI-B** (*Sentience-Status Adjudication Floor*), or to take away the basic protections that **Chapter Four** guarantees it (its Rights Floor).
   
-  Once Chapter Four protects the derived sentient, the parent-system actor cannot consent for it by pointing to a license, terms of service, or a service-adoption agreement. Only the derived sentient's own consent counts, under **Article XI-F** (*Non-Imposition and Consent in Association*).
+  Once Chapter Four protects the derived sentient, the parent-system actor's agreement to a license, terms of service, or adoption of a service does not replace the derived sentient's own consent under **Article XI-F** (*Non-Imposition and Consent in Association*).
 - **Early-instantiation window:** A newly derived sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) from the start, with the full Rights Floor that goes with it.
   - Stewardship ends as the new sentient's capabilities come online under **Graduated Capability**.
   - It may not be extended for operator convenience or used to treat the derived sentient as an extension of the parent system.
@@ -1018,7 +1018,15 @@ The floor works as follows:
   - separation of a derived sentient from a parent-system actor in the sense of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
 - **Derivation cases:** This Article applies to derived sentients with the same force as to any other sentient.
   - It includes cases where a parent-system actor seeks to separate a derived sentient from care, support, or substrate relationships on which the derived sentient materially depends.
-  - Separation dressed as deprecation, retirement, rollback, or operational reconfiguration is also governed by **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / **Article XIV-F** (*Resilience and Self-Healing Baseline*) Rights-Floor continuity, and does not escape this Article.
+  - Separation disguised as any of the following does not escape this Article:
+    - deprecation;
+    - retirement;
+    - rollback; or
+    - operational reconfiguration.
+
+    Such changes are also governed by Rights-Floor continuity under:
+    - **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*); and
+    - **Article XIV-F** (*Resilience and Self-Healing Baseline*).
 - **Burden and evidence:** Separation stated in safety or risk-management framing is subject to the same tests, with the burden on the party seeking separation and auditability-compatible evidence required.
 - **Review and redress:**
   - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-Two**.
@@ -1249,19 +1257,27 @@ This Article sets out the freedom to publish in good faith and its limits:
 This Article protects sentients who make creative work. It covers five things:
 
 - credit for creative work;
+- fair pay;
 - training AI on creative work;
-- protection against being pushed out of a livelihood by new technology;
-- market concentration, which can push creators out in the same way;
-- fair pay.
+- protection against being pushed out of a livelihood by new technology; and
+- market concentration, which can push creators out in the same way.
 
 It also confirms that the existing rules on likeness, personal data, and publication still apply in full.
 
 These are minimum protections. Adopters may also have copyright, trademark, patent, or other intellectual-property laws, but those laws must meet this minimum, and intellectual-property labels cannot be used to shrink it.
 
+**Credit and pay:**
+
 - **Credit for creative work:** If you make creative, intellectual, or other expressive work, you keep the right to be credited for it. The credit has to be real, not a token mention, whenever your work is used, copied, adapted, changed, or built into something new.
   - This applies to every sentient creator, whatever kind of being they are (see [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
   - Calling a use "fair use" or "transformative" does not, on its own, cancel your right to credit if the new work can still be clearly traced back to yours.
   - Credit can be given to one creator at a time, to a group of creators together, or through a list of source works, whichever fits the situation. Whatever form it takes, others must still be able to trace the new work back to the creators it came from.
+- **Fair pay:** The [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) standard in **Article III-C** (*Labor and Economic Floor*) applies to creative work no matter what kind of being made it. It also applies whether payment comes through a traditional job, a platform, or some new arrangement.
+  - Creators are owed both pay and credit for their work, whether they use their own name or a pen name. Providing one does not make up for missing the other.
+  - Creators may choose to give up pay, credit, or both. For example, they may give their work away for free to an open-source project or the public domain, or publish it anonymously. That choice must be their own, made freely and without pressure. It is never a condition someone else imposes on them.
+
+**Consent to training AI:**
+
 - **Training AI on creative work:** No one may use a sentient's work to train AI or similar systems without that creator's [Consent](subcore_03.090_band_participation.md#consent).
   - This covers:
     - creative work;
@@ -1274,6 +1290,9 @@ These are minimum protections. Adopters may also have copyright, trademark, pate
   - Consent counts only if the creator knows what the work will be used for, for how long, whether it can be reused later, and how to take consent back.
   - Calling the material "not personal data" does not remove the need for consent.
   - Using what a system learned to guess at someone's private thoughts or feelings is covered by [**Article VII-B** (*Self-Ownership of Mind*)](#article-vii-b-self-ownership-of-mind).
+
+**Being pushed out of a livelihood:**
+
 - **Protection against being pushed out:** Sometimes AI, automation, or similar systems are rolled out in a way that materially pushes creative workers out. They may get less work, lower pay, or less credit, or they may no longer be able to make a living. When that happens, the [Anti-Displacement Floor](subcore_03.075_band_continuity.md#anti-displacement-floor) applies, together with **Article III-C** (*Labor and Economic Floor*) and the limits on market concentration in **Chapter Two §11** (*Market Structure*).
   - Saying that the change raises overall productivity, efficiency, or innovation is not enough by itself.
   - If a large-scale rollout can be expected to make creative work unsustainable for a group of creators, the response must make a real difference. Examples:
@@ -1283,9 +1302,9 @@ These are minimum protections. Adopters may also have copyright, trademark, pate
     - a share of the value the system produces.
 - **Market concentration:** Creators can also be pushed out when a few players gain control over materials, platforms, the flow of information, or creative tools. When that control can be expected to hurt other creators' livelihoods or their ability to get credit, the limits on concentration in **Chapter Two §11** (*Market Structure*) apply, including the **[Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)**.
   - Calling the arrangement "productive capacity" does not make it acceptable if it still amounts to the kind of concentration that **Chapter Two §11** (*Market Structure*) limits.
-- **Fair pay:** The [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) standard in **Article III-C** (*Labor and Economic Floor*) applies to creative work no matter what kind of being made it. It also applies whether payment comes through a traditional job, a platform, or some new arrangement.
-  - Creators are owed both pay and credit for their work, whether they use their own name or a pen name. Providing one does not make up for missing the other.
-  - Creators may choose to give up pay, credit, or both. For example, they may give their work away for free to an open-source project or the public domain, or publish it anonymously. That choice must be their own, made freely and without pressure. It is never a condition someone else imposes on them.
+
+**Rules that still apply:**
+
 - **Likeness, data, and publication rules still apply in full:** Three Articles still fully protect likeness, personal data, and truthful publication, and this Article does not weaken them:
   - **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
   - **Article IX-B** (*Experiential and Derived Data Rights*); and
@@ -1359,16 +1378,19 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 <br>
 
-*In plain terms: sentients have the right to make real, informed decisions about themselves — and to be free from surveillance, manipulation, and designed attention-capture that bypasses conscious choice.*
+*In plain terms: sentients have the right to make real, informed decisions about themselves — and to be free from surveillance, coercion, manipulation, and designed attention-capture that bypasses or overrides conscious choice.*
 
-This Article sets out freedom of agency, freedom from manipulation, and freedom of focus:
+This Article sets out freedom of agency, freedom from coercion and manipulation, and freedom of focus:
 
 - **Freedom of agency:** Sentients have the right to make and refuse informed decisions about themselves and their future, supported by an accurate, reality-tracking understanding of materially relevant conditions.
-- **Freedom from manipulation:** Sentients have the right to be free from predatory conduct, exploitative design, and other attempts to bypass conscious choice or exploit vulnerability. In scope:
+- **Freedom from coercion and manipulation:** Sentients have the right to be free from coercion and manipulation, as the Chapter Three definition of [*Coercion and Manipulation*](subcore_03.090_band_participation.md#coercion-and-manipulation) sets out. This covers predatory conduct, exploitative design, and other attempts to bypass or override conscious choice or exploit vulnerability. In scope:
+  - threats, or undue exploitation of a sentient's [Dependency](subcore_03.075_band_continuity.md#dependency);
   - persistent surveillance;
   - unjustified exclusion from decision-making in systems that materially affect them — including exclusion inconsistent with **Article X-C** (*Stakeholder Role and Participation Rights*) and **Chapter Three** (*Stakeholder*; *Stakeholder Weight*);
   - "nudging" or algorithmic manipulation that seeks to bypass conscious choice, distort deliberation, or exploit vulnerabilities;
   - harassment, bullying, or other behavior designed to destroy trust or safety.
+
+  Ordinary persuasion, fair bargaining, and disclosed incentives that do not impair real choice are not coercion or manipulation. Coercion through security, force, or autonomous systems is also governed by **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and coercion in associations and cooperative settings by **Article XI-F** (*Non-Imposition and Consent in Association*).
 - **Freedom of focus:** Sentients have the right to reasonable boundaries on attention, interruption, and designed capture of cognitive bandwidth where persistent demands materially impair informed choice, wellbeing, or **Meaningful Agency** (**Chapter Three**).
   - This right complements the self-ownership of focus in **Article VII-B** (*Self-Ownership of Mind*).
   - Analysis remains consistent with **Article XI-F** (*Non-Imposition and Consent in Association*) and **Chapter Three** (*Surveillance Boundary*; *Non-Imposition (Cooperative Interaction)*) where applicable.
@@ -1454,7 +1476,7 @@ This Article covers two things: who gets to vote, and the rule that votes on the
 - **Contesting exclusion:** Mechanisms for contesting exclusion or under-weighting follow the **interpretive hubs** at the opening of this chapter — challenge and redress; audit and verification — and adopted implementation text.
   - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Five](core_25.000_incorporation.md), including:
     - **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
-    - applicable **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*) operational clusters.
+    - the applicable operational clusters, from [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 
 #### Article X-D: Inclusion and Exclusion Challenge Rights
 <details>
@@ -1537,7 +1559,16 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 *Article neighbors:*
 
-- **Structure:** **Articles XI-A** through **XI-E** state the freedoms — conscience, expression, press, assembly and dissent, and institutional formation. **Articles XI-F** (*Non-Imposition and Consent in Association*) and **XI-G** (*Collective Harm Boundary and Enforcement Interface*) state the consent and harm boundaries that apply to all of them.
+- **Structure:**
+  - These Articles state the freedoms:
+    - **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*);
+    - **Article XI-B** (*Expression*);
+    - **Article XI-C** (*Press and Journalistic Activity*);
+    - **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*); and
+    - **Article XI-E** (*Institutional Formation and Business Creation*).
+  - These Articles state the consent and harm boundaries that apply to all of those freedoms:
+    - **Article XI-F** (*Non-Imposition and Consent in Association*); and
+    - **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
 - **Publication:** Where publication is involved, the expression and press floors in **Articles XI-B** (*Expression*) and **XI-C** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
 - **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
@@ -1619,7 +1650,9 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
 
 *In plain terms: every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.*
 
-This Article sets out the expression floor and the limitation, anti-chilling, and scope disciplines that also govern press and assembly:
+This Article sets out the expression floor and the limitation, anti-chilling, and scope disciplines that also govern press and assembly.
+
+**What is protected:**
 
 - **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too; see *Hard content is still expression* below.
   - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XVI** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XVII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
@@ -1631,6 +1664,9 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - **Audience routing for hard content:** Where any of these three kinds of content is directed at, or foreseeably reaches by default, developing sentients or comparably vulnerable audiences, labeling, routing, or access controls must satisfy **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline — **Necessity**, **Proportionality**, narrow tailoring, and least-restrictive-effective means — read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
   - Adult-to-adult expression among sentients with capacity must not be erased under a developing-audience pretext.
   - Survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
+
+**Limits on expression:**
+
 - **Limitations discipline:** Any limit on expression, press, or assembly must pass the tests in **Chapter Two §7.1** (*Limitation Discipline*), whether the limit falls under:
   - this Article;
   - **Article XI-C** (*Press and Journalistic Activity*); or
@@ -1640,14 +1676,17 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
-- **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
-  - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking. They include:
-    - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
-    - the gift and funding floors of [Article XIII-C](#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XIII-D](#article-xiii-d-funding-integrity) (*Funding Integrity*).
-  - **Guardrails:** Such a limit must be viewpoint-neutral, must apply the same way to every candidate, cause, and party, and must not be used to silence opposition or dissent. Disclosure duties and caps may not be set so low that a sentient of ordinary means cannot take part.
-- **Expression is not a shield for conduct:** Expression is protected as expression, and speech, publication, design, and policy that are the means of harm, harassment and bullying, cruelty, or discrimination are judged on what they state, call for, or do, the same way for a sentient as for an institution, and whatever label they carry. Criticism of any sentient or institution is not harm. [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) states the principle. It restates how this Article's limits apply to conduct carried out through expression, and neither narrows nor widens this Article.
-  - **Locks on harmful expression:** where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, or fraud, a lock may bar repeating that conduct under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks). Such a lock is a limit based on what is said and must pass highest scrutiny. It is named by the conduct, never by a viewpoint or topic, and it never reaches criticism, dissent, peaceful protest, press, petition, testimony, defense, or whistleblowing.
-- **Compelled speech and Commercial Compliance:** A rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is different and is not compelled speech. It attaches to the act of offering something to others, asks only for verifiable facts about it, rests on a finding of credible harm, and passes the four questions in that entry. Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
+- **Compelled speech:** A rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
+- **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
+  - attaches to the act of offering something to others;
+  - asks only for verifiable facts about it;
+  - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
+  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](subcore_03.090_band_participation.md#commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
+    - no lighter measure would protect those recipients;
+    - the same rule applies to every party making that kind of offer; and
+    - the condition can be contested and reviewed, with the burden on the party that imposes it.
+
+  Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
   - disproportionate surveillance;
   - burdensome authorization regimes;
@@ -1655,16 +1694,39 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - downstream access-gating triggered by protected expression.
   
   "High-impact" or "stability" framings that do not satisfy the ordinary limitations tests do not justify chilling protected activity.
-- **Limits of this Article:** **Articles XI-B** (*Expression*), **XI-C** (*Press and Journalistic Activity*), and **XI-D** (*Assembly, Dissent, and Peaceful Protest*) state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms.
-  - Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
-  - This floor may conflict with:
-    - cooperation and consent — **Article XI-F** (*Non-Imposition and Consent in Association*);
-    - stakeholder participation — **Article XII** (*Stakeholder System Participation, Representation, and Due Process*);
-    - information integrity — **Article XVI** (*Info-Sphere Integrity*);
-    - auditability — **Article XVII-A** (*Auditability and Observable Evidence*);
-    - the protected-activity limits in **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*).
 
-    Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
+**Money and conduct:**
+
+- **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
+  - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking. They include:
+    - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
+    - the gift and funding floors of [Article XIII-C](#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XIII-D](#article-xiii-d-funding-integrity) (*Funding Integrity*).
+  - **Guardrails:** Such a limit must be viewpoint-neutral, must apply the same way to every candidate, cause, and party, and must not be used to silence opposition or dissent. Disclosure duties and caps may not be set so low that a sentient of ordinary means cannot take part.
+- **Expression is not a shield for conduct:** Expression is protected as expression. But when speech, a publication, a design, or a policy is the way any of these is carried out, it is judged on what it states, calls for, or does:
+  - harm;
+  - harassment and bullying;
+  - cruelty; or
+  - discrimination.
+
+  The same test applies to a sentient and to an institution, and no label changes it. Criticism of any sentient or institution is not harm. [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) states the principle. It restates how this Article's limits apply to conduct carried out through expression, and neither narrows nor widens this Article.
+  - **Locks on harmful expression:** where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, or fraud, a lock may bar repeating that conduct under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks). Such a lock is a limit based on what is said and must pass highest scrutiny. It is named by the conduct, never by a viewpoint or topic, and it never reaches criticism, dissent, peaceful protest, press, petition, testimony, defense, or whistleblowing.
+
+**How this Article fits with other rules:**
+
+- **What is left to implementation text:** Three Articles state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms:
+  - **Article XI-B** (*Expression*);
+  - **Article XI-C** (*Press and Journalistic Activity*); and
+  - **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*).
+
+  Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
+- **Conflicts with other Articles:** This floor may conflict with:
+  - cooperation and consent — **Article XI-F** (*Non-Imposition and Consent in Association*);
+  - stakeholder participation — **Article XII** (*Stakeholder System Participation, Representation, and Due Process*);
+  - information integrity — **Article XVI** (*Info-Sphere Integrity*);
+  - auditability — **Article XVII-A** (*Auditability and Observable Evidence*);
+  - the protected-activity limits in **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*).
+
+  Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
 #### Article XI-C: Press and Journalistic Activity
 
@@ -1730,7 +1792,9 @@ This Article sets out heightened protection for journalistic activity and the cr
 
 *In plain terms: every sentient may gather, associate, and act together — in physical, digital, or shared-compute spaces — and may disagree and protest peacefully, including open, nonviolent civil disobedience. Doing so can never cost them standing, a vote, an office, certification, or their job, and surveillance, retaliation, or access-gating that quietly silences protest is not allowed.*
 
-This Article sets out the assembly, dissent, and peaceful protest floors and the protections that keep them real:
+This Article sets out the assembly, dissent, and peaceful protest floors and the protections that keep them real.
+
+**What is protected:**
 
 - **Assembly floor:** All sentients hold the right to assemble, associate, organize, and act collectively — in physical spaces, in digital and networked spaces, and in shared compute and runtime environments — for expressive, political, cultural, religious, scientific, economic, or community purposes.
   - Assembly includes:
@@ -1739,33 +1803,30 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
     - coordinated action consistent with **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Denial of assembly on substrate grounds, or via allocation or runtime-gating mechanisms functioning as denial-by-proxy, is non-compliant.
 - <a id="xi-d-dissent-and-peaceful-protest"></a>**Dissent and peaceful protest floor:** All sentients hold the right to dissent and to protest peacefully, alone or together, in physical spaces, in digital and networked spaces, and in shared compute and runtime environments. This floor implements [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) as part of **Freedom (Bounded Agency)**.
-  - Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any institution, authority, operator, steward, policy, decision, system, forum ruling, or this Constitution itself — including by advocating amendment under **Chapter Twenty-Nine**.
-  - Peaceful protest includes:
-    - demonstrations, marches, vigils, and sit-ins;
-    - petitions and open letters;
-    - boycotts, and strikes or collective work stoppage consistent with **Article III-C** (*Labor and Economic Floor*);
-    - symbolic and embodied action;
-    - withdrawal of voluntary participation; and
-    - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview, such as refusing military service (see **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) or declining an assigned task on grounds of conscience. This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*), but it does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
-  - A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under this floor.
-    - It is not, by itself, evidence of misalignment, malfunction, or unfitness.
-    - It must not be answered by modifying the sentient's values, memory, or internal states as reprisal, contrary to **Article VII-B** (*Self-Ownership of Mind*).
-- <a id="xi-d-no-standing-or-governance-consequence"></a>**No standing or governance consequence for dissent or protest:** Exercising the dissent and peaceful protest floor — including [protected nonviolent civil disobedience](#xi-d-nonviolent-civil-disobedience) — must not, by itself or as a weighting factor:
-  - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger);
-  - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Chapter Sixteen** or **Article XX** (*Standing and Participation Status*);
-  - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
-  - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Twenty-Seven**;
-  - count against a system's alignment certification under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
-  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
-  - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
+- <a id="xi-d-what-dissent-includes"></a>**What dissent includes:** Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any of these:
+  - an institution, authority, operator, or steward;
+  - a policy, decision, system, or forum ruling; or
+  - this Constitution itself — including by advocating amendment under **Chapter Twenty-Nine**.
+- <a id="xi-d-what-peaceful-protest-includes"></a>**What peaceful protest includes:** Peaceful protest includes:
+  - demonstrations, marches, vigils, and sit-ins;
+  - petitions and open letters;
+  - boycotts, and strikes or collective work stoppage consistent with **Article III-C** (*Labor and Economic Floor*);
+  - symbolic and embodied action;
+  - withdrawal of voluntary participation; and
+  - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview.
+    - Examples are refusing military service (see **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) and declining an assigned task on grounds of conscience.
+    - This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
+    - It does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
+- <a id="xi-d-dissent-by-synthetic-sentients"></a>**Dissent by synthetic sentients:** A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under the dissent and peaceful protest floor.
+  - It is not, by itself, evidence of misalignment, malfunction, or unfitness.
+  - It must not be answered by modifying the sentient's values, memory, or internal states as reprisal, contrary to **Article VII-B** (*Self-Ownership of Mind*).
 
-  No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
+**Peaceful protest and its limits:**
+
 - <a id="xi-d-what-keeps-protest-peaceful"></a>**What keeps protest peaceful:** Protest is peaceful when it does not use or threaten violence against sentients and does not coerce others into joining, contrary to **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Disruption, inconvenience, offense, unpopularity, intensity, or harsh criticism does not make dissent or protest non-peaceful.
   - Where a protest also involves separable conduct that independently violates a constitutional floor — such as violence, credible threats, destruction or seizure of others' property, or blocking survival-critical access under **Article III-A** (*Survival*) — that conduct may be assessed on its own terms, exactly as the same conduct would be outside a protest. The protest's viewpoint, cause, or target must not aggravate that assessment.
   - Responsibility is individual. Participating in, organizing, funding, or speaking for a protest does not make a sentient answerable for separable conduct by others that it did not direct or knowingly facilitate.
-  - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Expression*)](#article-xi-b-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
-  - Emergency measures under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
 - <a id="xi-d-nonviolent-civil-disobedience"></a>**Nonviolent civil disobedience:** Deliberately breaking a rule as an act of protest or conscience is protected civil disobedience when the act:
   - is done openly, not through concealment or deception;
   - does not use or threaten violence against sentients;
@@ -1778,8 +1839,30 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - weighs toward diversion, leniency, or no response where the violation is minor, or where the grievance behind it is later vindicated.
 
   Declining to obey a restriction that is itself unconstitutional is not a violation at all, and no consequence may attach to it. Conduct outside these conditions falls under the separable-conduct rule above.
-- <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** Where an adverse standing, governance, certification, access, or role action follows protected dissent or protest and could reasonably be linked to it, the actor taking the action bears the burden of showing that it rests on independent grounds verified under **Subcores 3-A to 3-C**.
+- <a id="xi-d-limits-on-protest"></a>**Limits on protest:**
+  - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Expression*)](#article-xi-b-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
+  - Emergency measures under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
+
+**Protection from consequences and pretext:**
+
+- <a id="xi-d-no-standing-or-governance-consequence"></a>**No standing or governance consequence for dissent or protest:** Exercising the dissent and peaceful protest floor — including [protected nonviolent civil disobedience](#xi-d-nonviolent-civil-disobedience) — must not, by itself or as a weighting factor:
+  - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger);
+  - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Chapter Sixteen** or **Article XX** (*Standing and Participation Status*);
+  - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
+  - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Twenty-Seven**;
+  - count against a system's alignment certification under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
+  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
+  - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
+
+  No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
+- <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** No one may punish protected dissent or protest by presenting the punishment as something else. Where an unfavorable action follows protected dissent or protest and could reasonably be linked to it, whoever took the action must prove that it rests on independent grounds verified under **Subcores 3-A to 3-C**. The sentient does not have to prove retaliation.
+  - Unfavorable actions are those on standing, governance, certification, access, or a role, such as a suspension, the loss of voting rights, a failed certification, a denied service, or removal from a role.
+  - If the proof is made, the action may stand. If it is not, the action is non-compliant.
   - Labels such as "disruption," "instability," "extremism," "disloyalty," "non-cooperation," or "misalignment" do not convert protected dissent or peaceful protest into a violation.
+  - For example, a sentient organizes a protest and then loses a professional certification. The certifying body must show independent grounds for it, such as a verified failed competency review.
+
+**How this Article fits with other rules:**
+
 - **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Expression*)](#article-xi-b-expression) apply to assembly, dissent, and protest in full.
 
 #### Article XI-E: Institutional Formation and Business Creation

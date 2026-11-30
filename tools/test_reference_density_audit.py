@@ -78,6 +78,38 @@ class ReferenceDensityTests(unittest.TestCase):
         self.assertEqual(scan_text("subcore_04.060_x.md", text), [])
         self.assertEqual(len(scan_text("core_x.md", text.split("\n", 2)[2])), 1)
 
+    def test_slash_joined_titled_pair_flags(self) -> None:
+        line = (
+            "- It is also governed by **Article XIV-E** (*High-Autonomy Systems*) / "
+            "**Article XIV-F** (*Resilience and Self-Healing Baseline*) continuity."
+        )
+        found = scan_text("core_x.md", line)
+        self.assertEqual(len(found), 1)
+        self.assertIn("joined by", found[0].reason)
+
+    def test_slash_between_bare_labels_passes(self) -> None:
+        self.assertEqual(scan_text("core_x.md", "It falls under **Article VII-A / VII-B** (*Self-Ownership*)."), [])
+
+    def test_and_joined_titled_pair_passes(self) -> None:
+        line = "It falls under **Article VII-A** (*Body*) and **Article VII-B** (*Mind*)."
+        self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_listed_pair_passes(self) -> None:
+        text = "It falls under:\n- **Article VII-A** (*Body*); and\n- **Article VII-B** (*Mind*).\n"
+        self.assertEqual(scan_text("core_x.md", text), [])
+
+    def test_range_with_inline_list_flags(self) -> None:
+        line = "**Articles XI-A** through **XI-E** state the freedoms — conscience, expression, press, and assembly."
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
+    def test_range_without_list_or_in_brackets_passes(self) -> None:
+        self.assertEqual(scan_text("core_x.md", "**Articles XI-A** through **XI-E** state the freedoms."), [])
+        self.assertEqual(scan_text("core_x.md", "Part C (Articles XIV–XIX): systems, security, audit, and innovation."), [])
+
+    def test_plural_titled_pair_flags(self) -> None:
+        line = "**Articles XI-F** (*Non-Imposition*) and **XI-G** (*Collective Harm*) state the boundaries."
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
     def test_inline_code_does_not_count(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Use `Article VI-A`, `Article VI-B`, and `Article VI-C` as keys."), [])
 
