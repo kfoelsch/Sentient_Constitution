@@ -40,7 +40,7 @@
   - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
-  - **CJS-25.110** (*Specific joint interlocks and shared abstractions*); **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*).
+  - **CJS-25.110** (*Specific joint interlocks and shared abstractions*); **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)**.
 </details>
 
 <details>
@@ -129,7 +129,7 @@ This file, **CJS-0.110** (*Scope, purpose, and boundary interface*), is the **bi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [CJS-0.110 §0](#cjs-0110-0-purpose-role-and-scope) (*Purpose, Role, and Scope*) purpose of this layer; [Chapter Twenty-Five](../core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) (25.000)incorporation discipline; [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4) combined satisfaction and default reading stack.
-- Downstream: **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*); **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*); **CJS-3.140 §14** (*Operational Clusters*); **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*).
+- Downstream: **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*); **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*); **CJS-3.140 §14** (*Operational Clusters*); **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)**.
 - Read with:
   - **CJS-0.110 §1** (*Section Identifiers and Article References*);
   - References:
@@ -137,7 +137,7 @@ This file, **CJS-0.110** (*Scope, purpose, and boundary interface*), is the **bi
     - **CJS-25.105** (*Drafting contracts and owner-to-CJS seam*),
     - **CJS-3.140** (*oDef Parse Mechanics*), and
     - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
-  - **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*);
+  - **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)**;
   - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
 </details>

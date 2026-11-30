@@ -118,7 +118,7 @@ Domain-layer read-with contracts: apply [Institutions Read-with Pointers](../cor
 
 <br>
 
-*In plain terms: **CJS** connects files without taking over another owner’s rules. When editors revise joint-structure text, keep the full rule in the **primary owner** file (**CS**, **CI**, or **CF** where one of those owns the topic), keep **CJS** pointers short, and keep **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*) cluster citations traceable under **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*).*
+*In plain terms: **CJS** connects files without taking over another owner’s rules. When editors revise joint-structure text, keep the full rule in the **primary owner** file (**CS**, **CI**, or **CF** where one of those owns the topic), keep **CJS** pointers short, and keep **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** cluster citations traceable under **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*).*
 
 Under the identifier and definition-home rules in **CJS-0.110 §1** (*Section Identifiers and Article References*), the **CJS-3.105** (*operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) files remain the operative home for **oDef** clusters.
 

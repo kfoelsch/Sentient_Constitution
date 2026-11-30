@@ -36,7 +36,7 @@
 - [Corpus and Authority Stack](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
 - [Accountability, Contestability, and Collective Accountability Failure](subcore_03.040_apex_accountability_leg.md#accountability)
 
-**CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*) — the operational cluster compass for cross-implementation joint operational terms; read together with this chapter's Tetrad, Aims, and material-stake scaling:
+**CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** — the operational cluster compass for cross-implementation joint operational terms; read together with this chapter's Tetrad, Aims, and material-stake scaling:
 
 - [CJS-3.105 §1 Constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — primary entry for **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*)–**CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) clusters organized by Tetrad leg, Continuity aim, and integrative cross-leg bands
 

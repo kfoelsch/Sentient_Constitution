@@ -191,7 +191,7 @@ Joint abstractions and constitutional non-redefinition discipline: [CJS-0.110 §
     - **CJS-3.140** (*oDef Parse Mechanics*), and
     - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
   - **CJS-25.110** (*Specific joint interlocks and shared abstractions*);
-  - **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*).
+  - **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)**.
 </details>
 
 <details>
@@ -235,7 +235,7 @@ For sequential reading, follow the previous and next links from the [Joint Struc
   - [CJS-0.105 §1](#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
   - **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
   - [CJS-25.105 §8.1](cjs_25.105_drafting_contracts.md#cjs-25105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*);
-  - **CJS-25.110** (*Specific joint interlocks and shared abstractions*); **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*).
+  - **CJS-25.110** (*Specific joint interlocks and shared abstractions*); **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)**.
 </details>
 
 <details>

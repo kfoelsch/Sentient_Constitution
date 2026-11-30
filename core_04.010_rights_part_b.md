@@ -1476,7 +1476,7 @@ This Article covers two things: who gets to vote, and the rule that votes on the
 - **Contesting exclusion:** Mechanisms for contesting exclusion or under-weighting follow the **interpretive hubs** at the opening of this chapter — challenge and redress; audit and verification — and adopted implementation text.
   - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Five](core_25.000_incorporation.md), including:
     - **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
-    - applicable **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*)** (*operational cluster library (oDef)*) operational clusters.
+    - the applicable operational clusters, from [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 
 #### Article X-D: Inclusion and Exclusion Challenge Rights
 <details>
