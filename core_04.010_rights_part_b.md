@@ -1855,15 +1855,11 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
 
   No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
-- <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** Sometimes an unfavorable action follows protected dissent or protest and could reasonably be linked to it. This rule applies when the action concerns:
-  - standing;
-  - governance;
-  - certification;
-  - access; or
-  - a role.
-
-  Whoever takes the action has the burden of showing that it rests on independent grounds verified under **Subcores 3-A to 3-C**.
+- <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** No one may punish protected dissent or protest by presenting the punishment as something else. Where an unfavorable action follows protected dissent or protest and could reasonably be linked to it, whoever took the action must prove that it rests on independent grounds verified under **Subcores 3-A to 3-C**. The sentient does not have to prove retaliation.
+  - Unfavorable actions are those on standing, governance, certification, access, or a role, such as a suspension, the loss of voting rights, a failed certification, a denied service, or removal from a role.
+  - If the proof is made, the action may stand. If it is not, the action is non-compliant.
   - Labels such as "disruption," "instability," "extremism," "disloyalty," "non-cooperation," or "misalignment" do not convert protected dissent or peaceful protest into a violation.
+  - For example, a sentient organizes a protest and then loses a professional certification. The certifying body must show independent grounds for it, such as a verified failed competency review.
 
 **How this Article fits with other rules:**
 
