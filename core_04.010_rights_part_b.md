@@ -1257,19 +1257,27 @@ This Article sets out the freedom to publish in good faith and its limits:
 This Article protects sentients who make creative work. It covers five things:
 
 - credit for creative work;
+- fair pay;
 - training AI on creative work;
-- protection against being pushed out of a livelihood by new technology;
-- market concentration, which can push creators out in the same way;
-- fair pay.
+- protection against being pushed out of a livelihood by new technology; and
+- market concentration, which can push creators out in the same way.
 
 It also confirms that the existing rules on likeness, personal data, and publication still apply in full.
 
 These are minimum protections. Adopters may also have copyright, trademark, patent, or other intellectual-property laws, but those laws must meet this minimum, and intellectual-property labels cannot be used to shrink it.
 
+**Credit and pay:**
+
 - **Credit for creative work:** If you make creative, intellectual, or other expressive work, you keep the right to be credited for it. The credit has to be real, not a token mention, whenever your work is used, copied, adapted, changed, or built into something new.
   - This applies to every sentient creator, whatever kind of being they are (see [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
   - Calling a use "fair use" or "transformative" does not, on its own, cancel your right to credit if the new work can still be clearly traced back to yours.
   - Credit can be given to one creator at a time, to a group of creators together, or through a list of source works, whichever fits the situation. Whatever form it takes, others must still be able to trace the new work back to the creators it came from.
+- **Fair pay:** The [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) standard in **Article III-C** (*Labor and Economic Floor*) applies to creative work no matter what kind of being made it. It also applies whether payment comes through a traditional job, a platform, or some new arrangement.
+  - Creators are owed both pay and credit for their work, whether they use their own name or a pen name. Providing one does not make up for missing the other.
+  - Creators may choose to give up pay, credit, or both. For example, they may give their work away for free to an open-source project or the public domain, or publish it anonymously. That choice must be their own, made freely and without pressure. It is never a condition someone else imposes on them.
+
+**Consent to training AI:**
+
 - **Training AI on creative work:** No one may use a sentient's work to train AI or similar systems without that creator's [Consent](subcore_03.090_band_participation.md#consent).
   - This covers:
     - creative work;
@@ -1282,6 +1290,9 @@ These are minimum protections. Adopters may also have copyright, trademark, pate
   - Consent counts only if the creator knows what the work will be used for, for how long, whether it can be reused later, and how to take consent back.
   - Calling the material "not personal data" does not remove the need for consent.
   - Using what a system learned to guess at someone's private thoughts or feelings is covered by [**Article VII-B** (*Self-Ownership of Mind*)](#article-vii-b-self-ownership-of-mind).
+
+**Being pushed out of a livelihood:**
+
 - **Protection against being pushed out:** Sometimes AI, automation, or similar systems are rolled out in a way that materially pushes creative workers out. They may get less work, lower pay, or less credit, or they may no longer be able to make a living. When that happens, the [Anti-Displacement Floor](subcore_03.075_band_continuity.md#anti-displacement-floor) applies, together with **Article III-C** (*Labor and Economic Floor*) and the limits on market concentration in **Chapter Two §11** (*Market Structure*).
   - Saying that the change raises overall productivity, efficiency, or innovation is not enough by itself.
   - If a large-scale rollout can be expected to make creative work unsustainable for a group of creators, the response must make a real difference. Examples:
@@ -1291,9 +1302,9 @@ These are minimum protections. Adopters may also have copyright, trademark, pate
     - a share of the value the system produces.
 - **Market concentration:** Creators can also be pushed out when a few players gain control over materials, platforms, the flow of information, or creative tools. When that control can be expected to hurt other creators' livelihoods or their ability to get credit, the limits on concentration in **Chapter Two §11** (*Market Structure*) apply, including the **[Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)**.
   - Calling the arrangement "productive capacity" does not make it acceptable if it still amounts to the kind of concentration that **Chapter Two §11** (*Market Structure*) limits.
-- **Fair pay:** The [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) standard in **Article III-C** (*Labor and Economic Floor*) applies to creative work no matter what kind of being made it. It also applies whether payment comes through a traditional job, a platform, or some new arrangement.
-  - Creators are owed both pay and credit for their work, whether they use their own name or a pen name. Providing one does not make up for missing the other.
-  - Creators may choose to give up pay, credit, or both. For example, they may give their work away for free to an open-source project or the public domain, or publish it anonymously. That choice must be their own, made freely and without pressure. It is never a condition someone else imposes on them.
+
+**Rules that still apply:**
+
 - **Likeness, data, and publication rules still apply in full:** Three Articles still fully protect likeness, personal data, and truthful publication, and this Article does not weaken them:
   - **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
   - **Article IX-B** (*Experiential and Derived Data Rights*); and
