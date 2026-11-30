@@ -416,6 +416,8 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 
 This Article sets out the recovery baseline, from detection through root-cause closure:
 
+**What recovery must do:**
+
 - **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. This follows [**10 Resilience and Self-Healing Design**](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) in **Chapter Two** and [**Self-Healing**](subcore_03.075_band_continuity.md#self-healing) in **Chapter Three**.
   - The detailed technical rules for how recovery must be built are in the implementation text:
     - [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*);
@@ -428,12 +430,18 @@ This Article sets out the recovery baseline, from detection through root-cause c
     - The only exception is a change that is recorded and traceable to whoever made it under **Article XVII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)) and that, where others are materially affected, comes with proportionate notice, permission, or a handoff they can challenge, consistent with **Chapter Four**;
   - expand its own authority — its permissions, access, or range of actions it may take — beyond what it held before the failure.
 - **When unsure, fail safely:** If it is not clear that an automatic repair will work, the system must stop safely, isolate the problem (quarantine), or hand control over in an orderly way, instead of trying a repair that is only a guess. When the options are otherwise equal, the one that is easiest to undo wins, under the [Reversibility](subcore_03.075_band_continuity.md#reversibility) preference in **Article XXV-B** (*Auditability, Challenge, and Reversibility Preference*).
+
+**Evidence, rights, and systems that act on their own:**
+
 - **No covering up:** Automatic recovery must not hide, erase, or delay the evidence needed to work out why the failure happened under **Article XXV** (*Root Cause Analysis and Adaptive Response*).
   - Every recovery action, every recovery attempt, and every recovery attempt that was held back or blocked must itself be recorded under **Article XVII-A** (*Auditability and Observable Evidence*), and each can be challenged (see [Contestability](subcore_03.070_band_accountability.md#contestability)).
 - **Rights stay protected in a reduced mode:** When a system is running in a reduced or backup mode, it must still protect the **Chapter Four** Rights Floor. If it cannot, it must escalate the problem openly rather than quietly cut back those protections.
   - Quietly weakening Rights Floor protections in the name of "self-healing" is a violation of this Constitution. Such cases fall under **Article XIV-C** (*Prohibition of False Trust and Misleading Reliance*) (prohibition of false trust) and **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*) (Adoption Transition governance).
 - **Limits on systems that act on their own:** When a high-autonomy system repairs itself, **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) applies.
   - The power to recover may never be used to get around anyone's right to challenge (see [Contestability](subcore_03.070_band_accountability.md#contestability)), challenges under **Article XIV-A** (*Reliability and Trustworthiness Baseline*), or independent checking under **Article XVII** (*Audit, Transparency, and Independent Verification*).
+
+**Closing out a failure:**
+
 - **A workaround is not a fix:** If automatic recovery gets the system running again but a known defect is still in place, the system's status is provisional, not final. It must carry:
   - an open duty to find the root cause under **Article XXV** (*Root Cause Analysis and Adaptive Response*);
   - a disclosed timeline for when the defect is expected to be fixed, under **Article XVII-A** (*Auditability and Observable Evidence*).
@@ -467,6 +475,8 @@ This Article sets out the recovery baseline, from detection through root-cause c
 
 This Article covers the exceptional powers of security, intelligence, force, and autonomous coercive systems:
 
+**The floor and its four areas:**
+
 - **What this Article does:** It sets the minimum protections — the Rights Floor — that apply whenever an institution uses these exceptional powers. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
   - **Flourishing:** Sentients must be able to take part in public life, meet with others, speak out, and live their lives without being secretly targeted, hit with arbitrary force, or pushed around by automated systems in ways that override their choices, their dignity, or activity this Constitution protects. Calling something "secret" or "an emergency" does not excuse it from review.
   - **Continuity:** These powers must stay limited over time. Secret information-gathering, deployments of force, and harm done by machines must not slowly become normal — turning into permanent surveillance, emergency powers that never end, or machine violence that no one can review — as institutions grow or after a crisis has passed.
@@ -480,6 +490,9 @@ This Article covers the exceptional powers of security, intelligence, force, and
   - open use of force and military power — **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*);
   - machines that can kill, or can coerce sentients, on their own — **Article XV-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
   - hunting spies, saboteurs, and hostile infiltrators — **Article XV-D** (*Counter-Espionage Limits*), which adds to **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrows it.
+
+**Act Records:**
+
 - **Every use of these powers leaves an official record:** Each decision to approve, carry out, extend, or end a use of these powers is a materially binding act. That includes a surveillance or covert-collection order, opening or extending a counter-espionage investigation, a deployment or use of force, and putting an autonomous lethal system or coercion tool into use. Each one must have a [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) (**Act Record**) that meets at least the minimum in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). In short, the Act Record must show:
   - what was done, how far it reached, and what authority allowed it;
   - who asked for it, who independently approved it and on what basis, and who keeps the Act Record;
@@ -491,6 +504,9 @@ This Article covers the exceptional powers of security, intelligence, force, and
   - **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
   - **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
   - **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XV-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
+
+**What is outside this Article:**
+
 - **What this Article does not cover — killing as punishment:** This Article does not cover a state, or a similar power, taking someone's life as a punishment or as some other deliberate outcome outside of combat. That is banned outright by **Article XXI-B** (*Restriction Floors*) and by the **Chapter Three** definition of *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*. That ban stands on its own, separate from this Article.
   - Nothing in this Article allows, justifies, widens, or gives a legal basis for such a killing — whether a human, a machine, or a human and machine working together makes the decision.
   - Calling it combat, an emergency, a use of force, a secret operation, or a decision handed to an automated system does not turn a punishment killing into something this Article governs.
@@ -528,6 +544,8 @@ This Article covers the exceptional powers of security, intelligence, force, and
 
 This Article sets out the limits on security, intelligence, and covert power:
 
+**Limits on covert power:**
+
 - **No secret-police or ideological-enforcement power:** No institution, steward, or coordinated body may operate as:
   - a **secret police**;
   - an ideological-enforcement organ;
@@ -553,6 +571,9 @@ This Article sets out the limits on security, intelligence, and covert power:
     - **Chapter Three**;
     - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where applicable.
+
+**Safeguards on covert measures:**
+
 - **Protected-activity shield:** Heightened protection covers:
   - political participation;
   - lawful opposition;
@@ -576,6 +597,9 @@ This Article sets out the limits on security, intelligence, and covert power:
   - parallel domestic bodies.
 - **No hidden internal-state reconstruction:** Security or intelligence functions must not infer, reconstruct, simulate, or represent protected internal states except under the same or stricter constitutional limits that would govern direct access to such data.
   - Behavioral, predictive, or analytic models must not be used to bypass internal-state protections through proxy inference.
+
+**Accountability and remedy:**
+
 - **Secrecy does not erase accountability:** Secrecy may protect only what is necessary to prevent material and unjustified harm from disclosure. It must not erase:
   - auditability;
   - independent review;
@@ -638,6 +662,8 @@ This Article sets out the limits on security, intelligence, and covert power:
 
 This Article sets out the limits on overt force, armed conflict, and military power:
 
+**When and how force may be used:**
+
 - **Overt-force floor:** This Article states the Rights-Floor for overt use of force, armed conflict, and military-power deployment.
   - It applies under **Sentience Non-Exclusion** to both force-users and force-affected sentients.
   - It is the overt-power counterpart to **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) and is read together with it.
@@ -656,6 +682,9 @@ This Article sets out the limits on overt force, armed conflict, and military po
 - **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to heightened review under those provisions.
   - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
   - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
+
+**Conscription, emergencies, and accountability:**
+
 - **Conscription and participation:** Compulsion into combatant status must satisfy ordinary **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline.
   - Compulsion may not turn on **Protected Characteristics** or their material proxies.
   - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
@@ -770,6 +799,8 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 
 This Article sets out the limits on counter-espionage power:
 
+**Coverage and rules:**
+
 - **What this covers:** Detecting, investigating, and stopping espionage, sabotage, and hostile infiltration. That includes insider-threat programs, leak investigations, security vetting, and operations run against a hostile intelligence service, whoever carries them out.
   - These protections apply to every suspect, human or synthetic, member or outsider, under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - Counter-espionage is a form of covert power. **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full. This Article adds to it and never narrows it.
@@ -785,6 +816,9 @@ This Article sets out the limits on counter-espionage power:
   - **Nothing improvised outside the rules:** A measure the protocol does not allow may be used only as an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*). It must be the minimum needed, reversible where possible, recorded at once, independently reviewed, and it ends automatically unless independently approved.
   - **An emergency does not rewrite the rules:** Changing the protocol goes through the same independent approval, and a change applies only going forward.
   - **Discovery is not an emergency:** Finding a spy, a leak, or a security incident does not by itself suspend the protocol.
+
+**Who may be investigated, and vetting:**
+
 - **Suspicion must rest on conduct:** An investigation may open only on specific, recorded facts about a sentient's own conduct. None of the following is enough on its own:
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their stand-ins, including national or ethnic origin, religion, or substrate class;
   - family ties abroad, without more;
@@ -805,6 +839,9 @@ This Article sets out the limits on counter-espionage power:
 - **No loyalty tests:** Security vetting may test only what access to specific protected material actually requires: trustworthiness in handling it, judged by conduct. It must not test political loyalty, belief, or identity.
   - A refusal or loss of access must come with reasons. Where secrecy prevents giving the affected sentient full reasons, an independent reviewer must see them.
   - A refusal or loss of access can be challenged, and it is not itself a penalty or a public mark against the sentient.
+
+**How a suspect is treated:**
+
 - **Suspects keep the full Rights Floor:** Being suspected of espionage does not reduce anyone's rights.
   - **No torture or coercion:** No torture, [Cruelty](subcore_03.070_band_accountability.md#cruelty), threats against family or associates, or coercive questioning. Anything obtained that way is tainted and handled under the *Remedy and taint rule* of **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*).
   - **No secret detention:** No one may be held in secret or cut off from the outside world. Any restriction of liberty is a non-trivial restriction under **Article XXI-B** (*Restriction Floors*), with their review protections and time limits.
@@ -813,6 +850,9 @@ This Article sets out the limits on counter-espionage power:
 - **No killing, no disappearing:** Counter-espionage authority never includes authority to kill, injure, or abduct anyone. Calling someone a spy, a traitor, or an enemy agent never justifies killing as punishment. That remains banned outright under **Article XXI-B** (*Restriction Floors*), as the main text of **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) states.
 - **No punishing those around a suspect:** A suspect's family, community, colleagues, organization, or national or other group may not be punished, watched, or pressured because of what the suspect is thought to have done.
 - **No handing off:** No institution may transfer a suspect to any other body, or share information about them with it, where it is reasonably foreseeable that the other body will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) also applies.
+
+**Systems, deception, and double agents:**
+
 - **Suspected compromised systems:** When a system is suspected of being compromised or of acting for a hostile service, the first response is reversible containment that preserves evidence, under **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*).
   - Where there is credible evidence on the official record that the system may be sentient, only reversible containment that keeps it intact is allowed, and it is treated as a suspect with every protection in this Article, not as faulty equipment. **Article VI-B** (*Sentience-Status Adjudication Floor*) applies.
 - **Deception and double-agent operations:** Feeding false information to a hostile service, or running a double agent, must be allowed by the protocol and independently approved. Such an operation:
@@ -820,6 +860,9 @@ This Article sets out the limits on counter-espionage power:
   - must not create the offense it then investigates, by pushing someone into wrongdoing they were not already set on;
   - must not direct anyone to cause serious harm to others;
   - must stay fully visible to the independent oversight body, even when it is hidden from everyone else.
+
+**Ending and reviewing investigations:**
+
 - **Every investigation ends:** Each investigation has the time limit set by the protocol. Any extension needs independent approval.
   - When an investigation closes without a finding of wrongdoing, the sentient is told once secrecy is no longer justified under **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*), and their official record says they were cleared.
   - Any restrictions on the cleared sentient are lifted, and their access is restored.
@@ -1671,6 +1714,8 @@ This Article sets out copyright-like protection for creative and expressive work
 
 This Article sets out the rules for rewarding inventions, processes, and functional systems:
 
+**Disclosure, term, and fee:**
+
 - **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** and **Article XVIII-A** (*Lifecycle Governance and Environment Separation*).
   - Public disclosure means the first non-confidential release of that description to the public.
   - An invention kept secret earns no exclusion right under this Article.
@@ -1694,6 +1739,9 @@ This Article sets out the rules for rewarding inventions, processes, and functio
   - The fee schedule, including the time estimate and wage rate used, must be published, the same for all users in comparable circumstances, and open to challenge.
   - A fee may not be set so as to price out the always-open uses below.
   - These are outer limits. Every claim must still be proportionate, and may be shorter under the rules below.
+
+**What stays open:**
+
 - **Always-open uses:** In both phases, reward claims are non-compliant where they are used — beyond what is strictly necessary and reviewable — to suppress:
   - repair;
   - safety work;
@@ -1702,6 +1750,9 @@ This Article sets out the rules for rewarding inventions, processes, and functio
   - research;
   - education;
   - migration.
+
+**Systems and fields with stricter rules:**
+
 - **Classification-scaled innovation treatment:** Innovation reward must scale with system class, dependency, and coordination effects under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
   - For **Class A**, **Class B**, and **Class C** systems, access-preserving reward mechanisms are strongly preferred. Exclusion must remain especially narrow, rapidly reviewable, and easy to override where continuity, interoperability, repair, or public-interest implementation is materially implicated. This may include shortening either phase, or starting in the open-licensing phase.
   - Lower-dependency innovation outside those classes may use the full two-phase term where disclosure is real, switching costs are low, and anti-lock-in safeguards remain effective.
