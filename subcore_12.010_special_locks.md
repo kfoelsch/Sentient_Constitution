@@ -137,7 +137,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 #### 3.3 Institutional Authority Standing Lock
 
-*In plain terms: a sentient who used an institution to carry out a violation loses governing, controlling, or owning authority in it and in its look-alikes. The sentient can still work there, be served by it, or form other institutions.*
+*In plain terms: a sentient who used an institution to carry out a violation loses governing, controlling, or owning authority in it and in its look-alikes, and may not form its successor. The sentient can still work there, be served by it, or form other institutions.*
 
 **Trigger:** all three of the following must be true:
 
@@ -167,6 +167,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
     - the institution or enterprise through which the wrongdoing occurred;
     - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the subject would hold the same authority; and
     - other institutions or enterprises with the same function or the same protected subjects, where the verified risk would recur and the lock record names them.
+  - forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)).
   - The lock follows the authority, not the label. A change of name, form, or seat does not take the authority outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
   - forming or leading an institution or enterprise outside the gated pathway;

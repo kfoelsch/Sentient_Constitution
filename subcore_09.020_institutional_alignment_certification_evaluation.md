@@ -194,7 +194,7 @@ Institutional alignment certification is an independent check on how an Institut
 - **Starting and operating:** An Institution forms, publishes its Institutional Charter, begins to exercise authority, and keeps operating without first holding it, and no outcome grants or withholds that right.
 - **Effect of an outcome:** An outcome has only the effects in [Subcore 9-D §4.1 Go-Live for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#41-go-live-for-an-institution).
 - **The only gates in this area:** There are three narrow gates, all in **Article XI-E** (*Institutional Formation and Business Creation*):
-  - an outstanding lock on a named sentient, which attaches to that sentient's authority;
+  - an outstanding lock on a named sentient, which attaches to that sentient's authority and to that sentient forming a successor;
   - an Interim Hold on specific verified facts of misalignment, which also attaches to a named sentient's authority;
   - a lock on an Operating Party itself, which attaches to an Institution only where a lock sits on that Institution, as one does on a dissolved Institution under **CI-12.210 §4** (*Dissolution*).
 
