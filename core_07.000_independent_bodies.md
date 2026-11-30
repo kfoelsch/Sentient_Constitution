@@ -212,7 +212,7 @@ Each entry below names an Independent Body that this Constitution requires of ev
 - **Adding a body every adopter must have:** by amendment under [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity), with an entry here and a subcore file attached to this chapter.
 - **A body one adopter creates for itself:** it follows [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) when it is named as an Independent Body, and its operating rules are adopted implementation text.
 
-**The bodies every adopter has:**
+**Forums every adopter has:**
 
 - **The forum families:** the six forum families of [Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) are each an Independent Body: [Sentient Forums](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums). Their purpose is to decide disputes and review acts under this Constitution, each family for the primary stakes that [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) assigns it. Their operating rules are in [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), Chapter Twenty-Three, and the Corpus Forum files that start from [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*). They guarantee every sentient that:
   - a case goes to the family whose primary stake it is, and no party can choose a friendlier forum;
@@ -220,6 +220,9 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - no one may direct how a case is decided, and no forum member loses a seat, pay, or funding because of a ruling;
   - every ruling is published with its reasons and each panel member's vote; and
   - a forum never judges its own act or its own bias; that goes to an independent backup forum.
+
+**Offices every adopter has:**
+
 - **Electoral Office:** keeps the electorate roll and runs elections, referendums, and public draws. Its operating rules are in [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*). It guarantees every sentient that:
   - every sentient who meets the entitlement rules is on the roll, and can see and correct its own entry;
   - the roll counts residence and subjects by one published rule for every kind of sentient;

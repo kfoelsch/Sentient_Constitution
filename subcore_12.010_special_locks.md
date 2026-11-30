@@ -57,6 +57,8 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 **Trigger:** a verified failure to recuse where recusal was required and impartiality was materially compromised. The lock applies whether or not the violation finding also reaches a Chapter Fourteen designation track.
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - merits;
   - appellate;
@@ -67,8 +69,14 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - reserve;
   - substitute; and
   - materially supporting forum roles across forum families.
+
+**Risk and protected interests:**
+
 - **Risk:** biased adjudication, forum-integrity injury, and recurrence of non-recusal in the same or related forum settings.
 - **Protected subjects or interests:** parties to affected matters and public trust in forum impartiality.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless the complete independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
@@ -92,6 +100,8 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 **Trigger:** a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway — including false or inflated stake claims, coercive participation-weight extraction, vote-buying or comparable influence-buying in binding stakeholder choice, concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - stake-weighted vote;
   - binding stakeholder choice participation;
@@ -101,8 +111,14 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status or recognition that the sentient is materially affected;
   - the **governance-voting** pathway, **Foundational Constitutional Choice**, or comparable legitimacy-mechanism binding collective choice under [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility);
   - Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
+
+**Risk and protected interests:**
+
 - **Risk:** continued capture or distortion of stakeholder voice, false-stake dominance, coerced participation weight, and recurrence of stakeholder-pathway abuse in the same or related domains.
 - **Protected subjects or interests:** affected stakeholders, integrity of binding stakeholder choice, and non-capture of the relevant system, institution, or bounded decision domain.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
@@ -144,6 +160,8 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 - suppressing, burying, or refusing to receive a [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) report made through the institution or enterprise, including an insider's report of a crossing over the line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); or
 - knowingly keeping a misaligned reward received through the institution or enterprise after notice under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - taking or exercising governing, controlling, or owning authority — including any covered office under [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) — in:
     - the institution or enterprise through which the wrongdoing occurred;
@@ -156,8 +174,14 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - the existence or operation of the institution or enterprise itself, which another lawful holder may lead;
   - passive holdings that carry no control, no vote, and no say in appointments, although remedy owed from them stays collectable; or
   - wages for work outside the verified violation, the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
+
+**Risk and protected interests:**
+
 - **Risk:** continued or renewed use of an institution or enterprise to carry out the same wrongdoing, evasion of the lock through nominees and successors, and recurrence in comparable institutions while the violation finding stays unresolved.
 - **Protected subjects or interests:** the sentients the institution or enterprise affects, its workers and stakeholders, the integrity of the formation check and of alignment certification, and the independence of the seats that verify the institution.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
@@ -175,6 +199,9 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - **When the lock can change:** when the independent restoration finding above is made.
   - **Closer scrutiny:** use of an institution to carry out a violation gets a closer look when it was intentional, concealed, repeated, retaliatory, or changed the outcome of a matter.
   - **Risk qualifiers:** if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)).
+
+**Effect and limits:**
+
 - **Gate effect:** While the lock is outstanding, the outstanding-lock gate in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) applies to the gated pathway and no further. The institution or enterprise is not stopped. It must fill the authority again with another lawful holder. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). Where only the grounds for an Interim Hold are met, no lock attaches and the Interim Hold that **Article XI-E** (*Institutional Formation and Business Creation*) provides applies instead ([Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks)).
 - **Honest error:** A statement that is wrong without the subject's knowledge is a defect to log and correct under [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check). It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity alone.
 
@@ -210,6 +237,8 @@ A statement is material when it bears on a fact the forum, verifying authority, 
 
 The lock applies on the same terms as the Forum-Service Standing Lock, whether or not the violation finding also reaches a Chapter Twenty designation track. A knowingly false statement that was not given under oath, affirmation, an equivalent truth-duty, or a stated attestation does not trigger this lock; it goes to ordinary gated-pathway locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - the weight a Standing Record gives the subject's own attestation, declaration, or sworn or affirmed statement without independent corroboration;
   - the seats that decide what is verified: verifying authority, certifier, record custodian, and forum fact-finding roles; and
@@ -219,8 +248,14 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
   - participation as an affected party;
   - governing, controlling, or owning authority in an institution or enterprise, which the Institutional Authority Standing Lock governs on its own integration record;
   - wages for work outside the verified violation, the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
+
+**Risk and protected interests:**
+
 - **Risk:** the same subject's statements again defeating a Standing Record, a verification, or a forum decision, and the chilling of truthful witnesses while a false statement stands uncorrected.
 - **Protected subjects or interests:** parties to the affected matters, those who rely on the Standing Record or certification, and the integrity of verification and forum fact-finding.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
@@ -247,6 +282,8 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 **Trigger:** a final Chapter Fourteen designation for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy.
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - Direct or indirect influence over Class A/B/C systems.
   - Constitutional Forums.
@@ -260,8 +297,14 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
     - contractual vetoes and information chokepoints;
     - data custody, privileged access, and comparable means of functional control.
   - The protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) apply to this lock in full. In particular, this lock does not cut off the challenge, review, appeal, and remedy pathways that the Rights-Floor minimums require, and it adds no other limit on them.
+
+**Risk and protected interests:**
+
 - **Risk:** renewed anti-constitutional influence, capture, or proxy control while ACMD consequences remain unresolved.
 - **Protected subjects or interests:** constitutional order, covered systems, the sentients who depend on those systems, forums, accountability pathways, and parties who would be exposed to renewed influence.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - Restoration is exceptional.
   - Restoration requires:
@@ -307,6 +350,8 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - the order sets the lock on the same two-key decision and records it; and
 - the order records the permanence ground under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment), if the lock rests on one.
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - re-forming, reviving, re-registering, or running the dissolved Chartered Party, under any name or form;
   - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the same activity would go on under the same centre of power; and
@@ -319,8 +364,14 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
   - the receiver, liquidator, or successor that the dissolution order itself names to carry services, records, and challenge pathways forward;
   - the remedy, accounting, and records duties the order sets, which outlast the dissolution; or
   - the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
+
+**Risk and protected interests:**
+
 - **Risk:** the same Operating Party, under the same control, coming back under a new name or form after a forum has found that nothing short of ending it protects others.
 - **Protected subjects or interests:** the sentients the dissolved Chartered Party harmed or endangered, the dependents moved to receivers, and the integrity of the dissolution order and of the forum that made it.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - **Permanent form:** where the order records pervasive anti-constitutional conduct or unremedied Irreversible Harm under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment), nothing runs with time. Passage of time, apology, a resolved cause, prior contribution, capital, a change of holders, or a change of name or form cannot lift the lock by itself. It ends only on a published finding of independent review that the dissolution order was set aside under **CI-19.205 §6** (*Review, Fairness, and Enforcement*) or that material new verified facts show the violation finding it rested on was wrong.
   - **Restorable form:** where the order records neither permanent-lock ground, the lock ends on a published finding of independent review that the cause the order found is resolved, the remedy owed is delivered, the safeguards that would stop a repeat are in place, and a return is safer than continued exclusion for the protected interests. Apology, prior contribution, capital, or a change of name or form cannot satisfy that finding of independent review by itself.
@@ -334,6 +385,9 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
     - it is permanent as to the dissolved Chartered Party, and stays open to correction of an error, as [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) requires; and
     - it is re-reviewed on the integration record at each review interval of the Tier that matches the dissolved Chartered Party's class.
   - **Who can ask for review:** any member, worker, harmed sentient, or good-faith successor, on material new verified facts, at any time.
+
+**Effect and limits:**
+
 - **Gate effect:** While the lock stands, the Operating Party lock gate in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) applies to the dissolved Chartered Party and the entities named above, and to any sentient who would take or exercise governing, controlling, or owning authority in one of them. It does not apply to a different Operating Party. The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
 - **Systems:** For a System, the lock bars re-launching or operating the retired System, or a successor that carries on the same operation under the same steward control. It does not reach state-bearing components held in archive or sealed custody under **CS-4.350 §8** (*Preservation during Adoption Transition*), and it restricts no sentient. Where a credible sentience indicator is on the Sentience-Status Adjudication Record, the lock bars only the steward's relaunch or operation of that System as a service to others, it is never a permanent bar on the System's own existence, and it is reviewed at each review interval of the Tier that matches the System's class.
 - **Former members:** This lock is not a violation finding against any sentient who belonged to the Chartered Party. Where a sentient is separately found responsible, the other locks, [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, and remedy apply to that sentient on their own terms.
@@ -353,6 +407,8 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 The lock is mandatory once its trigger is met, and it applies on the same terms to every substrate. The scope of the lock is calibrated under [Chapter Twelve §4.2 Proportionality and Calibration](core_12.000_violation_consequences.md#42-proportionality-and-calibration). At the least it closes unsupervised care. Neglect short of this trigger follows [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect).
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
@@ -361,11 +417,20 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - supervised contact that the reviewing forum finds safe and in the dependent's best interest;
   - bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*), or other creation of sentients, which only the Creation Lock in [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) may reach on its own integration record; or
   - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
+
+**Limits on the lock:**
+
 - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
 - **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard) governs for the dependent.
 - **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Eighteen §4.4.7 Capacity Locks applies to this lock.
+
+**Risk and protected interests:**
+
 - **Risk:** renewed harm to the same sentient or to another developing or dependent sentient.
 - **Protected subjects or interests:** the harmed sentient, and other developing or dependent sentients in the subject's care or likely to come into it.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - remedy to the harmed sentient is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
   - correction offered on fair terms is completed and independently verified;
@@ -397,6 +462,8 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 The lock is mandatory once its trigger is met, and it applies on the same terms to every substrate. The scope of the lock is calibrated under [Chapter Twelve §4.2 Proportionality and Calibration](core_12.000_violation_consequences.md#42-proportionality-and-calibration). At the least it closes unsupervised control of other sentients' or the public's money. A mistake or shortfall without that knowledge or intent follows [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect).
 
+**What the lock closes:**
+
 - **Gated pathway:**
   - authority to hold, control, approve, or pay out money, funds, or assets that belong to other sentients or to the public, including treasury, custody, trustee, payroll, procurement, grant-making, and signing authority;
   - roles that carry unsupervised access to that money or the power to alter the records of it; and
@@ -407,8 +474,14 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - supervised roles that the reviewing forum finds safe, such as a role with dual control or a set spending limit;
   - recovery of what is owed, which runs under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on its own route: the lock does not freeze or seize the subject's own assets; or
   - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
+
+**Risk and protected interests:**
+
 - **Risk:** renewed taking, concealment, or misuse of money held for other sentients or the public, including through nominees, proxies, or successor accounts and entities.
 - **Protected subjects or interests:** the sentients whose money, pay, or assets the subject could reach, the public purse, the members, workers, and beneficiaries of the institution or enterprise concerned, and the integrity of its financial records and funding decisions.
+
+**Correction and review:**
+
 - **Corrective conditions:**
   - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
   - a full accounting of the money and assets concerned is disclosed and independently verified;
@@ -418,6 +491,9 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - **Debt and means:** Repayment alone does not lift the lock. Inability to repay alone does not keep it in place. Founder status, capital contributed, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
 - **Review route:** independent review, run outside the institution or enterprise concerned and outside any body whose authority the lock limits.
 - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
+
+**Effect and limits:**
+
 - **Gate effect:** While the lock is outstanding, the gated pathway is closed to the subject and no further. The institution or enterprise is not stopped. It must fill the authority again with another lawful holder. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **Honest error:** A statement or account that is wrong without the subject's knowledge is a defect to log and correct. It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from a shortfall alone.
 
