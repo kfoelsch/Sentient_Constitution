@@ -669,7 +669,7 @@ A conditional certification may not rest on a plan that the readiness check did 
 
 The readiness check measures the correction needed. It does not measure the size, age, or wealth of the operator. So:
 
-- **Small, new, or competing operators:** the readiness check may not be used to refuse one that is willing and can be supported ([Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
+- **Small, new, or competing operators:** the readiness check may not be used to refuse one that is willing and can be supported ([Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
 - **Incumbents:** the readiness check applies to them on the same terms.
 
 <a id="44-denial-and-revocation"></a>

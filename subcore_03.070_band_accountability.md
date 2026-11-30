@@ -1216,7 +1216,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (23.000 §4).
 - Downstream:
-  - [**Article XI-E** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation);
+  - [**Article XI-E** (*Locks and Holds on Institutional Authority*)](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (18.000 §4.6);
   - [**Article XX-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_d.md#article-xx-b-contestability-and-proportional-restriction-limits);
@@ -1348,7 +1348,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7) (*covered offices, standing and authenticity checks, and staff safeguards*).
 - Forum test: [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 7).
-- Read with: [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
+- Read with: [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
 
 </details>
 
@@ -3168,7 +3168,7 @@ The following limits also apply:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floors: [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
+- Owner floors: [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
 - Read with: the
   - [Collective Harm Boundary, Harm, and Harassment and Bullying cluster](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying);
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction);
@@ -3254,7 +3254,7 @@ The following limits also apply:
 *In plain terms: freedom of action stops where conduct creates verifiable material harm to another sentient's protected interests or to shared constitutional conditions. Mere offense or preference does not cross this boundary.*
 
 - **What it is**
-  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVI** (*Info-Sphere Integrity*). **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVI** (*Info-Sphere Integrity*). **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](subcore_03.085_band_oversight.md#material-impact) pathway, is not collective harm.
 <a id="collective-harm-boundary-a"></a>
 - **How to measure and assess**
@@ -4715,7 +4715,7 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 - Formation and institutional certification interfaces: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
-- Read with: [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), and [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+- Read with: [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), and [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
 
 </details>
 

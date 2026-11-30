@@ -917,7 +917,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     It cites each System's own certification by link, and it uses the same outcomes, statuses, and reopening discipline as System Alignment Certification.
   - **Out of scope:**
     - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) of any System the Institution runs, which belongs to that System and is never repeated or overridden here;
-    - any permission to form, join, or run an Institution, which [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
+    - any permission to form, join, or run an Institution, which [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
     - forum-to-forum referral and sending for ruling under Chapter Twenty-Two; or
     - a [Standing Record](subcore_03.070_band_accountability.md#standing-record) or any standing effect —
     those sit under their own homes, not under this entry.
@@ -1229,7 +1229,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a new System, which goes live on its own certification, unless it also gives the Institution authority that the Institutional Certification Record does not cover —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
-  - What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority); the wait is stated in **Article XI-E** (*Institutional Formation and Business Creation*); this entry is the Chapter Three meaning only.
+  - What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority); the wait is stated in **Article XI-F** (*Institutional Formation and Business Creation*); this entry is the Chapter Three meaning only.
 <a id="new-material-authority-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

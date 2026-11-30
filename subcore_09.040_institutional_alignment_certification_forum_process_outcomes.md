@@ -71,7 +71,7 @@ Chapter Nine sets what an institution is evaluated on. The institution has every
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-non-capture-safeguards) (*Non-Capture Safeguards*);
   - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXVI-B](core_04.030_rights_part_d.md#article-xxvi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
@@ -169,7 +169,7 @@ A forum host, a certifying body, an Institutional Certification Record office, a
   - **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*);
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*);
   - **CI-21.205 §1** (*Shared Staffing and Competency Requirement*);
-  - [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 
 </details>
 
@@ -312,13 +312,13 @@ Two points are specific to an Institution:
 
 An Institution that is Not Certified may continue to exist, publish its Institutional Charter, operate, and apply again on the terms of Chapter Nine §4.4 (*Not a Permanent Bar*). It may not exercise new material authority until a recertification clears that authority ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
 
-Not Certified status does not open any of the three narrow gates in **Article XI-E** (*Institutional Formation and Business Creation*):
+Not Certified status does not open any of the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*):
 
 - a lock on a named sentient's authority;
 - an Interim Hold on a named sentient's authority; and
 - a lock on an Operating Party itself. This binds an Institution only where a lock actually sits on it, such as the Dissolution Reformation Lock under **CI-12.210 §4** (*Dissolution*). Not Certified status is not such a lock.
 
-Whether an Operating Party falls outside the right to form, under the Limits in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This Chapter does not decide it.
+Whether an Operating Party falls outside the right to form, under the Limits in [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This Chapter does not decide it.
 
 ---
 
