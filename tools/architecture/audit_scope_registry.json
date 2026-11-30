@@ -913,6 +913,9 @@
   },
   "reference-density-audit": {
    "scope": "corpus"
+  },
+  "structure-density-audit": {
+   "scope": "corpus"
   }
  }
 }

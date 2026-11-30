@@ -1676,7 +1676,15 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
-- **Compelled speech and Commercial Compliance:** A rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is different and is not compelled speech. It attaches to the act of offering something to others, asks only for verifiable facts about it, rests on a finding of credible harm, and passes the four questions in that entry. Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
+- **Compelled speech and Commercial Compliance:** A rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
+
+  A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is different and is not compelled speech. It:
+  - attaches to the act of offering something to others;
+  - asks only for verifiable facts about it;
+  - rests on a finding of credible harm; and
+  - passes the four questions in that entry.
+
+  Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
   - disproportionate surveillance;
   - burdensome authorization regimes;
@@ -1697,16 +1705,20 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 **How this Article fits with other rules:**
 
-- **Limits of this Article:** **Articles XI-B** (*Expression*), **XI-C** (*Press and Journalistic Activity*), and **XI-D** (*Assembly, Dissent, and Peaceful Protest*) state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms.
-  - Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
-  - This floor may conflict with:
-    - cooperation and consent — **Article XI-F** (*Non-Imposition and Consent in Association*);
-    - stakeholder participation — **Article XII** (*Stakeholder System Participation, Representation, and Due Process*);
-    - information integrity — **Article XVI** (*Info-Sphere Integrity*);
-    - auditability — **Article XVII-A** (*Auditability and Observable Evidence*);
-    - the protected-activity limits in **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*).
+- **What is left to implementation text:** Three Articles state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms:
+  - **Article XI-B** (*Expression*);
+  - **Article XI-C** (*Press and Journalistic Activity*); and
+  - **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*).
 
-    Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
+  Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
+- **Conflicts with other Articles:** This floor may conflict with:
+  - cooperation and consent — **Article XI-F** (*Non-Imposition and Consent in Association*);
+  - stakeholder participation — **Article XII** (*Stakeholder System Participation, Representation, and Due Process*);
+  - information integrity — **Article XVI** (*Info-Sphere Integrity*);
+  - auditability — **Article XVII-A** (*Auditability and Observable Evidence*);
+  - the protected-activity limits in **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*).
+
+  Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
 #### Article XI-C: Press and Journalistic Activity
 

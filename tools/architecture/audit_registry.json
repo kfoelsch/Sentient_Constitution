@@ -1024,6 +1024,16 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "structure-density-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false
+    },
+    "structure-density-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }
