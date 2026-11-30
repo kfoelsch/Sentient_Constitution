@@ -158,15 +158,26 @@ Freezing, seizing, taking, and recovering money, funds, and other assets serve [
 
 This section governs any use or threat of physical force, and any carrying out of an outcome where violence is reasonably foreseeable. The full text is in [Subcore 20-A §4 Potential Violence and Force](subcore_20.010_special_enforcement_procedure.md#4-potential-violence-and-force). Its guarantees are:
 
+**Before force:**
+
 - **Who may use force:** only enforcement bodies authorized and trained for it, all bound by this chapter's floors ([Subcore 20-A §4.1 Who May Use Force](subcore_20.010_special_enforcement_procedure.md#41-who-may-use-force)).
 - **Risk check and talking first:** the risk is assessed and de-escalation is tried first. Force is a last resort, no more than the need requires, and stops when the need ends ([Subcore 20-A §4.2 Before Force](subcore_20.010_special_enforcement_procedure.md#42-before-force)).
 - **Trusted voices:** family, friends, or others the sentient trusts may help persuade them to surrender, by their own free choice, screened and guided by a trained negotiator, and never used as leverage or put in danger ([Subcore 20-A §4.2 Before Force](subcore_20.010_special_enforcement_procedure.md#trusted-voices)).
+
+**Limits on force:**
+
 - **Never to collect money:** force is never used only to collect money or assets ([Subcore 20-A §4.3 Limits on Force](subcore_20.010_special_enforcement_procedure.md#43-limits-on-force)).
 - **No killing:** no one is killed to carry out an outcome, and killing is never a justice measure. Force that risks death is used only against an imminent threat of death or serious bodily injury that nothing less could stop in time.
+
+**How force is used and how it ends:**
+
 - **One ladder, lowest first:** force follows one ladder, from presence and containment to indirect means, then non-lethal direct means, before anything that risks injury or death. The same ladder, read for their substrate, applies to sentients that are not biological, with their full state preserved first ([Subcore 20-A §4.4 The Force Ladder](subcore_20.010_special_enforcement_procedure.md#44-the-force-ladder)).
 - **Standoffs move slowly:** in a standoff, the ladder moves one step at a time on one Enforcement Record, with notice before each step, a forum review at every prompt-review interval, and the Standing Record open to contest ([Subcore 20-A §4.5 Pace: Active Attack and Standoff](subcore_20.010_special_enforcement_procedure.md#45-pace-active-attack-and-standoff)).
 - **No one else pays, and no cut is left to kill:** no step reaches anyone but the sentient, and the sentient's welfare is watched so that no cut takes a life ([Subcore 20-A §4.6 Protecting Life and Others](subcore_20.010_special_enforcement_procedure.md#46-protecting-life-and-others)).
 - **Surrender ends it:** every step ends on unarmed surrender, the protected minimum is restored at once, and urgent care is given ([Subcore 20-A §4.7 How It Ends](subcore_20.010_special_enforcement_procedure.md#47-how-it-ends)).
+
+**Review:**
+
 - **A death is reviewed independently:** evidence is preserved, the body that used force does not investigate itself, an independent body reviews the death, and the family is told and supported ([Subcore 20-A §4.8 When Someone Dies](subcore_20.010_special_enforcement_procedure.md#48-when-someone-dies)).
 - **Every use of force is reviewed:** every use or threat of force is recorded and independently reviewed, and anyone hurt is cared for ([Subcore 20-A §4.9 Record, Review, and Care](subcore_20.010_special_enforcement_procedure.md#49-record-review-and-care)).
 

@@ -1975,6 +1975,9 @@ This Article sets out the right to form institutions and enterprises, the authen
     - for a gate on a sentient, its successor, controlled entity, or nominee-held form, through which the sentient would hold the gated authority; or
     - for a lock on an Operating Party, any other entity that lock's gated pathway reaches. Under a Dissolution Reformation Lock, that includes an Operating Party that is one operation with the dissolved one under the common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
   - **Forming is not holding authority:** Forming a different Operating Party does not lift a gate. A sentient under an outstanding lock or an Interim Hold still may not take or exercise authority in it that the lock's gated pathway or the Interim Hold covers.
+
+**Each gate and its safeguards:**
+
 - **Outstanding lock:** While a sentient is subject to an unresolved [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), or other standing lock whose gated pathway is authority over the same kind of institution or enterprise, that sentient may not take or exercise governing, controlling, or owning authority within the lock's gated pathway. The gate reaches only as far as the lock does. It ends when the lock is lifted or narrowed.
 - **Grounds for an Interim Hold:**
   - A forum with jurisdiction may issue an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) on a named sentient's taking or exercising named authority in a named institution or enterprise, where that subsection's ground is met and the facts show that it is more likely than not that the sentient:
