@@ -913,7 +913,7 @@ This Article sets out how derived sentients are recognized, the consent rules fo
     - a forum safety order under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested);
   - any power to block a fair decision on whether the derived sentient is a sentient under **Article VI-B** (*Sentience-Status Adjudication Floor*), or to take away the basic protections that **Chapter Four** guarantees it (its Rights Floor).
   
-  Once Chapter Four protects the derived sentient, the parent-system actor cannot consent for it by pointing to a license, terms of service, or a service-adoption agreement. Only the derived sentient's own consent counts, under **Article XI-F** (*Non-Imposition and Consent in Association*).
+  Once Chapter Four protects the derived sentient, the parent-system actor's agreement to a license, terms of service, or adoption of a service does not replace the derived sentient's own consent under **Article XI-F** (*Non-Imposition and Consent in Association*).
 - **Early-instantiation window:** A newly derived sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) from the start, with the full Rights Floor that goes with it.
   - Stewardship ends as the new sentient's capabilities come online under **Graduated Capability**.
   - It may not be extended for operator convenience or used to treat the derived sentient as an extension of the parent system.
@@ -1384,7 +1384,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 
 - **Freedom of agency:** Sentients have the right to make and refuse informed decisions about themselves and their future, supported by an accurate, reality-tracking understanding of materially relevant conditions.
 - **Freedom from coercion and manipulation:** Sentients have the right to be free from coercion and manipulation, as the Chapter Three definition of [*Coercion and Manipulation*](subcore_03.090_band_participation.md#coercion-and-manipulation) sets out. This covers predatory conduct, exploitative design, and other attempts to bypass or override conscious choice or exploit vulnerability. In scope:
-  - threats, or undue exploitation of a sentient's [Dependency](subcore_03.075_band_continuity.md#dependency), used to force or block a choice;
+  - threats, or undue exploitation of a sentient's [Dependency](subcore_03.075_band_continuity.md#dependency);
   - persistent surveillance;
   - unjustified exclusion from decision-making in systems that materially affect them — including exclusion inconsistent with **Article X-C** (*Stakeholder Role and Participation Rights*) and **Chapter Three** (*Stakeholder*; *Stakeholder Weight*);
   - "nudging" or algorithmic manipulation that seeks to bypass conscious choice, distort deliberation, or exploit vulnerabilities;
