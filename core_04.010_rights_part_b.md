@@ -1702,7 +1702,13 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
     - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
     - the gift and funding floors of [Article XIII-C](#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XIII-D](#article-xiii-d-funding-integrity) (*Funding Integrity*).
   - **Guardrails:** Such a limit must be viewpoint-neutral, must apply the same way to every candidate, cause, and party, and must not be used to silence opposition or dissent. Disclosure duties and caps may not be set so low that a sentient of ordinary means cannot take part.
-- **Expression is not a shield for conduct:** Expression is protected as expression, and speech, publication, design, and policy that are the means of harm, harassment and bullying, cruelty, or discrimination are judged on what they state, call for, or do, the same way for a sentient as for an institution, and whatever label they carry. Criticism of any sentient or institution is not harm. [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) states the principle. It restates how this Article's limits apply to conduct carried out through expression, and neither narrows nor widens this Article.
+- **Expression is not a shield for conduct:** Expression is protected as expression. But when speech, a publication, a design, or a policy is the way any of these is carried out, it is judged on what it states, calls for, or does:
+  - harm;
+  - harassment and bullying;
+  - cruelty; or
+  - discrimination.
+
+  The same test applies to a sentient and to an institution, and no label changes it. Criticism of any sentient or institution is not harm. [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) states the principle. It restates how this Article's limits apply to conduct carried out through expression, and neither narrows nor widens this Article.
   - **Locks on harmful expression:** where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, or fraud, a lock may bar repeating that conduct under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks). Such a lock is a limit based on what is said and must pass highest scrutiny. It is named by the conduct, never by a viewpoint or topic, and it never reaches criticism, dissent, peaceful protest, press, petition, testimony, defense, or whistleblowing.
 
 **How this Article fits with other rules:**
