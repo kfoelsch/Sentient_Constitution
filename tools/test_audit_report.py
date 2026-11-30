@@ -193,6 +193,16 @@ class ExcerptTests(unittest.TestCase):
         self.assertEqual(len(shown), 6)
         self.assertEqual(shown[-1], "AttributeError: no such name")
 
+    def test_advisory_lines_show_only_passing_audits_with_findings(self) -> None:
+        out = "  detail\nADVISORY: RULE-01: 3 list(s).\n"
+        results = {
+            "a-audit": {"rc": 0, "output": out},
+            "b-audit": {"rc": 1, "output": out},
+            "c-audit": {"rc": 0, "output": "PASS: RULE-02.\n"},
+            "a-audit-test": {"rc": 0, "output": out},
+        }
+        self.assertEqual(ar.advisory_lines(results), ["RULE-01: 3 list(s). (make a-audit)"])
+
     def test_excerpt_falls_back_to_the_tail_and_respects_the_limit(self) -> None:
         out = "\n".join(f"line {i}" for i in range(30))
         self.assertEqual(ar.failure_excerpt(out, 3), ["line 27", "line 28", "line 29"])

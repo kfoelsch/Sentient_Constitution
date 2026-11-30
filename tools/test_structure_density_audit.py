@@ -38,11 +38,24 @@ class StructureDensityTests(unittest.TestCase):
         self.assertEqual(self.count("- **First:** x <!-- structure-density: keep -->\n" + run(9)), 0)
         self.assertEqual(scan_text("doc_architecture.md", run(9)), [])
 
-    def test_overlong_provision_flags_unless_it_has_sub_items(self) -> None:
+    def test_overlong_provision_flags_with_or_without_sub_items(self) -> None:
         line = "- **Rule:** " + "word " * (WORDS + 1) + "\n"
         self.assertEqual(scan_text("core_x.md", line)[0].words, WORDS + 2)
-        self.assertEqual(self.count(line + "  - sub-item.\n"), 0)
+        self.assertEqual(self.count(line + "  - sub-item.\n"), 1)
         self.assertEqual(self.count("- **Rule:** " + "word " * 50), 0)
+
+    def test_overlong_sub_item_flags_at_any_depth(self) -> None:
+        long = "word " * (WORDS + 1)
+        for indent in ("  ", "    "):
+            found = scan_text("core_x.md", f"- **Rule:** Text.\n{indent}- {long}\n")
+            self.assertEqual([(f.words, f.provisions) for f in found], [(WORDS + 1, 0)])
+        self.assertEqual(self.count("- **Rule:** Text.\n  1. " + long), 1)
+        self.assertEqual(self.count("- **Rule:** Text.\n  - " + long + "<!-- structure-density: keep -->"), 0)
+        self.assertEqual(self.count("- **Rule:** Text.\n  - " + "word " * WORDS), 0)
+        self.assertEqual(self.count("<details>\n- x\n  - " + long + "\n</details>\n"), 0)
+
+    def test_link_targets_are_not_counted(self) -> None:
+        self.assertEqual(self.count("- **R:** Text.\n  - " + "[word](file-a-b.md#c-d) " * 100), 0)
 
 
 if __name__ == "__main__":

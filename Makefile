@@ -619,7 +619,7 @@ reference-density-audit:
 reference-density-audit-test:
 	$(PYTHON) tools/test_reference_density_audit.py
 
-# STRUCTURE-DENSITY-01 (advisory): a long list of labeled provisions with no group headings, or one overlong provision with no sub-items. Prints findings and exits 0.
+# STRUCTURE-DENSITY-01 (advisory): a long list of labeled provisions with no group headings, or one overlong provision or sub-item. Prints findings and exits 0.
 structure-density-audit:
 	$(PYTHON) tools/structure_density_audit.py --root .
 
@@ -781,6 +781,7 @@ regression:
 		record-kind-audit \
 		record-kind-audit-test \
 		reference-density-audit-test \
+		structure-density-audit \
 		structure-density-audit-test \
 		scope-qualified-audit \
 		scope-qualified-audit-test \

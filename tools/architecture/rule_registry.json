@@ -553,7 +553,7 @@
     {
       "id": "STRUCTURE-DENSITY-01",
       "legacy_ref": "structure density",
-      "summary": "Advisory: an unbroken list of 8 or more labeled provisions, or of 5 or more with 25 or more list items counting sub-items, should be grouped under bold labels; a labeled provision of more than 120 words with no sub-items should be broken up. <!-- structure-density: keep --> opts a line out. Prints findings and exits 0.",
+      "summary": "Advisory: an unbroken list of 8 or more labeled provisions, or of 5 or more with 25 or more list items counting sub-items, should be grouped under bold labels; a labeled provision, or a sub-item at any depth, of more than 120 words should be broken up. <!-- structure-density: keep --> opts a line out. Prints findings and exits 0.",
       "make_target": "structure-density-audit",
       "status": "advisory"
     },
