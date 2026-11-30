@@ -360,7 +360,9 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - **Gated pathway:**
   - re-forming, reviving, re-registering, or running the dissolved Chartered Party, under any name or form;
   - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the same activity would go on under the same centre of power; and
-  - any Operating Party that is one operation with any of them under the common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
+  - any Operating Party that is one operation with any of them under the common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality). That is the dissolved operation carrying on, and it is shown by either of these:
+    - the same sentients, office, or Operating Party can direct or override what the new one does and could direct or override what the dissolved one did; or
+    - the new one runs the same activity as the dissolved one, as parts of one service.
   - The lock follows the activity and the control, not the label. A change of name, form, seat, or holder does not take an entity outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
   - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others, so long as it is not one of the entities above and no lock on that sentient bars it;

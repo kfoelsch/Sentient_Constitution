@@ -1922,66 +1922,45 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 <br>
 
-*In plain terms: only three things may block someone from holding power in an institution or business, from forming its successor, or from bringing one back: an unresolved lock on that sentient, a forum's temporary hold on that sentient, or a lock on the institution or business itself, such as the lock that keeps a dissolved one from returning. None of them stops other sentients from starting or running one that is not locked.*
+*In plain terms: only three things may keep someone from holding power in an institution or business, from forming its successor, or from bringing one back: an unresolved lock on that sentient, a forum's temporary hold on that sentient, or a lock on the institution or business itself. None of them stops other sentients from starting or running one that is not locked.*
 
-Every sentient has the right to form and run institutions and enterprises, which [**Article XI-F** (*Institutional Formation and Business Creation*)](#article-xi-f-institutional-formation-and-business-creation) states. This Article sets out the only three gates on that right, what they reach, what they leave open, and their safeguards:
+Every sentient has the right to form and run institutions and enterprises, which [**Article XI-F** (*Institutional Formation and Business Creation*)](#article-xi-f-institutional-formation-and-business-creation) states. Only the **three narrow gates** below may keep someone from holding authority in an institution or enterprise, from forming its successor, or from bringing one back. *Authority* here means authority to govern, control, or own.
 
-**Three narrow gates:** Three gates, and only these three, may stand on who holds authority in an institution or enterprise, on a locked sentient forming its successor, or on the return of an Operating Party that is itself under a lock.
+**Outstanding lock on a sentient:**
 
-- **What a gate reaches:** A gate applies to a named subject, either a sentient or an Operating Party.
-  - **When the subject is a sentient:** The gate applies to that sentient taking or exercising authority to govern, control, or own an institution or enterprise.
-    - If the gate is an outstanding lock, that includes forming a [successor](#what-counts-as-a-successor), even one in which another sentient would hold the authority.
-    - Otherwise, the gate reaches an Operating Party only if the sentient would hold that authority through it, and it is one of these:
-      - the institution or enterprise concerned;
-      - its successor;
-      - an entity that the institution or enterprise controls; or
-      - a form of the institution or enterprise held by a nominee.
-  - **When the subject is an Operating Party:** Only one gate can apply, the lock on the Operating Party itself, and only if a lock is on that Operating Party itself.
-- **What a gate leaves open:**
-  - **For others:** A gate never stops others from forming, running, joining, working in, or being served by an Operating Party that no lock on an Operating Party reaches.
-  - **For the sentient the gate attaches to, and for anyone who formed or ran a locked Operating Party:** A gate never bars a sentient from forming a different Operating Party. An Operating Party is different only when it is none of these:
-    - the institution or enterprise the gate concerns;
-    - for an outstanding lock, a successor (see *What counts as a successor* below);
-    - for a gate on a sentient, a controlled entity or nominee-held form through which the sentient would hold the gated authority; or
-    - for a lock on an Operating Party, any other entity the lock covers. For the lock on a dissolved Operating Party (the Dissolution Reformation Lock), that includes any Operating Party that is the dissolved operation carrying on, even under a new name, form, or holder. The common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) decides that. The two count as one operation if either of these is true:
-      - the same sentients, office, or Operating Party can direct or override what the new one does and could direct or override what the dissolved one did; or
-      - the new one runs the same activity as the dissolved one, as parts of one service.
-  - **Forming is not holding authority:** Forming an Operating Party does not lift a gate. A sentient under an outstanding lock or an Interim Hold still may not take or exercise authority in it that the lock's gated pathway or the Interim Hold covers.
-  - **Under an Interim Hold:** An Interim Hold does not bar forming a successor. It bars moving the held authority into one, as *Grounds for an Interim Hold* states.
+- **Who:** a sentient under an unresolved [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), or other standing lock whose gated pathway is authority over the same kind of institution or enterprise.
+- **What is barred:** taking or exercising authority within the lock's gated pathway. Forming a successor, alone or through others, counts as taking that authority, whoever would hold it. Forming includes funding, designing, or directing the formation.
+- **When it ends:** when the lock is lifted or narrowed. The gate reaches only as far as the lock does.
 
-**Successors of a locked institution or enterprise:**
+**Interim Hold on a sentient:**
 
-- <a id="what-counts-as-a-successor"></a>**What counts as a successor:** For the three gates, an Operating Party is a successor only if at least one of these is shown on verified facts. For a lock on an Operating Party, only the first applies.
-  - **It carries on the locked authority:** it serves the same function or the same protected subjects as the institution or enterprise the lock concerns, and it takes over a material part of that institution's or enterprise's assets, dependents, staff, data, contracts, or control.
+- **Who:** a sentient named in an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) that a forum with jurisdiction issues under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), on facts that make it more likely than not that the sentient is misaligned with the Operating Party's stated purpose or the Constitutional Constraints, or is forming or running it with intent to mislead or harm others.
+- **What is barred:** taking or exercising the named authority in the named institution or enterprise, and moving it into a new one. A hold does not otherwise bar forming one.
+- **When it ends:** as that section states. A hold is not a violation finding, a lock, a Standing Record, or a standing effect.
+
+**Lock on the Operating Party itself:**
+
+- **Who:** an Operating Party under a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks), or an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it, with its successors, controlled entities, and nominee- or shell-held entities.
+- **What is barred:** what the lock's gated pathway names. A dissolved Operating Party may not come back under any name or form, and no sentient may take or exercise authority in one that does.
+- **When it ends:** as the lock's entry states. A dissolution lock is permanent only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm.
+
+**Successors:**
+
+- <a id="what-counts-as-a-successor"></a>**What counts as a successor:** an Operating Party shown on verified facts to meet at least one of these. For a lock on the Operating Party itself, only the first applies.
+  - **It carries on the locked authority:** it serves the same function or protected subjects as the institution or enterprise the lock concerns, and takes over a material part of its assets, dependents, staff, data, contracts, or control.
   - **It is held open for the sentient:** it is arranged so that the sentient can direct it now or take authority in it later, such as by a nominee, option, veto, appointment right, debt, or promise, and that authority is within the lock's gated pathway.
-- **What is not a successor:**
-  - Being in the same trade or field, or hiring former colleagues, is not enough by itself.
-  - These are not successors, so long as the sentient a lock attaches to holds no authority in them and has no arrangement to gain any: one that a forum order creates or approves, an arm's-length buyer, and a workers' cooperative formed by the workers.
-- **Forming a successor despite the lock:** Forming a successor while an outstanding lock bars it is evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
-  - The successor is not closed for that reason. The sentient's authority in it ends, and so does any arrangement to gain authority. It goes on under an independent lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward.
-  - The party that says an Operating Party is a successor bears the burden of showing it, and the Operating Party may keep operating while the forum decides.
+- **What is not enough:** being in the same trade or field, or hiring former colleagues, by itself. Where the locked sentient has no authority and no arrangement to gain any, one that a forum order creates or approves, an arm's-length buyer, and a workers' cooperative formed by the workers are not successors.
+- **Forming one despite the lock:** this is evasion of the lock, with the consequences in [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). The successor is not closed for that reason.
 
-**Each gate and its safeguards:**
+**Protections on all three gates:**
 
-- **Outstanding lock:** While a sentient is subject to an unresolved [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), or other standing lock whose gated pathway is authority over the same kind of institution or enterprise, that sentient may not take or exercise governing, controlling, or owning authority within the lock's gated pathway. The gate reaches only as far as the lock does. It ends when the lock is lifted or narrowed.
-  - **No forming a successor:** While the lock stands, the sentient may not form a successor, alone or through others. That includes funding, designing, or directing its formation, or having another sentient form it on their behalf. For this gate, forming a successor counts as taking authority within the lock's gated pathway.
-- **Grounds for an Interim Hold:**
-  - A forum with jurisdiction may issue an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) on a named sentient's taking or exercising named authority in a named institution or enterprise, where that subsection's ground is met and the facts show that it is more likely than not that the sentient:
-    - is misaligned with the Operating Party's stated purpose or with the Constitutional Constraints; or
-    - is forming or running the Operating Party with intent to mislead others about its purpose, control, interests, or whom it serves, or with intent to harm others.
-  - Misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity).
-  - The hold follows that subsection in full: it is not a violation finding, a lock, a Standing Record, or a standing effect, and it may not rest on mere belief, identity, membership of a group, reputation, dissent that does not itself call for harm or discriminatory treatment of others, or protected reporting.
-  - Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XI-F** (*Institutional Formation and Business Creation*)](#article-xi-f-institutional-formation-and-business-creation).
-  - While the hold lasts, the sentient may not move the held authority into a new institution or enterprise.
-  - The Operating Party goes on under another lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward and does not stop the Operating Party.
-- **Lock on the Operating Party itself:** A lock can sit on an Operating Party and not only on a sentient.
-  - **Which locks:** The [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does so where the final anti-constitutional-misconduct designation names an institution, successor entity, or controlled entity. The [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks) does so on every final dissolution order under **CI-12.210 §4** (*Dissolution*). While an Operating Party is subject to such a lock, the gate bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities.
-  - **A dissolved Operating Party may not return:**
-    - The gated pathway of the Dissolution Reformation Lock is the return of the Operating Party. It, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them under the common-control test may not be re-formed, revived, or run under any name or form, and no sentient may take or exercise governing, controlling, or owning authority in one.
-    - Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, the lock is permanent: time, a resolved cause, or a change of holders cannot lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that the violation finding it rested on was wrong.
-    - Otherwise the lock ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion.
-    - The lock bars no sentient from forming a different Operating Party (see *What a gate leaves open*), and it leaves the receiver or successor that the order names free to carry services forward.
-- **Safeguards on all three gates:** The party that imposes a gate bears the burden of showing that it applies. A gate may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
+- **Reach:** apart from forming a successor, a gate on a sentient reaches only authority held through the institution or enterprise concerned, its successor, an entity it controls, or a form of it held by a nominee.
+- **Others are free:** a gate never stops others from forming, running, joining, working in, or being served by an Operating Party that no lock on an Operating Party reaches.
+- **Forming stays open:** subject to **Article XI-F** (*Institutional Formation and Business Creation*), a gate never bars forming an Operating Party that is not a successor and that no lock on an Operating Party reaches. Forming one does not lift a gate.
+- **Services go on:** the Operating Party goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This does not apply to one whose lock bars its return, but the receiver or successor its dissolution order names stays free to carry services forward.
+- **Burden:** the party that imposes a gate, or says that an Operating Party is a successor, must show it.
+- **Never touched:** a gate may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and may not be used against dissenters, reporters, or worker organizers.
+- **No hold on belief or identity:** a hold may not rest on mere belief, identity, membership of a group, reputation, protected reporting, or dissent that does not itself call for harm or discriminatory treatment of others.
 
 #### Article XI-F: Institutional Formation and Business Creation
 <details>
@@ -2034,7 +2013,7 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
   - commercial enterprises — sole proprietorships, partnerships, corporations, commercial cooperatives, platform-based businesses, and comparable forms — as defined under [Business Creation](subcore_03.090_band_participation.md#business-creation), including the capital access, market entry, and licensing pathways needed to form and run them.
   
   The right covers bringing new institutions into existence, not only taking part in ones that already exist.
-- **Authentic formation:** A sentient may form or run an institution or enterprise only when authentically aligned with its stated purpose. Forming or running one with the intent to mislead others about its purpose, its control, its interests, or whom it serves, or with the intent to harm others, is not allowed, and neither is doing so under an Interim Hold under the Interim Hold grounds stated in *Grounds for an Interim Hold* in [**Article XI-E** (*Locks and Holds on Institutional Authority*)](#article-xi-e-locks-and-holds-on-institutional-authority), which are the only test of this kind.
+- **Authentic formation:** A sentient may form or run an institution or enterprise only when authentically aligned with its stated purpose. Forming or running one with the intent to mislead others about its purpose, its control, its interests, or whom it serves, or with the intent to harm others, is not allowed, and neither is doing so under an Interim Hold under the Interim Hold grounds stated in *Interim Hold on a sentient* in [**Article XI-E** (*Locks and Holds on Institutional Authority*)](#article-xi-e-locks-and-holds-on-institutional-authority), which are the only test of this kind.
   - Intent to harm means intent to cause harm that this Constitution forbids, including discriminatory treatment forbidden under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*). Ordinary competition, lawful criticism, and lawful dissent are not harm in this sense, and a competitor's lawful loss of business does not show it.
   - Intent, whether to mislead or to harm:
     - Intent is found from what the founder or holder verifiably does, how the Operating Party is designed and controlled, what its rewards pay for, and what the sentient has said.

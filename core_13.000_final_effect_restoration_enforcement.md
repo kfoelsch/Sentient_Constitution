@@ -362,6 +362,12 @@ Verified remedy, lock, safeguard, and review obligations remain actionable acros
 
 Forums and implementation systems must be able to look through formal structure to functional control, benefit, continuity, and responsibility. Reincorporation, shells, contractual layering, nominal ownership transfer, asset stripping, record fragmentation, successor relabeling, forum shopping, misuse of confidentiality, and transfer of custody do not erase verified duties. Look-through decisions must remain evidence-based, actor-specific, contestable, proportionate, and reviewable. Where the verified facts warrant, consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions. The Institutional Authority Standing Lock on a sentient who used the institution to carry out a violation is separate from these institution-level consequences and does not replace them.
 
+**Forming a successor despite an outstanding lock.** Forming a [successor](core_04.010_rights_part_b.md#what-counts-as-a-successor) that the outstanding-lock gate in **Article XI-E** (*Locks and Holds on Institutional Authority*) bars, or having another sentient form one, is evasion of the lock. These consequences follow:
+
+- The successor is not closed for that reason. It goes on under an independent lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward.
+- The locked sentient's authority in it ends, and so does any arrangement to gain authority.
+- The party that says an Operating Party is a successor bears the burden of showing it, and the Operating Party may keep operating while the forum decides.
+
 <a id="55-timely-implementation"></a>
 #### 5.5 Timely Implementation
 
