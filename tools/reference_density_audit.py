@@ -39,6 +39,11 @@ reader to work out how the two relate. Put the two references in a short list an
 "and" or "or". A slash between two bare labels ("Article VII-A / VII-B") is not flagged,
 and "and" is not a trigger.
 
+It also flags an Article range in running text followed by an inline list of three or more
+items ("Articles XI-A through XI-E state ... conscience, expression, and press"), and a
+plural "Articles" with two titled cites, the second a bare numeral ("Articles XI-F (*...*)
+and XI-G (*...*)"). A range inside brackets is not flagged.
+
 Advisory: the audit prints its findings and exits 0. ``--strict`` exits 1 when it finds
 any. ``--report`` prints the count per file.
 """
@@ -92,6 +97,31 @@ _CITE_TEXT = re.compile(r"\bArticles?\b|\bChapter\b|\bSubcore\b|§|\b(?:CI|CS|CJ
 _SLASH_PAIR = re.compile(
     r"(?:\*\*[^*\n]+\*\*|\[[^\]\n]+\]\([^)\s]+\))\s*\(\*[^*\n]+\*\)\s*/\s*(?:\*\*[^*\n]+\*\*|\[[^\]\n]+\]\([^)\s]+\))\s*\(\*"
 )
+# An Article range in running text (not in brackets) with a list of three or more items
+# after it: "Articles XI-A through XI-E state the freedoms: conscience, expression, and press".
+_RANGE = re.compile(rf"\bArticles?\s+{_ROMAN}(?:-[A-Z])?\s*(?:through|to|–)\s*(?:Article\s+)?{_ROMAN}(?:-[A-Z])?\b")
+_INLINE_LIST = re.compile(r"[^,;]+,\s+[^,;]+(?:,\s+[^,;]+)*,\s+(?:and|or)\s+\w")
+# "Articles XI-F (*Title*) and XI-G (*Title*)": the second titled cite is a bare numeral.
+_PLURAL_PAIR = re.compile(
+    rf"\bArticles\s+{_ROMAN}(?:-[A-Z])?\s*\(\*[^*\n]+\*\)\s*(?:,|and|or|/)\s*{_ROMAN}(?:-[A-Z])?\s*\(\*"
+)
+
+
+def structure_reason(sentence: str) -> str:
+    """Why a sentence under the threshold should still be a list, or an empty string."""
+    if _SLASH_PAIR.search(sentence):
+        return "two titled references joined by '/'"
+    plain = sentence.replace("**", "")
+    if _PLURAL_PAIR.search(plain):
+        return "plural 'Articles' with two titled cites"
+    plain = re.sub(r"\s*\(\*[^*]*\*\)", "", plain)
+    for match in _RANGE.finditer(plain):
+        before = plain[: match.start()]
+        if before.count("(") <= before.count(")") and _INLINE_LIST.search(plain[match.end() :]):
+            return "an Article range followed by an inline list"
+    return ""
+
+
 _SENTENCE_END = re.compile(r"(?<=[.!?])(?:\*+)?\s+(?=[A-Z*\[(\"“])")
 
 
@@ -102,6 +132,7 @@ class Finding:
     count: int
     refs: tuple[str, ...]
     sentence: str
+    reason: str = ""
 
 
 def _norm(ref: str) -> str:
@@ -171,10 +202,9 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         line = _INLINE_CODE.sub(" ", raw)
         for sentence in split_sentences(line):
             refs = sentence_refs(sentence, own)
-            if _SLASH_PAIR.search(sentence) and len(refs) < THRESHOLD:
-                findings.append(Finding(rel_path, idx, len(refs), ("slash-joined pair",) + tuple(refs), sentence.strip()))
-            elif len(refs) >= THRESHOLD:
-                findings.append(Finding(rel_path, idx, len(refs), tuple(refs), sentence.strip()))
+            reason = "" if len(refs) >= THRESHOLD else structure_reason(sentence)
+            if reason or len(refs) >= THRESHOLD:
+                findings.append(Finding(rel_path, idx, len(refs), tuple(refs), sentence.strip(), reason))
     return findings
 
 
@@ -209,18 +239,18 @@ def main() -> int:
         return 0
 
     if not findings:
-        print(f"PASS: {RULE} (advisory): no sentence holds {THRESHOLD} or more cross-references.")
+        print(f"PASS: {RULE} (advisory): no sentence packs cross-references.")
         return 0
     shown = findings[: args.limit] if args.limit else findings
     for f in shown:
         snippet = f.sentence if len(f.sentence) <= 160 else f.sentence[:157] + "..."
-        what = "two titled references joined by '/'" if f.refs[:1] == ("slash-joined pair",) else f"{f.count} references"
+        what = f.reason or f"{f.count} references"
         print(f"  {f.file}:{f.line}: {RULE}: {what}; consider a list: {snippet}")
     if len(shown) < len(findings):
         print(f"  ... and {len(findings) - len(shown)} more")
     verdict = "FAIL" if args.strict else "ADVISORY"
     print(
-        f"{verdict}: {RULE}: {len(findings)} sentence(s) hold {THRESHOLD} or more cross-references "
+        f"{verdict}: {RULE}: {len(findings)} sentence(s) pack cross-references "
         f"in {len({f.file for f in findings})} file(s); put the references in a list."
     )
     return 1 if args.strict else 0

@@ -1559,7 +1559,16 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 *Article neighbors:*
 
-- **Structure:** **Articles XI-A** through **XI-E** state the freedoms — conscience, expression, press, assembly and dissent, and institutional formation. **Articles XI-F** (*Non-Imposition and Consent in Association*) and **XI-G** (*Collective Harm Boundary and Enforcement Interface*) state the consent and harm boundaries that apply to all of them.
+- **Structure:**
+  - These Articles state the freedoms:
+    - **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*);
+    - **Article XI-B** (*Expression*);
+    - **Article XI-C** (*Press and Journalistic Activity*);
+    - **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*); and
+    - **Article XI-E** (*Institutional Formation and Business Creation*).
+  - These Articles state the consent and harm boundaries that apply to all of those freedoms:
+    - **Article XI-F** (*Non-Imposition and Consent in Association*); and
+    - **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
 - **Publication:** Where publication is involved, the expression and press floors in **Articles XI-B** (*Expression*) and **XI-C** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
 - **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
