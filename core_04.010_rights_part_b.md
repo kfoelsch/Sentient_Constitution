@@ -1960,7 +1960,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
   - [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*).
 
-  The issuers, equivalent routes, fees, and review of a practice licence or practice clearance, and the joint professional practice route, route there too (**CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*)). That text must not be read to narrow this right beyond the two narrow gates and the practice licence and practice clearance.
+  The issuers, equivalent routes, fees, and review of a practice licence or practice clearance, and the joint professional practice route, route there too (**CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*)). That text must not be read to narrow this right beyond the three narrow gates, the practice licence and practice clearance, and the recertification wait for new material authority.
 
 #### Article XI-F: Non-Imposition and Consent in Association
 <details>
