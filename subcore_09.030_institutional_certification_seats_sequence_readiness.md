@@ -78,6 +78,8 @@ This section is how Chapter Twelve applies the [Chapter Six §3 Four-Seat Consti
 
 The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) applies, from the challenge path first through the hand-off to Phases IV and V, with these changes. [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) applies as well, except where this section changes it:
 
+**Who decides each part:**
+
 - **Lead:** An **Integrity** forum leads each certification pass.
   - **Exception:** Chapter Sixteen may assign a different lawful lead for the primary stake.
   - **Record seat:** the lead forum directs the record seat holder and does not hold the record seat on the same act.
@@ -98,6 +100,9 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
     - **Send for ruling:** send it to another forum as a question for ruling and wait for the answer. The matter stays with the lead forum.
     - **Stay:** pause it.
   - **What it may not do:** decide a System's component question in the Institution's certification pass. That question is decided in the System's own certification pass.
+
+**Participation and contest:**
+
 - **Participation, urgent protection, and contest:** Chapter Eight applies in full to an Institution's certification pass, with the System Certification Record read as the Institutional Certification Record.
   - **Participation during review** ([Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review)): the assigned forums give affected sentients practicable, accessible ways to submit evidence and concerns during evaluation and forum review. Every submission goes into the review submissions log kept by the record seat holder.
   - **Who can submit:** the Institution's affected members, workers, users, and communities, current and reasonably foreseeable, are among the affected sentients who must have an accessible way to submit evidence. Chapter Eight identifies them by actual and reasonably foreseeable effects and dependency, including before deployment.

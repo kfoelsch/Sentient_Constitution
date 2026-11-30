@@ -121,10 +121,15 @@ A **competency clearance** is the positive standing-effect result when verified 
 
 Its full text is in [Subcore 11-A — §4 Competency Bars and Clearances in Detail](subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail). Its guarantees are:
 
+**What a bar may ask:**
+
 - **Proportionate bars:** a bar asks only for the readiness the gated pathway needs, scaled to its reach, others' reliance on it, and the foreseeable risk, and informal work meets it on the same standard as a formal credential ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
 - **No gatekeeping:** a bar or clearance process may not become arbitrary gatekeeping, opaque credentialism, prestige screening, insider sponsorship, or a formal-channel monopoly ([Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)).
 - **Trust-sensitive is contestable:** an adopter publishes which gated pathways it treats as trust-sensitive and why, and any sentient affected may challenge that conclusion and the bar before an independent reviewer outside the body that set it.
 - **No bundled clearances:** no one may require clearances from several gated pathways as a joint condition of another role, access, or standing.
+
+**How clearance lasts and reads:**
+
 - **Clearance continues:** once granted and open, clearance stays in force by default. Retesting happens only on published, role-proportionate, contestable standards ([Subcore 11-A — §4.3 Continuity, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
 - **Capacity, not condition:** reassessment after a change in capacity looks at the capacity the role needs now, not at disability or health status, and considers accommodation, support, or a narrower gated pathway before withdrawal.
 - **Readable result:** every clearance result states the outcome, the bar, the evidence, the effect of currentness, the review route, and the reassessment triggers ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).

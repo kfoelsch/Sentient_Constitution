@@ -170,11 +170,16 @@ Any sentient may propose a policy of their own and have the office evaluate it, 
 
 Before any full evaluation, the office screens each proposal against this Constitution. A proposal that plainly conflicts with it is not given a full evaluation:
 
+**What is tested:**
+
 - **What is screened:** whether the proposal conflicts with binding constitutional text, including:
     - the rights of the Chapter Four Rights Floor;
     - access to survival-floor goods and services; and
     - the requirements of the core chapters, read with the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) as that text states them.
 - **What is not screened:** whether the proposal's aim is worth pursuing. The screen tests conflict with binding text, never political preference, and §8 (*Even-Handedness and No Steering*) applies to it in full.
+
+**What the office finds:**
+
 - **Three outcomes:** the office publishes one of these within the **screening period**, which is 10 days from receiving the proposal, on published criteria:
     - **Aligned:** no conflict is found, and the evaluation goes ahead;
     - **In doubt:** a conflict is arguable. The evaluation goes ahead and includes an alignment section that names each provision at issue and the question it raises; and
@@ -185,6 +190,9 @@ Before any full evaluation, the office screens each proposal against this Consti
     - **Revise:** the sponsor may revise the proposal and submit it again for a fresh screen;
     - **Contest:** the sponsor, or any sentient with a [material stake](core_00.000_preamble.md#material-stake) in the proposal, may bring the finding before a Constitutional Forum. If the forum finds the proposal aligned or in doubt, the office evaluates it, and its time limit under §6 (*Timing, Response, and No Veto*) starts from the forum's decision; and
     - **Proceeding anyway:** if the governing authority goes ahead with the proposal, it must answer the screening finding as a material finding under §6 (*Timing, Response, and No Veto*), and the finding is published notice for any constitutional challenge to the policy once adopted.
+
+**Timing, cost, and accuracy:**
+
 - **Emergency measures:** the screen never delays a measure under §4.4 (*Emergency Measures*). It is done with the evaluation before any continuation.
 - **Evaluation at cost:** for a proposal under §4.5 (*Evaluation at Cost*) found not aligned, the requester pays only the published cost of the screen.
 - **Kept honest:** every screen is published with its reasons, and the yearly accuracy report in §10 (*Records, Accuracy, and Challenge*) shows how Constitutional Forums decided the findings brought before them.

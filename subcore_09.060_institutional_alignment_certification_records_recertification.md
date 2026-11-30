@@ -248,12 +248,20 @@ What counts as new material authority is set out in full in [Subcore 9-E §3.1 W
 
 An Institution that decides to take on new material authority must be recertified, and it must wait for the result before it exercises that authority. This is the wait that **Article XI-E** (*Institutional Formation and Business Creation*) states. The procedure is set out in full in [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority). Its guarantees are:
 
+**Opening and waiting:**
+
 - **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority.
 - **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait; what the Institution already does continues; and urgent protection of affected sentients never waits.
+
+**How the authority is cleared:**
+
 - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
 - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
 - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being with interim protection, and the overrun is a forum defect.
 - **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a stay or interim protection.
+
+**Refusal and acting early:**
+
 - **Refusal is narrow:** not clearing is not by itself a denial or revocation of the status the Institution holds, and it may apply again.
 - **Acting early is a finding:** exercising the authority without notice, or before it is cleared, is practice outside the Institutional Charter and reopens review.
 

@@ -437,6 +437,8 @@ A small or informal adopter may place two seats in one office or sentient only w
 
 A business run by a single sentient or a few may place its verify-or-authorize, record, or contest seat with a local cooperative or association of such businesses, or with any other independent relying body. This is not a merger, because the seats stay with separate holders. It is how a business too small to staff four seats still meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement). The same independence rules apply as to any seat placement, together with these rules for the group:
 
+**Independence of the group:**
+
 - **Independent of the business:** The holder is [independent](subcore_03.070_band_accountability.md#independence) of the initiating business. It is outside the business's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and nothing the act decides gives it a stake. A supplier, lender, landlord, or customer that the business depends on is not independent for an act about that dependence, such as a dispute over the supplier's own contract, because the act decides something for them too.
 - **One map for the group:** The group publishes one [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) for the seats it hosts, and each member may adopt it by reference. A member's own map still names its substitute and its independent route.
 - **Serving one another:** Members may serve one another's seats on different acts. Two members may not check each other's acts as a closed pair, and a rotation may not route an act to a holder inside its initiator's control line.
@@ -444,6 +446,9 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - takes the four seats;
   - publishes its own System Charter or Institutional Charter; and
   - keeps an independent route outside itself (another group, a forum, or a public office), so it never judges itself or a member it controls.
+
+**Joining:**
+
 - **No compulsion:** No business is required to join, and no group is the only route.
 - **Admission limits:** A group may refuse or defer an applicant for a reason tied to what the group can serve, so that it is never forced to take on more than it can carry. Such reasons include:
   - **Capacity:** the applicant's expected volume of material acts would use up capacity that existing members rely on. The group may cap the volume it takes from any one member or keep a waiting list;
@@ -456,6 +461,9 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - is not used to shield members from competition or to make the group the only route to a seat in its area;
   - is explained in writing to a refused applicant; and
   - can be contested through the independent route outside the group, because deciding whether to admit an applicant is a materially binding act of the group (see *The group's own acts*, above).
+
+**Cost, leaving, and data:**
+
 - **No trap:** A group's terms may not make the seat a cost the business cannot bear ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
 - **Leaving:** A member that leaves takes its official records with it. The group may not hold them back or make leaving depend on leaving them behind. The group:
   - gives the member a full export of its Act Records and the data in them, in a form the member or a new host can use ([Subcore 4-A §9.2 Continuity-critical collection and exportability](subcore_04.050_data_types.md#92-continuity-critical-collection-and-exportability)), and discloses up front any lawful limit on the export;
