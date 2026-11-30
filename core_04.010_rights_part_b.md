@@ -1378,16 +1378,19 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 <br>
 
-*In plain terms: sentients have the right to make real, informed decisions about themselves — and to be free from surveillance, manipulation, and designed attention-capture that bypasses conscious choice.*
+*In plain terms: sentients have the right to make real, informed decisions about themselves — and to be free from surveillance, coercion, manipulation, and designed attention-capture that bypasses or overrides conscious choice.*
 
-This Article sets out freedom of agency, freedom from manipulation, and freedom of focus:
+This Article sets out freedom of agency, freedom from coercion and manipulation, and freedom of focus:
 
 - **Freedom of agency:** Sentients have the right to make and refuse informed decisions about themselves and their future, supported by an accurate, reality-tracking understanding of materially relevant conditions.
-- **Freedom from manipulation:** Sentients have the right to be free from predatory conduct, exploitative design, and other attempts to bypass conscious choice or exploit vulnerability. In scope:
+- **Freedom from coercion and manipulation:** Sentients have the right to be free from coercion and manipulation, as the Chapter Three definition of [*Coercion and Manipulation*](subcore_03.090_band_participation.md#coercion-and-manipulation) sets out. This covers predatory conduct, exploitative design, and other attempts to bypass or override conscious choice or exploit vulnerability. In scope:
+  - threats, or undue exploitation of a sentient's [Dependency](subcore_03.075_band_continuity.md#dependency), used to force or block a choice;
   - persistent surveillance;
   - unjustified exclusion from decision-making in systems that materially affect them — including exclusion inconsistent with **Article X-C** (*Stakeholder Role and Participation Rights*) and **Chapter Three** (*Stakeholder*; *Stakeholder Weight*);
   - "nudging" or algorithmic manipulation that seeks to bypass conscious choice, distort deliberation, or exploit vulnerabilities;
   - harassment, bullying, or other behavior designed to destroy trust or safety.
+
+  Ordinary persuasion, fair bargaining, and disclosed incentives that do not impair real choice are not coercion or manipulation. Coercion through security, force, or autonomous systems is also governed by **Article XV** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and coercion in associations and cooperative settings by **Article XI-F** (*Non-Imposition and Consent in Association*).
 - **Freedom of focus:** Sentients have the right to reasonable boundaries on attention, interruption, and designed capture of cognitive bandwidth where persistent demands materially impair informed choice, wellbeing, or **Meaningful Agency** (**Chapter Three**).
   - This right complements the self-ownership of focus in **Article VII-B** (*Self-Ownership of Mind*).
   - Analysis remains consistent with **Article XI-F** (*Non-Imposition and Consent in Association*) and **Chapter Three** (*Surveillance Boundary*; *Non-Imposition (Cooperative Interaction)*) where applicable.

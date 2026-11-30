@@ -1130,7 +1130,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency),
   - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article XI-F** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
+  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XI-F** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
 
 </details>
 
