@@ -1855,7 +1855,14 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
 
   No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
-- <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** Where an adverse standing, governance, certification, access, or role action follows protected dissent or protest and could reasonably be linked to it, the actor taking the action bears the burden of showing that it rests on independent grounds verified under **Subcores 3-A to 3-C**.
+- <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** Sometimes an unfavorable action follows protected dissent or protest and could reasonably be linked to it. This rule applies when the action concerns:
+  - standing;
+  - governance;
+  - certification;
+  - access; or
+  - a role.
+
+  Whoever takes the action has the burden of showing that it rests on independent grounds verified under **Subcores 3-A to 3-C**.
   - Labels such as "disruption," "instability," "extremism," "disloyalty," "non-cooperation," or "misalignment" do not convert protected dissent or peaceful protest into a violation.
 
 **How this Article fits with other rules:**
