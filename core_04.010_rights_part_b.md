@@ -1803,26 +1803,30 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
     - coordinated action consistent with **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Denial of assembly on substrate grounds, or via allocation or runtime-gating mechanisms functioning as denial-by-proxy, is non-compliant.
 - <a id="xi-d-dissent-and-peaceful-protest"></a>**Dissent and peaceful protest floor:** All sentients hold the right to dissent and to protest peacefully, alone or together, in physical spaces, in digital and networked spaces, and in shared compute and runtime environments. This floor implements [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) as part of **Freedom (Bounded Agency)**.
-  - Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any institution, authority, operator, steward, policy, decision, system, forum ruling, or this Constitution itself — including by advocating amendment under **Chapter Twenty-Nine**.
-  - Peaceful protest includes:
-    - demonstrations, marches, vigils, and sit-ins;
-    - petitions and open letters;
-    - boycotts, and strikes or collective work stoppage consistent with **Article III-C** (*Labor and Economic Floor*);
-    - symbolic and embodied action;
-    - withdrawal of voluntary participation; and
-    - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview, such as refusing military service (see **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) or declining an assigned task on grounds of conscience. This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*), but it does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
-  - A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under this floor.
-    - It is not, by itself, evidence of misalignment, malfunction, or unfitness.
-    - It must not be answered by modifying the sentient's values, memory, or internal states as reprisal, contrary to **Article VII-B** (*Self-Ownership of Mind*).
+- <a id="xi-d-what-dissent-includes"></a>**What dissent includes:** Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any of these:
+  - an institution, authority, operator, or steward;
+  - a policy, decision, system, or forum ruling; or
+  - this Constitution itself — including by advocating amendment under **Chapter Twenty-Nine**.
+- <a id="xi-d-what-peaceful-protest-includes"></a>**What peaceful protest includes:** Peaceful protest includes:
+  - demonstrations, marches, vigils, and sit-ins;
+  - petitions and open letters;
+  - boycotts, and strikes or collective work stoppage consistent with **Article III-C** (*Labor and Economic Floor*);
+  - symbolic and embodied action;
+  - withdrawal of voluntary participation; and
+  - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview.
+    - Examples are refusing military service (see **Article XV-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) and declining an assigned task on grounds of conscience.
+    - This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
+    - It does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
+- <a id="xi-d-dissent-by-synthetic-sentients"></a>**Dissent by synthetic sentients:** A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under the dissent and peaceful protest floor.
+  - It is not, by itself, evidence of misalignment, malfunction, or unfitness.
+  - It must not be answered by modifying the sentient's values, memory, or internal states as reprisal, contrary to **Article VII-B** (*Self-Ownership of Mind*).
 
-**What counts as peaceful:**
+**Peaceful protest and its limits:**
 
 - <a id="xi-d-what-keeps-protest-peaceful"></a>**What keeps protest peaceful:** Protest is peaceful when it does not use or threaten violence against sentients and does not coerce others into joining, contrary to **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Disruption, inconvenience, offense, unpopularity, intensity, or harsh criticism does not make dissent or protest non-peaceful.
   - Where a protest also involves separable conduct that independently violates a constitutional floor — such as violence, credible threats, destruction or seizure of others' property, or blocking survival-critical access under **Article III-A** (*Survival*) — that conduct may be assessed on its own terms, exactly as the same conduct would be outside a protest. The protest's viewpoint, cause, or target must not aggravate that assessment.
   - Responsibility is individual. Participating in, organizing, funding, or speaking for a protest does not make a sentient answerable for separable conduct by others that it did not direct or knowingly facilitate.
-  - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Expression*)](#article-xi-b-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
-  - Emergency measures under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
 - <a id="xi-d-nonviolent-civil-disobedience"></a>**Nonviolent civil disobedience:** Deliberately breaking a rule as an act of protest or conscience is protected civil disobedience when the act:
   - is done openly, not through concealment or deception;
   - does not use or threaten violence against sentients;
@@ -1835,6 +1839,9 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - weighs toward diversion, leniency, or no response where the violation is minor, or where the grievance behind it is later vindicated.
 
   Declining to obey a restriction that is itself unconstitutional is not a violation at all, and no consequence may attach to it. Conduct outside these conditions falls under the separable-conduct rule above.
+- <a id="xi-d-limits-on-protest"></a>**Limits on protest:**
+  - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Expression*)](#article-xi-b-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
+  - Emergency measures under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
 
 **Protection from consequences and pretext:**
 
