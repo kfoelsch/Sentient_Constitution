@@ -1965,9 +1965,15 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 **Three narrow gates:** Three gates, and only these three, may stand on who holds authority in an institution or enterprise, on a locked sentient forming its successor, or on the return of an Operating Party that is itself under a lock.
 
-- **What a gate reaches:** A gate attaches to a named subject.
-  - For a sentient, it attaches to that sentient's taking or exercising governing, controlling, or owning authority, which includes forming a successor where the gate is an outstanding lock, and it reaches the institution or enterprise only where the Operating Party is the institution or enterprise concerned, its successor, its controlled entity, or its nominee-held form, through which the sentient would hold that authority.
-  - An Operating Party is a subject only of the Operating Party lock gate, and only where a lock sits on that Operating Party itself.
+- **What a gate reaches:** A gate applies to a named subject, either a sentient or an Operating Party.
+  - **When the subject is a sentient:** The gate applies to that sentient taking or exercising authority to govern, control, or own an institution or enterprise.
+    - If the gate is an outstanding lock, that includes forming a [successor](#what-counts-as-a-successor), even one in which another sentient would hold the authority.
+    - Otherwise, the gate reaches an Operating Party only if the sentient would hold that authority through it, and it is one of these:
+      - the institution or enterprise concerned;
+      - its successor;
+      - an entity that the institution or enterprise controls; or
+      - a form of the institution or enterprise held by a nominee.
+  - **When the subject is an Operating Party:** Only one gate can apply, the lock on the Operating Party itself, and only if a lock is on that Operating Party itself.
 - **What a gate leaves open:**
   - **For others:** A gate never stops others from forming, running, joining, working in, or being served by an Operating Party that no lock on an Operating Party reaches.
   - **For the sentient the gate attaches to, and for anyone who formed or ran a locked Operating Party:** A gate never bars a sentient from forming a different Operating Party. An Operating Party is different only when it is none of these:
