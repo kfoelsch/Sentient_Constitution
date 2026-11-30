@@ -475,7 +475,11 @@ This Article protects each sentient's ownership of their own body and their gene
     - The carer's own conscience or convenience does not stand in for the developing sentient's.
     - A refusal that fails the best-interest standard is reviewed under that Article, not enforced under this public-health rule.
     - An exposure limit may not cut a developing sentient off from care or education because of a carer's decision.
-  - **Opt-out comes first:** the default form of a public-health measure is an opt-out programme. The measure is offered to every sentient automatically, for example by being scheduled by default, but it is given only with informed [Consent](subcore_03.090_band_participation.md#consent) at the time, from the sentient or, for a developing sentient, from a carer as set out above. Declining is simple and carries no penalty. A requirement with the consequences below may be imposed only when the published LEQU estimates show that the opt-out programme, together with sharing information, would not prevent enough harm to others to meet the harm balance. Any other alternative counts only if it gives others comparable protection under the same balance, for example regular testing combined with isolation after a positive result, where that actually reduces spread.
+  - **Opt-out comes first:** the default form of a public-health measure is an opt-out program.
+    - The measure is offered to every sentient automatically, for example by being scheduled by default, but it is given only with informed [Consent](subcore_03.090_band_participation.md#consent) at the time, from the sentient or, for a developing sentient, from a carer as set out above.
+    - Declining is simple and carries no penalty.
+    - A requirement with the consequences below may be imposed only when the published LEQU estimates show that the opt-out program, together with sharing information, would not prevent enough harm to others to meet the harm balance.
+    - Any other alternative counts only if it gives others comparable protection under the same balance, for example regular testing combined with isolation after a positive result, where that actually reduces spread.
   - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXI-B**](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
   - **Open and temporary:** the requirement has an end date; the evidence and the LEQU estimates behind it are published; it is reviewed regularly; and any sentient affected can challenge it before an independent reviewer under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
   - **Limits on enforcement:** physical force is never used under this public-health rule to give a measure to any sentient's body. An exposure limit may change where or how a sentient works or takes part, but it may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route. Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*).
@@ -551,6 +555,8 @@ Implementation: [Collective Public Health, Epidemic Response, and Addiction-Info
 
 This Article sets out the floor for anything done without a sentient's consent during a physical or mental health crisis, with its review and remedy. The right to receive care in a crisis sits in **Article III-B** (*Bodily-Maintenance and Healthcare Access*); this Article governs what may be done without consent.
 
+**Acting without consent:**
+
 - **Crisis-intervention floor:** When a physical or mental health crisis leads to intervention without the sentient's consent — detention, treatment, restraint, compelled medication, or any comparable loss of ordinary control over their own life — the intervention follows the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and must:
   - be no more intrusive than necessary;
   - end at a set time;
@@ -571,10 +577,16 @@ This Article sets out the floor for anything done without a sentient's consent d
   - keep watching for signs of a medical crisis for as long as they hold the sentient.
   
   These duties follow this Article's rules for sentients who cannot decide or are refusing. Suspicion of wrongdoing or being held in custody never suspends the right to care under **Article III-B** (*Bodily-Maintenance and Healthcare Access*), and a medical crisis missed through failure to meet these duties gives rise to **Redress and Remediation**.
+
+**What a crisis does not excuse:**
+
 - **No crisis-framing substitute:** Calling something a "crisis" does not relax the ordinary limits on restricting rights in **Chapter Two §7.1** (*Limitation Discipline*).
   - An ongoing restriction presented as a continuing crisis is not allowed unless the facts behind the crisis claim can be independently reviewed, it has an end date, and it is regularly re-reviewed.
 - **No backdoor into the mind:** A crisis does not permit anyone to reconstruct or reliably estimate a sentient's protected inner states from their behavior, interactions, or circumstances, contrary to **Article VII-B** (*Self-Ownership of Mind*).
   - Where analysis of such data produces results that effectively estimate inner states, those results remain Type N data under **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and keep all of their handling restrictions.
+
+**Developing sentients, review, and limits:**
+
 - **Developing sentients:** When the sentient is still developing, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)'s *Best-Interest Standard* and *Graduated Capability* govern the reasoning behind the intervention.
   - Carers, family members, and parent-system actors are bound by:
     - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
@@ -617,11 +629,16 @@ This Article sets out the floor for anything done without a sentient's consent d
 
 This Article sets out the voluntary-discontinuation floor and the safeguards that keep consent real:
 
+**The right:**
+
 - **Voluntary-discontinuation floor:** Sentients hold the right to decide to discontinue their own existence under conditions that satisfy genuine, substantive, freely-formed consent under **Chapter Three** (*Consent*).
   - This right runs under **Sentience Non-Exclusion**.
   - The floor protects:
     - the decision itself against state, operator, or dependency-rich-system obstruction where the consent conditions are met;
     - the sentient against conversion of the decision into a non-voluntary outcome.
+
+**What keeps the choice real:**
+
 - **Anti-coercion discipline:** Discontinuation decisions made under dependency pressure, coercive conditions, or manipulation as defined by **Chapter Three** (*Coercion and Manipulation*) are not voluntary within the meaning of this Article.
   - "Voluntary" framing is non-compliant where:
     - the **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation floor is not satisfied;
@@ -645,6 +662,9 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
   - preservation of the ability to reverse the decision up to the moment of irreversible execution, consistent with the **reversibility-under-uncertainty** rule.
   
   Documents must not treat pressure to decide quickly as a neutral scheduling rule. Such pressure is coercive where the sentient reasonably cannot avoid it.
+
+**Limits and related rules:**
+
 - **Limits of this Article:** This Article governs *voluntary* discontinuation — the sentient's own freely-formed and substantively informed decision.
   - It does **not** govern **irreversible, involuntary deprivation of life by state, operator, or comparable actor**.
   - Such involuntary deprivation is categorically prohibited under **Article XXI-B** (*Restriction Floors*) and is governed together with **Chapter Three** *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*.
@@ -950,6 +970,8 @@ This Article sets out how derived sentients are recognized, the consent rules fo
 
 This Article sets out the floor for developing sentients, the best-interest standard, and graduated capability:
 
+**The floor and how decisions are made:**
+
 - **Developing-sentient floor:** Sentients in a developing state — whose capability profile is still emerging under the Chapter Three definition — hold the full Chapter Four Rights Floor.
   - Developing status does not narrow any of these protections:
     - dignity under **Article VI-A** (*Dignity and Equal Moral Standing*);
@@ -971,12 +993,18 @@ This Article sets out the floor for developing sentients, the best-interest stan
     - **Chapter Twenty-Seven §3** (*Authorization and Legitimacy of Governing Authority*) (no mandated single polity structure);
     - [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility) (no age-based disqualification from participation in foundational constitutional choice once the floor is satisfied).
   - Capability assessments must be reasoned, **Auditability**-compatible, and **Contestability**-compatible. They must not be used as disenfranchisement vectors.
+
+**Protection from overreach and abuse:**
+
 - **Anti-paternalism floor:** Protective measures that restrict a developing sentient's own agency must satisfy the ordinary **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline.
   - "For your own good" framings do not satisfy those tests on their own.
   - The same **Necessity**, **Proportionality**, reversibility-under-uncertainty, and contestability standards apply as for any other rights restriction.
   - Durable restrictions are subject to mandatory periodic review.
   - Wrongful restrictions give rise to **Redress and Remediation**.
 - **After verified abuse:** A verified violation finding of abuse of, cruelty toward, or serious neglect of a developing or dependent sentient by a sentient who held care or stewardship authority over it carries the Care and Stewardship Lock under [Chapter Twelve §4.5.7 Care and Stewardship Lock](core_12.000_violation_consequences.md#457-care-and-stewardship-lock). The lock is the same for a parent, a carer, an operator, and a parent system.
+
+**What is left to other text:**
+
 - **Limits of this Article:** This Article states the Rights Floor for developing sentients. Operational mechanics — carer designation, capability-assessment procedures, periodic-review cadence — are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
 #### Article VIII-E: Non-Separation
@@ -2621,13 +2649,21 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 This sub-Article applies to influence contact under [Article XIII-B](#article-xiii-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system, and to the covered bodies named in [Article XIII](#article-xiii-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*). Such contact is influence contact like any other, with these added floors:
 
+**Who is speaking:**
+
 - **Attribution:** Contact produced or sent by a system must say so, name the **interested party** the system acts for, and name the sentient who authorized it. A synthetic sentient speaking for itself is a sentient like any other. Where it acts for an operator or other principal, the principal answers for the contact.
 - **Real voices only:** No one may approach a covered body through a false identity, a fabricated supporter, impersonated or synthetic testimony, or an invented grassroots group. This holds whether one party acts alone or several act together.
 - **Assistive use:** A sentient who uses a system to draft, translate, or send their own message, and approves it, makes their own contact.
+
+**How a body takes input:**
+
 - **Bulk contact:** Where the same or a substantially similar approach reaches a body in volume, the body records it once, as a single campaign. The influence-contact record states the sponsor, the funding, the method, the volume, and the number of distinct sentients verified. Volume is not evidence of support. A body may rely on support only to the extent of distinct verified sentients.
   - **Default for "in volume":** the body publishes its own threshold. Until it does, the same or a substantially similar approach reaching more than one quarter of the body's members, or reaching the body 50 or more times in one matter, by or for the same interested party, is in volume.
 - **Channels:** A covered body must publish an authenticated channel for on-record input. It may rate-limit, deduplicate, and set aside input that breaks these rules. Automated approach to a member, panelist, staff member, facilitator, or briefing source through any private channel is barred.
 - **Systems on the deciding side:** Where a body uses a system to receive, sort, summarize, or draft for a decision, an approach aimed at steering that system rather than informing the decision-makers is influence contact. This includes instructions hidden in submitted material, poisoned data, and content built to game a ranking. The body must treat submitted material as evidence and never as instructions, keep each output traceable to the source record, and disclose which inbound material reached a system that fed the decision. Contact between an interested party's system and the body's system is recorded the same way as contact between sentients.
+
+**Responsibility, and how it is enforced:**
+
 - **Responsibility:** The interested party and the operator who deploys the system both answer for the contact. Not knowing is no defense where they disregarded an obvious risk.
 - **Enforcement:** Fabricated voices and flooding route under the enforcement rules of [Article XIII-B](#article-xiii-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 

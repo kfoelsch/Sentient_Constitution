@@ -373,10 +373,15 @@ Chapter Three defines those conditions under [Environmental Preconditions](subco
 
 This Article sets out the environmental and animal-life floors, from ecosystem integrity through contested-sentient life, and how they fit together:
 
+**Natural systems:**
+
 - **Environmental preconditions, integrity, and sustainability:** These Chapter Three definitions are operative here.
   - Natural systems that keep life going — air, water, soil, climate, biodiversity — hold continuity and integrity interests of their own. Those interests count alongside sentient interests when interpreting this Article.
   - Material harm that violates **Environmental Preconditions**, **Ecological Integrity**, or **Sustainability** rules is non-compliant.
   - Harm that also violates environmental rules in the adopter's [adoption document](core_23.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope is non-compliant too.
+
+**Living beings:**
+
 - **Animal life:** [Animal Life](subcore_03.090_band_participation.md#animal-life) sits between plain environmental protection and full sentient Rights Floors.
   - It sets a minimum floor against cruelty and for basic welfare, applied under **Sentience Non-Exclusion** when welfare-like harm is in play.
   - It is not a substitute for stronger protections or for a sentience-status hearing when the facts suggest the creature may be sentient.
@@ -392,6 +397,9 @@ This Article sets out the environmental and animal-life floors, from ecosystem i
 - **Contested-sentient life:** [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) applies when it is unclear, disputed, or actively being decided whether a being is sentient.
   - The question goes to the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) procedure under **Article VI-B** (*Sentience-Status Adjudication Floor*).
   - While the question is open, the default is inclusion: the being stays under the Chapter Four Rights Floor unless the party trying to withhold, narrow, or revoke protection meets the required burden of proof.
+
+**Where protections overlap:**
+
 - **How these protections fit together:** All of the following may apply at the same time:
   - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing)
   - [Animal Life](subcore_03.090_band_participation.md#animal-life)
@@ -1029,6 +1037,8 @@ This Article sets out the right to care, the rules that keep it from being denie
 
 This Article sets out the labor and economic floor — fair compensation, collective organization, and labor mobility — and how it interacts with market concentration and implementation:
 
+**What the floor protects:**
+
 - **Labor and economic floor:** This Article protects the basic terms of work for anyone who contributes productive work — whether through wages, contracts, platforms, cooperatives, or comparable arrangements, on any substrate under **Sentience Non-Exclusion**:
   - [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation);
   - [Collective Organization](subcore_03.090_band_participation.md#collective-organization); and
@@ -1052,6 +1062,9 @@ This Article sets out the labor and economic floor — fair compensation, collec
   - Reclassifying workers into categories designed to defeat collective-organization pathways is non-compliant, regardless of the formal classification label.
   - Founding a new enterprise or other institution, rather than organizing within an existing one, is covered by [**Article XI-E** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation).
 - **Labor mobility:** Non-compete and no-poach agreements are prohibited in any form, scope, or duration. They may not be imposed in employment, operator, steward, platform, or comparable productive-activity arrangements. Wage-fixing, excessive non-solicitation, and other mobility-restricting terms that suppress fair bargaining or productive mobility remain non-compliant where they materially degrade this floor.
+
+**Market rules, limits, and implementation:**
+
 - **Non-concentration, pro-competition, and consolidation-ceiling interaction:** **Chapter Two §11** (*Market Structure*) non-concentration discipline, **§11.2** (*Pro-Competition and Anti-Domination*) pro-competition / anti-domination discipline, and **§11.3** (*Consolidation Ceiling*) consolidation-ceiling discipline apply to productive-activity power structures, but they are distinct from this floor.
   - A market structure that satisfies non-concentration while failing Fair Compensation or Collective Organization is non-compliant under this Article; one that fails Safe Conditions or Leisure and Rest is non-compliant under [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions) or [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation).
   - A productive-activity structure that satisfies this Article while concentrating power contrary to **Chapter Two §11** (*Market Structure*) is non-compliant under that section.
