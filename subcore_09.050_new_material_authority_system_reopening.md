@@ -91,7 +91,7 @@ An Institution that decides to take on new material authority must be recertifie
   - **Clears, does not refuse:** An automated screen may clear the new authority, either outright or with the certification conditions the current Institutional Certification Record already supports. It may not, on its own, state a blocker (one of those in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority)) or decline to clear. The screen may flag a possible blocker, but only a sentient reviewer in the lead forum may state one, after looking at what the screen flagged.
   - **Classes A, B, and C:** A sentient reviewer in the lead forum confirms every clearance before it counts as the official response. This applies to an Institution in one of those classes, and to one that the new authority would bring into one. The intake target still applies to the confirmation. The reviewer sits in the lead forum, which already holds the verify-or-authorize seat and must be independent of the Institution ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)).
   - **Classes L and P:** An automated clearance counts as the official response without confirmation. A Class P Institution is reclassified to at least Class L when it gives the notice ([Subcore 9-B §2.1 Who Is Certified](subcore_09.020_institutional_alignment_certification_evaluation.md#21-who-is-certified)), so for it this is the Class L rule.
-  - **Exceptional circumstances:** A sentient reviewer takes the matter instead, in any class when the screen flags a possible blocker, when the screen cannot tell whether the authority is covered or material, when evidence of a risk of Irreversible Harm or catastrophic harm has been filed, or when the Institution or an affected sentient asks for review. A request for review is answered by the [matching intake target](subcore_03.075_band_continuity.md#tier-window), counted from the request. It does not extend the tier window.
+  - **Exceptional circumstances:** A sentient reviewer takes the matter instead, in any class when the screen flags a possible blocker, when the screen cannot tell whether the authority is covered or material, when evidence of a risk of Irreversible Harm or catastrophic harm has been filed, when the risk plan is unorthodox, or when the Institution or an affected sentient asks for review. A request for review is answered by the [matching intake target](subcore_03.075_band_continuity.md#tier-window), counted from the request. It does not extend the tier window.
   - **Same Institutional Certification Record and same clocks:** The Institutional Certification Record shows the checks that were run, so an automated clearance can be challenged like any other decision. Automation does not extend the intake target or the tier window, and a screen that is down or fails to answer is a missed response under the provision below. The forum answers for the screen as for any System it uses ([Subcore 9-D §3.3 Forums, Certifiers, and Record Offices as Institutions](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#33-forums-certifiers-and-record-offices-as-institutions)).
 
 **Waiting and clearance:**
@@ -115,7 +115,7 @@ An Institution that decides to take on new material authority must be recertifie
 **When it is late, not cleared, or skipped:**
 
 - **If the forum does not respond in time:** The lead forum owes an official response by the matching intake target ([CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)). The response clears the authority, clears it with certification conditions, or states a blocker with the evidence it rests on. A response that states a blocker gives the Institution its chance to answer, and the forum decides inside the tier window above.
-  - **Cleared for the time being:** If no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being, with the interim protection and reliance limits that [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) provides, except as the next provision states.
+  - **Cleared for the time being:** If no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being, with the interim protection and reliance limits that [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) provides, except as the next provision and *Unorthodox risk plans* in [§3.3 Blockers to Clearing New Material Authority](#unorthodox-risk-plans) state.
   - **Irreversible or catastrophic harm:** Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm.
     - **Who may show it:** an affected sentient, an auditor, or a forum may file the evidence before the authority is cleared. An assertion alone is not enough.
     - **Who decides:** the request goes at once to another forum in the same family. Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown. If it is not, the authority is cleared for the time being. If it is, that forum decides the request inside the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), whatever the Institution's class.
@@ -134,6 +134,9 @@ This figure summarizes §3.2 Recertification for New Material Authority. Where i
 flowchart TD
     A["Institution decides to take on new material authority"] --> B["Notice of the Institutional Charter amendment to the lead forum<br/>Opens the recertification; a Class P Institution becomes at least Class L<br/>Affected sentients told; they may put risks to the forum"]
     B --> C["Screen: compare with the Institutional Charter and the Institutional Certification Record, look for blockers<br/>Automated where the forum's systems allow"]
+    C -->|"Unorthodox risk plan"| N["Technical specialist forum: heightened scrutiny<br/>Probationary approval with ongoing audit, or none"]
+    N -->|"Approved on probation"| H
+    N -->|"Not approved"| I
     C --> D{"Official response by the intake target"}
     D -->|"Clear, or clear with certification conditions"| E["Classes A, B, C: a sentient reviewer confirms<br/>Classes L, P: an automated clearance counts"]
     D -->|"Blocker stated<br/>sentient reviewer only"| F["Institution answers inside the tier window"]
@@ -151,7 +154,7 @@ flowchart TD
     K --> H
     K --> I
     classDef step fill:none,stroke:#2563eb
-    class A,B,C,D,E,F,G,H,I,J,K,L,M step
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N step
 ```
 
 </details>
@@ -176,6 +179,26 @@ The lead forum may decline to clear new material authority only for one of these
    - the competence, staff, systems, and secure funds to exercise the authority safely and to carry out the plan, remedy included.
 
 The plan in blocker 6 is judged against the risks of that authority, and not against what larger or richer Institutions do. A short plan is enough where the risks are small.
+
+<a id="unorthodox-risk-plans"></a>
+**Unorthodox risk plans.** A risk plan is unorthodox where it relies, for a material part of preventing, detecting, containing, or repairing a harm, on a method that has not been independently verified for that kind of risk. These rules apply to it:
+
+**Scrutiny and approval:**
+
+- **Heightened scrutiny:** a sentient reviewer, and not an automated screen, examines the method, and the Institution shows on evidence why it is likely to work, how it could fail, and what protects others if it does.
+- **A Technical Forum decides:** a technical specialist forum under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) decides whether to approve the method, inside the tier windows. Silence does not approve it: the question goes to another technical specialist forum on the same windows, and each missed window is a forum defect.
+- **Probationary approval only:** where it is approved, the authority is cleared with provisional certification, and the approval is a certification condition for a probationary period the forum sets, with reasons, in proportion to the Institution's class and to the harm at stake. It may limit the scale at which the method is used.
+
+**Audit and the end of probation:**
+
+- **Ongoing audit:** until the probationary period is over, an auditor outside the Institution's control line verifies continuously, by automated means wherever feasible, that the method works and that what protects others stands ready. Results are published as they come.
+- **If it does not work:** the forum narrows or suspends the part of the authority that depends on the method, or requires a verified one, after a safe handover. Going on with the method against that order is a failure that counts under [Subcore 12-A §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock).
+- **When the period ends:** the forum finds whether the method is verified for that kind of risk. If it is, the probation ends and the finding is published for others to use. If it is not, the period ends without approval, or is extended once, with reasons.
+
+**Limits:**
+
+- **Unorthodox is not wrong:** that a method is new, unfamiliar, or unlike what others do is never by itself a blocker, a defect, or evidence of bad faith. What is judged is whether it protects others.
+- **Plans stated at formation:** an unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass. It does not stop the Chartered Party from forming or operating, and interim protection stays available.
 
 These are not blockers:
 
