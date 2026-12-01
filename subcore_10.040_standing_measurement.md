@@ -412,7 +412,7 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 
 - **What it measures:** danger to others that verified conduct created, or failed to control where there was a duty to. An attempt at violence that caused no harm is measured the same way.
 - **How big it is:** how likely the harm was, times how many it would have reached, times the LEQU each would have lost. It is judged from what was known or should have been known at the time, with its uncertainty stated.
-- **Irreversible or catastrophic outcomes:** where a realistic outcome of the conduct, and not one that is merely conceivable, was [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm, LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **Irreversible or catastrophic outcomes:** where the conduct was knowing or reckless, and a realistic outcome of it, and not one that is merely conceivable, was [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm, LEQU at risk is not less than the LEQU that would be lost in the worst such outcome. Ordinary negligence is measured by the expected loss alone.
 
 **How it counts:**
 
