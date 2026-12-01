@@ -138,7 +138,9 @@ Every verified violation must be tested for two parallel correction outputs, rem
   - substitute safeguards where literal repair is impossible; or
   - comparable redress for affected sentients and interests.
 
-Remedy also follows these three rules:
+Remedy also follows these four rules:
+
+- **Those exposed but not yet harmed:** where a verified violation put sentients in material danger, remedy includes notice of the danger, monitoring for its effects, and the reasonable cost of protecting themselves from it, whether or not harm has followed. It is not compensation for a harm that has not happened.
 
 - **Priority:** Put affected parties and practical restoration first, ahead of reputation repair, institutional convenience, or ordinary administrative order.
 - **Interim protection:** If waiting would likely defeat remedy, prolong dependency harm, destroy evidence, or let harm continue, lawful interim steps must be considered, and each must be ordered or rejected on the Standing Record.
