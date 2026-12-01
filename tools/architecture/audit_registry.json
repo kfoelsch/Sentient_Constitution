@@ -1034,6 +1034,16 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "spelling-us-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false
+    },
+    "spelling-us-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

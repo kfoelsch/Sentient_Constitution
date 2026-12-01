@@ -916,6 +916,9 @@
   },
   "structure-density-audit": {
    "scope": "corpus"
+  },
+  "spelling-us-audit": {
+   "scope": "corpus"
   }
  }
 }
