@@ -645,6 +645,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
     Apply the nine questions together under these rules:
     - **One yes is enough:** An Operating Party is covered when any one question gets a yes. A no in one domain does not cancel a yes in another.
+    - **A practice license settles Safety:** a technical forum finding that names a practice license for an act (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety, so an Operating Party that performs a licensed act for others is at least Class L. A practice clearance does not by itself make one Class L: its class is decided here as for any Operating Party. Being Class L never requires a license or clearance.
     - **Count related Operating Parties together:** Add up the activity of Operating Parties that are really one operation. This applies in two cases:
       - **Operating Parties run from one center of power:** Operating Parties are one operation when either of these is true:
         - the same sentients, office, or Operating Party can direct or override what each does (what it provides, to whom, on what terms, or whether it continues); or

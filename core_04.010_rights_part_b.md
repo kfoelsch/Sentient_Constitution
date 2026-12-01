@@ -2065,7 +2065,7 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
   - A [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) may be required of a named sentient before it performs a named act for others.
   - The higher practice level is a *practice license* and the lower practice level is a *practice clearance*.
   - Each is a case of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance).
-- **What they attach to:** Each attaches to performing that act. It never stops anyone from forming, running, joining, or being served by an Operating Party, and it does not bar an Operating Party from operating.
+- **What they attach to:** Each attaches to the sentient who performs the act, whatever the class of the Operating Party. It never stops anyone from forming, running, joining, or being served by an Operating Party, and it does not bar an Operating Party from operating.
 
 Each may be required only where all of the following hold:
 
@@ -2099,13 +2099,6 @@ Each may be required only where all of the following hold:
   - The party that imposes the requirement bears the burden.
   - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
   - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
-- **How it affects the class of the Operating Party:**
-  - A finding that names a license is also a finding that the act is material under Safety in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), so an Operating Party that performs a licensed act for others is at least Class L.
-  - A clearance does not by itself make an Operating Party Class L: its class is decided under Domain-Specific Materiality as for any Operating Party.
-  - Either requirement attaches to the sentient who performs the act, whatever the class of the Operating Party, and being Class L never requires a license or clearance.
-  - A sentient who performs licensed acts alone, or in a small practice, can meet the duties of Class L through a joint professional practice.
-  - That route is open for all of the practice's work, listed or not.
-  - The host of last resort, the technical-forum standards, and the license or clearance check apply to the listed acts (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
 
 **Recertification wait for new material authority:** An Institution that decides to take on new material authority waits to exercise it until its recertification has cleared that authority. This is not one of the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), and it is not a gate on forming or running an Operating Party. It attaches to one act, the exercise of named new authority, and it adds nothing to who may form or hold authority in an Operating Party. It may stand only where all of the following hold:
 
