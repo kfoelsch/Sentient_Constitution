@@ -149,7 +149,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list.*
 
 - **What it is**
-  - **In scope:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XI-G** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+  - **In scope:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XI-H** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
 - **How to measure and assess**
@@ -431,12 +431,12 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: do not force beliefs or trap unwanted contact on others in associational life. Patterned harassment, bullying, or unreasonable attention-capture that degrades dignity, safety, equal participation, or agency is out of bounds.*
 
 - **What it is**
-  - **In scope:** Where **Article XI-G** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
+  - **In scope:** Where **Article XI-H** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
     - equal participation; or
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
-    This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XI-G** (*Non-Imposition and Consent in Association*) cooperative norms.
+    This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XI-H** (*Non-Imposition and Consent in Association*) cooperative norms.
   - **Out of scope:** ordinary avoidable advertising, ordinary disagreement, or voluntary persuasion that does not coerce or trap attention.
 <a id="non-imposition-cooperative-interaction-a"></a>
 - **How to measure and assess**
@@ -450,8 +450,8 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <a id="non-imposition-cooperative-interaction-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - forcing beliefs or unwanted messages on others through coercion or manipulation, contrary to **Article XI-G** (*Non-Imposition and Consent in Association*); or
-    - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or unreasonable attention-capture or sustained interruption, that materially degrades dignity, safety, equal participation, or agency — contrary to **Article XI-G** (*Non-Imposition and Consent in Association*) and **Article X-A** (*Agency and Freedom from Manipulation*).
+    - forcing beliefs or unwanted messages on others through coercion or manipulation, contrary to **Article XI-H** (*Non-Imposition and Consent in Association*); or
+    - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or unreasonable attention-capture or sustained interruption, that materially degrades dignity, safety, equal participation, or agency — contrary to **Article XI-H** (*Non-Imposition and Consent in Association*) and **Article X-A** (*Agency and Freedom from Manipulation*).
 
 ---
 
@@ -538,7 +538,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 - undermine [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
 - concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
-The right is for a sentient who is authentically aligned with the purpose stated for the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states. The only gates on forming or running an institution or enterprise are the three narrow gates in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*): an outstanding lock, which attaches to a named sentient's authority and to that sentient forming a successor; an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and a lock on an Operating Party that is itself under a lock. They are not creation-rights limits and they do not narrow who may form an Operating Party, except to bar a sentient under an outstanding lock from forming a successor ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)) and to keep out of existence a dissolved Operating Party that a final dissolution order has locked against return. A practice license or practice clearance for a named act under [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) is separate: it attaches to performing the act and not to forming or running an Operating Party. So is the recertification wait for new material authority in the same Article: it attaches to an Institution's exercise of named new authority and not to forming or running an Operating Party.
+The right is for a sentient who is authentically aligned with the purpose stated for the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states. The only gates on forming or running an institution or enterprise are the three narrow gates in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*): an outstanding lock, which attaches to a named sentient's authority and to that sentient forming a successor; an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and a lock on an Operating Party that is itself under a lock. They are not creation-rights limits and they do not narrow who may form an Operating Party, except to bar a sentient under an outstanding lock from forming a successor ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)) and to keep out of existence a dissolved Operating Party that a final dissolution order has locked against return. A practice license or practice clearance for a named act under [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-practice-licenses-practice-clearances-and-recertification) (*Practice Licenses, Practice Clearances, and Recertification*) is separate: it attaches to performing the act and not to forming or running an Operating Party. So is the recertification wait for new material authority in the same Article: it attaches to an Institution's exercise of named new authority and not to forming or running an Operating Party.
 
 Operational mechanics — registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*), [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline and must not narrow these floors.
 
@@ -554,7 +554,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (assembly / expression stack); [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (limitations tests for assembly restrictions).
-- Owner floor: [Article XI-D](core_04.010_rights_part_b.md#article-xi-d-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*). Consent-conditions interaction: **Article XI-G** (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction).
+- Owner floor: [Article XI-D](core_04.010_rights_part_b.md#article-xi-d-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*). Consent-conditions interaction: **Article XI-H** (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction).
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction),
@@ -584,7 +584,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - scientific;
     - economic; and
     - community.
-  - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and is read together with it under **Article XI-G** (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
+  - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and is read together with it under **Article XI-H** (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
   - **Out of scope:**
     - casual co-presence;
     - private one-to-one meetings; or
@@ -687,7 +687,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with
   - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights) and
   - [Article XII](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) (stakeholder system participation). Read with
-  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
+  - [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
@@ -764,7 +764,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created enterprise does is material to others under
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with
   - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights). Read with
-  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
+  - [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
@@ -840,7 +840,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Owner floor:
   - [Article XI-B](core_04.010_rights_part_b.md#article-xi-b-expression) (*Expression*) for the line between compelled speech and Commercial Compliance;
   - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
-  - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) for practice license and practice clearance.
+  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-practice-licenses-practice-clearances-and-recertification) (*Practice Licenses, Practice Clearances, and Recertification*) for practice license and practice clearance.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression),
@@ -864,7 +864,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - A condition on offering others a good, service, or system whose use can cause credible bodily harm, or comparably serious harm, to recipients who cannot easily judge or avoid the risk.
     - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
     - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
-    - Known cases: practice license and practice clearance (**Article XI-F** (*Institutional Formation and Business Creation*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
+    - Known cases: practice license and practice clearance (**Article XI-G** (*Practice Licenses, Practice Clearances, and Recertification*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
   - **Out of scope:**
     - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-B** (*Expression*);
     - any condition on forming, running, joining, or being served by an enterprise, which stays under [Business Creation](subcore_03.090_band_participation.md#business-creation); or
@@ -1130,7 +1130,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency),
   - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XI-G** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
+  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XI-H** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
 
 </details>
 
@@ -1165,7 +1165,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - reputation retaliation; and
     - payment leverage.
 
-    Apply that assessment consistently with **Article XI-G** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
+    Apply that assessment consistently with **Article XI-H** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
 <a id="coercion-and-manipulation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Systematic or material coercion or manipulation in systems with material impact on sentients is non-compliant where applicable rights or Chapter Two constraints are violated, or where [Consent](subcore_03.090_band_participation.md#consent), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), or [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency) are materially impaired.

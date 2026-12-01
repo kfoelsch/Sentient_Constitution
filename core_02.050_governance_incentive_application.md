@@ -195,7 +195,7 @@ This Constitution and the public governance it constrains are secular in the ins
 
 - Institutional secularism governs public authority under **this Constitution**.
 - It does not restrict private, associational, or civic expression of religion or non-religion.
-- Apply it consistently with **Chapter Three** Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XI-G** (*Non-Imposition and Consent in Association*) where cooperative interaction applies.
+- Apply it consistently with **Chapter Three** Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XI-H** (*Non-Imposition and Consent in Association*) where cooperative interaction applies.
 - The individual freedom of conscience, religion, and comparable worldview is stated in **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
 
 <a id="173-separation-of-duties"></a>

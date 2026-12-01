@@ -199,7 +199,7 @@ This Article sets out the rights-collision procedure and the place of restorativ
     - uncertainty treatment;
     - least-restrictive rationale;
     - review/reversal triggers.
-- **Restorative alignment:** Where applicable, resolution must align with restorative and cooperative norms (**Article XI-G** (*Non-Imposition and Consent in Association*); *Restorative Justice*, **Chapter Three**).
+- **Restorative alignment:** Where applicable, resolution must align with restorative and cooperative norms (**Article XI-H** (*Non-Imposition and Consent in Association*); *Restorative Justice*, **Chapter Three**).
   - Restorative pathways must not displace necessary protection, accountable attribution, or proportionate remediation where any of the following makes such restorative pathways inappropriate:
     - ongoing risk;
     - material power asymmetry;
@@ -574,7 +574,7 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Read with:
-  - **Article III-A** (*Survival*), **Article XIV** (*Right to Reliable and Trustworthy Systems*), and **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*).
+  - **Article III-A** (*Survival*), **Article XIV** (*Right to Reliable and Trustworthy Systems*), and **Article XI-I** (*Collective Harm Boundary and Enforcement Interface*).
   - **Chapter Fourteen**, and **Chapter Two**, including §6 rights-collision procedure.
   - The **default constraint stack** at the opening of Chapter Four (*possession and remediation interface*).
   - [[**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-1-interface--article-xxix-d-non-compliant-property-and-systems-voluntary-turnover-incentives-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*)](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxix-d-non-compliant-property-seizure-voluntary-incentives) (*Adoption Transition governance and institutional evolution*).
