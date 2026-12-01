@@ -148,13 +148,20 @@ flowchart TD
 
 #### 3.3 Blockers to Clearing New Material Authority
 
-The lead forum may decline to clear new material authority only for one of these blockers. Blocker 2 is mostly a matter of plain fact, read from the Charter Role Map and the authority chain, and an automated screen can run it ([§3.2 Recertification for New Material Authority](#32-recertification-for-new-material-authority)). Blockers 1, 3, 4, and 5 call for judgment, so a screen may flag them and only a sentient reviewer may state them. Each must be shown on evidence about the new authority or about the Institution's readiness to hold it, and the forum states it on the Institutional Certification Record with what would clear it:
+The lead forum may decline to clear new material authority only for one of these blockers. Blocker 2 is mostly a matter of plain fact, read from the Charter Role Map and the authority chain, and an automated screen can run it ([§3.2 Recertification for New Material Authority](#32-recertification-for-new-material-authority)). Blockers 1, 3, 4, 5, and 6 call for judgment, so a screen may flag them and only a sentient reviewer may state them. Each must be shown on evidence about the new authority or about the Institution's readiness to hold it, and the forum states it on the Institutional Certification Record with what would clear it:
 
 1. **Misaligned authority:** The new authority would violate a [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) or a Rights Floor protection, or the evaluations in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) to [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) find a certification defect in it, and no certification condition could contain the problem.
 2. **No accountability for it:** No accountable office can be named for the new authority, or no independent route can reach it, as [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (items 3 and 5) requires.
 3. **Unresolved misalignment and no readiness to correct it:** A current misalignment of the Institution that bears on the new authority is unresolved, and the readiness check in [Subcore 9-D §4.3 Remediation Readiness for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-for-an-institution) finds the Institution not willing, or not able, to correct it inside the tier windows.
 4. **Concealment:** The notice or the Institution's showing is false, fabricated, or materially concealed.
 5. **Concentration of power:** The new authority would concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+6. **Not ready for the risks:** For the new authority, and in proportion to the Institution's class and to the harm at stake, the Institution lacks any of these, and no certification condition could supply it:
+   - a credible assessment of the material harms reasonably foreseeable from the authority, including harm to sentients outside the Institution, to dependents, to ecosystems, and over the long term;
+   - a plan to prevent, detect, contain, and repair those harms;
+   - a way to suspend the authority, to reverse its effects where they can be reversed, and to hand over what others depend on, with a showing of how any foreseeable [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) is prevented; or
+   - the competence, staff, systems, and secure funds to exercise the authority safely and to carry out the plan, remedy included.
+
+The plan in blocker 6 is judged against the risks of that authority, and not against what larger or richer Institutions do. A short plan is enough where the risks are small.
 
 These are not blockers:
 

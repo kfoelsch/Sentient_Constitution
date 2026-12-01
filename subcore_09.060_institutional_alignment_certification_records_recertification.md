@@ -272,7 +272,7 @@ An Institution that decides to take on new material authority must be recertifie
 
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
-- **Five blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, and concentration of power.
+- **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks (no credible assessment of the foreseeable harms, plan for them, way to stop, or capacity to carry it), in proportion to class and to the harm at stake.
 - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
 - **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
 - **A hearing first:** the Institution is told the blocker and the evidence and may answer inside the tier window, and the decision states its reasons.
