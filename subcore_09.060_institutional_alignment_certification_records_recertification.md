@@ -251,7 +251,7 @@ An Institution that decides to take on new material authority must be recertifie
 
 **Opening and waiting:**
 
-- **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority.
+- **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority. The lead forum publishes the notice and gives it to affected sentients, who may put risks to it before it decides.
 - **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait; what the Institution already does continues; and urgent protection of affected sentients never waits.
 
 **How the authority is cleared:**
