@@ -1696,4 +1696,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand two hundred and thirteenth move (interim steward covers an outstanding lock; 2026-11-30).** Decision (custodian, asked in session: "yes to all", to whether it is right that the interim steward in **Article XI-E** (*Locks and Holds on Institutional Authority*) now covers an outstanding lock as well as an Interim Hold). XI-E is unchanged. **Effect on a rule:** Chapter Five §8.2 (*When the Standing Check Fails*) said the forum may name an interim steward. It now says that the forum names one, for an outstanding lock and for an Interim Hold, as XI-E provides. Committed on branch `work`.
 
+**One thousand two hundred and fourteenth move (Article XI-E reach includes others the lock names; 2026-11-30).** Decision (custodian, asked in session: "yes to all", to whether its reach list should add another institution or enterprise the lock names). **Effect on a rule:** in Chapter Four Part B, **Article XI-E** (*Locks and Holds on Institutional Authority*), "Reach too far" lists another institution or enterprise that the lock names, which the Institutional Authority Standing Lock could already cover (**Subcore 12-A §3.3** (*Institutional Authority Standing Lock*)) and which the list had left out. Committed on branch `work`.
+
 **Next file:** [README.md](README.md)
