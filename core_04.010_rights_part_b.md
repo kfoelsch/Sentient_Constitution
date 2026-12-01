@@ -2078,7 +2078,7 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
   - [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
   - [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*).
 
-  That text must not be read to narrow this right beyond the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), and the recertification wait for new material authority in **Article XI-G** (*Recertification for New Material Authority*) and the practice license and practice clearance in **Article XI-H** (*Practice Licenses and Practice Clearances*).
+  No implementation text may be read to narrow this right beyond the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), and the recertification wait for new material authority in **Article XI-G** (*Recertification for New Material Authority*) and the practice license and practice clearance in **Article XI-H** (*Practice Licenses and Practice Clearances*).
 
 #### Article XI-G: Recertification for New Material Authority
 <details>
@@ -2165,8 +2165,6 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
 - **What it may not touch:** The wait may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
 - **Whom they protect:** These safeguards protect sentients from the wait. They are not a ground for an Institution to exercise new authority early.
 
-**Implementation:** Implementation text must not be read to narrow the right in **Article XI-F** (*Institutional Formation and Business Creation*) beyond the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), this wait, and the requirements in **Article XI-H** (*Practice Licenses and Practice Clearances*).
-
 #### Article XI-H: Practice Licenses and Practice Clearances
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -2240,7 +2238,7 @@ Each may be required only where all of the following hold:
   - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
   - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 
-**Implementation:** The issuers, equivalent routes, fees, and review of a practice license or practice clearance, and the joint professional practice route, go to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)). That text must not be read to narrow the right in **Article XI-F** (*Institutional Formation and Business Creation*) beyond the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), the wait in **Article XI-G** (*Recertification for New Material Authority*), and the requirements in this Article.
+**Implementation:** The issuers, equivalent routes, fees, and review of a practice license or practice clearance, and the joint professional practice route, go to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
 
 #### Article XI-I: Non-Imposition and Consent in Association
 <details>
