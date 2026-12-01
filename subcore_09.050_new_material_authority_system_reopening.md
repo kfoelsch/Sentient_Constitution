@@ -105,8 +105,9 @@ An Institution that decides to take on new material authority must be recertifie
   - An affected sentient may challenge the clearance like any other decision and may ask for a stay or interim protection, which does not wait ([§3.2 Recertification for New Material Authority](#32-recertification-for-new-material-authority), *Protection does not wait*).
   - At publication the lead forum also gives notice of the clearance to the affected sentients it knows of and to the forums of the Systems concerned.
   - A request for a stay or interim protection is answered inside the matching intake target ([CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)), or inside the bound of its Emergency setting where that setting applies.
-- **Early check after clearance:** Once the new authority is exercised, the lead forum checks on evidence whether the plan for its risks works in practice, whether the certification is provisional or full.
-  - **When:** inside the first quarter of the certification interval for the Institution's class, counted from the clearance.
+- **Checked at first use:** The moment the new authority is claimed or put into use, it is checked, whether the certification is provisional or full.
+  - **At that moment:** an automated verification, wherever feasible, confirms that the clearance is in force, that it covers what is claimed, and that every certification condition required before the authority is exercised is met. Where it fails, the authority is not exercised, and exercising it is practice outside the Institutional Charter.
+  - **From that moment:** the lead forum begins to check on evidence whether the plan for its risks works in practice, and it states what it finds on the Institutional Certification Record no later than the audit midpoint of the Institution's class ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *Review cadence*).
   - **What may follow:** where the plan does not work, the forum adds or tightens certification conditions, which may narrow the new authority, or reopens review. It does not by itself end the authority or change the status the Institution holds for what it already does.
 - **Presumed cleared:** The authority is presumed cleared. The lead forum declines to clear it only where it shows, on evidence stated on the Institutional Certification Record, a blocker listed in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority). Where certification conditions tied to the blocker could contain it, the authority is cleared with those certification conditions and not refused.
 - **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified.
@@ -146,7 +147,7 @@ flowchart TD
     M -->|"Yes"| K
     M -->|"No"| G
     H --> J["Institution may exercise the authority<br/>Challenge, stay, and interim protection stay open"]
-    J --> L["Early check: does the plan for the risks work?"]
+    J --> L["Checked at first use: clearance in force, covers the claim, certification conditions met<br/>Then: does the plan for the risks work?"]
     K --> H
     K --> I
     classDef step fill:none,stroke:#2563eb

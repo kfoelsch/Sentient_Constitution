@@ -131,6 +131,7 @@ Its full text is in [Subcore 11-A — §4 Competency Bars and Clearances in Deta
 **How clearance lasts and reads:**
 
 - **Clearance continues:** once granted and open, clearance stays in force by default. Retesting happens only on published, role-proportionate, contestable standards ([Subcore 11-A — §4.3 Continuity, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
+- **Checked at use:** a clearance is checked the moment its authority is claimed or put into use: that it is in force and covers what is claimed. That verification is automated wherever feasible, does not retest the holder, and does not delay an emergency act.
 - **Capacity, not condition:** reassessment after a change in capacity looks at the capacity the role needs now, not at disability or health status, and considers accommodation, support, or a narrower gated pathway before withdrawal.
 - **Readable result:** every clearance result states the outcome, the bar, the evidence, the effect of currentness, the review route, and the reassessment triggers ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
 - **Locks control:** clearance never opens a gated pathway that a standing lock blocks.
