@@ -181,19 +181,19 @@ The lead forum may decline to clear new material authority only for one of these
 The plan in blocker 6 is judged against the risks of that authority, and not against what larger or richer Institutions do. A short plan is enough where the risks are small.
 
 <a id="unorthodox-risk-plans"></a>
-**Unorthodox risk plans.** A risk plan is unorthodox where it relies, for a material part of preventing, detecting, containing, or repairing a harm, on a method that has not been independently verified for that kind of risk. These rules apply to it:
+**Unorthodox risk plans.** A risk plan is unorthodox where it relies, for a material part of preventing, detecting, containing, or repairing a harm, on a method that has not been independently verified for that kind of risk. Whether verification for another kind of risk is enough is for the technical specialist forum to decide, with reasons. These rules apply to it:
 
 **Scrutiny and approval:**
 
 - **Heightened scrutiny:** a sentient reviewer, and not an automated screen, examines the method, and the Institution shows on evidence why it is likely to work, how it could fail, and what protects others if it does.
 - **A Technical Forum decides:** a technical specialist forum under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) decides whether to approve the method, inside the tier windows. Silence does not approve it: the question goes to another technical specialist forum on the same windows, and each missed window is a forum defect.
-- **Probationary approval only:** where it is approved, the authority is cleared with provisional certification, and the approval is a certification condition for a probationary period the forum sets, with reasons, in proportion to the Institution's class and to the harm at stake. It may limit the scale at which the method is used.
+- **Probationary approval only:** where it is approved, the authority is cleared with provisional certification, and the approval is a certification condition for a probationary period the forum sets, with reasons, in proportion to the Institution's class and to the harm at stake, and no shorter than one certification interval of that class. It may limit the scale at which the method is used.
 
 **Audit and the end of probation:**
 
 - **Ongoing audit:** until the probationary period is over, an auditor outside the Institution's control line verifies continuously, by automated means wherever feasible, that the method works and that what protects others stands ready. Results are published as they come.
 - **If it does not work:** the forum narrows or suspends the part of the authority that depends on the method, or requires a verified one, after a safe handover. Going on with the method against that order is a failure that counts under [Subcore 12-A §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock).
-- **When the period ends:** the forum finds whether the method is verified for that kind of risk. If it is, the probation ends and the finding is published for others to use. If it is not, the period ends without approval, or is extended once, with reasons.
+- **When the period ends:** the forum finds whether the method is verified for that kind of risk. If it is, the probation ends and the finding is published for others to use. If it is not, the period ends without approval, or the technical specialist forum extends it, with reasons. One extension is recommended, and whether to allow another is for that forum.
 
 **Limits:**
 
