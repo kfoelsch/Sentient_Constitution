@@ -1698,4 +1698,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand two hundred and fourteenth move (Article XI-E reach includes others the lock names; 2026-11-30).** Decision (custodian, asked in session: "yes to all", to whether its reach list should add another institution or enterprise the lock names). **Effect on a rule:** in Chapter Four Part B, **Article XI-E** (*Locks and Holds on Institutional Authority*), "Reach too far" lists another institution or enterprise that the lock names, which the Institutional Authority Standing Lock could already cover (**Subcore 12-A §3.3** (*Institutional Authority Standing Lock*)) and which the list had left out. Committed on branch `work`.
 
+**One thousand two hundred and fifteenth move (a new holder is enough under a Trust Lock on an organization; 2026-11-30).** Decision (custodian, asked in session: "yes to all", to whether a new holder is enough under an Anti-Constitutional Trust Lock on an Operating Party that is not dissolved). Clarification; no duty, authority, threshold, clock or scope changes. In Chapter Four Part B, **Article XI-E** (*Locks and Holds on Institutional Authority*), "Services go on, with one exception" says so, and that the lock still bars what its gated pathway names. Committed on branch `work`.
+
 **Next file:** [README.md](README.md)
