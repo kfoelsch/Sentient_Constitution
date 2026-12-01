@@ -1957,13 +1957,37 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Protections on all three gates:**
 
-- **Reach:** apart from forming a successor, a gate on a sentient reaches only authority held through the institution or enterprise concerned, its successor, an entity it controls, or a form of it held by a nominee.
-- **Others are free:** a gate never stops others from forming, running, joining, working in, or being served by an Operating Party that no lock on an Operating Party reaches.
-- **Forming stays open:** subject to **Article XI-F** (*Institutional Formation and Business Creation*), a gate never bars forming an Operating Party that is not a successor and that no lock on an Operating Party reaches. Forming one does not lift a gate.
-- **Services go on:** the Operating Party goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This does not apply to one whose lock bars its return, but the receiver or successor its dissolution order names stays free to carry services forward.
-- **Burden:** the party that imposes a gate, or says that an Operating Party is a successor, must show it.
-- **Never touched:** a gate may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and may not be used against dissenters, reporters, or worker organizers.
-- **No hold on belief or identity:** a hold may not rest on mere belief, identity, membership of a group, reputation, protected reporting, or dissent that does not itself call for harm or discriminatory treatment of others.
+- **What stays open:**
+  - **Others are free:** a gate never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
+    - forming or running it;
+    - joining or working in it; or
+    - being served by it.
+  - **Forming stays open:** subject to **Article XI-F** (*Institutional Formation and Business Creation*), a gate never bars forming an Operating Party that:
+    - is not a successor; and
+    - no lock on an Operating Party reaches.
+
+    Forming one does not lift a gate.
+  - **Services go on:**
+    - The Operating Party goes on under another lawful holder.
+    - If there is none and others depend on it, the forum names an interim steward.
+    - Neither applies to one whose lock bars its return. The receiver or successor its dissolution order names stays free to carry services forward.
+- **What a gate may not do:**
+  - **Reach too far:** apart from forming a successor, a gate on a sentient reaches only authority held through:
+    - the institution or enterprise concerned;
+    - its successor;
+    - an entity it controls; or
+    - a form of it held by a nominee.
+  - **Touch protected things:** a gate may not bar:
+    - wages for other work;
+    - the Rights Floor or survival-critical access;
+    - speech or defense; or
+    - protected reporting.
+  - **Target protected sentients:** a gate may not be used against dissenters, reporters, or worker organizers.
+  - **Rest a hold on belief or identity:** a hold may not rest on:
+    - mere belief, identity, membership of a group, or reputation;
+    - protected reporting; or
+    - dissent that does not itself call for harm or discriminatory treatment of others.
+- **Who must prove it:** the party that imposes a gate, or says that an Operating Party is a successor, must show it.
 
 #### Article XI-F: Institutional Formation and Business Creation
 <details>
