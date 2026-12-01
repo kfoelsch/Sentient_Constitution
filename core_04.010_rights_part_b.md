@@ -1967,10 +1967,9 @@ Every sentient has the right to form and run institutions and enterprises, which
     - no lock on an Operating Party reaches.
 
     Forming one does not lift a gate.
-  - **Services go on:**
-    - The Operating Party goes on under another lawful holder.
-    - If there is none and others depend on it, the forum names an interim steward.
-    - Neither applies to one whose lock bars its return. The receiver or successor its dissolution order names stays free to carry services forward.
+  - **Services go on, with one exception:**
+    - **If the Operating Party is not dissolved:** it goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward.
+    - **If the Operating Party is dissolved:** while its lock stands, it does not go on, under any holder or interim steward. The receiver or successor that its dissolution order names may carry its services forward.
 - **What a gate may not do:**
   - **Reach too far:** apart from forming a successor, a gate on a sentient reaches only authority held through:
     - the institution or enterprise concerned;
