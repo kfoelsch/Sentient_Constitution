@@ -1247,7 +1247,7 @@ This Article sets out the safe-products floor, the information floor, the duty t
 
 This Article states **constitutional floors** for equal educational access and sentient-centered education capability under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** sentients retain equal, practical access to learning that develops meaningful agency, self-determination, and dignified participation — including problem-solving, epistemic discernment, cooperative reasoning, and system literacy — not formal credentialing alone.
+- **Flourishing:** sentients retain equal, practical access to learning that develops meaningful agency, self-determination, and dignified participation — including problem-solving, risk minimization, epistemic discernment, cooperative reasoning, and system literacy — not formal credentialing alone.
 - **Continuity:** equal access and capability-building protections remain durable across changing systems and competencies, with lifelong and adaptive learning paths that prevent imposed obsolescence, lock-in, or quiet nullification of agency.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
@@ -1339,7 +1339,12 @@ This Article sets out the right to capability-building education:
   - dignified participation;
   - safe, effective use of shared systems.
   
-  Those capabilities include problem-solving capacity, epistemic discernment, cooperative reasoning, and system literacy.
+  Those capabilities include:
+  - problem-solving capacity;
+  - risk minimization, which means recognizing foreseeable harm to oneself and others, weighing it, preventing and containing it, and taking responsibility for risks placed on others;
+  - epistemic discernment;
+  - cooperative reasoning; and
+  - system literacy.
 #### Article IV-C: Lifelong and Adaptive Learning and Contestability
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
