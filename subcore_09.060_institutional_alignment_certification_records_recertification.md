@@ -258,9 +258,9 @@ An Institution that decides to take on new material authority must be recertifie
 
 - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
 - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
-- **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being with interim protection, and the overrun is a forum defect. Silence does not clear authority credibly shown to risk Irreversible Harm or catastrophic harm: another forum decides it inside the Tier A windows.
+- **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being with interim protection, and the overrun is a forum defect. [§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority) states when silence does not clear.
 - **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a stay or interim protection.
-- **Checked at first use:** the moment the authority is claimed or put into use, a verification at use confirms that its clearance is in force, covers what is claimed, and has its certification conditions met; from then, the lead forum checks whether the plan for the risks works in practice, and may add or tighten certification conditions or reopen review.
+- **Checked at first use:** the moment the authority is claimed or put into use, a verification at use confirms that its clearance is in force, covers what is claimed, and has its certification conditions met.
 
 **Refusal and acting early:**
 
@@ -273,12 +273,22 @@ An Institution that decides to take on new material authority must be recertifie
 
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
-- **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks (no credible assessment of the foreseeable harms, plan for them, way to stop, or capacity to carry it), in proportion to class and to the harm at stake.
-- **Unorthodox risk plans:** a plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny, is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over. Being unorthodox is never by itself a blocker.
+- **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)).
 - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
 - **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
 - **A hearing first:** the Institution is told the blocker and the evidence and may answer inside the tier window, and the decision states its reasons.
 - **Holds bind the holder:** an Interim Hold or standing lock bars the named sentient, not the Institution, so the authority can still be cleared for another holder.
+
+<a id="424-risks-of-new-material-authority"></a>
+
+##### 4.2.4 Risks of New Material Authority
+
+How the risks of new material authority are handled is stated in full in [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority). Its guarantees are:
+
+- **Readiness:** the Institution has a credible assessment of the foreseeable harms, a plan for them, a way to stop, and the capacity to carry it, in proportion to class and to the harm at stake.
+- **Silence does not clear grave risk:** authority credibly shown to risk Irreversible Harm or catastrophic harm is not cleared by silence: another forum decides it inside the Tier A windows.
+- **Unorthodox risk plans:** a plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny, is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over. Being unorthodox is never by itself a blocker.
+- **Checked in practice:** from the moment the authority is claimed or put into use, the lead forum checks whether the plan for the risks works in practice, and may add or tighten certification conditions or reopen review.
 
 <a id="43-provisional-and-full-certification"></a>
 

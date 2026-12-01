@@ -2112,35 +2112,58 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
 
 **Recertification wait for new material authority:** An Institution that decides to take on new material authority waits to exercise it until its recertification has cleared that authority. This is not one of the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), and it is not a gate on forming or running an Operating Party. It attaches to one act, the exercise of named new authority, and it adds nothing to who may form or hold authority in an Operating Party. It may stand only where all of the following hold:
 
-- **How it connects to the Institutional Charter:**
-  - **The Institutional Charter states the authority:** an Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) says in public what it claims authority to do. Authority that its Institutional Charter and current Institutional Certification Record do not cover is new.
-  - **An amendment adds new authority:** an Institution takes on new material authority by a material amendment of its Institutional Charter, under [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document).
-  - **The notice opens the recertification:** the notice of that amendment goes to the lead forum and opens the recertification. Where the Institution has no Institutional Certification Record yet, it opens a first certification limited to the new authority. Affected sentients are told at the notice and may put risks to the forum before it decides.
-  - **Publishing is not exercising:** amending and publishing the Institutional Charter does not by itself let the Institution exercise the new authority. Exercising it without the notice, or before it is cleared, is practice outside the Institutional Charter.
-- **What waits:**
-  - **New and material:** The authority is over others, is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) and current Institutional Certification Record. [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) defines it, and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) sets out the recertification it opens.
-  - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
-  - **Only that authority waits:** The Institution keeps forming, publishing its Institutional Charter, and running everything it already does. The wait never stops anyone from forming, running, joining, working in, or being served by an Operating Party, and it never bars a sentient from forming a different Operating Party.
-- **How the authority is cleared:**
-  - **Presumed cleared:**
-    - The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of the blockers in [Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority), and a certification condition tied to the blocker could not contain it.
-    - Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
-    - If the forum gives no official response by the intake target of the matching tier, the authority is cleared for the time being. That is a forum defect, and the request goes to another forum in the same family.
-    - Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows ([Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority)).
-  - **What can block clearance:** only these six blockers, stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority):
-    - **Misaligned authority:** it would violate a Constitutional Constraint or a Rights Floor protection, or the evaluations find a certification defect in it;
-    - **No accountability:** no accountable office, or no independent route that can reach it;
-    - **Unresolved misalignment:** a current misalignment bears on it, and the Institution is not willing or able to correct it;
-    - **Concealment:** the notice or showing is false, fabricated, or materially concealed;
-    - **Concentration of power:** it would concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure); and
-    - **Not ready for the risks:** in proportion to the Institution's class and to the harm at stake, there is no credible assessment of the material harms foreseeable from it, no plan to prevent, detect, contain, and repair them, no way to stop it or hand it over, or no capacity to carry it.
-  - **Unorthodox risk plans:** A plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny. It is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over ([Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#unorthodox-risk-plans), *Unorthodox risk plans*). Being unorthodox is never by itself a blocker.
-  - **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified. If the authority is not cleared, the Institution does not exercise it and may apply again. Not clearing it is not by itself a denial or revocation of the status the Institution holds for what it already does.
-  - **Same terms, as light as the class allows:** The wait applies on the same terms to every Institution of a class. Its cost and depth follow [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). It may not be used to shut out new or smaller Institutions or to protect incumbents.
-  - **Automated clearance:** The notice, the coverage check, and the screen for blockers are automated wherever feasible ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)). An automated screen may clear the authority, and a sentient reviewer in the forum confirms the clearance for Classes A, B, and C. A refusal to clear always needs a sentient reviewer in the forum.
-  - **Checked at first use:** The moment the new authority is claimed or put into use, a verification at use confirms that its clearance is in force, that it covers what is claimed, and that its certification conditions are met, and the forum begins to check whether the plan for the risks works in practice. Where the plan does not work, the forum adds or tightens certification conditions, or reopens review.
-  - **On the clock:** The recertification runs on the [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
-- **Safeguards:** The party that keeps the wait bears the burden of showing that the authority is new and material. The wait may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. These safeguards protect sentients from the wait. They are not a ground for an Institution to exercise new authority early.
+**How it connects to the Institutional Charter:**
+
+- **The Institutional Charter states the authority:** an Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) says in public what it claims authority to do. Authority that its Institutional Charter and current Institutional Certification Record do not cover is new.
+- **An amendment adds new authority:** an Institution takes on new material authority by a material amendment of its Institutional Charter, under [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document).
+- **The notice opens the recertification:** the notice of that amendment goes to the lead forum and opens the recertification. Where the Institution has no Institutional Certification Record yet, it opens a first certification limited to the new authority. Affected sentients are told at the notice and may put risks to the forum before it decides.
+- **Publishing is not exercising:** amending and publishing the Institutional Charter does not by itself let the Institution exercise the new authority. Exercising it without the notice, or before it is cleared, is practice outside the Institutional Charter.
+
+**What waits:**
+
+- **New and material:** The authority is over others, is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) and current Institutional Certification Record. [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) defines it, and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) sets out the recertification it opens.
+- **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
+- **Only that authority waits:** The Institution keeps forming, publishing its Institutional Charter, and running everything it already does. The wait never stops anyone from forming, running, joining, working in, or being served by an Operating Party, and it never bars a sentient from forming a different Operating Party.
+
+**How the authority is cleared:**
+
+- **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of the blockers in [Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority), and a certification condition tied to the blocker could not contain it.
+- **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified.
+- **If it is not cleared:** The Institution does not exercise the authority and may apply again. Not clearing it is not by itself a denial or revocation of the status the Institution holds for what it already does.
+- **Checked at first use:** The moment the new authority is claimed or put into use, a verification at use confirms that its clearance is in force, that it covers what is claimed, and that its certification conditions are met.
+
+**What can block clearance:**
+
+- **Six blockers:** only these six, stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority):
+  - **Misaligned authority:** it would violate a Constitutional Constraint or a Rights Floor protection, or the evaluations find a certification defect in it;
+  - **No accountability:** no accountable office, or no independent route that can reach it;
+  - **Unresolved misalignment:** a current misalignment bears on it, and the Institution is not willing or able to correct it;
+  - **Concealment:** the notice or showing is false, fabricated, or materially concealed;
+  - **Concentration of power:** it would concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure); and
+  - **Not ready for the risks:** the Institution lacks any part of the readiness stated under *How its risks are handled*.
+- **Never blockers:** Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
+
+**How its risks are handled:**
+
+[Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) states these rules in full.
+
+- **Readiness:** In proportion to the Institution's class and to the harm at stake, there is a credible assessment of the material harms foreseeable from the authority, a plan to prevent, detect, contain, and repair them, a way to stop it or hand it over, and the capacity to carry it.
+- **Irreversible or catastrophic harm:** Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
+- **Unorthodox risk plans:** A plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny. It is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over ([Subcore 9-E §3.4.3 Unorthodox Risk Plans](subcore_09.050_new_material_authority_system_reopening.md#343-unorthodox-risk-plans)). Being unorthodox is never by itself a blocker.
+- **Checked in practice:** From the moment the authority is claimed or put into use, the forum checks whether the plan for the risks works in practice. Where the plan does not work, the forum adds or tightens certification conditions, or reopens review.
+
+**Time, automation, and burden:**
+
+- **If the forum is silent:** Except where *Irreversible or catastrophic harm* and *Unorthodox risk plans* above say otherwise, if the forum gives no official response by the intake target of the matching tier, the authority is cleared for the time being. That is a forum defect, and the request goes to another forum in the same family.
+- **On the clock:** The recertification runs on the [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
+- **Automated clearance:** The notice, the coverage check, and the screen for blockers are automated wherever feasible ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)). An automated screen may clear the authority, and a sentient reviewer in the forum confirms the clearance for Classes A, B, and C. A refusal to clear always needs a sentient reviewer in the forum.
+- **Same terms, as light as the class allows:** The wait applies on the same terms to every Institution of a class. Its cost and depth follow [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). It may not be used to shut out new or smaller Institutions or to protect incumbents.
+
+**Safeguards:**
+
+- **Burden:** The party that keeps the wait bears the burden of showing that the authority is new and material.
+- **What it may not touch:** The wait may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
+- **Whom they protect:** These safeguards protect sentients from the wait. They are not a ground for an Institution to exercise new authority early.
 
 **Implementation:** Implementation text must not be read to narrow the right in **Article XI-F** (*Institutional Formation and Business Creation*) beyond the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), this wait, and the requirements in **Article XI-H** (*Practice Licenses and Practice Clearances*).
 
