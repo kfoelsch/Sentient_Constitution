@@ -2059,20 +2059,48 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
   
   Retaliation, surveillance, or targeting of founders and participants is also non-compliant. Apart from the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), and the practice licence and practice clearance and the recertification wait for new material authority below, no gate of any kind may stand on forming or operating an institution or enterprise, and no sentient needs a licence or clearance before forming or running one.
 
-**Practice licence and practice clearance for named acts:** Two further requirements may stand, and neither is a gate on an Operating Party. A [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) may be required of a named sentient before it performs a named act for others. The higher practice level is a *practice licence* and the lower practice level is a *practice clearance*. Each attaches to performing that act. It never stops anyone from forming, running, joining, or being served by an Operating Party, and it does not bar an Operating Party from operating. Each is a case of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance). It may be required only where all of the following hold:
+**Practice licence and practice clearance for named acts:** Two further requirements may stand, and neither is a gate on an Operating Party.
 
-- **Risk finding:**
-  - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
-  - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
-  - The finding states the competence the acts require and names the practice level.
-  - The finding names a licence where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
-  - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
-- **Avoidable Burden test (nothing lighter protects them):** A licence or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden). The party that keeps the requirement shows that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk. The test is applied to each listed act and each practice level. The lesser the harm in the finding, the more likely a lighter measure is enough.
-- **Decided in the open:** The adopting document decides, by a published and contestable route, whether a finding is enough to require a licence or clearance. The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
-- **Open routes and no monopoly:** The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable. Examination, portfolio, apprenticeship, peer-verified experience, and clearance from another jurisdiction count on equal proof. More than one independent issuer may license or clear, and no issuer is the only route. Incumbent practitioners may not hold control of the panel that sets the criteria or of an issuer's governing authority.
-- **Care in use:** A learner may act under a supervisor who holds the licence or clearance. An emergency act, or one where no sentient who holds it can be reached in time, is not barred. A decision runs on the [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)), and the requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
-- **Safeguards:** The party that imposes the requirement bears the burden. It may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. A separate lock that restricts expression, such as an Expression Lock ([Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks)), still applies on its own terms. A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
-- **Class of the Operating Party:**
+- **What they are:**
+  - A [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) may be required of a named sentient before it performs a named act for others.
+  - The higher practice level is a *practice licence* and the lower practice level is a *practice clearance*.
+  - Each is a case of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance).
+- **What they attach to:** Each attaches to performing that act. It never stops anyone from forming, running, joining, or being served by an Operating Party, and it does not bar an Operating Party from operating.
+
+Each may be required only where all of the following hold:
+
+- **When it may be required:**
+  - **Risk finding:**
+    - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
+    - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
+    - The finding states the competence the acts require and names the practice level.
+    - The finding names a licence where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
+    - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
+  - **Avoidable Burden test (nothing lighter protects them):**
+    - A licence or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
+    - The party that keeps the requirement shows that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
+    - The test is applied to each listed act and each practice level.
+    - The lesser the harm in the finding, the more likely a lighter measure is enough.
+  - **Decided in the open:**
+    - The adopting document decides, by a published and contestable route, whether a finding is enough to require a licence or clearance.
+    - The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
+- **How it is earned and used:**
+  - **Open routes and no monopoly:**
+    - The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable.
+    - Examination, portfolio, apprenticeship, peer-verified experience, and clearance from another jurisdiction count on equal proof.
+    - More than one independent issuer may license or clear, and no issuer is the only route.
+    - Incumbent practitioners may not hold control of the panel that sets the criteria or of an issuer's governing authority.
+  - **Care in use:**
+    - A learner may act under a supervisor who holds the licence or clearance.
+    - An emergency act, or one where no sentient who holds the licence or clearance can be reached in time, is not barred.
+    - A decision runs on the [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+    - The requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
+- **Safeguards:**
+  - The party that imposes the requirement bears the burden.
+  - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
+  - A separate lock that restricts expression, such as an Expression Lock ([Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks)), still applies on its own terms.
+  - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
+- **How it affects the class of the Operating Party:**
   - A finding that names a licence is also a finding that the act is material under Safety in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), so an Operating Party that performs a licensed act for others is at least Class L.
   - A clearance does not by itself make an Operating Party Class L: its class is decided under Domain-Specific Materiality as for any Operating Party.
   - Either requirement attaches to the sentient who performs the act, whatever the class of the Operating Party, and being Class L never requires a licence or clearance.
