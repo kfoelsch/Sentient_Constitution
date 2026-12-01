@@ -396,7 +396,7 @@ A rule that creates, raises, or changes a tax or a tax break follows these steps
 
 Every taxpayer has these rights, which the revenue office publishes in plain language and keeps:
 
-- **To be informed:** to know what the law requires, why the office has made a decision, and how to challenge it.
+- **To be informed:** to know what the law requires, why the office has made a decision, and how to challenge it. <!-- structure-density: keep -->
 - **To pay no more than is owed:** to pay only the correct amount, and to have overpayments refunded within the published time under [§6 Ease of Use](#6-ease-of-use).
 - **To be heard:** to give their side before the office decides against them, and to have it considered.
 - **To appeal:** to an independent appeal in a forum, at no fee that would prevent a sentient from bringing it.
@@ -413,7 +413,7 @@ Every taxpayer has these rights, which the revenue office publishes in plain lan
 
 Each year, the revenue office of each tier publishes:
 
-- **The tax gap:** the estimated difference between tax owed and tax paid, by tax and by kind of taxpayer.
+- **The tax gap:** the estimated difference between tax owed and tax paid, by tax and by kind of taxpayer. <!-- structure-density: keep -->
 - **Who pays:** the share of all taxes paid by each income band, counting every tier.
 - **The cost of complying:** the time and money taxpayers spend, and the share of ordinary taxpayers who file without paid help.
 - **Audit and penalty rates:** by income band and size of institution.

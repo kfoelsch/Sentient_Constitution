@@ -99,7 +99,7 @@ The office publishes a **Yearly Stewardship Report** on the first day of the pla
 
 It looks beyond the fifth outlook horizon (100 years) where a risk requires it. Across these horizons, at a minimum the outlook covers:
 
-- **Population and wellbeing:**
+- **Population and wellbeing:** <!-- structure-density: keep -->
     - population size, age structure, and movement;
     - wellbeing, health, and survival-floor access; and
     - skills and education, and whether they match the work likely to be needed;
