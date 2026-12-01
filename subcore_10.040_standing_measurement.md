@@ -266,7 +266,7 @@ This subsection is where Chapter Ten states the rule once. **Do not raise or low
 - correctability; or
 - a preferred consequence.
 
-Conduct-character facts are recorded as separately traceable descriptors. They may control attribution, review intensity, safeguards, remedy, or a Chapter Fourteen designation. They reach the slot only through verified consequences: when the conduct adds loss, that loss is counted once in the LEQU total, and the slot follows the total.
+Conduct-character facts are recorded as separately traceable descriptors. They may control attribution, review intensity, safeguards, remedy, or a Chapter Fourteen designation. They reach the slot only through verified consequences and [LEQU at risk](#lequ-at-risk): when the conduct adds loss, that loss is counted once in the LEQU total, and the slot follows the total.
 
 **Conduct that adds loss, counted once in the size:**
 
@@ -282,6 +282,7 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 | --- | --- |
 | Deception, concealment, evasion, repeating the conduct after notice, reckless disregard, structural enablement (setting things up so harm is easy or likely), or abuse of a major dependency imbalance (exploiting someone who relies heavily on you) | Each stays a separately recorded conduct fact. |
 | Violence, coercion, manipulation, or danger to liberty | Stays separately recorded and may require stronger safeguards whatever the slot. |
+| Negligent, knowing, or reckless failure in handling a risk to others | Stays separately recorded and may require stronger safeguards whatever the slot. The danger itself is measured as [LEQU at risk](#lequ-at-risk). |
 | [Cruelty](subcore_03.070_band_accountability.md#cruelty) (verified suffering as an end in itself, or gratuitous or degrading harm beyond what was necessary and proportionate) | Stays a separately recorded conduct fact. It may require stronger safeguards and limits on degrading remedies under [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Responsibility and attribution:**
@@ -387,7 +388,7 @@ Use the following rules to interpret both axes in **section 8**:
 The dimensions are not a checklist requiring every form of scale. Explain which dimensions controlled, which did not, and why.
 
 - **Shared slot method:**
-  - Estimate integrated verified benefit or loss in LEQU under Proportionality, then assign the one slot whose numeric band contains that magnitude.
+  - Estimate integrated verified benefit or loss in LEQU under Proportionality (for a violation, the larger of LEQU loss and [LEQU at risk](#lequ-at-risk)), then assign the one slot whose numeric band contains that magnitude.
   - The same thresholds apply on both axes.
   - If independent estimates of one verified benefit or loss fall on both sides of a slot boundary, assign the lower slot unless the higher one is shown on the Standing Record by the applicable evidence standard. Record the spread of estimates and the reasons with the slot.
   - Contribution slots retain the applicable baseline and constitutional-alignment requirements; satisfying a numeric threshold cannot make externalized or constitutionally defeated output count as contribution.
@@ -402,7 +403,21 @@ If a danger has not actually happened yet, record each of these separately:
 - how uncertain the estimate is; and
 - the worst outcome that is still believable.
 
-Do not count that worst outcome as harm that has already happened (LEQU loss) unless adopted implementation has set a risk calibration (a method for converting risk into LEQU) that anyone can inspect.
+Do not count that danger as harm that has already happened (LEQU loss). It counts as **LEQU at risk**, as stated next.
+
+<a id="lequ-at-risk"></a>
+**LEQU at risk.** Putting others at risk is measured on the same scale as harming them, so that negligence with their lives and wellbeing is recorded at least as severely as violence of the same expected loss:
+
+- **What it measures:** danger to others that verified conduct created, or failed to control where there was a duty to. An attempt at violence that caused no harm is measured the same way.
+- **How big it is:** how likely the harm was, times how many it would have reached, times the LEQU each would have lost. It is judged from what was known or should have been known at the time, with its uncertainty stated.
+- **Irreversible or catastrophic outcomes:** where a realistic outcome of the conduct, and not one that is merely conceivable, was [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm, LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **The slot follows the larger:** the Violation Axis slot is set by the larger of the LEQU loss and the LEQU at risk of the same conduct. They are never added.
+- **Counted once:** when the danger becomes harm, the LEQU loss takes the place of that part of the LEQU at risk.
+- **Kept apart:** the Standing Record shows LEQU at risk and LEQU loss separately. LEQU at risk is not a loss owed as compensation.
+- **What does not count:** a risk that falls only on the one who took it; a risk disclosed to, and consented to by, those who bore it, and managed with care; and an honest error, which opens no actor-specific violation record.
+- **Attribution:** [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) applies. It is recorded against those who made, drove, or approved the choice, never against one who had no power to refuse it or who raised the risk, and the party that asserts it bears the burden.
+- **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
+- **No force from a number:** LEQU at risk sets the Standing Record only. It authorizes no restraint, and the limit on coercive use in this subcore stands.
 
 ### 7. Constitutional Inputs to Axis Assignment
 
