@@ -285,6 +285,15 @@ def summarize(results: dict[str, dict], registry: dict, regression: list[str]) -
     return rows
 
 
+def advisory_lines(results: dict[str, dict]) -> list[str]:
+    """The verdict lines of audits that passed but reported advisory findings."""
+    return [
+        f"{ln.strip()[len('ADVISORY: '):][:200]} (make {n})"
+        for n, res in results.items() if res["rc"] == 0 and n.endswith("-audit")
+        for ln in res["output"].splitlines() if ln.startswith("ADVISORY: ")
+    ]
+
+
 def render_text(rows: list[dict], results: dict[str, dict], regression: list[str], registry: dict, *,
                 scope: str, jobs: int, elapsed: float, only_failing: bool, verbose: bool,
                 max_lines: int, slowest: int) -> str:
@@ -319,6 +328,11 @@ def render_text(rows: list[dict], results: dict[str, dict], regression: list[str
         out.append(f"-- {n} ({cat}), exit {res['rc']}, {res['seconds']}s{'' if n in gate else ', outside make regression'}")
         out.extend("   " + ln for ln in failure_excerpt(res["output"], max_lines))
         out.append(f"   re-run: make {n}")
+    notes = advisory_lines(results)
+    if notes:
+        out.append("")
+        out.append("Advisory (does not fail the report):")
+        out.extend("  " + ln for ln in notes)
     out.append("")
     if failed_gate:
         out.append(f"Result: FAIL ({len(failed_gate)} gate target{'s' if len(failed_gate) != 1 else ''} failing; {passed}/{total} pass)")

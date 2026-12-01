@@ -1216,7 +1216,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (23.000 §4).
 - Downstream:
-  - [**Article XI-E** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation);
+  - [**Article XI-E** (*Locks and Holds on Institutional Authority*)](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (18.000 §4.6);
   - [**Article XX-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_d.md#article-xx-b-contestability-and-proportional-restriction-limits);
@@ -1348,7 +1348,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7) (*covered offices, standing and authenticity checks, and staff safeguards*).
 - Forum test: [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 7).
-- Read with: [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
+- Read with: [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
 
 </details>
 
@@ -2313,7 +2313,11 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: the Record-Opening Authority is the body that checks the facts and decides whether a Standing Record may be opened, corrected, ended, or replaced. It holds the Verify-or-Authorize Seat for that official record. It does not keep the official record, which is the Record Custodian's job, and it does not hear a challenge to the official record, which is the Contest Seat's job. It cannot be the official record's subject, the party claiming or accusing, the challenger, or anyone who controls or is controlled by them. If a Chartered Party's own map names none, or cannot fill the seat, the Backup Record Authority does the job, so nobody's record waits on the Chartered Party.*
 
 - **What it is**
-  - **In scope:** The body that holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) for a [Standing Record](subcore_03.070_band_accountability.md#standing-record). It is named and its authority published before it acts. It verifies the factual basis of an opening, correction, expiry, or supersession and authorizes it, and it names itself on the official record with its reason. It may be an office or role placed by a [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map), a forum acting as a record-opening authority, a body that relies on the official record but has no stake in how it comes out and no dealing with the subject, a claimant, or a challenger that gives them practical power over it, or the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)), which is the default where a System Charter or Institutional Charter names none or has a gap.
+  - **In scope:** The body that holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) for a [Standing Record](subcore_03.070_band_accountability.md#standing-record). It is named and its authority published before it acts. It verifies the factual basis of an opening, correction, expiry, or supersession and authorizes it, and it names itself on the official record with its reason. It may be any of these:
+    - an office or role placed by a [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map);
+    - a forum acting as a record-opening authority;
+    - a body that relies on the official record but has no stake in how it comes out and no dealing with the subject, a claimant, or a challenger that gives them practical power over it; or
+    - the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)), which is the default where a System Charter or Institutional Charter names none or has a gap.
   - **Out of scope:** The Record Custodian that enters and holds the official record. The Contest Seat that hears a challenge. A registrar that files and receipts. A body that only supplies inputs such as a recorder's statement, a log, or a photograph. A forum's merits decision. Any body that only requests the official record.
 <a id="record-opening-authority-a"></a>
 - **How to measure and assess**
@@ -3164,7 +3168,7 @@ The following limits also apply:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floors: [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
+- Owner floors: [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
 - Read with: the
   - [Collective Harm Boundary, Harm, and Harassment and Bullying cluster](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying);
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction);
@@ -3250,7 +3254,7 @@ The following limits also apply:
 *In plain terms: freedom of action stops where conduct creates verifiable material harm to another sentient's protected interests or to shared constitutional conditions. Mere offense or preference does not cross this boundary.*
 
 - **What it is**
-  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVI** (*Info-Sphere Integrity*). **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVI** (*Info-Sphere Integrity*). **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](subcore_03.085_band_oversight.md#material-impact) pathway, is not collective harm.
 <a id="collective-harm-boundary-a"></a>
 - **How to measure and assess**
@@ -3842,7 +3846,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: an Essential Record preserves information the constitutional order could not be rebuilt without, including adoption and custody records. Its physical backup is kept in more than one region, so no single disaster, seizure, or capture can erase it.*
 
 - **What it is**
-  - **In scope:** A non-routine [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive), whose loss the constitutional order could not repair, as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) lists. Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record. Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Five §3.2 Custody Chain](core_25.000_incorporation.md#32-custody-chain) are also Essential Records. A [Standing Record](subcore_03.070_band_accountability.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
+  - **In scope:** A non-routine [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive), whose loss the constitutional order could not repair, as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) lists.
+    - Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record.
+    - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Five §3.2 Custody Chain](core_25.000_incorporation.md#32-custody-chain) are also Essential Records.
+    - A [Standing Record](subcore_03.070_band_accountability.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
   - **Out of scope:** routine entries; ordinary non-routine entries, which keep one physical backup; and the working custody of a [Standing Record](subcore_03.070_band_accountability.md#standing-record), which stays with its record custodian under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 <a id="essential-record-a"></a>
 - **How to measure and assess**
@@ -4708,23 +4715,23 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 - Formation and institutional certification interfaces: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
-- Read with: [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), and [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+- Read with: [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), and [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
 
 </details>
 
 <br>
 
-*In plain terms: after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation, this special Standing Lock restricts only the named governing, controlling, or owning authority pathway.*
+*In plain terms: after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation, this special Standing Lock restricts only the named governing, controlling, or owning authority pathway, and forming a successor of that institution or enterprise.*
 
 - **What it is**
   - **In scope:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Eighteen §4.5 Special locks.
-  - **Out of scope:** A restriction on forming or operating an institution as such, on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
+  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
 - **How to measure and assess**
   - **Primary measure:** The Violation Axis and Accountability and Timeliness measurement families, based on verified violation findings.
 
     **Primary assessment:** Apply the attachment and evidence requirements for special locks. Name the verified institution or enterprise used, the subject's role, the authority pathway, the risk of recurrence, the corrective conditions, and the independent review route. Assess restoration only under Chapter Eighteen §4.5 Special locks.
 - **What must hold**
-  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating a body, or lift or narrow it without the independent restoration finding and reasons Chapter Sixteen requires.
+  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating a body (other than forming a successor), or lift or narrow it without the independent restoration finding and reasons Chapter Sixteen requires.
 
 ---
 

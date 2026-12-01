@@ -98,6 +98,8 @@ Where an official's decision can be overturned by a phone call, the public gets 
 
 **Standard requirements:** Each Independent Body must meet all of the following:
 
+**Independence and who decides:**
+
 - **Outside control:** it sits outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of every body or party it serves, funds, checks, measures, or decides about, and of the governing authority except for the budget powers that the designating text expressly gives.
 - **No override:** no one may direct the body in how it carries out its duties, and no act of the governing authority or anyone else may suspend any requirement of this section, even in an emergency under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). Any emergency power that the designating text gives the body is its own, used by its own decision.
 - **Appointment by sortition:** its decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the body can pick who sits on it:
@@ -115,6 +117,9 @@ Where an official's decision can be overturned by a phone call, the public gets 
 - **Removal:** a decision-maker may be removed mid-term only for a published cause, through a removal pathway under [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), and the removal is open to challenge. Removal, reassignment, or loss of pay because of a decision, finding, published figure, or dissent is barred.
 - **Seats:** it publishes a seat map that places all four seats under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) for each of its materially binding acts.
 - **No dual roles:** no holder of a decision seat in the body may at the same time hold a decision seat in a body it funds, checks, or measures, or hold a [material stake](core_00.000_preamble.md#material-stake) in a matter before it. No one may at the same time hold a seat in the Independent Body and a seat in any assembly, executive, or forum whose members are elected or drawn by that body.
+
+**Money:**
+
 - **Protected funding:** its funding is adequate to its duties and is protected so that whoever pays it cannot steer it:
   - **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the bodies it serves, funds, checks, or measures;
   - **Not set by those it checks:** no body it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding, and where two Independent Bodies check or fund each other, neither sets the other's floor;
@@ -136,6 +141,9 @@ Where an official's decision can be overturned by a phone call, the public gets 
     A shortfall does not excuse the body's own deadlines, but it may cite the shortfall when it seeks an extension the governing rules allow;
   - **Funding integrity:** the funding-integrity floor of [Article XIII-D](core_04.010_rights_part_b.md#article-xiii-d-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the body decides for others; and
   - **Self-funded bodies:** a body paid from its own operating income under a published budget meets this requirement where no one may seize, redirect, or condition that income except by a published rule set in advance. It builds its reserve from that income.
+
+**Information:**
+
 - **Information handling and privacy:** an Independent Body sees personal data that others cannot, so it publishes patterns, never individual sentients. It handles each data type under Subcore 4-A (*Data Types*), applies [**Article II-E**](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*) and [**Article IX-B**](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*), and in addition:
   - **Only what its duties need:** it collects only the personal data its published duties need, keeps it no longer than a published retention period, and uses it only for the duty it was collected for;
   - **Not passed on:** it does not give personal data to the governing authority, to any body or party it serves, funds, checks, measures, or decides about, or to anyone else, except where its designating text or a published lawful exception requires it, and each such transfer is logged and its kind and number published;
@@ -150,6 +158,9 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - **Protected data:** what the body obtains stays under the data-type rules of Subcore 4-A (*Data Types*) and *Information handling and privacy* above. That information is of a protected data type is a reason to handle it with care, never a reason to withhold it from the body, except under a published lawful exception;
   - **Refusal or delay:** a holder that refuses or misses the window states its reason in writing. The body publishes each refusal and delay, with the holder's reason, in its yearly report, and may bring it before a forum on the route set in *Audit and challenge* below, which may order the information provided; and
   - **Treated as interference:** a refusal or delay by a party whose acts the body is checking or evaluating is evidence of interference, as under *Pattern evidence* below, unless that party shows a lawful, published reason.
+
+**Openness and honesty:**
+
 - **Audit and challenge:** outsiders check its work, and anyone harmed by it can contest it, under [**Article XVII**](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*):
   - **Financial audit:** an independent financial auditor outside its Material Control Line audits its accounts each funding cycle, with a resource audit where shared resources are involved. Results go to the Integrity registrar under [CF-16.415 §8 Integrity Registrar](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-8-integrity-registrar) and are published;
   - **Audit of its work:** an independent reviewer outside the team that did the work reviews the body's methods and its materially binding acts within each method-review interval (by default, five years), and the findings and the body's response are published;
@@ -196,8 +207,12 @@ Where an official's decision can be overturned by a phone call, the public gets 
 
 Each entry below names an Independent Body that this Constitution requires of every adopter. It states the body's purpose and, in one line each, every guarantee the body gives sentients directly, and it links the file that holds the body's full operating rules: a subcore file attached to this chapter, or, for the forum families, the forum chapters and Corpus Forum files. Each listed body meets [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) in full.
 
+**Adding bodies:**
+
 - **Adding a body every adopter must have:** by amendment under [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity), with an entry here and a subcore file attached to this chapter.
 - **A body one adopter creates for itself:** it follows [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) when it is named as an Independent Body, and its operating rules are adopted implementation text.
+
+**Forums every adopter has:**
 
 - **The forum families:** the six forum families of [Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) are each an Independent Body: [Sentient Forums](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums). Their purpose is to decide disputes and review acts under this Constitution, each family for the primary stakes that [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) assigns it. Their operating rules are in [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), Chapter Twenty-Three, and the Corpus Forum files that start from [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*). They guarantee every sentient that:
   - a case goes to the family whose primary stake it is, and no party can choose a friendlier forum;
@@ -205,6 +220,9 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - no one may direct how a case is decided, and no forum member loses a seat, pay, or funding because of a ruling;
   - every ruling is published with its reasons and each panel member's vote; and
   - a forum never judges its own act or its own bias; that goes to an independent backup forum.
+
+**Offices every adopter has:**
+
 - **Electoral Office:** keeps the electorate roll and runs elections, referendums, and public draws. Its operating rules are in [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*). It guarantees every sentient that:
   - every sentient who meets the entitlement rules is on the roll, and can see and correct its own entry;
   - the roll counts residence and subjects by one published rule for every kind of sentient;

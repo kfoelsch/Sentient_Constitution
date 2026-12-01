@@ -119,6 +119,8 @@ It must also expose the inputs, weights, rules, and review routes used. The fina
 
 This subsection sets out who may see gated-pathway effects, what a gatekeeper may ask and do with the answer, and what aggregation is prohibited:
 
+**Who may ask, and what they learn:**
+
 - **Disclosure scope:** The final effect for a gated pathway is disclosed to the subject, to the gatekeeper of that gated pathway, and to authorized reviewers. It is not disclosed to gatekeepers of other gated pathways as a matter of course.
 - **Gatekeeper check:** A **gatekeeper** is a party that decides who takes or keeps a role or access on a gated pathway, including an institution that hires or appoints into one. When it decides whether the subject takes or keeps that role or access, the gatekeeper may ask the record custodian whether a standing lock or other standing effect applies to **that gated pathway** for the subject, and is entitled to an answer.
   - The answer states only whether an effect applies to the gated pathway the gatekeeper gates, what it opens, limits, or blocks there, and when it expires or is next reviewed. It does not state the facts, the findings, the slot, the descriptors, the evidence, or any effect on another gated pathway.
@@ -128,6 +130,9 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
   - Each request is recorded on the subject's Standing Record: who asked, for which gated pathway, and when. The subject may see the entry.
   - **Answer window:** The record custodian answers inside the **check-answer window**, which is four calendar days from the day the request reaches the custodian or, for a request from another adopter, the office-level contact named under [§3.4 Gatekeeper Checks Across Adopters and Levels of Trust](#34-gatekeeper-checks-across-adopters-and-levels-of-trust). An answer that the requester is not a gatekeeper of a gated pathway is also an answer, and it too comes inside the window.
   - **Silence:** If the window ends with no answer, that is a failure of the answering custodian. It is never the answer that no effect applies, and it is never an adverse fact about the subject. The gatekeeper may wait, or may decide that gated pathway without the answer, as the subject chooses. Neither choice is an adverse fact about the subject.
+
+**What no one may do:**
+
 - **No passing on:** The gatekeeper may use the answer only to decide that gated pathway. It may share the answer only with the sentients who decide it, and keep it only as long as the decision and any challenge to it need. It must not pass the answer on to another institution, another gated pathway, a data service, or the public. It may give the answer to the subject, to an authorized reviewer, or to a forum in a proceeding about that decision.
 - **No requiring the subject to show it:** Outside the gatekeeper check, no one may require a subject to show, attest to, or consent to the release of a standing effect or any part of a Standing Record. A request counts as a requirement when refusing it is treated as an adverse fact or costs the subject the role or access.
 - **Violation conduct:** Passing an answer on, keeping it beyond the point above, and requiring a subject to show an effect or record outside the gatekeeper check are each independently measurable violation conduct under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), read with [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
@@ -142,6 +147,9 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
     - a comparable artifact;
   - transferring an effect to a gated pathway that did not produce it; or
   - inferring general trustworthiness, worth, or risk from the set of a subject's effects.
+
+**Exceptions and public display:**
+
 - **Bounded exceptions:** [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims, [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review, and [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through may view cross-pathway records, under recusal rules and the [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, for that proceeding only. [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) cross-references between linked Standing Records remain; they are record links, not a composite.
 - **Public LEQU display:** Violation Axis and Contribution Axis slots are not published as a general attribute of a sentient. They appear in the Standing Record, in forum proceedings, in the disclosure to the gated-pathway gatekeeper where the slot is a lawful input to that gated pathway, and, for a violation at slot 5 or higher, in a public notice about that event under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings).
 
@@ -170,6 +178,8 @@ This subsection sets out what the subject must be told when an effect attaches:
 
 This subsection sets out what is public, what stays private, and how a public notice is limited:
 
+**What is published, and when:**
+
 - **Which are published:** The record custodian publishes a public notice for each verified violation finding at Violation Axis slot **5 or higher**, whether the subject is a sentient, an institution, or a system.
   - Violation findings at slots **1 to 4** are private. They appear in the Standing Record, in forum proceedings, to the sentients harmed, and in the gatekeeper answer under [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects).
   - Contribution is private at every slot. A contributor may choose to publish their own contribution record and may withdraw the choice. No one may require or press a contributor to publish, and not publishing is never an adverse fact ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
@@ -181,11 +191,17 @@ This subsection sets out what is public, what stays private, and how a public no
   - The notice is kept current. When a lock lifts or the remedy is delivered, the notice says so.
   - The notice states no other standing effect, and it is not a gatekeeper answer under [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects).
 - **How long it stays up:** while the violation Standing Record is active. It comes down when that violation Standing Record is archived under [§4.3 Rest State and Archival](#43-rest-state-and-archival). A violation at slot 7, 8, or 9 stays active, so its notice stays up while it does. Taking a notice down does not erase the Standing Record.
+
+**Who is protected:**
+
 - **Sentients harmed and others protected:** The notice does not identify the sentient harmed, or any protected reporter or witness, unless that sentient chooses to be identified.
   - The choice must be informed and free of pressure from the subject, the forum, or any party, and it may be withdrawn for later publication.
   - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard).
   - A sentient who chooses to be identified is named as the sentient harmed.
 - **Developing sentients:** A violation finding against a developing sentient is not published. The notice for the adult, institution, or system responsible is.
+
+**Limits on use and accuracy:**
+
 - **No scoring or screening from notices:** Publishing a notice does not license anyone to use published notices to build a score, ranking, grade, badge, or screening product about a subject that is used to decide access or treatment, or to infer general trustworthiness, worth, or risk from them. That is the aggregation [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects) bars, and doing it is itself violation conduct.
   - Reporting, research, journalism, and oversight work that draws on published notices is not barred.
   - A gatekeeper uses the gatekeeper check in [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects), so no such product is ever needed.
@@ -199,13 +215,21 @@ This subsection sets out what is public, what stays private, and how a public no
 
 The full rules are in [Subcore 13-A — §3 Gatekeeper Checks Across Adopters](subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters). Their guarantees are:
 
+**The question and the levels of trust:**
+
 - **Same narrow question:** a gatekeeper at one adopter asks another adopter's record custodian, through the office-level contact in its Adoption Charter or Adoption Transition Record, the same narrow gatekeeper check it could ask at home.
 - **Four levels of trust, public by default:** each adopter decides the level of trust it extends to each other adopter (public, notice, query, or joint), and the default is the public level. A level of trust is one-way unless both agree otherwise.
 - <a id="34-lock-floor"></a>**Lock floor:** whatever the level of trust, every adopter answers a lock check from a gatekeeper at any adopter with a published Adoption Charter or Adoption Transition Record, with only whether a lock applies to that gated pathway, so a verified lock follows the sentient without the Standing Record behind it.
 - **What no level of trust does:** no level of trust widens what a gatekeeper check may answer, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record.
+
+**How a level of trust is set:**
+
 - **Who decides, and how:** the adopter's Institutional Forum decides, separate from the record custodian seat, on published technical advice. A departure from that advice meets [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny), and the decision is published in the Adoption Charter.
 - **Lowering with notice:** a level of trust is lowered on published reasons and notice to the other adopter, at once if urgent and otherwise after the **lowering notice period** of fourteen calendar days, and lowering never ends a lock already in force.
 - **Own decision, own checks:** the other adopter cannot contest a level of trust, but a sentient under the deciding adopter's authority may challenge it in that adopter's own forums.
+
+**Keys and escape:**
+
 - **Own keys, no forced merging:** each adopter keeps its own data and keys below the joint level, and the joint level is a deliberate transfer, made only after the sentient is told and with a reversible exit.
 - **No relationship, no escape:** a verified lock, remedy, safeguard, or review obligation binds across the boundary under [§5.3 Cross-Jurisdiction Continuity](#53-cross-jurisdiction-continuity) even where no lookup route exists.
 
@@ -337,6 +361,12 @@ Verified remedy, lock, safeguard, and review obligations remain actionable acros
 #### 5.4 Anti-Evasion and Look-through Authority
 
 Forums and implementation systems must be able to look through formal structure to functional control, benefit, continuity, and responsibility. Reincorporation, shells, contractual layering, nominal ownership transfer, asset stripping, record fragmentation, successor relabeling, forum shopping, misuse of confidentiality, and transfer of custody do not erase verified duties. Look-through decisions must remain evidence-based, actor-specific, contestable, proportionate, and reviewable. Where the verified facts warrant, consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions. The Institutional Authority Standing Lock on a sentient who used the institution to carry out a violation is separate from these institution-level consequences and does not replace them.
+
+**Forming a successor despite an outstanding lock.** Forming a [successor](core_04.010_rights_part_b.md#what-counts-as-a-successor) that the outstanding-lock gate in **Article XI-E** (*Locks and Holds on Institutional Authority*) bars, or having another sentient form one, is evasion of the lock. These consequences follow:
+
+- The successor is not closed for that reason. It goes on under an independent lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward.
+- The locked sentient's authority in it ends, and so does any arrangement to gain authority.
+- The party that says an Operating Party is a successor bears the burden of showing it, and the Operating Party may keep operating while the forum decides.
 
 <a id="55-timely-implementation"></a>
 #### 5.5 Timely Implementation

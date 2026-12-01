@@ -34,7 +34,7 @@ human and AI stewards owe the same Chapter Two duties. [§16.5 Duty to Resist](.
 
 ## Rights Floor one-liners
 
-145 Article headings. Generated sheet: [rights_floor_sheet.md](../../doc_architecture/generated/rights_floor_sheet.md).
+146 Article headings. Generated sheet: [rights_floor_sheet.md](../../doc_architecture/generated/rights_floor_sheet.md).
 
 ## Steward-door classes
 

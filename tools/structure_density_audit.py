@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find ungrouped lists of provisions, and overlong provisions, that are hard to read.
+"""Find ungrouped lists of provisions, and overlong provisions and sub-items, that are hard to read.
 
 Rule ID: STRUCTURE-DENSITY-01 (advisory)
 
@@ -13,8 +13,8 @@ unindented text between them. A run is reported when it has
 - at least MANY provisions; or
 - at least SOME provisions and LONG list items, counting sub-items.
 
-Overlong provision. A labeled provision whose own line has more than WORDS words and that
-has no sub-items should be broken up, usually into sub-items.
+Overlong item. A labeled provision, or a sub-item at any depth, whose own line has more than
+WORDS words should be broken up, usually into sub-items. Having sub-items does not excuse it.
 
 Not read: fenced code, the Trace and Definitions widgets (the ``<details>`` blocks), tables,
 and ``doc_architecture.md``. A run that reads better ungrouped, or a provision that reads better whole, can carry the
@@ -61,24 +61,16 @@ class Finding:
     section: str
     provisions: int
     items: int
-    words: int = 0  # set for an overlong provision
+    words: int = 0  # set for an overlong provision or sub-item
 
 
 _TARGET = re.compile(r"\]\([^)\s]+\)")
 
 
-def overlong(lines: list[str], idx: int) -> int:
-    """Word count of the provision on line ``idx`` when it is overlong, else 0."""
-    raw = lines[idx]
-    words = len(re.findall(r"[A-Za-z0-9][\w'’-]*", _TARGET.sub("]", raw)))
-    if words <= WORDS or MARKER in raw:
-        return 0
-    for nxt in lines[idx + 1 :]:
-        if nxt.strip() and not nxt[0].isspace():
-            break
-        if nxt[:1].isspace() and _ITEM.match(nxt):
-            return 0
-    return words
+def overlong(line: str) -> int:
+    """Word count of the list item on this line when it is overlong, else 0."""
+    words = len(re.findall(r"[A-Za-z0-9][\w'’-]*", _TARGET.sub("]", line)))
+    return 0 if words <= WORDS or MARKER in line else words
 
 
 def scan_text(rel_path: str, text: str) -> list[Finding]:
@@ -122,12 +114,15 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
                 start, flat = idx, MARKER in raw
             provisions += 1
             items += 1
-            words = overlong(lines, idx - 1)
+            words = overlong(raw)
             if words:
                 findings.append(Finding(rel_path, idx, section, 1, 1, words))
         elif raw[0].isspace():
-            if provisions and _ITEM.match(raw):
-                items += 1
+            if _ITEM.match(raw):
+                items += bool(provisions)
+                words = overlong(raw)
+                if words:
+                    findings.append(Finding(rel_path, idx, section, 0, 1, words))
         elif stripped.startswith("<a id="):
             continue
         else:
@@ -157,10 +152,10 @@ def main() -> int:
         print(f"{len(findings):4d}  total")
         return 0
     for f in sorted(findings, key=lambda f: (-f.items, -f.words)):
-        what = f"one provision of {f.words} words with no sub-items" if f.words else f"{f.provisions} provisions, {f.items} list items, no group headings"
+        what = f"one {'provision' if f.provisions else 'sub-item'} of {f.words} words" if f.words else f"{f.provisions} provisions, {f.items} list items, no group headings"
         print(f"  {f.file}:{f.line}: {RULE}: {what}: {f.section}")
     verdict = "PASS" if not findings else ("FAIL" if args.strict else "ADVISORY")
-    print(f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), {sum(bool(f.words) for f in findings)} overlong provision(s).")
+    print(f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), {sum(bool(f.words) for f in findings)} overlong provision(s) or sub-item(s).")
     return 1 if findings and args.strict else 0
 
 

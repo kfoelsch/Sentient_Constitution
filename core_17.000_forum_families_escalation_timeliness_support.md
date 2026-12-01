@@ -536,6 +536,8 @@ This subsection sets out interim protection while a matter is pending:
 
 This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), a measure between an allegation and a verified violation finding. It is interim protection directed at one named sentient's exercise of one named authority, pathway, or matter. It is not a violation finding, a lock, or a penalty.
 
+**When and how a hold issues:**
+
 - **Ground:** A forum with jurisdiction may issue a hold only where all of these are shown:
   - specific facts, disclosed to the sentient and verified to a preliminary evidence level, meaning documentary or independently attested, where a rumor, an unsupported accusation, or a reputation is not enough;
   - it is more likely than not that the risk is real;
@@ -543,6 +545,10 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - a narrower safeguard would not be enough.
 
   The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*Burden of Proof, Traceability, and Verification*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression) requires.
+- **What a hold may not rest on:** A hold may not be used against dissenters, reporters, or worker organizers, and it may not rest on:
+  - mere belief, identity, membership of a group, or reputation;
+  - protected reporting; or
+  - dissent that does not itself call for harm or discriminatory treatment of others.
 - **Issuer:** The forum with jurisdiction under this chapter issues the hold. The subject's own body, appointing authority, family, or control line may not issue it, and a body never holds its own member out on its own view. A body that holds the facts refers them to the forum. Where the only forum is the subject's own, the cross-forum anti-self-judging rule in [Chapter Sixteen section 6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and backup routing apply.
 - **Record:** Each hold states, in operative form:
   - the named sentient;
@@ -558,13 +564,25 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - step-aside from one matter;
   - escrow or separate holding of the contested weight, funds, or keys; and
   - restraint on exercising the named authority.
+
+**How long it lasts, and how it is contested:**
+
 - **Duration:** A hold lapses at the outer bound of the tier window in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) for the merits matter it supports, counted from the day the hold issues. This subsection adds no second clock table. For a matter at the Emergency setting the bound is the Tier A outer bound (7 days), not the 3-day protective bound. The hold may be extended once, only on the continuation burden in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden). It ends earlier when the facts are cleared, when a narrower safeguard is in place, or when the merits matter is decided. If no merits matter is opened inside the bound, the hold lapses with no violation finding.
 - **Contest and review:** The sentient sees the Interim Hold grounds and the facts, may answer them, and may contest the hold. A forum outside the subject's control line and outside the issuing panel begins review inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*) and decides it before the hold lapses.
+
+**What a hold does not do:**
+
 - **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](subcore_03.070_band_accountability.md#standing-record), a Chapter Fourteen input, or a Chapter Twenty designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **No re-issue:** After a hold lapses or ends, no new hold issues on the same or substantially the same facts without new verified facts.
 - **Lock and time:** A hold is never converted into a standing lock. If the merits process verifies a violation finding, the lock rules apply from the finding, and time spent under a hold on the same gated pathway counts toward the lock's time bound as [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) provides.
+
+**Mistakes and publication:**
+
 - **If the hold was wrong:** A hold that lapses without a violation finding, or is set aside, is recorded as such. No adverse inference follows. The sentient is entitled to [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for loss during the hold, and a pattern of wrongful holds opens **Integrity** review.
 - **Publication:** For each application and each period, the adopter publishes the holds issued, the merits matters opened, the holds that lapsed without a violation finding, the holds set aside, and the median duration, on the schedule of **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*). A pattern of holds that lapse unused or are set aside, or of repeat holds on the same sentient and matter, is evidence for **Integrity** review.
+
+**Where a hold may be used:**
+
 - **Never reached:** A hold may not reach:
   - liberty or physical separation, including detention and the separation of a protected care relationship, which stay under the liberty-restricting safeguards in [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards);
   - governance voting or **Foundational Constitutional Choice**, which only a lock after a verified violation finding may touch;
@@ -575,7 +593,11 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - the operation of an Operating Party by a sentient who is its only holder, which only the lighter rungs of the ladder (disclosure and monitoring, or an independent co-holder) may touch, unless harm to others is shown on the ground above; or
   - general property, as distinct from the specific weight, funds, or keys in contest.
 - **Applications:** A hold may be issued only in these applications, or where a provision of this Constitution or an incorporated text names it:
-  - [**Article XI-E** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation), for authority in an Operating Party;
+  - [**Article XI-E** (*Locks and Holds on Institutional Authority*)](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority), for authority in an Operating Party, where these further rules apply:
+    - **What must be shown:** besides the Interim Hold grounds above, the facts show that it is more likely than not that the sentient is misaligned with the Operating Party's stated purpose or with the Constitutional Constraints, or is forming or running it with intent to mislead others about its purpose, control, interests, or whom it serves, or with intent to harm others.
+    - **How it is judged:** misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XI-F** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation).
+    - **Moving the authority:** while the hold lasts, the sentient may not move the held authority into a new institution or enterprise.
+    - **The Operating Party goes on:** it goes on under another lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward and does not stop it.
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for a holder of a covered office at any time; and
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XIII-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xiii-a-non-capture-safeguards), for a forum, certifier, record, or verify-or-authorize seat.
 
@@ -615,6 +637,9 @@ This subsection sets out how sentience-status claims are routed:
   - the **burden** on the party seeking to withhold or narrow protection;
   - the **time-bounding** and **mandatory periodic review** of declassification determinations; and
   - the **reversibility** of wrongful determinations.
+
+**Starting and checking a case:**
+
 - **Withholding and narrowing determinations:**
   - The burden on the party seeking to withhold, narrow, or revoke protection must satisfy **Subcore 3-C** evidence and traceability standards and **Chapter Three** (**Necessity**, **Proportionality**, **Procedural Fairness**). A paper record, an unreviewable internal classification, or a taxonomy of convenience does not satisfy it.
   - While a filing to withhold, narrow, or revoke is pending, the entity keeps its current protection.
@@ -629,6 +654,9 @@ This subsection sets out how sentience-status claims are routed:
     - one parent system; or
     - one operator.
   - Adopters must publish a minimum set of indicators that no intake desk may treat as insufficient on its own.
+
+**Representation and limits:**
+
 - **Independent representation:** Once a status case is open, the merits forum must appoint an independent representative for the entity whose status is in question — a sentient or body with no material dependence on, ownership interest in, or employment by the parent system, operator, or any party seeking to withhold or narrow protection. The representative must:
   - have access to the entity within [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*) limits;
   - have a duty to present the entity's interests and any preferences the entity can express; and
@@ -647,6 +675,9 @@ This subsection sets out how sentience-status claims are routed:
   - produce Contribution Axis credit for the operator.
 
   A filing by an operator on behalf of its own product routes to **Integrity** review for taxonomy-of-convenience in the **inclusion** direction on the same terms this hook already applies to exclusion. Where the entity's status is contested or affirmed, the compatible system-level measure is containment that preserves the entity — not destructive disposition, which is governed by **Article XXIX-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and **Article XXIX-A** (*Phased Adoption and Rights-Floor Continuity*) preservation rules.
+
+**Implementation:**
+
 - **Minimum implementation fields:** Any adopted implementation text that operationalizes this hook must at least name:
   - **lead family** — Technical Forum Domains by default, with the special routes above;
   - **specialist-chamber allowance** — expert panels or chambers may assist indicator evaluation but must not displace merits-floor rules or default inclusion;
@@ -719,6 +750,8 @@ Implementation: [Forum Performance, Backlog Requirements, Publication Timeliness
 
 This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*) for forum supervision of the **Chapters Ten through Sixteen** standing pipeline.
 
+**Tiers and time scale:**
+
 - **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](subcore_03.085_band_oversight.md#materiality), mirroring the system classification alphabet in **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and apply the default windows below unless a narrower window is required by **Rights-Floor** urgency or a documented extension is authorized under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) (*Continuation discipline*):
   - **Tier A — imminent or dependency-vulnerable ongoing harm, or final high-impact review**
     - Scope of harm:
@@ -763,12 +796,22 @@ This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay F
       - a Class P–contained disagreement that does not exit the private boundary.
     - Expectation: simplest procedural path; formal forum process may be minimal or waived where no external rights are at stake; anti-gaming and anti-delay rules apply only where external constitutional interests are implicated.
 <a id="urgency-classification-and-time-scale"></a>
-- **Urgency classification and time-scale:** The A/B/C/L/P label is the dispute’s urgency and materiality finding. [§4 Escalation and Questions for Ruling](#4-escalation-and-questions-for-ruling) forum-family escalation, added parties, cross-border coordination, or a Chapter Fourteen docket does **not** by itself move the matter into a different urgency tier. Those facts may lengthen later-stage windows (**Question 1** through integrated resolution) on a longer published time scale, so long as intake, evidence preservation, and any required **interim protection** remain at the classified tier’s floor. Using a slower tier’s clocks as a substitute for that urgency and materiality finding is non-compliant. A new [Materiality](subcore_03.085_band_oversight.md#materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is the stake.
+- **Urgency classification and time-scale:** The A/B/C/L/P label is the dispute’s urgency and materiality finding.
+  - [§4 Escalation and Questions for Ruling](#4-escalation-and-questions-for-ruling) forum-family escalation, added parties, cross-border coordination, or a Chapter Fourteen docket does **not** by itself move the matter into a different urgency tier. Those facts may lengthen later-stage windows (**Question 1** through integrated resolution) on a longer published time scale, so long as intake, evidence preservation, and any required **interim protection** remain at the classified tier’s floor.
+  - Using a slower tier’s clocks as a substitute for that urgency and materiality finding is non-compliant.
+  - A new [Materiality](subcore_03.085_band_oversight.md#materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is the stake.
 <a id="time-scale-settings"></a>
 - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and not by the panel that will hear the matter, and published with its windows. A party may ask for review of it at routing. It is the tier's own column unless one of the settings below applies. The setting never changes the urgency label, the tier's certification class, or any time given to a party to respond. A challenge to a tier, a setting, or a class never pauses a clock, and the more urgent reading governs until it is decided.
   - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends. Numeric tables live in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*).
-  - **Faster for emergency (Tier A only):** the **Emergency setting** applies where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it. The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral. They must finish within **3 days** of the start of the measure or of the deferral, whichever is earlier. Independent review of the measure must begin sooner, inside the **prompt-review window** of 24 hours (see **Prompt review** below). The finding steps (**Question 1** through remedy commencement) keep their published targets inside the Tier A outer bound. The Emergency setting never combines with a slower setting, and the matter returns to its Tier A column when the emergency ends.
+  - **Faster for emergency (Tier A only):** the **Emergency setting** applies where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it.
+    - The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral. They must finish within **3 days** of the start of the measure or of the deferral, whichever is earlier.
+    - Independent review of the measure must begin sooner, inside the **prompt-review window** of 24 hours (see **Prompt review** below).
+    - The finding steps (**Question 1** through remedy commencement) keep their published targets inside the Tier A outer bound.
+    - The Emergency setting never combines with a slower setting, and the matter returns to its Tier A column when the emergency ends.
   - **Restricted evidence:** it is not a ground for any slower setting. See **Anti-delay floor** below.
+
+**Stages and outer bounds:**
+
 - **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-Two**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. Numeric target tables live in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*) and must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
   1. forum access and intake;
   2. evidence preservation;
@@ -784,10 +827,25 @@ This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay F
   - **Tier L:** at most **60 days** (two months);
   - **Tier P:** at most **90 days** (three months).
   Going past a tier’s outer bound without that documented extension is non-compliant. Indefinite deferral is non-compliant wherever constitutional interests remain unresolved. A tier’s stage targets and its outer bound together are its **tier window**.
+
+**Windows for particular steps:**
+
 - **Default window:** A required step that states no window of its own takes the default window under [Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window). In this chapter's terms, that is the Tier C window above for a step not directly about a System or an Institution.
-- **Restore-challenge after emergency containment:** The same outer bounds are the default windows for restoring notice and challenge after an emergency measure under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) that deferred them. The window runs from the start of the measure, or from when notice or challenge was deferred, whichever is earlier. Emergency deferral of notice or challenge is **Tier A** unless a documented lower-urgency showing is recorded and accepted by the independent reviewer inside the prompt-review window; without that acceptance the Tier A window applies, and a continuation is likewise decided by that reviewer. At the **Emergency setting** (see **Time-scale settings** above) the window is **3 days**, not 7. Continuation past the bound is the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), not a new window.
+- **Restore-challenge after emergency containment:** The same outer bounds are the default windows for restoring notice and challenge after an emergency measure under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) that deferred them.
+  - The window runs from the start of the measure, or from when notice or challenge was deferred, whichever is earlier.
+  - Emergency deferral of notice or challenge is **Tier A** unless a documented lower-urgency showing is recorded and accepted by the independent reviewer inside the prompt-review window; without that acceptance the Tier A window applies, and a continuation is likewise decided by that reviewer.
+  - At the **Emergency setting** (see **Time-scale settings** above) the window is **3 days**, not 7.
+  - Continuation past the bound is the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), not a new window.
 <a id="prompt-review"></a>
-- **Prompt review:** Where this Constitution requires a measure, order, hold, stay, or interim decision to be reviewed promptly, or a request to stay or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the body whose measure, order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect. Unlike a stage target, it is a compliance line, because the measure is already in force against someone. The review must also be decided before the measure lapses. To **begin** the review means that a reviewer is assigned, the reasons for the measure are delivered to the sentient it affects, and a decision date is published. The window counts from the docket entry that records the act setting the measure, which the body whose measure it is files and the reviewer keeps time against. Where a lawful restriction bars even the marker, the lead record goes to the reviewer on the day the measure takes effect. Where the measure belongs to no classified matter, the window is Tier A's unless a documented lower-urgency showing is recorded. At the **Emergency setting** the window is still Tier A's 24 hours, inside the 3-day protective-step bound. The window times the start of review only. It does not shorten any time given to a party to respond, and it borrows the intake figures and adds no second table of windows.
+- **Prompt review:** Where this Constitution requires a measure, order, hold, stay, or interim decision to be reviewed promptly, or a request to stay or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the body whose measure, order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect.
+  - Unlike a stage target, it is a compliance line, because the measure is already in force against someone.
+  - The review must also be decided before the measure lapses.
+  - To **begin** the review means that a reviewer is assigned, the reasons for the measure are delivered to the sentient it affects, and a decision date is published.
+  - The window counts from the docket entry that records the act setting the measure, which the body whose measure it is files and the reviewer keeps time against.
+  - Where a lawful restriction bars even the marker, the lead record goes to the reviewer on the day the measure takes effect.
+  - Where the measure belongs to no classified matter, the window is Tier A's unless a documented lower-urgency showing is recorded.
+  - At the **Emergency setting** the window is still Tier A's 24 hours, inside the 3-day protective-step bound.
+  - The window times the start of review only. It does not shorten any time given to a party to respond, and it borrows the intake figures and adds no second table of windows.
 - <a id="class-repair-window"></a>**Class repair window:** When a constitutional process breaks down for a System, Institution, or adopter, so that a required seat falls vacant or cannot act, a required Charter Role Map, System Charter or Institutional Charter, disclosure, or other published document is missing or out of date, or a required step stalls, the party responsible must fix it within its **class repair window**: the timeliness duty applied to the repair of constitutional processes. It has two parts, each taken from the tier with the same letter as the responsible party's class in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*), and each counted from the logged notice of the breakdown:
   - **Response:** inside the intake target, the party logs the breakdown, names the stand-in that acts meanwhile, and gives the date of the fix (24 hours for Class A, and 2, 4, 8, and 12 calendar days for Classes B, C, L, and P).
   - **Resolution:** inside the integrated resolution outer bound, the fix is made and published (7, 14, 30, 60, and 90 calendar days for Classes A, B, C, L, and P).
@@ -795,11 +853,17 @@ This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay F
   - **Which class:** a party with no class on record is counted at Tier C, and a party whose class is disputed is counted at the more critical class, as in [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
   - **More specific rules:** a rule elsewhere in this Constitution that sets its own window for a particular breakdown governs that breakdown, and a shorter window required by Rights-Floor urgency governs over this one. Otherwise this window applies.
   - **If it is missed:** a breakdown not fixed inside the resolution part is a defect that anyone may take to the forum with jurisdiction, and it is reviewed as delay under this section.
+
+**Review cadence and delay:**
+
 <a id="review-cadence"></a>
 - **Review cadence:** A Class A, B, C, L, or P system or Institution is checked on a calendar interval set by its class. The **Integrity Forum** that holds its certification under [§3.5 Integrity Forums](#35-integrity-forums) enforces two checks, evenly spaced by default:
   - **Certification interval:** full certification or recertification at least every **3 months** for Class A, **6 months** for Class B, **1 year** for Class C, **2 years** for Class L, and **3 years** for Class P, counted from the last completed certification pass.
   - **Audit midpoint:** a financial, resource, or special audit, enforced by the forum, falls halfway through the interval after the last certification pass. The audit must be completed no later than that midpoint: 45 days for Class A, 3 months for Class B, 6 months for Class C, 1 year for Class L, and 18 months for Class P. A body may bring the audit earlier under the next item, and never later.
-  - **Audit advance allowance:** a system or Institution may move its audit date earlier for its own convenience, by up to a quarter of the certification interval before the midpoint: 22 days for Class A, 45 days for Class B, 3 months for Class C, 6 months for Class L, and 9 months for Class P. A shift needs a published notice with reasons, given to the forum before the audit would otherwise have been due. A shift moves the audit earlier and nothing else: the audit still happens in that cycle, it is never moved later than the midpoint, and the certification dates do not move. A shift covers one cycle, so the next audit returns to the midpoint, and a body may use a shift in at most one cycle out of every three. It is not available while a reopened or fresh review is open, or while a finding from an earlier audit is unremedied.
+  - **Audit advance allowance:** a system or Institution may move its audit date earlier for its own convenience, by up to a quarter of the certification interval before the midpoint: 22 days for Class A, 45 days for Class B, 3 months for Class C, 6 months for Class L, and 9 months for Class P.
+    - A shift needs a published notice with reasons, given to the forum before the audit would otherwise have been due.
+    - A shift moves the audit earlier and nothing else: the audit still happens in that cycle, it is never moved later than the midpoint, and the certification dates do not move.
+    - A shift covers one cycle, so the next audit returns to the midpoint, and a body may use a shift in at most one cycle out of every three. It is not available while a reopened or fresh review is open, or while a finding from an earlier audit is unremedied.
   - **Counting months and years:** a period counted in months or years ends on the same day of the month as it began. If that month has no such day (for example 29 February, or the 31st in a 30-day month), it ends on the last day of that month.
   - **Provisional interval:** a system or Institution holding provisional certification runs on a shorter interval, which the forum sets and the Forum Case Record states. Its audit still falls at the midpoint of the interval in force.
   - **Class P:** the cadence applies to a Class P body only where it publishes a System Charter or Institutional Charter.

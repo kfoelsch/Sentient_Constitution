@@ -437,6 +437,8 @@ A small or informal adopter may place two seats in one office or sentient only w
 
 A business run by a single sentient or a few may place its verify-or-authorize, record, or contest seat with a local cooperative or association of such businesses, or with any other independent relying body. This is not a merger, because the seats stay with separate holders. It is how a business too small to staff four seats still meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement). The same independence rules apply as to any seat placement, together with these rules for the group:
 
+**Independence of the group:**
+
 - **Independent of the business:** The holder is [independent](subcore_03.070_band_accountability.md#independence) of the initiating business. It is outside the business's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and nothing the act decides gives it a stake. A supplier, lender, landlord, or customer that the business depends on is not independent for an act about that dependence, such as a dispute over the supplier's own contract, because the act decides something for them too.
 - **One map for the group:** The group publishes one [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) for the seats it hosts, and each member may adopt it by reference. A member's own map still names its substitute and its independent route.
 - **Serving one another:** Members may serve one another's seats on different acts. Two members may not check each other's acts as a closed pair, and a rotation may not route an act to a holder inside its initiator's control line.
@@ -444,6 +446,9 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - takes the four seats;
   - publishes its own System Charter or Institutional Charter; and
   - keeps an independent route outside itself (another group, a forum, or a public office), so it never judges itself or a member it controls.
+
+**Joining:**
+
 - **No compulsion:** No business is required to join, and no group is the only route.
 - **Admission limits:** A group may refuse or defer an applicant for a reason tied to what the group can serve, so that it is never forced to take on more than it can carry. Such reasons include:
   - **Capacity:** the applicant's expected volume of material acts would use up capacity that existing members rely on. The group may cap the volume it takes from any one member or keep a waiting list;
@@ -456,6 +461,9 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - is not used to shield members from competition or to make the group the only route to a seat in its area;
   - is explained in writing to a refused applicant; and
   - can be contested through the independent route outside the group, because deciding whether to admit an applicant is a materially binding act of the group (see *The group's own acts*, above).
+
+**Cost, leaving, and data:**
+
 - **No trap:** A group's terms may not make the seat a cost the business cannot bear ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
 - **Leaving:** A member that leaves takes its official records with it. The group may not hold them back or make leaving depend on leaving them behind. The group:
   - gives the member a full export of its Act Records and the data in them, in a form the member or a new host can use ([Subcore 4-A §9.2 Continuity-critical collection and exportability](subcore_04.050_data_types.md#92-continuity-critical-collection-and-exportability)), and discloses up front any lawful limit on the export;
@@ -477,7 +485,7 @@ A sentient or small practice of Class L or higher may place its seats with a hos
 - **What the practice adopts:** The host's published map and Institutional Charter, by reference, for the acts they cover.
 - **Any work:** This route is open for all of the practice's acts, whether or not they need a practice licence or practice clearance, so a practice with both kinds of work can use one host for all of it.
 - **The same rules:** The rules in [§7.3 Seats Held in Common](#73-seats-held-in-common) apply to the host and the practice, including the host's independence from the practice, the four seats and an independent route for the host's own acts, published admission limits, and the rule for a member that leaves.
-- **Listed acts:** For an act listed for a practice licence or practice clearance under [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), the host's standards also come from a technical forum finding, the host checks that each practitioner holds the licence or clearance, and a public host of last resort admits any holder. For other work, the host admits and refuses only under the admission limits in [§7.3 Seats Held in Common](#73-seats-held-in-common), and it may not write competence criteria that keep a sentient out of work the Constitution does not gate.
+- **Listed acts:** For an act listed for a practice licence or practice clearance under [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), the host's standards also come from a technical forum finding, the host checks that each practitioner holds the licence or clearance, and a public host of last resort admits any holder. For other work, the host admits and refuses only under the admission limits in [§7.3 Seats Held in Common](#73-seats-held-in-common), and it may not write competence criteria that keep a sentient out of work the Constitution does not gate.
 - **The host's added duties:** **CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*) states the host's added duties and the safeguards against capture.
 - **Meets the requirement:** Joining a host this way meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement) for the acts the host's documents cover.
 

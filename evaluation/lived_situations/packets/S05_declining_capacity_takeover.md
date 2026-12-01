@@ -91,7 +91,7 @@ Beyond the sitting’s bounded reading path, open:
 - [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake; survival and care help cannot be billed as the price of surrendering decisions
 - [CI-4.230](../../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) — advance-instruction custody in Window B; this is not a death scene
 - [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
-- [Article XI-F](../../../core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*)
+- [Article XI-G](../../../core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*)
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.
 

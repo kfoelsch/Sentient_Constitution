@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **473** of **743** headings carry a gloss (64%).
+Coverage: **474** of **748** headings carry a gloss (63%).
 
 ## Contents
 
@@ -20,10 +20,10 @@ Coverage: **473** of **743** headings carry a gloss (64%).
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (20/27 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (46/47 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (33/34 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (31/32 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (13/14 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (47/49 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (33/35 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (31/33 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (13/15 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/22 glossed)
 - [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (4/5 glossed)
@@ -1203,7 +1203,7 @@ a verified violation can lead to a lock that closes a specific gated pathway tie
 
 #### Article I: Environmental Survival
 
-**Article I** (*Environmental Survival*) is the planet-first Rights Floor — Earth's life-support systems must hold so **Flourishing** and **Continuity** remain possible for every sentient, and later governance cannot shrink that floor through certification, classification, or implementation choices.
+**Article I** (*Environmental Survival*) is the planet-first Rights Floor — Earth's life-support systems must hold so **Flourishing** and **Continuity** remain possible for every sentient.
 
 [Source](../../core_04.000_rights_part_a.md#article-i-environmental-survival)
 
@@ -1359,13 +1359,19 @@ systems that lean heavily on shared foundations must put enough back to keep the
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 46/47 headings glossed
+Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 47/49 headings glossed
 
 #### Part B: Personhood, Agency, Cooperation, and Stakeholder System Participation
 
-Part B states Rights Floors for equal standing, self-ownership, family and care, likeness and data, agency, cooperation, stakeholder participation, and non-capture and anti-corruption safeguards — **Articles VI through XIII** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
+*(no plain-terms gloss in source)*
 
 [Source](../../core_04.010_rights_part_b.md#part-b-personhood-agency-cooperation-and-stakeholder-system-participation)
+
+#### 1. Purpose, Role, and Scope
+
+Part B states Rights Floors for equal standing, self-ownership, family and care, likeness and data, agency, cooperation, stakeholder participation, and non-capture and anti-corruption safeguards — **Articles VI through XIII** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
+
+[Source](../../core_04.010_rights_part_b.md#1-purpose-role-and-scope)
 
 #### Article VI: Equal Basic Rights
 
@@ -1507,7 +1513,7 @@ creators get real attribution and compensation for their work, including when it
 
 ##### Article X-A: Agency and Freedom from Manipulation
 
-sentients have the right to make real, informed decisions about themselves — and to be free from surveillance, manipulation, and designed attention-capture that bypasses conscious choice.
+sentients have the right to make real, informed decisions about themselves — and to be free from surveillance, coercion, manipulation, and designed attention-capture that bypasses or overrides conscious choice.
 
 [Source](../../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation)
 
@@ -1559,23 +1565,29 @@ every sentient may gather, associate, and act together — in physical, digital,
 
 [Source](../../core_04.010_rights_part_b.md#article-xi-d-assembly-dissent-and-peaceful-protest)
 
-##### Article XI-E: Institutional Formation and Business Creation
+##### Article XI-E: Locks and Holds on Institutional Authority
 
-anyone can start something new — a school, a research group, a mutual-aid network, a cooperative, or a business — not only join what already exists. Licensing, capital, or paperwork barriers that look open on paper but shut out new or disfavored founders fail this test. The right is for founders who mean what they say: forming an Operating Party to mislead others about what it is for, who controls it, or whom it serves, or to harm others, is not covered. Only three narrow gates stand, and none is a licence to form or run an Operating Party. Two attach to a sentient: one who is under an unresolved lock on authority, or whom a forum has found on specific facts to be probably misaligned, may be kept for a time from holding control of an Operating Party. The third attaches to an Operating Party that is itself under a lock: one that a forum has dissolved stays barred from coming back under any name or form, for good where the dissolution rests on pervasive anti-constitutional conduct or on harm that cannot be undone and has not been remedied. No gate stops any other Operating Party, and everyone else may still form and run one, including one that does the same kind of work. Two further rules cover acts that can hurt someone who cannot judge the risk. A technical forum can list a family of such acts, and a sentient may then be required to hold a practice licence, for acts that can cause severe or irreversible injury, or a practice clearance, for acts with a lesser but real risk such as cosmetology or food handling, before performing one for others. Those rules attach to the act and never to forming or running an Operating Party. One more rule makes an Institution that decides to take on new material authority wait for its recertification before it exercises that authority. It attaches to the new authority and never to forming or running an Operating Party, and everything else the Institution does continues.
+only three things may keep someone from holding power in an institution or business, from forming its successor, or from bringing one back: an unresolved lock on that sentient, a forum's temporary hold on that sentient, or a lock on the institution or business itself. None of them stops other sentients from starting or running one that is not locked.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)
+[Source](../../core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority)
 
-##### Article XI-F: Non-Imposition and Consent in Association
+##### Article XI-F: Institutional Formation and Business Creation
+
+anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XI-E** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may require a practice license or clearance for certain risky acts, and may make an institution wait for recertification before it uses new material authority.
+
+[Source](../../core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation)
+
+##### Article XI-G: Non-Imposition and Consent in Association
 
 no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association)
+[Source](../../core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association)
 
-##### Article XI-G: Collective Harm Boundary and Enforcement Interface
+##### Article XI-H: Collective Harm Boundary and Enforcement Interface
 
 freedom of action stops where verifiable material harm begins. Offense or disagreement alone is not enough; harm must run through a real material-impact pathway — including cumulative hostile-environment patterns that degrade participation, and especially where dependency, exit cost, or power asymmetry make the environment hard to leave.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)
+[Source](../../core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface)
 
 #### Article XII: Stakeholder System Participation, Representation, and Due Process
 
@@ -1639,13 +1651,19 @@ a message from a system must say it comes from a system and who it speaks for; n
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.020_rights_part_c.md`](../../core_04.020_rights_part_c.md) · 33/34 headings glossed
+Source file: [`core_04.020_rights_part_c.md`](../../core_04.020_rights_part_c.md) · 33/35 headings glossed
 
 #### Part C: Trustworthy Systems, Security and Force Limits, Information Integrity, Verification, Lifecycle, and Sandboxed Innovation
 
-Part C covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XIV through XIX.
+*(no plain-terms gloss in source)*
 
 [Source](../../core_04.020_rights_part_c.md#part-c-trustworthy-systems-security-and-force-limits-information-integrity-verification-lifecycle-and-sandboxed-innovation)
+
+#### 1. Purpose, Role, and Scope
+
+Part C covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XIV through XIX.
+
+[Source](../../core_04.020_rights_part_c.md#1-purpose-role-and-scope)
 
 #### Article XIV: Right to Reliable and Trustworthy Systems
 
@@ -1841,13 +1859,19 @@ inventors must explain an invention well enough for others to rebuild it. In ret
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.030_rights_part_d.md`](../../core_04.030_rights_part_d.md) · 31/32 headings glossed
+Source file: [`core_04.030_rights_part_d.md`](../../core_04.030_rights_part_d.md) · 31/33 headings glossed
 
 #### Part D: Standing, Justice, Interoperability, Movement and Refuge, Comprehensibility, Root-Cause Review, and Constitutional Interpretation
 
-Part D covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XX through XXVI.
+*(no plain-terms gloss in source)*
 
 [Source](../../core_04.030_rights_part_d.md#part-d-standing-justice-interoperability-movement-and-refuge-comprehensibility-root-cause-review-and-constitutional-interpretation)
+
+#### 1. Purpose, Role, and Scope
+
+Part D covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XX through XXVI.
+
+[Source](../../core_04.030_rights_part_d.md#1-purpose-role-and-scope)
 
 #### Article XX: Standing and Participation Status
 
@@ -2031,13 +2055,19 @@ the general rules against capture in [**Article XIII-A** (*Non-Capture Safeguard
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.040_rights_part_e.md`](../../core_04.040_rights_part_e.md) · 13/14 headings glossed
+Source file: [`core_04.040_rights_part_e.md`](../../core_04.040_rights_part_e.md) · 13/15 headings glossed
 
 #### Part E: Conflict Resolution, Review, Constitutional Evolution, and Adoption Transition
 
-Part E covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXVII through XXIX, including re-baselining under **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+*(no plain-terms gloss in source)*
 
 [Source](../../core_04.040_rights_part_e.md#part-e-conflict-resolution-review-constitutional-evolution-and-adoption-transition)
+
+#### 1. Purpose, Role, and Scope
+
+Part E covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXVII through XXIX, including re-baselining under **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+
+[Source](../../core_04.040_rights_part_e.md#1-purpose-role-and-scope)
 
 #### Article XXVII: Timely Retrospective Review and Restorative Alignment
 
@@ -2183,7 +2213,7 @@ before anyone can judge whether a system or institution stayed within its limits
 
 #### 4. The Right to Form, and Five Narrow Limits
 
-you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a licence or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, and none stops an Operating Party from running what it already does. This chapter adds none.
+you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a licence or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.
 
 [Source](../../core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
 
@@ -3051,7 +3081,7 @@ a sentient who corrupted, captured, or gamed the stake-weighted and binding stak
 
 ###### 4.5.3 Institutional Authority Standing Lock
 
-a sentient who used an institution to carry out a violation loses governing, controlling, or owning authority in it and in its look-alikes. The sentient can still work there, be served by it, or form other institutions.
+a sentient who used an institution to carry out a violation loses governing, controlling, or owning authority in it and in its look-alikes, and may not form its successor. The sentient can still work there, be served by it, or form other institutions.
 
 [Source](../../core_12.000_violation_consequences.md#453-institutional-authority-standing-lock)
 

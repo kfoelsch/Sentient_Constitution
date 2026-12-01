@@ -445,6 +445,7 @@ A lock attaches as follows:
   - accusation;
   - generalized disfavor; or
   - reputation.
+- **A lock is not a tool of retaliation:** no lock may be used against dissenters, reporters, or worker organizers.
 - **Character** is the kind of conduct involved in the violation, such as:
   - violence;
   - coercion;
@@ -646,11 +647,16 @@ Verified concealment after notice may orient remedy, monitoring, resource-stewar
 
 This rule fills the attachment fields as follows:
 
+**What the rule closes, and why:**
+
 - **Gated pathway / finding:**
   - Using a constitutionally misaligned, anti-constitutional, or badly broken system to extract a material reward—pay, bonus, status, credit, ranking, access, or influence.
   - Any related gated pathway that would let the sentient keep cashing in on that abuse.
 - **Risk:** the same sentient, or others watching, keep gaming the broken incentives; the misaligned system stays profitable; harm continues while the reward pathway stays open.
 - **Protected subjects or interests:** sentients hurt by the abused process; dependents and systems that would be damaged if the exploiter keeps the benefit or the access used to get it.
+
+**What must be corrected:**
+
 - **Corrective conditions:**
   - Close or lock the reward, credit, and influence gated pathways the sentient used to extract the benefit until the abuse is stopped and the incentive structure is corrected.
   - Material rewards obtained by abusing the misaligned system are forfeit for constitutional purposes, unless taking them back would cause greater constitutional harm and temporary retention is therefore required.
@@ -663,6 +669,9 @@ This rule fills the attachment fields as follows:
     - ordinary pay for ordinary work when the sentient did not know the system was misaligned;
     - money paid to repair harm to affected parties; and
     - fair settlements reached through a contestable process.
+
+**Exception and review:**
+
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Adoption Transition exception:** During approved Adoption Transition phases under **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*), read with [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the reporting duty and the forfeiture and retention rules for misaligned rewards do **not** apply to rewards flowing through shared systems solely because those systems are **not yet alignment-certified** or are **not yet fully aligned**, provided:
   - operation stays within a **documented Adoption Transition plan** and published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria) under **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
@@ -759,14 +768,22 @@ This rule fills the attachment fields as follows:
 
 This rule fills the attachment fields as follows:
 
+**What the lock closes, and when:**
+
 - **Gated pathway:** the [Influence Pathway](subcore_03.070_band_accountability.md#influence-pathway), closed in one of two forms:
   - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
   - **No-contact lock:** also closes recorded contact with the bodies, office-holders, or systems it names. The sentient can still file on the matter's open Forum Case Record, and the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) stay in place.
 - **Finding:** a verified violation finding in which the sentient's use of an influence route was part of the violation.
 - **Choosing the form:** the on-record-only lock is the default. The no-contact lock applies only where an on-record-only lock could not contain the risk ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)). The Violation Axis slot does not decide the form.
+
+**Risk and protection:**
+
 - **Risk:** recurrence of the same distortion of a decision through the same route, including through an intermediary, affiliate, shell, successor, or system acting for the sentient. Those routes are closed with the sentient's own ([§5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Protected subjects or interests:** the bodies, office-holders, and systems that decide, the other participants in their matters, and affected sentients whose matters rest on the open Forum Case Record.
 - **Does not by itself restrict:** open advocacy, petition, public comment, testimony, defense, whistleblowing, or the access of an affected sentient to a body that must hear them.
+
+**Correction, and how the lock is classed:**
+
 - **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment) and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require. A no-contact lock narrows to an on-record-only lock when no-contact is no longer needed for risk reduction.
 - **Not a special lock:** this is an ordinary lock chosen under [§4.2 Proportionality and Calibration](#42-proportionality-and-calibration). It is not a mandatory special lock under [§4.5 Special Locks](#45-special-locks).
 
@@ -777,6 +794,8 @@ This rule fills the attachment fields as follows:
 
 A capacity lock closes a capacity that the sentient used to carry out a verified violation. There are four: the Creation Lock, the Reach Lock, the Scale Lock, and the Capability Lock. These rules apply to all four:
 
+**When a capacity lock attaches:**
+
 - **Finding:** a verified violation finding in which the sentient's use of the named capacity was part of the violation. Having a capacity, or being able to use it, is never a finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)).
 - **Same terms on every substrate:** each lock is defined by the capacity and applies in the same way to every sentient able to exercise it. No capacity lock attaches because of [Substrate Class](subcore_03.090_band_participation.md#substrate-class), derivation, or origin, as **Article VI-C** (*Nondiscrimination*) requires.
 - <a id="body-and-mind-limit"></a>**Body-and-mind limit:** a capacity lock is enforced only by denying or conditioning outside means: facilities, services, tools, access, resources, roles, and authorizations. It never authorizes:
@@ -785,10 +804,19 @@ A capacity lock closes a capacity that the sentient used to carry out a verified
   - compelling or preventing a bodily process.
 
   **Article VII-A** (*Self-Ownership of Body*), **Article VII-B** (*Self-Ownership of Mind*), **Article VIII-B** (*Reproductive and Lineage Autonomy*), and **Article XXI-B** (*Restriction Floors*) apply in full. Acting against a lock is a new violation for the Standing Record. It is not prevented by intrusion.
+
+**How it is chosen:**
+
 - **Named scope:** the integration record names the classes of means that are closed, and nothing wider. Ordinary use of the capacity outside the named scope stays open.
 - **Choosing the lock and the scope of the lock:** [§4.2 Proportionality and Calibration](#42-proportionality-and-calibration) governs. The Violation Axis slot does not decide the form.
+
+**What it does not reach:**
+
 - **Does not by itself restrict:** the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict), including survival-critical access and, for a synthetic or hybrid sentient, the resources needed to keep operating without degradation.
 - **Not confinement:** a capacity lock that leaves the sentient no ordinary way to live, operate, or go is a liberty restriction and requires the rule in [§4.4.5 Coercive or Liberty-Restricting Safeguards](#445-coercive-or-liberty-restricting-safeguards), as [§4.1.5 Separation Limits](#415-separation-limits) provides.
+
+**Protection and correction:**
+
 - **Routes closed with the sentient's own:** an intermediary, affiliate, shell, successor, branch, or system acting for the sentient ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Protected subjects or interests:** the sentients harmed by the verified violation and those exposed to the same harm through the same capacity.
 - **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment) and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require.
@@ -829,6 +857,8 @@ An expression lock closes expression conduct that a sentient used to carry out a
 
 This rule fills the attachment fields as follows:
 
+**What the lock closes, and when:**
+
 - **Gated pathway:** repeating the verified expression conduct, named on the integration record by what it states, calls for, or does, and by its target where the target defines it. For example:
   - bullying, harassment, or abuse of named sentients, including through others or through new channels;
   - gaslighting of named sentients: dishonest statements meant to make them doubt their own memory, perception, or judgment, or to damage their trust;
@@ -839,17 +869,26 @@ This rule fills the attachment fields as follows:
   - The lock is a limit based on what is said, so it must pass [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny) under **Article XI-B** (*Expression*). The verified violation finding is the evidence that review needs.
   - It is drawn as narrowly as the conduct allows: a no-contact bar toward the sentients harmed comes before any limit on what the sentient may say to others.
   - Where an influence-pathway lock or a reach or scale lock ([§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks); [§4.4.7 Capacity Locks](#447-capacity-locks)) can contain the risk, that lock is used instead ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)).
+
+**Risk and protection:**
+
 - **Risk:** the same harm recurring through the same expression conduct, including through an intermediary, affiliate, account, or system acting for the sentient. Those routes are closed with the sentient's own ([§5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Protected subjects or interests:** the sentients harmed, the sentients, bodies, or places the conduct targeted, and, for a false claim, the custody or verification record or the info-sphere it corrupted.
 - **Does not by itself restrict:**
   - expression on the same topic or from the same point of view that is not the named conduct;
   - criticism of any sentient or institution, dissent, advocacy for changing authority or the Constitution by lawful means, peaceful protest, and press activity ([Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out));
   - the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict), including petition, testimony, defense, whistleblowing, and the sentient's own challenge to the lock.
+
+**Enforcement and correction:**
+
 - **Enforcement:**
   - No prior review, licensing, or general monitoring of the sentient's expression. Acting against the lock is found after the fact, on the Forum Case Record, and is a new violation for the Standing Record.
   - The item that acts against the lock may be taken down or its spread stopped. Nothing else the sentient says is removed with it.
   - The lock never compels the sentient to say anything.
 - **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment), [Article XXI-B](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors) (*Restriction Floors*), and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require: explicit duration limits, a review schedule, and conditions for lifting. The lock narrows as the risk falls.
+
+**How it relates to other locks:**
+
 - **Anti-constitutional misconduct:** where the verified conduct is also anti-constitutional misconduct, [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) applies alongside this lock.
 - **Not a special lock:** this is an ordinary lock chosen under [§4.2 Proportionality and Calibration](#42-proportionality-and-calibration). It is not a mandatory special lock under [§4.5 Special Locks](#45-special-locks).
 
@@ -906,13 +945,13 @@ The full terms are in [Subcore 12-A — §3.2 Stakeholder-Participation Standing
 <a id="453-institutional-authority-standing-lock"></a>
 ##### 4.5.3 Institutional Authority Standing Lock
 
-*In plain terms: a sentient who used an institution to carry out a violation loses governing, controlling, or owning authority in it and in its look-alikes. The sentient can still work there, be served by it, or form other institutions.*
+*In plain terms: a sentient who used an institution to carry out a violation loses governing, controlling, or owning authority in it and in its look-alikes, and may not form its successor. The sentient can still work there, be served by it, or form other institutions.*
 
 The full terms are in [Subcore 12-A — §3.3 Institutional Authority Standing Lock](subcore_12.010_special_locks.md#33-institutional-authority-standing-lock). Its guarantees are:
 
 - **Trigger:** a verified violation finding, still open or not repaired in a way that matters, that the subject made real use of an institution, an enterprise, or an office in one to carry out the violation: by directing it, by hiding who controls it, by a knowingly false formation check statement or certification evidence, by retaliation, by suppressing a protected report, or by keeping a misaligned reward after notice.
-- **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. The lock follows the authority, not the label.
-- **What it leaves open:** forming or leading other institutions or enterprises; joining, working in, or being served by any of them in a role without that authority; the existence of the institution itself; passive holdings without control; and wages, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
+- **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)). The lock follows the authority, not the label.
+- **What it leaves open:** forming or leading other institutions or enterprises that are not successors; joining, working in, or being served by any of them in a role without that authority; the existence of the institution itself; passive holdings without control; and wages, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
 - **The institution is not stopped:** it fills the authority with another lawful holder, and a body that knowingly seats the subject, directly or through a nominee, commits evasion of the lock.
 - **How it lifts:** only on an independent restoration finding, including an authenticity finding shown in conduct, control, and rewards. Founder status, capital, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
 - **Honest error is not a trigger:** knowledge is shown by verified facts and is not presumed from falsity alone.
