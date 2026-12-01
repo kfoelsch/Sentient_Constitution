@@ -1979,7 +1979,8 @@ Every sentient has the right to form and run institutions and enterprises, which
   - **Touch protected things:** a gate may not bar:
     - wages for other work;
     - the Rights Floor or survival-critical access;
-    - speech or defense; or
+    - speech, although a separate lock that restricts expression, such as an Expression Lock ([Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks)), still applies on its own terms;
+    - defense; or
     - protected reporting.
   - **Target protected sentients:** a gate may not be used against dissenters, reporters, or worker organizers.
   - **Rest a hold on belief or identity:** a hold may not rest on:
