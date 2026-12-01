@@ -113,7 +113,7 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);
 - Chapter Four Articles:
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XI-I](core_04.010_rights_part_b.md#article-xi-i-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
   - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXIV-A](core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
@@ -361,7 +361,7 @@ flowchart TB
 
 *In plain terms: you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a license or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.*
 
-**Articles XI-E** (*Locks and Holds on Institutional Authority*) and **XI-G** (*Practice Licenses, Practice Clearances, and Recertification*) allow five narrow limits:
+**Articles XI-E** (*Locks and Holds on Institutional Authority*), **XI-G** (*Recertification for New Material Authority*), and **XI-H** (*Practice Licenses and Practice Clearances*) allow five narrow limits:
 
 - **The first three are the only gates** on forming an Operating Party or holding authority in it. Each attaches to a named subject:
   - **An outstanding lock** ([§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient)) attaches to a named sentient in one office that controls the Chartered Party, and to that sentient forming its successor.
@@ -412,7 +412,7 @@ None of the three gates stops a new Operating Party from publishing its System C
 The fourth limit works on a named act, not on forming an Operating Party:
 
 - **Not a gate on an Operating Party:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XI-G** (*Practice Licenses, Practice Clearances, and Recertification*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
+- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XI-H** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
   - **Practice license:** required for acts that risk serious or irreversible harm if done badly.
   - **Practice clearance:** required for acts that risk real but lesser harm if done badly.
 - **What it attaches to:** performing the act. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or operating.
@@ -424,7 +424,7 @@ The fourth limit works on a named act, not on forming an Operating Party:
 The fifth limit works on one act of an Institution, exercising new material authority, and not on forming an Operating Party:
 
 - **Not a gate on forming:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a wait that **Article XI-G** (*Practice Licenses, Practice Clearances, and Recertification*) states. An Institution that decides to take on new material authority does not exercise it until its recertification clears it. The authority is presumed cleared unless a named blocker is shown ([Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority)); see [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
+- **What it is:** a wait that **Article XI-G** (*Recertification for New Material Authority*) states. An Institution that decides to take on new material authority does not exercise it until its recertification clears it. The authority is presumed cleared unless a named blocker is shown ([Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority)); see [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
 - **What counts:** the authority defined in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority).
 - **Who waits:** every Institution, in every class. Neither emergency nor urgency lifts the wait.
 - **What it attaches to:** exercising the new authority. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or running what it already does.
@@ -819,7 +819,7 @@ The formation check never asks what a sentient believes, values, or feels about 
 What this section does and does not decide:
 
 - This section decides only what evidence the formation check may use, under the principle in [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
-- What is forbidden is set by [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and **Article XI-H** (*Non-Imposition and Consent in Association*):
+- What is forbidden is set by [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and **Article XI-I** (*Non-Imposition and Consent in Association*):
   - Nothing here widens or narrows either.
   - Rules a voluntary community sets for its own members and practice, on terms its members accept, are governed by them.
 
@@ -833,7 +833,7 @@ One kind of statement is conduct and counts against the holder: a verified state
   - It weighs more where the holder's office or the Chartered Party gives power over those others.
   - A statement alone never meets the ground for an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold): the hold also needs independent verified facts of conduct, control, or reward.
   - Where speech is part of the basis for the hold, it is shown by clear, verified evidence, open doubt counts against the hold, and the highest scrutiny that [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression) applies to limits based on what is said is recorded as applying.
-- **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XI-I** (*Collective Harm Boundary and Enforcement Interface*)](core_04.010_rights_part_b.md#article-xi-i-collective-harm-boundary-and-enforcement-interface)).
+- **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XI-J** (*Collective Harm Boundary and Enforcement Interface*)](core_04.010_rights_part_b.md#article-xi-j-collective-harm-boundary-and-enforcement-interface)).
 - **How it is found:** The statement must be verified and read in context. It comes from what is already public, from what was said in or about the Chartered Party or office, or from a protected report. No Chartered Party may surveil a founder's or holder's private speech or associations to look for one.
 - **Answer and resolution:** The holder may answer, show the context, and show by action that the statement no longer holds. A bare retraction does not erase it.
 - **Not a penalty for speech:** Using a statement as evidence is not a limit on expression ([Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line)), and the statement stays protected as speech under [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression). Its only effect is on who holds authority over those it concerns.

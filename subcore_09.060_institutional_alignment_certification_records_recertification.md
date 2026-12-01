@@ -78,7 +78,7 @@ Institutions merge, split, change owners, and change leaders. A certification th
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-practice-licenses-practice-clearances-and-recertification) (*Practice Licenses, Practice Clearances, and Recertification*);
+  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
   - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
   - [Article XXIX-A](core_04.040_rights_part_e.md#article-xxix-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
@@ -247,7 +247,7 @@ What counts as new material authority is set out in full in [Subcore 9-E §3.1 W
 
 ##### 4.2.2 Recertification for New Material Authority
 
-An Institution that decides to take on new material authority must be recertified, and it must wait for the result before it exercises that authority. This is the wait that **Article XI-G** (*Practice Licenses, Practice Clearances, and Recertification*) states. The procedure is set out in full in [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority). Its guarantees are:
+An Institution that decides to take on new material authority must be recertified, and it must wait for the result before it exercises that authority. This is the wait that **Article XI-G** (*Recertification for New Material Authority*) states. The procedure is set out in full in [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority). Its guarantees are:
 
 **Opening and waiting:**
 

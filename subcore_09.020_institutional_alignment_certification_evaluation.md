@@ -70,7 +70,7 @@ Chapter Eleven is the constitutional owner of **the evaluation of institutional 
   - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3);
   - [Subcore 8-B §1 Purpose, Role, and Scope](subcore_08.020_system_alignment_certification_evaluation.md#1-purpose-role-and-scope) (S8-B §1);
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-practice-licenses-practice-clearances-and-recertification) (*Practice Licenses, Practice Clearances, and Recertification*);
+  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
   - [Article XXIX-A](core_04.040_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*).
 - Downstream:
   - [§3](#3-institution-class-evaluation);
@@ -161,7 +161,7 @@ On the System's side:
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-practice-licenses-practice-clearances-and-recertification) (*Practice Licenses, Practice Clearances, and Recertification*);
+  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
   - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-non-capture-safeguards) (*Non-Capture Safeguards*);
   - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
@@ -201,7 +201,7 @@ Institutional alignment certification is an independent check on how an Institut
   - a lock on an Operating Party itself, which attaches to an Institution only where a lock sits on that Institution, as one does on a dissolved Institution under **CI-12.210 §4** (*Dissolution*).
 
   A certification finding can be referred to the forum that decides one of these gates, as evidence under [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution). A certification outcome is not itself a gate and does not open or close one.
-- **Waiting for new material authority:** An Institution that decides to take on new material authority waits for its recertification to clear that authority before it exercises it, on the terms of [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority). **Article XI-G** (*Practice Licenses, Practice Clearances, and Recertification*) states this wait. It is not one of the three narrow gates, and it is not a gate on forming or running. It attaches only to the new authority, and everything else the Institution does continues. The figure in [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) summarizes the steps.
+- **Waiting for new material authority:** An Institution that decides to take on new material authority waits for its recertification to clear that authority before it exercises it, on the terms of [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority). **Article XI-G** (*Recertification for New Material Authority*) states this wait. It is not one of the three narrow gates, and it is not a gate on forming or running. It attaches only to the new authority, and everything else the Institution does continues. The figure in [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) summarizes the steps.
 - **No back door:** Nothing in this Chapter may be used, by a forum, an adopter, or an incumbent, as an authorization threshold that shuts out founders or protects incumbents. That would defeat [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
   - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) applies to the cost of the process.
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) applies to its depth.
