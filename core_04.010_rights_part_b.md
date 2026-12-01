@@ -2087,8 +2087,9 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation), and
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
 - Read with:
-  - [**Article XI-F** (*Institutional Formation and Business Creation*)](#article-xi-f-institutional-formation-and-business-creation) for the right this wait must not narrow; and
-  - [Article XI-E](#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) for the three narrow gates, which this wait is not.
+  - [**Article XI-F** (*Institutional Formation and Business Creation*)](#article-xi-f-institutional-formation-and-business-creation) for the right this wait must not narrow;
+  - [Article XI-E](#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) for the three narrow gates, which this wait is not; and
+  - [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document) (5.000 §9.1) for the amendment that adds new material authority.
 - Downstream: [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority).
 </details>
 
@@ -2103,12 +2104,17 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
 
 <br>
 
-*In plain terms: an institution that takes on new material authority waits for recertification before it uses that authority. Everything else it does goes on, and the wait cannot stop anyone from starting or running an institution or business.*
+*In plain terms: an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. Everything else it does goes on, and the wait cannot stop anyone from starting or running an institution or business.*
 
 [**Article XI-F** (*Institutional Formation and Business Creation*)](#article-xi-f-institutional-formation-and-business-creation) states the right to form and run institutions and enterprises. This Article sets out one wait, for new material authority. It is not a gate on forming or running one:
 
 **Recertification wait for new material authority:** An Institution that decides to take on new material authority waits to exercise it until its recertification has cleared that authority. This is not one of the three narrow gates in **Article XI-E** (*Locks and Holds on Institutional Authority*), and it is not a gate on forming or running an Operating Party. It attaches to one act, the exercise of named new authority, and it adds nothing to who may form or hold authority in an Operating Party. It may stand only where all of the following hold:
 
+- **How it connects to the Institutional Charter:**
+  - **The Institutional Charter states the authority:** an Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) says in public what it claims authority to do. Authority that its Institutional Charter and current Institutional Certification Record do not cover is new.
+  - **An amendment adds new authority:** an Institution takes on new material authority by a material amendment of its Institutional Charter, under [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document).
+  - **The notice opens the recertification:** the notice of that amendment goes to the lead forum and opens the recertification. Where the Institution has no Institutional Certification Record yet, it opens a first certification limited to the new authority.
+  - **Publishing is not exercising:** amending and publishing the Institutional Charter does not by itself let the Institution exercise the new authority. Exercising it without the notice, or before it is cleared, is practice outside the Institutional Charter.
 - **What waits:**
   - **New and material:** The authority is over others, is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) and current Institutional Certification Record. [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) defines it, and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) sets out the recertification it opens.
   - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
