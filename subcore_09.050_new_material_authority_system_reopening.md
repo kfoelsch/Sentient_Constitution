@@ -142,13 +142,15 @@ flowchart TD
     G --> H
     F -->|"Forum decides: cleared"| H
     F -->|"Forum decides: not cleared"| I["Institution does not exercise the authority<br/>May apply again; its existing status is not by itself changed"]
-    F -->|"No decision inside the tier window"| G
+    F -->|"No decision inside the tier window"| M{"Credible risk of irreversible or catastrophic harm shown?"}
+    M -->|"Yes"| K
+    M -->|"No"| G
     H --> J["Institution may exercise the authority<br/>Challenge, stay, and interim protection stay open"]
     J --> L["Early check: does the plan for the risks work?"]
     K --> H
     K --> I
     classDef step fill:none,stroke:#2563eb
-    class A,B,C,D,E,F,G,H,I,J,K,L step
+    class A,B,C,D,E,F,G,H,I,J,K,L,M step
 ```
 
 </details>

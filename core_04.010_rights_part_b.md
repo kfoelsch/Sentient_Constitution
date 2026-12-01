@@ -1930,7 +1930,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Outstanding lock on a sentient:**
 
-- **Who:** a sentient under an unresolved [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), or other standing lock whose gated pathway is authority over the same kind of institution or enterprise.
+- **Who:** a sentient under an unresolved [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), or other standing lock whose gated pathway is authority over the same kind of institution or enterprise.
 - **What is barred:** taking or exercising authority within the lock's gated pathway. Forming a successor, alone or through others, counts as taking that authority, whoever would hold it. Forming includes funding, designing, or directing the formation.
 - **When it ends:** when the lock is lifted or narrowed. The gate reaches only as far as the lock does.
 
@@ -1945,7 +1945,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Lock on the Operating Party itself:**
 
-- **Who:** an Operating Party under a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks), or an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it, with its successors, controlled entities, and nominee- or shell-held entities.
+- **Who:** an Operating Party under a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks), or an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it, or a [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), with its successors, controlled entities, and nominee- or shell-held entities.
 - **What is barred:** what the lock's gated pathway names. A dissolved Operating Party may not come back under any name or form, and no sentient may take or exercise authority in one that does.
 - **When it ends:** as the lock's entry states. A dissolution lock is permanent only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm.
 
@@ -1969,15 +1969,16 @@ Every sentient has the right to form and run institutions and enterprises, which
 
     This does not protect helping a locked sentient form a successor.
   - **Forming stays open:** subject to **Article XI-F** (*Institutional Formation and Business Creation*), a gate never bars forming an Operating Party that:
-    - is not a successor; and
-    - no lock on an Operating Party reaches.
+    - is not a successor;
+    - no lock on an Operating Party reaches; and
+    - a Risk Authority Standing Lock does not bar the sentient from forming.
 
     Forming one does not lift a gate.
   - **Services go on, with one exception:**
     - **If the Operating Party is not dissolved:** it goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This includes one under an Anti-Constitutional Trust Lock: a new lawful holder is enough for it to go on, although the lock still bars what its gated pathway names.
     - **If the Operating Party is dissolved:** while its lock stands, it does not go on, under any holder or interim steward. The receiver or successor that its dissolution order names may carry its services forward.
 - **What a gate may not do:**
-  - **Reach too far:** apart from forming a successor, a gate on a sentient reaches only authority held through:
+  - **Reach too far:** apart from forming a successor, and apart from a Risk Authority Standing Lock, which reaches the positions and activity it names in any Operating Party, a gate on a sentient reaches only authority held through:
     - the institution or enterprise concerned, or another one that the lock names;
     - its successor;
     - an entity it controls; or
@@ -2121,7 +2122,11 @@ The three narrow gates on this right are in [**Article XI-E** (*Locks and Holds 
   - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
   - **Only that authority waits:** The Institution keeps forming, publishing its Institutional Charter, and running everything it already does. The wait never stops anyone from forming, running, joining, working in, or being served by an Operating Party, and it never bars a sentient from forming a different Operating Party.
 - **How the authority is cleared:**
-  - **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of the blockers in [Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority), and a certification condition tied to the blocker could not contain it. Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers. If the forum gives no official response by the intake target of the matching tier, the authority is cleared for the time being. That is a forum defect, and the request goes to another forum in the same family. Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows ([Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority)).
+  - **Presumed cleared:**
+    - The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of the blockers in [Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority), and a certification condition tied to the blocker could not contain it.
+    - Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
+    - If the forum gives no official response by the intake target of the matching tier, the authority is cleared for the time being. That is a forum defect, and the request goes to another forum in the same family.
+    - Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows ([Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority)).
   - **What can block clearance:** only these six blockers, stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority):
     - **Misaligned authority:** it would violate a Constitutional Constraint or a Rights Floor protection, or the evaluations find a certification defect in it;
     - **No accountability:** no accountable office, or no independent route that can reach it;

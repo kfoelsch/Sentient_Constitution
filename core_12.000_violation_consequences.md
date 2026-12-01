@@ -210,6 +210,7 @@ A **standing lock** is a prevention and risk-reduction measure. It blocks or lim
 - **stakeholder-participation** pathways;
 - care and stewardship pathways, as [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock) sets them out;
 - financial-authority pathways, as [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock) sets them out;
+- risk-authority pathways, as [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock) sets them out;
 - creation, reach, scale, and capability pathways, as [§4.4.7 Capacity Locks](#447-capacity-locks) sets them out; and
 - expression-conduct pathways, as [§4.4.8 Expression Locks](#448-expression-locks) sets them out.
 
@@ -253,6 +254,10 @@ Apply the special lock whose trigger is met. Each is set out in [§4.5 Special L
   - It closes authority over other sentients' or the public's money, and unsupervised access to it.
   - It does not reach the subject's own earning, holding, spending, saving, or borrowing, or what the subject needs to live.
   - Inability to repay does not keep it in place, and repayment does not lift it by itself.
+- **Risk Authority Standing Lock:** the trigger is a verified violation finding of one failure or more in handling a material risk to others, where others were materially harmed or put in material danger.
+  - It closes every position that influences how material risks at scale to others are managed, in any field, and any expansion of such risk-taking, and it reduces what the subject runs to a safe scale by default.
+  - It attaches to a sentient or to an Operating Party, on its own conduct.
+  - It lasts in proportion to the risk mismanaged, and longer where the failure continued after notice. It does not reach honest error.
 
 <a id="324-purpose-of-a-lock"></a>
 ##### 3.2.4 Purpose of a Lock
@@ -605,6 +610,8 @@ This rule fills the attachment fields as follows:
 - **Corrective conditions:** when the harm is material, negligence or neglect must be treated as real duty failure—not brushed off as a paperwork mistake.
 - **Review route and reassessment:** if it is still unclear whether the same neglect will happen again, that uncertainty itself counts as risk under [§4.1 Definition and Attachment](#41-definition-and-attachment). Incomplete recurrence evidence is not a reason to leave a sensitive gated pathway open.
 
+Negligence in handling a material risk to others also triggers the [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock) where its own terms are met.
+
 The rest of this subsection says what counts as negligence and as feasible capacity, and how the rule works inside and outside an institution or system. The test is the same in both settings: duty, clear expectation, capacity, and care. The settings differ in who set the conditions the sentient worked under.
 
 - **Negligence:** failing to take the care that a sentient in the same position, with the same duty and the same capacity, would reasonably take to avoid a foreseeable material harm.
@@ -907,7 +914,7 @@ These eight are the only special locks. The following fact families do not creat
 
 For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Twenty separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). Only a final ACMD triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock). Verified obstruction *conduct* is different from [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) as a structural condition.
 
-This subsection has eight locks:
+This subsection has nine locks:
 
 - [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock);
 - [§4.5.2 Stakeholder-Participation Standing Lock](#452-stakeholder-participation-standing-lock);
@@ -915,8 +922,9 @@ This subsection has eight locks:
 - [§4.5.4 Perjury Standing Lock](#454-perjury-standing-lock);
 - [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock);
 - [§4.5.6 Dissolution Reformation Lock](#456-dissolution-reformation-lock);
-- [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock); and
-- [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock).
+- [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock);
+- [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock); and
+- [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock).
 
 <a id="451-forum-service-standing-lock"></a>
 ##### 4.5.1 Forum-Service Standing Lock
@@ -1021,6 +1029,30 @@ The full terms are in [Subcore 12-A — §3.8 Financial Authority Standing Lock]
 - **Debt and means:** repayment alone does not lift it, and inability to repay alone does not keep it in place.
 - **The institution is not stopped:** it fills the authority with another lawful holder, and knowingly seating the subject is evasion of the lock.
 - **How it lifts:** in stages, beginning with supervised authority or a set spending limit, after remedy is opened, a full accounting is verified, the control gap is closed, and an independent finding shows the risk materially reduced; never on time alone. An honest shortfall is not a trigger.
+
+<a id="459-risk-authority-standing-lock"></a>
+##### 4.5.9 Risk Authority Standing Lock
+
+*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, speech, and the needs of life are not touched.*
+
+The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock). Its guarantees are:
+
+**When it applies:**
+
+- **Trigger:** a verified violation finding of one failure or more in handling a risk to others that is material: lack of reasonable care with a known or obvious risk, going ahead against a warning or without a required plan, hiding a risk or discouraging reports, or shifting the danger onto others while keeping the gain, where others were materially harmed or put in material danger. It is mandatory and the same for every substrate.
+- **Who:** a sentient, sentients acting together, or an Operating Party, each on its own conduct.
+
+**What it closes and leaves open:**
+
+- **What it closes:** in any field, every position that influences how material risks at scale to others are managed; beginning or expanding such risk-taking; funding it in exchange for control; and doing any of these through others.
+- **Reduced by default:** what the subject runs is brought down to a safe scale, after a safe handover. A forum may reverse or soften that on verified evidence of diligent behavior.
+- **What it leaves open:** ordinary work without such influence, activity that is not risky at scale, risks to oneself only, passive holdings without control, and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).
+
+**How long, and what it never reaches:**
+
+- **How long:** a stated term in proportion to the risk mismanaged, longer where the failure continued after notice.
+- **How it lifts:** after the term, in steps and by field, when remedy is opened, the cause is corrected, sound risk handling is verified at the reduced scale, and an independent finding shows the risk materially reduced; never on time alone.
+- **Never for:** honest error, capacity that was withheld, a disclosed and consented risk managed with care, temperament or belief, carrying out a choice without the power to refuse, or raising the risk.
 
 <a id="46-interim-holds-and-locks"></a>
 #### 4.6 Interim Holds and Locks
