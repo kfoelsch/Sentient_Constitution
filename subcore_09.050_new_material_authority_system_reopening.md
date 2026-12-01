@@ -105,6 +105,9 @@ An Institution that decides to take on new material authority must be recertifie
   - An affected sentient may challenge the clearance like any other decision and may ask for a stay or interim protection, which does not wait ([§3.2 Recertification for New Material Authority](#32-recertification-for-new-material-authority), *Protection does not wait*).
   - At publication the lead forum also gives notice of the clearance to the affected sentients it knows of and to the forums of the Systems concerned.
   - A request for a stay or interim protection is answered inside the matching intake target ([CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)), or inside the bound of its Emergency setting where that setting applies.
+- **Early check after clearance:** Once the new authority is exercised, the lead forum checks on evidence whether the plan for its risks works in practice, whether the certification is provisional or full.
+  - **When:** inside the first quarter of the certification interval for the Institution's class, counted from the clearance.
+  - **What may follow:** where the plan does not work, the forum adds or tightens certification conditions, which may narrow the new authority, or reopens review. It does not by itself end the authority or change the status the Institution holds for what it already does.
 - **Presumed cleared:** The authority is presumed cleared. The lead forum declines to clear it only where it shows, on evidence stated on the Institutional Certification Record, a blocker listed in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority). Where certification conditions tied to the blocker could contain it, the authority is cleared with those certification conditions and not refused.
 - **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified.
 
@@ -128,20 +131,24 @@ This figure summarizes §3.2 Recertification for New Material Authority. Where i
 
 ```mermaid
 flowchart TD
-    A["Institution decides to take on new material authority"] --> B["Notice of the Institutional Charter amendment to the lead forum<br/>Opens the recertification; a Class P Institution becomes at least Class L"]
+    A["Institution decides to take on new material authority"] --> B["Notice of the Institutional Charter amendment to the lead forum<br/>Opens the recertification; a Class P Institution becomes at least Class L<br/>Affected sentients told; they may put risks to the forum"]
     B --> C["Screen: compare with the Institutional Charter and the Institutional Certification Record, look for blockers<br/>Automated where the forum's systems allow"]
     C --> D{"Official response by the intake target"}
     D -->|"Clear, or clear with certification conditions"| E["Classes A, B, C: a sentient reviewer confirms<br/>Classes L, P: an automated clearance counts"]
     D -->|"Blocker stated<br/>sentient reviewer only"| F["Institution answers inside the tier window"]
-    D -->|"No response in time"| G["Cleared for the time being<br/>with interim protection; forum defect logged"]
+    D -->|"No response in time, and credible risk of irreversible<br/>or catastrophic harm shown"| K["Another forum decides inside the Tier A windows<br/>Not cleared by silence"]
+    D -->|"No response in time otherwise"| G["Cleared for the time being<br/>with interim protection; forum defect logged"]
     E --> H["Clearance published with the challenge path open"]
     G --> H
     F -->|"Forum decides: cleared"| H
     F -->|"Forum decides: not cleared"| I["Institution does not exercise the authority<br/>May apply again; its existing status is not by itself changed"]
     F -->|"No decision inside the tier window"| G
     H --> J["Institution may exercise the authority<br/>Challenge, stay, and interim protection stay open"]
+    J --> L["Early check: does the plan for the risks work?"]
+    K --> H
+    K --> I
     classDef step fill:none,stroke:#2563eb
-    class A,B,C,D,E,F,G,H,I,J step
+    class A,B,C,D,E,F,G,H,I,J,K,L step
 ```
 
 </details>

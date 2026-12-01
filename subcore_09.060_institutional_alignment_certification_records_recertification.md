@@ -260,6 +260,7 @@ An Institution that decides to take on new material authority must be recertifie
 - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
 - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being with interim protection, and the overrun is a forum defect. Silence does not clear authority credibly shown to risk Irreversible Harm or catastrophic harm: another forum decides it inside the Tier A windows.
 - **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a stay or interim protection.
+- **Checked early:** inside the first quarter of the certification interval for its class, the lead forum checks whether the plan for the risks works in practice, and may add or tighten certification conditions or reopen review.
 
 **Refusal and acting early:**
 
