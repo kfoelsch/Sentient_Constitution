@@ -1050,7 +1050,8 @@ The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subc
 
 **How long, and what it never reaches:**
 
-- **How long:** a term in proportion to the risk mismanaged, set by the class of what carried the risk (five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), taken in reverse order of class, so Class A risk takes five Class P intervals, the longest), up to twice that for severity, reach, and length, at least the Class A term for Irreversible Harm, and doubled where the failure continued after notice.
+- **How long:** a term in proportion to the risk mismanaged, set by the class of what carried the risk (five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), taken in reverse order of class, so Class A risk takes five Class P intervals, the longest), up to twice that for severity, reach, and length, at least the Class C term for Irreversible Harm, and doubled where the failure continued after notice.
+- **Early easing:** once half of the base term has run, a closed position may be reopened in steps on an independent finding, and never where the failure continued after notice.
 - **How it lifts:** after the term, in steps and by field, when remedy is opened, the cause is corrected, sound risk handling is verified at the reduced scale, and an independent finding shows the risk materially reduced; never on time alone.
 - **Never for:** honest error, capacity that was withheld, a disclosed and consented risk managed with care, temperament or belief, carrying out a choice without the power to refuse, or raising the risk.
 

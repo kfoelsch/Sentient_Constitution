@@ -540,7 +540,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - **Reduction by default:** what the subject runs is brought down to a scale at which its risks are no longer material risks at scale, or under another lawful holder who is shown ready for them by the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*).
   - **Safe handover first:** the reduction is staged so that those who depend on the activity are not cut off before substitutes are in place.
   - **On an Operating Party:** it is carried out as a contraction order under **CI-19.205 §2** (*Contraction Order*). It reduces the activity and does not dissolve the Operating Party.
-  - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way.
+  - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way; only *Early easing, in steps* below or the end of the lock can.
 - **Does not by itself restrict:**
   - ordinary work, or being paid for it, in a role that does not influence how material risks at scale are managed;
   - activity whose risks to others are not material risks at scale, and anything that only reduces a risk;
@@ -559,9 +559,10 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - **Class C:** five Class C certification intervals;
   - **Class L:** five Class B certification intervals; and
   - **Class P:** five Class A certification intervals.
-- **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class A base term, whatever the class.
+- **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class C base term, whatever the class. The longer of the two is then the base term for the rules below.
 - **In proportion to the risk mismanaged:** the integration record states the term, with reasons. The forum may set it at up to twice the base term for how severe the harm or danger was, how many it reached, and how long it ran. It may not set a shorter one.
 - **Doubled after notice:** where the failure continued after notice, the term so set is doubled.
+- **Early easing, in steps:** once half of the base term has run, the forum may reopen a closed position in steps, beginning with a limited position under watch. It may do so only on an independent finding that the corrective conditions below are met for that step, shown in conduct. It may never do so where the failure continued after notice.
 - **Not on time alone:** when the term has run, the lock lifts only on the corrective conditions below.
 
 **Risk and protected interests:**
