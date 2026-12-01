@@ -1934,7 +1934,10 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Interim Hold on a sentient:**
 
-- **Who:** a sentient named in an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) that a forum with jurisdiction issues under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), on facts that make it more likely than not that the sentient is misaligned with the Operating Party's stated purpose or the Constitutional Constraints, or is forming or running it with intent to mislead or harm others.
+- **Who:** a sentient named in an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold). A forum with jurisdiction issues the hold under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The facts must make it more likely than not that the sentient:
+  - is misaligned with the Operating Party's stated purpose;
+  - is misaligned with the Constitutional Constraints; or
+  - is forming or running the Operating Party with intent to mislead or harm others.
 - **What is barred:** taking or exercising the named authority in the named institution or enterprise, and moving it into a new one. A hold does not otherwise bar forming one.
 - **When it ends:** as that section states. A hold is not a violation finding, a lock, a Standing Record, or a standing effect.
 
