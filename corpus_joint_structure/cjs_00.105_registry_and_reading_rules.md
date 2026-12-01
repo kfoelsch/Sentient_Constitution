@@ -363,7 +363,7 @@ The two extensions are different rules in different owners. Neither stands in fo
 |---|---|---|---|
 | **Watch period** | period | Keeping a matter open after a verified resolution to see whether it holds | [CI-12.210 §3](../corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-3-notice-response-and-resolution) (*Notice, Response, and Resolution*) |
 | **Order term** | term | The life of a contraction order | [CI-19.205 §2](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-2-contraction-order) (*Contraction Order*) |
-| **Host replacement window** | window | Time for members to adopt another host after a host fails | [CI-21.205 §7](../corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-licence-practice-clearance-and-joint-professional-practice) (*Practice Licence, Practice Clearance, and Joint Professional Practice*) |
+| **Host replacement window** | window | Time for members to adopt another host after a host fails | [CI-21.205 §7](../corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice) (*Practice License, Practice Clearance, and Joint Professional Practice*) |
 | **Cooling-off period** | period | The gap before a former member, panelist, or staff member may take an influence role | [Article XIII-C](../core_04.010_rights_part_b.md#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) |
 
 **D. Records and phasing**
@@ -374,7 +374,7 @@ The two extensions are different rules in different owners. Neither stands in fo
 | **Retention period** | period | How long data or an official record is kept | [Subcore 4-A §1](../subcore_04.050_data_types.md#1-purpose-role-and-scope) (*Purpose and Scope*) and the adopter's published rule |
 | **Adoption Transition window** | window | The published run-in for a system already operating when an adopting document takes effect | [Article XXIX-A](../core_04.040_rights_part_e.md#article-xxix-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) |
 | **Early-instantiation window** | window | The early period in which a newly derived sentient is treated as a developing sentient with best-interest stewardship | [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*) |
-| **Exclusivity term** | term | The term of an innovation claim's exclusive phase, before it ends or converts to open licence | [Article XIX-D](../core_04.020_rights_part_c.md#article-xix-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); CI-4.265 (*Innovation reward, disclosure, and anti-enclosure*) |
+| **Exclusivity term** | term | The term of an innovation claim's exclusive phase, before it ends or converts to open license | [Article XIX-D](../core_04.020_rights_part_c.md#article-xix-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); CI-4.265 (*Innovation reward, disclosure, and anti-enclosure*) |
 
 **E. Amendment**
 

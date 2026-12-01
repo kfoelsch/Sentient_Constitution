@@ -902,7 +902,7 @@ Availability, observability, prior publication, platform possession, or technica
 - Open public oversight disclosure (**Type O**).
 - Safety, security, and restricted investigation (**Type S**).
 - Works under assignment (**Type T**).
-- Works under a commercial licence (**Type U**).
+- Works under a commercial license (**Type U**).
 - Works a sentient creates once published (**Type W**).
 - Works a sentient creates while private or shared (**Type Y**).
 

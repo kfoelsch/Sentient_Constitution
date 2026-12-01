@@ -587,7 +587,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - **Policy once:** A recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy. Applying the published policy to a case is a clerical step that carries out an already recorded act. It needs no seat of its own unless it departs from the policy or changes its effect.
     - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the nine questions imply, are published and open to review, and cannot move the line. Core sets no number.
     - **Seats in common:** A small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
-  - **In scope:** The nine questions that tell whether an act, or an Operating Party's ongoing activity, is material. Each question draws a line. Above the line, the activity is material and the duties of that area attach. Below it, the activity is not material, though every Constitutional Constraint still applies (see the No licence rule under What must hold). Each question gives the test for being above the line, what falls below it, and where the duty itself lives.
+  - **In scope:** The nine questions that tell whether an act, or an Operating Party's ongoing activity, is material. Each question draws a line. Above the line, the activity is material and the duties of that area attach. Below it, the activity is not material, though every Constitutional Constraint still applies (see the No license rule under What must hold). Each question gives the test for being above the line, what falls below it, and where the duty itself lives.
     - <a id="domain-specific-materiality-survival"></a>**Survival and essential access.** *Could others lose something they need to live if the Operating Party stopped?*
       - Material when: the Operating Party supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage, and those who rely on it cannot get a substitute in time.
       - Not material: sharing something others can easily get elsewhere.
@@ -636,7 +636,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - The scaling of duties to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality).
     - The duties themselves, which stay with their owners above.
     - Contribution: whether and how much work counts as contribution, which stays with Subcore 10-D and does not depend on a finding here.
-    - Any approval or licence: a finding of domain-specific materiality classifies an Operating Party for the duties that attach and grants nothing.
+    - Any approval or license: a finding of domain-specific materiality classifies an Operating Party for the duties that attach and grants nothing.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the answer in each of the nine domains rests on what the Operating Party actually does, decides, holds, and affects, with the reason written down where others can check it.
@@ -656,7 +656,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - funding alone;
         - shared premises or vendors;
         - overlapping membership; and
-        - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice (**CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*)).
+        - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
 
         A funder is part of the operation only if its funding gives it power to direct or override the activity.
       - **Operating Parties pressing on a stressed shared system:** where many Operating Parties draw on or load the same river, market, or network and it is already under strain, each Operating Party is judged by the part it adds to the total strain, not in isolation. An Operating Party that adds a meaningful part is material. An Operating Party that adds only a trivial part is not, even though the system as a whole is over its line.
@@ -751,7 +751,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - a member acting alone inside a group, whose act does not make the group's activity material or the group covered;
     - the act or activity itself, which is what Domain-Specific Materiality tests;
     - an office or seat inside an Operating Party, and the sentient who holds it; and
-    - any licence or gate. Naming an Operating Party grants no permission and withholds none.
+    - any license or gate. Naming an Operating Party grants no permission and withholds none.
 <a id="operating-party-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the party that does the activity is the party the test is put to.

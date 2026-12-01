@@ -1171,7 +1171,7 @@ This Article sets out the right to rest, the rules that keep it from being defea
   - [**Article III-A** (*Survival*)](#article-iii-a-survival) for safe food, water, and other essentials;
   - [**Article III-B** (*Bodily-Maintenance and Healthcare Access*)](#article-iii-b-bodily-maintenance-and-healthcare-access) and [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions);
   - **Article VI-D** (*Accessibility*), **Article XIV-B** (*Right to Redress and Remedy*), and **Article VII-A** (*Self-Ownership of Body*);
-  - **Article XI-B** (*Expression*) for the line between compelled speech and Commercial Compliance, and **Article XI-F** (*Institutional Formation and Business Creation*) for practice licence and practice clearance;
+  - **Article XI-B** (*Expression*) for the line between compelled speech and Commercial Compliance, and **Article XI-F** (*Institutional Formation and Business Creation*) for practice license and practice clearance;
   - **Article XIX-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) for proprietary detail.
 </details>
 

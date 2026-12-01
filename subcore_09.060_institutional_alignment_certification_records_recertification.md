@@ -359,7 +359,7 @@ Evasion of this Chapter is governed by Subcore 3-B ([Subcore 3-B §3 Definition 
 - placing the record seat or the contest seat, or the independent route, inside the Institution's own control line;
 - placing a nominee or proxy in a covered office, or hiding who controls one, so that the formation check or the office-holder item passes, including seating through a nominee a sentient who is under an Institutional Authority Standing Lock or an Interim Hold;
 - choosing or paying a reviewer through a channel the Institution controls; and
-- using this Chapter, in either direction, as a licence or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
+- using this Chapter, in either direction, as a license or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
 
 <a id="45-cascade-from-system-certifications"></a>
 

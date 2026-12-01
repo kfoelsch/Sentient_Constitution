@@ -904,7 +904,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <br>
 
-*In plain terms: **institutional alignment certification** (non-operative shorthand: **IAC**) is the independent check of an institution, as opposed to one of its systems. It asks whether the institution does what its Institutional Charter says, whether the offices that hold its authority are answerable to someone, and whether the way it rewards its own members pushes toward the Constitution or away from it. It cites the certification of each system the institution runs and does not repeat that work. It never works as a licence: no institution needs permission from it to form or to operate.*
+*In plain terms: **institutional alignment certification** (non-operative shorthand: **IAC**) is the independent check of an institution, as opposed to one of its systems. It asks whether the institution does what its Institutional Charter says, whether the offices that hold its authority are answerable to someone, and whether the way it rewards its own members pushes toward the Constitution or away from it. It cites the certification of each system the institution runs and does not repeat that work. It never works as a license: no institution needs permission from it to form or to operate.*
 
 - **What it is**
   - **In scope:** The forum-supervised process, and the bounded [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) it produces, by which an [Institution](subcore_03.075_band_continuity.md#institution), within a stated scope, class, record span, and review cadence, shows that it is aligned with the Constitution as an Institution. It covers the matters that exist only at the level of the Institution:
@@ -936,7 +936,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="institutional-alignment-certification-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - using institutional alignment certification as a licence, gate, or authorization threshold on forming or running an Institution;
+    - using institutional alignment certification as a license, gate, or authorization threshold on forming or running an Institution;
     - re-evaluating a System, or changing the outcome of its certification, inside an institutional pass; or
     - an Institution operating with an Institutional Charter, portfolio, or incentive structure that the certification pass never tested while the Institution presents itself as certified;
   - **Secondary failure:** a certification pass that reads only the Institutional Charter text and not observed operation, a failed System certification that never reaches the Institution's status, a lead forum or record office that is inside the Institution's own control line, or an Institutional Certification Record that is not time-bound, not contestable, or concealed;
@@ -5063,7 +5063,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a sentient who holds an office in a Chartered Party. The holder is a steward of the office, and a failure by the holder lands on that office, not on the Chartered Party;
     - an office, forum, or governing board inside a Chartered Party, which is one of its seats and not the party itself;
     - a political community that adopts a [Constitutional Charter](subcore_03.075_band_continuity.md#constitutional-charter), which is a different document; and
-    - any licence or gate on forming. Naming a Chartered Party grants no permission and withholds none.
+    - any license or gate on forming. Naming a Chartered Party grants no permission and withholds none.
 <a id="chartered-party-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility for use of authority.

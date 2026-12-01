@@ -1354,7 +1354,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 <br>
 
-*In plain terms: a Formation Check verifies that covered office-holders meet the published standing requirements and hold office in their own right for the Chartered Party's stated purpose. It is a verification, not a licence to form or operate a body.*
+*In plain terms: a Formation Check verifies that covered office-holders meet the published standing requirements and hold office in their own right for the Chartered Party's stated purpose. It is a verification, not a license to form or operate a body.*
 
 - **What it is**
   - **In scope:** The published, verifiable check under Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity of covered office-holders' standing and authenticity, plus the structural safeguards for other staff stated there. It creates no lock, hold, bar, or Standing Record.

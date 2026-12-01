@@ -842,11 +842,11 @@ The four locks fill the gated-pathway and risk fields as follows:
   - **Limits:** the stated level is never below what survival-critical access, ordinary livelihood, and operating without degradation require. Governing, controlling, or owning authority in an institution or enterprise stays with the [§4.5.3 Institutional Authority Standing Lock](#453-institutional-authority-standing-lock) on its own integration record, and **Chapter Two §11** (*Market Structure*) non-concentration rules apply independently.
   - **For example:** a sentient who ran a network of false accounts is limited in the accounts and automated agents it may control; a sentient whose violation depended on many running copies is limited in the computing resources it may acquire.
 - **Capability Lock:**
-  - **Gated pathway:** acquiring named new capabilities that would restore the verified risk: weapons, licences and clearances, named tools, and named augmentations or self-modifications.
+  - **Gated pathway:** acquiring named new capabilities that would restore the verified risk: weapons, licenses and clearances, named tools, and named augmentations or self-modifications.
   - **Finding:** a violation enabled by a capability the sentient acquired or used to cause the harm or to defeat a safeguard.
   - **Risk:** the sentient regaining the means of the same harm.
   - **Limits:** this lock does not remove or alter a capability the sentient already holds in body or mind. It does not reach healthcare, repair, maintenance, or accessibility under **Article III-B** (*Bodily-Maintenance and Healthcare Access*) and **Article VI-D** (*Accessibility*), or learning and education under **Article IV** (*Right to Sentient-Centered Education*).
-  - **For example:** a weapons prohibition; a revoked practice licence; a bar on acquiring a named class of tools or a named augmentation.
+  - **For example:** a weapons prohibition; a revoked practice license; a bar on acquiring a named class of tools or a named augmentation.
 
 <a id="448-expression-locks"></a>
 ##### 4.4.8 Expression Locks
