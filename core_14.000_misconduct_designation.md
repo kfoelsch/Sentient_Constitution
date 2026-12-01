@@ -29,7 +29,7 @@
 > - **Subcores 3-A to 3-C:** supply record, custody, traceability, and verification discipline for the evidence used here.
 > - **Chapter Two:** supplies principles relevant to emergency authority, necessity, concentration, and system capture.
 > - **Chapter Sixteen:** supplies forum routing, Integrity-family default routing, transfer, and certification discipline.
-> - **Chapter Four:** supplies the Rights Floor, **Article XXI-B** (*Restriction Floors*) joint requirements, **Imprisonment for violence**, and review discipline, **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*) remedy-timing discipline, and **Article XXI-A** (*Justice Objective and Scope*) review and publication safeguards.
+> - **Chapter Four:** supplies the Rights Floor, **Article XXI-B** (*Restriction Floors*) joint requirements, **Restraint to protect others**, and review discipline, **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*) remedy-timing discipline, and **Article XXI-A** (*Justice Objective and Scope*) review and publication safeguards.
 > - **Chapter Twenty-One:** supplies governance legitimacy consequences tied to a final Chapter Fourteen designation.
 > - **Chapters Twenty-Two through Twenty-Four:** supply change-path validity, referral, procedural, and custody rules; they do not issue the final Chapter Fourteen designation.
 >
@@ -504,8 +504,8 @@ After final designation under **section 6** with **section 7** safeguards met, [
   - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)(*Prevention — General Standing Locks*);
   - [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (12.000 §4.1)(*Definition and Attachment*);
   - [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5)(*Coercive or Liberty-Restricting Safeguards*);
-  - [Article XXI-B](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors) (*joint requirements, **Imprisonment for violence**, and duration, review, restoration, and re-evaluation discipline*);
-  - [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5)(*Required imprisonment for verified violence*).
+  - [Article XXI-B](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors) (*joint requirements, **Restraint to protect others**, and duration, review, restoration, and re-evaluation discipline*);
+  - [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5)(*Restraint to protect others*).
 </details>
 
 <br>

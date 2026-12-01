@@ -245,7 +245,7 @@ The Rights Floor is the same for every sentient, including one with a verified v
   - the least restrictive measure that works, with explicit duration limits, a review schedule, and conditions for restoring liberty;
   - the [conditions of custody](core_04.030_rights_part_d.md#xx-b-conditions-of-custody): the restricted sentient keeps care, counsel, speech and redress, contact with family and trusted contacts, and a path back;
   - the [suspension](core_04.030_rights_part_d.md#xx-b-suspension) floor wherever a restriction stops a sentient's experience and decision-making;
-  - imprisonment where verified violence makes it necessary to protect others, and never deprivation of life as a justice measure.
+  - the lightest measure that protects others from verified violence or danger, house arrest before imprisonment, and never deprivation of life as a justice measure.
 - **What every restriction must meet:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-justice-after-verified-violation) (*Justice After Verified Violation*) and the joint requirements of **Article XXI-B** (*Restriction Floors*): material safety necessity, proportionate restitution or remediation, rehabilitation where feasible, and evidence anyone can audit.
 - **No back door:**
   - Closing a gated pathway may not be used to cut off the protections in the first provision of this list.

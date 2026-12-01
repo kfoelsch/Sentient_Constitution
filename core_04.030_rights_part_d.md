@@ -533,7 +533,7 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles),
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4)and [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*required imprisonment for verified violence and the other coercive or liberty-restricting safeguards*); [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (14.000 §7.2)(*Prevention — anti-constitutional locks*; imprisonment specialization).
+- Downstream: [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4)and [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*restraint to protect others and the other coercive or liberty-restricting safeguards*); [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (14.000 §7.2)(*Prevention — anti-constitutional locks*; imprisonment specialization).
 - Read with: [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
 </details>
 
@@ -552,7 +552,7 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
 
 <br>
 
-*In plain terms: this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent sentients must be imprisoned when that is what it takes to protect others, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Sixteen**.*
+*In plain terms: this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Sixteen**.*
 
 This Article sets the floors for restrictions. The operating rules live in the chapters named beside each floor.
 
@@ -594,20 +594,18 @@ This Article sets the floors for restrictions. The operating rules live in the c
 
   Narrow, justified restrictions under **Chapter Two** are the only permissible limit on the above. Forum routing and certification are governed by [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
 
-**Imprisonment and custody:**
+**Restraint and custody:**
 
-- **Imprisonment for violence:**
-  - Imprisonment is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)).
-  - Imprisonment must satisfy every floor in this Article, including explicit duration limits, review cadence, and restoration conditions.
-  - Sentients who commit verified violence or pose a continuing threat of violence must be imprisoned when imprisonment is necessary to protect others from further harm.
-  - Substituting deprivation of life, or failing to impose imprisonment when this floor requires it, is non-compliant.
-  - Conditions are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Required imprisonment for verified violence*).
-  - Imprisonment for verified anti-constitutional misconduct is governed on the same terms by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — anti-constitutional locks*; imprisonment specialization).
-- <a id="endangering-others"></a>**Restraint for endangering others:** for verified knowing or reckless endangerment of others without violence, and never for ordinary negligence alone except as stated below for repetition, restraint of movement is graduated:
-  - **Only when nothing less will do:** it is used only when necessary to protect others from further danger, and when locks, conditions, and supervision cannot do so.
-  - **House arrest is preferred:** house arrest is confinement to the sentient's own home, or to an equivalent place of its own for a sentient without one. The sentient keeps what *Conditions of custody and restriction* below guarantees, and its household, its work from there, and its care of dependents wherever safety allows.
-  - **Imprisonment is a last resort:** it may be used only where house arrest would not protect others, and only where the sentient poses a clear and present danger to them, or has committed repeated verified violations that put others at risk. Repeated negligent violations count where they continued after notice.
-  - **Same floors:** every floor in this Article applies, including explicit duration limits, review cadence, restoration conditions, and the full process protections of [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards).
+- <a id="endangering-others"></a>**Restraint to protect others:** restraint of movement, for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, is the least restrictive measure that protects others, under the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). It is never used for ordinary negligence alone, except as stated below for repetition. The measures are, lightest first:
+  - **Locks, conditions, and supervision:** come first. Restraint of movement is used only where they cannot protect others.
+  - **House arrest:** is the preferred form of restraint of movement. House arrest is confinement to the sentient's own home, or to an equivalent place of its own for a sentient without one. The sentient keeps what *Conditions of custody and restriction* below guarantees, and its household, its work from there, and its care of dependents wherever safety allows.
+  - **Imprisonment:** is a last resort. It is used only where house arrest would not protect others, and only where the sentient poses a clear and present danger to them, or has committed repeated verified violations that put others at risk. Repeated negligent violations count where they continued after notice.
+
+  These rules apply to every such measure:
+  - **Protection is owed:** the lightest measure that protects others must be used where restraint is necessary. Using a heavier one than is needed, or failing to use one that is needed, is non-compliant, and so is substituting deprivation of life.
+  - **Same floors:** each is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)). Each must satisfy every floor in this Article, including explicit duration limits, review cadence, and restoration conditions.
+  - **Conditions:** are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Restraint to protect others*).
+  - Imprisonment for verified anti-constitutional misconduct is governed by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — anti-constitutional locks*; imprisonment specialization).
 - **Conditions of custody and restriction:** <a id="xx-b-conditions-of-custody"></a> While imprisonment, house arrest, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps:
   - healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and the resources needed to keep operating without degradation;
   - access to counsel, an advocate, or an independent representative for any rights-affecting process;
@@ -642,7 +640,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - **Counting:** Repeated suspensions on the same or substantially the same facts count as one suspension.
   - **Care:** A suspension for the sentient's own care in a health crisis follows **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this floor.
 - **Rights floor against irreversible deprivation of life as a justice measure:** State, operator, or comparable justice systems must not impose irreversible deprivation of life as a penalty, sanction, or public-safety disposition.
-  - Where imprisonment is required, **Imprisonment for violence** under this Article and imprisonment under **Chapter Twenty** §7.2 (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
+  - Where restraint is required, **Restraint to protect others** under this Article and imprisonment under **Chapter Twenty** §7.2 (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
   - This floor does not govern a sentient's own freely formed decision under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*). Coercion, relabeling, or state/operator conversion of that choice into an imposed outcome returns the matter to this floor.
 
 <a id="article-xxii-interoperability-portability-and-exit-integrity"></a>

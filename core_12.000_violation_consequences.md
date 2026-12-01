@@ -751,7 +751,7 @@ This rule fills the attachment fields as follows:
 <a id="445-coercive-or-liberty-restricting-safeguards"></a>
 ##### 4.4.5 Coercive or Liberty-Restricting Safeguards
 
-*In plain terms: detention and other liberty restrictions are not locks. They need full process protections, and imprisonment is required where verified violence makes it necessary to protect others.*
+*In plain terms: detention and other liberty restrictions are not locks. They need full process protections, and the lightest measure that protects others from violence or danger is used: house arrest before prison, and prison as a last resort.*
 
 This rule fills the attachment fields as follows:
 
@@ -764,11 +764,10 @@ This rule fills the attachment fields as follows:
   - Full criminal-process or equivalent constitutional protections apply before the restriction.
   - These process protections apply whenever liberty is restricted; they do not by themselves create a conviction.
 - **Review route and reassessment:** the same process protections govern challenge, narrowing, and lifting; recurrence uncertainty and isolation from risk factors apply under [§4.1 Definition and Attachment](#41-definition-and-attachment).
-- **Restraint for endangering others without violence:** for verified knowing or reckless endangerment of others, restraint of movement follows **Article XXI-B** (*Restriction Floors*), *Restraint for endangering others*: only when necessary and when locks, conditions, and supervision cannot protect others; house arrest first; and imprisonment as a last resort, only for a clear and present danger or repeated verified violations that put others at risk, and only where house arrest would not protect others.
-- **Required imprisonment for verified violence:** Imprisonment is a liberty-restricting measure, not a standing lock. It is recorded with the same attachment fields as a lock ([§4.1 Definition and Attachment](#41-definition-and-attachment)). Sentients who commit verified violence or pose a continuing threat of violence must be imprisoned when imprisonment is necessary to protect others from further harm. This implements the imprisonment floor in [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors).
-  - This applies to sentients who refuse rehabilitation offered on fair terms, and where less-restrictive protective measures cannot satisfy material safety necessity.
-  - Imprisonment must satisfy the **Article XXI-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXI-B** (*Restriction Floors*) requires of every justice measure.
-  - Substituting deprivation of life, or failing to impose imprisonment where this provision requires it, is non-compliant.
+- **Restraint to protect others:** for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, restraint of movement follows the measures in [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors), *Restraint to protect others*, lightest first: locks, conditions, and supervision; then house arrest; then imprisonment as a last resort. The lightest measure that protects others must be used where restraint is necessary.
+  - A refusal of rehabilitation offered on fair terms is weighed in deciding which measure protects others. It does not by itself call for imprisonment.
+  - House arrest and imprisonment must satisfy the **Article XXI-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXI-B** (*Restriction Floors*) requires of every justice measure.
+  - Using a heavier measure than is needed, failing to use one that is needed, or substituting deprivation of life is non-compliant.
   - Imprisonment for verified anti-constitutional misconduct is specialized in [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) and uses the same attachment fields.
 
 <a id="446-influence-pathway-locks"></a>

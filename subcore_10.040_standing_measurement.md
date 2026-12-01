@@ -408,12 +408,20 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 <a id="lequ-at-risk"></a>
 **LEQU at risk.** Putting others at risk is measured on the same scale as harming them, so that negligence with their lives and wellbeing is recorded at least as severely as violence of the same expected loss:
 
+**How LEQU at risk is measured:**
+
 - **What it measures:** danger to others that verified conduct created, or failed to control where there was a duty to. An attempt at violence that caused no harm is measured the same way.
 - **How big it is:** how likely the harm was, times how many it would have reached, times the LEQU each would have lost. It is judged from what was known or should have been known at the time, with its uncertainty stated.
 - **Irreversible or catastrophic outcomes:** where a realistic outcome of the conduct, and not one that is merely conceivable, was [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm, LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+
+**How it counts:**
+
 - **The slot follows the larger:** the Violation Axis slot is set by the larger of the LEQU loss and the LEQU at risk of the same conduct. They are never added.
 - **Counted once:** when the danger becomes harm, the LEQU loss takes the place of that part of the LEQU at risk.
 - **Kept apart:** the Standing Record shows LEQU at risk and LEQU loss separately. LEQU at risk is not a loss owed as compensation.
+
+**What it does not do:**
+
 - **What does not count:** a risk that falls only on the one who took it; a risk disclosed to, and consented to by, those who bore it, and managed with care; and an honest error, which opens no actor-specific violation record.
 - **Attribution:** [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) applies. It is recorded against those who made, drove, or approved the choice, never against one who had no power to refuse it or who raised the risk, and the party that asserts it bears the burden.
 - **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
