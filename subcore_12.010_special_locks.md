@@ -509,7 +509,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 #### 3.9 Risk Authority Standing Lock
 
-*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, speech, and the needs of life are not touched.*
+*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
 
 **Trigger:** all of the following must be true:
 
@@ -545,13 +545,23 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - ordinary work, or being paid for it, in a role that does not influence how material risks at scale are managed;
   - activity whose risks to others are not material risks at scale, and anything that only reduces a risk;
   - risks that fall only on the subject;
-  - passive holdings that carry no control, no vote, and no say in appointments; or
+  - passive holdings, such as shares, savings, and funds:
+    - **What is open:** the subject may keep and acquire them, and receive what they pay.
+    - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed or on who holds the positions that manage them, take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
+    - **Sway in practice:** a holding that gives sway in practice, such as by its size, a side agreement, a debt, or a threat to withdraw it, is not passive; or
   - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict), including speech, petition, testimony, defense, protected reporting, and the subject's own vote.
 
 **How long it lasts:**
 
-- **In proportion to the risk mismanaged:** the integration record states a term, with reasons, in proportion to how severe the harm or danger was, how many it reached, whether it could be undone, and how long it ran.
-- **Longer after notice:** a failure that continued after notice takes a longer term than the same failure would have taken without it.
+- **The base term follows the class:** it uses the certification intervals of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*) in reverse, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
+  - **Class A:** the Class P certification interval;
+  - **Class B:** the Class L certification interval;
+  - **Class C:** the Class C certification interval;
+  - **Class L:** the Class B certification interval; and
+  - **Class P:** the Class A certification interval.
+- **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class A base term, whatever the class.
+- **In proportion to the risk mismanaged:** the integration record states the term, with reasons. The forum may set it at up to twice the base term for how severe the harm or danger was, how many it reached, and how long it ran. It may not set a shorter one.
+- **Doubled after notice:** where the failure continued after notice, the term so set is doubled.
 - **Not on time alone:** when the term has run, the lock lifts only on the corrective conditions below.
 
 **Risk and protected interests:**

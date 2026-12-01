@@ -257,7 +257,7 @@ Apply the special lock whose trigger is met. Each is set out in [§4.5 Special L
 - **Risk Authority Standing Lock:** the trigger is a verified violation finding of one failure or more in handling a material risk to others, where others were materially harmed or put in material danger.
   - It closes every position that influences how material risks at scale to others are managed, in any field, and any expansion of such risk-taking, and it reduces what the subject runs to a safe scale by default.
   - It attaches to a sentient or to an Operating Party, on its own conduct.
-  - It lasts in proportion to the risk mismanaged, and longer where the failure continued after notice. It does not reach honest error.
+  - It lasts in proportion to the risk mismanaged, by class, and twice as long where the failure continued after notice. It does not reach honest error.
 
 <a id="324-purpose-of-a-lock"></a>
 ##### 3.2.4 Purpose of a Lock
@@ -1033,7 +1033,7 @@ The full terms are in [Subcore 12-A — §3.8 Financial Authority Standing Lock]
 <a id="459-risk-authority-standing-lock"></a>
 ##### 4.5.9 Risk Authority Standing Lock
 
-*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, speech, and the needs of life are not touched.*
+*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
 
 The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock). Its guarantees are:
 
@@ -1046,11 +1046,11 @@ The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subc
 
 - **What it closes:** in any field, every position that influences how material risks at scale to others are managed; beginning or expanding such risk-taking; funding it in exchange for control; and doing any of these through others.
 - **Reduced by default:** what the subject runs is brought down to a safe scale, after a safe handover. A forum may reverse or soften that on verified evidence of diligent behavior.
-- **What it leaves open:** ordinary work without such influence, activity that is not risky at scale, risks to oneself only, passive holdings without control, and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).
+- **What it leaves open:** ordinary work without such influence, activity that is not risky at scale, risks to oneself only, passive holdings, which the subject may keep and acquire but may not use for any influence over risk, and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).
 
 **How long, and what it never reaches:**
 
-- **How long:** a stated term in proportion to the risk mismanaged, longer where the failure continued after notice.
+- **How long:** a term in proportion to the risk mismanaged, set by the class of what carried the risk (the certification intervals of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) in reverse, so Class A risk takes the Class P interval, the longest), up to twice that for severity, reach, and length, at least the Class A term for Irreversible Harm, and doubled where the failure continued after notice.
 - **How it lifts:** after the term, in steps and by field, when remedy is opened, the cause is corrected, sound risk handling is verified at the reduced scale, and an independent finding shows the risk materially reduced; never on time alone.
 - **Never for:** honest error, capacity that was withheld, a disclosed and consented risk managed with care, temperament or belief, carrying out a choice without the power to refuse, or raising the risk.
 
