@@ -553,12 +553,12 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 **How long it lasts:**
 
-- **The base term follows the class:** it uses the certification intervals of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*) in reverse, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
-  - **Class A:** the Class P certification interval;
-  - **Class B:** the Class L certification interval;
-  - **Class C:** the Class C certification interval;
-  - **Class L:** the Class B certification interval; and
-  - **Class P:** the Class A certification interval.
+- **The base term follows the class:** it is five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
+  - **Class A:** five Class P certification intervals;
+  - **Class B:** five Class L certification intervals;
+  - **Class C:** five Class C certification intervals;
+  - **Class L:** five Class B certification intervals; and
+  - **Class P:** five Class A certification intervals.
 - **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class A base term, whatever the class.
 - **In proportion to the risk mismanaged:** the integration record states the term, with reasons. The forum may set it at up to twice the base term for how severe the harm or danger was, how many it reached, and how long it ran. It may not set a shorter one.
 - **Doubled after notice:** where the failure continued after notice, the term so set is doubled.
