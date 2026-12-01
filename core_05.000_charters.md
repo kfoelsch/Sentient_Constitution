@@ -959,7 +959,7 @@ When a sentient fails the standing check:
 
 - **Out of the office:** The sentient may not hold that office. The role rules in [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) already say so, and where the cause is an outstanding lock or an Interim Hold, so does **Article XI-E** (*Locks and Holds on Institutional Authority*).
 - **Filling the seat:** Someone else takes the office, or a substitute does, and the change is recorded in a new dated version of the Role Map.
-- **No lawful holder:** If that leaves the Chartered Party without a lawful holder of a governing office and others depend on it, the forum with jurisdiction may name an interim steward and does not stop the Chartered Party, as [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) provides for the Interim Hold.
+- **No lawful holder:** If that leaves the Chartered Party without a lawful holder of a governing office and others depend on it, the forum with jurisdiction names an interim steward and does not stop the Chartered Party, as [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) provides for an outstanding lock and for an Interim Hold.
 
 <a id="83-when-the-facts-may-support-an-interim-hold"></a>
 #### 8.3 When the Facts May Support an Interim Hold
