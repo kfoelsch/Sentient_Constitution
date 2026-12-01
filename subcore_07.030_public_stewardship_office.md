@@ -111,10 +111,10 @@ It looks beyond the fifth outlook horizon (100 years) where a risk requires it. 
     - resource uses that are falling, and what that frees up;
     - reserves and rates of depletion, substitutes, and the share that is reused or recycled;
 - **Economy:**
-    - cost trends for essentials such as energy, food, housing, key materials, and labour;
+    - cost trends for essentials such as energy, food, housing, key materials, and labor;
     - economic cycles: where the economy stands in the cycle, and the likely risk, depth, and timing of downturns;
     - shifts in work and employment, including work taken over by automation; and
-    - the condition of [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity), including the ageing and replacement of infrastructure;
+    - the condition of [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity), including the aging and replacement of infrastructure;
 - **Ecology:** ecological limits and footprint, as **Article I-B** (*Ecological Footprint and Transparency*) requires to be visible, including climate, biodiversity, soil, and water;
 - **Critical systems:** the resilience of systems whose failure would be catastrophic or hard to recover from;
 - **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry;
@@ -305,7 +305,7 @@ The office may offer incentives for technological, ecological, and social improv
     - a published share of the fund, by default at least one-tenth, is set aside for prizes;
     - money committed to a prize stays in the reserve until the prize is won or its end date passes, even across cycles, so that large prizes for hard targets, such as ending a disease, are credible;
     - a prize states its target, how a winner is verified, and its amount before it opens, and a winning treatment or prevention must be made available on fair terms to the sentients who need it;
-- **Outcomes, not favourites:** each incentive pays for a measured result and is open to any sentient, institution, or system that can deliver it, whatever method it uses;
+- **Outcomes, not favorites:** each incentive pays for a measured result and is open to any sentient, institution, or system that can deliver it, whatever method it uses;
 - **End dates:** each incentive program states its target, its budget, and an end date no later than the end of its **incentive program term**, which is ten years from when it opens, and is evaluated in public before any renewal.
 
 <a id="83-public-education-and-advocacy-for-the-long-term"></a>
@@ -333,7 +333,7 @@ Part of the fund pays for research whose value lies in understanding rather than
 - **Unconventional research:** at least 5 percent of the basic-research share is set aside for riskier, unconventional work that does not fully align with consensus views in science and engineering:
     - **Its own panel:** these grants are decided by a separate review panel drawn by lot, which includes reviewers from outside the field in question;
     - **What the panel judges:** whether the question is clear and testable and the methods are honest and rigorous, never whether the idea agrees with prevailing views;
-    - **Many small bets:** the set-aside favours many modest grants over a few large ones, so that more unconventional ideas get a fair test;
+    - **Many small bets:** the set-aside favors many modest grants over a few large ones, so that more unconventional ideas get a fair test;
     - **Every result counts:** results are published openly, including results that fail to support the idea, so that a fair test settles the question either way;
     - **Same safety rules:** unconventional work keeps every safety, ethics, and Rights Floor protection that applies to any other research.
 - **New teams and institutions:** a further 5 percent or more of the basic-research share is set aside so that new teams and institutions can establish a track record:
@@ -369,7 +369,7 @@ Every use of the fund is public, free of conflicts of interest, and judged by it
 - **A firewall:** no member or staff member who reviews or rates plans under §7 (*Stewardship Plans and Progress Reports*) takes part in any fund decision, and no member or staff member of the fund board takes part in reviewing or rating plans. Neither side may see the other's pending decisions before they are published.
 - Every program, award, recipient, and amount is published.
 - No member, reviewer, or staff member takes part in a decision that concerns themselves or anyone with whom they have a financial, family, or professional tie.
-- **A cap per recipient:** so that the fund cannot become a channel for one favoured recipient, no single recipient may receive more than a set share of the fund in any outlook cycle:
+- **A cap per recipient:** so that the fund cannot become a channel for one favored recipient, no single recipient may receive more than a set share of the fund in any outlook cycle:
     - **The cap:** the adopter publishes the share in advance; by default it is one-twentieth (5 percent) of the fund for the cycle;
     - **Counted together:** awards to a recipient and to any body it controls, or that controls it, count toward the same cap;
     - **Prizes:** a prize won in open competition is paid in full even if it takes the winner over the cap, because its terms were published before anyone competed.

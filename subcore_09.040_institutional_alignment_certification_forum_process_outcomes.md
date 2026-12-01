@@ -53,7 +53,7 @@ The chapter leaves:
 
 *In plain terms: an institution must never choose its own reviewer. This chapter exists so institutional certification is decided by forums the institution does not control.*
 
-Chapter Nine sets what an institution is evaluated on. The institution has every reason to want a favourable result, and often the power to shape who reviews it. This chapter sends the evaluation to the same independent forums, in the same order, as system certification, and publishes the outcome. It also states that no outcome decides whether the institution may exist or operate, so certification can never be used to shut down lawful association.
+Chapter Nine sets what an institution is evaluated on. The institution has every reason to want a favorable result, and often the power to shape who reviews it. This chapter sends the evaluation to the same independent forums, in the same order, as system certification, and publishes the outcome. It also states that no outcome decides whether the institution may exist or operate, so certification can never be used to shut down lawful association.
 
 **Grounded in:**
 

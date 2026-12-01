@@ -38,14 +38,18 @@ MARKER = "<!-- spelling-us: keep -->"
 EXEMPT = frozenset({"doc_architecture.md"})
 
 # retired spelling (as a word stem) -> American spelling
-BLOCKED = {r"licences?": "license"}
+BLOCKED = {
+    r"licences?": "license", r"cancell(?:ed|ing)": "canceled", r"centres?|centred": "center",
+    r"defences?": "defense", r"labell(?:ed|ing)": "labeled", r"labour\w*": "labor",
+    r"ageing": "aging", r"favour\w*": "favor", r"neighbour\w*": "neighbor",
+}
 
 WATCHED = (
-    r"programmes?", r"behaviour\w*", r"favour\w*", r"colour\w*", r"labour\w*", r"honour\w*",
-    r"neighbour\w*", r"endeavour\w*", r"defences?", r"offences?", r"judgements?",
-    r"centres?", r"centred", r"fulfil(?:s|ment)?", r"enrol(?:s|ment)?", r"ageing", r"catalogued?",
+    r"programmes?", r"behaviour\w*", r"colour\w*", r"honour\w*",
+    r"endeavour\w*", r"offences?", r"judgements?",
+    r"fulfil(?:s|ment)?", r"enrol(?:s|ment)?", r"catalogued?",
     r"(?:organ|recogn|author|prior|minim|maxim|standard|categor|summar|emphas|final|central|normal|real|util)is(?:e|es|ed|ing|ation|ations)",
-    r"analys(?:e|ed|ing)", r"cancell(?:ed|ing)", r"labell(?:ed|ing)", r"modell(?:ed|ing)", r"travell(?:ed|ing|er|ers)",
+    r"analys(?:e|ed|ing)", r"modell(?:ed|ing)", r"travell(?:ed|ing|er|ers)",
 )
 
 _BLOCKED = re.compile(r"(?<![A-Za-z])(?:" + "|".join(BLOCKED) + r")(?![A-Za-z])", re.IGNORECASE)

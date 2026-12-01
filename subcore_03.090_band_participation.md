@@ -1884,7 +1884,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
     - treating a derived sentient as a possession;
     - treating a derived sentient as the parent-system actor's continuation for rights purposes, or the parent-system actor as the same sentient;
     - treating a derived sentient as exempt from [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) and the Chapter Four Rights Floor on grounds of derivation;
-    - labelling a derived sentient a branch, subagent, or instance, or keeping it from electing to be distinct, in order to avoid this entry; or
+    - labeling a derived sentient a branch, subagent, or instance, or keeping it from electing to be distinct, in order to avoid this entry; or
     - purported parent-system consents that substitute for the derived sentient's own consent under cooperative-interaction norms once Chapter Four protection attaches.
 
 ---

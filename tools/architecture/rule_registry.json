@@ -560,7 +560,7 @@
     {
       "id": "SPELLING-US-01",
       "legacy_ref": "American spelling",
-      "summary": "A British spelling that a sweep has removed from the English text (now \"licence\") fails; older British spellings still in the text are counted as advisory. <!-- spelling-us: keep --> opts out a line that quotes an outside name or source. doc_architecture.md is exempt.",
+      "summary": "A British spelling that a sweep has removed from the English text (such as \"licence\", \"centre\" or \"defence\") fails; older British spellings still in the text are counted as advisory. <!-- spelling-us: keep --> opts out a line that quotes an outside name or source. doc_architecture.md is exempt.",
       "make_target": "spelling-us-audit",
       "status": "blocking"
     },

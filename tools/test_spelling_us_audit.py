@@ -16,6 +16,11 @@ class SpellingUsTests(unittest.TestCase):
         for line in ("A licence is.", "## Practice Licences", "[x](a.md#practice-licence-b)", '<a id="a-licence"></a>', "`licence`"):
             self.assertEqual(len(self.words(line, True)), 1, line)
 
+    def test_every_swept_word_is_blocked(self) -> None:
+        for w in ("cancelled", "centre", "defences", "labelling", "labour", "ageing", "favourable", "neighbours"):
+            self.assertEqual(self.words(f"The {w} here.", True), [w])
+        self.assertEqual(scan_text("core_x.md", "canceled cancellation center defense labeled labor aging favor neighbor."), [])
+
     def test_american_and_lookalike_words_pass(self) -> None:
         self.assertEqual(scan_text("core_x.md", "A license, licensed, licensing; licentious; program; labor; analyses; promise; exercise."), [])
 

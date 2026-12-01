@@ -5393,7 +5393,7 @@ See **Anti-Segmentation Principle**.
       - comparable mechanisms;
     - "rehabilitation infeasibility" or "less-restrictive measures cannot achieve safety" framings used to carry the prohibited measure past the categorical prohibition in **Article XXI-B** (*Restriction Floors*);
     - use of a nominally reversible durable-containment regime under **Article XXI-B** (*Restriction Floors*) as a predicate for the prohibited measure; and
-    - re-labelling of an involuntarily-imposed outcome as "voluntary" to route around this entry into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*):
+    - re-labeling of an involuntarily-imposed outcome as "voluntary" to route around this entry into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*):
       - a sentient's own freely-formed decision remains governed by **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*) and [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation); and
       - any conversion of that decision into a non-voluntary outcome by state, operator, or comparable actor returns the question to this entry.
 
@@ -5415,7 +5415,7 @@ See **Anti-Segmentation Principle**.
   - **Secondary failure:**
     - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Twenty designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
     - using lasting but reversible containment under **Article XXI-B** (*Restriction Floors*) as a stepping-stone or justification for the prohibited measure; or
-    - re-labelling an involuntarily-imposed outcome as "voluntary discontinuation" to route into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
+    - re-labeling an involuntarily-imposed outcome as "voluntary discontinuation" to route into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
   - **Tertiary failure:** Substrate-class narrowings on taxonomy grounds alone ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
 
 ---
