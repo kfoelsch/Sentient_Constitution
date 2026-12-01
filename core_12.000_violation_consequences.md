@@ -445,6 +445,7 @@ A lock attaches as follows:
   - accusation;
   - generalized disfavor; or
   - reputation.
+- **A lock is not a tool of retaliation:** a lock that opens a gate in [**Article XI-E**](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) may not be used against dissenters, reporters, or worker organizers.
 - **Character** is the kind of conduct involved in the violation, such as:
   - violence;
   - coercion;

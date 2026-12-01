@@ -1982,11 +1982,6 @@ Every sentient has the right to form and run institutions and enterprises, which
     - speech, although a separate lock that restricts expression, such as an Expression Lock ([Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks)), still applies on its own terms;
     - defense; or
     - protected reporting.
-  - **Target protected sentients:** a gate may not be used against dissenters, reporters, or worker organizers.
-  - **Rest a hold on belief or identity:** a hold may not rest on:
-    - mere belief, identity, membership of a group, or reputation;
-    - protected reporting; or
-    - dissent that does not itself call for harm or discriminatory treatment of others.
 - **Who must prove it:** the party that imposes a gate, or says that an Operating Party is a successor, must show it.
 
 #### Article XI-F: Institutional Formation and Business Creation

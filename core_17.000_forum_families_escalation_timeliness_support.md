@@ -545,6 +545,10 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - a narrower safeguard would not be enough.
 
   The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*Burden of Proof, Traceability, and Verification*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression) requires.
+- **What a hold may not rest on:** A hold may not be used against dissenters, reporters, or worker organizers, and it may not rest on:
+  - mere belief, identity, membership of a group, or reputation;
+  - protected reporting; or
+  - dissent that does not itself call for harm or discriminatory treatment of others.
 - **Issuer:** The forum with jurisdiction under this chapter issues the hold. The subject's own body, appointing authority, family, or control line may not issue it, and a body never holds its own member out on its own view. A body that holds the facts refers them to the forum. Where the only forum is the subject's own, the cross-forum anti-self-judging rule in [Chapter Sixteen section 6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and backup routing apply.
 - **Record:** Each hold states, in operative form:
   - the named sentient;
