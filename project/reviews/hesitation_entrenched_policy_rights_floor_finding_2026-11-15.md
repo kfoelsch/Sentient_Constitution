@@ -29,9 +29,9 @@ Read in full, not from the glosses:
 - [Chapter Twenty-Two §2](../../core_22.000_non_regression.md#2-non-regression-floor), [§3](../../core_22.000_non_regression.md#3-test-1--substantive-non-regression-validity), [§4](../../core_22.000_non_regression.md#4-anti-evasion-clause), and [§5](../../core_22.000_non_regression.md#5-layer-scope).
 - [Chapter Twenty-Three §1](../../core_23.000_amendment_ratification.md#1-purpose-role-and-scope), [§2](../../core_23.000_amendment_ratification.md#2-heightened-review-for-rights-affecting-changes), [§4](../../core_23.000_amendment_ratification.md#4-validity-floor-rule), [§7](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity), [§8](../../core_23.000_amendment_ratification.md#9-review-triggers), [§9](../../core_23.000_amendment_ratification.md#10-provisional-effect-rule), [§10](../../core_23.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity), and [§12](../../core_23.000_amendment_ratification.md#3-amendment-procedure-requirements).
 - [Chapter Twenty-Four §2](../../core_24.000_expansion_supremacy.md#2-additive-expansion-permitted) and [§3](../../core_24.000_expansion_supremacy.md#3-continuity-of-supremacy-and-challenge-rights-during-amendment).
-- [Article XVIII-D](../../core_04.020_rights_part_c.md#article-xviii-d-innovation-reward-disclosure-and-anti-enclosure), [Article XVIII-E](../../core_04.020_rights_part_c.md#article-xviii-e-creative-and-expressive-works), [Article XVIII-F](../../core_04.020_rights_part_c.md#article-xviii-f-inventions-processes-and-functional-systems), and [Article IX-D](../../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement).
+- [Article XIX-D](../../core_04.020_rights_part_c.md#article-xix-d-innovation-reward-disclosure-and-anti-enclosure), [Article XIX-E](../../core_04.020_rights_part_c.md#article-xix-e-creative-and-expressive-works), [Article XIX-F](../../core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems), and [Article IX-D](../../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement).
 - [Article VII-D](../../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) and [Article VII-E](../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation).
-- [Article XXV-A](../../core_04.030_rights_part_d.md#article-xxv-a-bounded-interpretive-mandate-and-public-reasons), [XXV-B](../../core_04.030_rights_part_d.md#article-xxv-b-challenge-rights-and-independent-review), [XXV-D](../../core_04.030_rights_part_d.md#article-xxv-d-removal-for-cause-and-non-entrenchment), and [Article XXVII-A](../../core_04.040_rights_part_e.md#article-xxvii-a-non-entrenchment-and-revisability).
+- [Article XXVI-A](../../core_04.030_rights_part_d.md#article-xxvi-a-bounded-interpretive-mandate-and-public-reasons), [XXVI-B](../../core_04.030_rights_part_d.md#article-xxvi-b-challenge-rights-and-independent-review), [XXVI-D](../../core_04.030_rights_part_d.md#article-xxvi-d-removal-for-cause-and-non-entrenchment), and [Article XXVIII-A](../../core_04.040_rights_part_e.md#article-xxviii-a-non-entrenchment-and-revisability).
 - The Rights-Floor Minimums Principle in `core_01.020_interaction_interpretation.md`, and the Chapter Six §2.2 owner non-relocation rule.
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) lanes and review order (support, not binding), for who decides in practice.
 
@@ -43,14 +43,14 @@ Chapter Six has very few hard numbers. A line count for digits with a time unit 
 
 | Choice | Where | What the number or rule is | Direction it fixes |
 |---|---|---|---|
-| Creative term | Article XVIII-D "One ordinary term"; XVIII-E | Presumptively no more than `publication+30` years of exclusion; shorter for publicly funded, dependency-critical, standards-like, educationally foundational, safety-relevant, or shared-infrastructure works | **Cap** on exclusion. No minimum term is stated. |
-| Unpublished or draft work | XVIII-E | No more than `initial appearance+50`; if later published, the earlier of `+50` or `publication+30` | **Cap.** |
-| Invention term | XVIII-F | Exclusive phase no more than `disclosure+15`; open-licensing phase no later than `disclosure+30`; "These are outer limits" | **Cap.** |
-| Invention fee share | XVIII-F | May not exceed half of the verified gain; must fall as beneficiaries grow; may not fall below 1% where a fee is charged | **Cap and a floor.** The 1% floor is the one place that protects the right-holder. It does not require a fee where prizes, pooled access, public buyout, or open access apply. |
-| Innovation step-up window | Article XVIII-C | 7 / 14 / 30 / 60 / 90 days by system class | **Cap** on delay; the numbers come from Chapter Twenty-Five §2. |
+| Creative term | Article XIX-D "One ordinary term"; XIX-E | Presumptively no more than `publication+30` years of exclusion; shorter for publicly funded, dependency-critical, standards-like, educationally foundational, safety-relevant, or shared-infrastructure works | **Cap** on exclusion. No minimum term is stated. |
+| Unpublished or draft work | XIX-E | No more than `initial appearance+50`; if later published, the earlier of `+50` or `publication+30` | **Cap.** |
+| Invention term | XIX-F | Exclusive phase no more than `disclosure+15`; open-licensing phase no later than `disclosure+30`; "These are outer limits" | **Cap.** |
+| Invention fee share | XIX-F | May not exceed half of the verified gain; must fall as beneficiaries grow; may not fall below 1% where a fee is charged | **Cap and a floor.** The 1% floor is the one place that protects the right-holder. It does not require a fee where prizes, pooled access, public buyout, or open access apply. |
+| Innovation step-up window | Article XIX-C | 7 / 14 / 30 / 60 / 90 days by system class | **Cap** on delay; the numbers come from Chapter Twenty-Five §2. |
 | Voluntary discontinuation | Article VII-D | Right to decide, with consent safeguards, an anti-care-substitute rule, and no one else may end a life | **Direction-fixed floor** on adopters. |
 | Adult consensual commercial sexual services | Article VII-E | Adopting documents must not impose criminal penalties on adults for voluntary exchange with consent and capacity; exploitation stays fully proscribed | **Direction-fixed floor** on adopters. |
-| Suspension clock (new, 536th move) | Article XX-B | 3-day expiry, 7-day continuations, no cap on renewals | **Cap** on each stretch. Already flagged open in `TODO.md`. |
+| Suspension clock (new, 536th move) | Article XXI-B | 3-day expiry, 7-day continuations, no cap on renewals | **Cap** on each stretch. Already flagged open in `TODO.md`. |
 
 ## 4. How a correction would run
 
@@ -58,7 +58,7 @@ Chapter Six has very few hard numbers. A line count for digits with a time unit 
 2. **It must pass Substantive Test 1.** A change that materially weakens a Rights Floor, Chapter One constraint, integrity requirement, or legitimacy obligation is invalid whatever the procedure (Chapter Twenty-Nine §2 and §3; Chapter Thirty §4). Relabeling it as guidance, a memo, adoption metadata, or an emergency measure does not help (§4).
 3. **It must satisfy the purposes in Chapter Thirty §1:** to "improve protection, clarity, binding effect, or institutional fitness".
 4. **Additions are fine.** Chapter Thirty-One §2 permits new rights, safeguards, and classes where they increase protection.
-5. **Article XXVII-A does not help.** Its revisability and revalidation duties cover governance and allocation mechanisms, not the content of a Chapter Six Article. Article XXV-D applies it to Constitutional Forum design.
+5. **Article XXVIII-A does not help.** Its revisability and revalidation duties cover governance and allocation mechanisms, not the content of a Chapter Six Article. Article XXVI-D applies it to Constitutional Forum design.
 6. **If the change fails,** it is non-operative from the point of determination, and the adopter publishes a time-bounded remediation plan (Chapter Thirty §10). The passive wording ("where a change is found invalid") names no one who finds it.
 
 ## 5. Scenarios
@@ -75,7 +75,7 @@ These are the preparer's readings and need the independent read in method step 4
 
 **Scenario E: Article VII-D proves to push vulnerable sentients toward discontinuation in a particular adopter.** The Article already carries an anti-care-substitute rule that bars discontinuation presented as a substitute for required care, and "review must determine whether those floors are being satisfied first". A tightening of that rule would add protection and pass. A loosening would fail. **Classification: handled for tightening; no route for the case where the right itself is judged mistaken.**
 
-**Scenario F: who decides?** Someone proposes Scenario C. Chapter Thirty §2 requires independent review, §7 requires meaningful contest, and Article XXV-A gives Constitutional Forums competence over "Rights-Floor compatibility" in interpretive determinations. But nothing says that a proposed change to the Constitution's own text goes to a Constitutional Forum, which panel, or what the record looks like. **Classification: text gap 2.**
+**Scenario F: who decides?** Someone proposes Scenario C. Chapter Thirty §2 requires independent review, §7 requires meaningful contest, and Article XXVI-A gives Constitutional Forums competence over "Rights-Floor compatibility" in interpretive determinations. But nothing says that a proposed change to the Constitution's own text goes to a Constitutional Forum, which panel, or what the record looks like. **Classification: text gap 2.**
 
 ## 6. Classification
 
@@ -94,7 +94,7 @@ These are choices of meaning, so none was applied.
 
 1. **Direction for two-sided Articles.** Options: (a) each such Article states which side is its floor, and Test 1 asks only whether that side is weakened; (b) a net-protection test with a named reviewer; (c) leave "any covered class" as written and say in the announcement that trade-offs are frozen both ways.
 2. **Name the decider.** Options: a Constitutional review panel under CF-23.420 §2.5, the adopter's own body with Constitutional Forum review on challenge, carrying the CONTRIBUTING.md Lane D self-check and independent-review step into core, or leaving it to the amendment process and saying so. A related choice is whether to name who may propose a change to the base text.
-3. **Correction route.** Options: (a) keep the one-way ratchet and defend it in the announcement; (b) add a narrow correction route for a floor that independent review finds harms the class it protects, with the highest scrutiny and published reasons; (c) extend Article XXVII-A revalidation to the specific figures in Chapter Six.
+3. **Correction route.** Options: (a) keep the one-way ratchet and defend it in the announcement; (b) add a narrow correction route for a floor that independent review finds harms the class it protects, with the highest scrutiny and published reasons; (c) extend Article XXVIII-A revalidation to the specific figures in Chapter Six.
 4. **Caps and floors in plain terms.** Whether each numeric entry says "outer limit; an adopter may go lower", so a reader does not take 30 as a required term.
 5. **Announcement.** Whether the "Open questions" block in [ANNOUNCEMENT.md](../../implementation/adoption/ANNOUNCEMENT.md) gains an entry for VII-D, VII-E and the one-way ratchet.
 6. **The stale Chapter Twenty-Eight cite.** Fix as a citation repair under AUDIT-AUTOFIX-01 or leave.
@@ -108,7 +108,7 @@ These are choices of meaning, so none was applied.
 
 The custodian decided decision 2 above in session and chose these terms. Text entered in core:
 
-- **The Constitutional Forum decides** whether a proposed change fails Substantive Test 1, in a published determination with reasons ([Chapter Twenty-Two §3](../../core_22.000_non_regression.md#3-test-1--substantive-non-regression-validity); [Article XXV-A](../../core_04.030_rights_part_d.md#article-xxv-a-bounded-interpretive-mandate-and-public-reasons)). Review follows Article XXV-B.
+- **The Constitutional Forum decides** whether a proposed change fails Substantive Test 1, in a published determination with reasons ([Chapter Twenty-Two §3](../../core_22.000_non_regression.md#3-test-1--substantive-non-regression-validity); [Article XXVI-A](../../core_04.030_rights_part_d.md#article-xxvi-a-bounded-interpretive-mandate-and-public-reasons)). Review follows Article XXVI-B.
 - **Anyone may propose.** A proposal reaches the forum through a **hearing gate**: sign-off by at least 1% of the electorate for governance voting, or the governing authority puts the change forward ([Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)).
 - **Amendment comment window:** no shorter than 30 days, the Tier C outer bound, counted from the **last recorded change** to the proposal's wording. Any later change restarts the count. The forum may extend the window but not shorten it.
 - The new window is named in [CJS-0.105 §4](../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) (block E). It is not called a "response window", because that name already means a Chartered Party's window to answer.
@@ -119,7 +119,7 @@ Still open: other routes to the hearing gate beyond those listed in section 10; 
 
 ## 10. Update — 540th move (two more routes to the hearing gate, and a steward duty)
 
-The custodian asked for two more routes to the hearing gate and for a steward duty to represent stakeholder interests. A search of Chapter One §16–§19, Article XII-A, the Chapter Five *Stakeholder* and *Stewardship* entries, and the stewardship implementation files found **no rule that stewards must represent the interests of their stakeholders**. Chapter One §17 binds stewards to resist unlawful instructions and keep alignment under pressure. Article XII-A requires representation pathways for each affected class, but as a design duty on governance, not a duty on the steward.
+The custodian asked for two more routes to the hearing gate and for a steward duty to represent stakeholder interests. A search of Chapter One §16–§19, Article XIII-A, the Chapter Five *Stakeholder* and *Stewardship* entries, and the stewardship implementation files found **no rule that stewards must represent the interests of their stakeholders**. Chapter One §17 binds stewards to resist unlawful instructions and keep alignment under pressure. Article XIII-A requires representation pathways for each affected class, but as a design duty on governance, not a duty on the steward.
 
 Text entered in core:
 
@@ -138,7 +138,7 @@ Custodian decisions: **(1)** two-sided trade-offs favor minorities by default; *
 Text entered in core:
 
 - **[Chapter Twenty-Two §2 Trade-offs between classes](../../core_22.000_non_regression.md).** Minimums first (no class below what a protection guarantees to every sentient); above them the minority is favored (a change fails if it weakens the minority to strengthen another class, and passes that test if it weakens a non-minority to strengthen the minority); the minority is the class with less market or institutional power, else the smaller class, by real effects; the default is set aside only on a published determination that the minority keeps the core of the protection, with classes named in the justification under Chapter Thirty §3.
-- **[Article XVIII-D](../../core_04.020_rights_part_c.md).** The ordinary term, the inventor terms and the one-half share are stated as outer limits an adopter may set lower; the fee floor is the one figure that sets a minimum.
+- **[Article XIX-D](../../core_04.020_rights_part_c.md).** The ordinary term, the inventor terms and the one-half share are stated as outer limits an adopter may set lower; the fee floor is the one figure that sets a minimum.
 
 Quick fixes: stale cite in `core_28.000_governance.md` corrected to Chapter Thirty; provisional §17.7 row added to the crosswalk, with a dated note on its counts.
 
@@ -148,7 +148,7 @@ Custodian decisions on the §11 questions: **3** correction route: option (b) ch
 
 Text entered in core:
 
-- **[Minority](../../subcore_03.090_band_participation.md#minority) (Chapter Five, Participation independent terms).** The class with less market or institutional power in the matter at hand. Presumed less powerful: a dependency-affected or high-risk group under Article XII-A, or a class defined by a Protected Characteristic and exposed to disadvantage on that basis in the matter; the presumption is set aside only on a published showing of real power. Where power does not separate the classes, the smaller class; with more than two classes, the least powerful, with size breaking a tie. Found from real effects and not labels; forming, splitting, or relabeling a class to be treated as the minority is non-compliant conduct. [Chapter Twenty-Two §2](../../core_22.000_non_regression.md#2-non-regression-floor) now points to it.
+- **[Minority](../../subcore_03.090_band_participation.md#minority) (Chapter Five, Participation independent terms).** The class with less market or institutional power in the matter at hand. Presumed less powerful: a dependency-affected or high-risk group under Article XIII-A, or a class defined by a Protected Characteristic and exposed to disadvantage on that basis in the matter; the presumption is set aside only on a published showing of real power. Where power does not separate the classes, the smaller class; with more than two classes, the least powerful, with size breaking a tie. Found from real effects and not labels; forming, splitting, or relabeling a class to be treated as the minority is non-compliant conduct. [Chapter Twenty-Two §2](../../core_22.000_non_regression.md#2-non-regression-floor) now points to it.
 - **Corrections ([Chapter Twenty-Two §3](../../core_22.000_non_regression.md#3-test-1--substantive-non-regression-validity)).** A narrowing of a Chapter Six protection is not a weakening where the Constitutional Forum finds a correction: error shown by recorded effects, independent review under Heightened Scrutiny, the narrowest change, the core kept (no removal, no reversal of direction, no class below the minimum), and the minority not worse off. [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) gains a bullet: a proposer may mark a proposal as a correction; the gate and window are unchanged; the determination states whether it is a correction and why.
 - **[project/SHELVED.md](../SHELVED.md)** (new) holds the shelved independent reads and the crosswalk tag review, and records the two "leave it" and "no entry" decisions.
 

@@ -22,7 +22,7 @@ def make_index() -> dict[str, Section]:
         "CS-4.355 §10": Section({CS_FILE}, "Competency", {"cs-4355-10", "10-inspectable-attributable-action"}),
         "CI-4.275 §1": Section(
             {CI_FILE},
-            "Interface — Article XXVIII-D (Non-Compliant Property) (seizure, incentives)",
+            "Interface — Article XXIX-D (Non-Compliant Property) (seizure, incentives)",
             {"ci-141"},
         ),
     }

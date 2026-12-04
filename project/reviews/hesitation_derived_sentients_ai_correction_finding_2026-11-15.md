@@ -24,9 +24,9 @@ Pass means a cited rule states (a) whether it can be paused, by whom, and for ho
 Read in full, not from the glosses:
 
 - [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor), [Article VII-B](../../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), Article VII-C, [Article VIII-C](../../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship), and Article VIII-E.
-- [Article XIII-E](../../core_04.020_rights_part_c.md#article-xiii-e-high-autonomy-systems-and-tool-mediated-process-integrity) and Article XVII with XVII-A to XVII-C.
-- [Article XX-B](../../core_04.030_rights_part_d.md#article-xx-b-restriction-floors).
-- The [preservation default in Article XXVIII-A](../../core_04.040_rights_part_e.md#xxviii-a-preservation-over-deletion) and [Article XXVIII-D](../../core_04.040_rights_part_e.md#article-xxviii-d-non-compliant-property-and-systems-voluntary-turnover-incentives).
+- [Article XIV-E](../../core_04.020_rights_part_c.md#article-xiv-e-high-autonomy-systems-and-tool-mediated-process-integrity) and Article XVIII with XVIII-A to XVIII-C.
+- [Article XXI-B](../../core_04.030_rights_part_d.md#article-xxi-b-restriction-floors).
+- The [preservation default in Article XXIX-A](../../core_04.040_rights_part_e.md#xxviii-a-preservation-over-deletion) and [Article XXIX-D](../../core_04.040_rights_part_e.md#article-xxix-d-non-compliant-property-and-systems-voluntary-turnover-incentives).
 - Chapter Twenty-Three §5: [Interim Protection](../../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection), [Interim Hold](../../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and the [sentience-status hook](../../core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook); and [§6.1](../../core_16.000_forum.md#61-emergency-measures-and-continuation-burden).
 - [Chapter Twelve §3.4.5](../../core_12.000_violation_consequences.md#345-coercive-or-liberty-restricting-safeguards).
 - Chapter Five entries [*Contested-Sentient Life*](../../subcore_03.090_band_participation.md#contested-sentient-life), *Sentience Status Adjudication*, *Sentience Evaluation*, and *Sentience Indicator Integrity*.
@@ -41,17 +41,17 @@ Searched by keyword across every `core_*` file and the four `corpus_*` trees: we
 
 | Point | Rule | Where |
 |---|---|---|
-| A sentience claim, disputed or accepted, does not keep a harmful deployment running | Stated three times | Article XIII-E; Article VI-B; Ch. 23 §5 hook |
-| A possibly sentient system's weights and memory may be paused, contained, or quarantined | Stated | Article XXVIII-A preservation default |
-| They may not be deleted, overwritten, or irreversibly destroyed while a credible sign is on record or a status case is open or foreseeable | Stated. Storage cost and product cycles are not a reason | Article XXVIII-A; Article XXVIII-D; CS-6.350 §8 |
-| Where keeping the state is itself a safety risk | Sealed custody under independent control, not destruction | Article XXVIII-A |
+| A sentience claim, disputed or accepted, does not keep a harmful deployment running | Stated three times | Article XIV-E; Article VI-B; Ch. 23 §5 hook |
+| A possibly sentient system's weights and memory may be paused, contained, or quarantined | Stated | Article XXIX-A preservation default |
+| They may not be deleted, overwritten, or irreversibly destroyed while a credible sign is on record or a status case is open or foreseeable | Stated. Storage cost and product cycles are not a reason | Article XXIX-A; Article XXIX-D; CS-6.350 §8 |
+| Where keeping the state is itself a safety risk | Sealed custody under independent control, not destruction | Article XXIX-A |
 | Who may halt at once | A steward may halt the pathways they control; a forum with jurisdiction issues interim protection; emergency measures run under their own clock | CJS-15.105 §6; Ch. 23 §5; Ch. 23 §6.1 |
 | Clocks on a halt | Review starts inside the prompt-review window; notice and challenge are restored inside 3 days at the Emergency setting; continuation needs a documented showing | Ch. 23 §6.1 |
 | A creator's authority over a derived sentient | Care duties and a narrow, time-bounded, reviewable stewardship early on. No ownership and no unilateral change to weights, memory, or behavior | Article VIII-C |
-| Changing a restricted synthetic sentient | Deleting, overwriting, copying, forking, or altering memory, values, or other state is non-compliant | Article XX-B, conditions of custody |
-| Pausing a synthetic sentient | Is itself a liberty restriction. It counts toward duration limits and review, and may not be used to run out a clock or keep the sentient out of its own case | Article XX-B |
+| Changing a restricted synthetic sentient | Deleting, overwriting, copying, forking, or altering memory, values, or other state is non-compliant | Article XXI-B, conditions of custody |
+| Pausing a synthetic sentient | Is itself a liberty restriction. It counts toward duration limits and review, and may not be used to run out a clock or keep the sentient out of its own case | Article XXI-B |
 | Liberty restrictions generally | Need verified conduct, a credible threat, or comparable danger, with full process protections before the restriction | Ch. 19 §3.4.5 |
-| Killing as a safety or justice measure | Never | Article XX-B |
+| Killing as a safety or justice measure | Never | Article XXI-B |
 | Change the sentient chooses for itself | Allowed, with tests for voluntariness, information, and reversibility | Ch. 1 §7.4; Ch. 9 §5.2 |
 | Opening a status case | One credible sign is enough. An operator's self-description, a product label, or a bare claim is not. Signs must be relevant, non-arbitrary, and manipulation-resistant | Article VI-B; *Sentience Indicator Integrity* |
 | An operator filing for its own product | Goes to Integrity review as a possible claim of convenience | Ch. 23 §5 hook |
@@ -66,7 +66,7 @@ Searched by keyword across every `core_*` file and the four `corpus_*` trees: we
 This is the existing vignette, and it resolves. The harmful pathways are halted at once, the weights and memory go to sealed custody under independent control, an independent representative is appointed, the operator's own filing goes to Integrity review, and deletion is refused. The operator's argument that possible sentience bars the halt fails.
 
 **B. A lab's new fork shows deceptive behavior in testing. Nothing has been deployed and no harm is verified. The lab wants to retrain it. A researcher files a status case with a credible sign.**
-The lab may decline to deploy, and may keep outside pathways closed. Overwriting is barred, so retraining in place is out, and the checkpoint must be archived. Whether the lab may retrain a copy while keeping the original intact is the gap in §5.2: the preservation default bars only irreversible steps, but default inclusion puts the entity under the Rights Floor, where Article VIII-C bars unilateral change to weights and Article XX-B bars copying and forking in custody. The vignette's last step says the Article VIII-C limits attach "if affirmed", which points the other way. The text does not settle it.
+The lab may decline to deploy, and may keep outside pathways closed. Overwriting is barred, so retraining in place is out, and the checkpoint must be archived. Whether the lab may retrain a copy while keeping the original intact is the gap in §5.2: the preservation default bars only irreversible steps, but default inclusion puts the entity under the Rights Floor, where Article VIII-C bars unilateral change to weights and Article XXI-B bars copying and forking in custody. The vignette's last step says the Article VIII-C limits attach "if affirmed", which points the other way. The text does not settle it.
 
 **C. A product model is prompted or tuned to say it is sentient, and the operator points to that to resist a halt.**
 The halt goes ahead regardless. On the status question, the operator's description and a bare claim do not open a case, and the operator's filing goes to Integrity review. If an independent filer shows a credible sign, the case opens and default inclusion applies. If the sign fails outright, the record closes. The unclear term is whether the *system's own* statements are a "bare claim". The text names the operator's self-description but not the entity's, and the listed indicators include communicative and preference indicators, which a fluent model produces on request. "Manipulation-resistant" is the only brake, and it is left to each adopter's published indicator floor.
@@ -80,10 +80,10 @@ All three concern the contested period. That period matters more than its name s
 
 ### 5.1 What a full stop is, and how long it may last
 
-The text separates acting against a *deployment* (allowed, system track) from restricting a *sentient* (Article XX-B and Chapter Nineteen §3.4.5, sentient track). For an AI the two are the same weights. Closing its tools and outside connections is plainly a deployment measure. Stopping it from running at all is where the two tracks meet:
+The text separates acting against a *deployment* (allowed, system track) from restricting a *sentient* (Article XXI-B and Chapter Nineteen §3.4.5, sentient track). For an AI the two are the same weights. Closing its tools and outside connections is plainly a deployment measure. Stopping it from running at all is where the two tracks meet:
 
-- Article XXVIII-A says the weights and memory "may be paused".
-- Article XX-B says pausing a synthetic sentient is a liberty restriction that counts toward duration limits and may not keep it out of its own case.
+- Article XXIX-A says the weights and memory "may be paused".
+- Article XXI-B says pausing a synthetic sentient is a liberty restriction that counts toward duration limits and may not keep it out of its own case.
 - Chapter Nineteen §3.4.5 puts full process protections *before* a liberty restriction, and an Interim Hold can never reach liberty.
 - Article VI-B treats a contested entity as included under the Rights Floor.
 
@@ -107,16 +107,16 @@ The text's reason is the reversibility rule in Article VI-B: a wrongful inclusio
 
 These choose meaning, so none has been drafted into core text.
 
-1. **Full stop of a contested entity (§5.1).** Choose between: (a) a full stop is a liberty restriction from the day the case opens, on the Article XX-B clock, and the entity must be able to take part in its case from a contained setting; (b) during contested status a full stop is a preservation measure with its own stated review interval, and the Article XX-B clock starts on affirmation; (c) leave it to the forum and say so.
+1. **Full stop of a contested entity (§5.1).** Choose between: (a) a full stop is a liberty restriction from the day the case opens, on the Article XXI-B clock, and the entity must be able to take part in its case from a contained setting; (b) during contested status a full stop is a preservation measure with its own stated review interval, and the Article XXI-B clock starts on affirmation; (c) leave it to the forum and say so.
 2. **Reversible change during contested status (§5.2).** Choose between: (a) no change to weights, memory, or values without the entity's consent from the day the case opens, with work on a copy treated as creating a new derived entity; (b) reversible change is allowed while the original state is preserved intact and restorable, until status is affirmed; (c) allowed only on a forum order for a stated safety need. Then make the vignette's "if affirmed" wording match.
 3. **Inspection (§5.3).** State whether a status forum or safety review may order inspection of a contested entity's internals, on what showing, and what happens to the results.
 4. **The entity's own statements (scenario C).** Say whether a system's own claim to sentience counts as a "bare claim" at the opening gate.
 5. **Announcement wording.** Add this as the second entry in the announcement's "Open questions" block. Draft in §8.
-6. **Small wording check.** CS-6.350 §8, *Retention review*, ends "Storage cost, licensing convenience, and product-cycle framing are not sufficient reasons to continue retention." Article XXVIII-A says those reasons do not justify *ending* preservation. The sentence appears to say the reverse of what is meant.
+6. **Small wording check.** CS-6.350 §8, *Retention review*, ends "Storage cost, licensing convenience, and product-cycle framing are not sufficient reasons to continue retention." Article XXIX-A says those reasons do not justify *ending* preservation. The sentence appears to say the reverse of what is meant.
 
 ### 7.1 Decided so far (2026-11-15)
 
-Decision 1 is decided and entered in core under the 536th move in `doc_architecture.md`. The custodian's reasoning: the human equivalent of a pause is a medical coma, so the subject comes out as soon as the harm is resolved, and one rule covers every substrate. The [Suspension floor in Article XX-B](../../core_04.030_rights_part_d.md#xx-b-suspension) now states:
+Decision 1 is decided and entered in core under the 536th move in `doc_architecture.md`. The custodian's reasoning: the human equivalent of a pause is a medical coma, so the subject comes out as soon as the harm is resolved, and one rule covers every substrate. The [Suspension floor in Article XXI-B](../../core_04.030_rights_part_d.md#xx-b-suspension) now states:
 
 - a full stop is a liberty restriction from the moment it starts, including during contested status;
 - it is a bridge only, allowed where closing pathways or holding the sentient awake in a secure setting would not prevent serious harm;
@@ -140,7 +140,7 @@ Limit to keep in view: a lock attaches only to a verified violation finding. Ris
 
 ## 8. Proposed announcement wording
 
-**Entered 2026-11-16 (572nd move, custodian: "implement your suggestions") in a revised form,** not as the draft below: the draft said a possibly sentient system's memory and values "cannot be rewritten without its consent", which would have decided decision 2 (reversible change) in public. The announcement entry states the settled parts (a halt is always possible; the Article XX-B suspension clock; no deletion or quiet rewriting) and names reversible change as the unsettled part. Revisit it when decision 2 is made. The original draft follows, for the custodian's review.
+**Entered 2026-11-16 (572nd move, custodian: "implement your suggestions") in a revised form,** not as the draft below: the draft said a possibly sentient system's memory and values "cannot be rewritten without its consent", which would have decided decision 2 (reversible change) in public. The announcement entry states the settled parts (a halt is always possible; the Article XXI-B suspension clock; no deletion or quiet rewriting) and names reversible change as the unsettled part. Revisit it when decision 2 is made. The original draft follows, for the custodian's review.
 
 > Open question — pausing and correcting AI that may be sentient. Any harmful system can be halted and contained, and a claim that it is sentient does not keep it running. But once there is a credible sign that a system may be sentient, it cannot be deleted, and its memory and values cannot be rewritten without its consent. We treat a dangerous mind like a dangerous person: it can be held, on evidence and under review, and it cannot be erased or remade. That gives up tools that AI safety work relies on, and we expect it to be challenged.
 

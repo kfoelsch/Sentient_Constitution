@@ -30,7 +30,7 @@
           "verification",
           "xvii"
         ],
-        "text": "As an oversight mechanism, certification is one especially large audit process under Auditability and Article XVII (Audit, Transparency, and Independent Verification): It is forum-supervised, multi-domain, and status-gra"
+        "text": "As an oversight mechanism, certification is one especially large audit process under Auditability and Article XVIII (Audit, Transparency, and Independent Verification): It is forum-supervised, multi-domain, and status-gra"
       },
       {
         "modality": "DUTY",
@@ -3776,7 +3776,7 @@
           "trustworthy",
           "xiv"
         ],
-        "text": "System alignment certification must evaluate trustworthiness and system-reliance integrity under the following, where the materiality trigger applies: Article XIV (Right to Reliable and Trustworthy Systems), Trustworthin"
+        "text": "System alignment certification must evaluate trustworthiness and system-reliance integrity under the following, where the materiality trigger applies: Article XV (Right to Reliable and Trustworthy Systems), Trustworthin"
       },
       {
         "modality": "DUTY",
@@ -3799,7 +3799,7 @@
           "whether",
           "xiv-a"
         ],
-        "text": "The certification process must check whether sentients have good reason to trust the system and can rely on it accurately, under Article XIV-A (Reliability and Trustworthiness Baseline)."
+        "text": "The certification process must check whether sentients have good reason to trust the system and can rely on it accurately, under Article XV-A (Reliability and Trustworthiness Baseline)."
       },
       {
         "modality": "DUTY",
@@ -3864,7 +3864,7 @@
           "xiv-a",
           "xiv-b"
         ],
-        "text": "This must work for sentients as they are now, including those who cannot easily answer or get through a long process (Chapter Two \u00a73.1.5 Present Capability and Proactive Help; Article XIV-A (Reliability and Trustworthine"
+        "text": "This must work for sentients as they are now, including those who cannot easily answer or get through a long process (Chapter Two \u00a73.1.5 Present Capability and Proactive Help; Article XV-A (Reliability and Trustworthine"
       },
       {
         "modality": "DUTY",
@@ -5341,7 +5341,7 @@
           "willing",
           "xi-e"
         ],
-        "text": "So: Small, new, or competing operators: the readiness check may not be used to refuse one that is willing and can be supported (Article XI-E (Institutional Formation and Business Creation))., Incumbents: the readiness ch"
+        "text": "So: Small, new, or competing operators: the readiness check may not be used to refuse one that is willing and can be supported (Article XII-A (Institutional Formation and Business Creation))., Incumbents: the readiness ch"
       },
       {
         "modality": "DUTY",
@@ -6434,7 +6434,7 @@
           "windows",
           "xxvii-c"
         ],
-        "text": "Unfinished use of the published record challenge path must not stall those forum paths or use up Article XXVII-C (Timely Resolution and Anti-Delay Floor) windows."
+        "text": "Unfinished use of the published record challenge path must not stall those forum paths or use up Article XXVIII-C (Timely Resolution and Anti-Delay Floor) windows."
       },
       {
         "modality": "PERMISSION",
@@ -11841,7 +11841,7 @@
           "timing",
           "xxvii-c"
         ],
-        "text": "Those times may not be longer than the floor timing for the Institution's class (Article XXVII-C (Timely Resolution and Anti-Delay Floor) and the matching tier's targets in CF-16.445 \u00a75.1 Stage Targets and Outer Bounds),"
+        "text": "Those times may not be longer than the floor timing for the Institution's class (Article XXVIII-C (Timely Resolution and Anti-Delay Floor) and the matching tier's targets in CF-16.445 \u00a75.1 Stage Targets and Outer Bounds),"
       }
     ],
     "subcore_09.030_institutional_certification_seats_sequence_readiness.md": [
@@ -12841,7 +12841,7 @@
           "window",
           "xxvii-c"
         ],
-        "text": "A missed window is handled under Article XXVII-C (Timely Resolution and Anti-Delay Floor), and fees and waits may not become a barrier (Avoidable Burden)., Automated where it can be: The notice, the comparison of the new"
+        "text": "A missed window is handled under Article XXVIII-C (Timely Resolution and Anti-Delay Floor), and fees and waits may not become a barrier (Avoidable Burden)., Automated where it can be: The notice, the comparison of the new"
       },
       {
         "modality": "PERMISSION",
@@ -13256,7 +13256,7 @@
           "violation",
           "xxi"
         ],
-        "text": "Any such consequence must independently satisfy Chapter Four, Article XXI (Justice After Verified Violation), including its proportionality, least-restrictive, time-bounded, restitution, and restorative-accountability re"
+        "text": "Any such consequence must independently satisfy Chapter Four, Article XXII (Justice After Verified Violation), including its proportionality, least-restrictive, time-bounded, restitution, and restorative-accountability re"
       },
       {
         "modality": "DUTY",
@@ -14072,7 +14072,7 @@
           "xiv-b",
           "xxvii-c"
         ],
-        "text": "This boundary does not reduce challenge, remedy, interim relief, or procedural protections required under: Article XIV-A (Reliability and Trustworthiness Baseline), Article XIV-B (Right to Redress and Remedy), Chapter Tw"
+        "text": "This boundary does not reduce challenge, remedy, interim relief, or procedural protections required under: Article XV-A (Reliability and Trustworthiness Baseline), Article XV-B (Right to Redress and Remedy), Chapter Tw"
       },
       {
         "modality": "PERMISSION",
@@ -14523,7 +14523,7 @@
           "work",
           "xxv"
         ],
-        "text": "It is never an adverse fact, and a sentient who reports one is not on that account treated as at fault., Where an honest error points: The error goes to root-cause analysis under Article XXV (Root Cause Analysis and Adap"
+        "text": "It is never an adverse fact, and a sentient who reports one is not on that account treated as at fault., Where an honest error points: The error goes to root-cause analysis under Article XXVI (Root Cause Analysis and Adap"
       },
       {
         "modality": "DUTY",
@@ -15561,7 +15561,7 @@
           "withheld",
           "xxii"
         ],
-        "text": "What it may leave out: Other sentients' data and restricted information are withheld or redacted on the terms of Article XXII (Interoperability, Portability, and Exit Integrity) and CF-16.415 \u00a710 (Restricted Information "
+        "text": "What it may leave out: Other sentients' data and restricted information are withheld or redacted on the terms of Article XXIII (Interoperability, Portability, and Exit Integrity) and CF-16.415 \u00a710 (Restricted Information "
       }
     ],
     "subcore_10.040_standing_measurement.md": [

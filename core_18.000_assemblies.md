@@ -74,8 +74,8 @@ General rules and budgets bind everyone, so they must be made in the open by a b
   - [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
-  - [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
-  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
+  - [Article XIV-B](core_04.010_rights_part_b.md#article-xiv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
 <a id="3-what-assemblies-decide"></a>
 ### 3. What Assemblies Decide
@@ -125,9 +125,9 @@ Every assembly decides by these rules:
   - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8;
   - a change to the election method or the draw rules, which takes effect only for future terms; and
   - acting on a matter outside the tier's published list under section 4.
-- **Legitimacy gate:** a high-impact act passes the gate of [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
+- **Legitimacy gate:** a high-impact act passes the gate of [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
-- **Contact:** members are covered by [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
+- **Contact:** members are covered by [Article XIV-B](core_04.010_rights_part_b.md#article-xiv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
 
 <a id="6-executives"></a>
 ### 6. Executives

@@ -46,8 +46,8 @@ Consultations that change nothing, consent forms that cannot be refused, and app
     - [Flourishing](core_00.000_preamble.md#flourishing): a say that means something is part of living well;
     - [Continuity](core_00.000_preamble.md#continuity): real participation helps shared systems adapt;
 - Chapter Four Articles:
-  - [Article XII](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
-  - [Article XX](core_04.030_rights_part_d.md#article-xx-standing-and-participation-status) (*Standing and Participation Status*);
+  - [Article XIII](core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-standing-and-participation-status) (*Standing and Participation Status*);
 - Subcore 3-H: [Participation (Tetrad Leg)](subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg).
 
 ---
@@ -149,7 +149,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list.*
 
 - **What it is**
-  - **In scope:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XI-I** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+  - **In scope:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XI-E** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
 - **How to measure and assess**
@@ -300,8 +300,8 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
     - [Trust](subcore_03.075_band_continuity.md#trust);
     - survival-relevant coordination;
-    - **Article XVI** (*Info-Sphere Integrity*) info-sphere protections; and
-    - **Article XVII-A** (*Auditability and Observable Evidence*) auditability protections.
+    - **Article XVII** (*Info-Sphere Integrity*) info-sphere protections; and
+    - **Article XVIII-A** (*Auditability and Observable Evidence*) auditability protections.
   - **Out of scope:** a private inbox, personal notes, or an isolated device that is not the shared information environment others depend on.
 <a id="info-sphere-a"></a>
 - **How to measure and assess**
@@ -356,7 +356,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
   - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), and
-  - [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
+  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
 
 </details>
 
@@ -367,7 +367,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 - **What it is**
   - **In scope:** In a trade-off between affected classes of sentients, the **minority** is the class with less market or institutional power in the matter at hand. Power means the real ability to shape the outcome, to leave, and to contest it.
     - **Presumed less powerful:** A class is presumed to have less power where it is:
-      - a dependency-affected or high-risk group under [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*); or
+      - a dependency-affected or high-risk group under [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*); or
       - defined by a [Protected Characteristic](subcore_03.090_band_participation.md#protected-characteristics) and exposed to disadvantage on that basis in the matter at hand.
     - **Rebuttal:** The presumption is set aside only on a published showing that the class in fact holds the power to protect its own interests in the matter at hand.
     - **When power does not separate the classes:** The minority is the class with fewer affected sentients. Where more than two classes are affected, the class with the least power is the minority, and size breaks a tie.
@@ -431,12 +431,12 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: do not force beliefs or trap unwanted contact on others in associational life. Patterned harassment, bullying, or unreasonable attention-capture that degrades dignity, safety, equal participation, or agency is out of bounds.*
 
 - **What it is**
-  - **In scope:** Where **Article XI-I** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
+  - **In scope:** Where **Article XI-E** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
     - equal participation; or
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
-    This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XI-I** (*Non-Imposition and Consent in Association*) cooperative norms.
+    This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XI-E** (*Non-Imposition and Consent in Association*) cooperative norms.
   - **Out of scope:** ordinary avoidable advertising, ordinary disagreement, or voluntary persuasion that does not coerce or trap attention.
 <a id="non-imposition-cooperative-interaction-a"></a>
 - **How to measure and assess**
@@ -450,8 +450,8 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <a id="non-imposition-cooperative-interaction-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - forcing beliefs or unwanted messages on others through coercion or manipulation, contrary to **Article XI-I** (*Non-Imposition and Consent in Association*); or
-    - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or unreasonable attention-capture or sustained interruption, that materially degrades dignity, safety, equal participation, or agency — contrary to **Article XI-I** (*Non-Imposition and Consent in Association*) and **Article X-A** (*Agency and Freedom from Manipulation*).
+    - forcing beliefs or unwanted messages on others through coercion or manipulation, contrary to **Article XI-E** (*Non-Imposition and Consent in Association*); or
+    - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or unreasonable attention-capture or sustained interruption, that materially degrades dignity, safety, equal participation, or agency — contrary to **Article XI-E** (*Non-Imposition and Consent in Association*) and **Article X-A** (*Agency and Freedom from Manipulation*).
 
 ---
 
@@ -462,7 +462,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body); Chapter Four **Part B** Rights Floors (**Articles VI–XII**).
+- Downstream: Principles: [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body); Chapter Four **Part B** Rights Floors (**Articles VI–XIII**).
 - Read with:
   - [Sentient](subcore_03.090_band_participation.md#sentient),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
@@ -538,7 +538,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 - undermine [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
 - concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
-The right is for a sentient who is authentically aligned with the purpose stated for the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states. The only gates on forming or running an institution or enterprise are the three narrow gates in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*): an outstanding lock, which attaches to a named sentient's authority and to that sentient forming a successor; an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and a lock on an Operating Party that is itself under a lock. They are not creation-rights limits and they do not narrow who may form an Operating Party, except to bar a sentient under an outstanding lock from forming a successor ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)) and to keep out of existence a dissolved Operating Party that a final dissolution order has locked against return. A practice license or practice clearance for a named act under [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is separate: it attaches to performing the act and not to forming or running an Operating Party. So is the recertification wait for new material authority in the same Article: it attaches to an Institution's exercise of named new authority and not to forming or running an Operating Party.
+The right is for a sentient who is authentically aligned with the purpose stated for the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states. The only gates on forming or running an institution or enterprise are the three narrow gates in [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*): an outstanding lock, which attaches to a named sentient's authority and to that sentient forming a successor; an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and a lock on an Operating Party that is itself under a lock. They are not creation-rights limits and they do not narrow who may form an Operating Party, except to bar a sentient under an outstanding lock from forming a successor ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)) and to keep out of existence a dissolved Operating Party that a final dissolution order has locked against return. A practice license or practice clearance for a named act under [Article XII-D](core_04.010_rights_part_b.md#article-xii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is separate: it attaches to performing the act and not to forming or running an Operating Party. So is the recertification wait for new material authority in the same Article: it attaches to an Institution's exercise of named new authority and not to forming or running an Operating Party.
 
 Operational mechanics — registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*), [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline and must not narrow these floors.
 
@@ -554,7 +554,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (assembly / expression stack); [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (limitations tests for assembly restrictions).
-- Owner floor: [Article XI-D](core_04.010_rights_part_b.md#article-xi-d-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*). Consent-conditions interaction: **Article XI-I** (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction).
+- Owner floor: [Article XI-D](core_04.010_rights_part_b.md#article-xi-d-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*). Consent-conditions interaction: **Article XI-E** (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction).
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction),
@@ -584,7 +584,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - scientific;
     - economic; and
     - community.
-  - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and is read together with it under **Article XI-I** (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
+  - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and is read together with it under **Article XI-E** (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
   - **Out of scope:**
     - casual co-presence;
     - private one-to-one meetings; or
@@ -614,7 +614,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for collective voice).
-- Owner floor: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+- Owner floor: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
   - [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation),
@@ -657,7 +657,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 
     **Primary assessment:** Reach substantive effect. Look for:
     - classification re-routing that reclassifies workers into categories designed to defeat collective-organization pathways, regardless of formal label;
-    - retaliation, surveillance, or targeting of collective-organization activity, consistent with [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) and [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*);
+    - retaliation, surveillance, or targeting of collective-organization activity, consistent with [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) and [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*);
     - platform-design or compute-access gating that materially chills collective-organization activity without satisfying [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) limitations tests; and
     - retaliation and targeting logic that fails [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
 <a id="collective-organization-constitutional-c"></a>
@@ -683,12 +683,12 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling).
 - Owner floor:
-  - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created institution does is material to others under
+  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created institution does is material to others under
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with
   - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights) and
-  - [Article XII](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) (stakeholder system participation). Read with
-  - [Article XI-I](core_04.010_rights_part_b.md#article-xi-i-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
-  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+  - [Article XIII](core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) (stakeholder system participation). Read with
+  - [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Assembly](subcore_03.090_band_participation.md#assembly),
@@ -761,11 +761,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling).
 - Owner floor:
-  - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created enterprise does is material to others under
+  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created enterprise does is material to others under
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with
   - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights). Read with
-  - [Article XI-I](core_04.010_rights_part_b.md#article-xi-i-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
-  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+  - [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [System Creation](subcore_03.090_band_participation.md#system-creation),
@@ -840,7 +840,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Owner floor:
   - [Article XI-B](core_04.010_rights_part_b.md#article-xi-b-expression) (*Expression*) for the line between compelled speech and Commercial Compliance;
   - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
-  - [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) for practice license and practice clearance.
+  - [Article XII-D](core_04.010_rights_part_b.md#article-xii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) for practice license and practice clearance.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression),
@@ -864,7 +864,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - A condition on offering others a good, service, or system whose use can cause credible bodily harm, or comparably serious harm, to recipients who cannot easily judge or avoid the risk.
     - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
     - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
-    - Known cases: practice license and practice clearance (**Article XI-H** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
+    - Known cases: practice license and practice clearance (**Article XII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
   - **Out of scope:**
     - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-B** (*Expression*);
     - any condition on forming, running, joining, or being served by an enterprise, which stays under [Business Creation](subcore_03.090_band_participation.md#business-creation); or
@@ -1130,7 +1130,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency),
   - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XI-I** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
+  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XI-E** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
 
 </details>
 
@@ -1165,7 +1165,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - reputation retaliation; and
     - payment leverage.
 
-    Apply that assessment consistently with **Article XI-I** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
+    Apply that assessment consistently with **Article XI-E** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
 <a id="coercion-and-manipulation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Systematic or material coercion or manipulation in systems with material impact on sentients is non-compliant where applicable rights or Chapter Two constraints are violated, or where [Consent](subcore_03.090_band_participation.md#consent), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), or [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency) are materially impaired.
@@ -1541,7 +1541,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floors: [Article VII-E](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*adult consensual commercial sexual services and sexual exploitation*); **[CI-4.240](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)** (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) anti-circumvention routing where cited.
 - Upstream: Principles: [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — especially [Chapter Two §3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
-- Downstream: Principles: [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) where intimate inference implicates bodily integrity; [Article XVII-A: Auditability and Observable Evidence](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence) for evidentiary and observability pathways tied to intimate-signal workflows.
+- Downstream: Principles: [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) where intimate inference implicates bodily integrity; [Article XVIII-A: Auditability and Observable Evidence](core_04.020_rights_part_c.md#article-xviii-a-auditability-and-observable-evidence) for evidentiary and observability pathways tied to intimate-signal workflows.
 - Cluster component: [the dependent cluster *Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
@@ -1594,7 +1594,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 
     **Primary assessment:** Treat workflows that scrape, index, infer from, or score intimate media or sexual-history signals — including for employment, standing, reputation systems, or comparable gating — as high-salience discrimination and informational-risk uses. Narrow justification under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) is required. Such workflows must remain consistent with:
     - **Article VII-A** (*Self-Ownership of Body*);
-    - **Article XVII-A** (*Auditability and Observable Evidence*);
+    - **Article XVIII-A** (*Auditability and Observable Evidence*);
     - [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*);
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
     - [Contestability](subcore_03.070_band_accountability.md#contestability);
@@ -1804,7 +1804,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - Interact with:
       - [Reversibility](subcore_03.075_band_continuity.md#reversibility);
       - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation); and
-      - for derived-sentient cases, **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / XIV-F Rights-Floor continuity.
+      - for derived-sentient cases, **Article XV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / XV-F Rights-Floor continuity.
 <a id="non-separation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -2002,7 +2002,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 - **Joint invocation:** where stakeholder status or [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) inside already-authorized governance is material.
 - **Scope:** where joint invocation is met, the **Stakeholder System Participation** layer — who a system really affects, and how much say those sentients get once that system's governing rules are already in place. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers).
-- **Owner floor:** implements [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XII](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
+- **Owner floor:** implements [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XIII](core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
 
 **Topic group members.** This group comprises:
 - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) — who is materially touched by a specified system or decision domain.
@@ -2020,7 +2020,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Downstream: Principles:
   - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
-  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (**Article XII** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder surface);
+  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (**Article XIII** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder surface);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for participation);
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (participation / standing / anti-capture).
@@ -2081,7 +2081,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (*Scaling*: materiality and dependency raise the participation floor);
-  - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (**Article X** (*Self-Determination, Agency, and Participation*), **Article XII** (*Stakeholder System Participation, Representation, and Due Process*), **Article XX** (*Standing and Participation Status*)).
+  - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (**Article X** (*Self-Determination, Agency, and Participation*), **Article XIII** (*Stakeholder System Participation, Representation, and Due Process*), **Article XXI** (*Standing and Participation Status*)).
 - Read with:
   - [Stakeholder](subcore_03.090_band_participation.md#stakeholder);
   - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight);
@@ -2158,7 +2158,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 - **Joint invocation:** where mobility rights, refuge from non-compliance, or baseline recognition across regime boundaries is material.
 - **Scope:** where joint invocation is met, the Participation home for mobility rights and baseline recognition across regime boundaries — keeping constitutional protection in force across jurisdictional and structural breaks.
-- **Owner floor:** implements [Article XXIII](core_04.030_rights_part_d.md#article-xxiii-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*), through **Article XXIII-A** (*Movement and Relocation*) to **Article XXIII-D** (*Limitation, Custody, and Emergency Discipline*).
+- **Owner floor:** implements [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*), through **Article XXIV-A** (*Movement and Relocation*) to **Article XXIV-D** (*Limitation, Custody, and Emergency Discipline*).
 
 <a id="movement-refuge-admission-qualifier"></a>
 
@@ -2231,7 +2231,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article XXIII-A](core_04.030_rights_part_d.md#article-xxiii-a-movement-and-relocation) (*Movement and Relocation*).
+- Owner floor: [Article XXIV-A](core_04.030_rights_part_d.md#article-xxiv-a-movement-and-relocation) (*Movement and Relocation*).
 - Cluster component: Movement, refuge, and non-statelessness topic group (see cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting)).
 - Read with:
   - [Refuge from Non-Compliance](subcore_03.090_band_participation.md#refuge-from-non-compliance),
@@ -2263,7 +2263,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
       - equivalent.
   - **Boundary:**
     - Subject to the cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
-    - Distinct from and read with [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) under **Article XXII** (*Interoperability, Portability, and Exit Integrity*) (operational interoperability / portability / exit-integrity counterpart).
+    - Distinct from and read with [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) under **Article XXIII** (*Interoperability, Portability, and Exit Integrity*) (operational interoperability / portability / exit-integrity counterpart).
     - Governed by [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Out of scope:**
     - ordinary travel preference or tourism; or
@@ -2310,7 +2310,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article XXIII-B](core_04.030_rights_part_d.md#article-xxiii-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
+- Owner floor: [Article XXIV-B](core_04.030_rights_part_d.md#article-xxiv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
 - Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (movement, dependency, procedural fairness scaling).
 - Cluster component: Movement, refuge, and non-statelessness topic group (see cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting)).
 - Read with:
@@ -2318,7 +2318,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
   - [Movement, Refuge, Non-Statelessness, and Exit Integrity](subcore_03.085_band_oversight.md#oversight-dependent-clusters),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
   - [Non-Statelessness](#non-statelessness),
-  - [Article XXIII-B](core_04.030_rights_part_d.md#article-xxiii-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*), cluster
+  - [Article XXIV-B](core_04.030_rights_part_d.md#article-xxiv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*), cluster
   - [admission qualifier](#movement-refuge-admission-qualifier), and
   - [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
 </details>
@@ -2333,13 +2333,13 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - federation; or
     - adopter regime
     whose practice is materially non-compliant with this Constitution holds a right to seek refuge in a compliant regime.
-  - **In scope — receiving-regime duty:** The receiving regime's duty to consider and, where consistent with its own Rights-Floor, grant refuge is stated at [Article XXIII-B](core_04.030_rights_part_d.md#article-xxiii-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
+  - **In scope — receiving-regime duty:** The receiving regime's duty to consider and, where consistent with its own Rights-Floor, grant refuge is stated at [Article XXIV-B](core_04.030_rights_part_d.md#article-xxiv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
   - **Boundary:**
     - Subject to the cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
     - The floor applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
     - Zero-regime recognition gaps are tested under [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness).
   - **Out of scope:** ordinary relocation preference where the origin regime is not materially non-compliant.
-    Climate making a place unlivable, without a showing that the origin regime is materially non-compliant, is not this definition's refuge predicate. Whether an adopter treats that displacement as a reason to grant refuge is owned at [Article XXIII-B](core_04.030_rights_part_d.md#xxii-b-climate-unlivability-refuge-adopter-decided) (*Climate-unlivability refuge (adopter-decided)*) and does not expand or shrink this definition.
+    Climate making a place unlivable, without a showing that the origin regime is materially non-compliant, is not this definition's refuge predicate. Whether an adopter treats that displacement as a reason to grant refuge is owned at [Article XXIV-B](core_04.030_rights_part_d.md#xxii-b-climate-unlivability-refuge-adopter-decided) (*Climate-unlivability refuge (adopter-decided)*) and does not expand or shrink this definition.
 <a id="refuge-from-non-compliance-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether refuge tracks:
@@ -2379,7 +2379,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article XXIII-C](core_04.030_rights_part_d.md#article-xxiii-c-non-statelessness) (*Non-Statelessness*); interim recognition is arranged consistent with **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxiii-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
+- Owner floor: [Article XXIV-C](core_04.030_rights_part_d.md#article-xxiv-c-non-statelessness) (*Non-Statelessness*); interim recognition is arranged consistent with **Article XXX** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxiv-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
 - Cluster component: Movement, refuge, and non-statelessness topic group (see cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting)).
 - Read with:
   - [Movement and Relocation](subcore_03.090_band_participation.md#movement-and-relocation),
@@ -2404,7 +2404,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - comparable structural discontinuity.
   - **Boundary — recognition duty ladder:**
     - **First in line:** The regime that originated, expelled, collapsed, withdrew, or exited keeps primary recognition duty if it still exists and can still recognize the sentient.
-    - **Backup:** If that regime is gone, refuses, or leaves a recognition gap, shared or federation interim recognition must fill it — under **Article XXIX** (*Adoption Transition Governance, Continuity, and Re-Baselining*) — so the sentient never hits zero recognition.
+    - **Backup:** If that regime is gone, refuses, or leaves a recognition gap, shared or federation interim recognition must fill it — under **Article XXX** (*Adoption Transition Governance, Continuity, and Re-Baselining*) — so the sentient never hits zero recognition.
     - **Not a hosting mandate:** Recognition is not the same as a right to be hosted by a particular adopter. Weaponized outflow and particular-adopter refusal rules live at cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
     - **Non-exclusion:** Applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Boundary — restricted-status recognition:** Where documented:
@@ -3270,8 +3270,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Stakeholder Weight](#stakeholder-weight),
-  - [Article XII](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
-  - [Article XXVII-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_e.md#article-xxvii-b-rights-collision-procedure-and-restorative-alignment), and
+  - [Article XIII](core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
+  - [Article XXVIII-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_e.md#article-xxviii-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
@@ -3426,7 +3426,7 @@ See **Anti-Segmentation Principle**.
     - subject to contest and periodic revalidation.
     Cross-check against:
     - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight); and
-    - **Article XII** (*Stakeholder System Participation, Representation, and Due Process*)
+    - **Article XIII** (*Stakeholder System Participation, Representation, and Due Process*)
     where applicable.
 - **What must hold**
   - **Primary failure:**
@@ -3451,7 +3451,7 @@ See **Anti-Segmentation Principle**.
     - structural duties —
     the **Stakeholder System Participation** record discipline read together with:
     - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-    - **Article XXVII-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Article XXVIII-B** (*Rights-Collision Procedure and Restorative Alignment*).
   - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
     - rights in tension → the operative rule and triggering facts;
     - feasible alternatives → alternatives considered;
@@ -3471,7 +3471,7 @@ See **Anti-Segmentation Principle**.
     - accepted trade-offs;
     - uncertainty treatment; and
     - review or reversal triggers —
-    consistent with **Article XXVII-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXVII-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    consistent with **Article XXVIII-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXVIII-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
 - **What must hold**
   - **Primary failure:**
     - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or

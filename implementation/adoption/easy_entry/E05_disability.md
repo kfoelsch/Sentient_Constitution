@@ -59,7 +59,7 @@ See: [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability
 - **Today:** “You didn’t complete the form” is the end.
 - **With this Constitution:** Challenge, review, and redress have to be real, and delay is part of the failure.
 
-See: [Article XIV-A](../../../core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline) and [Article XIV-B](../../../core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy); [Article XXVII-C](../../../core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor).
+See: [Article XV-A](../../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy); [Article XXVIII-C](../../../core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor).
 
 ## What you might reasonably object to
 

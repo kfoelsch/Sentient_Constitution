@@ -58,7 +58,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
   - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
   - **CI-4.215** (*Resource stewardship and incentive integrity*).
 - Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XVII-A](../core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+- Read with: [Article XVIII-A](../core_04.020_rights_part_c.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
 - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -268,10 +268,10 @@ Substitutability, exit constraints, and mitigation duties
 - Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)
 - Read with: [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)
 - Read with: [**CS-21.305**](../corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship) (*Critical system stewardship*)
-- Read with: [Article XXII](../core_04.030_rights_part_d.md#article-xxii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
+- Read with: [Article XXIII](../core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
 - Read with: [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)
 - Read with: [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*)
-- Read with: [Article XVII-A](../core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+- Read with: [Article XVIII-A](../core_04.020_rights_part_c.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
 - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -338,7 +338,7 @@ Closed-format justification and open-format Adoption Transition controls
 *In plain terms: when a system uses a closed format, interface, or protocol, it must show that no open option meets a real requirement, still offer an open way out, and review the choice over time. Systems already running have one year by default to move to open formats, apart from the way out, which applies at once.*
 
 - **What it is**
-  - **In scope:** Justification, disclosure, and Adoption Transition duties for closed formats, interfaces, and protocols under [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-open-formats-and-standards) (*Open Formats and Standards*).
+  - **In scope:** Justification, disclosure, and Adoption Transition duties for closed formats, interfaces, and protocols under [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-open-formats-and-standards) (*Open Formats and Standards*).
     - A closed choice is justified only where no open alternative meets a material requirement — such as fidelity, performance, safety, security, accessibility, or a specialized function. Where one is used, the system must record the justification in auditable form, offer the best available open export and disclose what it loses, document the closed format enough to enable migration or deposit that documentation with an independent escrow, and review the choice periodically and at each materially impactful certification or revalidation.
     - Systems already in operation when the sub-article first applies must disclose a migration plan and meet the interoperability, internal-format, and public-data duties within one year by default.
     - Adopters may set a different period for classes of systems with published justification, and individual extensions require documented, reviewable, time-bound justification.
@@ -495,9 +495,9 @@ Innovation-reward duration and reclassification controls
 *In plain terms: copyright-like claims over fixed expressive works should use publication-based timing rather than author-life timing, and claims over inventions and other functional works should use a disclosure-based two-phase term.*
 
 - **What it is**
-  - **In scope:** Copyright-like claims over fixed expressive works should use publication-based timing rather than author-life timing ([Article XIX-E](../core_04.020_rights_part_c.md#article-xix-e-creative-and-expressive-works) (*Creative and Expressive Works*)). Publication means the creator's or lawful right-holder's intentional release to the public, commercial market, or a materially open audience; private circulation, confidential review, limited collaboration, archival deposit without public access, or non-commercial draft sharing does not by itself constitute publication. Published works should use `publication+30` years as the presumptive outer limit. Non-commercial drafts or unpublished expressive works that have made an initial non-confidential public appearance may receive no more than `initial appearance+50` years, and if later published, the exclusion term is capped by the earlier of `initial appearance+50` or `publication+30`.
+  - **In scope:** Copyright-like claims over fixed expressive works should use publication-based timing rather than author-life timing ([Article XX-E](../core_04.020_rights_part_c.md#article-xx-e-creative-and-expressive-works) (*Creative and Expressive Works*)). Publication means the creator's or lawful right-holder's intentional release to the public, commercial market, or a materially open audience; private circulation, confidential review, limited collaboration, archival deposit without public access, or non-commercial draft sharing does not by itself constitute publication. Published works should use `publication+30` years as the presumptive outer limit. Non-commercial drafts or unpublished expressive works that have made an initial non-confidential public appearance may receive no more than `initial appearance+50` years, and if later published, the exclusion term is capped by the earlier of `initial appearance+50` or `publication+30`.
 
-    Claims over inventions, processes, and other functional works should use `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years, during which use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% without reducing total reward as use widens ([Article XIX-F](../core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.
+    Claims over inventions, processes, and other functional works should use `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years, during which use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% without reducing total reward as use widens ([Article XX-F](../core_04.020_rights_part_c.md#article-xx-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in innovation-reward duration and reclassification.
 <a id="innovation-reward-duration-and-reclassification-controls-a"></a>
 - **How to measure and assess**
@@ -511,10 +511,10 @@ Innovation-reward duration and reclassification controls
 <a id="interchange-and-open-interface-baseline"></a>
 Interchange and open-interface baseline
 
-*In plain terms: material-impact or material-dependency systems should use open, documented, interoperable formats and interfaces unless a closed choice is justified under [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-open-formats-and-standards) (*Open Formats and Standards*).*
+*In plain terms: material-impact or material-dependency systems should use open, documented, interoperable formats and interfaces unless a closed choice is justified under [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-open-formats-and-standards) (*Open Formats and Standards*).*
 
 - **What it is**
-  - **In scope:** Material-impact or material-dependency systems should use open, documented, interoperable formats and interfaces unless a closed choice is justified under [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-open-formats-and-standards) (*Open Formats and Standards*). Integration boundaries relied on by others use open standards and protocols by default.
+  - **In scope:** Material-impact or material-dependency systems should use open, documented, interoperable formats and interfaces unless a closed choice is justified under [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-open-formats-and-standards) (*Open Formats and Standards*). Integration boundaries relied on by others use open standards and protocols by default.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in interchange and open-interface baseline.
 <a id="interchange-and-open-interface-baseline-a"></a>
 - **How to measure and assess**
@@ -545,10 +545,10 @@ Lock-in and anti-coercion safeguards
 <a id="open-data-format-and-protocol-presumption"></a>
 Open data-format and protocol presumption
 
-*In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols — as [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-open-formats-and-standards) (*Open Formats and Standards*) defines open — for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement.*
+*In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols — as [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-open-formats-and-standards) (*Open Formats and Standards*) defines open — for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement.*
 
 - **What it is**
-  - **In scope:** **Class A**, **Class B**, and **Class C** systems must use open, documented, stable, and standards-compatible data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions unless a closed format or interface is justified under [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-open-formats-and-standards) (*Open Formats and Standards*). "Open" has the meaning in that sub-article: a publicly available complete specification, implementable without permission, fees, or royalties, and not changeable unilaterally by a single party unless freely forkable.
+  - **In scope:** **Class A**, **Class B**, and **Class C** systems must use open, documented, stable, and standards-compatible data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions unless a closed format or interface is justified under [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-open-formats-and-standards) (*Open Formats and Standards*). "Open" has the meaning in that sub-article: a publicly available complete specification, implementable without permission, fees, or royalties, and not changeable unilaterally by a single party unless freely forkable.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in open data-format and protocol presumption.
 <a id="open-data-format-and-protocol-presumption-a"></a>
 - **How to measure and assess**
@@ -1078,7 +1078,7 @@ Signaling integrity and anti-silent-failure controls
   - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
   - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 - Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XVIII](../core_04.020_rights_part_c.md#article-xviii-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XIV-F](../core_04.020_rights_part_c.md#article-xiv-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
+- Read with: [Article XIX](../core_04.020_rights_part_c.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XV-F](../core_04.020_rights_part_c.md#article-xv-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
 - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -1207,7 +1207,7 @@ Rollback and containment capability
 - Read with: **CJS-3.125 §12 — Burden of Justification and Constraint**
 - Read with: **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
 - Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XIV](../core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)
+- Read with: [Article XV](../core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
 - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).

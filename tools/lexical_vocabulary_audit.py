@@ -730,7 +730,7 @@ def run_internal_regression_checks() -> None:
         "The adoption transition is phased.\n"
         "The Adoption Transition window published for the system runs.\n"
         "Adoption Transition plans must be phased.\n"
-        "A system moves through a class transition under Article XVIII-C.\n"
+        "A system moves through a class transition under Article XIX-C.\n"
         "Mode transitions must be trigger-defined.\n"
         "Labor displacement needs transition support.\n"
         "See [the window](core_04.040_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window).\n"
@@ -743,7 +743,7 @@ def run_internal_regression_checks() -> None:
     transition_sense_findings = scan_avoid_transition_senses(
         "internal-regression.md",
         "Transition to higher obligations is required.\n"
-        "The transition triggers are owned by Article XVIII-C.\n"
+        "The transition triggers are owned by Article XIX-C.\n"
         "The sandbox transition runs inside the outer bound.\n"
         "Transition toward full attribution is required.\n"
         "Shared transitional recognition is the backup.\n"
@@ -752,13 +752,13 @@ def run_internal_regression_checks() -> None:
         "Temporary transitional measures must be time-limited.\n"
         "Evaluation must verify safe transition paths.\n"
         "Step-up to higher obligations is required.\n"
-        "The step-up triggers are owned by Article XVIII-C.\n"
+        "The step-up triggers are owned by Article XIX-C.\n"
         "Interim recognition is the backup.\n"
         "Handoff continuity and safe handoff paths are required.\n"
         "Temporary interim measures must be time-limited.\n"
         "Mode transitions must be trigger-defined.\n"
         "Labor displacement needs transition support.\n"
-        "See [the article](core_04.020_rights_part_c.md#article-xviii-c-transition-to-higher-obligation-regimes).\n"
+        "See [the article](core_04.020_rights_part_c.md#article-xix-c-transition-to-higher-obligation-regimes).\n"
         "`transitional recognition` inside backticks is documentation only.\n",
     )
     if len(transition_sense_findings) != 9:

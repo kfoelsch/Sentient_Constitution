@@ -39,8 +39,8 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 - Chapter Two principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
-  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-justice-after-verified-violation) (*Justice After Verified Violation*);
-  - [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
+  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-justice-after-verified-violation) (*Justice After Verified Violation*);
+  - [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
 
 <a id="3-the-eight-special-locks"></a>
 <a id="3-the-nine-special-locks"></a>
@@ -204,11 +204,11 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 **Effect and limits:**
 
-- **Gate effect:** While the lock is outstanding, the outstanding-lock gate in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the gated pathway and no further.
+- **Gate effect:** While the lock is outstanding, the outstanding-lock gate in [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the gated pathway and no further.
   - The institution or enterprise is not stopped. It must fill the authority again with another lawful holder.
   - A body that knowingly seats the subject in the gated pathway, directly or through a nominee, or anyone who knowingly forms a successor for the subject (before the lock, knowing of the case that leads to it, included), commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
   - A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
-  - Where only the grounds for an Interim Hold are met, no lock attaches and the Interim Hold that **Article XI-E** (*Locks and Holds on Institutional Authority*) provides applies instead ([Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks)).
+  - Where only the grounds for an Interim Hold are met, no lock attaches and the Interim Hold that **Article XII-A** (*Locks and Holds on Institutional Authority*) provides applies instead ([Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks)).
 - **Honest error:** A statement that is wrong without the subject's knowledge is a defect to log and correct under [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check). It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity alone.
 
 <a id="34-perjury-standing-lock"></a>
@@ -396,7 +396,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 **Effect and limits:**
 
-- **Gate effect:** While the lock stands, the Operating Party lock gate in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above, and to any sentient who would take or exercise governing, controlling, or owning authority in one of them. It does not apply to a different Operating Party. The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
+- **Gate effect:** While the lock stands, the Operating Party lock gate in [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above, and to any sentient who would take or exercise governing, controlling, or owning authority in one of them. It does not apply to a different Operating Party. The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
 - **Systems:** For a System, the lock bars re-launching or operating the retired System, or a successor that carries on the same operation under the same steward control. It does not reach state-bearing components held in archive or sealed custody under **CS-4.350 §8** (*Preservation during Adoption Transition*), and it restricts no sentient. Where a credible sentience indicator is on the Sentience-Status Adjudication Record, the lock bars only the steward's relaunch or operation of that System as a service to others, it is never a permanent bar on the System's own existence, and it is reviewed at each review interval of the Tier that matches the System's class.
 - **Former members:** This lock is not a violation finding against any sentient who belonged to the Chartered Party. Where a sentient is separately found responsible, the other locks, [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, and remedy apply to that sentient on their own terms.
 
@@ -583,7 +583,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 **Effect and limits:**
 
-- **Gate effect:** while the lock is outstanding, the gates in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) apply to the gated pathway and no further. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+- **Gate effect:** while the lock is outstanding, the gates in [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) apply to the gated pathway and no further. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **Conduct toward others only:** the lock rests on what the subject did to others' safety. It never rests on temperament, belief, wealth, inexperience, or a willingness to innovate. A risk that was disclosed, consented to by those who bore it, and managed with care is not a failure because it turned out badly.
 - **Honest error and withheld capacity:** [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) applies: a mistake made with reasonable care is not a failure, conditions are examined first, and capacity that was withheld is not the sentient's failing.
 - **Those who decided:** the lock lands on those who made, drove, or approved the choice. It does not land on those who only carried it out without the authority or capacity to refuse, or on anyone who raised the risk.

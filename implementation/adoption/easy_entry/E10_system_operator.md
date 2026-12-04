@@ -57,7 +57,7 @@ See: [Subcore 8-B](../../../subcore_08.020_system_alignment_certification_evalua
 - **Today:** Intake is a maze, or only insiders can open a ticket.
 - **With this Constitution:** Challenge, review, and redress are a basic protection, on a clock.
 
-See: [Article XIV-A](../../../core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline) and [Article XIV-B](../../../core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy); [Article XXVII-C](../../../core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor); [plain challenge](../../STEWARD_ENTRY_DOORS.md#plain-challenge-synthetic).
+See: [Article XV-A](../../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy); [Article XXVIII-C](../../../core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor); [plain challenge](../../STEWARD_ENTRY_DOORS.md#plain-challenge-synthetic).
 
 **Labor is not a classification trick.**
 - **Today:** Contractors, gigs, and AIs sit outside the floor.

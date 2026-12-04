@@ -36,7 +36,7 @@ These match gaps the corpus already names, or comprehension hazards the audit fl
 
 ### A2. Anti-substitution: certification and LEQU cannot decide sentience — **done**
 
-**Homes:** Boxed operative sentence at [Article VI-C](../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) and [Article XIX-A](../../core_04.030_rights_part_d.md#anti-substitution-sentience-status-xviii); steward-door lockstep on the Chapter Eight and Chapter Fourteen operative steward statements and [STEWARD_ENTRY_DOORS.md](../../implementation/STEWARD_ENTRY_DOORS.md).
+**Homes:** Boxed operative sentence at [Article VI-C](../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) and [Article XX-A](../../core_04.030_rights_part_d.md#anti-substitution-sentience-status-xviii); steward-door lockstep on the Chapter Eight and Chapter Fourteen operative steward statements and [STEWARD_ENTRY_DOORS.md](../../implementation/STEWARD_ENTRY_DOORS.md).
 **Do not:** Restate Chapter Fourteen mechanics inside Chapter Four.
 
 ### A3. Ladder escalation — no permanent welfare parking — **done**

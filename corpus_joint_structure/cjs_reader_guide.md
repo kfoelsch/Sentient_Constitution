@@ -55,7 +55,7 @@ Labels tell you which book and which shelf. Constitutional dictionary entries (*
 | **Preamble** | **Preamble §2 Measurements Overview** | Foundational requirements that open the Constitution |
 | **Constitutional Tetrad** | **Participation**, **Oversight**, **Accountability**, **Timeliness** | The four scaling principles in the Preamble |
 | **Two Constitutional Aims** | **Flourishing**, **Continuity** | The two aims in the Preamble |
-| **Article** (Chapter Four) | **Article XXIV** (*Comprehensibility and Complexity Stewardship*), **Article XXIII-C** (*Non-Statelessness*) | Rights articles in Chapter Four |
+| **Article** (Chapter Four) | **Article XXV** (*Comprehensibility and Complexity Stewardship*), **Article XXIV-C** (*Non-Statelessness*) | Rights articles in Chapter Four |
 | **Def** (Chapter Three definitions) | **Trust**, **Oversight**, **Def.O1**, **Def.C4** | Dictionary terms and clusters in Chapter Three |
 
 **Corpus references**

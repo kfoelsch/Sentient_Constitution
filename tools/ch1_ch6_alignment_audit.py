@@ -235,10 +235,10 @@ CH00_SECTION3_ANCHOR_RE = re.compile(
 RIGHTS_FAMILIES = {
     "survival/resources": ["I", "II", "III", "IV", "V"],
     "equality/access": ["VI", "VII", "VIII", "IX"],
-    "agency/participation": ["X", "XI", "XII", "XIII"],
-    "systems/trust/audit": ["XIV", "XV", "XVI", "XVII", "XVIII", "XIX"],
-    "standing/interpretation": ["XX", "XXII", "XXIV", "XXV", "XXVI"],
-    "justice/emergency/transition": ["XXI", "XXVII", "XXVIII", "XXIX"],
+    "agency/participation": ["X", "XI", "XIII", "XIV"],
+    "systems/trust/audit": ["XV", "XVI", "XVII", "XVIII", "XIX", "XX"],
+    "standing/interpretation": ["XXI", "XXIII", "XXV", "XXVI", "XXVII"],
+    "justice/emergency/transition": ["XXII", "XXVIII", "XXIX", "XXX"],
 }
 
 PRINCIPLE_RULES = [
@@ -516,7 +516,7 @@ def is_measurement_dependent(article: Article) -> bool:
     if any(term in text for terms in MEASUREMENT_FAMILIES.values() for term in terms):
         return True
     return article.article_id.split("-")[0] in {
-        "I", "III", "IV", "V", "VI", "XIV", "XVII", "XX", "XXIV", "XXVII"
+        "I", "III", "IV", "V", "VI", "XV", "XVIII", "XXI", "XXV", "XXVIII"
     }
 
 

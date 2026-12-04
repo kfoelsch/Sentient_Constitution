@@ -49,9 +49,9 @@ The older per-definition JSON files under `ai_corpus/definitions/` are retained 
 | `core_12.005_misconduct_designation.md` | ~420 | Core | Chapter 9 (anti-constitutional misconduct) |
 | `core_13.000_forum.md` | ~380 | Core | Chapter 12 (forums, jurisdiction) |
 | `core_06.005_rights_part_a.md` | ~630 | Core | Chapter 15 Part A (Articles I-IV) |
-| `core_06.010_rights_part_b.md` | ~1,380 | Core | Chapter 15 Part B (Articles V-XII) |
-| `core_06.015_rights_part_c.md` | ~1,600 | Core | Chapter 15 Part C (Articles XIII-XXIV) |
-| `core_06.020_rights_part_d.md` | ~560 | Core | Chapter 15 Part D (Articles XXV-XXVII) |
+| `core_06.010_rights_part_b.md` | ~1,380 | Core | Chapter 15 Part B (Articles V-XIII) |
+| `core_06.015_rights_part_c.md` | ~1,600 | Core | Chapter 15 Part C (Articles XIV-XXV) |
+| `core_06.020_rights_part_d.md` | ~560 | Core | Chapter 15 Part D (Articles XXVI-XXVIII) |
 | `core_14.000_governance.md` | ~330 | Core | Chapter 16 (constitutional contract) |
 | `core_15.000_non_regression.md` | ~640 | Core | Chapters 17-20 (non-regression, amendment) |
 | `core_18.000_incorporation.md` | ~160 | Core | Chapter 28 (incorporation bridge) |
@@ -66,7 +66,7 @@ High-traffic cross-reference patterns:
 - Chapter 5 definitions → referenced from all other chapters
 - Chapter 2-4 mechanics → referenced from all definition-dependent content
 - Chapter 15 Rights → referenced from corpus_systems.md and corpus_institutions.md
-- corpus_systems.md Protocol A → referenced from Chapter 15 Article XVII-XVIII
+- corpus_systems.md Protocol A → referenced from Chapter 15 Article XVIII-XIX
 
 ---
 

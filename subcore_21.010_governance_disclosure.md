@@ -39,7 +39,7 @@ Governing power is legitimate only while those it affects can see how it is used
 - Chapter Two principles:
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
 - Chapter Four Articles:
-  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-non-capture-safeguards) (*Non-Capture Safeguards*).
+  - [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-non-capture-safeguards) (*Non-Capture Safeguards*).
 
 <a id="3-governance-disclosure-report"></a>
 
