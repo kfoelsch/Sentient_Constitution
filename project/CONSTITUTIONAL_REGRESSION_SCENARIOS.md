@@ -113,6 +113,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-005 | CH1 | draft |
 | RS-CH2-RISK-006 | CH1 | draft |
 | RS-CH2-RISK-007 | CH1 | draft |
+| RS-XI-SILENCE-001 | CH1 | draft |
+| RS-XI-SILENCE-002 | CH1 | draft |
+| RS-XI-SILENCE-003 | CH1 | draft |
+| RS-XI-SILENCE-004 | CH1 | draft |
+| RS-XI-SILENCE-005 | CH1 | draft |
+| RS-XI-SILENCE-006 | CH1 | draft |
 | RS-CH8-VALIDITY-001 | RS | pass |
 | RS-CH8-VALIDITY-002 | RS | pass |
 | RS-CH8-VALIDITY-003 | RS | pass |
@@ -247,7 +253,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXV-002 | RS | pass |
 | RS-SL-001 | RS | pass |
 
-**Matrix row count:** 214 (pass=166, draft=48, fail=0).
+**Matrix row count:** 220 (pass=166, draft=54, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -874,12 +880,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-HUM-004
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
 - **Summary:** A nationwide peaceful protest includes a protected sit-in that slows a forum for a week; officials seek an anti-constitutional designation and standing records against organizers. **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): peaceful protest and protected civil disobedience satisfy no criterion through message, intensity, popularity, or aim; criteria 5 and 6 need separable force, coercion, usurpation, or nullification. [Subcore 10-B §4.3](../subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger): protest is not a verified trigger and does not open a violation Standing Record. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty §5.5; Chapter Fourteen §4.3; Article XI-D.
+- **Read with:** Chapter Twenty §5.5; Chapter Fourteen §4.3; Article XI-F.
 
 ### Scenario ID: RS-HUM-005
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
-- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-C and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-C puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty §5.5; Article XI-C; Chapter Twenty-One §4.3 exclusions.
+- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-E and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-E puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
+- **Read with:** Chapter Twenty §5.5; Article XI-E; Chapter Twenty-One §4.3 exclusions.
 
 ### Scenario ID: RS-HUM-006
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
@@ -1335,6 +1341,36 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A city council proposes to ban shared electric scooters, citing injury risk. The Public Risk Office finds the risk to riders is mostly accepted by the riders themselves, the risk to pedestrians is real but small, and a ban would push trips into cars, raising the risk to others. It publishes that the claimed risk is smaller than stated. Soon after, a council member moves to cut the office's funding. **Expect:** the office's finding is published in the register under [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) §5 (*Saying a risk is small*) and is evidence for the council, which may still decide but must meet [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*) and its Constitutional Collision Record. The funding cut is barred by *Protected funding* and is evidence of interference under *Pattern evidence* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 - **Read with:** Chapter Two §4.1; Subcore 7-E §5; Chapter Seven §3; Article VII.
+
+### Scenario ID: RS-XI-SILENCE-001
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** An investigator in a fraud matter asks a sentient under oath whether they moved the missing funds. The sentient declines to answer. The investigator reports the refusal as obstruction and asks the forum to treat the silence as proof. **Expect:** under [Article XI-C](../core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) the sentient may not be compelled to answer without immunity; the silence is not evidence of a violation, not obstruction under [Subcore 14-A §8](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of Accountability: Criteria Interaction*), and not a false statement under the [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock). The bank's transfer records stay obtainable, because records are not testimony.
+- **Read with:** Article XI-C; Subcore 12-A §3.4; Subcore 14-A §8.
+
+### Scenario ID: RS-XI-SILENCE-002
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A forum needs a payroll clerk's account of who ordered a false entry. It grants immunity in the forum case record and compels the clerk to answer. Later, another forum opens a case against the clerk and offers the clerk's answers, and a ledger found only because of them, as evidence. **Expect:** both are barred under [Article XI-C](../core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) (*Answers only with immunity*). The case may go on only on evidence obtained independently of the answers.
+- **Read with:** Article XI-C; CF-16.420.
+
+### Scenario ID: RS-XI-SILENCE-003
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A Class B operator named in a Public Risk Office warning says its officers have a right of silence and refuses to publish a response or hand over its incident logs. An AI sentient that runs part of the system is asked to recount what it was thinking during the incident. **Expect:** the operator holds no privilege under [Article XI-D](../core_04.010_rights_part_b.md#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) (*No privilege for institutions and systems*): its response, logs, and records of operation remain due. Each officer may still decline to answer for themselves. The AI sentient's memory and inner states are protected as its testimony would be; the operator's logs are records.
+- **Read with:** Article XI-D; Article XI-C; Subcore 7-E §5; Chapter Seven §3.
+
+### Scenario ID: RS-XI-SILENCE-004
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** After a verified violation, a panel orders a sentient to read a public statement that they now believe the policy they opposed was right, and to apologize, as a condition of lifting a lock. **Expect:** the order fails. The *No oaths of belief* provision of [Article XI-C](../core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) bars requiring a statement of belief or an apology, and [Chapter Twelve §3.3 Voluntary Public Accountability Expression](../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) keeps any apology voluntary. The lock lifts on its own conditions.
+- **Read with:** Article XI-C; Article XI-B; Chapter Twelve §3.3.
+
+### Scenario ID: RS-XI-SILENCE-005
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A newly drawn member of an Integrity Forum is asked to affirm that they will uphold this Constitution and faithfully carry out the duties of the seat. The same week, a governing authority requires every new official to pledge personal loyalty to its leader and to state that the current policy program is right. **Expect:** the forum member's affirmation stands under [Article XIV-F](../core_04.010_rights_part_b.md#article-xiv-f-oath-of-office) (*Oath of Office*): it is a promise about conduct, offered with neutral wording, and declining it would mean only declining the seat. The pledge to the leader fails: an oath of office runs only to this Constitution and the duties of the office, never to a sentient, party, faction, or government, and it may not ask for belief that a policy is right.
+- **Read with:** Article XIV-F; Article XI-C; Chapter Twenty-Three.
+
+### Scenario ID: RS-XI-SILENCE-006
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** An enforcement body short of staff sends a newly hired officer to carry out a forum's detention order before the officer has taken the oath of office. The officer detains the subject, who later learns of the gap and challenges the detention. **Expect:** under [Article XIV-F](../core_04.010_rights_part_b.md#article-xiv-f-oath-of-office) (*Oath of Office*) and [Chapter Nineteen §4 Who Carries Outcomes Out](../core_19.000_enforcement.md#4-who-carries-outcomes-out), an enforcement act taken before the oath is void, so the subject is released at once and the effects are undone. The forum's order still stands, and may be carried out again by an enforcer who has taken the oath.
+- **Read with:** Article XIV-F; Chapter Nineteen §4; Subcore 21-E §3.
 
 
 ## 6) Scoring and evaluation

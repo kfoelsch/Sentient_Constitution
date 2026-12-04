@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-04T21:36:12+00:00",
+  "generated_at": "2026-12-04T23:46:16+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -278,9 +278,9 @@
       ]
     },
     "core_04.010_rights_part_b.md": {
-      "total_lines": 2930,
+      "total_lines": 3095,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":2930,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":3095,"anchor":null},
         {"header":"Part B: Personhood, Agency, Cooperation, and Stakeholder System Participation","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":126,"anchor":null},
         {"header":"Article VI: Equal Basic Rights","level":3,"line_start":127,"line_end":403,"anchor":null},
@@ -310,28 +310,31 @@
         {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1432,"line_end":1465,"anchor":null},
         {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1466,"line_end":1515,"anchor":null},
         {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1516,"line_end":1553,"anchor":null},
-        {"header":"Article XI: Conscience, Expression, Association, and Cooperative Interaction","level":3,"line_start":1554,"line_end":2008,"anchor":null},
-        {"header":"Article XI-A: Freedom of Conscience, Religion, and Comparable Worldview","level":4,"line_start":1612,"line_end":1654,"anchor":null},
-        {"header":"Article XI-B: Expression","level":4,"line_start":1655,"line_end":1765,"anchor":null},
-        {"header":"Article XI-C: Press and Journalistic Activity","level":4,"line_start":1766,"line_end":1801,"anchor":null},
-        {"header":"Article XI-D: Assembly, Dissent, and Peaceful Protest","level":4,"line_start":1802,"line_end":1902,"anchor":null},
-        {"header":"Article XI-E: Non-Imposition and Consent in Association","level":4,"line_start":1903,"line_end":1949,"anchor":null},
-        {"header":"Article XI-F: Collective Harm Boundary and Enforcement Interface","level":4,"line_start":1950,"line_end":2008,"anchor":null},
-        {"header":"Article XII: Institutional Formation, Authority, and Practice","level":3,"line_start":2009,"line_end":2400,"anchor":null},
-        {"header":"Article XII-A: Locks and Holds on Institutional Authority","level":4,"line_start":2049,"line_end":2143,"anchor":null},
-        {"header":"Article XII-B: Institutional Formation and Business Creation","level":4,"line_start":2144,"line_end":2232,"anchor":null},
-        {"header":"Article XII-C: Recertification for New Material Authority","level":4,"line_start":2233,"line_end":2317,"anchor":null},
-        {"header":"Article XII-D: Practice Licenses and Practice Clearances","level":4,"line_start":2318,"line_end":2400,"anchor":null},
-        {"header":"Article XIII: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":2401,"line_end":2593,"anchor":null},
-        {"header":"Article XIII-A: Stakeholder System Participation and Representation","level":4,"line_start":2453,"line_end":2506,"anchor":null},
-        {"header":"Article XIII-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":2507,"line_end":2551,"anchor":null},
-        {"header":"Article XIII-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":2552,"line_end":2593,"anchor":null},
-        {"header":"Article XIV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":2594,"line_end":2930,"anchor":null},
-        {"header":"Article XIV-A: Non-Capture Safeguards","level":4,"line_start":2646,"line_end":2757,"anchor":null},
-        {"header":"Article XIV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":2758,"line_end":2834,"anchor":null},
-        {"header":"Article XIV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":2835,"line_end":2863,"anchor":null},
-        {"header":"Article XIV-D: Funding Integrity","level":4,"line_start":2864,"line_end":2886,"anchor":null},
-        {"header":"Article XIV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":2887,"line_end":2930,"anchor":null}
+        {"header":"Article XI: Conscience, Expression, Association, and Cooperative Interaction","level":3,"line_start":1554,"line_end":2121,"anchor":null},
+        {"header":"Article XI-A: Freedom of Conscience, Religion, and Comparable Worldview","level":4,"line_start":1614,"line_end":1656,"anchor":null},
+        {"header":"Article XI-B: Expression","level":4,"line_start":1657,"line_end":1756,"anchor":null},
+        {"header":"Article XI-C: Right of Silence","level":4,"line_start":1757,"line_end":1821,"anchor":null},
+        {"header":"Article XI-D: Duties to Give Facts","level":4,"line_start":1822,"line_end":1878,"anchor":null},
+        {"header":"Article XI-E: Press and Journalistic Activity","level":4,"line_start":1879,"line_end":1914,"anchor":null},
+        {"header":"Article XI-F: Assembly, Dissent, and Peaceful Protest","level":4,"line_start":1915,"line_end":2015,"anchor":null},
+        {"header":"Article XI-G: Non-Imposition and Consent in Association","level":4,"line_start":2016,"line_end":2062,"anchor":null},
+        {"header":"Article XI-H: Collective Harm Boundary and Enforcement Interface","level":4,"line_start":2063,"line_end":2121,"anchor":null},
+        {"header":"Article XII: Institutional Formation, Authority, and Practice","level":3,"line_start":2122,"line_end":2513,"anchor":null},
+        {"header":"Article XII-A: Locks and Holds on Institutional Authority","level":4,"line_start":2162,"line_end":2256,"anchor":null},
+        {"header":"Article XII-B: Institutional Formation and Business Creation","level":4,"line_start":2257,"line_end":2345,"anchor":null},
+        {"header":"Article XII-C: Recertification for New Material Authority","level":4,"line_start":2346,"line_end":2430,"anchor":null},
+        {"header":"Article XII-D: Practice Licenses and Practice Clearances","level":4,"line_start":2431,"line_end":2513,"anchor":null},
+        {"header":"Article XIII: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":2514,"line_end":2706,"anchor":null},
+        {"header":"Article XIII-A: Stakeholder System Participation and Representation","level":4,"line_start":2566,"line_end":2619,"anchor":null},
+        {"header":"Article XIII-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":2620,"line_end":2664,"anchor":null},
+        {"header":"Article XIII-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":2665,"line_end":2706,"anchor":null},
+        {"header":"Article XIV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":2707,"line_end":3095,"anchor":null},
+        {"header":"Article XIV-A: Non-Capture Safeguards","level":4,"line_start":2761,"line_end":2872,"anchor":null},
+        {"header":"Article XIV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":2873,"line_end":2949,"anchor":null},
+        {"header":"Article XIV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":2950,"line_end":2978,"anchor":null},
+        {"header":"Article XIV-D: Funding Integrity","level":4,"line_start":2979,"line_end":3001,"anchor":null},
+        {"header":"Article XIV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":3002,"line_end":3040,"anchor":null},
+        {"header":"Article XIV-F: Oath of Office","level":4,"line_start":3041,"line_end":3095,"anchor":null}
       ]
     },
     "core_04.020_rights_part_c.md": {
@@ -771,17 +774,17 @@
       ]
     },
     "core_19.000_enforcement.md": {
-      "total_lines": 176,
+      "total_lines": 177,
       "sections": [
-        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":176,"anchor":null},
+        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":177,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":61,"anchor":null},
         {"header":"2. Why Enforcement Exists","level":3,"line_start":62,"line_end":85,"anchor":"#2-why-enforcement-exists"},
         {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":86,"line_end":101,"anchor":"#3-what-must-be-carried-out-and-from-when"},
-        {"header":"4. Who Carries Outcomes Out","level":3,"line_start":102,"line_end":114,"anchor":"#4-who-carries-outcomes-out"},
-        {"header":"5. Time Limits and Missed Deadlines","level":3,"line_start":115,"line_end":128,"anchor":"#5-time-limits-and-missed-deadlines"},
-        {"header":"6. Refusal, Stalling, and Evasion","level":3,"line_start":129,"line_end":141,"anchor":"#6-refusal-stalling-and-evasion"},
-        {"header":"7. Delivered as Found, and No Further","level":3,"line_start":142,"line_end":153,"anchor":"#7-delivered-as-found-and-no-further"},
-        {"header":"8. Routing to Special Enforcement","level":3,"line_start":154,"line_end":176,"anchor":"#8-routing-to-special-enforcement"}
+        {"header":"4. Who Carries Outcomes Out","level":3,"line_start":102,"line_end":115,"anchor":"#4-who-carries-outcomes-out"},
+        {"header":"5. Time Limits and Missed Deadlines","level":3,"line_start":116,"line_end":129,"anchor":"#5-time-limits-and-missed-deadlines"},
+        {"header":"6. Refusal, Stalling, and Evasion","level":3,"line_start":130,"line_end":142,"anchor":"#6-refusal-stalling-and-evasion"},
+        {"header":"7. Delivered as Found, and No Further","level":3,"line_start":143,"line_end":154,"anchor":"#7-delivered-as-found-and-no-further"},
+        {"header":"8. Routing to Special Enforcement","level":3,"line_start":155,"line_end":177,"anchor":"#8-routing-to-special-enforcement"}
       ]
     },
     "core_20.000_special_enforcement.md": {
@@ -2196,9 +2199,9 @@
       ]
     },
     "subcore_14.010_misconduct_pattern_applications.md": {
-      "total_lines": 1613,
+      "total_lines": 1615,
       "sections": [
-        {"header":"SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING","level":1,"line_start":1,"line_end":1613,"anchor":null},
+        {"header":"SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING","level":1,"line_start":1,"line_end":1615,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":47,"anchor":null},
         {"header":"2. Why Named Misconduct Patterns Exist","level":3,"line_start":48,"line_end":73,"anchor":"#2-why-named-misconduct-patterns-exist"},
         {"header":"3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity","level":3,"line_start":74,"line_end":117,"anchor":null},
@@ -2248,7 +2251,7 @@
         {"header":"7. Structural Control: Concentration and Dependency","level":3,"line_start":1289,"line_end":1530,"anchor":null},
         {"header":"7.1 Concentration-Based Subversion: Criteria Interaction","level":4,"line_start":1311,"line_end":1349,"anchor":"#71-concentration-based-subversion-criteria-interaction"},
         {"header":"7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct","level":4,"line_start":1350,"line_end":1530,"anchor":"#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct"},
-        {"header":"8. Obstruction of Accountability: Criteria Interaction","level":3,"line_start":1531,"line_end":1613,"anchor":"#8-obstruction-of-accountability-criteria-interaction"}
+        {"header":"8. Obstruction of Accountability: Criteria Interaction","level":3,"line_start":1531,"line_end":1615,"anchor":"#8-obstruction-of-accountability-criteria-interaction"}
       ]
     },
     "subcore_16.010_forum_intake_default_venue.md": {
@@ -2381,13 +2384,13 @@
       ]
     },
     "subcore_21.050_role_holders_interpretive_bodies.md": {
-      "total_lines": 82,
+      "total_lines": 84,
       "sections": [
-        {"header":"SUBCORE 21-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":82,"anchor":"#subcore-21-e-role-holders-and-interpretive-bodies"},
+        {"header":"SUBCORE 21-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":84,"anchor":"#subcore-21-e-role-holders-and-interpretive-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
         {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":23,"line_end":44,"anchor":null},
-        {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":45,"line_end":65,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
-        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":66,"line_end":82,"anchor":"#4-interpretive-body-composition-controls"}
+        {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":45,"line_end":67,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
+        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":68,"line_end":84,"anchor":"#4-interpretive-body-composition-controls"}
       ]
     },
     "subcore_21.060_binding_collective_choice.md": {
