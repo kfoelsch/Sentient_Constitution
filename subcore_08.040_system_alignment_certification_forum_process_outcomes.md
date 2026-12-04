@@ -4,9 +4,9 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Subcore 8-D** — the **forum process** (component roles, supervisory sequence, and the contestability chain) and the certification **outcomes** with the go-live gate (**§3–§4**). **Chapter Eight** — purpose, framing (system class), and evaluation requirements — is in [Subcore 8-B — `subcore_08.020_system_alignment_certification_evaluation.md`](subcore_08.020_system_alignment_certification_evaluation.md). **Chapter Ten** — the certification **record** and its integrity, **recertification and reopening**, the **challenge path**, and the **standing bridge** (**Chapter Ten §§3–6**) — is in [Subcore 8-F — `subcore_08.060_system_alignment_certification_records_recertification.md`](subcore_08.060_system_alignment_certification_records_recertification.md).
 >
-> - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and related System Certification Records**. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XVII** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
+> - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and related System Certification Records**. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
 > - **Evaluation inputs:** [Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) supply evaluation outputs that the forums review and that the outcome rests on.
-> - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Chapter Sixteen standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Chapter Nine also does not relocate auditing ownership from **Article XVII** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
+> - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Chapter Sixteen standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Chapter Nine also does not relocate auditing ownership from **Article XVIII** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
 >
 > **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Twenty-Two forum supervision; Subcores 3-A to 3-C verification discipline.
 > **Downstream:** [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); Chapter Fourteen Standing Records and verified inputs; Chapter Sixteen standing effects.
@@ -53,7 +53,7 @@ Chapter Eight is the constitutional owner of these parts of system alignment cer
 - It takes the evaluation outputs of **Chapter Eight section 3** through **section 6** as the inputs the forums review and the outcome rests on.
 - It rests on [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (functional independence), [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (forum supervision), and [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (verification discipline).
 - It hands the System Certification Record, recertification, challenge, and the standing bridge to Chapter Eight.
-- Under the oversight leg of the Tetrad, SAC is one especially large, high-stakes audit process among others. The auditing floors stay at **Article XVII** (*Audit, Transparency, and Independent Verification*) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *Auditability*.
+- Under the oversight leg of the Tetrad, SAC is one especially large, high-stakes audit process among others. The auditing floors stay at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *Auditability*.
 
 **Chapter scope:** The chapter covers:
 
@@ -64,7 +64,7 @@ The chapter leaves:
 
 - evaluation mechanics to Chapter Eight and canonical definitions to Chapter Three;
 - standing measurement to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and standing effects to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
-- ownership of auditing to **Article XVII** (*Audit, Transparency, and Independent Verification*), Def.O1, and CJS-3.110 (*Oversight Leg Operations (oDef.2–oDef.6)*) and CJS-3.115 (*Audit Process Home (oDef.3)*).
+- ownership of auditing to **Article XVIII** (*Audit, Transparency, and Independent Verification*), Def.O1, and CJS-3.110 (*Oversight Leg Operations (oDef.2–oDef.6)*) and CJS-3.115 (*Audit Process Home (oDef.3)*).
 
 The standing bridge is **Chapter Eight section 6**.
 
@@ -92,10 +92,10 @@ Chapter Eight sets how a system is evaluated. An evaluation run or chosen by the
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
-  - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XVII-B](core_04.020_rights_part_c.md#article-xvii-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*);
-  - [Article XXVI-B](core_04.030_rights_part_d.md#article-xxvi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
+  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII-B](core_04.020_rights_part_c.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*);
+  - [Article XXVII-B](core_04.030_rights_part_d.md#article-xxvii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
 
 ### 3. Forum Process
 
@@ -127,8 +127,8 @@ Chapter Eight sets how a system is evaluated. An evaluation run or chosen by the
   - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*),
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*), and
   - **CF-16.440** (*Technical specialist forums and specialist chambers*);
-  - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
-  - [Article XIV-B](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
+  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - Subsections:
   - [§3.1](#31-forum-supervision-and-component-roles) (*forum component roles*, with
   - [§3.1.1 Four Seats in a Certification](#311-four-seats-in-a-certification) and
@@ -327,7 +327,7 @@ There are four paths, which [Subcore 8-F §5.2 Contestability Paths](subcore_08.
 - preserve evidence; or
 - prevent irreversible dependence on a contested finding.
 
-Review begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)) under [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+Review begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)) under [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="34-anti-bypass"></a>
 
@@ -512,7 +512,7 @@ These rules apply to the notice interval.
 - The interval must scale to system class, material impact, and dependency. It must also scale to the time affected sentients reasonably need to understand the outcome, file a challenge, and seek interim protection before reliance becomes irreversible.
 - The forum must state its reasons for the interval. It must identify the receiving authority and the authority able to stay or limit reliance inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)). It must also state the applicable tier windows under [§3.3 Contestability Chain](#33-contestability-chain).
 - Filing a challenge does not itself impose an automatic stay. Interim protection is decided under the applicable forum process.
-- The notice interval does not extend challenge-response or review deadlines under [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+- The notice interval does not extend challenge-response or review deadlines under [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 **Certification conditions and bounded authorization.** A **certification condition** is a requirement written into a certification outcome that the operator must meet or keep meeting. A conditional certification must distinguish three kinds of requirement:
 
@@ -543,11 +543,11 @@ A certification condition that was not met is not released. Not meeting it has t
 
 If a system was already running when an organization adopted this constitution, it doesn't break the "certify before going live" rule while its published grace period lasts.
 
-- [Article XXIX-A](core_04.040_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) sets that Adoption Transition window, scaled to the system's class, to bring the system within this chapter.
+- [Article XXX-A](core_04.040_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) sets that Adoption Transition window, scaled to the system's class, to bring the system within this chapter.
 - The restraint duties in that Article apply from the effective date. The grace period only delays the building work, like getting certified. It does not delay the "must not" rules, and it does not delay the ban on deleting or destroying a possibly sentient system.
 - The exception covers the Adoption Transition period only.
 - A new system, or a material expansion of an operating one, gets no grace period. It must be certified before it goes live, like any other new system (the Go-Live Gate above).
-- If a system's Adoption Transition window ends and it still has neither provisional nor full certification, it has missed its deadline. Unless it has a documented reauthorization showing under [Article XXIX-B](core_04.040_rights_part_e.md#article-xxix-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*), that is an Adoption Transition milestone failure, and the ordinary compliance and violation path in [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) opens. The gap does not become the new normal by lasting.
+- If a system's Adoption Transition window ends and it still has neither provisional nor full certification, it has missed its deadline. Unless it has a documented reauthorization showing under [Article XXX-B](core_04.040_rights_part_e.md#article-xxx-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*), that is an Adoption Transition milestone failure, and the ordinary compliance and violation path in [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) opens. The gap does not become the new normal by lasting.
 
 <a id="412-pilots"></a>
 
@@ -671,7 +671,7 @@ A conditional certification may not rest on a plan that the readiness check did 
 
 The readiness check measures the correction needed. It does not measure the size, age, or wealth of the operator. So:
 
-- **Small, new, or competing operators:** the readiness check may not be used to refuse one that is willing and can be supported ([Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
+- **Small, new, or competing operators:** the readiness check may not be used to refuse one that is willing and can be supported ([Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
 - **Incumbents:** the readiness check applies to them on the same terms.
 
 <a id="44-denial-and-revocation"></a>

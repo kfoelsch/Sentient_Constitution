@@ -26,15 +26,15 @@
 
 | Aim and part | Chapter Two principle | Definition home | Articles named in its Trace |
 |---|---|---|---|
-| **Flourishing**: the outcome | [§3 Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) | [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XIV-B](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy), [XX-B](core_04.030_rights_part_d.md#article-xx-b-contestability-and-proportional-restriction-limits) |
-| **Flourishing**: safety | [§4 Safety](#4-safety-harm-constraint) | [Safety](subcore_03.075_band_continuity.md#safety-constitutional-constraint) | [XIV](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems), [XVIII](core_04.020_rights_part_c.md#article-xviii-system-lifecycle-environments-and-reversibility), [XXV](core_04.030_rights_part_d.md#article-xxv-root-cause-analysis-and-adaptive-response) |
-| **Flourishing**: truth | [§5 Truth](#5-truth-epistemic-integrity-constraint) | [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint) | [XIV](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems), [XVI](core_04.020_rights_part_c.md#article-xvi-info-sphere-integrity), [XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) |
-| **Flourishing**: trustworthiness | [§6 Trust](#6-trust-and-trustworthiness-coordination-integrity) | [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) | [XIV](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems), [XVI](core_04.020_rights_part_c.md#article-xvi-info-sphere-integrity), [XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) |
-| **Flourishing**: meaningful agency | [§7 Freedom](#7-freedom-bounded-agency) | [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XXII](core_04.030_rights_part_d.md#article-xxii-interoperability-portability-and-exit-integrity) |
+| **Flourishing**: the outcome | [§3 Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) | [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy), [XXI-B](core_04.030_rights_part_d.md#article-xxi-b-contestability-and-proportional-restriction-limits) |
+| **Flourishing**: safety | [§4 Safety](#4-safety-harm-constraint) | [Safety](subcore_03.075_band_continuity.md#safety-constitutional-constraint) | [XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems), [XIX](core_04.020_rights_part_c.md#article-xix-system-lifecycle-environments-and-reversibility), [XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) |
+| **Flourishing**: truth | [§5 Truth](#5-truth-epistemic-integrity-constraint) | [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint) | [XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems), [XVII](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity), [XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) |
+| **Flourishing**: trustworthiness | [§6 Trust](#6-trust-and-trustworthiness-coordination-integrity) | [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) | [XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems), [XVII](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity), [XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) |
+| **Flourishing**: meaningful agency | [§7 Freedom](#7-freedom-bounded-agency) | [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XXIII](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) |
 | **Continuity**, bridging to Flourishing: durable capacity | [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) | [Shared-System Capacity](subcore_03.075_band_continuity.md#shared-system-capacity) | [I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity), [III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access), [V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) |
-| **Continuity**: resilience | [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) | [Self-Healing](subcore_03.075_band_continuity.md#self-healing) | [XIV](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems), [XVIII](core_04.020_rights_part_c.md#article-xviii-system-lifecycle-environments-and-reversibility), [XXV](core_04.030_rights_part_d.md#article-xxv-root-cause-analysis-and-adaptive-response) |
-| **Continuity**: contestable markets | [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) | [Market Structure](subcore_03.070_band_accountability.md#market-structure) | [III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), [XXII](core_04.030_rights_part_d.md#article-xxii-interoperability-portability-and-exit-integrity) |
-| **Continuity**: whole-system view | [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) | [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) | [XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) |
+| **Continuity**: resilience | [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) | [Self-Healing](subcore_03.075_band_continuity.md#self-healing) | [XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems), [XIX](core_04.020_rights_part_c.md#article-xix-system-lifecycle-environments-and-reversibility), [XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) |
+| **Continuity**: contestable markets | [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) | [Market Structure](subcore_03.070_band_accountability.md#market-structure) | [III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), [XXIII](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) |
+| **Continuity**: whole-system view | [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) | [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) | [XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) |
 
 **Principle hierarchy (Continuity).** At principle layer, the Continuity aim is developed in this order, opening with the capacity that bridges the two aims:
 
@@ -91,7 +91,7 @@ Chapter Two, Part A, is the constitutional owner of **the Flourishing and Contin
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — participation, oversight, accountability, and timeliness govern how shared systems pursue the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); [material stake](core_00.000_preamble.md#material-stake) scaling applies chapter-wide through section traces.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) — the governing mechanics layer for every term used in this chapter; apply O/M/A/C integrity, anti-evasion, burden, and traceability of definitions to results.
 - Read with: [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
-  - Especially [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [Article XIV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems), and [Article XXVI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvi-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - Especially [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [Article XV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems), and [Article XXVII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards).
   - Apply this reading where interpretation affects protected sentients, systems, or institutions.
 </details>
 
@@ -338,8 +338,8 @@ The standing model — [Subcore 10-B — **Standing Records**](subcore_10.020_st
   - Especially
     - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights),
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
-    - [Article XIV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy), and
-    - [Article XX-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_d.md#article-xx-b-contestability-and-proportional-restriction-limits).
+    - [Article XV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy), and
+    - [Article XXI-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_d.md#article-xxi-b-contestability-and-proportional-restriction-limits).
   - Apply this where claimed wellbeing gains would justify restrictions on agency, dignity, or contestability.
   - Especially [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), and [6. Trust](#6-trust-and-trustworthiness-coordination-integrity) where access, process, distributive alignment, reliance, or coordination integrity is materially at stake.
 </details>
@@ -418,8 +418,8 @@ Wellbeing includes not only immediate effects but also indirect, delayed, cumula
     - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights),
     - [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination),
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
-    - [Article XIV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy), and
-    - [Article XX-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_d.md#article-xx-b-contestability-and-proportional-restriction-limits).
+    - [Article XV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy), and
+    - [Article XXI-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_d.md#article-xxi-b-contestability-and-proportional-restriction-limits).
   - Where an anti-constitutional designation carries sanctions or durable effect, read with [Chapter Fourteen, section 7 — Due-Process Safeguards, Remedy, and Prevention](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000)
   - Non-discrimination commitments are elaborated through Chapter Three [§2 — Protected Characteristics, Proxying, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination), including [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) where §2.1.3 fair-treatment rules implicate intimate-signal gating or **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
 - Read with: [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and related Chapter Four Rights-Floor obligations where benefits, burdens, rewards, costs, duties, risks, contribution, need, or exposure are material; [Accessibility](subcore_03.090_band_participation.md#accessibility) where §2.1.1 access paths are material; [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where aggregate metrics or scoreboard effects are material.
@@ -682,7 +682,7 @@ This rule covers direct rewards and indirect reward pathways, including patronag
   - [§16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (*binds how the pillars' and the steward role's work may be carried out — not a subsection of either*);
   - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) and
   - [Article VI-A](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*dignity floor*);
-  - [Article XXI-A](core_04.030_rights_part_d.md#article-xxi-a-justice-objective-and-scope) (*anti-cruelty floor*);
+  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) (*anti-cruelty floor*);
   - [corpus_systems CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation) (*Justice safeguards, restitution, and rehabilitation*).
 </details>
 
@@ -786,6 +786,7 @@ It is not limited to the tradeoff-stack context in which it also operates as an 
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (**Safety** constituent); **Continuity** aim (irreversible-harm prevention and long-horizon risk stewardship).
 - Upstream: Principles: [3. Foundational Objective: Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
+  - [4.1 Engaging Risk](#41-engaging-risk),
   - [5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support),
   - [6. Trust](#6-trust-and-trustworthiness-coordination-integrity),
   - [§7 Freedom](#7-freedom-bounded-agency),
@@ -794,15 +795,15 @@ It is not limited to the tradeoff-stack context in which it also operates as an 
 - Downstream: Shapes the rights surface for reliable systems, info-sphere integrity, audit and review, lifecycle controls, experimentation boundaries, comprehensibility, adaptive response, and emergency handling.
   - Especially
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
-    - [Article XIV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems),
-    - [Article XVI: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xvi-info-sphere-integrity),
-    - [Article XVII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification),
-    - [Article XVIII: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_c.md#article-xviii-system-lifecycle-environments-and-reversibility),
-    - [Article XIX: Innovation, Experimentation, and Creative Freedom](core_04.020_rights_part_c.md#article-xix-innovation-experimentation-and-creative-freedom),
-    - [Article XXIV: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xxiv-comprehensibility-and-complexity-stewardship),
-    - [Article XXV: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxv-root-cause-analysis-and-adaptive-response),
-    - [Article XXVI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvi-constitutional-interpretation-review-and-anti-capture-safeguards), and
-    - [Article XXI: Justice After Verified Violation](core_04.030_rights_part_d.md#article-xxi-justice-after-verified-violation).
+    - [Article XV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems),
+    - [Article XVII: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_c.md#article-xix-system-lifecycle-environments-and-reversibility),
+    - [Article XX: Innovation, Experimentation, and Creative Freedom](core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom),
+    - [Article XXV: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship),
+    - [Article XXVI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response),
+    - [Article XXVII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards), and
+    - [Article XXII: Justice After Verified Violation](core_04.030_rights_part_d.md#article-xxii-justice-after-verified-violation).
   - This also covers any Chapter Four Rights Floors whose exercise or restriction turns on risk, evidence, disclosure, or system integrity.
 </details>
 
@@ -846,6 +847,69 @@ Safety is a non-negotiable principle constraint on system design, operation, and
 
 Systems may not act — or fail to act — in ways that foreseeably increase uncontained harm risk, cascading failure potential, or irreversible harm exposure in conflict with this Constitution.
 
+<a id="41-engaging-risk"></a>
+#### 4.1 Engaging Risk
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (risk is assessed in the open and can be challenged); **accountability** leg (whoever imposes risk on others, or restricts in its name, answers for it); [material stake](core_00.000_preamble.md#material-stake) (risk is one of its three inputs).
+- Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (sentients stay free to try, build, and choose); **Continuity** aim (irreversible and existential harm is guarded against).
+- Upstream: [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions); Principles: [4 Safety](#4-safety-harm-constraint).
+- Downstream:
+  - [§7.1 Limitation Discipline](#71-limitation-discipline),
+  - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle),
+  - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) and [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do),
+  - [Subcore 3-M — Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
+  - [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority),
+  - [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk),
+  - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (*Risk Authority Standing Lock*),
+  - [**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom), and
+  - [**Article XXII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) · [O](subcore_03.075_band_continuity.md#risk-evaluation) · [M](subcore_03.075_band_continuity.md#risk-evaluation-a) · [A](subcore_03.075_band_continuity.md#risk-evaluation-a) · [C](subcore_03.075_band_continuity.md#risk-evaluation-c)
+- [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) · [O](subcore_03.070_band_accountability.md#irreversible-harm) · [M](subcore_03.070_band_accountability.md#irreversible-harm-a) · [A](subcore_03.070_band_accountability.md#irreversible-harm-a) · [C](subcore_03.070_band_accountability.md#irreversible-harm-c)
+- [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) · [O](subcore_03.075_band_continuity.md#existential-risk) · [M](subcore_03.075_band_continuity.md#existential-risk-a) · [A](subcore_03.075_band_continuity.md#existential-risk-a) · [C](subcore_03.075_band_continuity.md#existential-risk-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
+- [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) · [O](subcore_03.090_band_participation.md#developing-sentient) · [M](subcore_03.090_band_participation.md#developing-sentient-constitutional-a) · [A](subcore_03.090_band_participation.md#developing-sentient-constitutional-a) · [C](subcore_03.090_band_participation.md#developing-sentient-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: risk is faced honestly and shared fairly. No one may put others at risk they did not accept, even when the gamble pays off. No one may restrict others in risk's name without showing the danger and choosing the lightest measure that works. Doing nothing, delaying, and restricting carry risks too, and they are weighed with the risks of acting. When no one can yet know, the answer is careful, reversible steps that are watched and reviewed, not a ban, unless the harm could never be undone.*
+
+This principle states how every actor under this Constitution engages risk. It applies [§4 Safety](#4-safety-harm-constraint) and does not lower it.
+
+**How risk is assessed:**
+
+- **What counts:** risk is assessed as [Risk](subcore_03.075_band_continuity.md#risk) defines it: likelihood, speed, and severity of harm, together with whether the harm could be undone ([Reversibility](subcore_03.075_band_continuity.md#reversibility)). Speculative worry without that assessment is not a risk under this principle.
+- **Who bears it:** every assessment names who would bear the risk and whether they accepted it under [Consent](subcore_03.090_band_participation.md#consent).
+- **Honest uncertainty:** what is not known is stated as unknown, with its methods and limits, under [§5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support). Uncertainty licenses neither recklessness nor prohibition.
+
+**Weighing both sides:**
+
+- **Every option carries risk:** the risks of restricting, delaying, and not acting are weighed with the same care as the risks of acting. That includes the freedom, invention, and help that a restriction would cost.
+- **Default under uncertainty:** where the risk cannot yet be known, the default is a reversible step that is monitored, bounded in time, and reviewed, under [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and [**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom).
+- **When a halt is allowed:** a halt is allowed only while a credible risk of [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) to others has not been answered. The halt itself is a restriction under §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*).
+
+**Who carries the burden:**
+
+- **Imposing risk:** whoever exposes others to risk they did not accept must justify it, and the burden grows with severity, irreversibility, dependency concentration, and uncertainty, as §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) states. Exposing others to risk they did not accept, without that justification, is a wrong even when no harm follows. It is measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk), with the exclusions that entry states.
+- **Restricting in risk's name:** whoever restricts others to reduce a risk must show the assessment above and meet [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), including its Constitutional Collision Record. A claim of risk is never enough on its own. Risk to an authority's convenience, reputation, or control is not a risk to sentients.
+
+**Risk a sentient accepts for themselves:**
+
+- **Outside this principle:** risk that a sentient knowingly accepts for themselves alone, under [Consent](subcore_03.090_band_participation.md#consent), is theirs to take under [**Article VII** (*Self-Ownership*)](core_04.010_rights_part_b.md#article-vii-self-ownership).
+- **Exceptions:** this does not apply to a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient), who is protected under [**Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)](core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability), or to a sentient who lacks present capacity to accept the risk, who is protected under [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor). It also does not apply where the risk reaches others.
+
+**Rewards:** under the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions), a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays.
+
 ### 5. Truth (Epistemic Integrity Constraint)
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -863,12 +927,12 @@ Systems may not act — or fail to act — in ways that foreseeably increase unc
 - Downstream: Anchors the rights surface for truthful evidence, auditability, scientific integrity, retrospective review, and contestable disclosure.
   - Especially
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
-    - [Article XIV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems),
-    - [Article XVI: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xvi-info-sphere-integrity),
-    - [Article XVII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification),
-    - [Article XVI-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_c.md#article-xvi-d-scientific-publication-review-and-replication-integrity),
-    - [Article XXVI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvi-constitutional-interpretation-review-and-anti-capture-safeguards), and
-    - [Article XXVII-A: Retrospective Review and Disclosure](core_04.040_rights_part_e.md#article-xxvii-a-retrospective-review-and-disclosure).
+    - [Article XV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems),
+    - [Article XVII: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XVII-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_c.md#article-xvii-d-scientific-publication-review-and-replication-integrity),
+    - [Article XXVII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards), and
+    - [Article XXVIII-A: Retrospective Review and Disclosure](core_04.040_rights_part_e.md#article-xxviii-a-retrospective-review-and-disclosure).
   - This also covers any Chapter Four Rights Floor context where truthfulness, evidence, disclosure, or contestability is at stake.
 </details>
 
@@ -924,11 +988,11 @@ Systems may not undermine the ability of sentients to understand what is happeni
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: Shapes the rights surface for reliable empirical evidence, expert-evidence standards, scientific publication and replication integrity, independent verification, lifecycle testing, root-cause review, and safety-sensitive disclosure.
   - Especially
-    - [Article XIV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems),
-    - [Article XVII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification),
-    - [Article XVI-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_c.md#article-xvi-d-scientific-publication-review-and-replication-integrity),
-    - [Article XXV: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxv-root-cause-analysis-and-adaptive-response), and
-    - [Article XXVII-A: Retrospective Review and Disclosure](core_04.040_rights_part_e.md#article-xxvii-a-retrospective-review-and-disclosure).
+    - [Article XV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XVII-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_c.md#article-xvii-d-scientific-publication-review-and-replication-integrity),
+    - [Article XXVI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response), and
+    - [Article XXVIII-A: Retrospective Review and Disclosure](core_04.040_rights_part_e.md#article-xxviii-a-retrospective-review-and-disclosure).
 - Read with: [Chapter Seventeen §3.2 — Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2)(*including shared standards and anti-displacement*) where expert-evidence standards, technical questions for ruling, or evidence-stewardship disputes are material; [CF-16.440](corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md#cf-16440-technical-specialist-forums-and-specialist-chambers) (*Technical specialist forums and specialist chambers*) for adopted specialist routes.
 </details>
 
@@ -999,8 +1063,8 @@ Even then, keep as much honesty and checkability as you safely can. Use protecte
 - Downstream: Rights surface:
   - [Article VI-D: Accessibility](core_04.010_rights_part_b.md#article-vi-d-accessibility),
   - [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education),
-  - [Article XVII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification),
-  - [Article XXIV: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xxiv-comprehensibility-and-complexity-stewardship).
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification),
+  - [Article XXV: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship).
 - Cross-reference: layering used to evade oversight is also reached by [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (13.000 §5.4) which applies to standing and forum enforcement.
 - Cross-reference: Subcore 3-A to 3-C definition mechanics and plain-language guardrails in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) remain controlling at the definition layer.
 - Subsections (reading order):
@@ -1069,7 +1133,7 @@ Under [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpre
 - Organize text so sentients can find what they need and read it without extra effort. This supports the learning interest recognized in [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 - Keep complexity in proportion to what the communication has to say.
 
-Complexity that makes things harder without serving a constitutional purpose is an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) defect under [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden). It is also a concern under [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+Complexity that makes things harder without serving a constitutional purpose is an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) defect under [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden). It is also a concern under [Article XXV](core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
 <a id="523-definitional-rigor-preserved"></a>
 ##### 5.2.3 Definitional Rigor Preserved
@@ -1084,7 +1148,7 @@ Writing something in simpler language does not change what it means. If a plain-
 <a id="524-complexity-as-defeat-discipline"></a>
 ##### 5.2.4 Complexity-as-Defeat Discipline
 
-Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](subcore_03.070_band_accountability.md#contestability) decisions, using their [meaningful agency](subcore_03.090_band_participation.md#meaningful-agency), getting to [audits](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification), or exercising their [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
+Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](subcore_03.070_band_accountability.md#contestability) decisions, using their [meaningful agency](subcore_03.090_band_participation.md#meaningful-agency), getting to [audits](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification), or exercising their [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
 
 The same holds for structure, not only language. Complexity may not be used — through technical, organizational, contractual, or procedural layering — to defeat audit, contest, or correction. Components, handoffs between organizations, agreements, or procedural steps may not be stacked so that no one can see through them, or so that responsibility, observability, or the path to a remedy is lost between the layers.
 
@@ -1097,7 +1161,7 @@ The Rights Floors for accessibility, education, and comprehensibility live in:
 
 - [Article IV-A](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*)
 - [Article VI-D](core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*)
-- [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*)
+- [Article XXV](core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*)
 
 This section states the principle-layer duty that supports those floors.
 
@@ -1119,11 +1183,11 @@ This section states the principle-layer duty that supports those floors.
   - Especially
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
-    - [Article XIV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems),
-    - [Article XVI: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xvi-info-sphere-integrity),
-    - [Article XVII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification),
-    - [Article XX: Standing and Participation Status](core_04.030_rights_part_d.md#article-xx-standing-and-participation-status), and
-    - [Article XXVI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvi-constitutional-interpretation-review-and-anti-capture-safeguards).
+    - [Article XV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems),
+    - [Article XVII: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XXI: Standing and Participation Status](core_04.030_rights_part_d.md#article-xxi-standing-and-participation-status), and
+    - [Article XXVII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards).
   - This also covers any Chapter Four context where reliance, legitimacy, or contestability is at stake.
 </details>
 
@@ -1180,9 +1244,9 @@ Trust also rests on what happens when a system fails. A trustworthy system fixes
 Certification and sentient rights are two safeguards that work together:
 
 - Certification makes a system worthy of trust.
-- Sentients' rights to [challenge it](core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline), [seek redress](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy), and [have it audited](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) keep it honest.
+- Sentients' rights to [challenge it](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline), [seek redress](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy), and [have it audited](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) keep it honest.
 
-Neither replaces the other — [Article XIV](core_04.020_rights_part_c.md#article-xiv-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) states how the two combine.
+Neither replaces the other — [Article XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) states how the two combine.
 
 #### 6.1 Correction and Remedy
 <details>
@@ -1191,7 +1255,7 @@ Neither replaces the other — [Article XIV](core_04.020_rights_part_c.md#articl
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **accountability** leg (answerability, redress, and real correction); **timeliness** leg (remedy before delay makes it unreachable); [material stake](core_00.000_preamble.md#material-stake) scaling for remedy depth.
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (reliance stays warranted because failures are put right); **Continuity** aim (durable remedy capacity across time, succession, and restructuring).
 - Upstream: Principles: [4 Safety](#4-safety-harm-constraint), [5 Truth](#5-truth-epistemic-integrity-constraint), and [§6 Trust](#6-trust-and-trustworthiness-coordination-integrity).
-- Downstream: [Article XIV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy); [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)(*Enforcement Realism and Remedy Systems*) for standing consequences; [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*) for institutional implementation.
+- Downstream: [Article XV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy); [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)(*Enforcement Realism and Remedy Systems*) for standing consequences; [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*) for institutional implementation.
 </details>
 
 <details>
@@ -1240,7 +1304,7 @@ That correction must be real:
 - **In time:** Remedy that arrives only after harm has become irreversible, or after the sentient has been worn down into giving up, is not remedy (see [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)).
 - **Borne by those responsible:** The cost of correction is not shifted onto those harmed, their communities, or public remedy systems where the responsible actors can bear it. Expense, restructuring, or succession does not by itself end the duty.
 
-The right to this correction is stated in [Article XIV-B](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) in Chapter Four. [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) applies this principle to standing consequences, and [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*) sets institutional implementation.
+The right to this correction is stated in [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) in Chapter Four. [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) applies this principle to standing consequences, and [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*) sets institutional implementation.
 
 ### 7. Freedom (Bounded Agency)
 <a id="7-freedom-bounded-agency"></a>
@@ -1251,7 +1315,7 @@ The right to this correction is stated in [Article XIV-B](core_04.020_rights_par
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (this chapter develops **meaningful agency**); **Continuity** aim (bounded agency that preserves durable, contestable constitutional systems).
 - Read with: [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation), Chapter Three §2 *Agency, consent, and anti-coercion*, and [Assembly, Collective Organization, and Institutional Formation](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with: [§16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) and [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways) — role-depth, competency, and material-responsibility pathways; meaningful agency includes real paths into learning roles, operations, and consequential duty where safety and consent allow; symbolic participation must not substitute for consequential duty where impact requires the latter.
-- Read with: [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), especially [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), and [Article XXII: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxii-interoperability-portability-and-exit-integrity) where concentration, domination, or lock-in materially limits agency — contestable markets, exit paths, and anti-domination discipline keep agency real at scale.
+- Read with: [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), especially [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), and [Article XXIII: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) where concentration, domination, or lock-in materially limits agency — contestable markets, exit paths, and anti-domination discipline keep agency real at scale.
 - Read with:
   - [§7.1 Limitation Discipline](#71-limitation-discipline) and
   - [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) (S8-B §4.3) — operative freedom-limitation and time-consistency evaluation discipline; when freedom limits collide with other values or rights, resolve under
@@ -1279,9 +1343,10 @@ The right to this correction is stated in [Article XIV-B](core_04.020_rights_par
     - [Article IX: Likeness, Experiential Data, and Publication Rights](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights),
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article XI: Conscience, Expression, Association, and Cooperative Interaction](core_04.010_rights_part_b.md#article-xi-conscience-expression-association-and-cooperative-interaction),
-    - [Article XII: Stakeholder System Participation, Representation, and Due Process](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process),
-    - [Article XX: Standing and Participation Status](core_04.030_rights_part_d.md#article-xx-standing-and-participation-status), and
-    - [Article XXVI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvi-constitutional-interpretation-review-and-anti-capture-safeguards).
+    - [Article XII: Institutional Formation, Authority, and Practice](core_04.010_rights_part_b.md#article-xii-institutional-formation-authority-and-practice),
+    - [Article XIII: Stakeholder System Participation, Representation, and Due Process](core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process),
+    - [Article XXI: Standing and Participation Status](core_04.030_rights_part_d.md#article-xxi-standing-and-participation-status), and
+    - [Article XXVII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards).
   - This also covers any Chapter Four Rights Floor context where agency is limited or claimed.
 </details>
 
@@ -1464,8 +1529,8 @@ If limiting freedom clashes with other constitutional values or rights, first ma
 **Which rights articles still control.** Section 7.2 applies the Freedom principle; the Chapter Four Rights Floor still determines what these rights protect and how they may be limited:
 - **[Article XI-D](core_04.010_rights_part_b.md#article-xi-d-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)** — gathering, associating, and acting together in physical, digital, or shared-compute spaces for expression, politics, culture, community, and similar purposes
 - **[Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*)** — collective organization in productive and economic activity (unions, cooperatives, guilds, worker councils, and comparable forms used to shape the terms of work)
-- **[Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)** — [System Creation](subcore_03.090_band_participation.md#system-creation) (forming and running non-commercial institutions) and [Business Creation](subcore_03.090_band_participation.md#business-creation) (forming and running commercial enterprises)
-- **[Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*)** and **[Article XII](core_04.010_rights_part_b.md#article-xii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)** — stakeholder rights once a created institution or enterprise materially affects others
+- **[Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)** — [System Creation](subcore_03.090_band_participation.md#system-creation) (forming and running non-commercial institutions) and [Business Creation](subcore_03.090_band_participation.md#business-creation) (forming and running commercial enterprises)
+- **[Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*)** and **[Article XIII](core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)** — stakeholder rights once a created institution or enterprise materially affects others
 
 **When the full definition cluster applies.** The anti-segmentation rule applies when [Assembly](subcore_03.090_band_participation.md#assembly), [Collective Organization](subcore_03.090_band_participation.md#collective-organization), [System Creation](subcore_03.090_band_participation.md#system-creation), or [Business Creation](subcore_03.090_band_participation.md#business-creation) is material in a way that makes those questions travel together.
 

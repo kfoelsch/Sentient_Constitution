@@ -101,9 +101,9 @@ Different disputes need different expertise, and some questions are too large fo
   - [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
   - [§15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window);
 - Chapter Four Articles:
-  - [Article XIV-B](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXVI-C](core_04.030_rights_part_d.md#article-xxvi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
-  - [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXVII-C](core_04.030_rights_part_d.md#article-xxvii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
+  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-forum-family-definitions--accountability-through-adjudication"></a>
 
@@ -421,9 +421,9 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) (S3-N);
-  - [Article XXI-A](core_04.030_rights_part_d.md#article-xxi-a-justice-objective-and-scope) (*Justice Objective and Scope*) through
-  - [Article XXI-B](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*);
-  - [Article XIV-B](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*).
+  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through
+  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*);
+  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*).
 </details>
 
 <details>
@@ -475,7 +475,7 @@ A case may move from one forum family to another only when the receiving family 
   - **environmental preconditions**; or
   - **restoration**, **remediation**, attributable **environmental** burdens, lifecycle or systemic ecological harm, or **pattern** or **systemic** ecological failure that makes the **Environment** family the better merits forum under **Chapter Sixteen section 4**.
 - **Any family to Constitutional.**
-  Escalate only where applicable **Article XXI-A** (*Justice Objective and Scope*)-class **review** **safeguards** are preserved under the adopting documents and one of the following is present:
+  Escalate only where applicable **Article XXII-A** (*Justice Objective and Scope*)-class **review** **safeguards** are preserved under the adopting documents and one of the following is present:
   - a **structural** question for ruling;
   - a **validity** question for ruling; or
   - a **conflict** among **lower** **panels** on a **constitutional** **point**.
@@ -493,7 +493,7 @@ This subsection sets out when questions are sent to **Constitutional** forums fo
 
 - **Constitutional questions for ruling:** Where resolving such a matter requires determination of constitutional meaning, validity, or structural effect under **Safety**, **Truth**, **Article I** (*Environmental Survival*), or comparable long-horizon rights and constraint provisions, the lead family must send that question to **Constitutional** forums for ruling **under** **adopting** **documents** that **preserve** applicable review safeguards.
 - **Provisional operational law:** Where a provisional implementation-operational-law ruling under **section 3.7** cannot be separated from constitutional validity, meaning, or structural remedy, the lead family must send the question for ruling or escalate under this section. Disposition of separable provisional rulings remains under **section 3.6**.
-- **Alignment rulings and general doctrine:** Where an **Integrity** forum's **alignment** ruling **would** establish **general** **implementation** operational **doctrine** or **class-wide** **structural** rules **outside** **case-specific** or **pattern-specific** **integrity** **remediation**, the **lead** forum **must** **send** **for** **ruling** or **escalate** under **adopting** **documents** consistent with **Article XIV-B** (*Right to Redress and Remedy*) and **this** **section**. **Alignment** rulings **do** **not** **use** the **section 3.7** framework.
+- **Alignment rulings and general doctrine:** Where an **Integrity** forum's **alignment** ruling **would** establish **general** **implementation** operational **doctrine** or **class-wide** **structural** rules **outside** **case-specific** or **pattern-specific** **integrity** **remediation**, the **lead** forum **must** **send** **for** **ruling** or **escalate** under **adopting** **documents** consistent with **Article XV-B** (*Right to Redress and Remedy*) and **this** **section**. **Alignment** rulings **do** **not** **use** the **section 3.7** framework.
 - **System certification and recertification:** A **forum case record** that certifies a new system as constitutionally aligned, imposes certification conditions, withdraws certification, or materially recertifys an existing system must state:
   - the system scope;
   - evidence basis;
@@ -593,13 +593,13 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - the operation of an Operating Party by a sentient who is its only holder, which only the lighter rungs of the ladder (disclosure and monitoring, or an independent co-holder) may touch, unless harm to others is shown on the ground above; or
   - general property, as distinct from the specific weight, funds, or keys in contest.
 - **Applications:** A hold may be issued only in these applications, or where a provision of this Constitution or an incorporated text names it:
-  - [**Article XI-E** (*Locks and Holds on Institutional Authority*)](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority), for authority in an Operating Party, where these further rules apply:
+  - [**Article XII-A** (*Locks and Holds on Institutional Authority*)](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority), for authority in an Operating Party, where these further rules apply:
     - **What must be shown:** besides the Interim Hold grounds above, the facts show that it is more likely than not that the sentient is misaligned with the Operating Party's stated purpose or with the Constitutional Constraints, or is forming or running it with intent to mislead others about its purpose, control, interests, or whom it serves, or with intent to harm others.
-    - **How it is judged:** misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XI-F** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation).
+    - **How it is judged:** misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XII-B** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation).
     - **Moving the authority:** while the hold lasts, the sentient may not move the held authority into a new institution or enterprise.
     - **The Operating Party goes on:** it goes on under another lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward and does not stop it.
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for a holder of a covered office at any time; and
-  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XIII-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xiii-a-non-capture-safeguards), for a forum, certifier, record, or verify-or-authorize seat.
+  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XIV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xiv-a-non-capture-safeguards), for a forum, certifier, record, or verify-or-authorize seat.
 
   Other interim relief under this chapter stays available for what it already covers. Relief directed at a named sentient's exercise of a gated pathway on less than a verified finding follows this subsection.
 
@@ -643,8 +643,8 @@ This subsection sets out how sentience-status claims are routed:
 - **Withholding and narrowing determinations:**
   - The burden on the party seeking to withhold, narrow, or revoke protection must satisfy **Subcore 3-C** evidence and traceability standards and **Chapter Three** (**Necessity**, **Proportionality**, **Procedural Fairness**). A paper record, an unreviewable internal classification, or a taxonomy of convenience does not satisfy it.
   - While a filing to withhold, narrow, or revoke is pending, the entity keeps its current protection.
-  - A declassification or narrowing determination must be stated in the shortest necessary terms, carry a declared expected-closure timeline, and be subject to mandatory periodic review under [Technical Forum Domains](#32-technical-forum-domains) and **Article XXVI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards. A determination that is not time-bound and subject to periodic review is non-compliant.
-  - A determination later shown to have been wrongful, under- or mis-evidenced, or captured through **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) or **Article XXVI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) vectors must be reversed. The entity's Chapter Four Rights Floor is restored, with **Chapter Three** (**Redress and Remediation**) applied to the interim period.
+  - A declassification or narrowing determination must be stated in the shortest necessary terms, carry a declared expected-closure timeline, and be subject to mandatory periodic review under [Technical Forum Domains](#32-technical-forum-domains) and **Article XXVII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards. A determination that is not time-bound and subject to periodic review is non-compliant.
+  - A determination later shown to have been wrongful, under- or mis-evidenced, or captured through **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) or **Article XXVII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) vectors must be reversed. The entity's Chapter Four Rights Floor is restored, with **Chapter Three** (**Redress and Remediation**) applied to the interim period.
 - **Filing integrity:** A filing to confirm inclusion requires the **Article VI-B** (*Sentience-Status Adjudication Floor*) filing-integrity showing — a credible indicator under **Sentience Evaluation** / **Sentience Indicator Integrity**, not operator self-description, substrate class, product status, or a bare claim. Declining a frivolous or indicator-empty filing at intake is not a withholding determination. Once a case is lawfully open, this gate must not be used to withhold, narrow, or delay protection. A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device. A filing to withhold, narrow, or revoke protection needs no indicator showing; the filer carries the burden under **Article VI-B** (*Sentience-Status Adjudication Floor*) instead.
 - **Intake-gate audit:**
   - Every filing declined at intake must be logged with the indicator cited and the reason for decline.
@@ -671,10 +671,10 @@ This subsection sets out how sentience-status claims are routed:
   A narrowing request supported only by parent-system evidence is not open for merits until independent indicator evidence is on the Forum Case Record.
 - **Inclusion is a shield for the entity, not the operator:** Contested-Sentient or affirmed status protects the entity's Chapter Four Rights Floor. It does not:
   - protect the operator's property or commercial interest in the deployment;
-  - exempt the deployment from system-level containment, halt, or quarantine under **Article XIV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) and **Article XXIX-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) that is compatible with the entity's rights; or
+  - exempt the deployment from system-level containment, halt, or quarantine under **Article XV-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) and **Article XXX-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) that is compatible with the entity's rights; or
   - produce Contribution Axis credit for the operator.
 
-  A filing by an operator on behalf of its own product routes to **Integrity** review for taxonomy-of-convenience in the **inclusion** direction on the same terms this hook already applies to exclusion. Where the entity's status is contested or affirmed, the compatible system-level measure is containment that preserves the entity — not destructive disposition, which is governed by **Article XXIX-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and **Article XXIX-A** (*Phased Adoption and Rights-Floor Continuity*) preservation rules.
+  A filing by an operator on behalf of its own product routes to **Integrity** review for taxonomy-of-convenience in the **inclusion** direction on the same terms this hook already applies to exclusion. Where the entity's status is contested or affirmed, the compatible system-level measure is containment that preserves the entity — not destructive disposition, which is governed by **Article XXX-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and **Article XXX-A** (*Phased Adoption and Rights-Floor Continuity*) preservation rules.
 
 **Implementation:**
 
@@ -701,7 +701,7 @@ This subsection distinguishes referral from scope expansion:
 
 This subsection sets out how Chapter Ten designation relates to independent review:
 
-- The numeric **Violation Axis** slot still comes only from verified impact on the **Chapter Ten §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale. **Chapter Ten** may attach the matching anti-constitutional-misconduct label to a final slot **7**, **8**, or **9** record — it does **not** pick or change that number. Forum families must give independent review and due process under **Chapter Ten**, **Chapter Sixteen section 6**, and **Article XXI** (*Justice After Verified Violation*).
+- The numeric **Violation Axis** slot still comes only from verified impact on the **Chapter Ten §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale. **Chapter Ten** may attach the matching anti-constitutional-misconduct label to a final slot **7**, **8**, or **9** record — it does **not** pick or change that number. Forum families must give independent review and due process under **Chapter Ten**, **Chapter Sixteen section 6**, and **Article XXII** (*Justice After Verified Violation*).
 - When a **Chapter Ten** designation is the main fight, **Chapter Sixteen section 3** names the default lead family. **Chapter Sixteen sections 4 and 6** and **section 4** of this chapter still control transfer, consolidation, certification, backup routing, and anti-self-judging activation. None of that lets Chapter Ten or a forum assign or move the numeric slot.
 
 <a id="5-timely-resolution-materiality-tiers-and-anti-delay-discipline"></a>
@@ -711,10 +711,10 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*timely, efficient, and just floor*);
+  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*timely, efficient, and just floor*);
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2);
-  - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
-  - [Article XIV-B](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy) (*challenge and redress access*);
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
+  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*challenge and redress access*);
   - [§4](#4-escalation-and-questions-for-ruling) (*escalation and questions for ruling clocks interact with*).
 - Downstream:
   - [§6](#6-forum-support-before-during-and-after-review--oversight-architecture) (*inspection, forensic, and follow-through support*);
@@ -748,7 +748,7 @@ Implementation: [Forum Performance, Backlog Requirements, Publication Timeliness
 
 *In plain terms: forum families must keep material disputes moving on published clocks that ordinary sentients can feel — roughly a week for the worst emergencies (three days for the steps that stop the harm), two weeks for ordinary material harm, and one to three months at most for coordination-default, bounded, or contained matters — not warehouse cases while harm compounds. The same five classes set how often certified systems and Institutions are checked, from every three months to every three years, with an audit halfway between. A true emergency gets a shorter clock for the steps that stop the harm. Each dispute gets an urgency tier from the harm; later-stage windows may stretch when coordination gets harder, but that stretch is not a reason to relabel the urgency. Moving quickly is not an excuse to skip fact-checking, punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.*
 
-This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*) for forum supervision of the **Chapters Ten through Sixteen** standing pipeline.
+This section implements **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*) for forum supervision of the **Chapters Ten through Sixteen** standing pipeline.
 
 **Tiers and time scale:**
 
@@ -818,7 +818,7 @@ This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay F
   3. **Question 1** standing finding and **Standing Record** opening under **Chapter Ten sections 4–5**;
   4. **Question 2** measurement under **Chapter Ten §3** (*Question 2 — How Good or Bad Was It?*);
   5. **Question 3** integration under **Chapter Ten**;
-  6. remedy commencement under **Article XXI-B** (*Restriction Floors*) and applicable redress rules.
+  6. remedy commencement under **Article XXII-B** (*Restriction Floors*) and applicable redress rules.
 - **Overrun review:** If a matter blows past its tier window without a written, tier-appropriate extension, escalation, or interim relief, that overrun must be reviewed. It is non-compliant when the delay foreseeably lets ongoing harm continue or makes redress useless. Where the overrun has no independent extension, interim protection continues without a new order, and the claimant may move the matter to the backup forum under [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule).
 - **Tier outer bound:** Adopted documents must publish a hard outer bound for finishing integrated resolution in each tier. Those bounds must stay close to ordinary sentient time — not bureaucratic time. Unless a narrower Rights-Floor window applies, or a documented extension is authorized under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), the outer bounds are:
   - **Tier A:** at most **7 days** (1 week);
@@ -870,7 +870,7 @@ This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay F
   - **Floors, not ceilings:** an adopted document may set shorter intervals and never longer ones. Reopening for cause under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) is unaffected, and the next certification and audit dates run from the latest completed certification pass.
   - **Where results go:** audit results go to the forum that enforces them and to the Integrity registrar under [CF-16.415 §8 Integrity Registrar](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-8-integrity-registrar).
 - **Anti-delay floor:** The following are non-compliant where they foreseeably nullify rights, remedies, or timely protection:
-  - designed backlog, chronic underfunding, or inaccessible intake that defeats **Article XIV-B** (*Right to Redress and Remedy*) practical access;
+  - designed backlog, chronic underfunding, or inaccessible intake that defeats **Article XV-B** (*Right to Redress and Remedy*) practical access;
   - delay regimes designed to exhaust claimants;
   - self-created delay, procedural layering, forum shopping, or record fragmentation used to prolong resolution without milestone justification;
   - treating allegations as verified standing inputs to buy time ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
@@ -898,12 +898,12 @@ This section implements **Article XXVII-C** (*Timely Resolution and Anti-Delay F
 
 *In plain terms: emergencies can justify temporary measures, but they must have a real clock, real review, and cannot become a permanent workaround around ordinary rights — including when someone invokes existential risk. Contain now; restore notice and challenge on the same stake-scaled clocks already used for forum resolution — not whenever someone later calls it “feasible.”*
 
-This subsection sets the requirements and the operating rules for emergency measures. Retrospective review of an emergency measure is governed by [**Article XXVII-A** (*Retrospective Review and Disclosure*)](core_04.040_rights_part_e.md#article-xxvii-a-retrospective-review-and-disclosure). Any restriction an emergency measure imposes must also meet [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors). It reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule above. It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*). Read with [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency), [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency), [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality); and with **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) where existential-risk scrutiny is materially implicated.
+This subsection sets the requirements and the operating rules for emergency measures. Retrospective review of an emergency measure is governed by [**Article XXVIII-A** (*Retrospective Review and Disclosure*)](core_04.040_rights_part_e.md#article-xxviii-a-retrospective-review-and-disclosure). Any restriction an emergency measure imposes must also meet [**Article XXII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors). It reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule above. It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*). Read with [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency), [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency), [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality); and with **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) where existential-risk scrutiny is materially implicated.
 
 - **Emergency application of the constraint principle:** Emergency measures apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) under imminent-harm conditions. Temporary measures to prevent imminent harm must be:
   - time-limited;
   - documented;
-  - consistent with **Articles VI** (*Equal Basic Rights*), **XXIV** (*Comprehensibility and Complexity Stewardship*), and **Chapter Two** constraints.
+  - consistent with **Articles VI** (*Equal Basic Rights*), **XXV** (*Comprehensibility and Complexity Stewardship*), and **Chapter Two** constraints.
 
   Each measure must carry:
   - a default expiry;
@@ -943,8 +943,8 @@ This subsection sets the requirements and the operating rules for emergency meas
 - Read with:
   - **[CF-16.430](corpus_forum/cf_16.430_forum_forensic_analytical_support.md#cf-16430-forum-forensic-and-analytical-support)** (*Forum Forensic and Analytical Support*);
   - **[CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface)** (*Independent Investigative Service and Prosecution Interface*);
-  - [Article XIV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy);
-  - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy);
+  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 </details>
 
 <details>
@@ -968,7 +968,7 @@ Forum families must maintain or obtain access to **independent** support across 
   - Boundary: it does **not** itself decide merits or open, update, or correct Standing Records.
 - **During review:**
   - Trigger: where **material** **uncertainty**, **technical** **opacity**, **restricted** **evidence**, or **causal** **complexity** would otherwise prevent reliable adjudication.
-  - Capacity: forum families must have access to independent **forensic** or **analytical** capacity consistent with **Subcores 3-A to 3-C**, **Article XIV-B** (*Right to Redress and Remedy*), and **Article XVII** (*Audit, Transparency, and Independent Verification*).
+  - Capacity: forum families must have access to independent **forensic** or **analytical** capacity consistent with **Subcores 3-A to 3-C**, **Article XV-B** (*Right to Redress and Remedy*), and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 - **After review:**
   - Capacity: where material, forum families must be able to obtain support for remedy verification, pattern follow-through, and reopening inputs.
   - Boundary: that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration.

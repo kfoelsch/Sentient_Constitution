@@ -236,7 +236,7 @@ class NestedListCandidateTests(unittest.TestCase):
         self.assertEqual(scan_text(text, chapter=6), [])
 
     def test_ch6_unlabeled_words_only_is_skipped(self) -> None:
-        text = """#### Article XIV: Security
+        text = """#### Article XV: Security
 
 - This paragraph states a single continuous argument about institutional power, covert intelligence, force, and autonomous coercive systems without packing a parallel checklist of distinct tests into the line.
 """
@@ -559,7 +559,7 @@ class NestedListCandidateTests(unittest.TestCase):
         text = """#### 4.2 Records, gates, and method neutrality
 
 - **Binding-effect gate:** No materially high-impact collective choice is binding unless:
-  - **Article XII-A** legitimacy gates are satisfied;
+  - **Article XIII-A** legitimacy gates are satisfied;
   - **dissent** and **alternative** recording duties are satisfied; and
   - **contest** pathways are satisfied.
 """

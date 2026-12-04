@@ -76,8 +76,8 @@ The sentient affected by a system usually knows least about how it works, and th
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
 - Chapter Four Articles:
-  - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
+  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII-A](core_04.020_rights_part_c.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
 
 ### 3. Exclusive Enforcement and Burden Allocation
 
@@ -109,7 +109,7 @@ Three rules follow:
 
 - plain language does **not** change or reduce what Subcores 3-A to 3-C require;
 - if a plain-language version says something different from the definition or verification rules in Subcores 3-A to 3-C, those subcores' rules are the ones that apply, not the plain-language version; and
-- using jargon, stacked complexity, or opacity to block [Contestability](subcore_03.070_band_accountability.md#contestability) or [Article XVII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) access is non-compliant under this chapter and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
+- using jargon, stacked complexity, or opacity to block [Contestability](subcore_03.070_band_accountability.md#contestability) or [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) access is non-compliant under this chapter and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
 
 ### 4. Definition Traceability Requirement
 <details>
@@ -187,7 +187,7 @@ Section 4 requires a trace map; this section requires the system to expose enoug
 
 - Upstream: Principles: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
 - Downstream: [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard); **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **[CS-4.340](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements)** (*System requirements*) — user-facing capability surfaces, credentials, and information-type handling.
-- Read with: [Chapter Three Clustered Definitions (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Chapter Three Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) and [Chapter Three Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVII-A** (*Auditability and Observable Evidence*), and **XVIII-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
+- Read with: [Chapter Three Clustered Definitions (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Chapter Three Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) and [Chapter Three Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
 
 </details>
 

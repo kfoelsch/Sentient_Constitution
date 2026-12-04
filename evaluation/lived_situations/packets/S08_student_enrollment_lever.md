@@ -86,7 +86,7 @@ Beyond the sitting’s bounded reading path, open:
 - [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
 - [Article XI-B](../../../core_04.010_rights_part_b.md#article-xi-b-expression)
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) where unpaid “experience” is productive work used to gate the exam
-- [Article XIV-A](../../../core_04.020_rights_part_c.md#article-xiv-a-reliability-and-trustworthiness-baseline) and [Article XIV-B](../../../core_04.020_rights_part_c.md#article-xiv-b-right-to-redress-and-remedy)
+- [Article XV-A](../../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy)
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.
 

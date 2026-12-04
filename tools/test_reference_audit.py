@@ -23,11 +23,11 @@ class SemanticRuleGuardTests(unittest.TestCase):
         return {
             "V": "Resource Allocation, Dependencies, and Ecosystem Funding",
             "VI": "Equal Basic Rights",
-            "XVIII": "System Lifecycle, Environments, and Reversibility",
-            "XX": "Standing and Participation Status",
-            "XXIV": "Comprehensibility and Complexity Stewardship",
-            "XXV": "Root Cause Analysis and Adaptive Response",
-            "XXI": "Justice After Verified Violation",
+            "XIX": "System Lifecycle, Environments, and Reversibility",
+            "XXI": "Standing and Participation Status",
+            "XXV": "Comprehensibility and Complexity Stewardship",
+            "XXVI": "Root Cause Analysis and Adaptive Response",
+            "XXII": "Justice After Verified Violation",
         }
 
     def test_shipped_rules_match_the_live_corpus(self) -> None:
@@ -48,20 +48,20 @@ class SemanticRuleGuardTests(unittest.TestCase):
         self.assertEqual(expected, set(self.live_map()))
 
     def test_renumbered_article_is_rejected(self) -> None:
-        rules = [(re.compile(r"\bstanding\b", re.I), "XIII", "standing")]
+        rules = [(re.compile(r"\bstanding\b", re.I), "XIV", "standing")]
         with mock.patch.object(reference_audit, "SEMANTIC_RULES", rules):
             with self.assertRaises(SystemExit) as caught:
                 validate_semantic_rules(
-                    {"XIII": "Right to Reliable and Trustworthy Systems"}
+                    {"XIV": "Right to Reliable and Trustworthy Systems"}
                 )
         self.assertIn("standing", str(caught.exception))
-        self.assertIn("XIII", str(caught.exception))
+        self.assertIn("XIV", str(caught.exception))
 
     def test_missing_article_is_rejected(self) -> None:
         rules = [(re.compile(r"\bstanding\b", re.I), "XCIX", "standing")]
         with mock.patch.object(reference_audit, "SEMANTIC_RULES", rules):
             with self.assertRaises(SystemExit) as caught:
-                validate_semantic_rules({"XIX": "Standing and Participation Status"})
+                validate_semantic_rules({"XX": "Standing and Participation Status"})
         self.assertIn("no longer exists", str(caught.exception))
 
 

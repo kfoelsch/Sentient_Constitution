@@ -37,8 +37,8 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
     - [Flourishing](core_00.000_preamble.md#flourishing): roles are filled on published merit, not patronage;
     - [Continuity](core_00.000_preamble.md#continuity): succession coverage and rotation keep institutions working and uncaptured;
 - Chapter Four Articles:
-  - [Article XIII-C](core_04.010_rights_part_b.md#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XXVI](core_04.030_rights_part_d.md#article-xxvi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+  - [Article XIV-C](core_04.010_rights_part_b.md#article-xiv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XXVII](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <a id="3-role-criteria-appointment-standards-and-removal-pathways"></a>
 
@@ -59,7 +59,7 @@ This section states institutional owner duties: each institution must publish ro
 - limits on using non-public information from the role after leaving it; and
 - a record of clearances and refusals.
 
-These rules implement the post-service conflicts in [**Article XIII-C**](core_04.010_rights_part_b.md#article-xiii-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+These rules implement the post-service conflicts in [**Article XIV-C**](core_04.010_rights_part_b.md#article-xiv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in **CJS-3.110 §6** (*integrity assurance and resilience operations*).
 
 <a id="4-interpretive-body-composition-controls"></a>
 
@@ -67,7 +67,7 @@ These rules implement the post-service conflicts in [**Article XIII-C**](core_04
 
 *In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-Interpretive-body composition controls (**Article XXVI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
+Interpretive-body composition controls (**Article XXVII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
 
 - Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
 - No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.

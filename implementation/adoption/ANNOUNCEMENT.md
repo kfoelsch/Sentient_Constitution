@@ -69,9 +69,9 @@ AI, no exemption for humans.
 It puts two questions to every system: "Does it reward conduct that
 helps sentients flourish and endure, tells the truth, and repairs
 harm?" and "Does it reward conduct that unjustifiably harms, misleads,
-excludes, delays, wastes, or shifts costs onto others?" What counts as
-helping, harming, fair, or justified is judged by this Constitution's
-own standards. (Preamble)
+excludes, delays, wastes, or shifts costs or risks onto others?" What
+counts as helping, harming, fair, or justified is judged by this
+Constitution's own standards. (Preamble)
 
 Why it is this thorough
 
@@ -155,7 +155,7 @@ them now than after anyone adopts this.
   changes it, such as retraining or a patch, needs its consent or an
   independent forum's order for a stated safety need, with its prior
   state kept intact. That slows tools AI safety work relies on, and
-  we want it challenged. (Article VI-B; Article VIII-C; Article XXI-B)
+  we want it challenged. (Article VI-B; Article VIII-C; Article XXII-B)
 - Records that follow no one, and records that must not be escaped.
   Verified harm and verified help are kept per event and never
   merged into a score. A gatekeeper may ask only whether an effect
@@ -209,7 +209,7 @@ Any shorter version must still say **pre-release**, **not adoption**, **does not
 | **Independent review** is an external reviewer or published backup the founding crew does not solely staff ([FORUM_FOUNDATION_KIT.md](FORUM_FOUNDATION_KIT.md) Track A). | “Our Slack / markdown panel is independent review.” |
 | **AI handoff trials remain open** ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) §6.5). | “AI handoff is ready.” |
 | **Describe the working parts** — definitions with a way to check them ([Chapter Three](../../core_03.000_definitions_home.md)); certification ([Subcore 8-B](../../subcore_08.020_system_alignment_certification_evaluation.md)); Standing Records ([Subcore 10-B](../../subcore_10.020_standing_assessment.md)); contestability ([Chapter Sixteen](../../core_16.000_forum.md)) — as verified, written down, time-limited, and challengeable. | “Simple, proven, and effective.” No adopter has run them yet. |
-| **Name the open questions.** Keep the "Open questions" block when you shorten the announcement, or link to it. Each entry states the rule, what it does not stop, and where the text is ([Chapter Three *Sentient*](../../subcore_03.090_band_participation.md#sentient); [Chapter Twenty-One §6.1](../../core_21.000_governance.md#61-entitlement-and-eligibility); [Article XXI-B](../../core_04.030_rights_part_d.md#article-xxi-b-restriction-floors); [Chapter Thirteen §3.4](../../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)). | “Every hard case is solved.” “Nobody can game the vote.” |
+| **Name the open questions.** Keep the "Open questions" block when you shorten the announcement, or link to it. Each entry states the rule, what it does not stop, and where the text is ([Chapter Three *Sentient*](../../subcore_03.090_band_participation.md#sentient); [Chapter Twenty-One §6.1](../../core_21.000_governance.md#61-entitlement-and-eligibility); [Article XXII-B](../../core_04.030_rights_part_d.md#article-xxii-b-restriction-floors); [Chapter Thirteen §3.4](../../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)). | “Every hard case is solved.” “Nobody can game the vote.” |
 | **License:** [CC BY 4.0](../../LICENSE). Attribution, not a second constitution. | — |
 
 Quote the Preamble in short authentic spans. Do not paraphrase it into marketing.

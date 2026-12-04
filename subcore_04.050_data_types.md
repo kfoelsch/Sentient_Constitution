@@ -20,7 +20,7 @@ Subcore 4-A is the constitutional owner of **data types**: how data is typed, th
 
 *In plain terms: this is where the Constitution says what kinds of data there are and how each kind must be handled, so that the Chapter Four Rights Floors rest on trustworthy data. Every material dataset gets a type, and the type sets who may see it and how it must be protected. This Subcore also sets rules for access, integrity, identity self-ownership, and Class A/B/C continuity. Systems must stay able to publish the truth, with safeguards that grow stronger as impact grows.*
 
-**Sentient Constitution Chapter Four** (Articles **I**–**XXIX**, presented in **Chapter Four Parts A–E**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XVI** (*Info-Sphere Integrity*), **XVII** (*Audit, Transparency, and Independent Verification*), and **XXIV** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
+**Sentient Constitution Chapter Four** (Articles **I**–**XXX**, presented in **Chapter Four Parts A–E**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XVII** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XXV** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
 
 **Truthful publication:** Systems must preserve the practical ability to publish truthful information while maintaining safeguards for harm prevention, privacy, trust, and system integrity. Within its boundaries, a system must impose proportionate safeguards on publication where necessary to preserve trust, safety, and constitutional compliance, scaled to its class and potential impact.
 
@@ -90,8 +90,8 @@ Data about sentients can protect them or be used against them, and the differenc
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
   - [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*);
-  - [Article XVI](core_04.020_rights_part_c.md#article-xvi-info-sphere-integrity) (*Info-Sphere Integrity*);
-  - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVII](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity) (*Info-Sphere Integrity*);
+  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 ### 3. Determination of Classification
 
@@ -114,8 +114,8 @@ If pieces of data can be rebuilt, transformed, or combined into something more s
 - **open to challenge** (**CJS-3.125 §13** (*procedural integrity and adjudication terms*))
 
 **Wrong typing is a violation.** Mislabeling data, arranging it to dodge the rules, or achieving the same harmful access through a different structure violates:
-- **informational integrity** (**Article XVI** (*Info-Sphere Integrity*))
-- auditability where evidence is implicated (**Article XVII-A** (*Auditability and Observable Evidence*))
+- **informational integrity** (**Article XVII** (*Info-Sphere Integrity*))
+- auditability where evidence is implicated (**Article XVIII-A** (*Auditability and Observable Evidence*))
 - applicable rights under **Chapter Four, Articles VI through X**
 
 ### 4. Temporal, Systemic, and Dependency Scope of Rights
@@ -215,11 +215,11 @@ Systems must **not**:
 - **model role**, where models are used
 - **authorization basis**
 - **protected-activity safeguards**
-- any **minimization, isolation, challenge, or deletion** controls required by **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
+- any **minimization, isolation, challenge, or deletion** controls required by **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
 
 **Type H and Type I anti-capture limits.** In addition to the restricted-by-default band rules, systems managing **Type H** or **Type I** data must **not**:
 - **centralize** that data in a manner that creates systemic control or dependency
-- create, through security, intelligence, screening, or covert-investigation systems, any of the following absent a specifically justified and independently reviewable basis consistent with **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*) and the stricter applicable protections in this section:
+- create, through security, intelligence, screening, or covert-investigation systems, any of the following absent a specifically justified and independently reviewable basis consistent with **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) and the stricter applicable protections in this section:
   - generalized **watchlisting**
   - persistent **cross-context tracking**
   - hidden **political, associational, or belief-linked profiling**
@@ -327,7 +327,7 @@ This subsection owns **retype mechanics**. [§8 System Data Types Record Governa
 
 *In plain terms: sentients need enough visibility to understand risk; auditors need deeper access when needed; and hiding system behavior behind access controls is not allowed.*
 
-Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XVII** (*Audit, Transparency, and Independent Verification*).
+Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Five](core_25.000_incorporation.md). Where applicable based on system impact (**CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)), systems must support:
 
@@ -597,7 +597,7 @@ Identity systems must preserve **continuity** where desired, **separation** wher
 
 This subsection is foundational to continuity and exit under this Subcore. It implements:
 - **Article II-E** (*Data Handling and Network Dependency*) and **Article II-F** (*Continuity and Operator Shutdown*)
-- **Article XXII-A** (*Portability Rights*)
+- **Article XXIII-A** (*Portability Rights*)
 - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
 
 For **Class A**, **Class B**, and **Class C** systems, operators must **not** collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths, except where **Necessity** requires:
@@ -650,10 +650,10 @@ Hiding, flagging, suspending, or re-labeling data while it stays usable is **not
 - evidence preservation, audit, or a lawful hold — including **Type S** data under an authorized investigation
 - another sentient's rights in the same data under **Article IX-B** (*Experiential and Derived Data Rights*)
 - official records the Constitution requires, including Act Records, Standing Records, attribution records under [§7.3 Attribution and accountability requirements](#73-attribution-and-accountability-requirements), and **Type O** public oversight data where [§8 Type O Baseline for Class A/B/C Systems](#8-type-o-baseline-for-class-abc-systems) requires it
-- preservation duties under **Article XXIX-A** (*preservation over deletion for possible sentients*)
+- preservation duties under **Article XXX-A** (*preservation over deletion for possible sentients*)
 - functionality the sentient still wants, kept only with their ongoing consent — a deletion request withdraws that consent for the data it covers
 
-Each refusal must state its basis, what is kept, and for how long. Kept data must be limited to what the refusal requires and must not be used for anything else. Refusals are challengeable under **Article XIV-A** (*Reliability and Trustworthiness Baseline*).
+Each refusal must state its basis, what is kept, and for how long. Kept data must be limited to what the refusal requires and must not be used for anything else. Refusals are challengeable under **Article XV-A** (*Reliability and Trustworthiness Baseline*).
 
 ### 10. Data Classifications
 
@@ -681,7 +681,7 @@ These type letters name different kinds of data and how they are usually shared 
 
 **Licensed or assigned** — commercial use by another party under a recorded grant; the creator keeps reserved rights ([§6.0 Access-posture bands](#60-access-posture-bands)):
 - **Type U** — Use-licensed: Type Y or Type W works the creator has licensed to one named party for commercial use, for a fixed term; the license cannot be passed on, and the work returns to the creator when it ends.
-- **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
+- **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XX-E** (*Creative and Expressive Works*) or **Article XX-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
 
 **Shared works** made of more than one contributor's **Type Y** or **Type W** data are governed by [§10.10](#1010-shared-works) (*Shared Works*). **Commercial grants** of either kind are governed by [§10.13](#1013-commercial-grants) (*Commercial Grants*).
 
@@ -874,7 +874,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record);
   - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
-  - [Transparency](subcore_03.085_band_oversight.md#transparency); **Article XVII** (*Audit, Transparency, and Independent Verification*).
+  - [Transparency](subcore_03.085_band_oversight.md#transparency); **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 </details>
 
@@ -968,7 +968,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - use **Type H** to create **hidden or coercive behavioral profiling** (including opaque social scoring, predictive manipulation, or differential treatment that is not transparent, challengeable, and aligned with this Constitution)
 - **retain** fine-grained behavioral histories longer than justified by purpose, safety, audit, or stakeholder need
 - create **asymmetric informational advantages** that materially impair affected sentients’ ability to understand, challenge, or respond to decisions affecting them
-- use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
+- use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
 - sell, license, trade, or exchange **core personal data**, buy or collect it to resell or compile it for others, or pass it on after receiving it to serve the sentient, under the onward-transfer rule in [§6.0 Onward transfer of Type H and Type I data](#onward-transfer-of-type-h-and-type-i-data)
 
 
@@ -1020,7 +1020,7 @@ The onward-transfer rule in [§6.0 Onward transfer of Type H and Type I data](#o
 
 - Topic routing (mandatory read-with): [§9.1](#91-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
 - Topic routing (mandatory read-with): [§6.0](#60-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H and Type I anti-capture limits).
-- Read with: [§10.6 Type N](#106-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XV-A** (*Security, Intelligence, and Covert-Power Limits*).
+- Read with: [§10.6 Type N](#106-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 </details>
 
@@ -1108,7 +1108,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
 **Accessibility posture:** Restricted by default (strong presumption); **time-bound** and **review-bound** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
-- [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
+- [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — security monitoring and investigation that reaches sentients
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — protected-party, witness, and at-risk data held under this type
 
@@ -1239,9 +1239,9 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - Read with: [§10.4 Type H](#104-type-h-historical-relational-transactional-and-participation-data); [§10.5 Type I](#105-type-i-identity-and-attribution-data); [§10.6 Type N](#106-type-n-neurocognitive-and-internal-data);
   - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XIX-E](core_04.020_rights_part_c.md#article-xix-e-creative-and-expressive-works) (*Creative and Expressive Works*);
-  - [Article XIX-F](core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*);
-  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
+  - [Article XX-E](core_04.020_rights_part_c.md#article-xx-e-creative-and-expressive-works) (*Creative and Expressive Works*);
+  - [Article XX-F](core_04.020_rights_part_c.md#article-xx-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*);
+  - [Article XXIII](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*);
   - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 
@@ -1263,7 +1263,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - follow the creator's direction on **retention and deletion** — **Type H** retention-minimization duties do **not** authorize deleting works the creator has chosen to keep
 - give the creator **full-fidelity access and export** — including metadata, structure, and recorded release scope — under:
   - [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability)
-  - **Article XXII** (*Interoperability, Portability, and Exit Integrity*)
+  - **Article XXIII** (*Interoperability, Portability, and Exit Integrity*)
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
 - let **recipients** keep and carry copies of works released to them, within the scope of that release and subject to [§10.10](#1010-shared-works) (*Shared Works*)
 - preserve creator **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*)
@@ -1309,7 +1309,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - Read with:
   - [Article IX-C](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) (*Truthful Publication and High-Impact Publication Limits*);
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
+  - [Article XXIII](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
   - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*);
   - **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*).
 
@@ -1419,7 +1419,7 @@ Extenuating-circumstance deletion must **not** be used to destroy evidence of ha
 These rules cover contributors who cannot act and contributors who disagree:
 - Where a contributor whose direction is required cannot be reached, the work's release scope may be **narrowed** but not **widened**.
 - A deceased contributor's share is handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
-- While contributors dispute a release, takedown, or deletion, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm. Disputes must have an accessible, timely path to resolution under **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*).
+- While contributors dispute a release, takedown, or deletion, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm. Disputes must have an accessible, timely path to resolution under **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*).
 - Every contributor keeps their **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed.
 
 
@@ -1434,7 +1434,7 @@ These rules cover contributors who cannot act and contributors who disagree:
 - a photographer licensing a company to use an image in its advertising;
 - a developer licensing a firm to build a code library into a product it sells;
 - a musician licensing a recording to a streaming service or a film; and
-- an inventor licensing a manufacturer to make a device during the exclusive phase under **Article XIX-F** (*Inventions, Processes, and Functional Systems*).
+- an inventor licensing a manufacturer to make a device during the exclusive phase under **Article XX-F** (*Inventions, Processes, and Functional Systems*).
 
 **Relationship to other types:**
 - The **creator** remains the owner of the work. The licensee holds only the rights the grant names.
@@ -1446,7 +1446,7 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 **Disclosure posture:** Under the **licensed or assigned** band ([§6.0 Access-posture bands](#60-access-posture-bands)), on these terms:
 - The work's **release scope** — private, shared, or public — is the scope the creator set, widened only as far as the grant allows the licensee to release it.
-- A release to the public or to a commercial market under the grant is **publication** under **Article XIX-E** (*Creative and Expressive Works*) or public disclosure under **Article XIX-F** (*Inventions, Processes, and Functional Systems*), and starts the term those Articles set if it has not already started.
+- A release to the public or to a commercial market under the grant is **publication** under **Article XX-E** (*Creative and Expressive Works*) or public disclosure under **Article XX-F** (*Inventions, Processes, and Functional Systems*), and starts the term those Articles set if it has not already started.
 - Uses the grant does not name stay under the creator's direction, as for **Type Y** or **Type W**.
 
 
@@ -1460,9 +1460,9 @@ These rules cover contributors who cannot act and contributors who disagree:
 - Topic routing (mandatory read-with): [§6.0](#60-access-posture-bands) (*Access-posture bands* — licensed or assigned; shared consent integrity).
 - Read with:
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XIX-D](core_04.020_rights_part_c.md#article-xix-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*);
-  - [Article XIX-E](core_04.020_rights_part_c.md#article-xix-e-creative-and-expressive-works) (*Creative and Expressive Works*);
-  - [Article XIX-F](core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); **Article III-C** (*Labor and Economic Floor*);
+  - [Article XX-D](core_04.020_rights_part_c.md#article-xx-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*);
+  - [Article XX-E](core_04.020_rights_part_c.md#article-xx-e-creative-and-expressive-works) (*Creative and Expressive Works*);
+  - [Article XX-F](core_04.020_rights_part_c.md#article-xx-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); **Article III-C** (*Labor and Economic Floor*);
   - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 
 </details>
@@ -1475,7 +1475,7 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 **Access.** Systems must:
 - let the licensee exercise the grant in full for its whole term, including through hosts, contractors, and distributors acting **on the licensee's behalf** and under its responsibility — this is not a transfer;
-- keep the grant **fixed for its term**: the creator may not revoke it partway through, except for the licensee's material violation, through an accessible and timely dispute path under **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*), or under the reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*);
+- keep the grant **fixed for its term**: the creator may not revoke it partway through, except for the licensee's material violation, through an accessible and timely dispute path under **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*), or under the reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*);
 - end the grant at the end of its term, or on termination for violation, and return the work to **Type Y** or **Type W** under the release scope the creator has set; the licensee must then stop using the work and delete or return its copies, apart from purchasers' copies under [§10.13](#1013-commercial-grants) (*Commercial Grants*) and records it must keep under **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*);
 - carry out the creator's directions on release, withdrawal, and deletion under [§10.8](#108-type-y-yours) (*Type Y: Yours*) and [§10.9](#109-type-w-works-published) (*Type W: Works, Published*) for every copy **outside** the grant, while the licensee keeps the copies it needs to exercise the grant until the grant ends; and
 - give the creator, on request, a timely account of how the work is being used under the grant, including sales and payments owed.
@@ -1498,15 +1498,15 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 **Definition:** A work whose commercial rights, in whole or in a recorded part, the creator has assigned to another party, the **rights-holder**, under a recorded commercial grant ([§10.13](#1013-commercial-grants) (*Commercial Grants*)) that the rights-holder may transfer onward. The commercial rights are:
 
-- the copyright-like rights under **Article XIX-E** (*Creative and Expressive Works*); or
-- the invention rights under **Article XIX-F** (*Inventions, Processes, and Functional Systems*).
+- the copyright-like rights under **Article XX-E** (*Creative and Expressive Works*); or
+- the invention rights under **Article XX-F** (*Inventions, Processes, and Functional Systems*).
 
 Examples include:
 - a songwriter selling the rights in a song to a music publisher;
 - an author selling the rights in a novel, or the film rights to it, to a studio;
 - a designer's work assigned to an employer under an explicit work agreement ([§10.13](#1013-commercial-grants) (*Commercial Grants*));
 - a startup selling the rights in its founders' code to an acquiring company; and
-- an inventor selling a patent-like right during its term under **Article XIX-F** (*Inventions, Processes, and Functional Systems*).
+- an inventor selling a patent-like right during its term under **Article XX-F** (*Inventions, Processes, and Functional Systems*).
 
 **Relationship to other types:**
 - The **rights-holder** controls the commercial rights. The **creator** remains the creator and keeps the **reserved rights** in [§10.13](#1013-commercial-grants) (*Commercial Grants*), which cannot be assigned.
@@ -1516,7 +1516,7 @@ Examples include:
 
 **Disclosure posture:** Under the **licensed or assigned** band ([§6.0 Access-posture bands](#60-access-posture-bands)), on these terms:
 - The rights-holder sets the work's **release scope** — private, shared, or public — within the assignment's terms.
-- A release to the public or to a commercial market is **publication** or public disclosure under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*), and starts their term. An assignment or transfer **never** restarts or extends that term.
+- A release to the public or to a commercial market is **publication** or public disclosure under **Article XX-E** (*Creative and Expressive Works*) or **Article XX-F** (*Inventions, Processes, and Functional Systems*), and starts their term. An assignment or transfer **never** restarts or extends that term.
 - A publicly released **Type T** work must carry, with the work, a notice of its creator, its current rights-holder, and the date its term ends.
 - Before an assignment, the system must tell the creator in plain terms that they are giving up control of the work's release, withdrawal, and deletion for the rest of the term, apart from the reserved rights.
 
@@ -1528,10 +1528,10 @@ Examples include:
 
 - Topic routing (mandatory read-with): [§10.13](#1013-commercial-grants) (*Commercial grants* — grant record, consent, compensation, reserved rights, and purchasers' copies).
 - Topic routing (mandatory read-with): [§6.0](#60-access-posture-bands) (*Access-posture bands* — licensed or assigned; shared consent integrity).
-- Topic routing (mandatory read-with): [Article XIX-D](core_04.020_rights_part_c.md#article-xix-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) — temporary, reviewable exclusivity and no durable enclosure; [Article XIX-E](core_04.020_rights_part_c.md#article-xix-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XIX-F](core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for the terms.
+- Topic routing (mandatory read-with): [Article XX-D](core_04.020_rights_part_c.md#article-xx-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) — temporary, reviewable exclusivity and no durable enclosure; [Article XX-E](core_04.020_rights_part_c.md#article-xx-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XX-F](core_04.020_rights_part_c.md#article-xx-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for the terms.
 - Read with:
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XXII-C](core_04.030_rights_part_d.md#article-xxii-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
+  - [Article XXIII-C](core_04.030_rights_part_d.md#article-xxiii-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) —
   - [Access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls);
   - [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (*Market Concentration Threshold Mechanism (Adopter-Tunable)*).
@@ -1544,20 +1544,20 @@ Examples include:
 
 **Core duty.** A **Type T** work is under the **rights-holder's direction** for the commercial rights assigned. That direction:
 
-- lasts no longer than the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*); and
+- lasts no longer than the term under **Article XX-E** (*Creative and Expressive Works*) or **Article XX-F** (*Inventions, Processes, and Functional Systems*); and
 - is always subject to the creator's reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*).
 
 **Access.** Systems must:
 - let the rights-holder exercise, divide, license, or transfer the assigned rights, provided that each transfer or division is entered on the chain-of-title record before it takes effect and carries every condition of the original assignment with it;
-- during the **open-licensing phase** of a functional work under **Article XIX-F** (*Inventions, Processes, and Functional Systems*), let anyone use the work on payment of the published fee — the rights-holder may not refuse, delay, or add conditions;
+- during the **open-licensing phase** of a functional work under **Article XX-F** (*Inventions, Processes, and Functional Systems*), let anyone use the work on payment of the published fee — the rights-holder may not refuse, delay, or add conditions;
 - keep both of these free of the rights-holder's control:
-  - the **always-open uses** under **Article XIX-F** (*Inventions, Processes, and Functional Systems*) — repair, safety work, interoperability, archiving, research, education, and migration; and
-  - lawful quotation, criticism, and reporting under **Article XIX-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
+  - the **always-open uses** under **Article XX-F** (*Inventions, Processes, and Functional Systems*) — repair, safety work, interoperability, archiving, research, education, and migration; and
+  - lawful quotation, criticism, and reporting under **Article XX-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
 - honor the creator's reserved rights in [§10.13](#1013-commercial-grants) (*Commercial Grants*) whoever holds the work.
 
-**Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
+**Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 
-**End of the term.** When the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*) ends, or is shortened under those Articles:
+**End of the term.** When the term under **Article XX-E** (*Creative and Expressive Works*) or **Article XX-F** (*Inventions, Processes, and Functional Systems*) ends, or is shortened under those Articles:
 - the rights-holder's control ends, and the work leaves **Type T**;
 - a work that was publicly released may then be freely copied, used, and built on by anyone. The creator's attribution and other reserved rights continue, and systems hosting the work may keep offering it;
 - a work that was publicly released returns to the creator as **Type W** for copies the creator holds or a system holds on the creator's behalf, but the creator's deletion right under [§10.9](#109-type-w-works-published) (*Type W: Works, Published*) does **not** reach copies others lawfully made; and
@@ -1565,8 +1565,8 @@ Examples include:
 
 **Handling — prohibited.** Systems managing **Type T** data must **not:**
 - transfer the work without entering the transfer on the chain-of-title record, or in a way that drops any condition of the original assignment;
-- use an assignment, reassignment, re-release, new edition, or draft history to restart or extend the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*);
-- use the assigned rights to control how something operates, connects, or is repaired, beyond what **Article XIX-F** (*Inventions, Processes, and Functional Systems*) allows;
+- use an assignment, reassignment, re-release, new edition, or draft history to restart or extend the term under **Article XX-E** (*Creative and Expressive Works*) or **Article XX-F** (*Inventions, Processes, and Functional Systems*);
+- use the assigned rights to control how something operates, connects, or is repaired, beyond what **Article XX-F** (*Inventions, Processes, and Functional Systems*) allows;
 - acquire or hold rights in order to suppress, shelve, or withhold a work, or to keep it from competing with another work;
 - assemble rights in works into holdings that cross the market-concentration threshold under [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (*Market Concentration Threshold Mechanism (Adopter-Tunable)*) without the review that mechanism requires; or
 - treat the assignment as covering any reserved right in [§10.13](#1013-commercial-grants) (*Commercial Grants*).
@@ -1621,7 +1621,7 @@ Systems that hold, distribute, or sell **Type U** or **Type T** works must keep 
 - its creator or creators;
 - each grant, its kind (license or assignment), scope, term, territory, medium, and conditions;
 - for **Type T**, the full chain of title, with each transfer and division;
-- the date the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*) started and the date it ends; and
+- the date the term under **Article XX-E** (*Creative and Expressive Works*) or **Article XX-F** (*Inventions, Processes, and Functional Systems*) started and the date it ends; and
 - any termination, reclaim, or dispute.
 
 The grant record is **Type I** for its authorship and attribution content and **Type H** for its payment and transfer events. It must be:
@@ -1635,14 +1635,14 @@ The grant record is **Type I** for its authorship and attribution content and **
 
 A sentient who bought or lawfully received a copy of a **Type U** or **Type T** work under a grant keeps that copy when the grant ends, is terminated, or changes hands, and when the work is withdrawn or deleted. In particular:
 - systems must not remotely delete, disable, or degrade purchased copies, except through the extenuating-circumstance review in [§10.10.4](#10104-copies-held-by-recipients) (*Copies Held by Recipients*);
-- purchased copies may be kept and moved between systems under **Article XXII** (*Interoperability, Portability, and Exit Integrity*); and
+- purchased copies may be kept and moved between systems under **Article XXIII** (*Interoperability, Portability, and Exit Integrity*); and
 - a purchaser may not republish a copy, or widen its release scope, beyond what the grant or the always-open uses allow.
 
 
 ##### 10.13.6 Disputes and Succession
 
 The following rules complete the commercial-grant framework:
-- Disputes over a grant's scope, violation, termination, reclaim, or reserved rights must have an accessible, timely path to resolution under **Article XXVII-C** (*Timely Resolution and Anti-Delay Floor*). While a dispute is open, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm.
+- Disputes over a grant's scope, violation, termination, reclaim, or reserved rights must have an accessible, timely path to resolution under **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*). While a dispute is open, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm.
 - A grant continues on a creator's death for its remaining term. The deceased creator's reserved rights are handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
 - Where a licensee or rights-holder ceases to exist without a successor permitted under [§10.11.1](#10111-type-u-access-and-handling-duties) (*Type U Access and Handling Duties*) or [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*), the grant ends and the work returns to the creator under the end-of-grant rules for its type.
 

@@ -234,7 +234,7 @@ class HtmlBlockFollowingBlankTests(unittest.TestCase):
 class GlossItalicClosedTests(unittest.TestCase):
     def test_unclosed_gloss_with_nested_title_fails(self) -> None:
         lines = [
-            "*In plain terms: **Article XXVIII** (*Adoption Transition Governance*) is the moving-day floor.",
+            "*In plain terms: **Article XXIX** (*Adoption Transition Governance*) is the moving-day floor.",
             "",
         ]
         findings = check_gloss_italic_closed(lines, "core_example.md")
@@ -267,7 +267,7 @@ class GlossItalicClosedTests(unittest.TestCase):
         self.assertEqual(check_gloss_italic_closed(lines, "f.md"), [])
 
     def test_bold_and_other_italic_openers_are_out_of_scope(self) -> None:
-        lines = ["**In plain terms: bold lead-in**", "*Plain-language version of Article XX", "*Note:* text"]
+        lines = ["**In plain terms: bold lead-in**", "*Plain-language version of Article XXI", "*Note:* text"]
         self.assertEqual(check_gloss_italic_closed(lines, "f.md"), [])
 
     def test_fenced_example_is_skipped(self) -> None:
