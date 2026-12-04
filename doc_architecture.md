@@ -1817,4 +1817,23 @@ I did not add the proposed lexical guardrail requiring risk-based restrictions t
 
 Committed on branch `work`.
 
+**One thousand two hundred and fifty-fifth move (a Public Risk Office, independent of the Public Information Office; 2026-12-04).** Decision (custodian, asked in session: "I think that we want a Public Risk Office, which needs to be independent from the PIO. If you agree, please draft.", and then "Well done. Please merge", which confirmed the six choices below as drafted).
+
+**Why.** Move 1254 put risk to others at the center, but no body watched present risk across every field from outside the bodies that carry it. Forums and locks act after a filing or a violation finding, the Public Stewardship Office looks decades ahead, and each actor assesses its own risk. The office is kept apart from the Public Information Office because risk warnings name bodies and lead to action, and pressure on them must not reach the official statistics; because data given for statistics must never be used to single anyone out; because each office tests the other (past warnings are scored against the Public Information Office's outcome data); and because one office holding both the official numbers and the official warnings would be a prime target for capture.
+
+**What changed:**
+- **New Subcore 7-E** (*Public Risk Office*), `subcore_07.050_public_risk_office.md`, an Independent Body under Chapter Seven §3, with nine sections: purpose; why it exists and why apart from the Public Information Office; independence (separate decision-makers, money and release calendars, no personal data from statistics, no stake in or funding from those it watches, cooling-off under Article XIV-C, no removal for a warning); watching and assessing risk under Chapter Two §4.1; the Public Risk Register, warnings and urgent warnings, the chance to answer before naming, the duty of those named to respond, and saying when a feared risk is small; referral to Technical Forum Domains, to the Subcore 9-E §3.4.2 route, to other forums, to certifiers, to practice-license issuers including the issuer of last resort, and to the Public Stewardship Office; limits on its power; working with the other offices; and records, track record, audit, challenge and scaling.
+- **Wiring:** Chapter Seven §4 lists the office with five guarantees and groups its offices under two labels (selections and decisions; evidence and risk), and its placement block and Trace list Subcore 7-E. Subcore 7-D §1 states the separation and adds risk warnings to what it does not do. Subcore 7-C §1 states the split by horizon. Chapter Twenty-One §5 lists *Present risk* among the bodies whose work the governing authority uses. Subcore 9-E §3.4.2 adds the office to who may file evidence that new material authority risks irreversible or catastrophic harm. Chapter Two §4.1 gains a *Watched in public* item and a Trace link. The reading chain (footers, `tools/footer_audit.py`) and `tools/architecture/chapter_numbers.json` include the new file.
+- **Tests:** three regression scenarios, `RS-CH2-RISK-005` to `-007`, all draft: census data refused to the risk office; an urgent warning on a grid operator that the office cannot turn into an order; and a scooter ban where the office finds the claimed risk small, followed by a funding cut that counts as interference.
+
+**Choices confirmed by the custodian:**
+- the split with the Public Stewardship Office at the first outlook horizon (5 years);
+- the duty of a public body, or a system or Institution of Class C or higher, named in a warning to respond in public, with default windows of thirty days, or seven for an urgent warning;
+- routine watching of public bodies and Class C or higher, and of others only on a credible signal;
+- adding the office to who may file under Subcore 9-E §3.4.2;
+- that whether going ahead against a warning counts under Subcore 12-A §3.9 is left to the forum; and
+- no naming of an individual sentient, except one who alone runs an activity carrying a material risk at scale to others.
+
+**Effect on a rule:** new body and new rules. New musts fall on the office (register, warnings, chance to answer, track record, separation from the Public Information Office), on the Public Information Office (no personal data from statistics passed to the office), on named bodies (public response within the windows above), and on receiving bodies (a published answer to each referral). Who may file under Subcore 9-E §3.4.2 is wider. The office gains no power to lock, halt, license, order or punish. No existing threshold or interval changes. Committed on branch `work`.
+
 **Next file:** [README.md](README.md)

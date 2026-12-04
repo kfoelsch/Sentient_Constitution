@@ -25,6 +25,7 @@
 - [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*What Makes a Body Independent*) protects the office from direction and sets its funding, privacy, and review safeguards.
 - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics; neither directs its findings.
 - The [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) keeps the electorate roll. A census is a statistical count, not that roll.
+- The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches and warns of risks to others. It is a separate Independent Body: the two offices share no decision-makers or funding, neither directs the other, and this office does not pass it personal data collected for statistics, research, or the census. It may use this office's published statistics, and its past warnings are scored against this office's outcome data.
 
 **Chapter scope:** The office:
 
@@ -36,7 +37,7 @@
 - plans and conducts a recurring census through its Office of the Census (§6 *Office of the Census*); and
 - reports on its work and provides routes to audit and challenge (§7 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not decide policy, voting entitlement, legal status, sentience status, standing, or a forum matter. It does not maintain the electorate roll, and the census is not a condition of rights or standing.
+**Out of scope:** The office does not decide policy, voting entitlement, legal status, sentience status, standing, or a forum matter. It does not maintain the electorate roll or issue risk warnings, and the census is not a condition of rights or standing.
 
 <a id="2-why-the-public-information-office-exists"></a>
 ### 2. Why the Public Information Office Exists
@@ -176,4 +177,4 @@ Independent audit and challenge follow [Chapter Seven §3 What Makes a Body Inde
 
 **Previous file:** [subcore_07.030_public_stewardship_office.md](subcore_07.030_public_stewardship_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.050_public_risk_office.md](subcore_07.050_public_risk_office.md)

@@ -54,6 +54,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.040_public_information_office.md](subcore_07.040_public_information_office.md)
+**Previous file:** [subcore_07.050_public_risk_office.md](subcore_07.050_public_risk_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)
