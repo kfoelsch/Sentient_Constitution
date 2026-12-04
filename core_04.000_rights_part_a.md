@@ -245,7 +245,7 @@ The Rights Floor is the same for every sentient, including one with a verified v
   - the least restrictive measure that works, with explicit duration limits, a review schedule, and conditions for restoring liberty;
   - the [conditions of custody](core_04.030_rights_part_d.md#xx-b-conditions-of-custody): the restricted sentient keeps care, counsel, speech and redress, contact with family and trusted contacts, and a path back;
   - the [suspension](core_04.030_rights_part_d.md#xx-b-suspension) floor wherever a restriction stops a sentient's experience and decision-making;
-  - imprisonment where verified violence makes it necessary to protect others, and never deprivation of life as a justice measure.
+  - the lightest measure that protects others from verified violence or danger, house arrest before imprisonment, and never deprivation of life as a justice measure.
 - **What every restriction must meet:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-justice-after-verified-violation) (*Justice After Verified Violation*) and the joint requirements of **Article XXI-B** (*Restriction Floors*): material safety necessity, proportionate restitution or remediation, rehabilitation where feasible, and evidence anyone can audit.
 - **No back door:**
   - Closing a gated pathway may not be used to cut off the protections in the first provision of this list.
@@ -1171,7 +1171,7 @@ This Article sets out the right to rest, the rules that keep it from being defea
   - [**Article III-A** (*Survival*)](#article-iii-a-survival) for safe food, water, and other essentials;
   - [**Article III-B** (*Bodily-Maintenance and Healthcare Access*)](#article-iii-b-bodily-maintenance-and-healthcare-access) and [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions);
   - **Article VI-D** (*Accessibility*), **Article XIV-B** (*Right to Redress and Remedy*), and **Article VII-A** (*Self-Ownership of Body*);
-  - **Article XI-B** (*Expression*) for the line between compelled speech and Commercial Compliance, and **Article XI-F** (*Institutional Formation and Business Creation*) for practice licence and practice clearance;
+  - **Article XI-B** (*Expression*) for the line between compelled speech and Commercial Compliance, and **Article XI-H** (*Practice Licenses and Practice Clearances*) for practice license and practice clearance;
   - **Article XIX-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) for proprietary detail.
 </details>
 
@@ -1247,7 +1247,7 @@ This Article sets out the safe-products floor, the information floor, the duty t
 
 This Article states **constitutional floors** for equal educational access and sentient-centered education capability under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** sentients retain equal, practical access to learning that develops meaningful agency, self-determination, and dignified participation — including problem-solving, epistemic discernment, cooperative reasoning, and system literacy — not formal credentialing alone.
+- **Flourishing:** sentients retain equal, practical access to learning that develops meaningful agency, self-determination, and dignified participation — including problem-solving, risk minimization, epistemic discernment, cooperative reasoning, and system literacy — not formal credentialing alone.
 - **Continuity:** equal access and capability-building protections remain durable across changing systems and competencies, with lifelong and adaptive learning paths that prevent imposed obsolescence, lock-in, or quiet nullification of agency.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
@@ -1339,7 +1339,12 @@ This Article sets out the right to capability-building education:
   - dignified participation;
   - safe, effective use of shared systems.
   
-  Those capabilities include problem-solving capacity, epistemic discernment, cooperative reasoning, and system literacy.
+  Those capabilities include:
+  - problem-solving capacity;
+  - risk minimization, which means recognizing foreseeable harm to oneself and others, weighing it, preventing and containing it, and taking responsibility for risks placed on others;
+  - epistemic discernment;
+  - cooperative reasoning; and
+  - system literacy.
 #### Article IV-C: Lifelong and Adaptive Learning and Contestability
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

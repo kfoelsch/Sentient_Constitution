@@ -138,7 +138,9 @@ Every verified violation must be tested for two parallel correction outputs, rem
   - substitute safeguards where literal repair is impossible; or
   - comparable redress for affected sentients and interests.
 
-Remedy also follows these three rules:
+Remedy also follows these four rules:
+
+- **Those exposed but not yet harmed:** where a verified violation put sentients in material danger, remedy includes notice of the danger, monitoring for its effects, and the reasonable cost of protecting themselves from it, whether or not harm has followed. It is not compensation for a harm that has not happened.
 
 - **Priority:** Put affected parties and practical restoration first, ahead of reputation repair, institutional convenience, or ordinary administrative order.
 - **Interim protection:** If waiting would likely defeat remedy, prolong dependency harm, destroy evidence, or let harm continue, lawful interim steps must be considered, and each must be ordered or rejected on the Standing Record.
@@ -210,6 +212,7 @@ A **standing lock** is a prevention and risk-reduction measure. It blocks or lim
 - **stakeholder-participation** pathways;
 - care and stewardship pathways, as [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock) sets them out;
 - financial-authority pathways, as [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock) sets them out;
+- risk-authority pathways, as [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock) sets them out;
 - creation, reach, scale, and capability pathways, as [§4.4.7 Capacity Locks](#447-capacity-locks) sets them out; and
 - expression-conduct pathways, as [§4.4.8 Expression Locks](#448-expression-locks) sets them out.
 
@@ -253,6 +256,10 @@ Apply the special lock whose trigger is met. Each is set out in [§4.5 Special L
   - It closes authority over other sentients' or the public's money, and unsupervised access to it.
   - It does not reach the subject's own earning, holding, spending, saving, or borrowing, or what the subject needs to live.
   - Inability to repay does not keep it in place, and repayment does not lift it by itself.
+- **Risk Authority Standing Lock:** the trigger is a verified violation finding of one failure or more in handling a material risk to others, where others were materially harmed or put in material danger.
+  - It closes every position that influences how material risks at scale to others are managed, in any field, and any expansion of such risk-taking, and it reduces what the subject runs to a safe scale by default.
+  - It attaches to a sentient or to an Operating Party, on its own conduct.
+  - It lasts in proportion to the risk mismanaged, by class, and twice as long where the failure continued after notice. It does not reach honest error.
 
 <a id="324-purpose-of-a-lock"></a>
 ##### 3.2.4 Purpose of a Lock
@@ -605,6 +612,8 @@ This rule fills the attachment fields as follows:
 - **Corrective conditions:** when the harm is material, negligence or neglect must be treated as real duty failure—not brushed off as a paperwork mistake.
 - **Review route and reassessment:** if it is still unclear whether the same neglect will happen again, that uncertainty itself counts as risk under [§4.1 Definition and Attachment](#41-definition-and-attachment). Incomplete recurrence evidence is not a reason to leave a sensitive gated pathway open.
 
+Negligence in handling a material risk to others also triggers the [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock) where its own terms are met.
+
 The rest of this subsection says what counts as negligence and as feasible capacity, and how the rule works inside and outside an institution or system. The test is the same in both settings: duty, clear expectation, capacity, and care. The settings differ in who set the conditions the sentient worked under.
 
 - **Negligence:** failing to take the care that a sentient in the same position, with the same duty and the same capacity, would reasonably take to avoid a foreseeable material harm.
@@ -742,7 +751,7 @@ This rule fills the attachment fields as follows:
 <a id="445-coercive-or-liberty-restricting-safeguards"></a>
 ##### 4.4.5 Coercive or Liberty-Restricting Safeguards
 
-*In plain terms: detention and other liberty restrictions are not locks. They need full process protections, and imprisonment is required where verified violence makes it necessary to protect others.*
+*In plain terms: detention and other liberty restrictions are not locks. They need full process protections, and the lightest measure that protects others from violence or danger is used: house arrest before prison, and prison as a last resort.*
 
 This rule fills the attachment fields as follows:
 
@@ -755,10 +764,10 @@ This rule fills the attachment fields as follows:
   - Full criminal-process or equivalent constitutional protections apply before the restriction.
   - These process protections apply whenever liberty is restricted; they do not by themselves create a conviction.
 - **Review route and reassessment:** the same process protections govern challenge, narrowing, and lifting; recurrence uncertainty and isolation from risk factors apply under [§4.1 Definition and Attachment](#41-definition-and-attachment).
-- **Required imprisonment for verified violence:** Imprisonment is a liberty-restricting measure, not a standing lock. It is recorded with the same attachment fields as a lock ([§4.1 Definition and Attachment](#41-definition-and-attachment)). Sentients who commit verified violence or pose a continuing threat of violence must be imprisoned when imprisonment is necessary to protect others from further harm. This implements the imprisonment floor in [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors).
-  - This applies to sentients who refuse rehabilitation offered on fair terms, and where less-restrictive protective measures cannot satisfy material safety necessity.
-  - Imprisonment must satisfy the **Article XXI-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXI-B** (*Restriction Floors*) requires of every justice measure.
-  - Substituting deprivation of life, or failing to impose imprisonment where this provision requires it, is non-compliant.
+- **Restraint to protect others:** for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, restraint of movement follows the measures in [**Article XXI-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxi-b-restriction-floors), *Restraint to protect others*, lightest first: locks, conditions, and supervision; then house arrest; then imprisonment as a last resort. The lightest measure that protects others must be used where restraint is necessary.
+  - A refusal of rehabilitation offered on fair terms is weighed in deciding which measure protects others. It does not by itself call for imprisonment.
+  - House arrest and imprisonment must satisfy the **Article XXI-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXI-B** (*Restriction Floors*) requires of every justice measure.
+  - Using a heavier measure than is needed, failing to use one that is needed, or substituting deprivation of life is non-compliant.
   - Imprisonment for verified anti-constitutional misconduct is specialized in [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) and uses the same attachment fields.
 
 <a id="446-influence-pathway-locks"></a>
@@ -842,11 +851,11 @@ The four locks fill the gated-pathway and risk fields as follows:
   - **Limits:** the stated level is never below what survival-critical access, ordinary livelihood, and operating without degradation require. Governing, controlling, or owning authority in an institution or enterprise stays with the [§4.5.3 Institutional Authority Standing Lock](#453-institutional-authority-standing-lock) on its own integration record, and **Chapter Two §11** (*Market Structure*) non-concentration rules apply independently.
   - **For example:** a sentient who ran a network of false accounts is limited in the accounts and automated agents it may control; a sentient whose violation depended on many running copies is limited in the computing resources it may acquire.
 - **Capability Lock:**
-  - **Gated pathway:** acquiring named new capabilities that would restore the verified risk: weapons, licences and clearances, named tools, and named augmentations or self-modifications.
+  - **Gated pathway:** acquiring named new capabilities that would restore the verified risk: weapons, licenses and clearances, named tools, and named augmentations or self-modifications.
   - **Finding:** a violation enabled by a capability the sentient acquired or used to cause the harm or to defeat a safeguard.
   - **Risk:** the sentient regaining the means of the same harm.
   - **Limits:** this lock does not remove or alter a capability the sentient already holds in body or mind. It does not reach healthcare, repair, maintenance, or accessibility under **Article III-B** (*Bodily-Maintenance and Healthcare Access*) and **Article VI-D** (*Accessibility*), or learning and education under **Article IV** (*Right to Sentient-Centered Education*).
-  - **For example:** a weapons prohibition; a revoked practice licence; a bar on acquiring a named class of tools or a named augmentation.
+  - **For example:** a weapons prohibition; a revoked practice license; a bar on acquiring a named class of tools or a named augmentation.
 
 <a id="448-expression-locks"></a>
 ##### 4.4.8 Expression Locks
@@ -907,7 +916,7 @@ These eight are the only special locks. The following fact families do not creat
 
 For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Twenty separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). Only a final ACMD triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock). Verified obstruction *conduct* is different from [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) as a structural condition.
 
-This subsection has eight locks:
+This subsection has nine locks:
 
 - [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock);
 - [§4.5.2 Stakeholder-Participation Standing Lock](#452-stakeholder-participation-standing-lock);
@@ -915,8 +924,9 @@ This subsection has eight locks:
 - [§4.5.4 Perjury Standing Lock](#454-perjury-standing-lock);
 - [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock);
 - [§4.5.6 Dissolution Reformation Lock](#456-dissolution-reformation-lock);
-- [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock); and
-- [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock).
+- [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock);
+- [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock); and
+- [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock).
 
 <a id="451-forum-service-standing-lock"></a>
 ##### 4.5.1 Forum-Service Standing Lock
@@ -952,7 +962,7 @@ The full terms are in [Subcore 12-A — §3.3 Institutional Authority Standing L
 - **Trigger:** a verified violation finding, still open or not repaired in a way that matters, that the subject made real use of an institution, an enterprise, or an office in one to carry out the violation: by directing it, by hiding who controls it, by a knowingly false formation check statement or certification evidence, by retaliation, by suppressing a protected report, or by keeping a misaligned reward after notice.
 - **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)). The lock follows the authority, not the label.
 - **What it leaves open:** forming or leading other institutions or enterprises that are not successors; joining, working in, or being served by any of them in a role without that authority; the existence of the institution itself; passive holdings without control; and wages, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
-- **The institution is not stopped:** it fills the authority with another lawful holder, and a body that knowingly seats the subject, directly or through a nominee, commits evasion of the lock.
+- **The institution is not stopped:** it fills the authority with another lawful holder, and a body that knowingly seats the subject, directly or through a nominee, or anyone who knowingly forms a successor for the subject, commits evasion of the lock.
 - **How it lifts:** only on an independent restoration finding, including an authenticity finding shown in conduct, control, and rewards. Founder status, capital, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
 - **Honest error is not a trigger:** knowledge is shown by verified facts and is not presumed from falsity alone.
 
@@ -1021,6 +1031,31 @@ The full terms are in [Subcore 12-A — §3.8 Financial Authority Standing Lock]
 - **Debt and means:** repayment alone does not lift it, and inability to repay alone does not keep it in place.
 - **The institution is not stopped:** it fills the authority with another lawful holder, and knowingly seating the subject is evasion of the lock.
 - **How it lifts:** in stages, beginning with supervised authority or a set spending limit, after remedy is opened, a full accounting is verified, the control gap is closed, and an independent finding shows the risk materially reduced; never on time alone. An honest shortfall is not a trigger.
+
+<a id="459-risk-authority-standing-lock"></a>
+##### 4.5.9 Risk Authority Standing Lock
+
+*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
+
+The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock). Its guarantees are:
+
+**When it applies:**
+
+- **Trigger:** a verified violation finding of one failure or more in handling a risk to others that is material: lack of reasonable care with a known or obvious risk, going ahead against a warning or without a required plan, hiding a risk or discouraging reports, or shifting the danger onto others while keeping the gain, where others were materially harmed or put in material danger. It is mandatory and the same for every substrate.
+- **Who:** a sentient, sentients acting together, or an Operating Party, each on its own conduct.
+
+**What it closes and leaves open:**
+
+- **What it closes:** in any field, every position that influences how material risks at scale to others are managed; beginning or expanding such risk-taking; funding it in exchange for control; and doing any of these through others.
+- **Reduced by default:** what the subject runs is brought down to a safe scale, after a safe handover. A forum may reverse or soften that on verified evidence of diligent behavior.
+- **What it leaves open:** ordinary work without such influence, activity that is not risky at scale, risks to oneself only, passive holdings, which the subject may keep and acquire but may not use for any influence over risk, and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).
+
+**How long, and what it never reaches:**
+
+- **How long:** a term in proportion to the risk mismanaged, set by the class of what carried the risk (five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), taken in reverse order of class, so Class A risk takes five Class P intervals, the longest), up to twice that for severity, reach, and length, at least the Class C term for Irreversible Harm, and doubled where the failure continued after notice.
+- **Early easing:** once half of the base term has run, a closed position may be reopened in steps on an independent finding, and never where the failure continued after notice.
+- **How it lifts:** after the term, in steps and by field, when remedy is opened, the cause is corrected, sound risk handling is verified at the reduced scale, and an independent finding shows the risk materially reduced; never on time alone.
+- **Never for:** honest error, capacity that was withheld, a disclosed and consented risk managed with care, temperament or belief, carrying out a choice without the power to refuse, or raising the risk.
 
 <a id="46-interim-holds-and-locks"></a>
 #### 4.6 Interim Holds and Locks

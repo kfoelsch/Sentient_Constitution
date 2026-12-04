@@ -53,7 +53,7 @@ The chapter leaves:
 
 *In plain terms: an institution must never choose its own reviewer. This chapter exists so institutional certification is decided by forums the institution does not control.*
 
-Chapter Nine sets what an institution is evaluated on. The institution has every reason to want a favourable result, and often the power to shape who reviews it. This chapter sends the evaluation to the same independent forums, in the same order, as system certification, and publishes the outcome. It also states that no outcome decides whether the institution may exist or operate, so certification can never be used to shut down lawful association.
+Chapter Nine sets what an institution is evaluated on. The institution has every reason to want a favorable result, and often the power to shape who reviews it. This chapter sends the evaluation to the same independent forums, in the same order, as system certification, and publishes the outcome. It also states that no outcome decides whether the institution may exist or operate, so certification can never be used to shut down lawful association.
 
 **Grounded in:**
 
@@ -318,7 +318,7 @@ Not Certified status does not open any of the three narrow gates in **Article XI
 - an Interim Hold on a named sentient's authority; and
 - a lock on an Operating Party itself. This binds an Institution only where a lock actually sits on it, such as the Dissolution Reformation Lock under **CI-12.210 §4** (*Dissolution*). Not Certified status is not such a lock.
 
-Whether an Operating Party falls outside the right to form, under the Limits in [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This Chapter does not decide it.
+Whether an Operating Party falls outside the right to form, under *Authentic formation* in [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This Chapter does not decide it.
 
 ---
 

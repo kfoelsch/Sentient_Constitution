@@ -121,7 +121,7 @@ Every applicable definition MUST be met for the whole system as it actually runs
 
 The Ontological part (O) describes what the term is about. It must not say how to measure or assess the term, and it must not say what counts as passing or failing — those live in the Measurement (M), Assessment (A), and Compliance (C) parts. It must also match how the system really works: a name, an official category, a jurisdiction, or a stated purpose does not settle what a term covers when real behavior or real effects say otherwise.
 
-On a definition, the O part is written as a short list of labelled fields. Each field answers a plain question:
+On a definition, the O part is written as a short list of labeled fields. Each field answers a plain question:
 
 - **In scope:** what the term *does* cover. This lists the real parts of the system, how they work together, what they rely on, and the effects that actually matter for this term.
 - **Out of scope:** what the term *does not* cover. Name adjacent concepts, sibling homes, or ordinary cases outside the matter — not hollow labels, paper substitutes, or other noncompliant framings. Those belong in C (**Primary failure**).

@@ -78,6 +78,7 @@ Institutions merge, split, change owners, and change leaders. A certification th
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
   - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
   - [Article XXIX-A](core_04.040_rights_part_e.md#article-xxix-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
@@ -246,19 +247,20 @@ What counts as new material authority is set out in full in [Subcore 9-E §3.1 W
 
 ##### 4.2.2 Recertification for New Material Authority
 
-An Institution that decides to take on new material authority must be recertified, and it must wait for the result before it exercises that authority. This is the wait that **Article XI-F** (*Institutional Formation and Business Creation*) states. The procedure is set out in full in [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority). Its guarantees are:
+An Institution that decides to take on new material authority must be recertified, and it must wait for the result before it exercises that authority. This is the wait that **Article XI-G** (*Recertification for New Material Authority*) states. The procedure is set out in full in [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority). Its guarantees are:
 
 **Opening and waiting:**
 
-- **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority.
+- **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority. The lead forum publishes the notice and gives it to affected sentients, who may put risks to it before it decides.
 - **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait; what the Institution already does continues; and urgent protection of affected sentients never waits.
 
 **How the authority is cleared:**
 
 - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
 - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
-- **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being with interim protection, and the overrun is a forum defect.
+- **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the authority is cleared for the time being with interim protection, and the overrun is a forum defect. [§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority) states when silence does not clear.
 - **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a stay or interim protection.
+- **Checked at first use:** the moment the authority is claimed or put into use, a verification at use confirms that its clearance is in force, covers what is claimed, and has its certification conditions met.
 
 **Refusal and acting early:**
 
@@ -271,11 +273,22 @@ An Institution that decides to take on new material authority must be recertifie
 
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
-- **Five blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, and concentration of power.
+- **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)).
 - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
 - **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
 - **A hearing first:** the Institution is told the blocker and the evidence and may answer inside the tier window, and the decision states its reasons.
 - **Holds bind the holder:** an Interim Hold or standing lock bars the named sentient, not the Institution, so the authority can still be cleared for another holder.
+
+<a id="424-risks-of-new-material-authority"></a>
+
+##### 4.2.4 Risks of New Material Authority
+
+How the risks of new material authority are handled is stated in full in [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority). Its guarantees are:
+
+- **Readiness:** the Institution has a credible assessment of the foreseeable harms, a plan for them, a way to stop, and the capacity to carry it, in proportion to class and to the harm at stake.
+- **Silence does not clear grave risk:** authority credibly shown to risk Irreversible Harm or catastrophic harm is not cleared by silence: another forum decides it inside the Tier A windows.
+- **Unorthodox risk plans:** a plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny, is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over. Being unorthodox is never by itself a blocker.
+- **Checked in practice:** from the moment the authority is claimed or put into use, the lead forum checks whether the plan for the risks works in practice, and may add or tighten certification conditions or reopen review.
 
 <a id="43-provisional-and-full-certification"></a>
 
@@ -359,7 +372,7 @@ Evasion of this Chapter is governed by Subcore 3-B ([Subcore 3-B §3 Definition 
 - placing the record seat or the contest seat, or the independent route, inside the Institution's own control line;
 - placing a nominee or proxy in a covered office, or hiding who controls one, so that the formation check or the office-holder item passes, including seating through a nominee a sentient who is under an Institutional Authority Standing Lock or an Interim Hold;
 - choosing or paying a reviewer through a channel the Institution controls; and
-- using this Chapter, in either direction, as a licence or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
+- using this Chapter, in either direction, as a license or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
 
 <a id="45-cascade-from-system-certifications"></a>
 

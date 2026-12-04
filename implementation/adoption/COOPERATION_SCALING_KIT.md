@@ -154,7 +154,7 @@ If any box is unchecked, stop. Operations-guide + declarations only.
 
 ## 5. Joining-rule template for §10.3 (not live rules)
 
-[Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) lets additional parties join **under rules published by existing adopters**. Joining must not reduce Rights Floors or challenge rights for already-covered sentients without procedurally valid, informed participation, consistent with [Article XI-H](../../core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface) where participation weight applies.
+[Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) lets additional parties join **under rules published by existing adopters**. Joining must not reduce Rights Floors or challenge rights for already-covered sentients without procedurally valid, informed participation, consistent with [Article XI-J](../../core_04.010_rights_part_b.md#article-xi-j-collective-harm-boundary-and-enforcement-interface) where participation weight applies.
 
 **This template is not those rules.** It becomes usable only after a qualifying adopter has a recorded [§12.1–§12.2](../../core_23.000_amendment_ratification.md#121-deliberate-adoption) adoption document **and** that adopter publishes joining rules in **its** custody. First adopters still use §10.1–§10.2. Copying this block into `evaluation/` or into an *n*-party markdown file does not publish joining rules.
 
@@ -182,7 +182,7 @@ Non-regression (Chapter Twenty-Eight): joining must not wipe the floor.
   [ ] acknowledged in these rules
 Rights Floors and challenge rights for already-covered sentients
     are not reduced without procedurally valid, informed participation
-    (Chapter Twenty-Nine §12.3; Article XI-H where participation weight applies).
+    (Chapter Twenty-Nine §12.3; Article XI-J where participation weight applies).
   [ ] acknowledged in these rules
 Articles XIV-A and XIV-B remain reachable for joiners and already-covered sentients.
   [ ] acknowledged

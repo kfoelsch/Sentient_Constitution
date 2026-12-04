@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **474** of **748** headings carry a gloss (63%).
+Coverage: **477** of **751** headings carry a gloss (64%).
 
 ## Contents
 
@@ -20,7 +20,7 @@ Coverage: **474** of **748** headings carry a gloss (63%).
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (20/27 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (47/49 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (49/51 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (33/35 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (31/33 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (13/15 glossed)
@@ -31,7 +31,7 @@ Coverage: **474** of **748** headings carry a gloss (63%).
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
 - [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (5/6 glossed)
-- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (42/50 glossed)
+- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (43/51 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
@@ -1359,7 +1359,7 @@ systems that lean heavily on shared foundations must put enough back to keep the
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 47/49 headings glossed
+Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 49/51 headings glossed
 
 #### Part B: Personhood, Agency, Cooperation, and Stakeholder System Participation
 
@@ -1573,21 +1573,33 @@ only three things may keep someone from holding power in an institution or busin
 
 ##### Article XI-F: Institutional Formation and Business Creation
 
-anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XI-E** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may require a practice license or clearance for certain risky acts, and may make an institution wait for recertification before it uses new material authority.
+anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XI-E** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may apply to an institution's new material authority (**Article XI-G** (*Recertification for New Material Authority*)) and to certain risky acts (**Article XI-H** (*Practice Licenses and Practice Clearances*)).
 
 [Source](../../core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation)
 
-##### Article XI-G: Non-Imposition and Consent in Association
+##### Article XI-G: Recertification for New Material Authority
+
+an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. Everything else it does goes on, and the wait cannot stop anyone from starting or running an institution or business.
+
+[Source](../../core_04.010_rights_part_b.md#article-xi-g-recertification-for-new-material-authority)
+
+##### Article XI-H: Practice Licenses and Practice Clearances
+
+a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.
+
+[Source](../../core_04.010_rights_part_b.md#article-xi-h-practice-licenses-and-practice-clearances)
+
+##### Article XI-I: Non-Imposition and Consent in Association
 
 no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association)
+[Source](../../core_04.010_rights_part_b.md#article-xi-i-non-imposition-and-consent-in-association)
 
-##### Article XI-H: Collective Harm Boundary and Enforcement Interface
+##### Article XI-J: Collective Harm Boundary and Enforcement Interface
 
 freedom of action stops where verifiable material harm begins. Offense or disagreement alone is not enough; harm must run through a real material-impact pathway — including cumulative hostile-environment patterns that degrade participation, and especially where dependency, exit cost, or power asymmetry make the environment hard to leave.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface)
+[Source](../../core_04.010_rights_part_b.md#article-xi-j-collective-harm-boundary-and-enforcement-interface)
 
 #### Article XII: Stakeholder System Participation, Representation, and Due Process
 
@@ -1899,7 +1911,7 @@ this is how gated pathways open. Ordinary participation, including the governanc
 
 ##### Article XX-D: Violations and Standing Locks
 
-this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be cancelled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XX-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XX-E** (*Voting and Special Locks*).
+this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XX-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XX-E** (*Voting and Special Locks*).
 
 [Source](../../core_04.030_rights_part_d.md#article-xx-d-violations-and-standing-locks)
 
@@ -1923,7 +1935,7 @@ justice works through **violation**, **correction**, and **prevention**. Address
 
 ##### Article XXI-B: Restriction Floors
 
-this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent sentients must be imprisoned when that is what it takes to protect others, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Sixteen**.
+this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Sixteen**.
 
 [Source](../../core_04.030_rights_part_d.md#article-xxi-b-restriction-floors)
 
@@ -2213,7 +2225,7 @@ before anyone can judge whether a system or institution stayed within its limits
 
 #### 4. The Right to Form, and Five Narrow Limits
 
-you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a licence or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.
+you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a license or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.
 
 [Source](../../core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
 
@@ -2241,11 +2253,11 @@ you do not need anyone's permission to form a system, institution, or business. 
 
 [Source](../../core_05.000_charters.md#44-third-limit-a-lock-on-the-operating-party-itself)
 
-##### 4.5 Fourth Limit: A Practice Licence or Clearance
+##### 4.5 Fourth Limit: A Practice License or Clearance
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_05.000_charters.md#45-fourth-limit-a-practice-licence-or-clearance)
+[Source](../../core_05.000_charters.md#45-fourth-limit-a-practice-license-or-clearance)
 
 ##### 4.6 Fifth Limit: A Wait for New Material Authority
 
@@ -2277,11 +2289,11 @@ a System Charter has to be specific enough to test. It says what the system is f
 
 [Source](../../core_05.000_charters.md#53-what-an-institutional-charter-adds)
 
-##### 5.4 Acts That Need a Practice Licence or Practice Clearance
+##### 5.4 Acts That Need a Practice License or Practice Clearance
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_05.000_charters.md#54-acts-that-need-a-practice-licence-or-practice-clearance)
+[Source](../../core_05.000_charters.md#54-acts-that-need-a-practice-license-or-practice-clearance)
 
 ##### 5.5 Scaling
 
@@ -2375,7 +2387,7 @@ the System Charter or Institutional Charter is where the seats get names. It car
 
 #### 7. Formation Check: Office-Holder Standing and Authenticity
 
-before a Chartered Party exercises authority over others, the sentients who hold its key offices are checked twice. Do they meet the published standard for the role, with no standing lock in the way? And do they hold the office in their own right and for the Chartered Party's stated purpose, and not as a front or a nominee? The answer comes from who directs them, what they are paid for, and what they have verifiably said and done, never from what they believe. This is a formation check and not a licence.
+before a Chartered Party exercises authority over others, the sentients who hold its key offices are checked twice. Do they meet the published standard for the role, with no standing lock in the way? And do they hold the office in their own right and for the Chartered Party's stated purpose, and not as a front or a nominee? The answer comes from who directs them, what they are paid for, and what they have verifiably said and done, never from what they believe. This is a formation check and not a license.
 
 [Source](../../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
@@ -2825,7 +2837,7 @@ a competency bar is the published standard for a gated pathway. Competency clear
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
-Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 42/50 headings glossed
+Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 43/51 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3039,7 +3051,7 @@ spreading work across teams or chains of command does not erase responsibility, 
 
 ###### 4.4.5 Coercive or Liberty-Restricting Safeguards
 
-detention and other liberty restrictions are not locks. They need full process protections, and imprisonment is required where verified violence makes it necessary to protect others.
+detention and other liberty restrictions are not locks. They need full process protections, and the lightest measure that protects others from violence or danger is used: house arrest before prison, and prison as a last resort.
 
 [Source](../../core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards)
 
@@ -3114,6 +3126,12 @@ a sentient who abused someone in their care, was cruel to them, or left them in 
 a sentient who took, hid, or misused money that was not theirs, or lied to get it, loses the positions that put other sentients' or the public's money in their hands, until an independent reviewer finds it safe to give them back. The lock does not touch their own pay, their own accounts, or what they need to live. Being unable to pay back does not keep it in place, and paying back does not lift it by itself.
 
 [Source](../../core_12.000_violation_consequences.md#458-financial-authority-standing-lock)
+
+###### 4.5.9 Risk Authority Standing Lock
+
+a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.
+
+[Source](../../core_12.000_violation_consequences.md#459-risk-authority-standing-lock)
 
 ##### 4.6 Interim Holds and Locks
 

@@ -113,7 +113,7 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);
 - Chapter Four Articles:
   - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XI-I](core_04.010_rights_part_b.md#article-xi-i-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
   - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXIV-A](core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
@@ -177,8 +177,8 @@ A System of Class L or higher must publish and maintain a [System Charter](subco
 
 - **Businesses and comparable forms:** A business or other stewarded organizational form publishes whichever of the System Charter or Institutional Charter applies to it as a System, as an Institution, or as an Institution that operates a covered System. Its legal form does not change the answer.
 - **Joint professional practice:** A sentient or small practice of Class L or higher may meet this section for the acts a host's documents cover by adopting a host's System Charter or Institutional Charter and Charter Role Map:
-  - **What is adopted:** By reference, the System Charter or Institutional Charter and Charter Role Map of a host in a joint professional practice, which must cover the practice's acts, whether or not they need a practice licence or practice clearance.
-  - **Adoption notice:** The one-page notice that **CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*) describes.
+  - **What is adopted:** By reference, the System Charter or Institutional Charter and Charter Role Map of a host in a joint professional practice, which must cover the practice's acts, whether or not they need a practice license or practice clearance.
+  - **Adoption notice:** The one-page notice that **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*) describes.
   - **Class:** The practice stays the class its own acts give it.
 
 ##### 3.1.1 A Scope Document Kept Under Another Name
@@ -340,7 +340,7 @@ flowchart TB
 - [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient) says how a lock keeps one named sentient out of one controlling office.
 - [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts) says how a short hold can keep one named sentient out of one controlling office.
 - [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself) says how a lock on an Operating Party bars it and its successors, and that a dissolved Chartered Party may not return.
-- [§4.5 Fourth Limit: A Practice Licence or Clearance](#45-fourth-limit-a-practice-licence-or-clearance) says when a named high-risk act needs a licence or clearance. It is not a gate on forming.
+- [§4.5 Fourth Limit: A Practice License or Clearance](#45-fourth-limit-a-practice-license-or-clearance) says when a named high-risk act needs a license or clearance. It is not a gate on forming.
 - [§4.6 Fifth Limit: A Wait for New Material Authority](#46-fifth-limit-a-wait-for-new-material-authority) says that an Institution waits for its recertification before it exercises new material authority. It is not a gate on forming.
 
 </details>
@@ -359,15 +359,15 @@ flowchart TB
 
 <br>
 
-*In plain terms: you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a licence or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.*
+*In plain terms: you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a license or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.*
 
-**Articles XI-E** (*Locks and Holds on Institutional Authority*) and **XI-F** (*Institutional Formation and Business Creation*) allow five narrow limits:
+**Articles XI-E** (*Locks and Holds on Institutional Authority*), **XI-G** (*Recertification for New Material Authority*), and **XI-H** (*Practice Licenses and Practice Clearances*) allow five narrow limits:
 
 - **The first three are the only gates** on forming an Operating Party or holding authority in it. Each attaches to a named subject:
   - **An outstanding lock** ([§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient)) attaches to a named sentient in one office that controls the Chartered Party, and to that sentient forming its successor.
   - **An Interim Hold** ([§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts)) attaches only to one named sentient in one office that controls the Chartered Party.
   - **A lock on the Operating Party itself** ([§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself)) attaches to a Chartered Party that is itself under a lock, including one that a forum has dissolved.
-- **The fourth is not a gate:** It is a practice licence or clearance ([§4.5 Fourth Limit: A Practice Licence or Clearance](#45-fourth-limit-a-practice-licence-or-clearance)).
+- **The fourth is not a gate:** It is a practice license or clearance ([§4.5 Fourth Limit: A Practice License or Clearance](#45-fourth-limit-a-practice-license-or-clearance)).
 - **The fifth is not a gate on forming:** It is a wait for new material authority ([§4.6 Fifth Limit: A Wait for New Material Authority](#46-fifth-limit-a-wait-for-new-material-authority)).
 
 <a id="41-the-right-to-form"></a>
@@ -399,21 +399,21 @@ This limit applies when a forum with jurisdiction has ordered an [Interim Hold](
 <a id="44-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 4.4 Third Limit: A Lock on the Operating Party Itself
 
-A lock can sit on an Operating Party and not only on a sentient. The gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor).
+A lock can sit on an Operating Party and not only on a sentient. The gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor).
 
 - A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
 - A dissolved Chartered Party: a final dissolution order under **CI-12.210 §4** (*Dissolution*) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
 
 None of the three gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
 
-<a id="45-fourth-limit-a-practice-licence-or-clearance"></a>
-#### 4.5 Fourth Limit: A Practice Licence or Clearance
+<a id="45-fourth-limit-a-practice-license-or-clearance"></a>
+#### 4.5 Fourth Limit: A Practice License or Clearance
 
 The fourth limit works on a named act, not on forming an Operating Party:
 
 - **Not a gate on an Operating Party:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XI-F** (*Institutional Formation and Business Creation*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
-  - **Practice licence:** required for acts that risk serious or irreversible harm if done badly.
+- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XI-H** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
+  - **Practice license:** required for acts that risk serious or irreversible harm if done badly.
   - **Practice clearance:** required for acts that risk real but lesser harm if done badly.
 - **What it attaches to:** performing the act. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or operating.
 - **What it does stop:** claiming or performing the act without it. A System Charter or Institutional Charter may not claim the act unless a holder performs it ([§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state)).
@@ -424,7 +424,7 @@ The fourth limit works on a named act, not on forming an Operating Party:
 The fifth limit works on one act of an Institution, exercising new material authority, and not on forming an Operating Party:
 
 - **Not a gate on forming:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a wait that **Article XI-F** (*Institutional Formation and Business Creation*) states. An Institution that decides to take on new material authority does not exercise it until its recertification clears it. The authority is presumed cleared unless a named blocker is shown ([Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority)); see [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
+- **What it is:** a wait that **Article XI-G** (*Recertification for New Material Authority*) states. An Institution that decides to take on new material authority does not exercise it until its recertification clears it. The authority is presumed cleared unless a named blocker is shown ([Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority)); see [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
 - **What counts:** the authority defined in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority).
 - **Who waits:** every Institution, in every class. Neither emergency nor urgency lifts the wait.
 - **What it attaches to:** exercising the new authority. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or running what it already does.
@@ -435,10 +435,10 @@ The fifth limit works on one act of an Institution, exercising new material auth
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how this section is laid out</span></strong></summary>
 
-- [§5.1 What a System Charter States](#51-what-a-system-charter-states) lists the eleven items.
+- [§5.1 What a System Charter States](#51-what-a-system-charter-states) lists the twelve items.
 - [§5.2 Charter Pointers](#52-charter-pointers) says that a System Charter or Institutional Charter may refer to another published document instead of copying its text, and what makes that reference valid.
-- [§5.3 What an Institutional Charter Adds](#53-what-an-institutional-charter-adds) covers what an Institutional Charter holds beyond the eleven items: the System Charters of the Systems the Institution runs, and why it runs them.
-- [§5.4 Acts That Need a Practice Licence or Practice Clearance](#54-acts-that-need-a-practice-licence-or-practice-clearance) says that a System Charter or Institutional Charter may claim such an act only if every sentient who performs it holds the licence or clearance, or works as a learner under a supervisor who does. Until then, the act is listed as out of scope (item 4 in [§5.1 What a System Charter States](#51-what-a-system-charter-states)).
+- [§5.3 What an Institutional Charter Adds](#53-what-an-institutional-charter-adds) covers what an Institutional Charter holds beyond the twelve items: the System Charters of the Systems the Institution runs, and why it runs them.
+- [§5.4 Acts That Need a Practice License or Practice Clearance](#54-acts-that-need-a-practice-license-or-practice-clearance) says that a System Charter or Institutional Charter may claim such an act only if every sentient who performs it holds the license or clearance, or works as a learner under a supervisor who does. Until then, the act is listed as out of scope (item 4 in [§5.1 What a System Charter States](#51-what-a-system-charter-states)).
 - [§5.5 Scaling](#55-scaling) says what changes with class.
 
 </details>
@@ -497,6 +497,9 @@ A System Charter states, in plain language that affected sentients and auditors 
 
     The enforcement contact must be reachable whenever the Chartered Party operates. The emergency contact must be reachable at all hours where the Chartered Party operates continuously or its activities could cause or stop imminent harm; otherwise it must be reachable whenever the Chartered Party operates, with a published forwarding path for other times. Both must be kept current, and they are a missing item under [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing) if they do not work. Serving an outcome through the published enforcement contact counts as serving the Chartered Party.
 11. **Stewardship planning and evaluation:** how the Chartered Party plans for, and evaluates its progress against, the stewardship guidance that bears on it, by Charter Pointer to its stewardship plan and progress report where [Subcore 7-C §7](subcore_07.030_public_stewardship_office.md#7-stewardship-plans-and-progress-reports) requires them, or a statement that it does not plan against the outlook where it does not.
+12. **Risks and the plan for them:** the material harms reasonably foreseeable from the authority it claims, and, in proportion to its class and to the harm at stake, how it will prevent, detect, contain, and repair them and how it could stop or hand over safely, or a Charter Pointer to a published plan that says so.
+    - **The test:** [Subcore 9-E §3.4.1 Readiness for the Risks](subcore_09.050_new_material_authority_system_reopening.md#341-readiness-for-the-risks) says what a plan must hold. A short plan is enough where the risks are small. An unorthodox plan is examined under [Subcore 9-E §3.4.3 Unorthodox Risk Plans](subcore_09.050_new_material_authority_system_reopening.md#343-unorthodox-risk-plans).
+    - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct. It does not stop the Chartered Party from forming, publishing, or carrying on.
 
 <a id="52-charter-pointers"></a>
 #### 5.2 Charter Pointers
@@ -506,22 +509,22 @@ A System Charter or Institutional Charter may point to another published documen
 <a id="53-what-an-institutional-charter-adds"></a>
 #### 5.3 What an Institutional Charter Adds
 
-An Institutional Charter states items 1 to 11 of [§5.1 What a System Charter States](#51-what-a-system-charter-states) for the Institution itself, and also holds:
+An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter States](#51-what-a-system-charter-states) for the Institution itself, and also holds:
 
 - **The System Charters:** Every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a Charter Pointer that resolves to the current published version.
 - **The portfolio rationale:** Why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share. A System with no stated reason is a missing item.
 
 **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) may require more and sets the formation template, but it may not drop an item above.
 
-<a id="54-acts-that-need-a-practice-licence-or-practice-clearance"></a>
-#### 5.4 Acts That Need a Practice Licence or Practice Clearance
+<a id="54-acts-that-need-a-practice-license-or-practice-clearance"></a>
+#### 5.4 Acts That Need a Practice License or Practice Clearance
 
-This subsection says what a System Charter or Institutional Charter may claim when an act needs a practice licence or practice clearance.
+This subsection says what a System Charter or Institutional Charter may claim when an act needs a practice license or practice clearance.
 
-- **The limit:** If an act requires a practice licence or practice clearance, a System Charter or Institutional Charter can't list it as something the Chartered Party does, and the Chartered Party can't do it, unless every sentient who performs it either holds the licence or clearance or works as a learner under a supervisor who does.
+- **The limit:** If an act requires a practice license or practice clearance, a System Charter or Institutional Charter can't list it as something the Chartered Party does, and the Chartered Party can't do it, unless every sentient who performs it either holds the license or clearance or works as a learner under a supervisor who does.
 - **Until then:** The System Charter or Institutional Charter lists the act under item 4 ([§5.1 What a System Charter States](#51-what-a-system-charter-states)) as out of scope.
 - **If claimed without a holder:** It is a missing item to log and fix, and it does not stop the Chartered Party from forming, publishing, or carrying on its other work.
-- **Where to look:** [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits) says where the requirement comes from, and **CI-21.205 §7** (*Practice Licence, Practice Clearance, and Joint Professional Practice*) holds the entries and the host check.
+- **Where to look:** [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits) says where the requirement comes from, and **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*) holds the entries and the host check.
 
 <a id="55-scaling"></a>
 #### 5.5 Scaling
@@ -765,7 +768,7 @@ The same clock applies to certification seats. If the map does not name who star
 
 <br>
 
-*In plain terms: before a Chartered Party exercises authority over others, the sentients who hold its key offices are checked twice. Do they meet the published standard for the role, with no standing lock in the way? And do they hold the office in their own right and for the Chartered Party's stated purpose, and not as a front or a nominee? The answer comes from who directs them, what they are paid for, and what they have verifiably said and done, never from what they believe. This is a formation check and not a licence.*
+*In plain terms: before a Chartered Party exercises authority over others, the sentients who hold its key offices are checked twice. Do they meet the published standard for the role, with no standing lock in the way? And do they hold the office in their own right and for the Chartered Party's stated purpose, and not as a front or a nominee? The answer comes from who directs them, what they are paid for, and what they have verifiably said and done, never from what they believe. This is a formation check and not a license.*
 
 This section is the **formation check**. It applies the three gates stated in [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits): the two that attach to a named sentient apply to covered offices, and the third applies to a Chartered Party that is itself under a lock. [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) is not narrowed by it. It applies to a Chartered Party of Class L or higher ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)).
 
@@ -819,7 +822,7 @@ The formation check never asks what a sentient believes, values, or feels about 
 What this section does and does not decide:
 
 - This section decides only what evidence the formation check may use, under the principle in [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
-- What is forbidden is set by [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and **Article XI-G** (*Non-Imposition and Consent in Association*):
+- What is forbidden is set by [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and **Article XI-I** (*Non-Imposition and Consent in Association*):
   - Nothing here widens or narrows either.
   - Rules a voluntary community sets for its own members and practice, on terms its members accept, are governed by them.
 
@@ -833,7 +836,7 @@ One kind of statement is conduct and counts against the holder: a verified state
   - It weighs more where the holder's office or the Chartered Party gives power over those others.
   - A statement alone never meets the ground for an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold): the hold also needs independent verified facts of conduct, control, or reward.
   - Where speech is part of the basis for the hold, it is shown by clear, verified evidence, open doubt counts against the hold, and the highest scrutiny that [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression) applies to limits based on what is said is recorded as applying.
-- **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XI-H** (*Collective Harm Boundary and Enforcement Interface*)](core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface)).
+- **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XI-J** (*Collective Harm Boundary and Enforcement Interface*)](core_04.010_rights_part_b.md#article-xi-j-collective-harm-boundary-and-enforcement-interface)).
 - **How it is found:** The statement must be verified and read in context. It comes from what is already public, from what was said in or about the Chartered Party or office, or from a protected report. No Chartered Party may surveil a founder's or holder's private speech or associations to look for one.
 - **Answer and resolution:** The holder may answer, show the context, and show by action that the statement no longer holds. A bare retraction does not erase it.
 - **Not a penalty for speech:** Using a statement as evidence is not a limit on expression ([Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line)), and the statement stays protected as speech under [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression). Its only effect is on who holds authority over those it concerns.
@@ -959,7 +962,7 @@ When a sentient fails the standing check:
 
 - **Out of the office:** The sentient may not hold that office. The role rules in [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) already say so, and where the cause is an outstanding lock or an Interim Hold, so does **Article XI-E** (*Locks and Holds on Institutional Authority*).
 - **Filling the seat:** Someone else takes the office, or a substitute does, and the change is recorded in a new dated version of the Role Map.
-- **No lawful holder:** If that leaves the Chartered Party without a lawful holder of a governing office and others depend on it, the forum with jurisdiction may name an interim steward and does not stop the Chartered Party, as [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) provides for the Interim Hold.
+- **No lawful holder:** If that leaves the Chartered Party without a lawful holder of a governing office and others depend on it, the forum with jurisdiction names an interim steward and does not stop the Chartered Party, as [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) provides for an outstanding lock and for an Interim Hold.
 
 <a id="83-when-the-facts-may-support-an-interim-hold"></a>
 #### 8.3 When the Facts May Support an Interim Hold

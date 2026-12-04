@@ -500,6 +500,8 @@ flowchart TB
 
 A system that is Not Certified, including one whose certification is deferred or refused, may not go live.
 
+**Checked at use.** The moment a certification of a System or an Institution is claimed, or the certified system or certified scope is put into use, a verification at use confirms that the certification is in force, that it covers what is claimed, and that every certification condition required before then is met. That verification is automated wherever feasible. Where it fails, the claim or use is not supported by the certification. Survival-essential reliance stays under [Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance).
+
 **Publication and opportunity for challenge.** Before a first go-live or a material expansion, the deciding forum must set two things on the System Certification Record:
 
 - the earliest permitted go-live; and

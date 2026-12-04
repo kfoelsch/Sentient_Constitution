@@ -216,7 +216,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - Who publishes the Long-Term Outlook, reviews stewardship plans, and runs the Stewardship Fund: [Subcore 7-C](subcore_07.030_public_stewardship_office.md)
 - Who holds each seat in a system certification, what each forum family contributes, and the default order of review: [Subcore 8-C](subcore_08.030_certification_seats_forum_roles_sequence.md)
 - What a System Certification Record must contain, item by item: [Subcore 8-E](subcore_08.050_system_certification_record_contents.md)
-- The full terms of each of the eight special locks: [Subcore 12-A](subcore_12.010_special_locks.md)
+- The full terms of each of the nine special locks: [Subcore 12-A](subcore_12.010_special_locks.md)
 - The named kinds of help and harm used in measuring a Standing Record, and the constitutional sources to check: [Subcore 10-C](subcore_10.030_route_descriptor_constitutional_input_tables.md)
 - What every Standing Record must contain, the event-type tables, and how a Standing Record is handled when a System Charter or Institutional Charter leaves a seat empty or the work is informal: [Subcore 10-A](subcore_10.010_standing_record_event_types_fields_custody.md)
 - When an Institution must wait to be recertified before taking on new authority over others, and how its Systems reopen after a governance failure: [Subcore 9-E](subcore_09.050_new_material_authority_system_reopening.md)

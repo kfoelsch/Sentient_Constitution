@@ -409,7 +409,7 @@ Each step below states what the chapter owns and what it produces, filling in th
   - [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) owns the Institutional Certification Record and operation (Phases V and VI).
   - An institution is checked on what only it controls: whether it keeps to its Institutional Charter, who answers for its authority, what it rewards, and whether the independent checks on it can be used.
   - It relies on each system's certification and does not redo it.
-- **What it produces:** An **Institutional Certification Record** for each institution pass — a bounded, contestable finding on the institution's alignment within its stated scope and record span. Chapter Nine reuses the forum process without re-running system evaluation, and institutional certification is not a licence or a gate on forming or operating an institution.
+- **What it produces:** An **Institutional Certification Record** for each institution pass — a bounded, contestable finding on the institution's alignment within its stated scope and record span. Chapter Nine reuses the forum process without re-running system evaluation, and institutional certification is not a license or a gate on forming or operating an institution.
 
 **[Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)**
 

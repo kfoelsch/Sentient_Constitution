@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in Chapter Eighteen as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. Chapter Eighteen keeps the §4.5 rules common to every special lock, the list that closes the set at eight, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in Chapter Eighteen as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Eighteen keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
 >
 > **Upstream:** [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 > **Downstream:** [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 12-A is the constitutional owner of the **full terms of the eight special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point. [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only eight, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 12-A is the constitutional owner of the **full terms of the nine special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point. [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only eight, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Twelve says which serious violations always close a particular door, and what each lock may never take away. This file sets out each lock in full: exactly when it applies, exactly what it closes and leaves open, and exactly what it takes to lift it.*
 
@@ -43,7 +43,8 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
   - [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
 
 <a id="3-the-eight-special-locks"></a>
-### 3. The Eight Special Locks
+<a id="3-the-nine-special-locks"></a>
+### 3. The Nine Special Locks
 
 *In plain terms: each lock in full, in the order Chapter Twelve lists them.*
 
@@ -205,7 +206,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 - **Gate effect:** While the lock is outstanding, the outstanding-lock gate in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the gated pathway and no further.
   - The institution or enterprise is not stopped. It must fill the authority again with another lawful holder.
-  - A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
+  - A body that knowingly seats the subject in the gated pathway, directly or through a nominee, or anyone who knowingly forms a successor for the subject (before the lock, knowing of the case that leads to it, included), commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
   - A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
   - Where only the grounds for an Interim Hold are met, no lock attaches and the Interim Hold that **Article XI-E** (*Locks and Holds on Institutional Authority*) provides applies instead ([Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks)).
 - **Honest error:** A statement that is wrong without the subject's knowledge is a defect to log and correct under [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check). It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity alone.
@@ -359,7 +360,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 - **Gated pathway:**
   - re-forming, reviving, re-registering, or running the dissolved Chartered Party, under any name or form;
-  - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the same activity would go on under the same centre of power; and
+  - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the same activity would go on under the same center of power; and
   - any Operating Party that is one operation with any of them under the common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality). That is the dissolved operation carrying on, and it is shown by either of these:
     - the same sentients, office, or Operating Party can direct or override what the new one does and could direct or override what the dissolved one did; or
     - the new one runs the same activity as the dissolved one, as parts of one service.
@@ -503,6 +504,89 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 - **Gate effect:** While the lock is outstanding, the gated pathway is closed to the subject and no further. The institution or enterprise is not stopped. It must fill the authority again with another lawful holder. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **Honest error:** A statement or account that is wrong without the subject's knowledge is a defect to log and correct. It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from a shortfall alone.
+
+<a id="39-risk-authority-standing-lock"></a>
+
+#### 3.9 Risk Authority Standing Lock
+
+*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
+
+**Trigger:** all of the following must be true:
+
+- a violation finding has been verified;
+- the violation finding shows one failure, or more, of the kinds listed next, in handling a risk to others that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality);
+- others were materially harmed, or were put in material danger, by the failure; and
+- the violation finding is still open, the harm has not been fixed in a way that matters, or the term of the lock has not run.
+
+**Kinds of failure that count:**
+
+- taking, or letting others take, a risk that was known or obvious without reasonable care, including gross negligence and recklessness;
+- going ahead against a warning, a stop order, or a refused clearance, or without a risk plan that was required;
+- understating or hiding a risk, or discouraging or punishing reports of it; or
+- shifting the danger onto others while keeping the gain.
+
+**Who it attaches to:** each sentient whose own verified conduct was such a failure, alone or acting together with others, or an Operating Party whose own conduct was. One does not stand in for the other.
+
+The lock is mandatory once its trigger is met, and it applies on the same terms to every substrate.
+
+**What the lock closes:**
+
+- **At scale:** a risk is *at scale* when it is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) to anyone.
+- **Gated pathway:**
+  - **Positions:** every office, seat, role, contract, or arrangement, in any field, through which the subject can decide, approve, direct, set the conditions for, advise on, audit, or otherwise influence how a material risk at scale to others is taken or managed;
+  - **Expansion:** beginning or expanding material risk-taking at scale, in any field, by taking on new authority, by forming, leading, controlling, or owning an Operating Party that does, or by more reach, users, automation, speed, or leverage;
+  - **Money for control:** funding such risk-taking in exchange for control over it; and
+  - **Through others:** doing any of these through a nominee, proxy, system, or successor.
+- **Reduction by default:** what the subject runs is brought down to a scale at which its risks are no longer material risks at scale, or under another lawful holder who is shown ready for them by the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*).
+  - **Safe handover first:** the reduction is staged so that those who depend on the activity are not cut off before substitutes are in place.
+  - **On an Operating Party:** it is carried out as a contraction order under **CI-19.205 §2** (*Contraction Order*). It reduces the activity and does not dissolve the Operating Party.
+  - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way; only *Early easing, in steps* below or the end of the lock can.
+- **Does not by itself restrict:**
+  - ordinary work, or being paid for it, in a role that does not influence how material risks at scale are managed;
+  - activity whose risks to others are not material risks at scale, and anything that only reduces a risk;
+  - risks that fall only on the subject;
+  - passive holdings, such as shares, savings, and funds:
+    - **What is open:** the subject may keep and acquire them, and receive what they pay.
+    - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed or on who holds the positions that manage them, take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
+    - **Sway in practice:** a holding that gives sway in practice, such as by its size, a side agreement, a debt, or a threat to withdraw it, is not passive; or
+  - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict), including speech, petition, testimony, defense, protected reporting, and the subject's own vote.
+
+**How long it lasts:**
+
+- **The base term follows the class:** it is five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
+  - **Class A:** five Class P certification intervals;
+  - **Class B:** five Class L certification intervals;
+  - **Class C:** five Class C certification intervals;
+  - **Class L:** five Class B certification intervals; and
+  - **Class P:** five Class A certification intervals.
+- **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class C base term, whatever the class. The longer of the two is then the base term for the rules below.
+- **In proportion to the risk mismanaged:** the integration record states the term, with reasons. The forum may set it at up to twice the base term for how severe the harm or danger was, how many it reached, and how long it ran. It may not set a shorter one.
+- **Doubled after notice:** where the failure continued after notice, the term so set is doubled.
+- **Early easing, in steps:** once half of the base term has run, the forum may reopen a closed position in steps, beginning with a limited position under watch. It may do so only on an independent finding that the corrective conditions below are met for that step, shown in conduct. It may never do so where the failure continued after notice.
+- **Not on time alone:** when the term has run, the lock lifts only on the corrective conditions below.
+
+**Risk and protected interests:**
+
+- **Risk:** the subject again exposing others to excessive risk, in the same field or another, directly or through others.
+- **Protected subjects or interests:** those harmed or endangered, those who would bear the next risk, dependents of what the subject runs, and public trust in how shared risks are managed.
+
+**Correction and review:**
+
+- **Corrective conditions:**
+  - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
+  - the cause of the failure is corrected, and the correction is independently verified;
+  - a verified period of sound risk handling at the reduced scale; and
+  - an independent finding that recurrence risk has been materially reduced.
+- **In steps, and by field:** restoration proceeds in stages, beginning with a limited position or a limited scale under watch. The lock may be lifted in one field and kept in another where the evidence supports it.
+- **Review route:** independent review, run outside the Operating Party concerned and outside any body whose authority the lock limits. The party that seeks or keeps the lock bears the burden.
+- **Reassessment point:** at each interval stated on the integration record, at the end of the term, and on new verified evidence.
+
+**Effect and limits:**
+
+- **Gate effect:** while the lock is outstanding, the gates in [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) apply to the gated pathway and no further. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+- **Conduct toward others only:** the lock rests on what the subject did to others' safety. It never rests on temperament, belief, wealth, inexperience, or a willingness to innovate. A risk that was disclosed, consented to by those who bore it, and managed with care is not a failure because it turned out badly.
+- **Honest error and withheld capacity:** [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) applies: a mistake made with reasonable care is not a failure, conditions are examined first, and capacity that was withheld is not the sentient's failing.
+- **Those who decided:** the lock lands on those who made, drove, or approved the choice. It does not land on those who only carried it out without the authority or capacity to refuse, or on anyone who raised the risk.
 
 ---
 

@@ -680,7 +680,7 @@ These type letters name different kinds of data and how they are usually shared 
 - **Type W** — Works, published: Type Y works the creator has released publicly; openly accessible while the creator keeps them public, still under the creator's control, and deleted on the creator's request.
 
 **Licensed or assigned** — commercial use by another party under a recorded grant; the creator keeps reserved rights ([§6.0 Access-posture bands](#60-access-posture-bands)):
-- **Type U** — Use-licensed: Type Y or Type W works the creator has licensed to one named party for commercial use, for a fixed term; the licence cannot be passed on, and the work returns to the creator when it ends.
+- **Type U** — Use-licensed: Type Y or Type W works the creator has licensed to one named party for commercial use, for a fixed term; the license cannot be passed on, and the work returns to the creator when it ends.
 - **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
 
 **Shared works** made of more than one contributor's **Type Y** or **Type W** data are governed by [§10.10](#1010-shared-works) (*Shared Works*). **Commercial grants** of either kind are governed by [§10.13](#1013-commercial-grants) (*Commercial Grants*).
@@ -1258,7 +1258,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - obtain fresh consent under the shared consent-integrity standard in [§6.0 Access-posture bands](#60-access-posture-bands) for **any other use**, including:
   - training-data use under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*);
   - analysis, profiling, or inference beyond the requested service;
-  - sale, licensing, or transfer to third parties — which, for commercial use, takes the form of a **Type U** licence or **Type T** assignment under [§10.13](#1013-commercial-grants) (*Commercial Grants*);
+  - sale, licensing, or transfer to third parties — which, for commercial use, takes the form of a **Type U** license or **Type T** assignment under [§10.13](#1013-commercial-grants) (*Commercial Grants*);
   - reuse for new purposes
 - follow the creator's direction on **retention and deletion** — **Type H** retention-minimization duties do **not** authorize deleting works the creator has chosen to keep
 - give the creator **full-fidelity access and export** — including metadata, structure, and recorded release scope — under:
@@ -1441,7 +1441,7 @@ These rules cover contributors who cannot act and contributors who disagree:
 - The **Relationship to other types** rules for **Type Y** in [§10.8](#108-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
 - Records **about** the grant and its use — sales, payments, and distribution events — are **Type H**. The grant record that names the creator and licensee is **Type I** ([§10.13](#1013-commercial-grants) (*Commercial Grants*)).
 - A grant that in practice lets the licensee pass the work on is handled as **Type T**, with all of Type T's duties to the creator, not as **Type U** ([§3 Determination of Classification](#3-determination-of-classification) — *same outcome, same type*).
-- A **public licence** — a creator's standing permission to everyone, such as an open-source or open-content licence — is not a commercial grant. The work stays **Type Y** or **Type W**, and the licence is recorded with it as the creator's consent.
+- A **public license** — a creator's standing permission to everyone, such as an open-source or open-content license — is not a commercial grant. The work stays **Type Y** or **Type W**, and the license is recorded with it as the creator's consent.
 - Licensing a work never makes it **Type O** or **Type E**, and never removes the duties of any type that also applies.
 
 **Disclosure posture:** Under the **licensed or assigned** band ([§6.0 Access-posture bands](#60-access-posture-bands)), on these terms:
@@ -1487,7 +1487,7 @@ These rules cover contributors who cannot act and contributors who disagree:
 - use the work beyond the grant's recorded scope, term, territory, or medium;
 - treat the grant as consent to training-data use, profiling, or any other use the grant does not name ([§10.13](#1013-commercial-grants) (*Commercial Grants*));
 - extend the term by renewal the creator has not freshly agreed to; or
-- relabel a **Type T** arrangement as **Type U**, or a **Type U** grant as a public licence, to avoid either type's duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
+- relabel a **Type T** arrangement as **Type U**, or a **Type U** grant as a public license, to avoid either type's duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
 
 
 #### 10.12 Type T: Transferred
@@ -1574,11 +1574,11 @@ Examples include:
 
 #### 10.13 Commercial Grants
 
-*In plain terms: these rules apply to every licence and every sale of rights. Only works sentients make can be licensed or sold this way — never personal records, identity data, or inner states. The deal must be clear, freely made, written down, and fairly paid. Some rights always stay with the creator. And sentients who bought copies keep them.*
+*In plain terms: these rules apply to every license and every sale of rights. Only works sentients make can be licensed or sold this way — never personal records, identity data, or inner states. The deal must be clear, freely made, written down, and fairly paid. Some rights always stay with the creator. And sentients who bought copies keep them.*
 
 **Applies to:** **Type U** and **Type T** works ([§10.11](#1011-type-u-use-licensed) (*Type U: Use-Licensed*); [§10.12](#1012-type-t-transferred) (*Type T: Transferred*)).
 
-**Core rule.** A **commercial grant** is a creator's recorded permission for another party to use a work for commercial or for-profit purposes — as a non-transferable licence (**Type U**) or a transferable assignment (**Type T**). A grant covers only the rights it names. Anything it does not name stays with the creator.
+**Core rule.** A **commercial grant** is a creator's recorded permission for another party to use a work for commercial or for-profit purposes — as a non-transferable license (**Type U**) or a transferable assignment (**Type T**). A grant covers only the rights it names. Anything it does not name stays with the creator.
 
 
 ##### 10.13.1 What Can Be Granted
@@ -1594,8 +1594,8 @@ A commercial grant may cover only **works** that are **Type Y** or **Type W** wh
 ##### 10.13.2 Making a Grant
 
 A grant is valid only where it meets the shared consent-integrity standard in [§6.0 Access-posture bands](#60-access-posture-bands), except that it need not be revocable during its term, and where:
-- the grant's scope, term, territory, medium, price, and payment terms are stated clearly — and for a **Type U** licence, the term has a fixed end date — in a grant record the creator receives, **before** the creator agrees;
-- whether it is a **licence (Type U)** or an **assignment (Type T)** is stated plainly, together with what the creator gives up under each;
+- the grant's scope, term, territory, medium, price, and payment terms are stated clearly — and for a **Type U** license, the term has a fixed end date — in a grant record the creator receives, **before** the creator agrees;
+- whether it is a **license (Type U)** or an **assignment (Type T)** is stated plainly, together with what the creator gives up under each;
 - it is **not** a default setting, and is not bundled with other terms or obtained under pressure, deadline tactics, or dependency;
 - it is **not** a condition of access to any service, platform, market, or benefit, beyond the commercial arrangement the grant itself is for; and
 - where compensation is owed, its terms meet [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
@@ -1605,11 +1605,11 @@ A grant is valid only where it meets the shared consent-integrity standard in [�
 
 ##### 10.13.3 Reserved Rights
 
-These rights stay with the creator under every **Type U** licence and every **Type T** assignment. They cannot be licensed, assigned, or waived in advance, and they travel with the work to every later licensee or rights-holder:
+These rights stay with the creator under every **Type U** license and every **Type T** assignment. They cannot be licensed, assigned, or waived in advance, and they travel with the work to every later licensee or rights-holder:
 - **Attribution:** the creator keeps their attribution under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed or replaced by a pseudonym;
 - **Integrity and anti-fraud:** no one may present an altered work as the creator's unaltered work, or attribute to the creator a work they did not make;
 - **Identity, likeness, and inner life:** where a work also carries **Type I** or **Type N** data or the creator's likeness, those protections and **Article IX-A** (*Self-Ownership of Likeness and Reputation*) continue in full, including the creator's right to have such content withdrawn or removed under the applicable type's rules;
-- **Training-data use:** use of the work as training data needs the creator's own consent under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), given specifically for that use and with the revocation pathway that Article requires. A general licence or assignment does not include it;
+- **Training-data use:** use of the work as training data needs the creator's own consent under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), given specifically for that use and with the revocation pathway that Article requires. A general license or assignment does not include it;
 - **Protection from targeted harm:** content that creates material risk of targeted harm to the creator may be withdrawn through documented, independent, timely review under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), on the same terms as [§10.10.4](#10104-copies-held-by-recipients) (*Copies Held by Recipients*);
 - **A personal copy:** the creator may keep a full-fidelity copy for their own personal records, and export it under [§9.2 Continuity-critical collection and exportability](#92-continuity-critical-collection-and-exportability), but may not use it to compete with the grant; and
 - **Use it or return it:** the reclaim right under [§10.12.1](#10121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
@@ -1619,7 +1619,7 @@ These rights stay with the creator under every **Type U** licence and every **Ty
 
 Systems that hold, distribute, or sell **Type U** or **Type T** works must keep a **grant record** for each work that states:
 - its creator or creators;
-- each grant, its kind (licence or assignment), scope, term, territory, medium, and conditions;
+- each grant, its kind (license or assignment), scope, term, territory, medium, and conditions;
 - for **Type T**, the full chain of title, with each transfer and division;
 - the date the term under **Article XIX-E** (*Creative and Expressive Works*) or **Article XIX-F** (*Inventions, Processes, and Functional Systems*) started and the date it ends; and
 - any termination, reclaim, or dispute.
