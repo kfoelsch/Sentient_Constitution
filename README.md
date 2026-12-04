@@ -45,7 +45,7 @@ The more a system affects the lives of others, the stronger these duties become.
 Two questions run through all of it, and anyone can put them to a system they know:
 
 1. Does it reward conduct that helps sentients flourish and endure, tells the truth, and repairs harm?
-2. Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs onto others?
+2. Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?
 
 A system passes only if the first answer is yes and the second is no. What counts as helping, harming, fair, or justified is judged by the Constitution's own standards, not by the system. These are the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions); [What Systems Reward](core_00.000_preamble.md#what-systems-reward) explains them.
 

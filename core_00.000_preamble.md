@@ -36,7 +36,7 @@ Systems teach. Every system, whether run by humans, by AI, or by both, tells tho
 <a id="two-fundamental-questions"></a>So this Constitution puts the [**Two Fundamental Questions**](#two-fundamental-questions) to every system:
 
 1. **Does it reward conduct that helps sentients flourish and endure, tells the truth, and repairs harm?**
-2. **Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs onto others?**
+2. **Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?**
 
 A system passes only if the answer to the first is yes and the answer to the second is no. Answering one does not answer the other, because a system can pay for good conduct and still pay for harm.
 
@@ -45,6 +45,7 @@ A system passes only if the answer to the first is yes and the answer to the sec
 - reporting a problem in good faith ([Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing))
 - contesting a decision
 - refusing to take part in wrongdoing ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
+- surfacing or reducing a risk to others ([Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk))
 
 The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)), or being worn down.
 
@@ -56,6 +57,7 @@ The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and
 - delay
 - waste
 - unfair cost-shifting
+- exposing others to risks they did not accept, even when no harm follows ([Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk))
 
 The reward can be recognition, advancement, protection, metric credit, or looking the other way ([Chapter Two §3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct)).
 

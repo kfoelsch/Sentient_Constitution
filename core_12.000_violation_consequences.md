@@ -1037,7 +1037,7 @@ The full terms are in [Subcore 12-A — §3.8 Financial Authority Standing Lock]
 
 *In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
 
-The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock). Its guarantees are:
+The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock). The lock applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) to those who mishandled risk to others. Its guarantees are:
 
 **When it applies:**
 

@@ -564,6 +564,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden), and
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
 
+- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
 <br>

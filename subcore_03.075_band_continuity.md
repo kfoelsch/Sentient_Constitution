@@ -2330,6 +2330,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), and
   - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation).
 
+- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
 <br>

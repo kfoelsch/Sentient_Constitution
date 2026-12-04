@@ -1466,6 +1466,7 @@ This Article sets out the consequences of misclassification and evasion:
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' rights that sit alongside the copyright-like rules in **Article XX-E** (*Creative and Expressive Works*);
   - [Article XXIII-C](core_04.030_rights_part_d.md#article-xxiii-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in;
   - [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims.
+- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
 <br>

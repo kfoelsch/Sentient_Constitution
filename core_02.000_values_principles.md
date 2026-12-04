@@ -786,6 +786,7 @@ It is not limited to the tradeoff-stack context in which it also operates as an 
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (**Safety** constituent); **Continuity** aim (irreversible-harm prevention and long-horizon risk stewardship).
 - Upstream: Principles: [3. Foundational Objective: Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
+  - [4.1 Engaging Risk](#41-engaging-risk),
   - [5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support),
   - [6. Trust](#6-trust-and-trustworthiness-coordination-integrity),
   - [§7 Freedom](#7-freedom-bounded-agency),
@@ -845,6 +846,69 @@ Safety is a non-negotiable principle constraint on system design, operation, and
 - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable)
 
 Systems may not act — or fail to act — in ways that foreseeably increase uncontained harm risk, cascading failure potential, or irreversible harm exposure in conflict with this Constitution.
+
+<a id="41-engaging-risk"></a>
+#### 4.1 Engaging Risk
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (risk is assessed in the open and can be challenged); **accountability** leg (whoever imposes risk on others, or restricts in its name, answers for it); [material stake](core_00.000_preamble.md#material-stake) (risk is one of its three inputs).
+- Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (sentients stay free to try, build, and choose); **Continuity** aim (irreversible and existential harm is guarded against).
+- Upstream: [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions); Principles: [4 Safety](#4-safety-harm-constraint).
+- Downstream:
+  - [§7.1 Limitation Discipline](#71-limitation-discipline),
+  - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle),
+  - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) and [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do),
+  - [Subcore 3-M — Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
+  - [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority),
+  - [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk),
+  - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (*Risk Authority Standing Lock*),
+  - [**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom), and
+  - [**Article XXII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) · [O](subcore_03.075_band_continuity.md#risk-evaluation) · [M](subcore_03.075_band_continuity.md#risk-evaluation-a) · [A](subcore_03.075_band_continuity.md#risk-evaluation-a) · [C](subcore_03.075_band_continuity.md#risk-evaluation-c)
+- [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) · [O](subcore_03.070_band_accountability.md#irreversible-harm) · [M](subcore_03.070_band_accountability.md#irreversible-harm-a) · [A](subcore_03.070_band_accountability.md#irreversible-harm-a) · [C](subcore_03.070_band_accountability.md#irreversible-harm-c)
+- [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) · [O](subcore_03.075_band_continuity.md#existential-risk) · [M](subcore_03.075_band_continuity.md#existential-risk-a) · [A](subcore_03.075_band_continuity.md#existential-risk-a) · [C](subcore_03.075_band_continuity.md#existential-risk-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
+- [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) · [O](subcore_03.090_band_participation.md#developing-sentient) · [M](subcore_03.090_band_participation.md#developing-sentient-constitutional-a) · [A](subcore_03.090_band_participation.md#developing-sentient-constitutional-a) · [C](subcore_03.090_band_participation.md#developing-sentient-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: risk is faced honestly and shared fairly. No one may put others at risk they did not accept, even when the gamble pays off. No one may restrict others in risk's name without showing the danger and choosing the lightest measure that works. Doing nothing, delaying, and restricting carry risks too, and they are weighed with the risks of acting. When no one can yet know, the answer is careful, reversible steps that are watched and reviewed, not a ban, unless the harm could never be undone.*
+
+This principle states how every actor under this Constitution engages risk. It applies [§4 Safety](#4-safety-harm-constraint) and does not lower it.
+
+**How risk is assessed:**
+
+- **What counts:** risk is assessed as [Risk](subcore_03.075_band_continuity.md#risk) defines it: likelihood, speed, and severity of harm, together with whether the harm could be undone ([Reversibility](subcore_03.075_band_continuity.md#reversibility)). Speculative worry without that assessment is not a risk under this principle.
+- **Who bears it:** every assessment names who would bear the risk and whether they accepted it under [Consent](subcore_03.090_band_participation.md#consent).
+- **Honest uncertainty:** what is not known is stated as unknown, with its methods and limits, under [§5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support). Uncertainty licenses neither recklessness nor prohibition.
+
+**Weighing both sides:**
+
+- **Every option carries risk:** the risks of restricting, delaying, and not acting are weighed with the same care as the risks of acting. That includes the freedom, invention, and help that a restriction would cost.
+- **Default under uncertainty:** where the risk cannot yet be known, the default is a reversible step that is monitored, bounded in time, and reviewed, under [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and [**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom).
+- **When a halt is allowed:** a halt is allowed only while a credible risk of [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) to others has not been answered. The halt itself is a restriction under §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*).
+
+**Who carries the burden:**
+
+- **Imposing risk:** whoever exposes others to risk they did not accept must justify it, and the burden grows with severity, irreversibility, dependency concentration, and uncertainty, as §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) states. Exposing others to risk they did not accept, without that justification, is a wrong even when no harm follows. It is measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk), with the exclusions that entry states.
+- **Restricting in risk's name:** whoever restricts others to reduce a risk must show the assessment above and meet [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), including its Constitutional Collision Record. A claim of risk is never enough on its own. Risk to an authority's convenience, reputation, or control is not a risk to sentients.
+
+**Risk a sentient accepts for themselves:**
+
+- **Outside this principle:** risk that a sentient knowingly accepts for themselves alone, under [Consent](subcore_03.090_band_participation.md#consent), is theirs to take under [**Article VII** (*Self-Ownership*)](core_04.010_rights_part_b.md#article-vii-self-ownership).
+- **Exceptions:** this does not apply to a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient), who is protected under [**Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)](core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability), or to a sentient who lacks present capacity to accept the risk, who is protected under [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor). It also does not apply where the risk reaches others.
+
+**Rewards:** under the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions), a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays.
 
 ### 5. Truth (Epistemic Integrity Constraint)
 <details>

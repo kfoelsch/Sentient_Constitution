@@ -192,7 +192,7 @@ The slot scale measures how big a constitutional outcome is and what kind of out
   - **First question:** the Contribution Axis supplies the verified facts. Does the system reward conduct that helps sentients flourish and endure, tells the truth, and repairs harm?
     - **Counts:** verified constitutional benefit, including verified risk reduction.
     - **Does not count:** raw output, prestige, wealth, how much something is used, speed, or how big the institution is.
-  - **Second question:** the Violation Axis supplies the verified facts. Does the system reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs onto others?
+  - **Second question:** the Violation Axis supplies the verified facts. Does the system reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?
     - **Counts:** verified constitutional loss, harm, waste, lost options (foreclosure), danger, or risk escalation.
     - **Does not count, on their own:** a disfavored status, allegations, or moral dislike.
 - **[Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):**

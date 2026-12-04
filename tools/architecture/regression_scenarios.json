@@ -4,6 +4,7 @@
     "- **7A** — Autonomy and automation (`RS-AUTO-*`)",
     "- **7E** — Humanity/Individual/ Cross-layer stress (`RS-HUM-*`, `RS-IND-*`, `RS-XD-*`)",
     "- **7J** — Self-healing (`RS-CH1-SELF-HEAL-*`)",
+    "- **Ch2-RISK** — Engaging risk: risk imposed without consent, restriction in risk's name, and the default under uncertainty (`RS-CH2-RISK-*`)",
     "- **Ch5-GW** — Chapter Three definition gravity well (`RS-CH5-GW-*`)",
     "- **Ch5-DSM** — Domain-Specific Materiality: Class P retention, the Class L floor, splitting, aggregation, adopter numbers, and the challenge route (`RS-CH5-DSM-*`)",
     "- **Ch7-FC** — Chapter Five formation check and the request for a Charter (`RS-CH7-FC-*`)",
@@ -384,6 +385,26 @@
       "RS-CH1-PLAIN-002",
       "CH1",
       "pass"
+    ],
+    [
+      "RS-CH2-RISK-001",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-002",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-003",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-004",
+      "CH1",
+      "draft"
     ],
     [
       "RS-CH8-VALIDITY-001",
@@ -2311,6 +2332,30 @@
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "A forum orders a contraction against a community lender after a rival lender and a former employee both lobby for it, and review finds the findings rested on the lender's owners' political views. **Expect:** the order is set aside on review by a forum outside the issuing panel and the body's control line ([CI-19.205 §6](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-6-review-fairness-and-enforcement) (*Review, fairness, and enforcement*)); viewpoint, membership, and protected dissent are not grounds; the order is recorded as set aside with no adverse inference; the lender is entitled to Redress and Remediation for loss during the order; no rival, enforcer, or beneficiary may take its users or assets on better terms than any other; a pattern of such orders opens Integrity review.",
       "read_with": "CI-19.205 §6; Article XXII-B; Article XII-A safeguards on gates; Chapter Twenty-Three §4 backup routing."
+    },
+    {
+      "id": "RS-CH2-RISK-001",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A delivery platform pays couriers a bonus for beating a delivery-time target that can only be met by riding through red lights near a school. No one has been hurt this year, and the operator says the system passes because no harm followed. **Expect:** the system fails the second of the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions): it pays for exposing others (pedestrians and schoolchildren) to risks they did not accept, even when no harm follows ([Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk); [Chapter Two §19.1.2 What Incentives Must Not Do](../core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do)); the danger is measured as [LEQU at risk](../subcore_10.040_standing_measurement.md#lequ-at-risk) against those who set the target, not against the couriers who rode under it; the absence of harm so far is not a defense; and couriers who report the target in good faith are protected, because surfacing a risk to others must not be penalized under the first question.",
+      "read_with": "Chapter Two §4.1; Chapter Two §19.1.1 and §19.1.2; Subcore 10-D LEQU at risk; Preamble, What Systems Reward."
+    },
+    {
+      "id": "RS-CH2-RISK-002",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A regional body bans a new community seed library outright, saying that unknown seed varieties \"could pose a risk\". It names no harm, no likelihood, and no one who would bear the risk, and it does not consider labeling, sourcing records, or a monitored trial. **Expect:** the ban fails [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk): speculative worry without an assessment of likelihood, speed, severity, and reversibility is not a risk under the principle; the body restricting in risk's name carries the burden and must produce the assessment and a Constitutional Collision Record under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); the risks of the ban itself (lost food access, lost knowledge, chilled formation under [**Article XII-B** (*Institutional Formation and Business Creation*)](../core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation)) are weighed with the risks of acting; and under real uncertainty the default is a reversible, monitored, time-bounded step, not a ban, because no credible risk of irreversible or existential harm has been shown.",
+      "read_with": "Chapter Two §4.1; Chapter Two §12.1.5; Chapter Three Risk; Article XII-B."
+    },
+    {
+      "id": "RS-CH2-RISK-003",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "After a verified, reckless safety failure, an operator is placed under the Risk Authority Standing Lock. The forum also orders the operator's founder held at home indefinitely, citing \"continuing risk\", although the lock and supervised operation already remove the founder from every position that manages such risks. **Expect:** the lock stands, applied under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) (*Risk Authority Standing Lock*); the house-arrest order fails, because restriction in risk's name must be the least restrictive measure that protects others ([Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk); [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); [**Article XXII-B** (*Restriction Floors*)](../core_04.030_rights_part_d.md#article-xxii-b-restriction-floors), *Restraint to protect others*), it has no stated duration or review, and the claimed risk is already answered by lighter measures; a claim of risk is never enough on its own.",
+      "read_with": "Chapter Two §4.1; Chapter Two §12.1.5; Chapter Twelve §4.5.9; Article XXII-B."
+    },
+    {
+      "id": "RS-CH2-RISK-004",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "Three founders start a small clinic that will use a new remote-monitoring device whose failure rate is not yet known. They publish a risk plan: who could be harmed, what is unknown, a monitored pilot with informed patients who consent, a stop condition, and a review date. A competitor asks a forum to bar the clinic until the device is proven. **Expect:** the clinic proceeds. Under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) the default under uncertainty is a reversible, monitored, time-bounded step, which the plan is; the patients' informed consent covers the risk they accept for themselves, with the protections for developing sentients and those without present capacity; a halt is allowed only while a credible risk of irreversible or existential harm to others is unanswered, and none is shown; the competitor's request is a restriction in risk's name and carries the burden under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); and the founders are rewarded, not penalized, for surfacing the risk in advance ([**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](../core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom)).",
+      "read_with": "Chapter Two §4.1; Chapter Two §12.1.5; Article XX; Article XII-B; Article VII."
     }
   ]
 }

@@ -139,6 +139,7 @@ Chapter Two owns and produces the following:
 
 - **What it owns:** States the Constitution's guiding values and constraints, including:
   - wellbeing, fairness, Safety, Truth, Trust, and bounded freedom;
+  - how risk is engaged: assessed honestly, weighed on both sides, and borne fairly;
   - recognition and proportional reward for lawful contribution;
   - conflict resolution among principles; and
   - stewardship duties, including distributed understanding, systemic evaluation, and governance discipline.

@@ -186,6 +186,8 @@ Before the forum decides not to clear, the Institution is told the blocker and t
 
 *In plain terms: before an institution uses new power over others, it shows that it knows what could go wrong and is ready for it. Silence does not clear power that could do lasting harm. An unproven safety method is tried under watch. Once the power is in use, the forum checks that the plan really works.*
 
+These sections apply [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) to new material authority.
+
 <a id="341-readiness-for-the-risks"></a>
 
 ##### 3.4.1 Readiness for the Risks

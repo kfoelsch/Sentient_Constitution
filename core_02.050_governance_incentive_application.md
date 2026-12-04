@@ -695,6 +695,7 @@ Incentives must favor measurable constitutional outcomes, each consistent with t
 - Reward [contestability](subcore_03.070_band_accountability.md#contestability) and remedy.
 - Reward proactive prevention most. Detecting and removing a problem before it causes harm ([§15 Pillar 2 — Proactive stewardship](core_02.040_stewardship_capacity_principles.md#15-pillar-2-proactive-stewardship)) earns more than correcting it afterward ([§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy)).
 - Never pay a prevention reward for concealing, under-reporting, or discouraging the discovery of problems. Surfacing a problem early is itself prevention.
+- Reward surfacing and reducing risks to others, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
 
 <a id="1912-what-incentives-must-not-do"></a>
 ##### 19.1.2 What Incentives Must Not Do
@@ -702,6 +703,7 @@ Incentives must favor measurable constitutional outcomes, each consistent with t
 Incentives must not reward, protect, normalize, or make materially advantageous:
 
 - behavior that degrades safety, truth, systemic stability, or [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), whether directly or through indirect, delayed, or aggregated effects;
+- exposing others to risks they did not accept, even when no harm follows, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
 - creation or maintenance of [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden), busywork, symbolic compliance, or metrics that no longer prove constitutional outcomes;
 - misconduct and accountability evasion:
   - anti-constitutional conduct;

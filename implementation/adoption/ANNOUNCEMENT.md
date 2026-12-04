@@ -69,9 +69,9 @@ AI, no exemption for humans.
 It puts two questions to every system: "Does it reward conduct that
 helps sentients flourish and endure, tells the truth, and repairs
 harm?" and "Does it reward conduct that unjustifiably harms, misleads,
-excludes, delays, wastes, or shifts costs onto others?" What counts as
-helping, harming, fair, or justified is judged by this Constitution's
-own standards. (Preamble)
+excludes, delays, wastes, or shifts costs or risks onto others?" What
+counts as helping, harming, fair, or justified is judged by this
+Constitution's own standards. (Preamble)
 
 Why it is this thorough
 
