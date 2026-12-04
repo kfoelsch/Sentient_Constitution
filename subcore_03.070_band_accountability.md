@@ -1873,7 +1873,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream: Principles: [Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) (2.000 §7.3) (dissent is not subversion).
 - Canonical owner: this definition states what subversion is. [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5) for criteria 5 and 6 (*Insurrection or material forcible subversion* and *Operative nullification*), and [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) apply it to misconduct designation. They do not redefine it.
-- Rights-Floor read-with: **[Article XI-D](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
+- Rights-Floor read-with: **[Article XI-F](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
 - Read with:
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
@@ -1898,7 +1898,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - **Out of scope:**
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;
-    - dissent, peaceful protest, and civil disobedience protected by **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*); and
+    - dissent, peaceful protest, and civil disobedience protected by **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*); and
     - [Necessity](subcore_03.070_band_accountability.md#necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*).
 <a id="subversion-a"></a>
 - **How to measure and assess**
@@ -3168,7 +3168,7 @@ The following limits also apply:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floors: [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
+- Owner floors: [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
 - Read with: the
   - [Collective Harm Boundary, Harm, and Harassment and Bullying cluster](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying);
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction);
@@ -3254,7 +3254,7 @@ The following limits also apply:
 *In plain terms: freedom of action stops where conduct creates verifiable material harm to another sentient's protected interests or to shared constitutional conditions. Mere offense or preference does not cross this boundary.*
 
 - **What it is**
-  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVII** (*Info-Sphere Integrity*). **Article XI-F** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVII** (*Info-Sphere Integrity*). **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](subcore_03.085_band_oversight.md#material-impact) pathway, is not collective harm.
 <a id="collective-harm-boundary-a"></a>
 - **How to measure and assess**

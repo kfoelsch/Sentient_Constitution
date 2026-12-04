@@ -1575,6 +1575,8 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 **Obstruction of accountability** is not a separate ACMD criterion. It names verified **conduct** that disables answerability machinery — evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths. Distinguish it from [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), which often names a structural condition; this section evaluates the conduct that produces, maintains, or exploits that disablement.
 
+**Silence is not obstruction:** a sentient's use of the right of silence under [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) is never obstruction of accountability. Destroying, hiding, or falsifying records and evidence is.
+
 Where a Violation Axis finding already occupies slot 7, 8, or 9 and anti-constitutional misconduct is materially alleged, obstruction is reached through the existing **Chapter Fourteen section 5** criteria where it produces the equivalent constitutional effect:
 
 - **Criterion 1** (*Willful deceptive intent*) — where the actor intends to deceive, conceal, or bypass constitutional validity safeguards that keep answerability real.

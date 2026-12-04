@@ -35,10 +35,10 @@ class GlossLineTests(unittest.TestCase):
 
     def test_repeated_title_after_bold_link_is_removed(self) -> None:
         t = "Assembly, Dissent, and Peaceful Protest"
-        line = f"**[Article XI-D](x.md#a) (*{t}*)** (*{t}*) \u2014 gathering"
+        line = f"**[Article XI-F](x.md#a) (*{t}*)** (*{t}*) \u2014 gathering"
         self.assertEqual(
             gloss_line(line, TITLES),
-            f"**[Article XI-D](x.md#a) (*{t}*)** \u2014 gathering",
+            f"**[Article XI-F](x.md#a) (*{t}*)** \u2014 gathering",
         )
 
     def test_repeated_title_with_double_closing_emphasis(self) -> None:
