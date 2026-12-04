@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files and the subcore, read as one text. It contains **Chapter Seven**, *Independent Bodies*: its purpose (§1), why it exists (§2), what makes a body independent (§3), and the bodies this Constitution creates (§4). Until 2026-11-20, §3 was Chapter Six §11.
 >
 > **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six)
-> **Attached subcore files:** [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*) hold the operating rules of the offices listed in §4.
+> **Attached subcore files:** [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), and [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) hold the operating rules of the offices listed in §4.
 > **Next:** [subcore_07.010_electoral_office.md](subcore_07.010_electoral_office.md) (Subcore 7-A)
 
 </details>
@@ -26,6 +26,7 @@
   - [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*).
   - [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*).
   - [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*).
+  - [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
 </details>
 
 <br>
@@ -221,7 +222,7 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - every ruling is published with its reasons and each panel member's vote; and
   - a forum never judges its own act or its own bias; that goes to an independent backup forum.
 
-**Offices every adopter has:**
+**Offices every adopter has, for selections and decisions:**
 
 - **Electoral Office:** keeps the electorate roll and runs elections, referendums, and public draws. Its operating rules are in [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*). It guarantees every sentient that:
   - every sentient who meets the entitlement rules is on the roll, and can see and correct its own entry;
@@ -242,11 +243,19 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - the governing authority must say in public how its strategy responds, and the office cannot write anyone's plan, command, or block; and
   - members serve terms longer than the political cycle and cannot be removed for the content of their advice.
 
+**Offices every adopter has, for evidence and risk:**
+
 - **Public Information Office:** is the primary public measurer of constitutional results, mapping evidence to the Constitution’s principles and measurement categories, and produces independent official statistics for public and private decision-making, including a census through its Office of the Census. Its operating rules are in [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*). It guarantees every sentient that:
   - constitutional measurements are mapped to the principles and outcomes they address, with gaps and limits made visible;
   - statistics and census results are published with their methods, uncertainty, and corrections;
   - the census seeks to include every sentient in its stated population without making a count a condition of rights or standing; and
   - information collected for statistics is protected under §3 (*What Makes a Body Independent*) and is not used against the sentient who gave it.
+- **Public Risk Office:** watches material risks to others across every field, keeps the Public Risk Register, warns early, and refers what it finds to the forums and other bodies that can act, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk). It is kept apart from the Public Information Office. Its operating rules are in [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*). It guarantees every sentient that:
+  - each finding is public, with its evidence, the risks of restricting as well as of acting, and how sure the office is;
+  - any sentient may report a risk, and is protected for doing so;
+  - those named in a warning answer it in public, and the office says just as plainly when a feared risk is small;
+  - the office publishes its past warnings against what happened, including those that proved wrong; and
+  - the office cannot lock, halt, license, or punish anyone, and shares no decision-makers, funding, or personal data from statistics with the Public Information Office.
 
 ---
 

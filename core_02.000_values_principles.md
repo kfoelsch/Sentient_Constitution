@@ -862,6 +862,7 @@ Systems may not act — or fail to act — in ways that foreseeably increase unc
   - [Subcore 3-M — Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
   - [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority),
   - [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk),
+  - [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*),
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (*Risk Authority Standing Lock*),
   - [**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom), and
   - [**Article XXII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors).
@@ -891,6 +892,7 @@ This principle states how every actor under this Constitution engages risk. It a
 - **What counts:** risk is assessed as [Risk](subcore_03.075_band_continuity.md#risk) defines it: likelihood, speed, and severity of harm, together with whether the harm could be undone ([Reversibility](subcore_03.075_band_continuity.md#reversibility)). Speculative worry without that assessment is not a risk under this principle.
 - **Who bears it:** every assessment names who would bear the risk and whether they accepted it under [Consent](subcore_03.090_band_participation.md#consent).
 - **Honest uncertainty:** what is not known is stated as unknown, with its methods and limits, under [§5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support). Uncertainty licenses neither recklessness nor prohibition.
+- **Watched in public:** the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) watches material risks to others from outside the bodies that carry them, publishes what it finds, and refers it to the bodies that can act. It cannot restrict anyone, and its findings do not replace any actor's own assessment.
 
 **Weighing both sides:**
 

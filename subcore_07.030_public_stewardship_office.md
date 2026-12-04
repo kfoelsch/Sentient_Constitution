@@ -29,6 +29,7 @@
 - [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) puts the duty of stewardship on those who govern. This office informs that duty and holds public bodies to account for planning against it; it does not take it over.
 - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) evaluates one proposal at a time. This office looks across all policy and over a longer horizon. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation.
 - Official statistics come from the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), and this office relies on them.
+- The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) watches present risks to others, and risks that may arrive or need action within the first outlook horizon. This office keeps longer-term risks in its Long-Term Risk Register. A risk in both registers is linked in each, and a risk that moves from one horizon to the other is passed on with its history, as Subcore 7-E §8 (*Working with the Other Offices*) states.
 - The governing authority's published accounts report the obligations that later generations will carry, and this office takes them into account.
 
 **Scope:** The office:
