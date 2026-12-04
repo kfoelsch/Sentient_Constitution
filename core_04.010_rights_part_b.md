@@ -1844,7 +1844,7 @@ This Article is the mirror of **Article XI-B** (*Expression*). It sets out the f
 
 *In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
 
-This sub-Article sets out the duties to give facts that limit [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against an individual sentient.
+This sub-Article sets out the duties to give facts that limit [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
 
 **What the duties cover:**
 
