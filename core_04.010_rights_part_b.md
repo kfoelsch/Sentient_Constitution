@@ -2227,6 +2227,14 @@ Each may be required only where all of the following hold:
     - Examination, portfolio, apprenticeship, peer-verified experience, and clearance from another jurisdiction count on equal proof.
     - More than one independent issuer may license or clear, and no issuer is the only route.
     - Incumbent practitioners may not hold control of the panel that sets the criteria or of an issuer's governing authority.
+  - **Issuer of last resort:**
+    - An issuer of last resort is a public issuer that the adopting document designates, funds, and publishes. It decides the application of any sentient whom no other issuer will or can decide in time.
+    - *Essential services:* each act listed for an essential service always has one. An essential service is care under [**Article III-B**](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*), emergency response, or work that the essentials of [**Article III-A**](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) depend on. Where none is designated or the one designated fails, the forum names an interim issuer at once, and the requirement goes on.
+    - *Other listed acts:* these are examined for market tightness. Where the options to earn the license or clearance are limited, an issuer of last resort is designated for the act.
+    - It applies the same published criteria as any issuer, no higher and no lower, and it is never the only route.
+  - **Sub-licenses:**
+    - In an emergency, or where an essential service has no sentient licensed or cleared to perform the act, a *sub-license* may be granted for specific acts to a sentient who shows the competence those acts require.
+    - What the sentient verifiably does under the sub-license counts as credit toward the full license or clearance.
   - **Care in use:**
     - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
     - A learner may act under a supervisor who holds the license or clearance.
