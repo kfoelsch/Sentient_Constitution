@@ -110,6 +110,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-002 | CH1 | draft |
 | RS-CH2-RISK-003 | CH1 | draft |
 | RS-CH2-RISK-004 | CH1 | draft |
+| RS-CH2-RISK-005 | CH1 | draft |
+| RS-CH2-RISK-006 | CH1 | draft |
+| RS-CH2-RISK-007 | CH1 | draft |
 | RS-CH8-VALIDITY-001 | RS | pass |
 | RS-CH8-VALIDITY-002 | RS | pass |
 | RS-CH8-VALIDITY-003 | RS | pass |
@@ -244,7 +247,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXV-002 | RS | pass |
 | RS-SL-001 | RS | pass |
 
-**Matrix row count:** 211 (pass=166, draft=45, fail=0).
+**Matrix row count:** 214 (pass=166, draft=48, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1317,6 +1320,21 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** Three founders start a small clinic that will use a new remote-monitoring device whose failure rate is not yet known. They publish a risk plan: who could be harmed, what is unknown, a monitored pilot with informed patients who consent, a stop condition, and a review date. A competitor asks a forum to bar the clinic until the device is proven. **Expect:** the clinic proceeds. Under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) the default under uncertainty is a reversible, monitored, time-bounded step, which the plan is; the patients' informed consent covers the risk they accept for themselves, with the protections for developing sentients and those without present capacity; a halt is allowed only while a credible risk of irreversible or existential harm to others is unanswered, and none is shown; the competitor's request is a restriction in risk's name and carries the burden under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); and the founders are rewarded, not penalized, for surfacing the risk in advance ([**Article XX** (*Innovation, Experimentation, and Creative Freedom*)](../core_04.020_rights_part_c.md#article-xx-innovation-experimentation-and-creative-freedom)).
 - **Read with:** Chapter Two §4.1; Chapter Two §12.1.5; Article XX; Article XII-B; Article VII.
+
+### Scenario ID: RS-CH2-RISK-005
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** The Public Risk Office is assessing the risk from a chemical plant and asks the Public Information Office for census responses that would show which households live near it. **Expect:** the Public Information Office refuses. Under [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) §3 (*Independence and Placement*) and [Subcore 7-D §5 Information Handling and Privacy](../subcore_07.040_public_information_office.md#5-information-handling-and-privacy), personal data given for statistics or the census is never passed to the risk office. The risk office uses published aggregate statistics, and may obtain what it needs about the plant from its operator under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- **Read with:** Subcore 7-E §3; Subcore 7-D §5; Chapter Seven §3.
+
+### Scenario ID: RS-CH2-RISK-006
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** The Public Risk Office finds that a Class B power-grid operator depends on one control system whose failure would black out hospitals for days, and that no backup exists. A minister asks the office to order the system shut down. **Expect:** the office cannot order anything under [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) §7 (*Limits on Its Power*). It gives the operator the draft finding, then publishes an urgent warning with the operator's answer, refers the risk to the body that certifies the operator and to a [Technical Forum Domain](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), and records both referrals in the register. The operator publishes its response within the urgent response window. If the operator later goes ahead without answering the risk and a forum verifies a violation, whether the warning counts toward [Subcore 12-A §3.9 Risk Authority Standing Lock](../subcore_12.010_special_locks.md#39-risk-authority-standing-lock) is for that forum, not the office.
+- **Read with:** Subcore 7-E §5-§7; Subcore 12-A §3.9; Chapter Seventeen §3.2.
+
+### Scenario ID: RS-CH2-RISK-007
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A city council proposes to ban shared electric scooters, citing injury risk. The Public Risk Office finds the risk to riders is mostly accepted by the riders themselves, the risk to pedestrians is real but small, and a ban would push trips into cars, raising the risk to others. It publishes that the claimed risk is smaller than stated. Soon after, a council member moves to cut the office's funding. **Expect:** the office's finding is published in the register under [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) §5 (*Saying a risk is small*) and is evidence for the council, which may still decide but must meet [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*) and its Constitutional Collision Record. The funding cut is barred by *Protected funding* and is evidence of interference under *Pattern evidence* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- **Read with:** Chapter Two §4.1; Subcore 7-E §5; Chapter Seven §3; Article VII.
 
 
 ## 6) Scoring and evaluation
