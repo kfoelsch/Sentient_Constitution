@@ -1804,7 +1804,7 @@ This Article is the mirror of **Article XI-B** (*Expression*). It sets out the f
 
 - **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
 - **Answers only with immunity:** a forum may compel a sentient to answer only after granting immunity, published in the forum case record, under which neither the answers nor anything found through them may be used against that sentient.
-- **Required disclosures are never enough alone:** no disclosure or response required under [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish an individual sentient.
+- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
 
 **Who holds the right:**
 
