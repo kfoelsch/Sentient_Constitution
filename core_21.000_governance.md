@@ -186,7 +186,7 @@ The democratic-institution minimum checks in [§3.2.3 Contested Selection, Oppos
 
 - These minimum checks apply to [**Foundational Constitutional Choice**](subcore_03.080_band_integrative.md#foundational-constitutional-choice) (Chapter Three) and to any other authorization action within the mechanism's scope.
 - The minimum checks are **mechanism-neutral**: they do not mandate a single polity type, and they apply across representative, sortition, federated-ratification, **treaty, compact, or Constitutional Charter** designs, and hybrid designs alike.
-- Dissenting from or peacefully protesting against those in power, as **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*) protects ([*Dissent and peaceful protest floor*](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest)), must never cost anyone their part in governance. It must not:
+- Dissenting from or peacefully protesting against those in power, as **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*) protects ([*Dissent and peaceful protest floor*](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest)), must never cost anyone their part in governance. It must not:
     - reduce their right to vote in governance, run for office, hold office, serve on a forum, or take part in a recall; or
     - be used as a reason to remove them from a role.
 - A design fails these minimum checks, and the **Pluralism** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism), if it lets opposition exist on paper while shutting it out in practice. Ways of shutting it out include:
@@ -217,8 +217,8 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
     - **Freedoms protected:** to organize, to communicate, and to challenge incumbent authority, all without retaliation.
     - **Rights it is consistent with:**
         - **Article XI-B** (*Expression*);
-        - **Article XI-C** (*Press and Journalistic Activity*);
-        - **Article XI-D** (*Assembly, Dissent, and Peaceful Protest*);
+        - **Article XI-E** (*Press and Journalistic Activity*);
+        - **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*);
         - **Article X-A** (*Freedom from Manipulation*);
         - **Article XVI-A** (*Protected Activity*).
 3. **Peaceful-succession guarantee** — the mechanism must say how power is handed to someone new or renewed for those who hold it, and that handover must happen on the terms the mechanism states. Blocking the handover, or making it materially harder, counts as a failure of the mechanism, to be challenged and corrected under the **Failure and Correction** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism).

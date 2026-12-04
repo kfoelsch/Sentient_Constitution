@@ -291,7 +291,7 @@ No-offset and contribution visibility remain governed by [Subcore 10-B §4.4 Lin
 
 *In plain terms: a public apology or acknowledgment, if used on a restorative pathway, must be voluntary, sincere, and non-degrading. Refusal alone does not raise sanctions. A fake or abusive apology does not count as repair.*
 
-Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act.
+Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*).
 
 - The choice is permitted where it supports repair, trust restoration, or community healing.
 - Such expression must be:
