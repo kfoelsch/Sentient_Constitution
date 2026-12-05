@@ -3722,7 +3722,13 @@ See **Anti-Segmentation Principle**.
     - Decide whether the material is hard content: expression among sentients with capacity that falls into at least one of the three categories.
     - Check the consent and harm limits: whether any real sentient depicted consented to the making and sharing (or, for violent or severe-harm depictions, whether the journalism or survivor-testimony route applies); whether the content was published openly or sent directly to a sentient who had not chosen to receive it; and whether verified evidence shows an express purpose of harm.
     - Separate the expression from any underlying conduct, and assess that conduct under its own rules.
-    - Where hard content is directed at, or foreseeably reaches by default, [developing sentients](subcore_03.090_band_participation.md#developing-sentient) or comparably vulnerable audiences, check labeling, routing, or access controls against [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), narrow tailoring, and least-restrictive-effective means under **Chapter Two §7.1** (*Limitation Discipline*), read with [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard) and [Graduated Capability](subcore_03.090_band_participation.md#graduated-capability).
+    - Where hard content is aimed at [developing sentients](subcore_03.090_band_participation.md#developing-sentient), such as children, or at similarly vulnerable audiences, or is likely to reach them by default, check that any labeling, routing, or access controls:
+      - are truly needed ([Necessity](subcore_03.070_band_accountability.md#necessity));
+      - are no heavier than the risk they address ([Proportionality](subcore_03.070_band_accountability.md#proportionality));
+      - reach only the content and audiences at risk; and
+      - are the lightest measure that works.
+
+      These are the tests of **Chapter Two §7.1** (*Limitation Discipline*), read with [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard) and [Graduated Capability](subcore_03.090_band_participation.md#graduated-capability).
     - Check that the label is not being used as a pretext: adult-to-adult expression, survivor testimony, journalism, and comparable reportage stay protected.
 <a id="hard-content-c"></a>
 - **What must hold**

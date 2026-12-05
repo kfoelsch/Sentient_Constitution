@@ -324,7 +324,14 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - **Purpose of harm:** Protection ends where hard content is made, sent, or used for the express purpose of harming a sentient — for example to threaten, terrorize, humiliate, coerce, or take revenge — and the act is assessed as conduct under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability.md#cruelty), [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
     - That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern. It must not be inferred from how disturbing the content is.
   - **When protection ends:** the content falls back to the ordinary limits on expression in **Article XI-B** (*Ordinary Expression*) and to the conduct rules above. Losing hard-content protection does not by itself make the expression punishable beyond what those rules reach.
-- **Audience routing for hard content:** Where any of these three kinds of content is directed at, or foreseeably reaches by default, developing sentients or comparably vulnerable audiences, labeling, routing, or access controls must satisfy **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline — **Necessity**, **Proportionality**, narrow tailoring, and least-restrictive-effective means — read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- **Audience routing for hard content:** When hard content is aimed at developing sentients, such as children, or at similarly vulnerable audiences, or is likely to reach them by default, it may be labeled, routed, or placed behind access controls. Those controls must:
+  - be truly needed (**Necessity**);
+  - be no heavier than the risk they address (**Proportionality**);
+  - reach only the content and audiences at risk; and
+  - be the lightest measure that works.
+
+  These are the tests of **Chapter Two §7.1** (*Limitation Discipline*), read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+
   - Adult-to-adult expression among sentients with capacity must not be erased under a developing-audience pretext.
   - Survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
   - Labeling and routing govern open publication. They do not make direct, unsolicited delivery acceptable; see *Consent and harm limits on hard content*.

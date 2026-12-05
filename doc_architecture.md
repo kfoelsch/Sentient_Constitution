@@ -1963,4 +1963,8 @@ Committed on branch `work`.
 
 **Effect on a rule:** none beyond move one thousand two hundred and sixty-three. The hard-content text moves to its own subarticle; Articles XI-C and XI-D become XI-D and XI-E, and XI-B is retitled. The withdrawn-consent item points to existing Subcore 4-A rules and adds none. Committed on branch `work`.
 
+**One thousand two hundred and sixty-fifth move (Article XI-C audience routing in plain words; 2026-12-05; wording only).** Decision (custodian, asked in session: "please rewrite for average humans", quoting *Audience routing for hard content* in **Article XI-C** (*Hard Content*)). The item now says that when hard content is aimed at developing sentients, such as children, or at similarly vulnerable audiences, or is likely to reach them by default, it may be labeled, routed, or placed behind access controls, and lists the four tests those controls must pass: truly needed (**Necessity**), no heavier than the risk (**Proportionality**), reaching only the content and audiences at risk (narrow tailoring), and the lightest measure that works (least-restrictive-effective means), under **Chapter Two §7.1** (*Limitation Discipline*), read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*). Its three sub-items stay. The matching assessment step in the Chapter Three definition of Hard Content gets the same plain wording and list. "Such as children" is an example only; the scope stays developing sentients and comparably vulnerable audiences.
+
+**Effect on a rule:** none. Wording only. Committed on branch `work`.
+
 **Next file:** [README.md](README.md)
