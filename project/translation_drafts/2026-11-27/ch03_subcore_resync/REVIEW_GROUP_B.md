@@ -95,3 +95,8 @@ Added a staging translation of pinned source §5, “Observability of Traceabili
 ### Additive translation of pinned Subcore 3-C §6 — Group B
 
 Added a staging translation of pinned source §6, “Security-Constrained Observability and Verification Rule,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#6-security-constrained-observability-and-verification-rule`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a`. The additions preserve the legacy body and source link destinations; they remain separately labeled staging blocks, AI-assisted, unreviewed, and not synchronization-ready. Current §§7–8 and destination-aware link reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §7 — Group B
+
+Added a staging translation of pinned source §7, “Compliance Evidence Standard,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#7-compliance-evidence-standard`, base commit `da1576d8d`, and SHA-256 `32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a`. The additions retain the source evidence rules and links while leaving legacy content untouched. They remain unintegrated staging text, AI-assisted, unreviewed, and not synchronization-ready. Current §8 and destination-aware link reconciliation remain outstanding.

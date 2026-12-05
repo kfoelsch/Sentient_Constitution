@@ -251,6 +251,69 @@ Se um limite impedir validação independente significativa, as alegações de c
 
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
+<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #7-compliance-evidence-standard; AI-assisted; unreviewed. -->
+
+> **Adição de preparação da §7 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem comprova a fidelidade do arquivo inteiro.
+
+<a id="7-compliance-evidence-standard"></a>
+#### §7 Padrão de evidência de conformidade
+
+<details>
+<summary><strong>Relações e fundamento</strong></summary>
+
+- **A montante:**
+  - [Capítulo Três, inclusive seu subcore](#3-exclusive-enforcement-and-burden-allocation);
+  - [Subcore 3-A, §3 — Componentes da definição e satisfação conjunta](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+  - [Subcore 3-A, §4 — Requisito de integridade da definição](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+  - [Subcore 3-A, §5 — Consistência em toda a pilha de definições](subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
+  - [Subcore 3-B, §3 — Integridade das definições e restrições contra evasão](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+  - [Subcore 3-B, §4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
+  - [Subcore 3-B, §4.5 — Integridade da incerteza e restrição contra exploração](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.6) — regras substantivas sobre definições e não conformidade; a **§7** estabelece apenas requisitos da camada de evidência e não repete essas regras.
+- **A jusante:** [Subcore 10-B — Registros de standing](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- **Leia junto com:**
+  - [Subcore 3-C, §4 — Requisito de rastreabilidade da definição](#4-definition-traceability-requirement) — deixar de invocar ou aplicar corretamente qualquer definição constitucional materialmente exigida invalida integralmente a avaliação, as evidências e a determinação de conformidade associadas;
+  - [Capítulo Dois, §12 — Processo de resolução de colisões constitucionais](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
+  - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims), quando a escala afeta os tradeoffs entre o bem-estar dos sencientes e a estabilidade de longo prazo;
+  - [Segurança (Restrição Constitucional)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
+  - [Verdade (Restrição Constitucional)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); e
+  - [Integridade Epistêmica](subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M) — alinhamento da evidência com a ciência para alegações empíricas, preditivas ou causais.
+
+</details>
+
+<br>
+
+*Em termos simples: a prova deve ser real — ligada ao mapa de rastreabilidade, verificada em condições reais, independente quando possível, completa e mantida ao longo do tempo. Recortes escolhidos a dedo, atestados baseados apenas em substitutos e provas que só servem a quem as apresenta não contam.*
+
+As seções **4** a **6** estabelecem a rastreabilidade, a observabilidade e os limites de segurança; esta seção define o que as evidências devem demonstrar para satisfazer o ônus da seção **3**. O padrão aumenta conforme a [aposta material](core_00.000_preamble.md#material-stake) — impacto do sistema, dependência e risco.
+
+**As evidências devem:**
+- **Mostrar a conformidade tal como o sistema realmente opera:**
+  - demonstrar conformidade com os **Subcores 3-A e 3-B** no escopo e nas condições de avaliação exigidos, inclusive artefatos de rastreabilidade conformes sob a **seção 4** e observabilidade sob a **seção 5**;
+  - ser geradas e avaliadas em condições representativas do comportamento, da operação e do impacto reais do sistema.
+- **Ser suficientemente sólidas para fundamentar confiança:**
+  - ser **observáveis** e **verificáveis**;
+  - ser **completas** em relação ao escopo exigido;
+  - ser **sustentadas** ao longo do tempo;
+  - ter rigor suficiente, proporcional ao impacto, à dependência e ao risco do sistema, para resistir a auditoria independente e teste adversarial; e
+  - usar **validação independente** quando razoavelmente viável; sua ausência deve ser justificada conforme as restrições de proporcionalidade.
+- **Seguir as regras relacionadas:**
+  - cumprir as restrições da **seção 6** sobre geração, divulgação e verificação de evidências, inclusive o tratamento criptográfico e por tipo de informação quando aplicável;
+  - quando valores ou restrições constitucionais entrarem em conflito na mesma avaliação, permanecer consistentes com o [Capítulo Dois, §12 — Processo de resolução de colisões constitucionais](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process);
+  - para alegações **empíricas**, **preditivas** ou **causais** que sejam materiais para conformidade, classificação ou governança, refletir a **integridade científica** de forma proporcional:
+    - métodos testáveis ou passíveis de revisão;
+    - premissas e limitações documentadas;
+    - nenhuma supressão de resultados nulos ou de replicações malsucedidas quando forem relevantes para decisões; e
+    - conclusões revisáveis diante de novas evidências.
+
+**Uma alegação de conformidade não satisfaz o ônus da prova da seção 3 quando:**
+- o sistema não satisfaz uma definição exigida, ou uma de suas partes, nos termos de [Subcore 3-A, §4.1 — Condições essenciais de integridade](subcore_03.010_definition_structure.md#41-core-integrity-conditions), ou está em não conformidade nos termos de [Subcore 3-B, §4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior). Toda alegação de conformidade deste capítulo que dependa disso também falha;
+- evidências existentes, ou exigidas por este capítulo, não são fornecidas;
+- a prova se apoia apenas em medidas substitutas ou na palavra do próprio sistema, cobre apenas parte do que é exigido ou escolhe um escopo conveniente, de modo que isso constituiria não conformidade nos termos de [Subcore 3-B, §4](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) se fosse apresentado como prova do sistema; ou
+- as evidências são insuficientes para satisfazer os requisitos de **As evidências devem** acima.
+
+Quando a incerteza impedir a demonstração definitiva de conformidade de componentes de definição materialmente relevantes, aplique [Subcore 3-B, §4.5 — Integridade da incerteza e restrição contra exploração](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint). Quando o ônus da prova não for satisfeito, o padrão é o status **não conforme**.
+
+
 ### 1. Execução exclusiva e alocação do ônus
 
 *Em termos simples: se você afirma conformidade, você a prova — por uma conferência de cinco passos. Falhe qualquer passo e a pretensão cai.*

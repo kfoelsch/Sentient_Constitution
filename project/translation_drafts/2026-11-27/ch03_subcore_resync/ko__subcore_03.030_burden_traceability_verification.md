@@ -241,6 +241,65 @@ Draft provenance
 - 실질적으로 관련이 있는 경우 이 장에 따른 완전한 준수 검증을 여전히 허용한다.
 - [진실 (헌법상 제약)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)이나 [안전 (헌법상 제약)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), 또는 **sections 4, 5 또는 6**의 의무를 대체하지 않는다.
 
+<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="staging-subcore-3-c-section-7-ko"></a>
+### 7. 준수 증거 기준 — 스테이징 추가
+
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상위 항목:
+  - [Chapter Three 및 그 하위 코어](#3-exclusive-enforcement-and-burden-allocation);
+  - [Subcore 3-A §3 — 정의 구성요소와 공동 충족](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+  - [Subcore 3-A §4 — 정의 무결성 요건](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+  - [Subcore 3-A §5 — 정의 스택 전반의 일관성](subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
+  - [Subcore 3-B §3 — 정의 무결성과 회피 방지 제약](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+  - [Subcore 3-B §4 — 관찰 가능한 시스템 행동에서 비롯되는 비준수](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
+  - [Subcore 3-B §4.5 — 불확실성 무결성과 이용 금지 제약](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.6): 실질적인 정의와 비준수 규칙을 담는다. **§7**은 증거 계층의 요구만 말하며 그 규칙을 되풀이하지 않는다.
+- 하위 항목: [Subcore 10-B — 스탠딩 기록](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- 함께 읽기:
+  - [Subcore 3-C §4 — 정의 추적 가능성 요건](#4-definition-traceability-requirement): 실질적으로 필요한 정의를 호출하지 않거나 올바르게 적용하지 못하면 관련 평가, 증거 및 준수 판정 전체가 무효가 된다;
+  - [Chapter Two §12 — 헌법 충돌 해결 절차](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
+  - [두 가지 헌법상 목적](core_00.000_preamble.md#two-constitutional-aims): 비례 조정이 센티언트의 안녕과 장기 안정 사이의 상충에 영향을 미치는 경우;
+  - [Chapter Three 안전 (헌법상 제약)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
+  - [Chapter Three 진실 (헌법상 제약)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); 그리고
+  - [Chapter Three 인식론적 무결성](subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M): 경험적, 예측적 또는 인과적 주장에 대한 과학적 근거와 증거의 정합성.
+
+</details>
+
+<br>
+
+*쉬운 말로: 증거는 실제여야 한다. 추적 지도에 연결되고, 실제 조건에서 점검되며, 가능하면 독립적으로 확인되고, 완전하며 시간에 걸쳐 지속되어야 한다. 편의적으로 고른 순간의 기록, 대리 지표만 쓴 확인서, 자기에게 유리한 증명은 증거가 되지 않는다.*
+
+**§§4–6**은 추적, 관찰 가능성, 보안 한계를 정한다. 이 절은 **§3**의 입증 책임을 충족하려면 증거가 무엇을 보여야 하는지 정한다. 기준은 [실질적 이해관계](core_00.000_preamble.md#material-stake), 즉 시스템의 영향, 의존성, 위험에 비례한다.
+
+**증거는 다음을 해야 한다:**
+- **시스템이 실제로 작동하는 방식에서 준수를 보여야 한다:**
+  - 요구되는 평가 범위와 조건에서 **Subcores 3-A와 3-B**를 준수함을 입증해야 한다. 여기에는 **§4**에 따른 준수 추적 자료와 **§5**의 관찰 가능성이 포함된다.
+  - 실제 시스템 행동, 작동 및 영향에 대표성이 있는 조건에서 생성되고 평가되어야 한다.
+- **의존할 수 있을 만큼 강해야 한다:**
+  - **관찰 가능하고** **검증 가능**해야 한다.
+  - 요구된 범위에 비추어 **완전**해야 한다.
+  - 시간에 걸쳐 **지속**되어야 한다.
+  - 시스템 영향, 의존성 및 위험에 비례하는 엄격성을 갖추어 독립 감사와 적대적 시험을 견딜 만큼 **충분**해야 한다.
+  - 합리적으로 달성 가능한 경우 **독립 검증**을 사용해야 한다. 독립 검증이 없으면 비례성 제약에 따라 그 부재를 정당화해야 한다.
+- **관련 규칙을 따라야 한다:**
+  - 암호학 및 정보 유형 취급이 적용되는 경우를 포함해, 증거의 생성·공개·검증에 관한 **§6**의 제약을 준수해야 한다.
+  - 한 평가 안에서 헌법상 가치나 제약이 충돌하면 [Chapter Two §12 — 헌법 충돌 해결 절차](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)와 일치해야 한다.
+  - 준수, 분류 또는 거버넌스에 중요한 **경험적**, **예측적** 또는 **인과적** 주장에는 비례적인 경우 **과학적 무결성**을 반영해야 한다:
+    - 시험하거나 검토할 수 있는 방법;
+    - 가정과 한계의 문서화;
+    - 결정에 영향을 미치는 영(零) 결과나 재현 실패를 숨기지 않음;
+    - 새로운 증거가 나오면 결론을 수정할 수 있음.
+
+**다음과 같은 경우 §3의 입증 책임은 충족되지 않는다:**
+- 시스템 또는 그 일부가 [Subcore 3-A §4.1 핵심 무결성 조건](subcore_03.010_definition_structure.md#41-core-integrity-conditions)에 따른 정의를 충족하지 못하거나 [Subcore 3-B §4 — 관찰 가능한 시스템 행동에서 비롯되는 비준수](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)에 따라 비준수인 경우. 이에 의존하는 이 장의 모든 준수 주장도 실패한다.
+- 존재하는 증거나 이 장이 요구하는 증거가 제출되지 않은 경우;
+- 증명이 대리 측정이나 시스템 자체의 말에만 의존하거나, 요구 범위 일부만 다루거나, 편리한 범위를 골라서, 그것이 시스템의 증명으로 제시되었다면 [Subcore 3-B §4](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)에 따라 비준수가 되는 경우; 또는
+- 증거가 위의 **증거는 다음을 해야 한다** 요건을 충족하기에 충분하지 않은 경우.
+
+불확실성 때문에 실질적으로 관련 있는 정의 구성요소의 준수를 확정적으로 입증할 수 없으면 [Subcore 3-B §4.5 — 불확실성 무결성과 이용 금지 제약](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint)을 적용한다. 입증 책임이 충족되지 않으면 기본값은 **비준수**이다.
+
 ### 1. 전속 집행과 부담 배분
 
 *쉬운 말로: 준수를 주장하면, 그것을 증명하십시오 — 하나의 다섯 단계 점검을 통해. 어느 단계든 빠지면 그 주장은 실패합니다.*
