@@ -247,7 +247,7 @@ The lead forum checks the plan for the risks in practice, after the new authorit
 
 #### 3.5 Readiness Before an Institution Begins Operations
 
-*In plain terms: a new institution of Class A, B, or C may set itself up, raise funds, hire, and install and test its equipment at once. It does not start using power over others until a forum has found its risk plan adequate and what the plan says must be ready first is ready. Silence is never approval. Smaller institutions are not held up: a weak plan is a defect they fix.*
+*In plain terms: a new institution of Class A, B, or C may set itself up, raise funds, hire, and install and test its equipment at once. It does not start using power over others until a forum has found its risk plan adequate and what the plan says must be ready first is ready. Silence is never approval. Smaller institutions are not held up, but they too must have a reasonable plan before they start. An institution that is told its plan falls short gets a fair hearing and a deadline to fix it; if it does not, or if it hid the gap or the gap caused real harm, it can be dissolved, but only by a forum, after a hearing, and only where nothing lighter would protect others.*
 
 This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) to an Institution's first exercise of material authority, as **Article XIII-B** (*Institutional Formation and Business Creation*) states under *Planning for risks is not a gate on forming*.
 
@@ -258,7 +258,7 @@ This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_princi
   - every measure the plan says must be in place before operations, such as equipment, staff, procedures, or funds, is in place and has been independently verified.
 - **Which class counts:** the class the Institution holds on record. While its class is disputed, the more critical class counts, as for a missing Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
 - **What stays open:** forming, publishing its Institutional Charter, raising funds, hiring and training staff, and acquiring, installing, and testing equipment, so long as testing puts no one at material risk who has not agreed to it. The wait never bars a sentient from forming, joining, or working in an Operating Party, and it is not a license.
-- **Other classes:** An Institution of Class L or Class P does not wait. A missing or weak plan is a certification defect to correct, found at its first certification pass under [Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running).
+- **Other classes:** An Institution of Class L does not wait for a finding, but it must have its plan in place before it begins to exercise material authority over others, as set out under *A plan for every class* below. A Class P Institution exercises no material authority over others, so this section does not reach it.
 - **Systems:** A System goes live only through its own certification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate). This section adds nothing to that gate. Where an Institution's first operations run through a System, both apply.
 
 **How readiness is decided:**
@@ -285,7 +285,25 @@ This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_princi
 
 - **No stop:** An Institution of Class A, B, or C that is already exercising material authority when this section takes effect, or that reaches Class A, B, or C while operating, does not stop.
 - **Next certification:** Its readiness is decided at its next certification pass, by the test in this section. Until then a plan that falls short of [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks) is a certification defect to correct.
-- **If it is not ready then:** The forum sets certification conditions with deadlines for what is missing. Narrowing what it does before then needs an Interim Hold or interim protection on their own terms, and the continuity of services in [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) applies.
+- **If it is not ready then:** The forum sets certification conditions with deadlines for what is missing, and a deadline missed is handled under *A plan for every class* below. Narrowing what it does before then needs an Interim Hold or interim protection on their own terms, and the continuity of services in [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) applies.
+
+**A plan for every class, and due process when it falls short:**
+
+- **Every class:** Every Institution that exercises material authority over others has a plan for its risks that meets [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks), in proportion to its class and to the harm at stake, in place before it begins to exercise that authority. For Class L, no forum approves the plan first; it is examined at the first certification pass.
+- **How a shortfall comes to the forum:** at a certification pass, on a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing), or on evidence from an affected sentient, an auditor, or the Public Risk Office.
+- **Due process:** Before the lead forum finds that a plan is missing or not reasonable, it follows these steps:
+  - **Notice:** it gives the Institution written notice with its reasons and the evidence it relies on;
+  - **Hearing:** the Institution may answer and be heard inside the response window of the tier matching its class;
+  - **Decision:** it decides on the Institutional Certification Record, with reasons, stating what is missing and what would supply it; and
+  - **Challenge:** the Institution or an affected sentient may challenge the decision under [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
+- **Deadline to fix:** The decision sets a deadline to fix the plan: the resolution window of the tier matching the Institution's class, shorter where the harm at stake requires it. Until the plan is fixed, the Institution may not take on new material authority, and any it has asked for is not cleared (blocker 6 of [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority)).
+- **Grounds for dissolution:** Each of these is a ground for a consequence matter that can end in dissolution, under **CI-12.210 §1** (*Opening a Consequence Matter*) item 8:
+  - the plan is not fixed by the deadline;
+  - an Institution of Class A, B, or C begins to exercise material authority over others without being found ready under this section;
+  - a gap in the plan, or a measure the plan says is in place, is concealed or misstated; or
+  - a gap in the plan leads to material harm to others.
+- **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findings, notice, response, and resolution window of **CI-12.210 §2** (*Findings Before Any Order*) and **CI-12.210 §3** (*Notice, Response, and Resolution*). The forum uses the lightest rung of **CI-19.205 §1** (*Correction and Constrained Authority*) that protects others, such as certification conditions or directed correction. An Interim Hold or interim protection stays available on its own terms.
+- **The last rung:** Dissolution follows **CI-12.210 §4** (*Dissolution*), with its two keys, continuity transfer, and the Dissolution Reformation Lock in [Chapter Twelve §4.5.6 Dissolution Reformation Lock](core_12.000_violation_consequences.md#456-dissolution-reformation-lock), and only where lighter measures would not protect others.
 
 **Not a gate on forming:** This wait is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*). It applies on the same terms to every Institution of its class, and it may not be used to shut out new or smaller Institutions or to protect incumbents. The party that says an Institution is of Class A, B, or C bears the burden of showing it where the class is not already on record.
 
