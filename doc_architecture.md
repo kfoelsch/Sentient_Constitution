@@ -2069,4 +2069,13 @@ Committed on branch `work`.
 - "Three narrow gates" stays true everywhere: this is a wait, not a lock gate.
 - Committed on `work`.
 
+**One thousand two hundred and seventy-ninth move (Article XIII-C slimmed to its floor; mechanics left to Subcore 9-E and 9-F; 2026-12-05; relocation, no change of meaning).** Decision (custodian, asked in session: "I think this content belongs in the subcore. If you agree, please relocate."; then "Yes, please, along with the readiness rule"). **Article XIII-C** (*Recertification for New Material Authority*) keeps its plain-terms gloss, intro, and opening provision, and now has four parts:
+
+- **What waits:** new and material (now also saying that the authority is taken on by an Institutional Charter amendment and that publishing it is not exercising it), every class waits, only that authority waits.
+- **How the authority is cleared:** presumed cleared unless one of six blockers is shown (with the never-blockers), readiness for the risks in one line, silence clears for the time being (a forum defect, with transfer to another forum) except for an unorthodox risk plan or where Irreversible Harm or catastrophic harm is credibly shown, and the Article XXIX-C clock.
+- **Safeguards:** burden, same terms as light as the class allows (moved here from *Time, automation, and burden*), what it may not touch, and whom they protect.
+- **Removed from the Article, already stated in the subcores:** *How it connects to the Institutional Charter* (Subcore 9-E §3.1 and §3.2, *Notice first* and *No Institutional Certification Record yet*); *What cleared means*, *If it is not cleared* and *Checked at first use* (§3.2); the six blockers in full (§3.3); readiness, silence on grave risk, unorthodox risk plans and *Checked in practice* (§3.4.1 to §3.4.4); automated clearance and the transfer on silence (§3.2). Subcore 9-F §4.2.2 to §4.2.4 restate the guarantees. Nothing needed moving into a subcore, because every removed provision was already there in full.
+- The Trace *Downstream* line now lists Subcore 9-E §3.2, §3.3 and §3.4 as well as Subcore 9-F §4.2.2. No anchor inside the Article is lost: its bold labels had none, and no file cited them.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

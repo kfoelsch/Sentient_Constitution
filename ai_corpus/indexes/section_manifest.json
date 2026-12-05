@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T11:10:38+00:00",
+  "generated_at": "2026-12-05T11:13:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -313,9 +313,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1713,
+      "total_lines": 1684,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1713,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1684,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":100,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":101,"line_end":444,"anchor":null},
@@ -328,22 +328,22 @@
         {"header":"Article XII-A: Assembly, Dissent, and Peaceful Protest","level":4,"line_start":501,"line_end":601,"anchor":null},
         {"header":"Article XII-B: Non-Imposition and Consent in Association","level":4,"line_start":602,"line_end":650,"anchor":null},
         {"header":"Article XII-C: Collective Harm Boundary and Enforcement Interface","level":4,"line_start":651,"line_end":709,"anchor":null},
-        {"header":"Article XIII: Institutional Formation, Authority, and Practice","level":3,"line_start":710,"line_end":1128,"anchor":null},
+        {"header":"Article XIII: Institutional Formation, Authority, and Practice","level":3,"line_start":710,"line_end":1099,"anchor":null},
         {"header":"Article XIII-A: Locks and Holds on Institutional Authority","level":4,"line_start":754,"line_end":832,"anchor":null},
         {"header":"Article XIII-B: Institutional Formation and Business Creation","level":4,"line_start":833,"line_end":960,"anchor":null},
-        {"header":"Article XIII-C: Recertification for New Material Authority","level":4,"line_start":961,"line_end":1045,"anchor":"#what-a-gate-leaves-open"},
-        {"header":"Article XIII-D: Practice Licenses and Practice Clearances","level":4,"line_start":1046,"line_end":1128,"anchor":null},
-        {"header":"Article XIV: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":1129,"line_end":1320,"anchor":null},
-        {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1180,"line_end":1233,"anchor":null},
-        {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1234,"line_end":1278,"anchor":null},
-        {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1279,"line_end":1320,"anchor":null},
-        {"header":"Article XV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":1321,"line_end":1713,"anchor":null},
-        {"header":"Article XV-A: Non-Capture Safeguards","level":4,"line_start":1375,"line_end":1490,"anchor":null},
-        {"header":"Article XV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1491,"line_end":1567,"anchor":null},
-        {"header":"Article XV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1568,"line_end":1596,"anchor":null},
-        {"header":"Article XV-D: Funding Integrity","level":4,"line_start":1597,"line_end":1619,"anchor":null},
-        {"header":"Article XV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":1620,"line_end":1658,"anchor":null},
-        {"header":"Article XV-F: Oath of Office","level":4,"line_start":1659,"line_end":1713,"anchor":null}
+        {"header":"Article XIII-C: Recertification for New Material Authority","level":4,"line_start":961,"line_end":1016,"anchor":"#what-a-gate-leaves-open"},
+        {"header":"Article XIII-D: Practice Licenses and Practice Clearances","level":4,"line_start":1017,"line_end":1099,"anchor":null},
+        {"header":"Article XIV: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":1100,"line_end":1291,"anchor":null},
+        {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1151,"line_end":1204,"anchor":null},
+        {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1205,"line_end":1249,"anchor":null},
+        {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1250,"line_end":1291,"anchor":null},
+        {"header":"Article XV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":1292,"line_end":1684,"anchor":null},
+        {"header":"Article XV-A: Non-Capture Safeguards","level":4,"line_start":1346,"line_end":1461,"anchor":null},
+        {"header":"Article XV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1462,"line_end":1538,"anchor":null},
+        {"header":"Article XV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1539,"line_end":1567,"anchor":null},
+        {"header":"Article XV-D: Funding Integrity","level":4,"line_start":1568,"line_end":1590,"anchor":null},
+        {"header":"Article XV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":1591,"line_end":1629,"anchor":null},
+        {"header":"Article XV-F: Oath of Office","level":4,"line_start":1630,"line_end":1684,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
