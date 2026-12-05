@@ -58,7 +58,7 @@ flowchart TB
         end
         subgraph Crow2["Articles XVII–XVIII"]
             C3["**Article XVII** (*Info-Sphere Integrity*) · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
-            C4["**Article XVIII** (*Audit, Transparency, and Independent Verification*) · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification"]
+            C4["**Article XVIII** (*Audit, Transparency, and Independent Verification*) · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts"]
         end
         subgraph Crow3["Articles XIX–XX"]
             C5["**Article XIX** (*System Lifecycle, Environments, and Reversibility*) · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
@@ -1133,7 +1133,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 
 <br>
 
-*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one.*
+*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.*
 
 This Article covers audit, transparency, and independent verification:
 
@@ -1164,6 +1164,7 @@ This Article covers audit, transparency, and independent verification:
     - claim verification.
   - Each mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
+- **Duties to give facts:** [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*).
 - **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
 
 #### Article XVIII-A: Auditability and Observable Evidence
@@ -1270,6 +1271,65 @@ This Article sets out the floor for verification accessibility:
   - it is the least restrictive option that still addresses the risk; and
   - it keeps as much independent checking as possible — for example, a qualified-reviewer path when full public access is not appropriate, under **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
 - **Who must justify it:** Whoever relies on a barrier must show that it passes this test, under **Subcore 3-C §3** (*Exclusive Enforcement and Burden Allocation*). Convenience, scarce staffing, institutional discomfort, or ownership claims do not justify a barrier on their own.
+
+#### Article XVIII-D: Duties to Give Facts
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
+  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Read with: [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) · [O](subcore_03.070_band_accountability.md#compelled-testimony) · [M](subcore_03.070_band_accountability.md#compelled-testimony-a) · [A](subcore_03.070_band_accountability.md#compelled-testimony-a) · [C](subcore_03.070_band_accountability.md#compelled-testimony-c)
+- [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) · [O](subcore_03.090_band_participation.md#commercial-compliance) · [M](subcore_03.090_band_participation.md#commercial-compliance-a) · [A](subcore_03.090_band_participation.md#commercial-compliance-a) · [C](subcore_03.090_band_participation.md#commercial-compliance-c)
+- [Operating Party](subcore_03.085_band_oversight.md#operating-party) · [O](subcore_03.085_band_oversight.md#operating-party) · [M](subcore_03.085_band_oversight.md#operating-party-a) · [A](subcore_03.085_band_oversight.md#operating-party-a) · [C](subcore_03.085_band_oversight.md#operating-party-c)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+
+</details>
+
+<br>
+
+*In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
+
+This sub-Article sets out the duties to give facts that limit [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
+
+**What the duties cover:**
+
+- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) allows.
+- **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
+- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
+- **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
+
+**Why these are not compelled speech:**
+
+- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
+- **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
+  - attaches to the act of offering something to others;
+  - asks only for verifiable facts about it;
+  - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
+  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](subcore_03.090_band_participation.md#commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
+    - no lighter measure would protect those recipients;
+    - the same rule applies to every party making that kind of offer; and
+    - the condition can be contested and reviewed, with the burden on the party that imposes it.
+
+  Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
+
+**No privilege for institutions and systems:**
+
+- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*).
+
+**Limits on every duty:**
+
+- **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
+- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*), not a duty to give facts.
 
 ### Article XIX: System Lifecycle, Environments, and Reversibility
 

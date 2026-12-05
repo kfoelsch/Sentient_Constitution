@@ -192,7 +192,7 @@ This section adds typed emergencies to the discipline every emergency already ca
   - suspending the Rights Floor of Chapter Four;
   - suspending forums or contest routes;
   - detention without individual process;
-  - punishing peaceful dissent or protest under [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
+  - punishing peaceful dissent or protest under [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
   - censorship, except narrow, time-limited operational secrets;
   - extending any assembly or executive term, or changing the draw for sitting members; and
   - postponing an election, except under the election rule below.

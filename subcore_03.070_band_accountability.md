@@ -56,6 +56,47 @@ Most disputes about responsibility turn on a few words: was the action necessary
 ### Accountability: Independent Terms
 
 <a id="accountability-independent-terms"></a>
+<a id="compelled-testimony"></a>
+
+#### Compelled Testimony
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) and [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
+- Downstream:
+  - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
+  - [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
+- Read with:
+  - [Due Process](subcore_03.070_band_accountability.md#due-process),
+  - [Expression](subcore_03.090_band_participation.md#expression), and
+  - [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance).
+
+</details>
+
+<br>
+
+*In plain terms: testimony or answers a sentient is made to give, rather than chooses to give. It is about facts, not beliefs, so it is not compelled speech. It may be required only where the duties to give facts allow it, and only with the protections of the right of silence.*
+
+- **What it is**
+  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*).
+  - **Out of scope:**
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-C** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
+    - records already kept and other evidence that exists apart from the sentient's own words;
+    - disclosures and responses this Constitution requires, which follow their own rules under **Article XVIII-D** (*Duties to Give Facts*); and
+    - statements a sentient chooses to give, including under a valid waiver of the right of silence.
+<a id="compelled-testimony-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility.
+
+    **Primary assessment:** For each requirement to testify or answer, check who required it and in what proceeding, whether immunity was granted and published in the forum case record before the testimony was given, and whether the testimony, or anything found through it, was later used against the sentient who gave it.
+<a id="compelled-testimony-c"></a>
+- **What must hold**
+  - **Primary failure:** Requiring Compelled Testimony without the immunity **Article XI-C** (*Right of Silence*) requires, or using it, or anything found through it, against the sentient who gave it. Calling required testimony voluntary to avoid these rules is also non-compliant.
+  - **Secondary failure:** Treating Compelled Testimony as compelled speech, so that a lawful duty to give facts is refused as a limit based on what is said.
+
+---
+
 <a id="duty-to-resist"></a>
 
 #### Duty to Resist
@@ -1873,7 +1914,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream: Principles: [Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) (2.000 §7.3) (dissent is not subversion).
 - Canonical owner: this definition states what subversion is. [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5) for criteria 5 and 6 (*Insurrection or material forcible subversion* and *Operative nullification*), and [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) apply it to misconduct designation. They do not redefine it.
-- Rights-Floor read-with: **[Article XI-F](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
+- Rights-Floor read-with: **[Article XI-E](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
 - Read with:
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
@@ -1898,7 +1939,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - **Out of scope:**
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;
-    - dissent, peaceful protest, and civil disobedience protected by **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*); and
+    - dissent, peaceful protest, and civil disobedience protected by **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*); and
     - [Necessity](subcore_03.070_band_accountability.md#necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*).
 <a id="subversion-a"></a>
 - **How to measure and assess**
@@ -3168,7 +3209,7 @@ The following limits also apply:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floors: [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-H](core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
+- Owner floors: [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XI-G](core_04.010_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
 - Read with: the
   - [Collective Harm Boundary, Harm, and Harassment and Bullying cluster](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying);
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction);
@@ -3254,7 +3295,7 @@ The following limits also apply:
 *In plain terms: freedom of action stops where conduct creates verifiable material harm to another sentient's protected interests or to shared constitutional conditions. Mere offense or preference does not cross this boundary.*
 
 - **What it is**
-  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVII** (*Info-Sphere Integrity*). **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XVII** (*Info-Sphere Integrity*). **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](subcore_03.085_band_oversight.md#material-impact) pathway, is not collective harm.
 <a id="collective-harm-boundary-a"></a>
 - **How to measure and assess**
