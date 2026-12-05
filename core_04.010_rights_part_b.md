@@ -1073,7 +1073,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Info-sphere and definitions:** Likeness, reputation in the info-sphere, experiential and derived data, and outward publication are read together with **Article XVIII** (*Info-Sphere Integrity*) and the **Chapter Three** clustered definitions.
-- **Self-ownership extension:** They extend **Article VII** (*Self-Ownership*) without narrowing **Articles VII-A** (*Self-Ownership of Body*) and **VII-B** (*Self-Ownership of Mind*).
+- **Self-ownership extension:** They extend **Article VII** (*Self-Ownership*) without narrowing:
+  - **Article VII-A** (*Self-Ownership of Body*); or
+  - **Article VII-B** (*Self-Ownership of Mind*).
 
 #### Article IX-A: Self-Ownership of Likeness and Reputation
 <details>
@@ -1363,8 +1365,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Freedom** ([Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency)): This Article is the rights-level expression of the Freedom principle. Any limit on the floors here must pass [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and a claim that a limit was unavoidable must be proven, not asserted.
-- **Bounded agency:** Self-determination operates within **Chapter Two** bounded-agency limits — **Safety**, epistemic integrity, and systemic stability — and extends **Article VII** (*Self-Ownership*) without narrowing **Articles VII-A** (*Self-Ownership of Body*) and **VII-B** (*Self-Ownership of Mind*).
-- **Conscience, expression, and association:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the floors for belief, expression, silence, and press, **Article XII** (*Assembly, Association, and Cooperative Interaction*) states the floors for assembly and protest and for association, and **Article XIII** (*Institutional Formation, Authority, and Practice*) states the floor for institutional formation; together they give agency its outward form.
+- **Bounded agency:** Self-determination operates within **Chapter Two** bounded-agency limits — **Safety**, epistemic integrity, and systemic stability — and extends **Article VII** (*Self-Ownership*) without narrowing:
+  - **Article VII-A** (*Self-Ownership of Body*); or
+  - **Article VII-B** (*Self-Ownership of Mind*).
+- **Conscience, expression, and association:** These Articles together give agency its outward form:
+  - **Article XI** (*Conscience, Expression, Silence, and Press*) states the floors for belief, expression, silence, and press;
+  - **Article XII** (*Assembly, Association, and Cooperative Interaction*) states the floors for assembly and protest and for association; and
+  - **Article XIII** (*Institutional Formation, Authority, and Practice*) states the floor for institutional formation.
 - **Stakeholder and voting floors:** **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) builds on the stakeholder participation and foundational voting floors in this Article for domain-level governance, without substituting for equal-weight rules at the authorization layer.
 - **Chapter Three definitions:** [Self-Determination](subcore_03.090_band_participation.md#self-determination) and [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) are defined in Chapter Three.
 

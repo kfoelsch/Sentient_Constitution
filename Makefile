@@ -612,7 +612,7 @@ record-kind-audit:
 record-kind-audit-test:
 	$(PYTHON) tools/test_record_kind_audit.py
 
-# REF-DENSITY-01 (advisory): a sentence with three or more cross-references (Article cites, section cites, corpus IDs, titled corpus links) should put them in a list. Prints findings and exits 0; `--strict` fails on any, `--report` counts them per file.
+# REF-DENSITY-01 (blocking, shrink-only baseline in tools/architecture/baselines/reference_density.json): a sentence with three or more cross-references (Article cites, section cites, corpus IDs, titled corpus links) puts them in a list. `--ignore-baseline` lists the backlog, `--write-baseline` shrinks it after fixes, `--report` counts per file.
 reference-density-audit:
 	$(PYTHON) tools/reference_density_audit.py --root .
 
@@ -801,6 +801,7 @@ regression:
 		record-qualified-audit-test \
 		record-kind-audit \
 		record-kind-audit-test \
+		reference-density-audit \
 		reference-density-audit-test \
 		structure-density-audit \
 		structure-density-audit-test \

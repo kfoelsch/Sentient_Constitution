@@ -140,7 +140,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - **Consent and harm boundaries:** **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article.
 - **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering, dissent, and peaceful protest; this Article covers belief and speech.
-- **Publication:** Where publication is involved, the expression and press floors in **Article XI-B** (*Ordinary Expression*) and **Article XI-E** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
+- **Publication:** Where publication is involved, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) is read with:
+  - the expression floors in **Article XI-B** (*Ordinary Expression*); and
+  - the press floors in **Article XI-E** (*Press and Journalistic Activity*).
 
 #### Article XI-A: Freedom of Conscience, Religion, and Comparable Worldview
 <details>
@@ -916,22 +918,33 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
   - discrimination in access to capital, fiscal tools, infrastructure, or legal recognition that comparable institutions or enterprises can get; or
   - authorization rules whose main effect is to protect incumbents against new or competing forms.
   
-  Retaliation, surveillance, or targeting of founders and participants is also non-compliant. Apart from the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), and the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*) and the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*), no gate of any kind may stand on forming or operating an institution or enterprise, and no sentient needs a license or clearance before forming or running one.
+  Retaliation, surveillance, or targeting of founders and participants is also non-compliant. Apart from the following, no gate of any kind may stand on forming or operating an institution or enterprise, and no sentient needs a license or clearance before forming or running one:
+  - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
+  - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 - **Readiness for risks is not a gate on forming:** An Operating Party that needs a System Charter or Institutional Charter states in it the material harms reasonably foreseeable from the authority it claims and its plan for them ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 12). A missing or weak plan is a defect to log and correct, and it does not stop anyone from forming or running one. Where the facts meet the test for an Interim Hold or interim protection, those apply on their own terms.
-- **Any other limit must be justified:** Any other limit, and each of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), the recertification wait in **Article XIII-C** (*Recertification for New Material Authority*), and the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*), must satisfy [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline): necessary, proportionate, reversible where possible, and subject to oversight.
+- **Any other limit must be justified:** Any other limit must satisfy [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline): necessary, proportionate, reversible where possible, and subject to oversight. So must each of these:
+  - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the recertification wait in **Article XIII-C** (*Recertification for New Material Authority*); and
+  - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 
 **Related rights and implementation:**
 
 - **Related rights:**
   - gathering and association are covered by **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
   - organizing workers within existing productive systems is covered by [Collective Organization](subcore_03.090_band_participation.md#collective-organization) under **Article III-C** (*Labor and Economic Floor*); and
-  - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), the stakeholder rights in **Articles X-C** (*Stakeholder Role and Participation Rights*) and **XIV** (*Stakeholder System Participation, Representation, and Due Process*) apply to it.
+  - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), these stakeholder rights apply to it:
+    - **Article X-C** (*Stakeholder Role and Participation Rights*); and
+    - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*).
 - **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and dissolution route, under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline, to:
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*);
   - [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
   - [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*).
 
-  No implementation text may be read to narrow this right beyond the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), and the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*) and the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
+  No implementation text may be read to narrow this right beyond:
+  - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
+  - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 
 #### Article XIII-C: Recertification for New Material Authority
 <details>
@@ -1392,7 +1405,11 @@ This sub-Article sets out the structural safeguards for the covered bodies named
   - collusion;
   - structural capture.
 
-  Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates **Articles XI** (*Conscience, Expression, Silence, and Press*), **XII** (*Assembly, Association, and Cooperative Interaction*), **XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and **XVIII** (*Info-Sphere Integrity*).
+  Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates:
+  - **Article XI** (*Conscience, Expression, Silence, and Press*);
+  - **Article XII** (*Assembly, Association, and Cooperative Interaction*);
+  - **Article XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
+  - **Article XVIII** (*Info-Sphere Integrity*).
 - **Separated duties:** [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*) sets the floor for keeping duties apart on every materially binding act:
   - distinct seats to start, approve, record, and challenge the act ([§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
   - independence from whoever controls the actor ([§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)).

@@ -1040,7 +1040,8 @@
     "reference-density-audit": {
       "category": "vocab",
       "run": "auto",
-      "writes": false
+      "writes": false,
+      "note": "REF-DENSITY-01; in make regression since move 1271, with a shrink-only baseline (tools/architecture/baselines/reference_density.json)"
     },
     "reference-density-audit-test": {
       "category": "tests",

@@ -1268,7 +1268,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Institutional guarantees and dependent systems:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites. Those guarantees may also be used to secure education. They may not be used to defeat any floor in this Article. Some systems that sentients significantly depend on control access to education. They may supply it, set its price, host it, or cut it off. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
-- **Equal standing:** **Articles VI-A** (*Dignity and Equal Moral Standing*) and **VI-C** (*Nondiscrimination*) apply jointly where enforcement is at issue.
+- **Equal standing:** These apply jointly where enforcement is at issue:
+  - **Article VI-A** (*Dignity and Equal Moral Standing*); and
+  - **Article VI-C** (*Nondiscrimination*).
 
 #### Article IV-A: Equal Educational Access
 <details>
@@ -1304,7 +1306,10 @@ This Article sets out what education is for, the equal-access floor, and its lim
   - take part in governance under this Constitution and in the systems where they hold a [stakeholder role](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights); and
   - reduce avoidable harm.
 - **Equal access and accessibility:** The fair-access and accessibility principles in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education) apply to both admission and progress in education, including disability accommodations and support for differences in how learners sense, think, or function.
-- **Limits:** Beyond the limits in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education), any restriction or difference in treatment must also be consistent with **Articles VI-A** (*Dignity and Equal Moral Standing*) and **VI-C** (*Nondiscrimination*) and with Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) where they apply.
+- **Limits:** Beyond the limits in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education), any restriction or difference in treatment must also be consistent with the following, where they apply:
+  - **Article VI-A** (*Dignity and Equal Moral Standing*);
+  - **Article VI-C** (*Nondiscrimination*); and
+  - Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
 #### Article IV-B: Capability-Building Education Right
 <details>

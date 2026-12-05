@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Flag sentences that pack three or more cross-references, so they can become a list.
 
-Rule ID: REF-DENSITY-01 (advisory)
+Rule ID: REF-DENSITY-01 (blocking; shrink-only baseline)
 
 A sentence that names three or more other parts of the corpus inline, for example
 "does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*) dignity,
@@ -44,8 +44,13 @@ items ("Articles XI-A through XII-A state ... conscience, expression, and press"
 plural "Articles" with two titled cites, the second a bare numeral ("Articles XIII-B (*...*)
 and XIII-C (*...*)"). A range inside brackets is not flagged.
 
-Advisory: the audit prints its findings and exits 0. ``--strict`` exits 1 when it finds
-any. ``--report`` prints the count per file.
+Blocking with a shrink-only baseline (AUDIT-SCOPE-01): findings that already existed when
+the audit became blocking (move 1271) are listed in
+``tools/architecture/baselines/reference_density.json``. A finding not in the baseline fails,
+and so does a baseline entry whose sentence was fixed (rerun with ``--write-baseline`` to drop
+it; never add entries by hand). ``--ignore-baseline`` lists every finding to work down the
+backlog, ``--advisory`` reports without failing, ``--strict`` ignores the baseline and fails on
+any finding, and ``--report`` prints the count per file.
 """
 
 from __future__ import annotations
@@ -62,6 +67,7 @@ if str(_TOOLS) not in sys.path:
     sys.path.insert(0, str(_TOOLS))
 
 from corpus_paths import binding_corpus_scope  # noqa: E402
+import audit_baseline  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "REF-DENSITY-01"
@@ -213,7 +219,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--paths", nargs="*", help="Scan only these corpus files.")
     parser.add_argument("--report", action="store_true", help="Print the count of findings per file.")
-    parser.add_argument("--strict", action="store_true", help="Exit 1 when there is any finding.")
+    parser.add_argument("--strict", action="store_true", help="Ignore the baseline and exit 1 on any finding.")
+    parser.add_argument("--advisory", action="store_true", help="Report findings but exit 0.")
+    parser.add_argument("--ignore-baseline", action="store_true", help="List every finding, baselined or not (to work down the backlog).")
+    parser.add_argument("--write-baseline", action="store_true", help="Rewrite the shrink-only baseline (AUDIT-SCOPE-01) from the current findings.")
     parser.add_argument("--limit", type=int, default=0, help="Print at most this many findings (0: all).")
     return parser.parse_args()
 
@@ -238,22 +247,54 @@ def main() -> int:
         print(f"{len(findings):4d}  total")
         return 0
 
-    if not findings:
-        print(f"PASS: {RULE} (advisory): no sentence packs cross-references.")
+    return report(root, findings, args)
+
+
+BASELINE_NAME = "reference_density"
+
+
+def keyed_findings(findings: list[Finding]):
+    seen: Counter = Counter()
+    keyed = []
+    for f in findings:
+        text = f"{f.reason}|{f.sentence}"
+        keyed.append((audit_baseline.make_key(f.file, text, seen), f.sentence, f))
+    return keyed
+
+
+def report(root: Path, findings: list[Finding], args) -> int:
+    use_baseline = not (args.paths or args.ignore_baseline or args.strict)
+    stale: list[str] = []
+    baselined = 0
+    shown_findings = findings
+    if use_baseline:
+        keyed = keyed_findings(findings)
+        if args.write_baseline:
+            audit_baseline.write(root, BASELINE_NAME, RULE, [(k, s) for k, s, _f in keyed])
+            print(f"WROTE baseline: {len(keyed)} entries")
+            return 0
+        shown_findings, stale = audit_baseline.split(root, BASELINE_NAME, keyed)
+        baselined = len(findings) - len(shown_findings)
+    if not shown_findings and not stale:
+        extra = f"; {baselined} older finding(s) in the shrink-only baseline" if baselined else ""
+        print(f"PASS: {RULE}: no new sentence packs cross-references{extra}.")
         return 0
-    shown = findings[: args.limit] if args.limit else findings
+    shown = shown_findings[: args.limit] if args.limit else shown_findings
     for f in shown:
         snippet = f.sentence if len(f.sentence) <= 160 else f.sentence[:157] + "..."
         what = f.reason or f"{f.count} references"
         print(f"  {f.file}:{f.line}: {RULE}: {what}; consider a list: {snippet}")
-    if len(shown) < len(findings):
-        print(f"  ... and {len(findings) - len(shown)} more")
-    verdict = "FAIL" if args.strict else "ADVISORY"
+    if len(shown) < len(shown_findings):
+        print(f"  ... and {len(shown_findings) - len(shown)} more")
+    for key in stale:
+        print(f"  stale baseline entry (fixed; remove it with --write-baseline): {key}")
+    verdict = "ADVISORY" if args.advisory else "FAIL"
     print(
-        f"{verdict}: {RULE}: {len(findings)} sentence(s) pack cross-references "
-        f"in {len({f.file for f in findings})} file(s); put the references in a list."
+        f"{verdict}: {RULE}: {len(shown_findings)} sentence(s) pack cross-references "
+        f"in {len({f.file for f in shown_findings})} file(s), {len(stale)} stale baseline entr(ies); "
+        "put the references in a list."
     )
-    return 1 if args.strict else 0
+    return 0 if args.advisory else 1
 
 
 if __name__ == "__main__":

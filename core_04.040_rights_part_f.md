@@ -331,14 +331,16 @@ This Article sets out periodic and accelerated review of governance:
 
 This Article sets out the floors for transparent constitutional change:
 
-- **Transparent change:** Evolution of constitutional systems must remain observable, auditable, and contestable under **Articles XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) and **XXII** (*Standing and Participation Status*).
+- **Transparent change:** Evolution of constitutional systems must remain observable, auditable, and contestable under:
+  - **Article XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
+  - **Article XXII** (*Standing and Participation Status*).
 - **Material-change record:** Material changes must carry:
   - public reasons;
   - expected effects;
   - compatibility with **Chapters Twenty-Eight through Thirty** where applicable.
 - **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), changes must not be used to bypass **Rights-Floor minimums** or the rules for lawfully changing the Constitution by routing substantive change through emergency, implementation, or custody mechanisms — including:
-  - **Articles IV** (*Right to Sentient-Centered Education*) and **VI** (*Equal Basic Rights*);
-  - equality guarantees in **Articles VI-C** (*Nondiscrimination*) and **IV-A** (*Equal Educational Access*);
+  - **Article IV** (*Right to Sentient-Centered Education*) and **Article VI** (*Equal Basic Rights*);
+  - equality guarantees in **Article IV-A** (*Equal Educational Access*) and **Article VI-C** (*Nondiscrimination*);
   - amendment and ratification rules under **Chapters Twenty-Eight through Thirty** where applicable.
 
 ### Article XXXI: Adoption Transition Governance, Continuity, and Re-Baselining
@@ -372,7 +374,12 @@ The Adoption Transition from legacy to constitutional operation must be phased, 
   - the gap between legacy operation and the full floor is measured, published, and closed on a dated path under **Article XXXI-A** (*Phased Adoption and Rights-Floor Continuity*).
 - **Restriction principles apply:** Adoption Transition measures apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) where interim authority, remediation, deprivation, custody transfer, or comparable restriction is used.
 
-Adoption Transition governance exists to secure continuity and non-regression. It must **not** create durable exception authority, de facto constitutional amendment, or practical lowering of the constitutional floor through implementation misalignment. **Articles XXXI-A** through **XXXI-D** state the operative phased-adoption, authority-limit, failure off-ramp, and Adoption Transition-scoped remediation floors.
+Adoption Transition governance exists to secure continuity and non-regression. It must **not** create durable exception authority, de facto constitutional amendment, or practical lowering of the constitutional floor through implementation misalignment. These Articles state the operative floors:
+
+- **Article XXXI-A** (*Phased Adoption and Rights-Floor Continuity*), for phased adoption;
+- **Article XXXI-B** (*Adoption Transition Authority Limits and Reauthorization*), for authority limits;
+- **Article XXXI-C** (*Failure Off-Ramps, Re-Baselining, and Traceability*), for failure off-ramps; and
+- **Article XXXI-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*), for Adoption Transition-scoped remediation.
 
 <a id="article-xxxi-a-phased-adoption-and-rightsfloor-minimums-continuity"></a>
 #### Article XXXI-A: Phased Adoption and Rights-Floor Continuity
@@ -610,7 +617,10 @@ This Article sets out the floors for remediating non-compliant property and syst
 - **Required safeguards:** Any Adoption Transition-scoped deprivation or incentive program must satisfy:
   - the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle), with demonstrable **Necessity** and **Proportionality**;
   - notice and stated reasons given with the measure, or restored inside the restore-challenge window where deferral is strictly necessary ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Restore-challenge after emergency containment*)), and a practicable contest path; and
-  - safeguards against **discriminatory**, **pretextual**, or **selective** enforcement under **Articles VI-C** (*Nondiscrimination*) and **V-B** (*Cross-System Fairness and Sustainability*) and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
+  - safeguards against **discriminatory**, **pretextual**, or **selective** enforcement under:
+    - **Article V-B** (*Cross-System Fairness and Sustainability*);
+    - **Article VI-C** (*Nondiscrimination*); and
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 - **Restrictive-effect rule:** A deprivation or restriction whose primary effect exceeds remediation, restitution, preservation, or forward protection triggers **Article XXIII-B** (*Restriction Floors*).
 - **Destructive disposition floor:** Adoption Transition may quarantine or hold property to stop harm — but taking something away for good, destroying it, or wiping out a sentient's economic stake is a much higher bar. It requires:
   - stronger documented reasons;

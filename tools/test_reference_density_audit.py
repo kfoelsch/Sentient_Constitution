@@ -5,7 +5,13 @@ from __future__ import annotations
 
 import unittest
 
-from reference_density_audit import scan_text, sentence_refs
+import argparse
+import contextlib
+import io
+import tempfile
+from pathlib import Path
+
+from reference_density_audit import report, scan_text, sentence_refs
 
 
 class ReferenceDensityTests(unittest.TestCase):
@@ -112,6 +118,48 @@ class ReferenceDensityTests(unittest.TestCase):
 
     def test_inline_code_does_not_count(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Use `Article VI-A`, `Article VI-B`, and `Article VI-C` as keys."), [])
+
+
+class ReferenceDensityBaselineTests(unittest.TestCase):
+    CROWDED = (
+        "- It does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*), "
+        "**Article VI-C** (*Nondiscrimination*), or **Article VII** (*Self-Ownership*).\n"
+    )
+    OTHER = (
+        "- It is read with **Article IX-A** (*Likeness*), **Article IX-B** (*Data*), "
+        "and **Article IX-C** (*Publication*).\n"
+    )
+
+    def _args(self, **kw):
+        base = dict(paths=None, ignore_baseline=False, strict=False, advisory=False,
+                    write_baseline=False, limit=0)
+        base.update(kw)
+        return argparse.Namespace(**base)
+
+    def _run(self, root, text, **kw):
+        findings = scan_text("core_x.md", text)
+        with contextlib.redirect_stdout(io.StringIO()):
+            return report(root, findings, self._args(**kw))
+
+    def test_baseline_is_shrink_only(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.assertEqual(self._run(root, self.CROWDED, write_baseline=True), 0)
+            # an old finding in the baseline passes
+            self.assertEqual(self._run(root, self.CROWDED), 0)
+            # a new crowded sentence fails even with the baseline
+            self.assertEqual(self._run(root, self.CROWDED + self.OTHER), 1)
+            # fixing the old finding leaves a stale entry, which fails until the baseline shrinks
+            self.assertEqual(self._run(root, "- Fixed.\n"), 1)
+            self.assertEqual(self._run(root, "- Fixed.\n", write_baseline=True), 0)
+            self.assertEqual(self._run(root, "- Fixed.\n"), 0)
+
+    def test_strict_ignores_the_baseline(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._run(root, self.CROWDED, write_baseline=True)
+            self.assertEqual(self._run(root, self.CROWDED, strict=True), 1)
+            self.assertEqual(self._run(root, self.CROWDED, strict=True, advisory=True), 0)
 
 
 if __name__ == "__main__":
