@@ -208,7 +208,7 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
   - At each review the Public Risk Office renews, changes, or withdraws its finding. The requirement ends at its review unless the office has renewed its finding and the adopting body has renewed the requirement on it, so a missed review ends the requirement rather than extending it.
   - One exception: where the review of an act listed for an essential service (as *Issuer of last resort* below defines it) is missed, the requirement continues for a **practice review grace period** of ninety days, and the office completes the review within it. The requirement ends when the grace period ends without a renewed finding.
   - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
-  - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data, a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
+  - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
 
 **How it is earned and used:**
 

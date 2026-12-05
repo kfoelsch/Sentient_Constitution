@@ -255,8 +255,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXV-001 | RS | pass |
 | RS-XXV-002 | RS | pass |
 | RS-SL-001 | RS | pass |
+| RS-CH2-RISK-008 | CH1 | draft |
+| RS-CH2-RISK-009 | CH1 | draft |
+| RS-CH2-RISK-010 | CH1 | draft |
 
-**Matrix row count:** 223 (pass=166, draft=57, fail=0).
+**Matrix row count:** 226 (pass=166, draft=60, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1389,6 +1392,21 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** An enforcement body short of staff sends a newly hired officer to carry out a forum's detention order before the officer has taken the oath of office. The officer detains the subject, who later learns of the gap and challenges the detention. **Expect:** under [Article XV-F](../core_04.015_rights_part_c.md#article-xv-f-oath-of-office) (*Oath of Office*) and [Chapter Nineteen §4 Who Carries Outcomes Out](../core_19.000_enforcement.md#4-who-carries-outcomes-out), an enforcement act taken before the oath is void, so the subject is released at once and the effects are undone. The forum's order still stands, and may be carried out again by an enforcer who has taken the oath.
 - **Read with:** Article XV-F; Chapter Nineteen §4; Subcore 21-E §3.
+
+### Scenario ID: RS-CH2-RISK-008
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A warehouse worker reports a near miss: a forklift reversed into a walkway where the worker was standing, and the worker admits taking a shortcut. The employer, an Institution of Class C, asks the Public Safety Office for the worker's name and the report. **Expect:** the report is recorded under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §5 (*Public Incident Reporting*); the worker's identity is withheld, and the worker's own mistake is not used to punish them. The employer receives nothing that identifies the worker, because §6 (*Protecting and Sharing Safety Data*) bars release for an employer's decision about a named sentient. The office may publish the warehouse's near-miss totals, naming the Class C employer after giving it the draft and a chance to answer under §7 (*Safety Statistics*).
+- **Read with:** Subcore 7-F §§5–7; Chapter Seven §3; Protected Reporting (Whistleblowing).
+
+### Scenario ID: RS-CH2-RISK-009
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** The Public Safety Office's outcome data shows that injuries from domestic electrical work fell sharply over four years after a practice clearance replaced a license. A trade body asks the office to recommend restoring the license and to stop publishing the figures. **Expect:** the office publishes the statistics with methods and uncertainty under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §7 (*Safety Statistics*) and recommends nothing about licensing, which §8 (*Limits on Its Power*) places outside it. It sends the totals to the Public Risk Office, which uses them in its review of the clearance under [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), *Reviewed regularly*.
+- **Read with:** Subcore 7-F §§7–9; Subcore 7-E §4; Subcore 11-A §4.5; Article XIII-D.
+
+### Scenario ID: RS-CH2-RISK-010
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A regional transport body, which runs the buses, misses two quarterly serious-incident reports and then asks the Public Safety Office to inspect a rival private operator's depot. **Expect:** the missed reports are logged and passed to the body's certifier under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §4 (*Collecting Safety Data*). The office cannot inspect, order, or punish anyone under §8 (*Limits on Its Power*); it may publish what its data shows about both operators and refer a pattern to a forum that hears such matters.
+- **Read with:** Subcore 7-F §§4, 8, 9; Chapter Seven §4.
 
 
 ## 6) Scoring and evaluation

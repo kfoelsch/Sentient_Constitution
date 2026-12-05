@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T21:46:43+00:00",
+  "generated_at": "2026-12-05T21:56:44+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -45,9 +45,9 @@
       ]
     },
     "core_02.000_values_principles.md": {
-      "total_lines": 1761,
+      "total_lines": 1762,
       "sections": [
-        {"header":"CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM","level":1,"line_start":1,"line_end":1761,"anchor":null},
+        {"header":"CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM","level":1,"line_start":1,"line_end":1762,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":194,"anchor":null},
         {"header":"2. Flourishing Aim: Introduction","level":3,"line_start":195,"line_end":319,"anchor":"#2-flourishing-aim-introduction"},
         {"header":"2.1 Non-Negotiable Principle Constraints: Safety and Truth","level":4,"line_start":286,"line_end":319,"anchor":"#21-non-negotiable-principle-constraints-safety-and-truth"},
@@ -67,25 +67,25 @@
         {"header":"3.2.6 No Reward for Violations","level":5,"line_start":646,"line_end":650,"anchor":"#326-no-reward-for-violations"},
         {"header":"3.2.7 Anti-Reward for Anti-Constitutional Conduct","level":5,"line_start":651,"line_end":671,"anchor":"#327-anti-reward-for-anti-constitutional-conduct"},
         {"header":"3.3 Anti-Degrading Process","level":4,"line_start":672,"line_end":780,"anchor":"#33-anti-degrading-process"},
-        {"header":"4. Safety (Harm Constraint)","level":3,"line_start":781,"line_end":914,"anchor":null},
-        {"header":"4.1 Engaging Risk","level":4,"line_start":851,"line_end":914,"anchor":"#41-engaging-risk"},
-        {"header":"5. Truth (Epistemic Integrity Constraint)","level":3,"line_start":915,"line_end":1169,"anchor":null},
-        {"header":"5.1 Science-Informed Inquiry and Decision Support","level":4,"line_start":977,"line_end":1052,"anchor":null},
-        {"header":"5.2 Plain-Language Accessibility (Participation and Stewardship Duty)","level":4,"line_start":1053,"line_end":1169,"anchor":"#52-plain-language-accessibility-participation-and-stewardship-duty"},
-        {"header":"5.2.1 Scope","level":5,"line_start":1116,"line_end":1128,"anchor":"#521-scope"},
-        {"header":"5.2.2 The Duty","level":5,"line_start":1129,"line_end":1140,"anchor":"#522-the-duty"},
-        {"header":"5.2.3 Definitional Rigor Preserved","level":5,"line_start":1141,"line_end":1150,"anchor":"#523-definitional-rigor-preserved"},
-        {"header":"5.2.4 Complexity-as-Defeat Discipline","level":5,"line_start":1151,"line_end":1159,"anchor":"#524-complexity-as-defeat-discipline"},
-        {"header":"5.2.5 Rights-Floor Boundary","level":5,"line_start":1160,"line_end":1169,"anchor":"#525-rights-floor-boundary"},
-        {"header":"6. Trust and Trustworthiness (Coordination Integrity)","level":3,"line_start":1170,"line_end":1310,"anchor":null},
-        {"header":"6.1 Correction and Remedy","level":4,"line_start":1253,"line_end":1310,"anchor":null},
-        {"header":"7. Freedom (Bounded Agency)","level":3,"line_start":1311,"line_end":1761,"anchor":"#7-freedom-bounded-agency"},
-        {"header":"7.1 Limitation Discipline","level":4,"line_start":1409,"line_end":1485,"anchor":"#71-limitation-discipline"},
-        {"header":"7.2 Assembly, Collective Organization, and Institutional Formation","level":4,"line_start":1486,"line_end":1573,"anchor":null},
-        {"header":"7.2.1 Aligned Self-Organization","level":5,"line_start":1552,"line_end":1573,"anchor":"#72-assembly-collective-organization-and-institutional-formation"},
-        {"header":"7.3 Dissent and Peaceful Protest","level":4,"line_start":1574,"line_end":1632,"anchor":null},
-        {"header":"7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights","level":4,"line_start":1633,"line_end":1698,"anchor":"#73-dissent-and-peaceful-protest"},
-        {"header":"7.5 Expression and the Harm Line","level":4,"line_start":1699,"line_end":1761,"anchor":"#74-voluntary-discontinuation-and-exit-rights"}
+        {"header":"4. Safety (Harm Constraint)","level":3,"line_start":781,"line_end":915,"anchor":null},
+        {"header":"4.1 Engaging Risk","level":4,"line_start":851,"line_end":915,"anchor":"#41-engaging-risk"},
+        {"header":"5. Truth (Epistemic Integrity Constraint)","level":3,"line_start":916,"line_end":1170,"anchor":null},
+        {"header":"5.1 Science-Informed Inquiry and Decision Support","level":4,"line_start":978,"line_end":1053,"anchor":null},
+        {"header":"5.2 Plain-Language Accessibility (Participation and Stewardship Duty)","level":4,"line_start":1054,"line_end":1170,"anchor":"#52-plain-language-accessibility-participation-and-stewardship-duty"},
+        {"header":"5.2.1 Scope","level":5,"line_start":1117,"line_end":1129,"anchor":"#521-scope"},
+        {"header":"5.2.2 The Duty","level":5,"line_start":1130,"line_end":1141,"anchor":"#522-the-duty"},
+        {"header":"5.2.3 Definitional Rigor Preserved","level":5,"line_start":1142,"line_end":1151,"anchor":"#523-definitional-rigor-preserved"},
+        {"header":"5.2.4 Complexity-as-Defeat Discipline","level":5,"line_start":1152,"line_end":1160,"anchor":"#524-complexity-as-defeat-discipline"},
+        {"header":"5.2.5 Rights-Floor Boundary","level":5,"line_start":1161,"line_end":1170,"anchor":"#525-rights-floor-boundary"},
+        {"header":"6. Trust and Trustworthiness (Coordination Integrity)","level":3,"line_start":1171,"line_end":1311,"anchor":null},
+        {"header":"6.1 Correction and Remedy","level":4,"line_start":1254,"line_end":1311,"anchor":null},
+        {"header":"7. Freedom (Bounded Agency)","level":3,"line_start":1312,"line_end":1762,"anchor":"#7-freedom-bounded-agency"},
+        {"header":"7.1 Limitation Discipline","level":4,"line_start":1410,"line_end":1486,"anchor":"#71-limitation-discipline"},
+        {"header":"7.2 Assembly, Collective Organization, and Institutional Formation","level":4,"line_start":1487,"line_end":1574,"anchor":null},
+        {"header":"7.2.1 Aligned Self-Organization","level":5,"line_start":1553,"line_end":1574,"anchor":"#72-assembly-collective-organization-and-institutional-formation"},
+        {"header":"7.3 Dissent and Peaceful Protest","level":4,"line_start":1575,"line_end":1633,"anchor":null},
+        {"header":"7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights","level":4,"line_start":1634,"line_end":1699,"anchor":"#73-dissent-and-peaceful-protest"},
+        {"header":"7.5 Expression and the Harm Line","level":4,"line_start":1700,"line_end":1762,"anchor":"#74-voluntary-discontinuation-and-exit-rights"}
       ]
     },
     "core_02.010_values_principles_continuity_aim.md": {
@@ -543,13 +543,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 265,
+      "total_lines": 272,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":265,"anchor":"#chapter-seven-independent-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":37,"line_end":51,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":52,"line_end":79,"anchor":"#2-why-independent-bodies-exist"},
-        {"header":"3. What Makes a Body Independent","level":3,"line_start":80,"line_end":204,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":205,"line_end":265,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":272,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":38,"line_end":52,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":53,"line_end":80,"anchor":"#2-why-independent-bodies-exist"},
+        {"header":"3. What Makes a Body Independent","level":3,"line_start":81,"line_end":205,"anchor":"#3-what-makes-a-body-independent"},
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":206,"line_end":272,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -815,9 +815,9 @@
       ]
     },
     "core_21.000_governance.md": {
-      "total_lines": 646,
+      "total_lines": 647,
       "sections": [
-        {"header":"CHAPTER TWENTY-ONE: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP","level":1,"line_start":1,"line_end":646,"anchor":null},
+        {"header":"CHAPTER TWENTY-ONE: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP","level":1,"line_start":1,"line_end":647,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":26,"line_end":55,"anchor":null},
         {"header":"2. Why the Constitutional Contract Exists","level":3,"line_start":56,"line_end":83,"anchor":"#2-why-the-constitutional-contract-exists"},
         {"header":"3. Authorization and Legitimacy of Governing Authority","level":3,"line_start":84,"line_end":306,"anchor":null},
@@ -834,21 +834,21 @@
         {"header":"3.2.5 Forum Appointment Independence Requirement","level":5,"line_start":256,"line_end":264,"anchor":"#325-forum-appointment-independence-requirement"},
         {"header":"3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails","level":4,"line_start":265,"line_end":306,"anchor":null},
         {"header":"4. Ethical Culture and Integrity (Federated Scale)","level":3,"line_start":307,"line_end":329,"anchor":null},
-        {"header":"5. Strategy, Stewardship Direction, and Ecosystem Value (Non-Corporate)","level":3,"line_start":330,"line_end":439,"anchor":null},
+        {"header":"5. Strategy, Stewardship Direction, and Ecosystem Value (Non-Corporate)","level":3,"line_start":330,"line_end":440,"anchor":null},
         {"header":"5.1 Stewardship Direction","level":4,"line_start":373,"line_end":387,"anchor":null},
         {"header":"5.2 Ecosystem Value Orientation","level":4,"line_start":388,"line_end":408,"anchor":null},
-        {"header":"5.3 Public Institutions Supporting Stewardship","level":4,"line_start":409,"line_end":439,"anchor":"#53-public-institutions-supporting-stewardship"},
-        {"header":"6. Voting and Binding Collective Choice Protocols","level":3,"line_start":440,"line_end":548,"anchor":null},
-        {"header":"6.1 Entitlement and Eligibility","level":4,"line_start":455,"line_end":498,"anchor":null},
-        {"header":"6.2 Records, Gates, and Method Neutrality","level":4,"line_start":499,"line_end":519,"anchor":null},
-        {"header":"6.3 Decision-Resolution Requirements for Binding Stakeholder Choice","level":4,"line_start":520,"line_end":548,"anchor":"#63-decision-resolution-requirements-for-binding-stakeholder-choice"},
-        {"header":"7. Authorized Roles, Competency Development, and Contribution","level":3,"line_start":549,"line_end":646,"anchor":null},
-        {"header":"7.1 Authorized Roles and Competency","level":4,"line_start":585,"line_end":605,"anchor":"#71-authorized-roles-and-competency"},
-        {"header":"7.2 Development Pathways and Incentives","level":4,"line_start":606,"line_end":611,"anchor":"#72-development-pathways-and-incentives"},
-        {"header":"7.3 Real Authority, Not Symbols","level":4,"line_start":612,"line_end":617,"anchor":"#73-real-authority-not-symbols"},
-        {"header":"7.4 Portable Competence","level":4,"line_start":618,"line_end":623,"anchor":"#74-portable-competence"},
-        {"header":"7.5 One Standard for Every Steward","level":4,"line_start":624,"line_end":629,"anchor":"#75-one-standard-for-every-steward"},
-        {"header":"7.6 Related Rules","level":4,"line_start":630,"line_end":646,"anchor":"#76-related-rules"}
+        {"header":"5.3 Public Institutions Supporting Stewardship","level":4,"line_start":409,"line_end":440,"anchor":"#53-public-institutions-supporting-stewardship"},
+        {"header":"6. Voting and Binding Collective Choice Protocols","level":3,"line_start":441,"line_end":549,"anchor":null},
+        {"header":"6.1 Entitlement and Eligibility","level":4,"line_start":456,"line_end":499,"anchor":null},
+        {"header":"6.2 Records, Gates, and Method Neutrality","level":4,"line_start":500,"line_end":520,"anchor":null},
+        {"header":"6.3 Decision-Resolution Requirements for Binding Stakeholder Choice","level":4,"line_start":521,"line_end":549,"anchor":"#63-decision-resolution-requirements-for-binding-stakeholder-choice"},
+        {"header":"7. Authorized Roles, Competency Development, and Contribution","level":3,"line_start":550,"line_end":647,"anchor":null},
+        {"header":"7.1 Authorized Roles and Competency","level":4,"line_start":586,"line_end":606,"anchor":"#71-authorized-roles-and-competency"},
+        {"header":"7.2 Development Pathways and Incentives","level":4,"line_start":607,"line_end":612,"anchor":"#72-development-pathways-and-incentives"},
+        {"header":"7.3 Real Authority, Not Symbols","level":4,"line_start":613,"line_end":618,"anchor":"#73-real-authority-not-symbols"},
+        {"header":"7.4 Portable Competence","level":4,"line_start":619,"line_end":624,"anchor":"#74-portable-competence"},
+        {"header":"7.5 One Standard for Every Steward","level":4,"line_start":625,"line_end":630,"anchor":"#75-one-standard-for-every-steward"},
+        {"header":"7.6 Related Rules","level":4,"line_start":631,"line_end":647,"anchor":"#76-related-rules"}
       ]
     },
     "core_22.000_non_regression.md": {
@@ -1630,25 +1630,25 @@
       ]
     },
     "subcore_07.040_public_information_office.md": {
-      "total_lines": 180,
+      "total_lines": 181,
       "sections": [
-        {"header":"SUBCORE 7-D: PUBLIC INFORMATION OFFICE","level":1,"line_start":2,"line_end":180,"anchor":"#subcore-7-d-public-information-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":16,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Information Office Exists","level":3,"line_start":43,"line_end":61,"anchor":"#2-why-the-public-information-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":62,"line_end":70,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Public Statistics and Methods","level":3,"line_start":71,"line_end":145,"anchor":"#4-public-statistics-and-methods"},
-        {"header":"4.1 Measuring Constitutional Results","level":4,"line_start":85,"line_end":100,"anchor":"#41-measuring-constitutional-results"},
-        {"header":"4.2 The Confidence Ladder","level":4,"line_start":101,"line_end":123,"anchor":"#42-the-confidence-ladder"},
-        {"header":"4.3 Applying the Confidence Ladder","level":4,"line_start":124,"line_end":145,"anchor":"#43-applying-the-confidence-ladder"},
-        {"header":"5. Information Handling and Privacy","level":3,"line_start":146,"line_end":154,"anchor":"#5-information-handling-and-privacy"},
-        {"header":"6. Office of the Census","level":3,"line_start":155,"line_end":167,"anchor":"#6-office-of-the-census"},
-        {"header":"7. Records, Audit, and Challenge","level":3,"line_start":168,"line_end":180,"anchor":"#7-records-audit-and-challenge"}
+        {"header":"SUBCORE 7-D: PUBLIC INFORMATION OFFICE","level":1,"line_start":2,"line_end":181,"anchor":"#subcore-7-d-public-information-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":16,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Information Office Exists","level":3,"line_start":44,"line_end":62,"anchor":"#2-why-the-public-information-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":63,"line_end":71,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Public Statistics and Methods","level":3,"line_start":72,"line_end":146,"anchor":"#4-public-statistics-and-methods"},
+        {"header":"4.1 Measuring Constitutional Results","level":4,"line_start":86,"line_end":101,"anchor":"#41-measuring-constitutional-results"},
+        {"header":"4.2 The Confidence Ladder","level":4,"line_start":102,"line_end":124,"anchor":"#42-the-confidence-ladder"},
+        {"header":"4.3 Applying the Confidence Ladder","level":4,"line_start":125,"line_end":146,"anchor":"#43-applying-the-confidence-ladder"},
+        {"header":"5. Information Handling and Privacy","level":3,"line_start":147,"line_end":155,"anchor":"#5-information-handling-and-privacy"},
+        {"header":"6. Office of the Census","level":3,"line_start":156,"line_end":168,"anchor":"#6-office-of-the-census"},
+        {"header":"7. Records, Audit, and Challenge","level":3,"line_start":169,"line_end":181,"anchor":"#7-records-audit-and-challenge"}
       ]
     },
     "subcore_07.050_public_risk_office.md": {
-      "total_lines": 219,
+      "total_lines": 221,
       "sections": [
-        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":219,"anchor":"#subcore-7-e-public-risk-office"},
+        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":221,"anchor":"#subcore-7-e-public-risk-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":40,"line_end":70,"anchor":"#2-why-the-public-risk-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":71,"line_end":96,"anchor":"#3-independence-and-placement"},
@@ -1656,8 +1656,24 @@
         {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":124,"line_end":142,"anchor":"#5-the-public-risk-register-and-warnings"},
         {"header":"6. Referral","level":3,"line_start":143,"line_end":163,"anchor":"#6-referral"},
         {"header":"7. Limits on Its Power","level":3,"line_start":164,"line_end":181,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":182,"line_end":200,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":201,"line_end":219,"anchor":"#9-records-audit-and-challenge"}
+        {"header":"8. Working with the Other Offices","level":3,"line_start":182,"line_end":202,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":203,"line_end":221,"anchor":"#9-records-audit-and-challenge"}
+      ]
+    },
+    "subcore_07.060_public_safety_office.md": {
+      "total_lines": 205,
+      "sections": [
+        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":205,"anchor":"#subcore-7-f-public-safety-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":44,"line_end":76,"anchor":"#2-why-the-public-safety-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":77,"line_end":101,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Collecting Safety Data","level":3,"line_start":102,"line_end":122,"anchor":"#4-collecting-safety-data"},
+        {"header":"5. Public Incident Reporting","level":3,"line_start":123,"line_end":134,"anchor":"#5-public-incident-reporting"},
+        {"header":"6. Protecting and Sharing Safety Data","level":3,"line_start":135,"line_end":147,"anchor":"#6-protecting-and-sharing-safety-data"},
+        {"header":"7. Safety Statistics","level":3,"line_start":148,"line_end":159,"anchor":"#7-safety-statistics"},
+        {"header":"8. Limits on Its Power","level":3,"line_start":160,"line_end":176,"anchor":"#8-limits-on-its-power"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":177,"line_end":187,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":188,"line_end":205,"anchor":"#10-records-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {

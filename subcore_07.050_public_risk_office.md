@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-E**. It was added on 2026-12-04.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
-> **Read with:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*).
+> **Read with:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*).
 > **Downstream:** adopted implementation text that sets the register fields, the warning and response templates, and the referral forms.
 
 </details>
@@ -148,7 +148,7 @@ The office refers a risk to the body whose duty it is to act on it:
 
 **To forums:**
 
-- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask for a standard where none exists, to ask whether a method is verified for a kind of risk, or to ask for the risk finding under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) that a practice license or practice clearance needs;
+- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask for a standard where none exists, to ask whether a method is verified for a kind of risk, or to ask for the competence and the practice level that a practice license or practice clearance needs under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), once the office has made its risk finding;
 - **New material authority:** filing evidence under [Subcore 9-E §3.4.2 When Silence Does Not Clear](subcore_09.050_new_material_authority_system_reopening.md#342-when-silence-does-not-clear) that new material authority risks Irreversible Harm or catastrophic harm; and
 - **Other matters:** to the forum family that [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) assigns, where a risk raises a question that forum may decide.
 
@@ -195,6 +195,8 @@ The office refers a risk to the body whose duty it is to act on it:
 - **The Public Stewardship Office:** longer-term risks, in its Long-Term Risk Register;
 - **Shared risks:** where a risk is in both registers, each entry links the other, and each office keeps its own findings. A risk that moves from one horizon to the other is passed on with its history.
 
+**The Public Safety Office:** [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) records what happened, and this office judges what may happen. This office uses its safety data, in totals unless that office's rules allow more, for its findings and for the reviews of practice licenses and practice clearances, and may score its past warnings against that office's outcome data.
+
 **The Public Policy Office:** where a proposal bears on a risk in the register, this office gives the Public Policy Office its findings for that evaluation. It does not evaluate the proposal itself.
 
 <a id="9-records-audit-and-challenge"></a>
@@ -216,4 +218,4 @@ The office refers a risk to the body whose duty it is to act on it:
 
 **Previous file:** [subcore_07.040_public_information_office.md](subcore_07.040_public_information_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.060_public_safety_office.md](subcore_07.060_public_safety_office.md)
