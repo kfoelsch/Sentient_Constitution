@@ -28,7 +28,7 @@
 
 **Chapter scope:** The office:
 
-- watches and assesses material risks to others across every field (§4 *Watching and Assessing Risk*);
+- watches and assesses material risks to others across every field (§4 *Watching and Assessing Risk*), including the risk finding on which a practice license or practice clearance may be required;
 - keeps the Public Risk Register and issues warnings (§5 *The Public Risk Register and Warnings*);
 - refers risks to the forums and other bodies that can act on them (§6 *Referral*);
 - works within firm limits on its power (§7 *Limits on Its Power*); and
@@ -112,6 +112,8 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 - **Both sides:** each assessment weighs the risks of restricting, delaying, and not acting with the risks of acting, as Chapter Two §4.1 (*Weighing both sides*) requires, and names the lightest measure it knows of that would answer the risk.
 - **How sure it is:** each finding carries a rung of the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), applied under its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
 
+**Practice license and clearance findings:** the office makes the risk finding on which a practice license or practice clearance may be required, under [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances). For a named family of acts it states the credible causal pathway to harm to a sentient who cannot judge or avoid the risk, how serious that harm is, and, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk. It applies the measurement standards the Technical Forum Domains keep and states its confidence as above. A technical forum sets the competence and the practice level.
+
 **Where its information comes from:**
 
 - **Its own access:** it may obtain the information its duties need under Chapter Seven §3 (*Access to information*), from public bodies and from any body whose risk to others it is assessing.
@@ -168,11 +170,11 @@ The office refers a risk to the body whose duty it is to act on it:
 - **No restriction:** the office does not lock, halt, suspend, restrict, license, refuse a license, fine, order, or punish anyone. A warning or a register entry binds no one and does not by itself restrict anyone.
 - **No finding of violation:** a warning is not a violation finding. Whether going ahead against a warning counts as a failure under [Subcore 12-A §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock), or as notice, is for the forum that hears the case, on its own review of the evidence.
 - **No standards or decisions:** it does not set technical standards or decide any matter that belongs to a forum.
-- **No veto:** it cannot block a proposal, a certification, or a license.
+- **No veto:** it cannot block a proposal, a certification, or a license. One narrow exception: a practice license or practice clearance may be required only on the office's risk finding, and never beyond what that finding supports ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)). A finding that the risk is small, or that a lighter measure would protect those at risk, therefore means no such requirement may rest on it. This is an assessment, not a license or a refusal of one: the office still licenses no one, and its finding by itself requires nothing.
 
 **How it must work:**
 
-- **No restriction through others:** the office may not ask any body to restrict anyone without the assessment Chapter Two §4.1 (*Restricting in risk's name*) requires. Its own finding is evidence for that body, never a substitute for that body's own reasons.
+- **No restriction through others:** the office may not ask any body to restrict anyone without the assessment Chapter Two §4.1 (*Restricting in risk's name*) requires. Its own finding is evidence for that body, never a substitute for that body's own reasons. For a practice license or practice clearance, the finding is also the outer bound of what the adopting body may require, and that body still gives its own reasons and carries the burden of justifying the requirement.
 - **Proportion:** it asks only for the information its duties need, names only those who carry a risk, and does not publish what would identify a sentient under Chapter Seven §3 (*Information handling and privacy*).
 - **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of warnings, referrals, or restrictions that follow from its work.
 

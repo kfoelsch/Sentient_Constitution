@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T21:29:14+00:00",
+  "generated_at": "2026-12-05T21:39:52+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -313,9 +313,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1679,
+      "total_lines": 1680,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1679,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1680,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":100,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":101,"line_end":449,"anchor":null},
@@ -328,22 +328,22 @@
         {"header":"Article XII-A: Assembly, Dissent, and Peaceful Protest","level":4,"line_start":509,"line_end":609,"anchor":null},
         {"header":"Article XII-B: Non-Imposition and Consent in Association","level":4,"line_start":610,"line_end":658,"anchor":null},
         {"header":"Article XII-C: Collective Harm Boundary and Enforcement Interface","level":4,"line_start":659,"line_end":717,"anchor":null},
-        {"header":"Article XIII: Institutional Formation, Authority, and Practice","level":3,"line_start":718,"line_end":1082,"anchor":null},
+        {"header":"Article XIII: Institutional Formation, Authority, and Practice","level":3,"line_start":718,"line_end":1083,"anchor":null},
         {"header":"Article XIII-A: Locks and Holds on Institutional Authority","level":4,"line_start":768,"line_end":846,"anchor":null},
         {"header":"Article XIII-B: Institutional Formation and Business Creation","level":4,"line_start":847,"line_end":976,"anchor":null},
         {"header":"Article XIII-C: Recertification for New Material Authority","level":4,"line_start":977,"line_end":1032,"anchor":"#what-a-gate-leaves-open"},
-        {"header":"Article XIII-D: Practice Licenses and Practice Clearances","level":4,"line_start":1033,"line_end":1082,"anchor":null},
-        {"header":"Article XIV: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":1083,"line_end":1278,"anchor":null},
-        {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1138,"line_end":1191,"anchor":null},
-        {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1192,"line_end":1236,"anchor":null},
-        {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1237,"line_end":1278,"anchor":null},
-        {"header":"Article XV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":1279,"line_end":1679,"anchor":null},
-        {"header":"Article XV-A: Non-Capture Safeguards","level":4,"line_start":1338,"line_end":1453,"anchor":null},
-        {"header":"Article XV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1454,"line_end":1533,"anchor":null},
-        {"header":"Article XV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1534,"line_end":1562,"anchor":null},
-        {"header":"Article XV-D: Funding Integrity","level":4,"line_start":1563,"line_end":1585,"anchor":null},
-        {"header":"Article XV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":1586,"line_end":1624,"anchor":null},
-        {"header":"Article XV-F: Oath of Office","level":4,"line_start":1625,"line_end":1679,"anchor":null}
+        {"header":"Article XIII-D: Practice Licenses and Practice Clearances","level":4,"line_start":1033,"line_end":1083,"anchor":null},
+        {"header":"Article XIV: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":1084,"line_end":1279,"anchor":null},
+        {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1139,"line_end":1192,"anchor":null},
+        {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1193,"line_end":1237,"anchor":null},
+        {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1238,"line_end":1279,"anchor":null},
+        {"header":"Article XV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":1280,"line_end":1680,"anchor":null},
+        {"header":"Article XV-A: Non-Capture Safeguards","level":4,"line_start":1339,"line_end":1454,"anchor":null},
+        {"header":"Article XV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1455,"line_end":1534,"anchor":null},
+        {"header":"Article XV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1535,"line_end":1563,"anchor":null},
+        {"header":"Article XV-D: Funding Integrity","level":4,"line_start":1564,"line_end":1586,"anchor":null},
+        {"header":"Article XV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":1587,"line_end":1625,"anchor":null},
+        {"header":"Article XV-F: Oath of Office","level":4,"line_start":1626,"line_end":1680,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
@@ -543,13 +543,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 264,
+      "total_lines": 265,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":264,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":265,"anchor":"#chapter-seven-independent-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":37,"line_end":51,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Independent Bodies Exist","level":3,"line_start":52,"line_end":79,"anchor":"#2-why-independent-bodies-exist"},
         {"header":"3. What Makes a Body Independent","level":3,"line_start":80,"line_end":204,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":205,"line_end":264,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":205,"line_end":265,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -1646,18 +1646,18 @@
       ]
     },
     "subcore_07.050_public_risk_office.md": {
-      "total_lines": 217,
+      "total_lines": 219,
       "sections": [
-        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":217,"anchor":"#subcore-7-e-public-risk-office"},
+        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":219,"anchor":"#subcore-7-e-public-risk-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":40,"line_end":70,"anchor":"#2-why-the-public-risk-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":71,"line_end":96,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Watching and Assessing Risk","level":3,"line_start":97,"line_end":121,"anchor":"#4-watching-and-assessing-risk"},
-        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":122,"line_end":140,"anchor":"#5-the-public-risk-register-and-warnings"},
-        {"header":"6. Referral","level":3,"line_start":141,"line_end":161,"anchor":"#6-referral"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":162,"line_end":179,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":180,"line_end":198,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":199,"line_end":217,"anchor":"#9-records-audit-and-challenge"}
+        {"header":"4. Watching and Assessing Risk","level":3,"line_start":97,"line_end":123,"anchor":"#4-watching-and-assessing-risk"},
+        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":124,"line_end":142,"anchor":"#5-the-public-risk-register-and-warnings"},
+        {"header":"6. Referral","level":3,"line_start":143,"line_end":163,"anchor":"#6-referral"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":164,"line_end":181,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":182,"line_end":200,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":201,"line_end":219,"anchor":"#9-records-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {
@@ -2171,18 +2171,18 @@
       ]
     },
     "subcore_11.010_recency_competency_clearance.md": {
-      "total_lines": 237,
+      "total_lines": 241,
       "sections": [
-        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":237,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
+        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":241,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":23,"line_end":45,"anchor":null},
         {"header":"3. Currentness Calculation","level":3,"line_start":46,"line_end":83,"anchor":"#3-currentness-calculation"},
-        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":84,"line_end":237,"anchor":"#4-competency-bars-and-clearances-in-detail"},
+        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":84,"line_end":241,"anchor":"#4-competency-bars-and-clearances-in-detail"},
         {"header":"4.1 What a Bar Requires","level":4,"line_start":97,"line_end":118,"anchor":"#41-what-a-bar-requires"},
         {"header":"4.2 Guarding against Gatekeeping","level":4,"line_start":119,"line_end":143,"anchor":"#42-guarding-against-gatekeeping"},
         {"header":"4.3 Continuity, Retesting, and Capacity Change","level":4,"line_start":144,"line_end":158,"anchor":"#43-continuity-retesting-and-capacity-change"},
         {"header":"4.4 What the Clearance Record Must Say","level":4,"line_start":159,"line_end":176,"anchor":"#44-what-the-clearance-record-must-say"},
-        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":177,"line_end":237,"anchor":"#45-practice-licenses-and-practice-clearances"}
+        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":177,"line_end":241,"anchor":"#45-practice-licenses-and-practice-clearances"}
       ]
     },
     "subcore_12.010_special_locks.md": {
@@ -3213,17 +3213,17 @@
       ]
     },
     "corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md": {
-      "total_lines": 467,
+      "total_lines": 468,
       "sections": [
-        {"header":"CI-21.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":467,"anchor":null},
+        {"header":"CI-21.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":468,"anchor":null},
         {"header":"CI-21.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":87,"line_end":106,"anchor":null},
         {"header":"CI-21.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":107,"line_end":112,"anchor":null},
         {"header":"CI-21.205 §3: Periodic Performance and Capability Review","level":2,"line_start":113,"line_end":130,"anchor":null},
         {"header":"CI-21.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":131,"line_end":136,"anchor":null},
         {"header":"CI-21.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":137,"line_end":183,"anchor":null},
         {"header":"CI-21.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":184,"line_end":319,"anchor":null},
-        {"header":"CI-21.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":320,"line_end":418,"anchor":"#ci-46-seat-advisory"},
-        {"header":"CI-21.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":419,"line_end":467,"anchor":null}
+        {"header":"CI-21.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":320,"line_end":419,"anchor":"#ci-46-seat-advisory"},
+        {"header":"CI-21.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":420,"line_end":468,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {

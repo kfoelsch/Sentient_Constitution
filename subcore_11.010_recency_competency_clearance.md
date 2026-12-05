@@ -178,27 +178,31 @@ The integration record must say, in plain view, for each clearance result:
 
 Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
-*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where a technical forum has found a real risk to those who cannot protect themselves and nothing lighter would protect them. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
+*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer, and the body that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
 
 [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
 
 **When it may be required:** A practice license or practice clearance may be required only where all of the following hold:
 
-- **Risk finding:**
-  - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
-  - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
-  - The finding states the competence the acts require and names the practice level.
-  - The finding also assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
-  - The finding names a license where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
-  - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
+- **Risk finding (Public Risk Office):**
+  - The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) has published a risk finding for a named family of acts.
+  - The finding applies the shared measurement standards that [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-16.440** (*Technical specialist forums and specialist chambers*).
+  - The finding states the office's confidence on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
+  - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it, and states how serious that harm is.
+  - The finding assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
+  - The finding is an assessment: by itself it requires nothing and restricts no one.
+- **Competence and practice level (technical forum):**
+  - A technical specialist forum under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) states the competence the acts require and names the practice level.
+  - It names a license only where the finding shows serious or irreversible bodily harm, such as in surgery or electrical work.
+  - It names a clearance where the finding shows harm that is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
 - **Avoidable Burden test (nothing lighter protects them):**
   - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-  - The body that adopts the requirement shows, on the forum's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
+  - The body that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
   - The test is applied to each listed act and each practice level.
   - The lesser the harm in the finding, the more likely a lighter measure is enough.
 - **Decided in the open:**
-  - The adopting document decides, by a published and contestable route, whether a finding is enough to require a license or clearance.
-  - The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
+  - The adopting document decides, by a published and contestable route, whether the Public Risk Office's finding is enough to require a license or clearance. It may require less than the finding supports, such as a clearance where a license would be allowed or fewer acts than the finding covers, and never more.
+  - The Public Risk Office makes the risk finding, and the technical forum sets the competence criteria and the practice level. Neither issues clearances, decides individual cases, or decides how much risk is tolerable.
 
 **How it is earned and used:**
 
@@ -224,7 +228,7 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
 
 **Safeguards:**
 
-- The body that adopts the requirement bears the burden of showing, on the forum's finding, that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
+- The body that adopts the requirement bears the burden of showing, on the Public Risk Office's finding, that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
 - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
 - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 

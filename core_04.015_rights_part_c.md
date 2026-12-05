@@ -1041,8 +1041,9 @@ This Article sets out the right to form institutions and enterprises, the authen
 - Read with:
   - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these requirements must not narrow;
   - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2);
-  - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards; and
-  - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
+  - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards;
+  - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) for the competence and the practice level; and
+  - [Subcore 7-E §4 Watching and Assessing Risk](subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (S7-E §4) for the risk finding.
 - Downstream: **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
 </details>
 
@@ -1074,11 +1075,11 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
 
 Each may be required only where all of the following hold:
 
-- **A published risk finding:** a technical specialist forum has found, in the open, that the acts can harm a sentient who cannot judge or avoid the risk.
-- **Nothing lighter works:** the body that adopts the requirement shows, on the forum's finding, that it is necessary and proportionate, because lighter measures would not protect those at risk.
-- **Decided in the open:** whether a finding is enough is decided by a published route that can be challenged.
+- **A published risk finding:** the Public Risk Office has found, in the open, that the acts can harm a sentient who cannot judge or avoid the risk, and whether lighter measures would protect them.
+- **Nothing lighter works:** the body that adopts the requirement shows, on the office's finding, that it is necessary and proportionate, because lighter measures would not protect those at risk.
+- **Decided in the open:** whether a finding is enough is decided by a published route that can be challenged, and the requirement may be lighter than the finding supports, never heavier.
 
-**Limits:** the technical specialist forum's published finding must show the risk and assess whether lighter measures would protect those at risk. The body that adopts the requirement carries the burden of showing it is justified on that finding, and decides by the published route. The sentient who must hold the license or clearance never has to prove that it is unneeded. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
+**Limits:** the Public Risk Office's published finding must show the risk and assess whether lighter measures would protect those at risk; a technical specialist forum sets only the competence and the practice level. The body that adopts the requirement carries the burden of showing it is justified on that finding, and decides by the published route. The sentient who must hold the license or clearance never has to prove that it is unneeded. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
 
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 

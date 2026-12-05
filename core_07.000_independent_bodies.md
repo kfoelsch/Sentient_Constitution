@@ -254,7 +254,8 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - each finding is public, with its evidence, the risks of restricting as well as of acting, and how sure the office is;
   - any sentient may report a risk, and is protected for doing so;
   - those named in a warning answer it in public, and the office says just as plainly when a feared risk is small;
-  - the office publishes its past warnings against what happened, including those that proved wrong; and
+  - the office publishes its past warnings against what happened, including those that proved wrong;
+  - a practice license or practice clearance may be required only on the office's published risk finding, and never beyond it, though the finding by itself requires nothing; and
   - the office cannot lock, halt, license, or punish anyone, and shares no decision-makers, funding, or personal data from statistics with the Public Information Office.
 
 ---

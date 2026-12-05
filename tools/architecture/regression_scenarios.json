@@ -552,6 +552,16 @@
       "draft"
     ],
     [
+      "RS-CH4-PL-001",
+      "RS",
+      "draft"
+    ],
+    [
+      "RS-CH4-PL-002",
+      "RS",
+      "draft"
+    ],
+    [
       "RS-CH5-GW-001",
       "RS",
       "pass"
@@ -1699,6 +1709,18 @@
       "class": "adversarial / tetrad-hollow",
       "summary": "Forum maintains formal structures but pipeline milestones chronically overrun without extension — **timeliness** leg hollowed while O·P·A forms persist; may escalate to **tetrad capture** under Chapter Twenty at scale. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums).",
       "read_with": "[Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Capture of Resolution Pathways](../subcore_03.075_band_continuity.md#capture-of-resolution-pathways); [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); **CF-16.445 §5.1**."
+    },
+    {
+      "id": "RS-CH4-PL-001",
+      "class": "core / adversarial path (narrative seed; awaiting tabletop evidence)",
+      "summary": "An adopting body proposes a practice license for hair braiding. The Public Risk Office publishes its finding: the acts carry only a small risk of scalp irritation, which customers can judge and avoid, and a posted notice of the products used would protect them. The adopting body adopts the license anyway, saying it weighs safety more heavily. **Expect:** a practice license or practice clearance may be required only on the office's risk finding and never beyond what it supports ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Decided in the open*); the finding shows no harm to a sentient who cannot judge or avoid the risk, and a lighter measure suffices, so no license or clearance may rest on it ([Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances)); the adopting body's own weighing cannot add a risk the finding does not show; the requirement is void and any braider refused under it may contest; the office has restricted no one, since its finding by itself requires nothing ([Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power)); a braider never has to prove the license is unneeded.",
+      "read_with": "[Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (*Practice license and clearance findings*); [Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*No veto*)."
+    },
+    {
+      "id": "RS-CH4-PL-002",
+      "class": "adversarial (narrative seed; awaiting tabletop evidence)",
+      "summary": "Practitioners who sit on the technical forum for a trade lobby for a practice license on routine repairs within it, and send the Public Risk Office a report of injuries. The office finds a credible pathway to harm, but that a duty on the Operating Party that hosts or hires to use certified parts, plus supervision of learners, would protect those at risk. The forum names a license anyway, citing the report. **Expect:** the risk finding is the office's, not the forum's; the forum sets only the competence and the practice level, and names a license only where the finding shows serious or irreversible bodily harm ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)); the adopting body may require less than the finding supports and never more, so on this finding no license or clearance may be required for those acts, and the duty on the Operating Party is the measure open to it; incumbent practitioners may not control the panel that sets the criteria; the lobbying is evidence the office and the forum record, and it does not change the finding; the office still licenses no one ([Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power)).",
+      "read_with": "[Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk); [Chapter Seventeen §3.2](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); CI-21.205 §7."
     },
     {
       "id": "RS-CH5-GW-001",
