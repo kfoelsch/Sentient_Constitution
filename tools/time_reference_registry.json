@@ -229,6 +229,14 @@
     {
       "name": "research look-back period",
       "owner": "Subcore 7-C §8.4"
+    },
+    {
+      "name": "practice review interval",
+      "owner": "Subcore 11-A §4.5"
+    },
+    {
+      "name": "practice review grace period",
+      "owner": "Subcore 11-A §4.5"
     }
   ],
   "scaled_windows": [

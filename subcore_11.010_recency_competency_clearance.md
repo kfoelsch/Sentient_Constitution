@@ -178,7 +178,7 @@ The integration record must say, in plain view, for each clearance result:
 
 Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
-*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer, and the body that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
+*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer, and the body that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement ends at each review, within a practice review interval of at most three years for a license and five for a clearance, unless the Public Risk Office renews its finding.*
 
 [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
 
@@ -203,6 +203,12 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
 - **Decided in the open:**
   - The adopting document decides, by a published and contestable route, whether the Public Risk Office's finding is enough to require a license or clearance. It may require less than the finding supports, such as a clearance where a license would be allowed or fewer acts than the finding covers, and never more.
   - The Public Risk Office makes the risk finding, and the technical forum sets the competence criteria and the practice level. Neither issues clearances, decides individual cases, or decides how much risk is tolerable.
+- **Reviewed regularly:**
+  - Each finding, and each requirement adopted on it, carries a published review date within the **practice review interval**: no more than three years after the finding for a license and no more than five years for a clearance. Implementation text may set shorter cycles, scaled to the harm.
+  - At each review the Public Risk Office renews, changes, or withdraws its finding. The requirement ends at its review unless the office has renewed its finding and the adopting body has renewed the requirement on it, so a missed review ends the requirement rather than extending it.
+  - One exception: where the review of an act listed for an essential service (as *Issuer of last resort* below defines it) is missed, the requirement continues for a **practice review grace period** of ninety days, and the office completes the review within it. The requirement ends when the grace period ends without a renewed finding.
+  - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
+  - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data, a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
 
 **How it is earned and used:**
 
@@ -224,7 +230,7 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
   - A learner may act under a supervisor who holds the license or clearance.
   - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
   - A decision runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
-  - The requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
+  - The requirement ends at its review unless the office renews its finding and the Avoidable Burden showing is made again on it (*Reviewed regularly* above). The review results are published.
 
 **Safeguards:**
 

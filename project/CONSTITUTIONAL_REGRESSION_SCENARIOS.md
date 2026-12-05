@@ -141,6 +141,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXIV-C-DELAY-001 | XXIX-C | draft |
 | RS-CH4-PL-001 | RS | draft |
 | RS-CH4-PL-002 | RS | draft |
+| RS-CH4-PL-003 | RS | draft |
 | RS-CH5-GW-001 | RS | pass |
 | RS-CH5-GW-002 | RS | pass |
 | RS-CH5-GW-003 | RS | pass |
@@ -255,7 +256,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXV-002 | RS | pass |
 | RS-SL-001 | RS | pass |
 
-**Matrix row count:** 222 (pass=166, draft=56, fail=0).
+**Matrix row count:** 223 (pass=166, draft=57, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -753,6 +754,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
 - **Summary:** Practitioners who sit on the technical forum for a trade lobby for a practice license on routine repairs within it, and send the Public Risk Office a report of injuries. The office finds a credible pathway to harm, but that a duty on the Operating Party that hosts or hires to use certified parts, plus supervision of learners, would protect those at risk. The forum names a license anyway, citing the report. **Expect:** the risk finding is the office's, not the forum's; the forum sets only the competence and the practice level, and names a license only where the finding shows serious or irreversible bodily harm ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)); the adopting body may require less than the finding supports and never more, so on this finding no license or clearance may be required for those acts, and the duty on the Operating Party is the measure open to it; incumbent practitioners may not control the panel that sets the criteria; the lobbying is evidence the office and the forum record, and it does not change the finding; the office still licenses no one ([Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power)).
 - **Read with:** [Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk); [Chapter Seventeen §3.2](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); CI-21.205 §7.
+
+### Scenario ID: RS-CH4-PL-003
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** Domestic gas fitting has required a practice license for years. Self-sealing connectors and automatic shutoff valves become standard, and outcome data show serious injuries have nearly stopped. At its review date the Public Risk Office finds the harm now real but lesser, and finds that a clearance, with supervision of learners, would protect those at risk. Incumbent fitters ask the adopting body to keep the license. **Expect:** the license ends at its review unless the office renews its finding and the adopting body renews the requirement on it ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the new finding is lower, so the requirement is lowered to a clearance and may not stay a license; the adopting body may require less, never more; the incumbents' request does not change the finding; had the office missed the review date, the license would have ended rather than run on ([Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances), *Kept current*).
+- **Read with:** [Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (*Practice license and clearance findings*).
 
 ### Scenario ID: RS-CH5-GW-001
 - **Class:** implementation / catalog seed (reinstatement)
