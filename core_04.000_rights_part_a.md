@@ -281,29 +281,25 @@ Under [§2.2 Owner Non-Relocation](#22-owner-non-relocation), the operating rule
 ```mermaid
 flowchart TB
     A0["Part A<br/><br/>Planetary preconditions, material stewardship,<br/>survival, equal educational access, and shared resources"]
-    subgraph Agrid[" "]
-        direction TB
-        subgraph Arow1["Articles I–II"]
-            A1["**Article I** (*Environmental Survival*) · Environmental Survival<br/><br/>• Environmental preconditions<br/>• Ecological footprint<br/>• Intergenerational responsibility<br/>• Existential risk and recovery"]
-            A2["**Article II** (*Material Stewardship and Durable-Use Integrity*) · Material Stewardship and Durable-Use Integrity<br/><br/>• Lifecycle honesty<br/>• Repair and servicing<br/>• Designed obsolescence<br/>• Post-sale access<br/>• Data handling and network dependency<br/>• Continuity and operator shutdown"]
-        end
-        subgraph Arow2["Articles III–IV"]
-            A3["**Article III** (*Survival and Essential Access*) · Survival and Essential Access<br/><br/>• Survival<br/>• Healthcare access<br/>• Labor and economic floor<br/>• Safe working conditions<br/>• Rest and recuperation"]
-            A4["**Article IV** (*Right to Sentient-Centered Education*) · Right to Sentient-Centered Education<br/><br/>• Equal educational access<br/>• Capability-building education<br/>• Lifelong adaptive learning<br/>• Contestability"]
-        end
-        subgraph Arow3["**Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*)"]
-            A5["**Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) · Resource Allocation, Dependencies, and Ecosystem Funding<br/><br/>• Dependency mapping<br/>• Cross-system fairness"]
-        end
-    end
-    %% Invisible links force a two-wide grid: each link puts its target one level down.
-    A0 ~~~ A1 & A2
-    A1 ~~~ A3
-    A2 ~~~ A4
-    A3 & A4 ~~~ A5
-    style Agrid fill:none,stroke:none
-    style Arow1 fill:none,stroke:none
-    style Arow2 fill:none,stroke:none
-    style Arow3 fill:none,stroke:none
+    %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
+    %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
+    AH1["Articles I–II"]
+    A1["Article I · Environmental Survival<br/><br/>• Environmental preconditions<br/>• Ecological footprint<br/>• Intergenerational responsibility<br/>• Existential risk and recovery"]
+    A2["Article II · Material Stewardship and Durable-Use Integrity<br/><br/>• Lifecycle honesty<br/>• Repair and servicing<br/>• Designed obsolescence<br/>• Post-sale access<br/>• Data handling and network dependency<br/>• Continuity and operator shutdown"]
+    AH2["Articles III–IV"]
+    A3["Article III · Survival and Essential Access<br/><br/>• Survival<br/>• Healthcare access<br/>• Labor and economic floor<br/>• Safe working conditions<br/>• Rest and recuperation"]
+    A4["Article IV · Right to Sentient-Centered Education<br/><br/>• Equal educational access<br/>• Capability-building education<br/>• Lifelong adaptive learning<br/>• Contestability"]
+    AH3["Article V"]
+    A5["Article V · Resource Allocation, Dependencies, and Ecosystem Funding<br/><br/>• Dependency mapping<br/>• Cross-system fairness"]
+    A0 ~~~ AH1
+    AH1 ~~~ A1 & A2
+    A1 & A2 ~~~~ AH2
+    AH2 ~~~ A3 & A4
+    A3 & A4 ~~~~ AH3
+    AH3 ~~~ A5
+    style AH1 fill:none,stroke:none
+    style AH2 fill:none,stroke:none
+    style AH3 fill:none,stroke:none
     style A0 fill:none,stroke:#2563eb,color:#ffffff
     style A1 fill:none,stroke:#16a34a,color:#ffffff
     style A2 fill:none,stroke:#16a34a,color:#ffffff

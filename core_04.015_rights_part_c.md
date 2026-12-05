@@ -69,29 +69,25 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 ```mermaid
 flowchart TB
     C0["Part C<br/><br/>Expression, association,<br/>and institutions"]
-    subgraph Cgrid[" "]
-        direction TB
-        subgraph Crow1["Articles XI–XII"]
-            C1["**Article XI** (*Conscience, Expression, Silence, and Press*) · Conscience, Expression, Silence, and Press<br/><br/>• Conscience and worldview<br/>• Expression<br/>• Right of silence<br/>• Press and journalistic activity"]
-            C2["**Article XII** (*Assembly, Association, and Cooperative Interaction*) · Assembly, Association, and Cooperative Interaction<br/><br/>• Assembly, dissent, and peaceful protest<br/>• Non-imposition and consent<br/>• Collective harm boundary"]
-        end
-        subgraph Crow2["Articles XIII–XIV"]
-            C3["**Article XIII** (*Institutional Formation, Authority, and Practice*) · Institutional Formation, Authority, and Practice<br/><br/>• Locks and holds on institutional authority<br/>• Institutional formation and business creation<br/>• Recertification for new material authority<br/>• Practice licenses and clearances"]
-            C4["**Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) · Stakeholder System Participation, Representation, and Due Process<br/><br/>• Participation and representation<br/>• Weighted participation constraints<br/>• Legitimacy and anti-token safeguards<br/>• Internal roles and due process"]
-        end
-        subgraph Crow3["**Article XV** (*Non-Capture, Influence, and Anti-Corruption Safeguards*)"]
-            C5["**Article XV** (*Non-Capture, Influence, and Anti-Corruption Safeguards*) · Non-Capture, Influence, and Anti-Corruption Safeguards<br/><br/>• Non-capture safeguards<br/>• Influence contact and lobbying<br/>• Conflicts, gifts, and benefits<br/>• Funding integrity<br/>• Authentic voices and system-mediated influence<br/>• Oath of office"]
-        end
-    end
-    %% Invisible links force a two-wide grid: each link puts its target one level down.
-    C0 ~~~ C1 & C2
-    C1 ~~~ C3
-    C2 ~~~ C4
-    C3 ~~~ C5
-    style Cgrid fill:none,stroke:none
-    style Crow1 fill:none,stroke:none
-    style Crow2 fill:none,stroke:none
-    style Crow3 fill:none,stroke:none
+    %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
+    %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
+    CH1["Articles XI–XII"]
+    C1["Article XI · Conscience, Expression, Silence, and Press<br/><br/>• Conscience and worldview<br/>• Expression<br/>• Right of silence<br/>• Press and journalistic activity"]
+    C2["Article XII · Assembly, Association, and Cooperative Interaction<br/><br/>• Assembly, dissent, and peaceful protest<br/>• Non-imposition and consent<br/>• Collective harm boundary"]
+    CH2["Articles XIII–XIV"]
+    C3["Article XIII · Institutional Formation, Authority, and Practice<br/><br/>• Locks and holds on institutional authority<br/>• Institutional formation and business creation<br/>• Recertification for new material authority<br/>• Practice licenses and clearances"]
+    C4["Article XIV · Stakeholder System Participation, Representation, and Due Process<br/><br/>• Participation and representation<br/>• Weighted participation constraints<br/>• Legitimacy and anti-token safeguards<br/>• Internal roles and due process"]
+    CH3["Article XV"]
+    C5["Article XV · Non-Capture, Influence, and Anti-Corruption Safeguards<br/><br/>• Non-capture safeguards<br/>• Influence contact and lobbying<br/>• Conflicts, gifts, and benefits<br/>• Funding integrity<br/>• Authentic voices and system-mediated influence<br/>• Oath of office"]
+    C0 ~~~ CH1
+    CH1 ~~~ C1 & C2
+    C1 & C2 ~~~~ CH2
+    CH2 ~~~ C3 & C4
+    C3 & C4 ~~~~ CH3
+    CH3 ~~~ C5
+    style CH1 fill:none,stroke:none
+    style CH2 fill:none,stroke:none
+    style CH3 fill:none,stroke:none
     style C0 fill:none,stroke:#2563eb,color:#ffffff
     style C1 fill:none,stroke:#0f766e,color:#ffffff
     style C2 fill:none,stroke:#0f766e,color:#ffffff
