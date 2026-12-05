@@ -35,8 +35,8 @@
   - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2 — LEQU baseline, measurement dimensions, route descriptors, slot grammar, constitutional inputs, the LEQU scale, standard contribution measures, illustrations, and the hand-off to Question 3*);
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) (*designation only — does not reopen Question 2 measurement*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision and routing*);
-  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*timely resolution*);
-  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) (*justice constraints*).
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*timely resolution*);
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*justice constraints*).
 - Read with: [*Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
 - Read with: [README.md](README.md) (*reading order*); [doc_architecture.md](doc_architecture.md) (*non-binding editorial maps unless adopted*).
 - Worked examples (they add no rule): every full vignette in the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) opens at Question 1, for example:
@@ -101,10 +101,10 @@ A society that credits help and answers harm needs a fair way to establish what 
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
 - Chapter Four Articles:
-  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-standing-and-participation-status) (*Standing and Participation Status*);
-  - [Article XXI-A](core_04.030_rights_part_d.md#article-xxi-a-standing-distinction) (*Standing Distinction*);
-  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) (*Justice Objective and Scope*);
-  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXII](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status) (*Standing and Participation Status*);
+  - [Article XXII-A](core_04.030_rights_part_e.md#article-xxii-a-standing-distinction) (*Standing Distinction*);
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 ### 3. The Three Questions
 
@@ -144,7 +144,7 @@ These belong in adopted implementation text:
 - restorative-accountability measures; and
 - incentive design.
 
-Chapter Ten measurement does **not**, by itself, authorize force, detention, or another liberty restriction. Any such consequence must independently satisfy Chapter Four, **Article XXII** (*Justice After Verified Violation*), including its proportionality, least-restrictive, time-bounded, restitution, and restorative-accountability requirements.
+Chapter Ten measurement does **not**, by itself, authorize force, detention, or another liberty restriction. Any such consequence must independently satisfy Chapter Four, **Article XXIII** (*Justice After Verified Violation*), including its proportionality, least-restrictive, time-bounded, restitution, and restorative-accountability requirements.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace · Definitions (O · M · A · C)</span></strong></summary>
@@ -288,7 +288,7 @@ Having no Standing Record is the ordinary state of a sentient, institution, or s
 
 #### 4.3 Protected Dissent Is Not a Trigger
 
-Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.010_rights_part_b.md#xi-d-nonviolent-civil-disobedience) — under **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-D**](core_04.010_rights_part_b.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
+Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.015_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
 - It does not open, extend, or aggravate a violation Standing Record, it is not a severity input under **section 10.2**, and repeating it does not make it a pattern.
 - Separable conduct that independently violates a constitutional floor is recorded on its own terms, without aggravation for the viewpoint, cause, or target of the protest, reporting, or disclosure.
 
@@ -371,7 +371,7 @@ This section owns one question: how a forum's work reaches a Standing Record. Th
 5. The Standing Record holds verified facts only, and Question 2 measures them afterward. Owners: [§4.6 Stage Boundary](#46-stage-boundary) and [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
 6. A standing effect, if any, follows under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which owns standing effects.
 
-Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the standing pipeline. Forums supply the following under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
+Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the standing pipeline. Forums supply the following under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
 
 - accessible challenge;
 - independent review;
@@ -405,10 +405,10 @@ A forum's verified factual findings may supply the factual basis for a Question 
 
 This boundary does **not** reduce challenge, remedy, interim relief, or procedural protections required under:
 
-- [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-- [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+- [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
+- [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
 - [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-- [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); or
+- [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); or
 - related justice articles.
 
 It requires that verified forum findings enter standing through the same gate as other verified inputs — not around it.
@@ -565,9 +565,9 @@ When several sentients or entities share the same benefit or violation, the syst
   - feasible prevention capacity.
 - **Fault is also required:** Linkage alone does not open an actor-specific violation record. The violation record also requires verified fault by that actor: knowledge, intent, recklessness, or negligence as [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) defines it. A causal role alone is never enough.
 - **Honest error:** A mistake made without knowledge, intent, recklessness, or negligence is an honest error. It opens no actor-specific violation record and is never counted against the sentient who made it. The rule is the same for a sentient acting inside an institution or system and for a sentient acting on its own account. [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) says what counts as negligence and as feasible capacity in each setting.
-  - The harm is still recorded as an event. The sentient harmed is still owed remedy and correction under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*). Neither depends on a violation record against any individual.
+  - The harm is still recorded as an event. The sentient harmed is still owed remedy and correction under [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*). Neither depends on a violation record against any individual.
   - Reporting an honest error is protected reporting. It is never an adverse fact, and a sentient who reports one is not on that account treated as at fault.
-- **Where an honest error points:** The error goes to root-cause analysis under [Article XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+- **Where an honest error points:** The error goes to root-cause analysis under [Article XXVII](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
   - **Inside an institution or system:** The analysis must say whether the conditions the institution or system gave made the error likely: the duty assigned, information, time, training, tools, staffing, targets and incentives, authority to stop work, and routes to escalate. Where they did, the violation record opens on the institution or system as structural enablement under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded), in a collective record under this section. A public notice under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) then names the institution or system.
   - **Those who set the conditions:** Where a sentient set or controlled those conditions with authority and control, the harm was foreseeable, and the care that sentient took fell short, that sentient's own actor-specific record follows the fault rule above.
   - **Outside an institution or system:** The analysis still names the cause. If another party owed a duty and fell short, such as a maker, owner, publisher, or provider, the same rule applies to that party. If no one did, no violation record opens.
@@ -857,11 +857,11 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
   - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*evidence standard the verify seat applies to recorder and party statements*);
   - [Good Faith](subcore_03.070_band_accountability.md#good-faith) (*candour presumption, not accuracy*);
   - [Contestability](subcore_03.070_band_accountability.md#contestability) and
-  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
+  - [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
   - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5) (*contests of Standing Records once they reach a forum*);
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*tier windows that custody may not extend*) and
-  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Article XXIII](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*); and
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
+  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*); and
   - **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) (*Essential Records and where their physical backups are held*).
 - Downstream: [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (*Question 2 measures only Standing Records entered under §7 and this section*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects trace to an attributed record*).
 
@@ -924,8 +924,8 @@ A challenge is handled on these terms from the moment it arrives:
 - **Published path first:** Taking the challenge along the Standing Record's published challenge path is the ordinary first step under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing); a forum with jurisdiction remains available when that path is itself disputed, missing, captured, or unable to grant the needed relief.
 - **Who decides:** The custodian and the authority do not decide the challenge, whether it goes along the published path or to a forum. The contest seat decides it: the office holding the challenge-and-review lane, or the forum, as above.
 - **Challenge is not a correction request:** A challenge is not a request for correction and does not freeze one: the challenger's account, like the claimant's, is an input to verification under *Recorder statements are inputs* and **section 6.1**, never verification, and no party may treat the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified.
-- **Clock:** The tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) and [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
-- **No contest seat named:** If no contest seat (the office that hears challenges) has been named, the challenge is not dropped. The missing seat is a defect in the System Charter or Institutional Charter: field 10 of **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*). The defect is written on the Standing Record, and the challenge goes to the supervising forum under **section 4.7**. Closing a challenge because there is nowhere to send it is obstruction under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and **section 5.2** (*Obstruction of Accountability*).
+- **Clock:** The tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) and [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
+- **No contest seat named:** If no contest seat (the office that hears challenges) has been named, the challenge is not dropped. The missing seat is a defect in the System Charter or Institutional Charter: field 10 of **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*). The defect is written on the Standing Record, and the challenge goes to the supervising forum under **section 4.7**. Closing a challenge because there is nowhere to send it is obstruction under [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and **section 5.2** (*Obstruction of Accountability*).
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
@@ -934,7 +934,7 @@ A challenge is handled on these terms from the moment it arrives:
 Who holds a Standing Record, and any dispute over it, is handled on these terms:
 
 - **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
+- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
   - **A custody dispute:** a dispute over who holds the Standing Record;
   - **A missing recorder:** a prior recorder who cannot be reached; or
   - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
@@ -962,7 +962,7 @@ A Standing Record outlasts the system that first held it, and the sentient it is
   - **At cost:** The record custodian may charge no more than the actual cost of making, certifying, and delivering the copy, and nothing else. Cost may not be used to discourage or delay the request, or to make it depend on anything else.
   - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The body that keeps the Standing Record bears the cost and may not recover it from the sentient.
   - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)). The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)).
-  - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIII](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-16.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
+  - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-16.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
   - **Not a challenge:** A request for a copy is not a challenge, pauses nothing, and needs no stated reason.
 - **Refusal is misuse:** A record custodian that refuses, stalls, or overcharges a certified-copy request misuses custody under [§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership).
 

@@ -45,7 +45,7 @@ The **Scale against comprehensibility** item in `TODO.md` says the core runs to 
 | Institutions (CI) | 28 | 58,400 | 27 files, ~34k |
 | Forum (CF) | 17 | 50,471 | 17 files, ~36k |
 
-The whole binding-plus-companion corpus is about 830,000 words. This sharpens the comprehensibility question: Article XXIV promises that affected sentients can understand what governs them, and the corpus is close to three times the size of the figure the TODO assumed. VISION §2 is a dated statement, so it is not wrong for its date, and is left as it is.
+The whole binding-plus-companion corpus is about 830,000 words. This sharpens the comprehensibility question: Article XXV promises that affected sentients can understand what governs them, and the corpus is close to three times the size of the figure the TODO assumed. VISION §2 is a dated statement, so it is not wrong for its date, and is left as it is.
 
 ## 5. Classification
 

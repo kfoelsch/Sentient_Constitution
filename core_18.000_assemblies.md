@@ -74,8 +74,8 @@ General rules and budgets bind everyone, so they must be made in the open by a b
   - [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
-  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
-  - [Article XIV-B](core_04.010_rights_part_b.md#article-xiv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+  - [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
+  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
 <a id="3-what-assemblies-decide"></a>
 ### 3. What Assemblies Decide
@@ -125,9 +125,9 @@ Every assembly decides by these rules:
   - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8;
   - a change to the election method or the draw rules, which takes effect only for future terms; and
   - acting on a matter outside the tier's published list under section 4.
-- **Legitimacy gate:** a high-impact act passes the gate of [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
+- **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
-- **Contact:** members are covered by [Article XIV-B](core_04.010_rights_part_b.md#article-xiv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
+- **Contact:** members are covered by [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
 
 <a id="6-executives"></a>
 ### 6. Executives
@@ -192,7 +192,7 @@ This section adds typed emergencies to the discipline every emergency already ca
   - suspending the Rights Floor of Chapter Four;
   - suspending forums or contest routes;
   - detention without individual process;
-  - punishing peaceful dissent or protest under [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
+  - punishing peaceful dissent or protest under [Article XII-A](core_04.015_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
   - censorship, except narrow, time-limited operational secrets;
   - extending any assembly or executive term, or changing the draw for sitting members; and
   - postponing an election, except under the election rule below.

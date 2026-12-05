@@ -90,9 +90,10 @@ def render_pack(root: Path) -> str:
             "Full Chapter Four source (not inlined here; too long for a first-hour pack): "
             "[part A](../../core_04.000_rights_part_a.md), "
             "[part B](../../core_04.010_rights_part_b.md), "
-            "[part C](../../core_04.020_rights_part_c.md), "
-            "[part D](../../core_04.030_rights_part_d.md), "
-            "[part E](../../core_04.040_rights_part_e.md).",
+            "[part C](../../core_04.015_rights_part_c.md), "
+            "[part D](../../core_04.020_rights_part_d.md), "
+            "[part E](../../core_04.030_rights_part_e.md), "
+            "[part F](../../core_04.040_rights_part_f.md).",
             "",
         ]
     )

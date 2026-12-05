@@ -11,11 +11,11 @@
 | 1 | CI-6.225 (care work, respite, and care-economy fairness) | Article VIII-A *Family and Care Relationships* (`core_06.005`, line 696); also Article III-C *Labor and Economic Floor* (`core_06.000`, line 892) | Body pointer in the Article, in the Chapter Six "Institutional implementation" form |
 | 2 | CI-6.230 (end-of-life continuity, memorial dignity, and posthumous data) | Article VII-D *Voluntary Discontinuation of One's Own Existence* (`core_06.005`, line 533); also Article IX *Likeness, Experiential Data, and Publication Rights* (line 931) for the posthumous likeness and data side | Body pointer in each Article |
 | 3 | CI-6.235 (collective public health, epidemic response, addiction-informed care) | Article VII-C *Health Crisis and Involuntary-Intervention Floor* (`core_06.005`, line 472); also Article I-D *Existential Risk and Ecological Recovery Capacity* (`core_06.000`, line 379) | Body pointer in Article VII-C |
-| 4 | CI-6.245 (relational coercive control and anti-domination routing) | Article X-A *Agency and Freedom from Manipulation* (`core_06.005`, line 1239); also Article XII-B *Non-Imposition and Consent in Association* (line 1768) and Article VIII-A | Body pointer in Article X-A |
-| 5 | CI-6.250 (community life, voluntary association, non-instrumental time) | Article XI-E *Assembly, Dissent, and Peaceful Protest* (`core_06.005`, line 1594) for §1; Article XII-B *Non-Imposition and Consent in Association* (line 1768) for §2 | Body pointer in each Article |
+| 4 | CI-6.245 (relational coercive control and anti-domination routing) | Article X-A *Agency and Freedom from Manipulation* (`core_06.005`, line 1239); also Article XIII-B *Non-Imposition and Consent in Association* (line 1768) and Article VIII-A | Body pointer in Article X-A |
+| 5 | CI-6.250 (community life, voluntary association, non-instrumental time) | Article XII-A *Assembly, Dissent, and Peaceful Protest* (`core_06.005`, line 1594) for §1; Article XIII-B *Non-Imposition and Consent in Association* (line 1768) for §2 | Body pointer in each Article |
 | 6 | CI-6.260 (place-based stewardship, Indigenous continuity, consultation routes) | Article VI-C *Nondiscrimination* (`core_06.005`, line 223) and Article I-A *Environmental Preconditions and Ecological Integrity* (`core_06.000`, line 245). Optionally the Chapter Five *Indigenous Continuity* definition in its Trace. | Body pointer in each Article |
-| 7 | CI-6.265 (innovation reward, disclosure, anti-enclosure) | Article XIX-D *Innovation Reward, Disclosure, and Anti-Enclosure* (`core_06.010`, line 1540); XIX-E and XIX-F are optional | Body pointer in Article XIX-D |
-| 8 | CS-6.355 (subversion response, replacement, reconstitution) | Article XXVI *Constitutional Interpretation, Review, and Anti-Capture Safeguards* (`core_06.015`, line 1344); optionally Chapter Twenty-Five §2.1 | Body pointer in Article XXVI |
+| 7 | CI-6.265 (innovation reward, disclosure, anti-enclosure) | Article XX-D *Innovation Reward, Disclosure, and Anti-Enclosure* (`core_06.010`, line 1540); XX-E and XX-F are optional | Body pointer in Article XX-D |
+| 8 | CS-6.355 (subversion response, replacement, reconstitution) | Article XXVII *Constitutional Interpretation, Review, and Anti-Capture Safeguards* (`core_06.015`, line 1344); optionally Chapter Twenty-Five §2.1 | Body pointer in Article XXVII |
 | 9 | CF-23.450 (forum continuity) | `core_15.000` §6.1 *Emergency measures and continuation burden* (line 1073); Trace Downstream, beside the CF files already listed | Trace Downstream bullet, plus one body sentence at the end of §6.1 |
 | 10 | CF-23.455 (fallback operation) | `core_15.000` §3 *Transfer, consolidation, and coordination — continuity and anti-capture* (line 346) and §6.1; Trace Downstream | Trace Downstream bullet; the §6.1 sentence above |
 | 11 | CF-23.460 (emergency adjudication) | `core_15.000` §6.1 *Emergency measures and continuation burden* (line 1073); Trace Downstream | Trace Downstream bullet; the §6.1 sentence above |
@@ -45,7 +45,7 @@
 
 - **Institutional implementation:** Intake, routing lanes, and asymmetry review for relational coercive control are governed by [**CI-6.245**](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-6245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational coercive control, intimate power, and anti-domination routing*).
 
-*Confidence and notes:* Medium. The file cites Articles X-A, XI-A, XII-B, VIII-A and VIII-E once each, plus Chapter Five *Coercion and Manipulation*, so no single Article stands out. X-A is the closest in subject (coercion and manipulation); the custodian should pick the primary Article.
+*Confidence and notes:* Medium. The file cites Articles X-A, XI-A, XIII-B, VIII-A and VIII-E once each, plus Chapter Five *Coercion and Manipulation*, so no single Article stands out. X-A is the closest in subject (coercion and manipulation); the custodian should pick the primary Article.
 
 ### 5. CI-6.250
 
@@ -69,7 +69,7 @@
 
 - **Institutional implementation:** Compromise declaration, dependency-aware containment, replacement, and reconstitution when constitutional systems are subverted are governed by [**CS-6.355**](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md#cs-6355-subversion-response-replacement-and-reconstitution) (*Subversion response, replacement, and reconstitution*).
 
-*Confidence and notes:* Medium. The file also implements Articles XXVII, XXIX-A and XXIX-C, so XXVI is the closest fit to "anti-capture", not the only one.
+*Confidence and notes:* Medium. The file also implements Articles XXVIII, XXX-A and XXX-C, so XXVII is the closest fit to "anti-capture", not the only one.
 
 ### 9. CF-23.450
 
@@ -98,6 +98,6 @@ Draft: - Read with: [CJS-25.105](corpus_joint_structure/cjs_25.105_drafting_cont
 ## Decisions for the custodian
 
 1. **Chapter Six pointers in Article text.** Seven proposals add an "Institutional implementation" bullet to a Rights Floor Article. Do you want them, or Trace-only links for Chapter Six?
-2. **Primary Article** for CI-6.245 (X-A, XII-B or VIII-A) and for CS-6.355 (XXVI, XXVII or XXIX-C).
+2. **Primary Article** for CI-6.245 (X-A, XIII-B or VIII-A) and for CS-6.355 (XXVII, XXVIII or XXX-C).
 3. **CJS-25.105:** link it from Chapter 31 Trace or leave it unlinked as an editors-and-auditors file.
 4. **Translations:** these edits would make the translated core files stale. Translations are paused, so no action is needed now.

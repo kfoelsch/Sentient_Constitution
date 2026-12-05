@@ -41,8 +41,8 @@ The guarantees in Chapter Twenty hold only if the steps that carry them out hold
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXVII](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
 
 <a id="3-money-assets-and-seizure"></a>
 ### 3. Money, Assets, and Seizure
@@ -132,7 +132,7 @@ Force comes last; the risk is checked and talking is tried first.
 Some uses of force are never allowed:
 
 - **Never to collect money:** force is never used only to collect money or assets.
-- **No killing:** no one is killed to carry out an outcome, and killing is never a justice measure ([Article XXII](core_04.030_rights_part_d.md#article-xxii-justice-after-verified-violation) (*Justice After Verified Violation*)). Force that risks death (force level 5) may be used only where someone faces an imminent threat of death or serious bodily injury from the sentient, and no lower level of force could prevent it in time. It stops the moment that danger ends, and every such use gets a full independent review as a possible violation.
+- **No killing:** no one is killed to carry out an outcome, and killing is never a justice measure ([Article XXIII](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation) (*Justice After Verified Violation*)). Force that risks death (force level 5) may be used only where someone faces an imminent threat of death or serious bodily injury from the sentient, and no lower level of force could prevent it in time. It stops the moment that danger ends, and every such use gets a full independent review as a possible violation.
 
 <a id="44-the-force-ladder"></a>
 #### 4.4 The Force Ladder

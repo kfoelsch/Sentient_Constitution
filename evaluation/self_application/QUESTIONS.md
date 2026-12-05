@@ -57,7 +57,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Can affected sentients take part, contest, and exit, scaled to [material stake](../../core_00.000_preamble.md#material-stake), rather than being governed at?
 
-**Named homes (start here):** [Participation measurement family](../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family); [Article XV-A — Reliability and Trustworthiness Baseline](../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B — Right to Redress and Remedy](../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy).
+**Named homes (start here):** [Participation measurement family](../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family); [Article XVI-A — Reliability and Trustworthiness Baseline](../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B — Right to Redress and Remedy](../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy).
 
 ---
 
@@ -65,7 +65,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Can independent parties verify claims, logs, and records, rather than taking the steward’s word?
 
-**Named homes (start here):** [Oversight measurement family](../../subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family); [Auditability](../../subcore_03.085_band_oversight.md#auditability); [Article XVIII — Audit, Transparency, and Independent Verification](../../core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification).
+**Named homes (start here):** [Oversight measurement family](../../subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family); [Auditability](../../subcore_03.085_band_oversight.md#auditability); [Article XIX — Audit, Transparency, and Independent Verification](../../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification).
 
 ---
 

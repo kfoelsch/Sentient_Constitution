@@ -80,10 +80,10 @@ Punishment alone leaves the harmed sentient unrepaired and the cause in place. T
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
 - Chapter Four Articles:
-  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXI-D](core_04.030_rights_part_d.md#article-xxi-d-violations-and-standing-locks) (*Violations and Standing Locks*);
-  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-justice-after-verified-violation) (*Justice After Verified Violation*);
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*Restriction Floors*).
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXII-D](core_04.030_rights_part_e.md#article-xxii-d-violations-and-standing-locks) (*Violations and Standing Locks*);
+  - [Article XXIII](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation) (*Justice After Verified Violation*);
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*).
 
 ### 3. Violation, Correction, and Prevention
 
@@ -118,7 +118,7 @@ The integration record must say, in plain view and at the level of specificity f
   - who is responsible for carrying them out, including successors, funds, or coordinating bodies that must carry or finance a remedy; and
   - where the funding comes from, and how the remedy will be executed where that needs capacity, cross-institution coordination, tracing successors, recognition by another forum, or pooled execution, or why a substitute safeguard is the proportionate lawful remedy instead.
 - **When and how far along:**
-  - when work must start and what milestones apply, including commencement deadlines, completion milestones, verification requirements, and review triggers under [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
+  - when work must start and what milestones apply, including commencement deadlines, completion milestones, verification requirements, and review triggers under [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
   - where things stand now.
 - **Follow-through:**
   - who supervises follow-through; and
@@ -149,7 +149,7 @@ Remedy also follows these four rules:
 - **Later help as restitution:** Help given before the violation does not count toward remedy. Verified help given by the party who owes the remedy after the conduct the violation finding rests on (for conduct that continues, after it stops) counts as restitution to the extent it repairs, compensates, restores, or makes up the loss to the affected sentients and interests.
   - The integration record credits the help against the remedy owed and says how much of it the help covers.
   - The credit reduces the remedy still owed. It does not change the violation finding, the Chapter Ten slot, the correction duties, or any lock.
-  - Completed restitution, including credited help, has the effects stated in [Article XXI-D](core_04.030_rights_part_d.md#article-xxi-d-violations-and-standing-locks) (*Violations and Standing Locks*) and [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
+  - Completed restitution, including credited help, has the effects stated in [Article XXII-D](core_04.030_rights_part_e.md#article-xxii-d-violations-and-standing-locks) (*Violations and Standing Locks*) and [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
 
 <a id="313-correction"></a>
 ##### 3.1.3 Correction
@@ -167,7 +167,7 @@ Correction is the set of changes needed to address the cause and stop continuati
   - supervision; or
   - safeguards.
 
-The integration record must identify, at the level of specificity feasible without unlawful disclosure, the conduct, role, decision, system, record, or incentive that made the violation possible or kept it going, read with [Article XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*). Correction is complete only when the Standing Record shows it eliminates or resolves that cause. Completion and non-completion have the effects stated in [Article XXI-D](core_04.030_rights_part_d.md#article-xxi-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+The integration record must identify, at the level of specificity feasible without unlawful disclosure, the conduct, role, decision, system, record, or incentive that made the violation possible or kept it going, read with [Article XXVII](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*). Correction is complete only when the Standing Record shows it eliminates or resolves that cause. Completion and non-completion have the effects stated in [Article XXII-D](core_04.030_rights_part_e.md#article-xxii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
 
 <a id="314-remedy-and-correction-together"></a>
 ##### 3.1.4 Remedy and Correction Together
@@ -291,7 +291,7 @@ No-offset and contribution visibility remain governed by [Subcore 10-B §4.4 Lin
 
 *In plain terms: a public apology or acknowledgment, if used on a restorative pathway, must be voluntary, sincere, and non-degrading. Refusal alone does not raise sanctions. A fake or abusive apology does not count as repair.*
 
-Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-C**](core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*).
+Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
 
 - The choice is permitted where it supports repair, trust restoration, or community healing.
 - Such expression must be:
@@ -301,7 +301,7 @@ Where restorative pathways for a verified violation include public acknowledgmen
   - independently reviewable for voluntariness and authenticity.
 - Refusal to participate in public expression must not, by itself, increase baseline sanctions, widen a standing lock, or substitute for remedy or correction owed under [§3.1 Remedy and Correction](#31-remedy-and-correction).
 - **Inauthentic or abusive expression:** Public acknowledgment or apology that is materially insincere, manipulative, performative without truthful accountability, or abusive toward affected parties or the public does not satisfy restorative requirements.
-  - It may carry negative justice consequences for the accountable party — including reduced credit for rehabilitation and other lawful restrictions under **Article XXII-B** (*Restriction Floors*) and [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+  - It may carry negative justice consequences for the accountable party — including reduced credit for rehabilitation and other lawful restrictions under **Article XXIII-B** (*Restriction Floors*) and [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
   - Treating a fake or abusive apology as sufficient repair, or using it to avoid necessary protection, remediation, or locks under [§3.1 Remedy and Correction](#31-remedy-and-correction) and [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks), is non-compliant.
 - No format may impose any of the following beyond what is necessary for truthful accountability and proportionate remediation:
   - degrading treatment;
@@ -506,7 +506,7 @@ Where a lock separates a sentient from settings, networks, associations, or othe
 - leave access to counsel, advocates, and any forum hearing the sentient's case;
 - satisfy **Article VIII-E** (*Non-Separation*) where it separates a protected care relationship;
 - not amount to confinement: a separation that leaves the sentient no ordinary place to live, operate, or go is a liberty restriction and requires the rule in [§4.4.5 Coercive or Liberty-Restricting Safeguards](#445-coercive-or-liberty-restricting-safeguards);
-- not amount to exile, refuge denial, or statelessness under **Article XXIV-B** (*Refuge from Non-Compliance*) and **Article XXIV-C** (*Non-Statelessness*).
+- not amount to exile, refuge denial, or statelessness under **Article XXV-B** (*Refuge from Non-Compliance*) and **Article XXV-C** (*Non-Statelessness*).
 
 <a id="416-carry-through-to-special-rules-and-special-locks"></a>
 ##### 4.1.6 Carry-through to Special Rules and Special Locks
@@ -632,7 +632,7 @@ The rest of this subsection says what counts as negligence and as feasible capac
 
 **Inside an institution or system** (a sentient acting in a role, under an institution's or system's rules, tools, staffing, targets, or incentives):
 
-- **Conditions first:** because the institution or system set the conditions, they are examined first. The root-cause analysis under [Article XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) says whether the duty was clear and the capacity was real.
+- **Conditions first:** because the institution or system set the conditions, they are examined first. The root-cause analysis under [Article XXVII](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) says whether the duty was clear and the capacity was real.
 - **Duty unclear or capacity not given:** the sentient's mistake is an honest error at most. The failing is the institution's or system's, recorded as structural enablement in a collective record under [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records).
 - **Duty clear and capacity real:** negligence is recordable against the sentient. If the conditions also contributed, both violation records open, each on its own part. One does not erase the other, and the same loss is not counted twice.
 - **Failure to escalate:** a sentient who knew the conditions made harm likely, and had a working route to escalate and be heard, is responsible for not using it ([§4.4.4 Collective Accountability](#444-collective-accountability)). Where no route existed, or escalating was punished, the failing is the institution's or system's.
@@ -682,8 +682,8 @@ This rule fills the attachment fields as follows:
 **Exception and review:**
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
-- **Adoption Transition exception:** During approved Adoption Transition phases under **Article XXX** (*Adoption Transition Governance, Continuity, and Re-Baselining*), read with [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the reporting duty and the forfeiture and retention rules for misaligned rewards do **not** apply to rewards flowing through shared systems solely because those systems are **not yet alignment-certified** or are **not yet fully aligned**, provided:
-  - operation stays within a **documented Adoption Transition plan** and published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria) under **Article XXX** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
+- **Adoption Transition exception:** During approved Adoption Transition phases under **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*), read with [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the reporting duty and the forfeiture and retention rules for misaligned rewards do **not** apply to rewards flowing through shared systems solely because those systems are **not yet alignment-certified** or are **not yet fully aligned**, provided:
+  - operation stays within a **documented Adoption Transition plan** and published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria) under **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
   - the system is proceeding toward [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) on a published cadence, including **conditional** or **deferred certification** where Chapter Eight allows; and
   - operators and beneficiaries are not **knowingly concealing** misalignment, operating outside approved Adoption Transition scope, or using Adoption Transition status to evade certification, correction, or protected reporting.
 
@@ -764,9 +764,9 @@ This rule fills the attachment fields as follows:
   - Full criminal-process or equivalent constitutional protections apply before the restriction.
   - These process protections apply whenever liberty is restricted; they do not by themselves create a conviction.
 - **Review route and reassessment:** the same process protections govern challenge, narrowing, and lifting; recurrence uncertainty and isolation from risk factors apply under [§4.1 Definition and Attachment](#41-definition-and-attachment).
-- **Restraint to protect others:** for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, restraint of movement follows the measures in [**Article XXII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors), *Restraint to protect others*, lightest first: locks, conditions, and supervision; then house arrest; then imprisonment as a last resort. The lightest measure that protects others must be used where restraint is necessary.
+- **Restraint to protect others:** for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, restraint of movement follows the measures in [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors), *Restraint to protect others*, lightest first: locks, conditions, and supervision; then house arrest; then imprisonment as a last resort. The lightest measure that protects others must be used where restraint is necessary.
   - A refusal of rehabilitation offered on fair terms is weighed in deciding which measure protects others. It does not by itself call for imprisonment.
-  - House arrest and imprisonment must satisfy the **Article XXII-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXII-B** (*Restriction Floors*) requires of every justice measure.
+  - House arrest and imprisonment must satisfy the **Article XXIII-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXIII-B** (*Restriction Floors*) requires of every justice measure.
   - Using a heavier measure than is needed, failing to use one that is needed, or substituting deprivation of life is non-compliant.
   - Imprisonment for verified anti-constitutional misconduct is specialized in [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) and uses the same attachment fields.
 
@@ -780,7 +780,7 @@ This rule fills the attachment fields as follows:
 **What the lock closes, and when:**
 
 - **Gated pathway:** the [Influence Pathway](subcore_03.070_band_accountability.md#influence-pathway), closed in one of two forms:
-  - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XIV-B](core_04.010_rights_part_b.md#article-xiv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
+  - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
   - **No-contact lock:** also closes recorded contact with the bodies, office-holders, or systems it names. The sentient can still file on the matter's open Forum Case Record, and the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) stay in place.
 - **Finding:** a verified violation finding in which the sentient's use of an influence route was part of the violation.
 - **Choosing the form:** the on-record-only lock is the default. The no-contact lock applies only where an on-record-only lock could not contain the risk ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)). The Violation Axis slot does not decide the form.
@@ -812,7 +812,7 @@ A capacity lock closes a capacity that the sentient used to carry out a verified
   - deleting, overwriting, or altering memory, values, or other state-bearing components; or
   - compelling or preventing a bodily process.
 
-  **Article VII-A** (*Self-Ownership of Body*), **Article VII-B** (*Self-Ownership of Mind*), **Article VIII-B** (*Reproductive and Lineage Autonomy*), and **Article XXII-B** (*Restriction Floors*) apply in full. Acting against a lock is a new violation for the Standing Record. It is not prevented by intrusion.
+  **Article VII-A** (*Self-Ownership of Body*), **Article VII-B** (*Self-Ownership of Mind*), **Article VIII-B** (*Reproductive and Lineage Autonomy*), and **Article XXIII-B** (*Restriction Floors*) apply in full. Acting against a lock is a new violation for the Standing Record. It is not prevented by intrusion.
 
 **How it is chosen:**
 
@@ -862,7 +862,7 @@ The four locks fill the gated-pathway and risk fields as follows:
 
 *In plain terms: when a sentient's own speech was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, fraud, or a call to violence, a lock can bar the sentient from repeating that conduct. It never bans a point of view or a topic, and it never reaches dissent, criticism, testimony, or whistleblowing.*
 
-An expression lock closes expression conduct that a sentient used to carry out a verified violation. Speech that is the means of harm is judged as conduct under [Article XI-B](core_04.010_rights_part_b.md#article-xi-b-expression) (*Expression*), and this lock is how that conduct is kept from recurring.
+An expression lock closes expression conduct that a sentient used to carry out a verified violation. Speech that is the means of harm is judged as conduct under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*), and this lock is how that conduct is kept from recurring.
 
 This rule fills the attachment fields as follows:
 
@@ -894,7 +894,7 @@ This rule fills the attachment fields as follows:
   - No prior review, licensing, or general monitoring of the sentient's expression. Acting against the lock is found after the fact, on the Forum Case Record, and is a new violation for the Standing Record.
   - The item that acts against the lock may be taken down or its spread stopped. Nothing else the sentient says is removed with it.
   - The lock never compels the sentient to say anything.
-- **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment), [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*Restriction Floors*), and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require: explicit duration limits, a review schedule, and conditions for lifting. The lock narrows as the risk falls.
+- **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment), [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*), and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require: explicit duration limits, a review schedule, and conditions for lifting. The lock narrows as the risk falls.
 
 **How it relates to other locks:**
 
@@ -960,7 +960,7 @@ The full terms are in [Subcore 12-A — §3.2 Stakeholder-Participation Standing
 The full terms are in [Subcore 12-A — §3.3 Institutional Authority Standing Lock](subcore_12.010_special_locks.md#33-institutional-authority-standing-lock). Its guarantees are:
 
 - **Trigger:** a verified violation finding, still open or not repaired in a way that matters, that the subject made real use of an institution, an enterprise, or an office in one to carry out the violation: by directing it, by hiding who controls it, by a knowingly false formation check statement or certification evidence, by retaliation, by suppressing a protected report, or by keeping a misaligned reward after notice.
-- **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([What counts as a successor](core_04.010_rights_part_b.md#what-counts-as-a-successor)). The lock follows the authority, not the label.
+- **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([What counts as a successor](core_04.015_rights_part_c.md#what-counts-as-a-successor)). The lock follows the authority, not the label.
 - **What it leaves open:** forming or leading other institutions or enterprises that are not successors; joining, working in, or being served by any of them in a role without that authority; the existence of the institution itself; passive holdings without control; and wages, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
 - **The institution is not stopped:** it fills the authority with another lawful holder, and a body that knowingly seats the subject, directly or through a nominee, or anyone who knowingly forms a successor for the subject, commits evasion of the lock.
 - **How it lifts:** only on an independent restoration finding, including an authenticity finding shown in conduct, control, and rewards. Founder status, capital, indispensability, prior contribution, reputation, or apology cannot lift it by itself.

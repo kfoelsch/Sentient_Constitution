@@ -68,8 +68,8 @@ A system that never recognizes contribution teaches that effort does not matter.
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
   - [§3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct);
 - Chapter Four Articles:
-  - [Article XXI-C](core_04.030_rights_part_d.md#article-xxi-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*);
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*Restriction Floors*).
+  - [Article XXII-C](core_04.030_rights_part_e.md#article-xxii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*);
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*).
 
 ### 3. Contribution Consequences
 

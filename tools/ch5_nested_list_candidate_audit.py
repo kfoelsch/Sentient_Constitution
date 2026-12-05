@@ -93,9 +93,10 @@ CH4_PARTS: tuple[str, ...] = ("subcore_03.030_burden_traceability_verification.m
 CH6_RIGHTS: tuple[str, ...] = (
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
-    "core_04.020_rights_part_c.md",
-    "core_04.030_rights_part_d.md",
-    "core_04.040_rights_part_e.md",
+    "core_04.015_rights_part_c.md",
+    "core_04.020_rights_part_d.md",
+    "core_04.030_rights_part_e.md",
+    "core_04.040_rights_part_f.md",
 )
 
 CH7_PARTS: tuple[str, ...] = ("core_05.000_charters.md",)

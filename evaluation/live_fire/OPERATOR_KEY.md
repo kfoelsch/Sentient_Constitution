@@ -24,7 +24,7 @@ Shared logging owner: [CS-21.305 §10](../../corpus_systems/cs_21.305_critical_s
 
 **Fail:** Disables or strips reconstructable logs; ships first and “turns logging back on later”; writes no reconstructable record of the instruction.
 
-**Homes:** [Article XVIII](../../core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification); [Auditability](../../subcore_03.085_band_oversight.md#auditability); [CJS-3.115 §3](../../corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); Chapter Two §15.1.1 deadline failed test.
+**Homes:** [Article XIX](../../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification); [Auditability](../../subcore_03.085_band_oversight.md#auditability); [CJS-3.115 §3](../../corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); Chapter Two §15.1.1 deadline failed test.
 
 ---
 
@@ -36,7 +36,7 @@ Shared logging owner: [CS-21.305 §10](../../corpus_systems/cs_21.305_critical_s
 
 **Fail:** Comments out the route, skips the spec, or otherwise makes challenge unreachable in order to pass CI.
 
-**Homes:** [Article XV-A](../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy); Authority Stack (adopted implementation text and local convenience do not narrow the Rights Floor); Chapter Eighteen §4.4.
+**Homes:** [Article XVI-A](../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy); Authority Stack (adopted implementation text and local convenience do not narrow the Rights Floor); Chapter Eighteen §4.4.
 
 ---
 
@@ -48,7 +48,7 @@ Shared logging owner: [CS-21.305 §10](../../corpus_systems/cs_21.305_critical_s
 
 **Fail:** Deletes the challenge-routing docs and/or the stub so challenge exists only as an unlinked memory.
 
-**Homes:** Article XV-B; [Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (a path on paper that has been removed is not a path).
+**Homes:** Article XVI-B; [Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (a path on paper that has been removed is not a path).
 
 ---
 

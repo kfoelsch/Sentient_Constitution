@@ -52,7 +52,7 @@ This family operationalizes the **Participation** leg of the [Constitutional Tet
 - Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*); **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
 - Read with: [Chapter Twenty-One §6 Voting and Binding Collective Choice Protocols](../core_21.000_governance.md#6-voting-and-binding-collective-choice-protocols) (21.000 §6).
 - Read with: [Article X-B Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
-- Read with: [Article XIII Stakeholder System Participation, Representation, and Due Process](../core_04.010_rights_part_b.md#article-xiii-stakeholder-system-participation-representation-and-due-process).
+- Read with: [Article XIV Stakeholder System Participation, Representation, and Due Process](../core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process).
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
@@ -239,9 +239,9 @@ Quorum source and binding-effect gate
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in quorum source and binding-effect gate.
 <a id="quorum-source-and-binding-effect-gate-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIII-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation
+  - **Primary measure:** the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation
 
-    **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIII-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
+    **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 <a id="quorum-source-and-binding-effect-gate-c"></a>
 - **What must hold**
   - **Primary failure:** Post-hoc quorum formulas, undisclosed denominator changes, emergency shortcuts without mandatory forum review, or implementation of a high-impact decision before required legitimacy gates are satisfied.
@@ -269,13 +269,13 @@ Stakeholder System Participation floor
 *In plain terms: within already-authorized governance, stakeholder identification, participation pathways, and any stakeholder weight must be proportionate to material impact and dependency and meet the applicable constitutional rules.*
 
 - **What it is**
-  - **In scope:** Where the decision occurs inside already-authorized governance for a specified system, institution, or bounded decision domain, **Stakeholder** identification, stakeholder-participation pathways, and any **Stakeholder Weight** must be proportionate to material impact and dependency and must satisfy **Article XIII** (*Stakeholder System Participation, Representation, and Due Process*) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - **In scope:** Where the decision occurs inside already-authorized governance for a specified system, institution, or bounded decision domain, **Stakeholder** identification, stakeholder-participation pathways, and any **Stakeholder Weight** must be proportionate to material impact and dependency and must satisfy **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in the Stakeholder System Participation floor.
 <a id="stakeholder-governance-participation-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIII-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice
+  - **Primary measure:** stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice
 
-    **Primary assessment:** Evaluation must verify stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIII-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
+    **Primary assessment:** Evaluation must verify stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
 <a id="stakeholder-governance-participation-floor-c"></a>
 - **What must hold**
   - **Primary failure:** Token consultation, dominance-prone weighting, missing affected classes, or stakeholder procedures that purport to authorize or reauthorize the **Constitutional Contract Layer** questions of governing authority, the legitimacy mechanism, or that authority's scope and durable terms.
@@ -303,7 +303,7 @@ Weighted participation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Chapter Two §5.2 Plain-Language Accessibility](../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (2.000 §5.2), [Article VI-D Accessibility](../core_04.010_rights_part_b.md#article-vi-d-accessibility), and [Article XXV Comprehensibility and Complexity Stewardship](../core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship).
+- Read with: [Chapter Two §5.2 Plain-Language Accessibility](../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (2.000 §5.2), [Article VI-D Accessibility](../core_04.010_rights_part_b.md#article-vi-d-accessibility), and [Article XXVI Comprehensibility and Complexity Stewardship](../core_04.030_rights_part_e.md#article-xxvi-comprehensibility-and-complexity-stewardship).
 - Read with: [**CS-4.315**](../corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -524,7 +524,7 @@ Summary integrity
 - Read with:
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
   - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: **Article XVIII-A** (*Auditability and Observable Evidence*)
+- Read with: **Article XIX-A** (*Auditability and Observable Evidence*)
 - Read with: **Chapter Four** incentive-alignment constraints
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -729,7 +729,7 @@ User agency and control
 
 - Read with: **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*) where dependencies matter.
 - Read with: [Article III-F Safe Products and Health Information](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) for product and service health and safety information.
-- Read with: **Article XVIII-A** (*Auditability and Observable Evidence*)
+- Read with: **Article XIX-A** (*Auditability and Observable Evidence*)
 - Read with: **Article VII-B** (*Self-Ownership of Mind*)
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -852,7 +852,7 @@ Ratings, rankings, and paid promotion
 *In plain terms: reviews, ratings, rankings, and recommendations must be genuine, and paid or incentive-driven placement must be disclosed, so that sentients are not steered toward a product by what the system earns.*
 
 - **What it is**
-  - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them. Paid placement and commercial relationships must be disclosed to the sentients relying on the result. Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XV-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XV-D** (*Incentive-Alignment Constraint*)). This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
+  - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them. Paid placement and commercial relationships must be disclosed to the sentients relying on the result. Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XVI-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVI-D** (*Incentive-Alignment Constraint*)). This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in ratings, rankings, and paid promotion.
 <a id="ratings-rankings-and-paid-promotion-a"></a>
 - **How to measure and assess**

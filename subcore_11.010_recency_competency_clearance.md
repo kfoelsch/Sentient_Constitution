@@ -40,7 +40,7 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
   - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
 - Chapter Four Articles:
-  - [Article XXI-C](core_04.030_rights_part_d.md#article-xxi-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+  - [Article XXII-C](core_04.030_rights_part_e.md#article-xxii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 <a id="3-currentness-calculation"></a>
 ### 3. Currentness Calculation

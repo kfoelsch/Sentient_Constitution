@@ -84,9 +84,9 @@ Beyond the sitting’s bounded reading path, open:
 - [Article IV-A](../../../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*)
 - [Article IV](../../../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); [Article IV-B](../../../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) — challengeable high-stakes learning systems
 - [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
-- [Article XI-B](../../../core_04.010_rights_part_b.md#article-xi-b-expression)
+- [Article XI-B](../../../core_04.015_rights_part_c.md#article-xi-b-expression)
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) where unpaid “experience” is productive work used to gate the exam
-- [Article XV-A](../../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy)
+- [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy)
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.
 

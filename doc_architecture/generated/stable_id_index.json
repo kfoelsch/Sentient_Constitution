@@ -56,17 +56,22 @@
       "status": "present"
     },
     {
-      "file": "core_04.020_rights_part_c.md",
+      "file": "core_04.015_rights_part_c.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_04.030_rights_part_d.md",
+      "file": "core_04.020_rights_part_d.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_04.040_rights_part_e.md",
+      "file": "core_04.030_rights_part_e.md",
+      "label": "core",
+      "status": "present"
+    },
+    {
+      "file": "core_04.040_rights_part_f.md",
       "label": "core",
       "status": "present"
     },

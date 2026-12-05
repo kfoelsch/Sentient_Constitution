@@ -44,7 +44,7 @@ No single scalar. A text that is stronger on scope and weaker on pedigree is **M
 
 **Substance — Mixed.** Affirmed sentients get a Chapter Four floor (dignity, survival, self-ownership, challenge/redress, movement/refuge, categorical ban on irreversible deprivation of life as a justice measure) that outruns animal-welfare statutes and matches or exceeds many human-rights catalogs on contest, audit, and survival. Ordinary animals without contested or affirmed indicators stay at the Animal Life cruelty/welfare floor — **weaker** than “animals are persons” readings and **not stronger** than a serious welfare code for that class. Elevated Communicative Life adds habitat priority without full rights. That ladder is more structured than Lisbon Art. 13; it is also a stable semi-person risk.
 
-**Justiciability — Mixed.** Article V-D plus Technical Forum Domains give a designed status-adjudication path that *Breheny* refused to invent at common law. Article XIII-B requires reachable challenge, review, and redress. Until adoption, none of that binds a state. UK sentience law is in force but only produces committee reports to ministers.
+**Justiciability — Mixed.** Article V-D plus Technical Forum Domains give a designed status-adjudication path that *Breheny* refused to invent at common law. Article XIV-B requires reachable challenge, review, and redress. Until adoption, none of that binds a state. UK sentience law is in force but only produces committee reports to ministers.
 
 **Non-regression — Better.** Chapter Twenty-Eight Test 1 invalidates material weakening of Chapter Four protections, including indirect narrowing through definitions, standing gates, verification barriers, or emergency carve-outs. Human-rights treaties use non-retrogression as interpretive discipline (CESCR GC 3), not as automatic invalidity of a completed amendment.
 
@@ -129,10 +129,10 @@ Calling this a Rights-of-Nature constitution is false. Calling it a weak environ
 - **Test 1 non-regression** can kill an amendment that procedure would pass, including indirect narrowing.
 - **Certification-before-standing:** a certification record does not apply standing effects.
 - **Cross-forum anti-self-judging:** a forum family cannot be the sole final merits forum for claims about its own capture or bias.
-- **Auditability as a Rights Floor** (Article XVII) plus CJS-3.110 §3 and CJS-3.115 §3 as the how/when home.
+- **Auditability as a Rights Floor** (Article XVIII) plus CJS-3.110 §3 and CJS-3.115 §3 as the how/when home.
 - **Duty to resist** unlawful or unconstitutional instructions ([Chapter Twelve §4.4.3](../../core_12.000_violation_consequences.md#443-duty-to-resist)).
 - **No silent edition swap** ([Chapter Twenty-Five §4](../../core_25.000_incorporation.md#4-safeguards)).
-- Emergency continuation burden and Article XXVI-C anti-delay clocks.
+- Emergency continuation burden and Article XXVII-C anti-delay clocks.
 
 German Art. 79(3) and Brazil Art. 60 §4 are narrower textual eternity locks and in force. India’s basic-structure doctrine (*Kesavananda*) is judge-made. South Africa s.1 is a supermajority, not unamendability. ICESCR non-retrogression is CESCR doctrine, not a Covenant article, and does not auto-invalidate. EU AI Act Arts. 43/72 are the closest certify-then-monitor analogue, still product-safety rather than civic standing. UNGPs require due diligence without constitutional status. ILO Art. 36 and TEU Art. 48 illuminate non-state constitutive consent; both still rest on member states.
 

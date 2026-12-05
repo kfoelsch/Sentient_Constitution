@@ -139,10 +139,10 @@ flowchart TB
   - [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access),
   - [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding),
   - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
-  - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_c.md#article-xix-system-lifecycle-environments-and-reversibility),
-  - [Article XXIII: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity),
-  - [Article XXV: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship), and
-  - [Article XXVI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response).
+  - [Article XX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xx-system-lifecycle-environments-and-reversibility),
+  - [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity),
+  - [Article XXVI: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvi-comprehensibility-and-complexity-stewardship), and
+  - [Article XXVII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response).
 - Subsections (reading order): [§9.1 Productive Capacity (Instrumental Good)](#91-productive-capacity-instrumental-good) · [§9.1.1 Preserve, Expand, and What Does Not Count](#911-preserve-expand-and-what-does-not-count) · [§9.2 Constitutional Efficiency](#92-constitutional-efficiency).
 </details>
 
@@ -394,11 +394,11 @@ Efficiency can drive broadly shared improvement, but only inside constitutional 
   - [13. Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Downstream: Shapes the rights surface for reliability-with-recovery, root-cause honesty, reversibility, and comprehensibility of degraded and restoring states.
   - Especially
-    - [Article XV: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems) (including **Article XV-F** (*Resilience and Self-Healing Baseline*)),
-    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification),
-    - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_c.md#article-xix-system-lifecycle-environments-and-reversibility),
-    - [Article XXV: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship), and
-    - [Article XXVI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response).
+    - [Article XVI: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems) (including **Article XVI-F** (*Resilience and Self-Healing Baseline*)),
+    - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
+    - [Article XX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xx-system-lifecycle-environments-and-reversibility),
+    - [Article XXVI: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvi-comprehensibility-and-complexity-stewardship), and
+    - [Article XXVII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response).
 </details>
 
 <details>
@@ -434,7 +434,7 @@ This is what Chapter Three calls [**Self-Healing**](subcore_03.075_band_continui
 
 The more sentients depend on a system and the greater its impact, the less that system should rely on emergency intervention. It should instead invest in tested, audited, bounded self-recovery — reducing [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and supporting long-term [**Continuity**](core_02.000_values_principles.md#continuity).
 
-Operative detail — recovery detection, containment, safe-failure preference, root-cause closure, and Rights-Floor continuity — lives in [Article XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) in Chapter Four, with recovery-architecture requirements in incorporated implementation text.
+Operative detail — recovery detection, containment, safe-failure preference, root-cause closure, and Rights-Floor continuity — lives in [Article XVI](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) in Chapter Four, with recovery-architecture requirements in incorporated implementation text.
 
 <a id="11-market-structure"></a>
 ### 11. Market Structure
@@ -450,7 +450,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
   - [§11.4](#114-resource-and-dependency-concentration-adopter-tunable) rules for applying it); **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (
   - [§11.2](#112-pro-competition-and-anti-domination) the banned conduct and its remedies); **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** (
   - [§11.3.2](#1132-consolidation-ceiling-mechanism-adopter-tunable) how to set the ceiling).
-- Downstream: Shapes the rights surface for resource allocation, fair compensation, collective organization, interoperability, exit, and anti-capture review; especially [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), and [Article XXIII: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity).
+- Downstream: Shapes the rights surface for resource allocation, fair compensation, collective organization, interoperability, exit, and anti-capture review; especially [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), and [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity).
 - Subsections (reading order):
   - [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) ·
   - [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable) ·
@@ -617,7 +617,7 @@ Operative threshold-setting discipline — requirement preservation, substance-o
 - Downstream: **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (operative conduct patterns and remedies); [§11.3 Consolidation Ceiling](#113-consolidation-ceiling); [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1).
 - Read with:
   - [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (labor mobility Rights Floor);
-  - [Article XXIII: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiii-interoperability-portability-and-exit-integrity);
+  - [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity);
   - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),

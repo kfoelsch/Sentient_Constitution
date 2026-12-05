@@ -98,7 +98,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Finding:** Mixed
 
-**Load-bearing home:** [Article XIII-B — Right to Challenge, Review, and Redress](../../../core_06.015_rights_part_c.md#article-xiii-b-right-to-challenge-review-and-redress); [Participation measurement family](../../../core_05.025_apex_participation_leg.md#participation-measurement-family); [material stake](../../../core_00.000_preamble.md#material-stake).
+**Load-bearing home:** [Article XIII-B — Right to Challenge, Review, and Redress](../../../core_06.015_rights_part_c.md#article-xiv-b-right-to-challenge-review-and-redress); [Participation measurement family](../../../core_05.025_apex_participation_leg.md#participation-measurement-family); [material stake](../../../core_00.000_preamble.md#material-stake).
 
 **Falsifier:** If affected sentients could be governed without voice, challenge, or exit, scaled to material stake; or if more specific adopted implementation text could permanently bar challenge for convenience (the Article XIII-B operative steward statement forbids that).
 
@@ -112,7 +112,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Finding:** Yes
 
-**Load-bearing home:** [Article XVII — Audit, Transparency, and Independent Verification](../../../core_06.015_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification); [Auditability](../../../core_05.050_band_oversight.md#auditability); [Oversight measurement family](../../../core_05.020_apex_oversight_leg.md#oversight-measurement-family).
+**Load-bearing home:** [Article XVII — Audit, Transparency, and Independent Verification](../../../core_06.015_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification); [Auditability](../../../core_05.050_band_oversight.md#auditability); [Oversight measurement family](../../../core_05.020_apex_oversight_leg.md#oversight-measurement-family).
 
 **Falsifier:** If the steward’s word, a single auditor, a happy-path snapshot, or a ceremonial review could substitute for reconstructable independent verification; or if dropping audit trails to hit a deadline were a valid compliance path.
 
@@ -257,7 +257,7 @@ That is realistic participation. A louder declaration would be theater.
 
 I do not invent a winner. Reading 1 is required for honest analysis of the text. Reading 2 is required for honest analysis of whether the instrument currently *produces* shared results. The gateway’s three-layer stack (fitness → declaration → operator adoption) exists because of this gap. The gap is still a defect in the sense that the instrument can be used as if the second layer were the third.
 
-**Load-bearing home:** [Chapter Twenty-Seven §5](../../../core_19.000_incorporation.md#4-adoption-framing-and-scope-of-authority); [Article XIII-B](../../../core_06.015_rights_part_c.md#article-xiii-b-right-to-challenge-review-and-redress); [Article XIII-C](../../../core_06.015_rights_part_c.md#article-xiii-c-prohibition-of-false-trust-and-misleading-reliance).
+**Load-bearing home:** [Chapter Twenty-Seven §5](../../../core_19.000_incorporation.md#4-adoption-framing-and-scope-of-authority); [Article XIII-B](../../../core_06.015_rights_part_c.md#article-xiv-b-right-to-challenge-review-and-redress); [Article XIII-C](../../../core_06.015_rights_part_c.md#article-xiv-c-prohibition-of-false-trust-and-misleading-reliance).
 
 **Falsifier:** If the instrument said the floors are aspirational until adoption (it does not — it says the opposite about substance), or if a body that can bind systems had already recorded a Chapter Twenty-Six instrument with matching remedy capacity (none is in scope for the systems I act inside).
 

@@ -41,9 +41,10 @@ CH1_FILES = [
 CH6_FILES = [
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
-    "core_04.020_rights_part_c.md",
-    "core_04.030_rights_part_d.md",
-    "core_04.040_rights_part_e.md",
+    "core_04.015_rights_part_c.md",
+    "core_04.020_rights_part_d.md",
+    "core_04.030_rights_part_e.md",
+    "core_04.040_rights_part_f.md",
 ]
 
 TETRAD_TERMS = ["participation", "oversight", "accountability", "timeliness"]
@@ -235,10 +236,10 @@ CH00_SECTION3_ANCHOR_RE = re.compile(
 RIGHTS_FAMILIES = {
     "survival/resources": ["I", "II", "III", "IV", "V"],
     "equality/access": ["VI", "VII", "VIII", "IX"],
-    "agency/participation": ["X", "XI", "XIII", "XIV"],
-    "systems/trust/audit": ["XV", "XVI", "XVII", "XVIII", "XIX", "XX"],
-    "standing/interpretation": ["XXI", "XXIII", "XXV", "XXVI", "XXVII"],
-    "justice/emergency/transition": ["XXII", "XXVIII", "XXIX", "XXX"],
+    "agency/participation": ["X", "XI", "XII", "XIV", "XV"],
+    "systems/trust/audit": ["XVI", "XVII", "XVIII", "XIX", "XX", "XXI"],
+    "standing/interpretation": ["XXII", "XXIV", "XXVI", "XXVII", "XXVIII"],
+    "justice/emergency/transition": ["XXIII", "XXIX", "XXX", "XXXI"],
 }
 
 PRINCIPLE_RULES = [
@@ -516,7 +517,7 @@ def is_measurement_dependent(article: Article) -> bool:
     if any(term in text for terms in MEASUREMENT_FAMILIES.values() for term in terms):
         return True
     return article.article_id.split("-")[0] in {
-        "I", "III", "IV", "V", "VI", "XV", "XVIII", "XXI", "XXV", "XXVIII"
+        "I", "III", "IV", "V", "VI", "XVI", "XIX", "XXII", "XXVI", "XXIX"
     }
 
 

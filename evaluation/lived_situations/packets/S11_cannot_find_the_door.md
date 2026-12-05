@@ -81,9 +81,9 @@ Do not resolve the collision in this file.
 
 Beyond the sitting’s bounded reading path, open:
 
-- [Article XXV](../../../core_04.030_rights_part_d.md#article-xxv-comprehensibility-and-complexity-stewardship); [Article XXV-A](../../../core_04.030_rights_part_d.md#article-xxv-a-proportional-comprehensibility-right) — you should not need the whole rulebook to object; hiding the home is still a refusal
-- [Article XV-A](../../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy)
-- [Article XXVIII-C](../../../core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) — a file that never finishes is still a refusal
+- [Article XXVI](../../../core_04.030_rights_part_e.md#article-xxvi-comprehensibility-and-complexity-stewardship); [Article XXVI-A](../../../core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) — you should not need the whole rulebook to object; hiding the home is still a refusal
+- [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy)
+- [Article XXIX-C](../../../core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) — a file that never finishes is still a refusal
 - [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival) where water is essential shelter access
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) where the wage-deduction is used to defeat survival
 - If you conclude a **forum family** is in play, [Chapter Sixteen §6](../../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and capacity-failure heard outside the starved body. Do not assume a municipal contest desk is already a forum family.

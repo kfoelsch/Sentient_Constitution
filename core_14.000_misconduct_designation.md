@@ -8,7 +8,7 @@
 > - **Measurement boundary:** Chapter Ten alone assigns the numeric impact slot under its unified proportional LEQU scale. This chapter does **not** replace or alter that measurement.
 > - **Anti-relocation rule:** Chapter Fourteen does not restate Subcore 14-A pattern catalogs, Chapter Ten standing locks, or Chapters Twenty-Two through Twenty-Four change-path validity rules.
 >
-> Anti-constitutional misconduct (ACM) at **slot 7, 8, or 9** is **tetrad capture** at scale — read with the [Continuity aim](core_00.000_preamble.md#continuity) under [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Change-path validity interactions continue in [Chapters Twenty-Eight through Thirty](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity); justice constraints remain in [Chapter Four Part D](core_04.030_rights_part_d.md).
+> Anti-constitutional misconduct (ACM) at **slot 7, 8, or 9** is **tetrad capture** at scale — read with the [Continuity aim](core_00.000_preamble.md#continuity) under [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Change-path validity interactions continue in [Chapters Twenty-Eight through Thirty](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity); justice constraints remain in [Chapter Four Part E](core_04.030_rights_part_e.md).
 >
 > **Upstream:** Chapter Ten standing measurement; Chapter Ten designation pointer.
 > **Downstream:** [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*pattern applications*); Chapter Sixteen Trust Lock and standing-effect integration after final ACMD; Chapter Twenty-Two forum routing; Chapter Twenty-Seven governance legitimacy consequences.
@@ -29,7 +29,7 @@
 > - **Subcores 3-A to 3-C:** supply record, custody, traceability, and verification discipline for the evidence used here.
 > - **Chapter Two:** supplies principles relevant to emergency authority, necessity, concentration, and system capture.
 > - **Chapter Sixteen:** supplies forum routing, Integrity-family default routing, transfer, and certification discipline.
-> - **Chapter Four:** supplies the Rights Floor, **Article XXII-B** (*Restriction Floors*) joint requirements, **Restraint to protect others**, and review discipline, **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*) remedy-timing discipline, and **Article XXII-A** (*Justice Objective and Scope*) review and publication safeguards.
+> - **Chapter Four:** supplies the Rights Floor, **Article XXIII-B** (*Restriction Floors*) joint requirements, **Restraint to protect others**, and review discipline, **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*) remedy-timing discipline, and **Article XXIII-A** (*Justice Objective and Scope*) review and publication safeguards.
 > - **Chapter Twenty-One:** supplies governance legitimacy consequences tied to a final Chapter Fourteen designation.
 > - **Chapters Twenty-Two through Twenty-Four:** supply change-path validity, referral, procedural, and custody rules; they do not issue the final Chapter Fourteen designation.
 >
@@ -127,10 +127,10 @@ A violation can be serious in its own right and also attack the system of protec
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
   - [§19.3.1 Capture Escalation Triggers](core_02.050_governance_incentive_application.md#1931-capture-escalation-triggers);
 - Chapter Four Articles:
-  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) (*Justice Objective and Scope*);
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXVII](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*);
-  - [Article XXVIII-B](core_04.040_rights_part_e.md#article-xxviii-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*);
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*);
+  - [Article XXIX-B](core_04.040_rights_part_f.md#article-xxix-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 
 ### 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame
 <details>
@@ -314,7 +314,7 @@ An honest, good-faith drafting mistake is not anti-constitutional misconduct if 
 
 #### 5.5 Dissent and Peaceful Protest Carve-Out
 
-Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.010_rights_part_b.md#xi-d-nonviolent-civil-disobedience) under **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest)) are not anti-constitutional misconduct. Nor are press and journalistic activity under [**Article XI-D**](core_04.010_rights_part_b.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
+Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.015_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) are not anti-constitutional misconduct. Nor are press and journalistic activity under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
 
 - They satisfy no criterion — including **criterion 5** or **6** (*Insurrection or material forcible subversion* or *Operative nullification*) — through their message, intensity, popularity, or aim of changing who holds authority or what the Constitution says.
 - Selecting, withholding to protect a source, or publishing material from constitutional records in the course of journalism or protected reporting is not *material omission* or *custody manipulation* under **criterion 2** (*Knowing falsification or suppression*). That criterion reaches those who keep or alter constitutional custody and verification records, and falsifying a custody or verification record stays separable conduct.
@@ -404,8 +404,8 @@ because the underlying impact is already slot 9, not because character somehow r
   - [Subcore 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Infrastructure Denial, Destruction, or Dependency Cutoff Conduct*);
   - [Subcore 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of Accountability*).
 - Downstream: [§7.1](#71-remedy-and-correction-anti-constitutional) (*Remedy and Correction (Anti-Constitutional)*); [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*).
-- Forum discipline: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cover default Integrity lead, forum-family application of due process, transfer, and certification. Read **section 7** with **Article XXII** (*Justice After Verified Violation*) in **Chapter Four**.
-- Read with: [Article XXII-A: Justice Objective and Scope](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) for review and publication safeguards; [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) tracing standards for publication; [Chapter Twelve §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, and Prevention*) for the general remedy → locks → expression grammar this section specializes.
+- Forum discipline: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cover default Integrity lead, forum-family application of due process, transfer, and certification. Read **section 7** with **Article XXIII** (*Justice After Verified Violation*) in **Chapter Four**.
+- Read with: [Article XXIII-A: Justice Objective and Scope](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) for review and publication safeguards; [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) tracing standards for publication; [Chapter Twelve §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, and Prevention*) for the general remedy → locks → expression grammar this section specializes.
 </details>
 
 <br>
@@ -465,9 +465,9 @@ Chapter Ten remains the owner of general remedy, lock design and enforcement, an
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)forum routing and certification.
 - Read with:
   - [Chapter Twelve §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Remedy and Correction*);
-  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-justice-objective-and-scope) (*Justice Objective and Scope*);
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*restitution, remediation, rehabilitation, accountable attribution, duration, review, and restoration*);
-  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*timely resolution and remedy commencement*).
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*);
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*restitution, remediation, rehabilitation, accountable attribution, duration, review, and restoration*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*timely resolution and remedy commencement*).
 </details>
 
 <details>
@@ -504,7 +504,7 @@ After final designation under **section 6** with **section 7** safeguards met, [
   - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)(*Prevention — General Standing Locks*);
   - [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (12.000 §4.1)(*Definition and Attachment*);
   - [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5)(*Coercive or Liberty-Restricting Safeguards*);
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*joint requirements, **Restraint to protect others**, and duration, review, restoration, and re-evaluation discipline*);
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*joint requirements, **Restraint to protect others**, and duration, review, restoration, and re-evaluation discipline*);
   - [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5)(*Restraint to protect others*).
 </details>
 
@@ -517,7 +517,7 @@ After final designation under **section 6** with **section 7** safeguards met:
 - **Mandatory special lock:** Chapter Sixteen must attach the **Anti-Constitutional Trust Lock** under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). This chapter does not restate Trust Lock pathway lists, corrective conditions, or restoration rules; those remain in the standing-effect chapters, Chapters Sixteen to Nineteen, starting at that section.
 - **Permanence:** The Trust Lock is not permanent, and restoration under it stays exceptional. Pervasive anti-constitutional conduct is one of the two permanent-lock grounds under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment). Where a final ACMD rests on it and a dissolution order ends a Chartered Party, the order records the pervasive-conduct ground and the Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) is permanent. This chapter adds no other permanent lock and does not restate the rule.
 - **Expression:** where the sentient's own expression was the means of the misconduct, an expression lock under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks) may also attach. It never reaches what [§5.5 Dissent and Peaceful Protest Carve-Out](#55-dissent-and-peaceful-protest-carve-out) protects.
-- **Imprisonment:** [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) governs imprisonment, including the **Article XXII-B** (*Restriction Floors*) requirements and the lock attachment fields. For verified anti-constitutional misconduct it adds this trigger: sentients must be imprisoned when imprisonment is necessary to stop further constitutional harm, including conduct that functions as insurgency within the general population.
+- **Imprisonment:** [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) governs imprisonment, including the **Article XXIII-B** (*Restriction Floors*) requirements and the lock attachment fields. For verified anti-constitutional misconduct it adds this trigger: sentients must be imprisoned when imprisonment is necessary to stop further constitutional harm, including conduct that functions as insurgency within the general population.
   - This requirement expressly applies to sentients who refuse rehabilitation offered on fair terms.
   - It applies to repeated or sustained patterns assessed as a unified incident under **section 5**.
   - **Section 5** decides whether the misconduct is verified and how serious it is; this provision decides whether imprisonment is required as a liberty-restricting safeguard.
@@ -534,7 +534,7 @@ After final designation under **section 6** with **section 7** safeguards met:
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Remedy and Correction (Anti-Constitutional)*);
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*).
 - Downstream: [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*Pattern applications and criteria routing*).
-- Read with: [Chapter Twelve §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Voluntary Public Accountability Expression*); [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*joint requirements*); [Article XXVIII-B](core_04.040_rights_part_e.md#article-xxviii-b-rights-collision-procedure-and-restorative-alignment) (*rights-collision procedure and restorative alignment*).
+- Read with: [Chapter Twelve §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Voluntary Public Accountability Expression*); [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*joint requirements*); [Article XXIX-B](core_04.040_rights_part_f.md#article-xxix-b-rights-collision-procedure-and-restorative-alignment) (*rights-collision procedure and restorative alignment*).
 </details>
 
 <br>
