@@ -256,6 +256,8 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 #### 3.4 Environment Forums
 
+Implementation: [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+
 **Primary stakes.** **Environment Forums** hear disputes whose **primary** stake is:
 - **ecological integrity**;
 - **environmental preconditions**;
@@ -267,7 +269,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 **Who can be a party.** Anyone can be a party to an ecological case, not only systems, and an Environment Forum must also take part in reviewing any system whose alignment materially affects the environment, as [§3.5 Integrity Forums](#35-integrity-forums) requires.
 
-**Representative filing.** A case whose primary stake is [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) or ecological integrity may be opened by a published representative — an affected community, indigenous-continuity holder, or designated guardian — in the life-supporting system's own interest. This does not make the system a sentient. Appointment, recusal, and publication of representatives live in [**CF-16.415**](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
+**Representative filing.** A case whose primary stake is [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) or ecological integrity may be opened by a published representative — an affected community, indigenous-continuity holder, or designated guardian — in the life-supporting system's own interest. This does not make the system a sentient. The implementation text listed for this subsection covers the appointment, recusal, and publication of representatives.
 
 **Illustrative matters.** This family includes contests over:
 - ecological integrity or environmental-precondition baselines and violations;
@@ -801,7 +803,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
   - A new [Materiality](subcore_03.085_band_oversight.md#materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is the stake.
 <a id="time-scale-settings"></a>
 - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and not by the panel that will hear the matter, and published with its windows. A party may ask for review of it at routing. It is the tier's own column unless one of the settings below applies. The setting never changes the urgency label, the tier's certification class, or any time given to a party to respond. A challenge to a tier, a setting, or a class never pauses a clock, and the more urgent reading governs until it is decided.
-  - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends. Numeric tables live in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*).
+  - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends.
   - **Faster for emergency (Tier A only):** the **Emergency setting** applies where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it.
     - The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral. They must finish within **3 days** of the start of the measure or of the deferral, whichever is earlier.
     - Independent review of the measure must begin sooner, inside the **prompt-review window** of 24 hours (see **Prompt review** below).
@@ -811,7 +813,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
 
 **Stages and outer bounds:**
 
-- **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-Two**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. Numeric target tables live in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*) and must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
+- **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-Two**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. The numeric target tables in the implementation text listed for this section must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
   1. forum access and intake;
   2. evidence preservation;
   3. **Question 1** standing finding and **Standing Record** opening under **Chapter Ten sections 4–5**;

@@ -39,6 +39,20 @@ class ImplementationProseTests(unittest.TestCase):
             with self.subTest(sentence=sentence):
                 self.assertEqual(kinds(f"## 5. S\n\nA rule. {sentence}\n"), [(3, "pointer")])
 
+    def test_location_pointers_fail(self):
+        for sentence in (f"Numeric tables live in {CS}.", f"The detailed rules live in {CS}. They cover:",
+                         f"The indicators are listed in {CS}.", f"Scope and procedure are set out in {CI}.",
+                         f"The following live in {CS}:", f"Publication sits in {CI}."):
+            with self.subTest(sentence=sentence):
+                self.assertEqual(kinds(f"## 5. S\n\nA rule. {sentence}\n"), [(3, "pointer")])
+
+    def test_operative_custody_naming_a_file_passes(self):
+        for sentence in (f"Operative threshold-setting rules live in {CS}.",
+                         f"Canonical owner: the record contents live in {CI}.",
+                         f"- **Canonical owner:** the process is in Subcore 8-B; the record contents live in {CI}."):
+            with self.subTest(sentence=sentence):
+                self.assertEqual(kinds(f"## 5. S\n\n{sentence}\n"), [])
+
     def test_rules_naming_a_file_pass(self):
         for sentence in (f"Measures are governed by {CS}.", f"A dispute goes first to {CI}.",
                          f"{CS} must not narrow this Article.", f"Those details may not be read under {CS} to narrow it."):

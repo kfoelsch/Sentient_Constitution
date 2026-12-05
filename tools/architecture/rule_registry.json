@@ -434,7 +434,7 @@
     {
       "id": "NAV-IMPL-PROSE-01",
       "legacy_ref": "implementation detail outside the Implementation widget",
-      "summary": "In core and subcore body text, an item labeled 'Implementation…:' or 'Where the details live:' that names a CI, CS, CJS, or CF file, or a sentence that names one only to send the reader there for detail ('see', 'further detail is in', 'the mechanics live in', 'is spelled out in', 'for how'), is navigation and goes in the Implementation widget or inline line; a sentence that states custody, routing, or a duty about the file stays; Worked examples lines stay; shrink-only baseline.",
+      "summary": "In core and subcore body text, an item labeled 'Implementation…:' or 'Where the details live:' that names a CI, CS, CJS, or CF file, or a sentence that names one only to send the reader there for detail ('see', 'further detail is in', 'the mechanics live in', 'is spelled out in', 'for how', and since move 1287 'lives in', 'sits in', 'is set out in', 'is listed in', 'is kept in'), is navigation and goes in the Implementation widget or inline line; a sentence that states custody, routing, or a duty about the file stays, as does one naming the operative text and a 'Canonical owner:' item; Worked examples lines stay; shrink-only baseline.",
       "make_target": "implementation-prose-audit",
       "status": "blocking"
     },

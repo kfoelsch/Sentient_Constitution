@@ -593,7 +593,9 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 <br>
 
-*In plain terms: adopters may tune the numerical triggers to their context — domain, population size, dependency density — but there is no one global number, and the requirements still hold. The detailed threshold-setting rules live in CJS-3.125 §11.1 (*Market concentration threshold-setting discipline (adopter-tunable)*) (market concentration threshold-setting discipline).*
+Implementation: [Accountability Leg Operations (oDef.11–oDef.15)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-accountability-leg-operations-odef11odef15).
+
+*In plain terms: adopters may tune the numerical triggers to their context — domain, population size, dependency density — but there is no one global number, and the requirements still hold. The detailed threshold-setting rules are in the implementation text listed for this subsection.*
 
 **Concentration thresholds** are quantitative triggers that mark when concentration has reached a level requiring heightened review, intervention, or structural remedy. They cover material, jurisdictional, capability, platform, and information-sphere concentration. Adopters may tune these triggers **within the constitutional requirements**.
 
@@ -747,9 +749,11 @@ where that power foreseeably degrades:
 <a id="1123-remedies"></a>
 ##### 11.2.3 Remedies
 
+Implementation: [Accountability Leg Operations (oDef.11–oDef.15)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-accountability-leg-operations-odef11odef15).
+
 *In plain terms: when domination is substantiated, the response must fit the harm, restore real choice, and not punish size for its own sake.*
 
-The following live in **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**:
+The implementation text listed for this subsection holds the anti-domination conduct and remediation catalog:
 - illustrative prohibited conduct patterns;
 - proportionate remedy tools;
 - cross-domain evaluation routing.
@@ -982,6 +986,13 @@ Operative ceiling-setting discipline — horizontal and vertical trigger design,
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adaptive Sustainability and Ecosystem Resilience](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)
+- [Resource Allocation and Funding Stewardship](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)
+
+</details>
 <br>
 
 *In plain terms: shared infrastructure, such as networks, open tools, public services, data, and computing power, is where a few players can quietly end up controlling who gets resources, who has to depend on whom, and who pays to keep it running. Adopters must set clear limits for that kind of concentration and act when a limit is crossed or about to be. The limits can differ by context, but they cannot be set so loose that they never matter. [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*) and its protections for sharing resources stay exactly as they are.*
@@ -990,7 +1001,7 @@ Concentration is easy to miss in shared infrastructure. A few systems can come t
 
 - This subsection applies the [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) concentration thresholds to that Rights Floor.
 - Operative threshold-setting rules live in **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline*).
-- The detail on resource maps, flows, allocation, and ecosystem funding lives in [**CS-4.335**](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (*Resource allocation and funding stewardship*) and [**CS-4.325**](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*).
+- The detail on resource maps, flows, allocation, and ecosystem funding is in the implementation text listed for this subsection.
 
 **What adopters must set:**
 

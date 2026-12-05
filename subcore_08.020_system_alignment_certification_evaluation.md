@@ -329,13 +329,20 @@ flowchart TB
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+
+</details>
 <br>
 
 *In plain terms: certification has to check whether the system is classified honestly — not by what the operator calls it, but by what it actually does, what depends on it, and what could go wrong. Higher system classes mean stricter proof, shorter recertification intervals, and stronger resilience expectations. See [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) for one example system per system class and how evaluation applies to each of them.*
 
 Every System Certification Record for a materially impactful system must include an evaluation of the system's **system class**.
 
-The detailed rules live in [CS-8.305 — System classification machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery), and [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle). They cover:
+The detailed rules are in the implementation text listed for this section. They cover:
 
 - what the system classes are, how a system class is assigned, and the system class profiles;
 - how classification is governed;

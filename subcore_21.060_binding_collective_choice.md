@@ -108,7 +108,9 @@ A governing System Charter or Institutional Charter points to the rules of [§4 
 - **What it states:** a governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) states operated scope.
 - **What it points to:** where Def.P2 admission scope applies, it must **point to** the published process rules that satisfy [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), item 8).
 - **What stays here:** the System Charter or Institutional Charter does not carry the decision sequence, weighting model, or rights-collision record; they stay in this file and in the Chapter Three definitions it names.
-- **Where they are published:** institutional publication of those materials lives under **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) / **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
+- **Where they are published:** institutional publication of those materials is governed by:
+  - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*); and
+  - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
 - **The pointer field:** the [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer) is required by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
 
 <a id="6-related-rules-elsewhere"></a>

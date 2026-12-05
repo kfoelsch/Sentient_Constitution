@@ -13,11 +13,16 @@ body keeps the rules. Two kinds of body text are navigation, not rules, and are 
   states as a plain sentence and let the widget or inline line name the file.
 * **A pointer sentence:** a sentence that names an implementation file only to send the reader
   there for detail: "see CS-…", "further detail is in CI-…", "the mechanics live in CF-…",
-  "operational detail appears in CS-…", "is spelled out in CI-…", "for how … see CS-…".
+  "operational detail appears in CS-…", "is spelled out in CI-…", "for how … see CS-…", and,
+  since move 1287, any "lives in", "sits in", "resides in", "appears in", "is set out in", "is
+  kept in", "is listed in", "is found in" ("Numeric tables live in CF-…").
 
 Allowed: a sentence that states a rule about the file, even while naming it. Custody ("are
 governed by CI-…", "go to implementation text under Chapter Twenty-Five"), routing ("goes first to
-CF-…"), and duties (must, may, shall, cannot, binds, applies) are rules, not pointers, and stay.
+CF-…"), duties (must, may, shall, cannot, binds, applies), and a sentence that says which file holds
+the operative text or is the canonical owner ("Operative threshold-setting rules live in CJS-…")
+are rules, not pointers, and stay. So does a whole item labeled "Canonical owner:", which assigns
+custody clause by clause.
 
 Also allowed: a "Worked examples" line. It points to illustrations (CJS-14.105 vignettes and the
 like) that add no rule, and the house style keeps it in the body beside the rule it illustrates.
@@ -59,11 +64,15 @@ LABEL_RE = re.compile(
     r"(?:Implementation\b[^:\n]{0,40}|Where the (?:practical |detailed )?(?:details|rules) live\b[^:\n]{0,20}):"
 )
 WORKED_EXAMPLES_RE = re.compile(r"^\s*(?:[-*+] )?\*?Worked examples?\b", re.IGNORECASE)
+CUSTODY_ITEM_RE = re.compile(r"^\s*(?:[-*+] )?\*\*Canonical owner\b", re.IGNORECASE)
 POINTER_RE = re.compile(
     r"\bsee\b"
     r"|\bfurther (?:detail|elaboration|guidance)\b"
     r"|\bmore detail\b"
     r"|\b(?:operational |working |practical )?details? (?:appears?|lives?|sits?|is|are) (?:in|under)\b"
+    r"|\b(?:lives?|sits?|resides?|appears?) (?:in|under)\b"
+    r"|\b(?:is|are) (?:set out|kept|found|listed|given|tabulated|recorded) (?:in|under)\b"
+    r"|\bcan be found\b"
     r"|\bmechanics (?:are|is|live|lives) (?:in|under)\b"
     r"|\b(?:is|are) spelled out in\b"
     r"|\b(?:is|are) (?:described|elaborated|detailed|explained) (?:in|under)\b"
@@ -72,7 +81,7 @@ POINTER_RE = re.compile(
     re.IGNORECASE,
 )
 RULE_WORDS_RE = re.compile(
-    r"\b(?:must|may|shall|cannot|governed by|governs?|binds?|goes|go to|routed|routes|applies|apply)\b",
+    r"\b(?:must|may|shall|cannot|governed by|governs?|binds?|goes|go to|routed|routes|applies|apply|operative|canonical owner)\b",
     re.IGNORECASE,
 )
 TRACE_LINE_RE = re.compile(r"^\s*(?:[-*+] )?(?:\*\*)?(?:Upstream|Downstream|Read with|Topic routing)\b")
@@ -157,7 +166,7 @@ def scan_text(rel: str, text: str) -> list[Finding]:
             findings.append(Finding(rel, idx + 1, "label", line.strip()))
             label_rows.update(rows)
     for idx, line in lines:
-        if idx in label_rows or not ID_RE.search(line) or WORKED_EXAMPLES_RE.match(line):
+        if idx in label_rows or not ID_RE.search(line) or WORKED_EXAMPLES_RE.match(line) or CUSTODY_ITEM_RE.match(line):
             continue
         for sentence in SENTENCE_SPLIT_RE.split(line.strip()):
             if ID_RE.search(sentence) and POINTER_RE.search(sentence) and not RULE_WORDS_RE.search(sentence):
