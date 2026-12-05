@@ -1041,7 +1041,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 - Read with:
   - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these requirements must not narrow;
   - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2);
-  - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for how a license or clearance is earned and used; and
+  - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards; and
   - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
 - Downstream: **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
 </details>
@@ -1074,30 +1074,13 @@ Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institut
 
 Each may be required only where all of the following hold:
 
-- **When it may be required:**
-  - **Risk finding:**
-    - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
-    - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
-    - The finding states the competence the acts require and names the practice level.
-    - The finding names a license where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
-    - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
-  - **Avoidable Burden test (nothing lighter protects them):**
-    - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-    - The party that keeps the requirement shows that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
-    - The test is applied to each listed act and each practice level.
-    - The lesser the harm in the finding, the more likely a lighter measure is enough.
-  - **Decided in the open:**
-    - The adopting document decides, by a published and contestable route, whether a finding is enough to require a license or clearance.
-    - The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
-- **How it is earned and used:**
-  - **Open, equal routes:** every route that shows the competence counts on equal proof, and no issuer is the only route.
-  - **Always a way in:** an act listed for an essential service always has a public issuer of last resort, and a sub-license can cover specific acts in an emergency or a shortage.
-  - **Light in use:** a learner may act under supervision, an emergency act is not barred, and the requirement ends at each review unless it is shown again to be needed.
-  - **Where the rules live:** [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) sets out how a license or clearance is earned and used.
-- **Safeguards:**
-  - The party that imposes the requirement bears the burden.
-  - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
-  - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
+- **A published risk finding:** a technical specialist forum has found, in the open, that the acts can harm a sentient who cannot judge or avoid the risk.
+- **Nothing lighter works:** the party that keeps the requirement shows that it is necessary and proportionate, because lighter measures would not protect those at risk.
+- **Decided in the open:** whether a finding is enough is decided by a published route that can be challenged.
+
+**Limits:** the party that imposes the requirement bears the burden. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
+
+**Where the rules live:** [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) sets out in full the risk finding, the Avoidable Burden test, how the decision is made, how a license or clearance is earned and used, and the safeguards.
 
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 

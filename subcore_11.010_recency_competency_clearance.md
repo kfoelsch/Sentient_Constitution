@@ -178,9 +178,28 @@ The integration record must say, in plain view, for each clearance result:
 
 Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal).
 
-*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
+*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where a technical forum has found a real risk to those who cannot protect themselves and nothing lighter would protect them. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
 
-[Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states when a practice license or practice clearance may be required and the safeguards around it. This section sets out how one is earned and used:
+[Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
+
+**When it may be required:** A practice license or practice clearance may be required only where all of the following hold:
+
+- **Risk finding:**
+  - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
+  - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
+  - The finding states the competence the acts require and names the practice level.
+  - The finding names a license where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
+  - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
+- **Avoidable Burden test (nothing lighter protects them):**
+  - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
+  - The party that keeps the requirement shows that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
+  - The test is applied to each listed act and each practice level.
+  - The lesser the harm in the finding, the more likely a lighter measure is enough.
+- **Decided in the open:**
+  - The adopting document decides, by a published and contestable route, whether a finding is enough to require a license or clearance.
+  - The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
+
+**How it is earned and used:**
 
 - **Open routes and no monopoly:**
   - The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable.
@@ -201,6 +220,12 @@ Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institut
   - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
   - A decision runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
   - The requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
+
+**Safeguards:**
+
+- The party that imposes the requirement bears the burden.
+- The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
+- A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 
 The issuers, equivalent routes, fees, and review of a practice license or practice clearance, and the joint professional practice route, go to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
 

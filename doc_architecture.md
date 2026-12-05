@@ -2166,4 +2166,10 @@ Committed on branch `work`.
 - **Allowed by the new custody rules (4):** Chapter Two §11.1.1, §11.3.1, §11.4 ("Operative … lives in CJS-3.125 …") and Subcore 3-K's *Canonical owner* item. The `implementation_prose` baseline stays empty.
 - Committed on `work`.
 
+**One thousand two hundred and eighty-eighth move (Article XIII-D's conditions and safeguards move to Subcore 11-A §4.5; the Article keeps a short floor; 2026-12-05; layout, no change of meaning).** Decision (custodian, asked in session, via the coordinating session: everything in Article XIII-D after "Each may be required only where all of the following hold:" belongs in the subcore; the coordinating session asked that the Article keep a short floor in plain words so the heading is not left empty). Follows move one thousand two hundred and eighty-five. What changed:
+
+- **Article XIII-D (Chapter Four):** the *When it may be required* list (risk finding, Avoidable Burden test, decided in the open), the *How it is earned and used* floor, and *Safeguards* leave the Article. Under the same heading it keeps three short conditions (a published risk finding; nothing lighter works; decided in the open), a **Limits:** paragraph restating the safeguards, and a **Where the rules live:** pointer to Subcore 11-A §4.5. *What they are* and *What they attach to* stay. Trace "Read with" now describes §4.5 as covering when a license or clearance may be required, how it is earned and used, and its safeguards.
+- **Subcore 11-A §4.5:** gains **When it may be required:** (the risk finding, Avoidable Burden test, and decided-in-the-open items, word for word, with Chapter Seventeen §3.2 and CF-16.440) and **Safeguards:** (word for word), around the existing *How it is earned and used* items, now under their own label. Its intro and plain-terms line say so. The Article's old three-item *How it is earned and used* floor is not repeated: §4.5 holds the full items.
+- No duty, authority, threshold, clock, or scope changed: every moved sentence is in §4.5 unchanged, and the Article's floor restates it. Committed on `work`.
+
 **Next file:** [README.md](README.md)
