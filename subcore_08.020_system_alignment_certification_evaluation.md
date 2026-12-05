@@ -333,7 +333,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
-- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+- [Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)
 
 </details>
 <br>
@@ -675,7 +675,7 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
 
 <br>
 
-Implementation: [Information Types and Handling](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling).
+Implementation: [System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 
 *In plain terms: certification also has to look at what kinds of data the system touches and whether it handles them appropriately — including whether types are still right on the current review cycle, and whether the underlying infrastructure is strong enough for that data at that system class. The type rules and the System Data Types Record live in the systems corpus; certification checks that the rules were actually applied and that the System Certification Record is honest.*
 

@@ -563,7 +563,7 @@ This Article sets out the limits on Adoption Transition authority and its reauth
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
-- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Failure Handling, Off-Ramps, and Re-Baselining](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-5-failure-handling-off-ramps-and-re-baselining)
 
 </details>
 <br>

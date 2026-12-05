@@ -593,7 +593,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 <br>
 
-Implementation: [Accountability Leg Operations (oDef.11–oDef.15)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-accountability-leg-operations-odef11odef15).
+Implementation: [Market Concentration Threshold-Setting Discipline (Adopter-Tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable).
 
 *In plain terms: adopters may tune the numerical triggers to their context — domain, population size, dependency density — but there is no one global number, and the requirements still hold. The detailed threshold-setting rules are in the implementation text listed for this subsection.*
 
@@ -749,7 +749,7 @@ where that power foreseeably degrades:
 <a id="1123-remedies"></a>
 ##### 11.2.3 Remedies
 
-Implementation: [Accountability Leg Operations (oDef.11–oDef.15)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-accountability-leg-operations-odef11odef15).
+Implementation: [Anti-Domination Conduct and Remediation Catalog](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-112-anti-domination-conduct-and-remediation-catalog).
 
 *In plain terms: when domination is substantiated, the response must fit the harm, restore real choice, and not punish size for its own sake.*
 

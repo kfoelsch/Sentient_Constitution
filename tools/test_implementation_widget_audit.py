@@ -22,7 +22,7 @@ HEADING = "## 2. Default venue"
 
 
 def owner(ident: str, title: str, home: str = "15") -> str:
-    return f"# {ident}: {title}\n\nCore home: {home}\n\nBody.\n"
+    return f"# {ident}: {title}\n\nCore home: {home}\n\nBody.\n\n## {ident} §2: Gamma part\n\nSection text.\n"
 
 
 def widget(*links: str) -> str:
@@ -79,7 +79,28 @@ class AuditTests(unittest.TestCase):
     def test_id_label_fails(self):
         block = widget(f"[CF-22.405]({OWNER_A}#cf-22405-alpha-rules)", LINK_B)
         findings, _ = run(core(block), ["CF-22.405", "CF-22.410"], why="shared")
-        self.assertTrue(any("is not the file's title" in f for f in findings))
+        self.assertTrue(any("is not the owner's title" in f for f in findings))
+
+    def test_section_owner_links_and_names_its_section(self):
+        link = f"[Gamma part]({OWNER_A}#cf-22405-2-gamma-part)"
+        findings, _ = run(core(f"Implementation: {link}.\n\n"), ["CF-22.405 §2"])
+        self.assertEqual(findings, [])
+
+    def test_section_owner_linked_to_the_file_top_fails(self):
+        findings, _ = run(core(f"Implementation: {LINK_A}.\n\n"), ["CF-22.405 §2"])
+        self.assertTrue(any("not the owner's title" in f for f in findings))
+        link = f"[Gamma part]({OWNER_A}#cf-22405-alpha-rules)"
+        findings, _ = run(core(f"Implementation: {link}.\n\n"), ["CF-22.405 §2"])
+        self.assertTrue(any("the entry links #cf-22405-alpha-rules" in f for f in findings))
+
+    def test_trace_citing_one_section_needs_a_section_owner(self):
+        trace = '<details>\n<summary><strong>Trace</strong></summary>\n\n- Downstream: **CF-22.405 §2** (*Gamma part*).\n\n</details>\n\n<br>\n\n'
+        text = f"# CH\n\n{HEADING}\n\n{trace}Implementation: {LINK_A}.\n\nProse begins.\n"
+        findings, _ = run(text, ["CF-22.405"])
+        self.assertTrue(any("NAV-IMPL-SECTION-01" in f and "CF-22.405 §2" in f for f in findings))
+        link = f"[Gamma part]({OWNER_A}#cf-22405-2-gamma-part)"
+        findings, _ = run(text.replace(f"Implementation: {LINK_A}.", f"Implementation: {link}."), ["CF-22.405 §2"])
+        self.assertEqual(findings, [])
 
     def test_dead_anchor_fails(self):
         block = widget(f"[Alpha rules]({OWNER_A}#nowhere)", LINK_B)

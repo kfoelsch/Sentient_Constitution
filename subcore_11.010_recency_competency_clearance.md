@@ -176,7 +176,7 @@ The integration record must say, in plain view, for each clearance result:
 <a id="45-practice-licenses-and-practice-clearances"></a>
 #### 4.5 Practice Licenses and Practice Clearances
 
-Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal).
+Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
 *In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where a technical forum has found a real risk to those who cannot protect themselves and nothing lighter would protect them. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
 

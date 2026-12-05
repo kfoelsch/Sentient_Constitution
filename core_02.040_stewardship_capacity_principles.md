@@ -1277,9 +1277,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
-- [Specific Joint Interlocks and Shared Abstractions](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-specific-joint-interlocks-and-shared-abstractions)
-- [Critical System Stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)
+- [Shared Staffing and Competency Requirement](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-1-shared-staffing-and-competency-requirement)
+- [Class-Scaled Lane Staffing and Competency Redundancy](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-4-class-scaled-lane-staffing-and-competency-redundancy)
+- [Competency, Succession, Inspectable Action, and Oversight Effectiveness](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-10-competency-succession-inspectable-action-and-oversight-effectiveness)
 
 </details>
 <br>

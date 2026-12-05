@@ -432,6 +432,13 @@
       "status": "blocking"
     },
     {
+      "id": "NAV-IMPL-SECTION-01",
+      "legacy_ref": "implementation link lands on the section that carries the unit out",
+      "summary": "An owner in implementation_map.json may name a section ('CI-21.205 §7'); its row then shows that section's title and links that section's heading. When a unit's Trace cites exactly one section of an owner the registry lists whole, the registry must name that section.",
+      "make_target": "implementation-widget-audit",
+      "status": "blocking"
+    },
+    {
       "id": "NAV-IMPL-PROSE-01",
       "legacy_ref": "implementation detail outside the Implementation widget",
       "summary": "In core and subcore body text, an item labeled 'Implementation…:' or 'Where the details live:' that names a CI, CS, CJS, or CF file, or a sentence that names one only to send the reader there for detail ('see', 'further detail is in', 'the mechanics live in', 'is spelled out in', 'for how', and since move 1287 'lives in', 'sits in', 'is set out in', 'is listed in', 'is kept in'), is navigation and goes in the Implementation widget or inline line; a sentence that states custody, routing, or a duty about the file stays, as does one naming the operative text and a 'Canonical owner:' item; Worked examples lines stay; since move 1290, a body label that only says where rules or details live ('Where the rules live:', 'Where the detail lives:', 'Detailed rules:'), whatever it names, and a sentence whose linked subject only 'sets out how' or 'sets out in full' something are flagged too, and the pointer goes in the Trace 'Read with' line or the Implementation widget; shrink-only baseline.",
