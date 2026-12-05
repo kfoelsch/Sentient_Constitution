@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **484** of **760** headings carry a gloss (64%).
+Coverage: **487** of **763** headings carry a gloss (64%).
 
 ## Contents
 
@@ -21,7 +21,7 @@ Coverage: **484** of **760** headings carry a gloss (64%).
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.015_rights_part_c.md` (26/28 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.015_rights_part_c.md` (27/29 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_d.md` (34/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_e.md` (31/33 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_f.md` (13/15 glossed)
@@ -32,7 +32,7 @@ Coverage: **484** of **760** headings carry a gloss (64%).
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
 - [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (5/6 glossed)
-- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (43/51 glossed)
+- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (45/53 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
@@ -1544,7 +1544,7 @@ when participation boundaries matter to **sentients** or **affected** **parties*
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md) · 26/28 headings glossed
+Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md) · 27/29 headings glossed
 
 #### Part C: Expression, Association, and Institutions
 
@@ -1570,23 +1570,29 @@ public authority is secular and may not establish or favor any religion or world
 
 [Source](../../core_04.015_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview)
 
-##### Article XI-B: Expression
+##### Article XI-B: Ordinary Expression
 
-every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.
+every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Sexual, violent, and disturbing expression is protected too, under **Article XI-C** (*Hard Content*). Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.
 
-[Source](../../core_04.015_rights_part_c.md#article-xi-b-expression)
+[Source](../../core_04.015_rights_part_c.md#article-xi-b-ordinary-expression)
 
-##### Article XI-C: Right of Silence
+##### Article XI-C: Hard Content
+
+sexual, violent, and disturbing expression is still expression, and it is protected like ordinary expression. That protection holds only when any real sentient it shows agreed to its making and sharing, and only for those who chose to receive it; it ends when the content is used on purpose to harm someone. When it reaches children or other vulnerable audiences, it gets careful labeling and routing, not a blanket ban.
+
+[Source](../../core_04.015_rights_part_c.md#article-xi-c-hard-content)
+
+##### Article XI-D: Right of Silence
 
 the freedom to speak includes the freedom not to. No sentient can be made to state or carry a belief, and no sentient can be made to give the words that would be used to punish them. Staying silent is never proof of guilt, and it is never a lie. Duties to give facts, set out in the next sub-Article, still stand, but a forum may require answers only after promising that the answers, and anything found through them, will never be used against the sentient who gave them.
 
-[Source](../../core_04.015_rights_part_c.md#article-xi-c-right-of-silence)
+[Source](../../core_04.015_rights_part_c.md#article-xi-d-right-of-silence)
 
-##### Article XI-D: Press and Journalistic Activity
+##### Article XI-E: Press and Journalistic Activity
 
 journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face heightened scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.
 
-[Source](../../core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity)
+[Source](../../core_04.015_rights_part_c.md#article-xi-e-press-and-journalistic-activity)
 
 #### Article XII: Assembly, Association, and Cooperative Interaction
 
@@ -1602,7 +1608,7 @@ every sentient may gather, associate, and act together — in physical, digital,
 
 ##### Article XII-B: Non-Imposition and Consent in Association
 
-no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
+no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
 
 [Source](../../core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association)
 
@@ -1614,7 +1620,7 @@ freedom of action stops where verifiable material harm begins. Offense or disagr
 
 #### Article XIII: Institutional Formation, Authority, and Practice
 
-**Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.
+**Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a check that a large institution is ready for its risks before it starts operating, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.
 
 [Source](../../core_04.015_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice)
 
@@ -1626,7 +1632,7 @@ only three things may keep someone from holding power in an institution or busin
 
 ##### Article XIII-B: Institutional Formation and Business Creation
 
-anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may apply to an institution's new material authority (**Article XIII-C** (*Recertification for New Material Authority*)) and to certain risky acts (**Article XIII-D** (*Practice Licenses and Practice Clearances*)).
+anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules, listed below, may apply to an institution's new material authority and to certain risky acts.
 
 [Source](../../core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)
 
@@ -2890,7 +2896,7 @@ a competency bar is the published standard for a gated pathway. Competency clear
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
-Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 43/51 headings glossed
+Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 45/53 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3020,7 +3026,7 @@ once a lock is needed under [§3.2 Prevention — General Standing Locks](../../
 
 ##### 4.1 Definition and Attachment
 
-every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, and limits on keeping a sentient away from particular settings or sentients. Special violation rules and special locks use all of them.
+every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, limits on keeping a sentient away from particular settings or sentients, a test for which look-alike bodies count as successors, and a rule that services others depend on go on. Special violation rules and special locks use all of them.
 
 [Source](../../core_12.000_violation_consequences.md#41-definition-and-attachment)
 
@@ -3059,6 +3065,18 @@ if a lock keeps a sentient away from particular settings or sentients, it must n
 special violation rules and special locks use these same parts and cannot fall below them.
 
 [Source](../../core_12.000_violation_consequences.md#416-carry-through-to-special-rules-and-special-locks)
+
+###### 4.1.7 Successors
+
+a lock cannot be escaped by setting up a look-alike. An Operating Party that carries on the locked authority, or is held open for the locked sentient, is a successor and the lock reaches it. Being in the same trade or hiring former colleagues is not enough.
+
+[Source](../../core_12.000_violation_consequences.md#417-successors)
+
+###### 4.1.8 Continuity of Services
+
+a lock keeps a sentient or an Operating Party out of the authority it names, but the services others depend on go on, unless the Operating Party has been dissolved.
+
+[Source](../../core_12.000_violation_consequences.md#418-continuity-of-services)
 
 ##### 4.2 Proportionality and Calibration
 

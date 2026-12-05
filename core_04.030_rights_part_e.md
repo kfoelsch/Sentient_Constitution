@@ -98,10 +98,10 @@ flowchart TB
 
 - Upstream: Principles: Chapter Two [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
 - Read with:
-  - [Article VI-A](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*Dignity and Equal Moral Standing*) and
-  - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
-  - [Article XXIV](#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*), where portability and exit floors live;
+  - [Article VI-A](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*Dignity and Equal Moral Standing*);
+  - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+  - [Article XXIV](#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*), where portability and exit floors live; and
   - [Article XXV](#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*), where movement, refuge, and non-statelessness floors live.
 </details>
 
@@ -170,10 +170,17 @@ Standing discipline must remain distinct from, and must not substitute for:
 
 Participant standing alone must not foreclose survival-critical access under **Article III-A** (*Survival*), or access to challenge or remedy where this Constitution preserves those floors. No standing label, by itself, may function as exile, refuge denial, or statelessness ([Article XXV](#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*)).
 
+*Article structure:*
+
+- [XXII-A](#article-xxii-a-standing-distinction) states what standing is not;
+- [XXII-B](#article-xxii-b-contestability-and-proportional-restriction-limits) states the process rules for every standing decision;
+- [XXII-C](#article-xxii-c-contribution-competency-bars-and-gated-pathway-eligibility) governs how gated pathways open;
+- [XXII-D](#article-xxii-d-violations-and-standing-locks) governs how they close; and
+- [XXII-E](#article-xxii-e-voting-and-special-locks) adds the rules for voting locks and special locks.
+
 *Article neighbors:*
 
 - **Owner layers:** [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) measure Standing Records and standing effects; this Article states Rights-Floor limits those layers must not narrow.
-- **Subarticles:** [XXII-A](#article-xxii-a-standing-distinction) states what standing is not; [XXII-B](#article-xxii-b-contestability-and-proportional-restriction-limits) states the process rules for every standing decision; [XXII-C](#article-xxii-c-contribution-competency-bars-and-gated-pathway-eligibility) governs how gated pathways open; [XXII-D](#article-xxii-d-violations-and-standing-locks) governs how they close; [XXII-E](#article-xxii-e-voting-and-special-locks) adds the rules for voting locks and special locks.
 
 #### Article XXII-A: Standing Distinction
 <details>
@@ -912,14 +919,16 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** regimes must answer for exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), coercive expulsion or dumping, bureaucratic exhaustion, or other conduct whose main effect is blocking movement, refuge, or recognition.
 - **Timeliness:** in refuge consideration, recognition arrangements, and review of emergency restrictions before delay would make movement, refuge, or remedy effectively unreachable under **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*).
 
+*Article structure:*
+
+- **Article XXV-A** (*Movement and Relocation*);
+- **Article XXV-B** (*Refuge from Non-Compliance*);
+- **Article XXV-C** (*Non-Statelessness*); and
+- **Article XXV-D** (*Limitation, Custody, and Emergency Discipline*).
+
 *Article neighbors:*
 
 - **Systems-exit floor:** **Article XXIV** (*Interoperability, Portability, and Exit Integrity*).
-- **Rights detail:**
-  - **Article XXV-A** (*Movement and Relocation*);
-  - **Article XXV-B** (*Refuge from Non-Compliance*);
-  - **Article XXV-C** (*Non-Statelessness*); and
-  - **Article XXV-D** (*Limitation, Custody, and Emergency Discipline*).
 - **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
 
@@ -1173,16 +1182,18 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - barrier correction;
   - accessible disclosure.
 
+*Article structure:*
+
+- **Article XXVI-A** (*Proportional Comprehensibility Right*); and
+- **Article XXVI-B** (*Complexity Audit and Modularity Requirements*).
+
 *Article neighbors:*
 
 - **Principle layer:**
   - [Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (*plain-language and complexity-as-defeat discipline*);
   - [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (*avoidable-burden minimization and simplification carve-outs*);
   - [Chapter Two Part E §15.1](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding) (*distributed understanding keyed to materiality and dependency*).
-- **Rights detail:**
-  - **Article XXVI-A** (*Proportional Comprehensibility Right*);
-  - **Article XXVI-B** (*Complexity Audit and Modularity Requirements*);
-  - [**CS-4.315**](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+- **Where the details live:** [**CS-4.315**](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
 #### Article XXVI-A: Proportional Comprehensibility Right
 <details>
@@ -1291,6 +1302,13 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adaptive Sustainability and Ecosystem Resilience](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+
+</details>
 <br>
 
 *In plain terms: **Article XXVII** (*Root Cause Analysis and Adaptive Response*) is the find-the-real-problem-and-fix-it-right floor. When something breaks, degrades, or keeps failing, you are entitled to more than a press release or a band-aid. Systems must figure out what actually caused the harm — including causes that show up late or build up over time — address those causes where they can, and leave an official record others can check and challenge. Quick containment is allowed; permanent fixes without honest diagnosis are not.*
@@ -1328,7 +1346,7 @@ Diagnostic rigor must remain auditable and challengeable. It must be consistent 
 
 - **Evidence and challenge:** **Article XIX** (*Audit, Transparency, and Independent Verification*) and **Article XVI-A** (*Reliability and Trustworthiness Baseline*) — root-cause records must remain open to audit and contest without narrowing those floors.
 - **Lifecycle and recovery:** **Article XX** (*System Lifecycle, Environments, and Reversibility*) — automatic recovery must not suppress evidence needed for root-cause analysis, consistent with this Article's preference for reversibility.
-- **Implementation routing:** **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*) and **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) — implement adaptive response without substituting for the Rights Floors stated here.
+- **Implementation routing:** adopted implementation text carries out adaptive response without substituting for the Rights Floors stated here.
 #### Article XXVII-A: Diagnostic Rigor and Causal Attribution
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

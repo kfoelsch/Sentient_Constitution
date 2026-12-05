@@ -5313,10 +5313,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (community continuity / cumulative effects).
 - Owner floors:
-  - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*nondiscrimination and language / culture / heritage protection*) and
-  - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*territorial / ecosystem-integrity precondition*). Interaction pointers:
-  - [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*) and
-  - [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*);
+  - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*territorial / ecosystem-integrity precondition*); and
+  - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*nondiscrimination and language / culture / heritage protection*).
+- Interaction pointers:
+  - [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
+  - [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); and
   - [Chapter Twenty-Five](core_25.000_incorporation.md) (31.000) (*adopter-jurisdiction discipline and Chapter Twenty-Eight non-regression*).
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](subcore_03.075_band_continuity.md#community-anchored-continuity-indigenous-language-culture-and-heritage) (*joint invocation across indigenous continuity, language / culture / heritage, natural-systems standing, and intergenerational responsibility*).

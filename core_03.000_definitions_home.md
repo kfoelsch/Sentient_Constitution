@@ -81,8 +81,8 @@ Three rules keep every defined term in one place:
   - [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
   - [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle);
 - Chapter Four Articles:
-  - [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
 <a id="3-interdependent-definitions"></a>
 <a id="3-independent-definitions"></a>

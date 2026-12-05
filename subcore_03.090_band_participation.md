@@ -602,7 +602,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - **What must hold**
   - **Primary failure:** denial or material degradation of assembly where the effect defeats the floor, regardless of formal framing.
   - **Secondary failure:** assembly venues or runtime environments that fail [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-  - **Tertiary failure:** burdensome authorization regimes or retaliation patterns that chill assembly without satisfying the limitations tests, consistent with the Anti-Chilling Discipline of **Article XI-B** (*Expression*).
+  - **Tertiary failure:** burdensome authorization regimes or retaliation patterns that chill assembly without satisfying the limitations tests, consistent with the Anti-Chilling Discipline of **Article XI-B** (*Ordinary Expression*).
 
 ---
 
@@ -683,12 +683,13 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling).
 - Owner floor:
-  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created institution does is material to others under
-  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with
-  - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights) and
-  - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) (stakeholder system participation). Read with
-  - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
-  - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - Where what a created institution does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with:
+    - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*); and
+    - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
+  - Also read with:
+    - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), for cooperative interaction; and
+    - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), for covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Assembly](subcore_03.090_band_participation.md#assembly),
@@ -838,9 +839,9 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Owner floor:
-  - [Article XIX-D](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance;
   - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
-  - [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) for practice license and practice clearance.
+  - [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) for practice license and practice clearance;
+  - [Article XIX-D](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression),
@@ -866,7 +867,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
     - Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
   - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-C** (*Right of Silence*); [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) is not compelled speech either;
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) is not compelled speech either;
     - any condition on forming, running, joining, or being served by an enterprise, which stays under [Business Creation](subcore_03.090_band_participation.md#business-creation); or
     - private, personal sharing that is not part of an activity offered to others at large.
 <a id="commercial-compliance-a"></a>
@@ -1015,7 +1016,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - **In scope:** Agreement to participation, data use, handling, or ongoing association that presupposes [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) for that decision and that is:
     - informed and voluntary for the specific decision;
     - made among options that are distinct from each other and meaningful;
-    - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits; and
+    - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits, except that leaving an association is governed by the freedom to leave in [**Article XII-B**](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), which has no feasibility limit; and
     - documented or observable to the degree required by impact and [dependency](subcore_03.075_band_continuity.md#dependency).
   - **Out of scope:**
     - mere awareness without agreement;
@@ -3597,7 +3598,7 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the Rights-Floor capacity to form, hold, and communicate views — including political, philosophical, artistic, scientific, religious, worldview, sexual or intimate, and violent or severe-harm-risk expression — without substrate-based exclusion. Depicting or discussing harm is not committing it. Developing audiences get careful routing, not a blank ban on adult speech.*
 
 - **What it is**
-  - **In scope — owner floor:** **[Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*)**, read with this **Def.P3** cluster.
+  - **In scope — owner floor:** **[Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*)**, read with this **Def.P3** cluster.
   - **In scope — capacity:** The Rights-Floor capacity to:
     - form;
     - hold; and
@@ -3618,7 +3619,7 @@ See **Anti-Segmentation Principle**.
     - committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) — read [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint); or
     - imposing foreseeable severe [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) outside limitation discipline.
   - **Audience routing:** Where sexual, violent, or severe-psychological-harm-risk content is directed at, or foreseeably reaches by default, [developing sentients](subcore_03.090_band_participation.md#developing-sentient) or comparably vulnerable audiences:
-    - **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Expression*) / **Chapter Two §7.1** (*Limitation Discipline*):
+    - **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Ordinary Expression*) / **Chapter Two §7.1** (*Limitation Discipline*):
       - [Necessity](subcore_03.070_band_accountability.md#necessity);
       - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
       - narrow tailoring; and
@@ -3636,7 +3637,7 @@ See **Anti-Segmentation Principle**.
   - **In scope — joint read-with when implicated:** Where any of the following is materially implicated, also read [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)*:
     - **[Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)**;
     - **Article IX** (*Likeness, Experiential Data, and Publication Rights*) publication or likeness hooks; or
-    - functional **Article XI-D** (*Press and Journalistic Activity*) *press*.
+    - functional **Article XI-E** (*Press and Journalistic Activity*) *press*.
   - **Out of scope:**
     - mere assembly logistics;
     - commercial spam; or
@@ -3656,7 +3657,7 @@ See **Anti-Segmentation Principle**.
     - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
     - [Necessity](subcore_03.070_band_accountability.md#necessity);
     - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics); and
-    - the ordinary limits in **Article XI-B** (*Expression*) and **Article X-A** (*Agency and Freedom from Manipulation*).
+    - the ordinary limits in **Article XI-B** (*Ordinary Expression*) and **Article X-A** (*Agency and Freedom from Manipulation*).
     - **If the content is sexual, violent, or severe-harm-risk:** also use the lane links and audience-routing rules above.
 <a id="expression-constitutional-c"></a>
 - **What must hold**
@@ -3676,7 +3677,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [**Def.P3** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)*.
-- Owner floor: [Article XI-B: Expression](core_04.015_rights_part_c.md#article-xi-b-expression) (*Hard content is still expression*; *Audience routing for hard content*).
+- Owner floor: [Article XI-C: Hard Content](core_04.015_rights_part_c.md#article-xi-c-hard-content) (*Hard content is still expression*; *Consent and harm limits on hard content*; *Audience routing for hard content*), which applies the floor of **Article XI-B** (*Ordinary Expression*).
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression) (the parent term);
   - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual);
@@ -3690,20 +3691,29 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: hard content is expression that is sexual or intimate, is about violence, or could badly harm someone's mental health. It is still protected expression between sentients who can handle it — showing or talking about something is not doing it. The rules on the real-world conduct still apply, and when hard content reaches children or other vulnerable audiences it gets careful routing, not a blanket ban.*
+*In plain terms: hard content is expression that is sexual or intimate, is about violence, or could badly harm someone's mental health. It is still protected expression between sentients who can handle it — showing or talking about something is not doing it. That protection holds only when any real sentient it shows agreed to its making and sharing, and only for those who chose to receive it; content used on purpose to harm someone loses it. The rules on the real-world conduct still apply, and when hard content reaches children or other vulnerable audiences it gets careful routing, not a blanket ban.*
 
 - **What it is**
   - **In scope:** [Expression](subcore_03.090_band_participation.md#expression), communicated among sentients with capacity, that falls into one or more of three categories:
     - **sexual or intimate** expression;
     - **violent** expression — depiction, discussion, reportage, or art about violence; and
     - **severe-psychological-harm-risk** expression — testimony, reportage, art, or discussion that foreseeably risks severe [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) to those who receive it.
-  - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the **Article XI-B** (*Expression*) floor and is limited only on the same terms as other expression.
+  - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the expression floor of **Article XI-B** (*Ordinary Expression*), as **Article XI-C** (*Hard Content*) applies it, and is limited only on the same terms as other expression, within the consent and harm limits below.
+  - **Consent and harm limits** (**Article XI-C** (*Hard Content*), *Consent and harm limits on hard content*):
+    - **consent of those depicted:** hard content that depicts or identifies a real sentient is in scope only when made and shared with that sentient's consent. Sexual or intimate depictions have no exception ([Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)). For violent depictions and depictions that risk severe psychological harm, journalism, comparable reportage, and survivor testimony follow **Article XI-E** (*Press and Journalistic Activity*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) instead;
+    - **withdrawn consent:** withdrawing consent, and what happens to hard content already shared, follow [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types), as **Article XI-C** (*Hard Content*) lists:
+      - the shared consent-integrity standard in [Subcore 4-A §6.0](subcore_04.050_data_types.md#60-access-posture-bands) (*Access-posture bands*);
+      - withdrawal and deletion of published works in [Subcore 4-A §10.9.1](subcore_04.050_data_types.md#1091-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*); and
+      - extenuating-circumstance deletion of shared works, never used to destroy evidence of harm or abuse, in [Subcore 4-A §10.10](subcore_04.050_data_types.md#1010-shared-works) (*Shared Works*);
+    - **consent of those who receive it:** open, labeled publication is in scope; sending or pushing hard content directly to a sentient who has not chosen to receive it is not; and
+    - **purpose of harm:** hard content made, sent, or used for the express purpose of harming a sentient is not in scope. That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern, and must not be inferred from how disturbing the content is.
   - **Conduct read-with by category:**
     - **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), **Article VII-A** (*Self-Ownership of Body*), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
     - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
     - **severe-psychological-harm-risk:** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) and **Def.P4** for developing sentients.
   - **Out of scope:**
     - the underlying conduct — sexual contact, sexual services, sexualized recording or exposure of sentients, sexual exploitation, committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or imposing severe psychological harm outside limitation discipline — which is governed by the conduct rules above, not by this term; and
+    - content that falls outside the consent and harm limits above, which is assessed under the ordinary limits on [Expression](subcore_03.090_band_participation.md#expression) and the conduct rules above, and is not punishable for that reason alone; and
     - expression that is only offensive, unpopular, or uncomfortable without falling into one of the three categories, which is ordinary [Expression](subcore_03.090_band_participation.md#expression) and does not trigger hard-content audience routing.
 <a id="hard-content-a"></a>
 - **How to measure and assess**
@@ -3711,14 +3721,21 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - Decide whether the material is hard content: expression among sentients with capacity that falls into at least one of the three categories.
+    - Check the consent and harm limits: whether any real sentient depicted consented to the making and sharing (or, for violent or severe-harm depictions, whether the journalism or survivor-testimony route applies); whether the content was published openly or sent directly to a sentient who had not chosen to receive it; and whether verified evidence shows an express purpose of harm.
     - Separate the expression from any underlying conduct, and assess that conduct under its own rules.
-    - Where hard content is directed at, or foreseeably reaches by default, [developing sentients](subcore_03.090_band_participation.md#developing-sentient) or comparably vulnerable audiences, check labeling, routing, or access controls against [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), narrow tailoring, and least-restrictive-effective means under **Chapter Two §7.1** (*Limitation Discipline*), read with [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard) and [Graduated Capability](subcore_03.090_band_participation.md#graduated-capability).
+    - Where hard content is aimed at [developing sentients](subcore_03.090_band_participation.md#developing-sentient), such as children, or at similarly vulnerable audiences, or is likely to reach them by default, check that any labeling, routing, or access controls:
+      - are truly needed ([Necessity](subcore_03.070_band_accountability.md#necessity));
+      - are no heavier than the risk they address ([Proportionality](subcore_03.070_band_accountability.md#proportionality));
+      - reach only the content and audiences at risk; and
+      - are the lightest measure that works.
+
+      These are the tests of **Chapter Two §7.1** (*Limitation Discipline*), read with [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard) and [Graduated Capability](subcore_03.090_band_participation.md#graduated-capability).
     - Check that the label is not being used as a pretext: adult-to-adult expression, survivor testimony, journalism, and comparable reportage stay protected.
 <a id="hard-content-c"></a>
 - **What must hold**
-  - **Primary failure:** treating hard content as outside protected expression, or erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline.
+  - **Primary failure:** treating hard content as outside protected expression, or erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline; or protecting as hard content a depiction of a real sentient made or shared without that sentient's consent, or hard content sent directly to a sentient who had not chosen to receive it.
   - **Secondary failure:** using a hard-content, trauma, or harm label to silence survivor testimony, journalism, or comparable reportage, or stretching hard-content audience controls to ordinary expression.
-  - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act.
+  - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act; or finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
 
 ---
 

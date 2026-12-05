@@ -39,8 +39,8 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 - Chapter Two principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
-  - [Article XXIII](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation) (*Justice After Verified Violation*);
-  - [Article XIII-A](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
+  - [Article XIII-A](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
+  - [Article XXIII](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation) (*Justice After Verified Violation*).
 
 <a id="3-the-eight-special-locks"></a>
 <a id="3-the-nine-special-locks"></a>
@@ -168,7 +168,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
     - the institution or enterprise through which the wrongdoing occurred;
     - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the subject would hold the same authority; and
     - other institutions or enterprises with the same function or the same protected subjects, where the verified risk would recur and the lock record names them.
-  - forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands ([What counts as a successor](core_04.015_rights_part_c.md#what-counts-as-a-successor)).
+  - forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)).
   - The lock follows the authority, not the label. A change of name, form, or seat does not take the authority outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
   - forming or leading an institution or enterprise outside the gated pathway;
@@ -239,7 +239,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
     - a record custodian; and
 - a Standing Record or decision relied on the statement, or was put at risk by it.
 
-A statement is material when it bears on a fact the forum, verifying authority, certifier, or custodian had to find. Declining to answer under [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) is never a false statement and never triggers this lock.
+A statement is material when it bears on a fact the forum, verifying authority, certifier, or custodian had to find. Declining to answer under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never a false statement and never triggers this lock.
 
 The lock applies on the same terms as the Forum-Service Standing Lock, whether or not the violation finding also reaches a Chapter Twenty designation track. A knowingly false statement that was not given under oath, affirmation, an equivalent truth-duty, or a stated attestation does not trigger this lock; it goes to ordinary gated-pathway locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
 

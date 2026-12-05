@@ -119,6 +119,42 @@ class AuditTests(unittest.TestCase):
         self.assertNotIn("<br>", between)
         self.assertEqual(text.count("<br>"), 1)
 
+    def test_prose_implementation_item_outside_a_registered_unit_fails(self):
+        text = core(f"Implementation: {LINK_A}.\n\n") + "\n## 3. Other\n\n- **Implementation detail:** see **CF-22.410** (*Beta rules*).\n"
+        findings, _ = run(text, ["CF-22.405"])
+        self.assertTrue(any("an 'Implementation' item names CF-22.410" in f for f in findings))
+
+    def test_prose_item_naming_a_file_the_unit_lists_passes(self):
+        text = core(f"Implementation: {LINK_A}.\n\n") + "\n- **Implementation:** working details belong in **CF-22.405 §2** (*Alpha rules*).\n"
+        findings, _ = run(text, ["CF-22.405"])
+        self.assertEqual(findings, [])
+
+    def test_prose_list_under_a_label_line_is_read(self):
+        text = core(f"Implementation: {LINK_A}.\n\n") + "\n**Implementation custody:**\n\n- **Where:** in these files:\n  - **CF-22.410** (*Beta rules*).\n"
+        findings, _ = run(text, ["CF-22.405"])
+        self.assertTrue(any("names CF-22.410" in f for f in findings))
+
+    def test_prose_item_inside_a_widget_or_without_a_file_passes(self):
+        trace = "<details>\n<summary><strong>Trace</strong></summary>\n\n- Implementation owner: **CF-22.410** (*Beta rules*).\n\n</details>\n"
+        text = core(f"Implementation: {LINK_A}.\n\n") + "\n## 3. Other\n\n" + trace + "\n- **Implementation layer:** left to adopted implementation text.\n"
+        findings, _ = run(text, ["CF-22.405"])
+        self.assertEqual(findings, [])
+
+    def test_subcore_files_are_read(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "tools/architecture").mkdir(parents=True)
+            (root / "tools/architecture/chapter_numbers.json").write_text(json.dumps({"chapters": []}), encoding="utf-8")
+            (root / "subcore_14.010_demo.md").write_text("# S\n\n## 1. Part\n\n- **Implementation detail:** **CF-22.410** owns it.\n", encoding="utf-8")
+            findings, _ = iwa.audit(root, {"units": []})
+            self.assertTrue(any(f.startswith("subcore_14.010_demo.md:5:") for f in findings))
+
+    def test_trace_implementation_owner_line_covers_a_definition_entry(self):
+        trace = "<details>\n<summary><strong>Trace</strong></summary>\n\n- Implementation owner: **CF-22.410** (*Beta rules*).\n\n</details>\n\n<br>\n\n"
+        text = core(f"Implementation: {LINK_A}.\n\n") + "\n##### Term\n\n" + trace + "- **Implementation routing:** governed by **CF-22.410** (*Beta rules*).\n"
+        findings, _ = run(text, ["CF-22.405"])
+        self.assertEqual(findings, [])
+
 
 if __name__ == "__main__":
     unittest.main()

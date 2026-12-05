@@ -72,7 +72,7 @@ flowchart TB
     %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     CH1["Articles XI–XII"]
-    C1["Article XI · Conscience, Expression, Silence, and Press<br/><br/>• Conscience and worldview<br/>• Expression<br/>• Right of silence<br/>• Press and journalistic activity"]
+    C1["Article XI · Conscience, Expression, Silence, and Press<br/><br/>• Conscience and worldview<br/>• Ordinary expression<br/>• Hard content<br/>• Right of silence<br/>• Press and journalistic activity"]
     C2["Article XII · Assembly, Association, and Cooperative Interaction<br/><br/>• Assembly, dissent, and peaceful protest<br/>• Non-imposition and consent<br/>• Collective harm boundary"]
     CH2["Articles XIII–XIV"]
     C3["Article XIII · Institutional Formation, Authority, and Practice<br/><br/>• Locks and holds on institutional authority<br/>• Institutional formation and business creation<br/>• Recertification for new material authority<br/>• Practice licenses and clearances"]
@@ -128,16 +128,21 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those who limit belief, speech, silence, or reporting must justify the limit and answer for any reach beyond it.
 - **Timeliness:** in remedy when conscience, expression, silence, or press rights are contested.
 
+*Article structure:*
+
+- **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*) states the freedom to believe;
+- **Article XI-B** (*Ordinary Expression*) states the freedom to speak;
+- **Article XI-C** (*Hard Content*) states when sexual, violent, and disturbing expression is protected and where that protection ends;
+- **Article XI-D** (*Right of Silence*) states the freedom not to speak; and
+- **Article XI-E** (*Press and Journalistic Activity*) states the freedom to report.
+
 *Article neighbors:*
 
-- **Structure:**
-  - **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*) states the freedom to believe;
-  - **Article XI-B** (*Expression*) states the freedom to speak;
-  - **Article XI-C** (*Right of Silence*) states the freedom not to speak; and
-  - **Article XI-D** (*Press and Journalistic Activity*) states the freedom to report.
 - **Consent and harm boundaries:** **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article.
 - **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering, dissent, and peaceful protest; this Article covers belief and speech.
-- **Publication:** Where publication is involved, the expression and press floors in **Article XI-B** (*Expression*) and **Article XI-D** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
+- **Publication:** Where publication is involved, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) is read with:
+  - the expression floors in **Article XI-B** (*Ordinary Expression*); and
+  - the press floors in **Article XI-E** (*Press and Journalistic Activity*).
 
 #### Article XI-A: Freedom of Conscience, Religion, and Comparable Worldview
 <details>
@@ -182,7 +187,7 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
   - Apply accommodation only where specified by applicable documents and where doing so remains consistent with **Chapter Three** Independent Definitions (**Substantive Fairness**) and **Article VI-C** (*Nondiscrimination*).
   - Accommodation does not exempt compliance with the rights of others, or with non-negotiable safety or ecological constraints.
 
-#### Article XI-B: Expression
+#### Article XI-B: Ordinary Expression
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -202,7 +207,6 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Expression](subcore_03.090_band_participation.md#expression) · [O](subcore_03.090_band_participation.md#expression) · [M](subcore_03.090_band_participation.md#expression-constitutional-a) · [A](subcore_03.090_band_participation.md#expression-constitutional-a) · [C](subcore_03.090_band_participation.md#expression-constitutional-c)
-- [Hard Content](subcore_03.090_band_participation.md#hard-content) · [O](subcore_03.090_band_participation.md#hard-content) · [M](subcore_03.090_band_participation.md#hard-content-a) · [A](subcore_03.090_band_participation.md#hard-content-a) · [C](subcore_03.090_band_participation.md#hard-content-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
@@ -212,35 +216,28 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
 
 <br>
 
-*In plain terms: every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.*
+*In plain terms: every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Sexual, violent, and disturbing expression is protected too, under **Article XI-C** (*Hard Content*). Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.*
 
 This Article sets out the expression floor and the limitation, anti-chilling, and scope disciplines that also govern press and assembly.
 
 **What is protected:**
 
-- **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too; see *Hard content is still expression* below.
+- **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too, as [hard content](subcore_03.090_band_participation.md#hard-content), under **Article XI-C** (*Hard Content*).
   - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XVIII** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XIX-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
   - Substrate-class exclusion from this floor is non-compliant under the Chapter Three definition of [*Sentience Non-Exclusion*](subcore_03.090_band_participation.md#sentience-non-exclusion).
-- **Hard content is still expression:** Three kinds of content — together, [hard content](subcore_03.090_band_participation.md#hard-content) — stay inside the expression floor when communicated as expression among sentients with capacity. For each, depicting or discussing something is not the same as doing it: the expression is protected, and the rules on the underlying conduct still apply.
-  - **Sexual or intimate expression:** protected as expression. Sexual contact, sexual services, recording or exposure of sentients, and exploitation remain governed by [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*).
-  - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying).
-  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and developing sentients are protected under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
-- **Audience routing for hard content:** Where any of these three kinds of content is directed at, or foreseeably reaches by default, developing sentients or comparably vulnerable audiences, labeling, routing, or access controls must satisfy **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline — **Necessity**, **Proportionality**, narrow tailoring, and least-restrictive-effective means — read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
-  - Adult-to-adult expression among sentients with capacity must not be erased under a developing-audience pretext.
-  - Survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
-
 **Limits on expression:**
 
 - **Limitations discipline:** Any limit on expression, press, or assembly must pass the tests in **Chapter Two §7.1** (*Limitation Discipline*), whether the limit falls under:
   - this Article;
-  - **Article XI-D** (*Press and Journalistic Activity*); or
+  - **Article XI-C** (*Hard Content*);
+  - **Article XI-E** (*Press and Journalistic Activity*); or
   - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*).
 
   The limit must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), drawn narrowly enough to catch only what it is aimed at, and the gentlest option that still works.
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
-- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-C** (*Right of Silence*)](#article-xi-c-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XIX-D** (*Duties to Give Facts*)](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts).
+- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-D** (*Right of Silence*)](#article-xi-d-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XIX-D** (*Duties to Give Facts*)](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts).
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
   - disproportionate surveillance;
   - burdensome authorization regimes;
@@ -267,9 +264,10 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 **How this Article fits with other rules:**
 
-- **What is left to implementation text:** Three Articles state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms:
-  - **Article XI-B** (*Expression*);
-  - **Article XI-D** (*Press and Journalistic Activity*); and
+- **What is left to implementation text:** Four Articles state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms:
+  - **Article XI-B** (*Ordinary Expression*);
+  - **Article XI-C** (*Hard Content*);
+  - **Article XI-E** (*Press and Journalistic Activity*); and
   - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*).
 
   Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
@@ -282,7 +280,67 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
   Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
-#### Article XI-C: Right of Silence
+#### Article XI-C: Hard Content
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and
+  - [§7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
+- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Hard Content](subcore_03.090_band_participation.md#hard-content) · [O](subcore_03.090_band_participation.md#hard-content) · [M](subcore_03.090_band_participation.md#hard-content-a) · [A](subcore_03.090_band_participation.md#hard-content-a) · [C](subcore_03.090_band_participation.md#hard-content-c)
+- [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) · [O](subcore_03.090_band_participation.md#consent-sexual) · [M](subcore_03.090_band_participation.md#consent-sexual-a) · [A](subcore_03.090_band_participation.md#consent-sexual-a) · [C](subcore_03.090_band_participation.md#consent-sexual-c)
+- [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability.md#harassment-and-bullying-c)
+
+</details>
+
+<br>
+
+*In plain terms: sexual, violent, and disturbing expression is still expression, and it is protected like ordinary expression. That protection holds only when any real sentient it shows agreed to its making and sharing, and only for those who chose to receive it; it ends when the content is used on purpose to harm someone. When it reaches children or other vulnerable audiences, it gets careful labeling and routing, not a blanket ban.*
+
+This Article sets out when sexual, violent, and disturbing expression is protected and where that protection ends. The expression floor, limitation discipline, and anti-chilling discipline of **Article XI-B** (*Ordinary Expression*) apply to hard content in full.
+
+**What is protected and where it ends:**
+
+- **Hard content is still expression:** Three kinds of content — together, [hard content](subcore_03.090_band_participation.md#hard-content) — stay inside the expression floor when communicated as expression among sentients with capacity, within the consent and harm limits in *Consent and harm limits on hard content* below. For each, depicting or discussing something is not the same as doing it: the expression is protected, and the rules on the underlying conduct still apply.
+  - **Sexual or intimate expression:** protected as expression. Sexual contact, sexual services, recording or exposure of sentients, and exploitation remain governed by [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*).
+  - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying).
+  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and developing sentients are protected under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- **Consent and harm limits on hard content:** Hard content keeps the protection above only within these limits.
+  - **Consent of those depicted:** Hard content that depicts or identifies a real sentient is protected only when it is made and shared with that sentient's consent. Shared beyond what that sentient agreed to, it loses hard-content protection.
+    - **Sexual or intimate depictions:** there is no exception. Consent is read under [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) and **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
+    - **Violent depictions and depictions that risk severe psychological harm:** journalism, comparable reportage, and survivor testimony about a real, identifiable sentient need not have that sentient's consent. A survivor's testimony about what was done to them does not need the consent of the sentient who did it. These follow instead:
+      - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*);
+      - **Article XI-E** (*Press and Journalistic Activity*); and
+      - the bar in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) on gratuitous intimate or irrelevant personal exposure.
+    - **Withdrawn consent:** Withdrawing consent, and what happens to hard content already shared, follow **Subcore 4-A** (*Data Types*):
+      - [Subcore 4-A §6.0](subcore_04.050_data_types.md#60-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
+      - [Subcore 4-A §10.8](subcore_04.050_data_types.md#108-type-y-yours) (*Type Y: Yours*), under which a work that identifies a sentient must also meet **Type I** requirements and **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
+      - [Subcore 4-A §10.9.1](subcore_04.050_data_types.md#1091-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
+      - [Subcore 4-A §10.10](subcore_04.050_data_types.md#1010-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.
+  - **Consent of those who receive it:** Hard content may be published openly with labeling or routing, but it must not be sent or pushed directly to a sentient who has not chosen to receive it. Unsolicited hard content is not protected as hard content.
+  - **Purpose of harm:** Protection ends where hard content is made, sent, or used for the express purpose of harming a sentient — for example to threaten, terrorize, humiliate, coerce, or take revenge — and the act is assessed as conduct under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability.md#cruelty), [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern. It must not be inferred from how disturbing the content is.
+  - **When protection ends:** the content falls back to the ordinary limits on expression in **Article XI-B** (*Ordinary Expression*) and to the conduct rules above. Losing hard-content protection does not by itself make the expression punishable beyond what those rules reach.
+- **Audience routing for hard content:** When hard content is aimed at developing sentients, such as children, or at similarly vulnerable audiences, or is likely to reach them by default, it may be labeled, routed, or placed behind access controls. Those controls must:
+  - be truly needed (**Necessity**);
+  - be no heavier than the risk they address (**Proportionality**);
+  - reach only the content and audiences at risk; and
+  - be the lightest measure that works.
+
+  These are the tests of **Chapter Two §7.1** (*Limitation Discipline*), read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+
+  - Adult-to-adult expression among sentients with capacity must not be erased under a developing-audience pretext.
+  - Survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
+  - Labeling and routing govern open publication. They do not make direct, unsolicited delivery acceptable; see *Consent and harm limits on hard content*.
+
+#### Article XI-D: Right of Silence
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -292,7 +350,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*); [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock); [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
-- Read with: **Article XI-B** (*Expression*), its mirror; **Article XIX-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+- Read with: **Article XI-B** (*Ordinary Expression*), its mirror; **Article XIX-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 </details>
 
 <details>
@@ -310,7 +368,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 *In plain terms: the freedom to speak includes the freedom not to. No sentient can be made to state or carry a belief, and no sentient can be made to give the words that would be used to punish them. Staying silent is never proof of guilt, and it is never a lie. Duties to give facts, set out in the next sub-Article, still stand, but a forum may require answers only after promising that the answers, and anything found through them, will never be used against the sentient who gave them.*
 
-This Article is the mirror of **Article XI-B** (*Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
+This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
 
 **What is protected:**
 
@@ -319,7 +377,7 @@ This Article is the mirror of **Article XI-B** (*Expression*). It sets out the f
 
 **Compelled speech:**
 
-- **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
+- **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Ordinary Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
   - **Facts are not covered:** a lawful duty to give facts under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
   - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the one permitted constitutional oath is the oath of office under [**Article XV-F**](#article-xv-f-oath-of-office) (*Oath of Office*), which asks for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
@@ -348,14 +406,14 @@ This Article is the mirror of **Article XI-B** (*Expression*). It sets out the f
 - **Inner life:** **Article VII-B** (*Self-Ownership of Mind*) protects inner states from being monitored or reconstructed. This Article protects a sentient's own words; together they close both ways of taking from a sentient what they have chosen not to say.
 - **Conflicts with other Articles:** resolve any conflict with another floor under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
-#### Article XI-D: Press and Journalistic Activity
+#### Article XI-E: Press and Journalistic Activity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
 - Downstream: **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting, and **Article XVIII** (*Info-Sphere Integrity*) info-sphere / epistemic integrity.
-- Read with: Chapter Three *Press and Journalistic Activity*, *Heightened Scrutiny*; **Article XI-B** (*Expression*).
+- Read with: Chapter Three *Press and Journalistic Activity*, *Heightened Scrutiny*; **Article XI-B** (*Ordinary Expression*).
 </details>
 
 <details>
@@ -381,8 +439,8 @@ This Article sets out heightened protection for journalistic activity and the cr
     - the **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
   - Press and journalistic activity are governed by function, not by credential or institutional status.
 - **Good-faith framing and critical reporting:** **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) good-faith and truthfulness standards govern publication within the scope of those standards. They must not be read to bar lawful critical reporting, investigative publication, satire, or dissent.
-  - Where **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and this Article or **Article XI-B** (*Expression*) interact, the lawful critical-reporting floor controls against read-ups that would convert good-faith standards into a shield against criticism.
-- **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Expression*)](#article-xi-b-expression) apply to press and journalistic activity in full.
+  - Where **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and this Article or **Article XI-B** (*Ordinary Expression*) interact, the lawful critical-reporting floor controls against read-ups that would convert good-faith standards into a shield against criticism.
+- **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression) apply to press and journalistic activity in full.
 
 ### Article XII: Assembly, Association, and Cooperative Interaction
 
@@ -425,13 +483,15 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** associations and institutions must answer for imposition, harassment, collective harm, or exploitation that defeats cooperative protections.
 - **Timeliness:** in remedy when association, consent, or harm-boundary rights are contested.
 
+*Article structure:*
+
+- **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) states the freedom to gather, dissent, and protest peacefully.
+- These Articles state the consent and harm boundaries that apply to that freedom, to the freedoms in **Article XI** (*Conscience, Expression, Silence, and Press*), and to the freedoms in **Article XIII** (*Institutional Formation, Authority, and Practice*):
+  - **Article XII-B** (*Non-Imposition and Consent in Association*); and
+  - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
+
 *Article neighbors:*
 
-- **Structure:**
-  - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) states the freedom to gather, dissent, and protest peacefully.
-  - These Articles state the consent and harm boundaries that apply to that freedom, to the freedoms in **Article XI** (*Conscience, Expression, Silence, and Press*), and to the freedoms in **Article XIII** (*Institutional Formation, Authority, and Practice*):
-    - **Article XII-B** (*Non-Imposition and Consent in Association*); and
-    - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
 - **Belief and speech:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the freedoms to believe, speak, stay silent, and report.
 - **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
@@ -450,7 +510,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
 - Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
-- Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Expression*).
+- Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 
 <details>
@@ -514,7 +574,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
   Declining to obey a restriction that is itself unconstitutional is not a violation at all, and no consequence may attach to it. Conduct outside these conditions falls under the separable-conduct rule above.
 - <a id="xi-d-limits-on-protest"></a>**Limits on protest:**
-  - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Expression*)](#article-xi-b-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
+  - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
   - Emergency measures under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
 
 **Protection from consequences and pretext:**
@@ -537,7 +597,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 **How this Article fits with other rules:**
 
-- **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Expression*)](#article-xi-b-expression) apply to assembly, dissent, and protest in full.
+- **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression) apply to assembly, dissent, and protest in full.
 
 #### Article XII-B: Non-Imposition and Consent in Association
 <details>
@@ -556,13 +616,12 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 - [Harm](subcore_03.070_band_accountability.md#harm) · [O](subcore_03.070_band_accountability.md#harm) · [M](subcore_03.070_band_accountability.md#harm-a) · [A](subcore_03.070_band_accountability.md#harm-a) · [C](subcore_03.070_band_accountability.md#harm-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Feasibility](subcore_03.070_band_accountability.md#feasibility) · [O](subcore_03.070_band_accountability.md#feasibility) · [M](subcore_03.070_band_accountability.md#feasibility-a) · [A](subcore_03.070_band_accountability.md#feasibility-a) · [C](subcore_03.070_band_accountability.md#feasibility-c)
 
 </details>
 
 <br>
 
-*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
+*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
 
 This Article sets out the floors for non-imposition and consent in association:
 
@@ -581,9 +640,12 @@ This Article sets out the floors for non-imposition and consent in association:
   - It scales to **Materiality**, dependency, and role.
 - **Informed consent in association:** All cooperative ventures — economic, social, or creative — must be entered into through informed and voluntary consent for the specific association.
   - The terms of conjoined efforts must be transparent and auditable.
-  - Participation must remain revocable without unjustified penalty where **Feasibility** permits under **Chapter Three**.
-- **No surrender of rights through general terms:** No system or institution may require a sentient to give up or waive a right as part of its general terms of service, user agreement, or similar standard terms, or as the price of using it.
-  - Accepting those terms is not consent to the surrender. Licensing or sharing something of one's own needs its own separate, informed consent under **Chapter Three** (*Consent*), not bundled with access.
+- **Freedom to leave:** A sentient may leave any association, group, or cooperative venture they belong to, formal or informal, whether or not it has written terms. No association may be formed or run so that its members cannot leave.
+  - Leaving may not be met with retaliation, loss of rights, or penalties beyond settling obligations fairly incurred before leaving.
+  - Leaving does not end duties owed to dependents under **Article VIII** (*Family, Care, and Developing Sentients*), or the duties of an office until it is handed over.
+  - Where leaving an association also means leaving a system, **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) applies.
+- **No surrender of rights through general terms:** No system, institution, or association may require a sentient to give up or waive a right as part of its general terms of service, user agreement, membership rules, or similar standard terms, or as the price of using it or belonging to it.
+  - Agreeing to those terms, by clicking "I agree" or by joining, does not count as giving up a right. A sentient who licenses or shares something of their own, such as their work, data, or likeness, must agree to that separately and knowingly under **Chapter Three** (*Consent*). That agreement cannot be folded into the terms they accept to get access or to join.
   - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Four §6.2](core_24.000_expansion_supremacy.md#62-preserved-internal-review-pathways) (*Preserved Internal Review Pathways*) and may be anti-constitutional misconduct under [Subcore 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (*Rights-Floor Waivers and Unconstitutional Contract Terms*).
 
 #### Article XII-C: Collective Harm Boundary and Enforcement Interface
@@ -625,21 +687,21 @@ This Article sets out where collective harm begins and how strictly that boundar
     - pollution or ecological degradation of the environment (**Article I-A** (*Environmental Preconditions and Ecological Integrity*));
     - damage to the shared info-sphere (**Article XVIII** (*Info-Sphere Integrity*), with **Article XIX-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
     - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings, under:
-      - **Article XII-B** (*Non-Imposition and Consent in Association*);
-      - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness; and
-      - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay.
+      - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness;
+      - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay; and
+      - **Article XII-B** (*Non-Imposition and Consent in Association*).
 - **Hostile environment threshold:** Cumulative patterned conduct that makes an associational, institutional, dependency, or comparable cooperative environment materially degrading to affected sentients crosses the **Collective Harm Boundary** even where no single act, in isolation, would.
   - The substantive test routes to:
-    - **Article XII-B** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*);
-    - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity; and
-    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*.
+    - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity;
+    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*; and
+    - **Article XII-B** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*).
   - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three**.
   - Formal-rule compliance, neutral-form policy, or absence of a single identifiable originating act does not defeat the threshold where cumulative effect, pattern, or designed conditions supply the material-impact pathway under **Chapter Three**.
 - **Strictness levels (dependency, exit cost, power asymmetry):** The hostile-environment threshold tightens as any of the following escalate:
   - dependency on the environment for survival, education, participation, or access to the floors of:
     - **Article III-A** (*Survival*);
-    - **Article IV-A** (*Equal Educational Access*); or
-    - **Article III-C** (*Labor and Economic Floor*);
+    - **Article III-C** (*Labor and Economic Floor*); or
+    - **Article IV-A** (*Equal Educational Access*);
   - practical exit cost — including captive-channel structure, foreseeable retaliation, and absence of comparable alternatives;
   - power asymmetry between originators and affected sentients, read with **Article X-A** (*Agency and Freedom from Manipulation*) and **Chapter Two §11** (*Market Structure*) non-concentration discipline.
   
@@ -661,7 +723,7 @@ This Article sets out where collective harm begins and how strictly that boundar
 
 <br>
 
-*In plain terms: **Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.*
+*In plain terms: **Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a check that a large institution is ready for its risks before it starts operating, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.*
 
 This Article states **constitutional floors** for forming and running institutions and enterprises under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -675,14 +737,18 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those who impose a gate, wait, or license must justify it and answer for any reach beyond it.
 - **Timeliness:** in remedy when formation, authority, or practice rights are contested.
 
+*Article structure:*
+
+- **Article XIII-A** (*Locks and Holds on Institutional Authority*) states the only gates on the right stated next;
+- **Article XIII-B** (*Institutional Formation and Business Creation*) states the right to form and run institutions and enterprises;
+- **Article XIII-C** (*Recertification for New Material Authority*) states a wait for new material authority; and
+- **Article XIII-D** (*Practice Licenses and Practice Clearances*) states further requirements for named acts.
+
 *Article neighbors:*
 
-- **Structure:**
-  - **Article XIII-A** (*Locks and Holds on Institutional Authority*) states the only gates on the right stated next;
-  - **Article XIII-B** (*Institutional Formation and Business Creation*) states the right to form and run institutions and enterprises;
-  - **Article XIII-C** (*Recertification for New Material Authority*) states a wait for new material authority; and
-  - **Article XIII-D** (*Practice Licenses and Practice Clearances*) states further requirements for named acts.
-- **Consent and harm boundaries:** **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Silence, and Press*) and **Article XII** (*Assembly, Association, and Cooperative Interaction*).
+- **Consent and harm boundaries:** These Articles apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Silence, and Press*) and **Article XII** (*Assembly, Association, and Cooperative Interaction*):
+  - **Article XII-B** (*Non-Imposition and Consent in Association*); and
+  - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
 - **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
 
 #### Article XIII-A: Locks and Holds on Institutional Authority
@@ -734,38 +800,22 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Lock on the Operating Party itself:**
 
-- **Who:** an Operating Party under a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks), or an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it, or a [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), with its successors, controlled entities, and nominee- or shell-held entities.
+- **Who:** an Operating Party under any of these locks, with its successors, controlled entities, and nominee- or shell-held entities:
+  - a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks);
+  - an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it; or
+  - a [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks).
 - **What is barred:** what the lock's gated pathway names. A dissolved Operating Party may not come back under any name or form, and no sentient may take or exercise authority in one that does.
 - **When it ends:** as the lock's entry states. A dissolution lock is permanent only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm.
 
 **Successors:**
 
-- <a id="what-counts-as-a-successor"></a>**What counts as a successor:** an Operating Party shown on verified facts to meet at least one of these. For a lock on the Operating Party itself, only the first applies.
-  - **It carries on the locked authority:** it serves the same function or protected subjects as the institution or enterprise the lock concerns, and takes over a material part of its assets, dependents, staff, data, contracts, or control.
-  - **It is held open for the sentient:** it is arranged so that the sentient can direct it now or take authority in it later, such as by a nominee, option, veto, appointment right, debt, or promise, and that authority is within the lock's gated pathway.
-- **What is not enough:** being in the same trade or field, or hiring former colleagues, by itself. Where the locked sentient has no authority and no arrangement to gain any, one that a forum order creates or approves, an arm's-length buyer, and a workers' cooperative formed by the workers are not successors.
-- **Forming one despite the lock:** this is evasion of the lock, with the consequences in [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). The successor is not closed for that reason.
-- **Forming one before the lock:** forming a successor after the sentient has notice of the case that leads to the lock counts as forming it despite the lock, once the lock attaches.
-- **Helping a locked sentient form one:** anyone who knowingly forms a successor for a locked sentient evades the lock too. So does anyone who forms one for the sentient knowing of the case that leads to the lock, once the lock attaches.
+- <a id="what-counts-as-a-successor"></a>**What counts as a successor:** as [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors) states, including what is not enough and who evades a lock by forming one.
 
 **Protections on all three gates:**
 
 - **What stays open:**
-  - **Others are free:** a gate never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
-    - forming or running it;
-    - joining or working in it; or
-    - being served by it.
-
-    This does not protect helping a locked sentient form a successor.
-  - **Forming stays open:** subject to **Article XIII-B** (*Institutional Formation and Business Creation*), a gate never bars forming an Operating Party that:
-    - is not a successor;
-    - no lock on an Operating Party reaches; and
-    - a Risk Authority Standing Lock does not bar the sentient from forming.
-
-    Forming one does not lift a gate.
-  - **Services go on, with one exception:**
-    - **If the Operating Party is not dissolved:** it goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This includes one under an Anti-Constitutional Trust Lock: a new lawful holder is enough for it to go on, although the lock still bars what its gated pathway names.
-    - **If the Operating Party is dissolved:** while its lock stands, it does not go on, under any holder or interim steward. The receiver or successor that its dissolution order names may carry its services forward.
+  - others' freedom to form, run, join, work in, and be served by an Operating Party, and the sentient's own right to form one that is not a successor, as **Article XIII-B** (*Institutional Formation and Business Creation*) states under [*What a gate leaves open*](#what-a-gate-leaves-open); and
+  - the services an Operating Party gives, as [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) states.
 - **What a gate may not do:**
   - **Reach too far:** apart from forming a successor, and apart from a Risk Authority Standing Lock, which reaches the positions and activity it names in any Operating Party, a gate on a sentient reaches only authority held through:
     - the institution or enterprise concerned, or another one that the lock names;
@@ -793,10 +843,10 @@ Every sentient has the right to form and run institutions and enterprises, which
 - Read with: Chapter Three
   - [*Assembly, collective organization, and institutional formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation), including its
   - [creation-rights limits](subcore_03.090_band_participation.md#creation-rights-limits);
-  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) for the three narrow gates;
-  - [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*)](#article-xii-a-assembly-dissent-and-peaceful-protest) for gathering and association;
   - [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) for worker organizing;
+  - [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*)](#article-xii-a-assembly-dissent-and-peaceful-protest) for gathering and association;
   - [**Article XII-B** (*Non-Imposition and Consent in Association*)](#article-xii-b-non-imposition-and-consent-in-association);
+  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) for the three narrow gates;
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
   - **CI-12.210 §4** (*Dissolution*);
@@ -817,11 +867,25 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
+- [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
+- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
+
+</details>
 <br>
 
-*In plain terms: anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may apply to an institution's new material authority (**Article XIII-C** (*Recertification for New Material Authority*)) and to certain risky acts (**Article XIII-D** (*Practice Licenses and Practice Clearances*)).*
+*In plain terms: anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules, listed below, may apply to an institution's new material authority and to certain risky acts.*
 
-The three narrow gates on this right are in [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority). [**Article XIII-C** (*Recertification for New Material Authority*)](#article-xiii-c-recertification-for-new-material-authority) states a wait for new material authority, and [**Article XIII-D** (*Practice Licenses and Practice Clearances*)](#article-xiii-d-practice-licenses-and-practice-clearances) states two further requirements for named acts. This Article sets out the right to form institutions and enterprises, the authentic-formation condition, and its limits:
+Three neighboring Articles limit this right:
+
+- [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) states the three narrow gates on it;
+- [**Article XIII-C** (*Recertification for New Material Authority*)](#article-xiii-c-recertification-for-new-material-authority) states a wait for new material authority; and
+- [**Article XIII-D** (*Practice Licenses and Practice Clearances*)](#article-xiii-d-practice-licenses-and-practice-clearances) states two further requirements for named acts.
+
+This Article sets out the right to form institutions and enterprises, the authentic-formation condition, and its limits:
 
 **The right and its condition:**
 
@@ -852,22 +916,49 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
   - discrimination in access to capital, fiscal tools, infrastructure, or legal recognition that comparable institutions or enterprises can get; or
   - authorization rules whose main effect is to protect incumbents against new or competing forms.
   
-  Retaliation, surveillance, or targeting of founders and participants is also non-compliant. Apart from the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), and the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*) and the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*), no gate of any kind may stand on forming or operating an institution or enterprise, and no sentient needs a license or clearance before forming or running one.
-- **Readiness for risks is not a gate on forming:** An Operating Party that needs a System Charter or Institutional Charter states in it the material harms reasonably foreseeable from the authority it claims and its plan for them ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 12). A missing or weak plan is a defect to log and correct, and it does not stop anyone from forming or running one. Where the facts meet the test for an Interim Hold or interim protection, those apply on their own terms.
-- **Any other limit must be justified:** Any other limit, and each of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), the recertification wait in **Article XIII-C** (*Recertification for New Material Authority*), and the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*), must satisfy [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline): necessary, proportionate, reversible where possible, and subject to oversight.
+  Retaliation, surveillance, or targeting of founders and participants is also non-compliant. Apart from the following, no gate of any kind may stand on forming or operating an institution or enterprise, and no sentient needs a license or clearance before forming or running one:
+  - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the readiness wait before an Institution of Class A, B, or C begins operations, under *Planning for risks is not a gate on forming* below, which never stands on forming;
+  - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
+  - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
+- **Planning for risks is not a gate on forming:** Forming and getting ready always stay open, including acquiring, installing, and testing equipment. An Institution must have a reasonable plan for its risks, scaled to its class and to the harm at stake, before it begins to exercise material authority over others. In Class A, B, or C it waits until a forum finds the plan adequate, and silence never counts as approval. This wait is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*). A plan found to fall short, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed can be grounds for dissolution, ordered only by a forum and only where lighter measures would not protect others. [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations) sets out the rules, and [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 12) says what the plan states.
+- **Any other limit must be justified:** Any other limit must satisfy [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline): necessary, proportionate, reversible where possible, and subject to oversight. So must each of these:
+  - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the readiness wait before operations above;
+  - the recertification wait in **Article XIII-C** (*Recertification for New Material Authority*); and
+  - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
+
+<a id="what-a-gate-leaves-open"></a>
+**What a gate leaves open:**
+
+- **Others are free:** a gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*) never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
+  - forming or running it;
+  - joining or working in it; or
+  - being served by it.
+
+  This does not protect helping a locked sentient form a successor ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)).
+- **Forming stays open:** subject to the authentic-formation condition above, a gate never bars forming an Operating Party that:
+  - is not a successor;
+  - no lock on an Operating Party reaches; and
+  - a Risk Authority Standing Lock does not bar the sentient from forming.
+
+  Forming one does not lift a gate.
 
 **Related rights and implementation:**
 
 - **Related rights:**
   - gathering and association are covered by **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
   - organizing workers within existing productive systems is covered by [Collective Organization](subcore_03.090_band_participation.md#collective-organization) under **Article III-C** (*Labor and Economic Floor*); and
-  - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), the stakeholder rights in **Articles X-C** (*Stakeholder Role and Participation Rights*) and **XIV** (*Stakeholder System Participation, Representation, and Due Process*) apply to it.
-- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and dissolution route, under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline, to:
-  - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*);
-  - [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
-  - [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*).
+  - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), these stakeholder rights apply to it:
+    - **Article X-C** (*Stakeholder Role and Participation Rights*); and
+    - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*).
+- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and the dissolution route are left to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
 
-  No implementation text may be read to narrow this right beyond the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), and the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*) and the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
+  No implementation text may be read to narrow this right beyond:
+  - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the readiness wait before operations under *Planning for risks is not a gate on forming* above;
+  - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
+  - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 
 #### Article XIII-C: Recertification for New Material Authority
 <details>
@@ -878,10 +969,14 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation), and
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
 - Read with:
-  - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right this wait must not narrow;
-  - [Article XIII-A](#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) for the three narrow gates, which this wait is not; and
+  - [Article XIII-A](#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) for the three narrow gates, which this wait is not;
+  - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right this wait must not narrow; and
   - [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document) (5.000 §9.1) for the amendment that adds new material authority.
-- Downstream: [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority).
+- Downstream:
+  - [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority);
+  - [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority);
+  - [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority); and
+  - [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority).
 </details>
 
 <details>
@@ -899,58 +994,25 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
 
 [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) states the right to form and run institutions and enterprises. This Article sets out one wait, for new material authority. It is not a gate on forming or running one:
 
-**Recertification wait for new material authority:** An Institution that decides to take on new material authority waits to exercise it until its recertification has cleared that authority. This is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), and it is not a gate on forming or running an Operating Party. It attaches to one act, the exercise of named new authority, and it adds nothing to who may form or hold authority in an Operating Party. It may stand only where all of the following hold:
-
-**How it connects to the Institutional Charter:**
-
-- **The Institutional Charter states the authority:** an Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) says in public what it claims authority to do. Authority that its Institutional Charter and current Institutional Certification Record do not cover is new.
-- **An amendment adds new authority:** an Institution takes on new material authority by a material amendment of its Institutional Charter, under [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document).
-- **The notice opens the recertification:** the notice of that amendment goes to the lead forum and opens the recertification. Where the Institution has no Institutional Certification Record yet, it opens a first certification limited to the new authority. Affected sentients are told at the notice and may put risks to the forum before it decides.
-- **Publishing is not exercising:** amending and publishing the Institutional Charter does not by itself let the Institution exercise the new authority. Exercising it without the notice, or before it is cleared, is practice outside the Institutional Charter.
+**Recertification wait for new material authority:** An Institution that decides to take on new material authority waits to exercise it until its recertification has cleared that authority. This is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*), and it is not a gate on forming or running an Operating Party. It attaches to one act, the exercise of named new authority, and it adds nothing to who may form or hold authority in an Operating Party. [Subcore 9-E §3.2 Recertification for New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#32-recertification-for-new-material-authority) sets out the procedure, and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) its guarantees.
 
 **What waits:**
 
-- **New and material:** The authority is over others, is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) and current Institutional Certification Record. [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) defines it, and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) sets out the recertification it opens.
+- **New and material:** The authority is over others, is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) and current Institutional Certification Record. The Institution takes it on by amending its Institutional Charter, and publishing the amendment does not by itself let it exercise the authority. [Subcore 9-E §3.1 What Counts as New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) defines it.
 - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
 - **Only that authority waits:** The Institution keeps forming, publishing its Institutional Charter, and running everything it already does. The wait never stops anyone from forming, running, joining, working in, or being served by an Operating Party, and it never bars a sentient from forming a different Operating Party.
 
 **How the authority is cleared:**
 
-- **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of the blockers in [Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority), and a certification condition tied to the blocker could not contain it.
-- **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified.
-- **If it is not cleared:** The Institution does not exercise the authority and may apply again. Not clearing it is not by itself a denial or revocation of the status the Institution holds for what it already does.
-- **Checked at first use:** The moment the new authority is claimed or put into use, a verification at use confirms that its clearance is in force, that it covers what is claimed, and that its certification conditions are met.
-
-**What can block clearance:**
-
-- **Six blockers:** only these six, stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority):
-  - **Misaligned authority:** it would violate a Constitutional Constraint or a Rights Floor protection, or the evaluations find a certification defect in it;
-  - **No accountability:** no accountable office, or no independent route that can reach it;
-  - **Unresolved misalignment:** a current misalignment bears on it, and the Institution is not willing or able to correct it;
-  - **Concealment:** the notice or showing is false, fabricated, or materially concealed;
-  - **Concentration of power:** it would concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure); and
-  - **Not ready for the risks:** the Institution lacks any part of the readiness stated under *How its risks are handled*.
-- **Never blockers:** Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
-
-**How its risks are handled:**
-
-[Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) states these rules in full.
-
-- **Readiness:** In proportion to the Institution's class and to the harm at stake, there is a credible assessment of the material harms foreseeable from the authority, a plan to prevent, detect, contain, and repair them, a way to stop it or hand it over, and the capacity to carry it.
-- **Irreversible or catastrophic harm:** Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
-- **Unorthodox risk plans:** A plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny. It is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over ([Subcore 9-E §3.4.3 Unorthodox Risk Plans](subcore_09.050_new_material_authority_system_reopening.md#343-unorthodox-risk-plans)). Being unorthodox is never by itself a blocker.
-- **Checked in practice:** From the moment the authority is claimed or put into use, the forum checks whether the plan for the risks works in practice. Where the plan does not work, the forum adds or tightens certification conditions, or reopens review.
-
-**Time, automation, and burden:**
-
-- **If the forum is silent:** Except where *Irreversible or catastrophic harm* and *Unorthodox risk plans* above say otherwise, if the forum gives no official response by the intake target of the matching tier, the authority is cleared for the time being. That is a forum defect, and the request goes to another forum in the same family.
+- **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of six blockers that a certification condition could not contain ([Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority)). Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
+- **Ready for the risks:** One blocker is that the Institution is not ready for the risks of the authority: in proportion to its class and to the harm at stake, it needs a credible assessment of those risks, a plan for them, a way to stop or hand over, and the capacity to carry it out ([Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)).
+- **Silence and grave risk:** If the forum is silent past its deadline, the authority is cleared for the time being, the delay is a forum defect, and the request goes to another forum in the same family. Silence never approves an unorthodox risk plan, and it does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
 - **On the clock:** The recertification runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
-- **Automated clearance:** The notice, the coverage check, and the screen for blockers are automated wherever feasible ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)). An automated screen may clear the authority, and a sentient reviewer in the forum confirms the clearance for Classes A, B, and C. A refusal to clear always needs a sentient reviewer in the forum.
-- **Same terms, as light as the class allows:** The wait applies on the same terms to every Institution of a class. Its cost and depth follow [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). It may not be used to shut out new or smaller Institutions or to protect incumbents.
 
 **Safeguards:**
 
 - **Burden:** The party that keeps the wait bears the burden of showing that the authority is new and material.
+- **Same terms, as light as the class allows:** The wait applies on the same terms to every Institution of a class. Its cost and depth follow [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). It may not be used to shut out new or smaller Institutions or to protect incumbents.
 - **What it may not touch:** The wait may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
 - **Whom they protect:** These safeguards protect sentients from the wait. They are not a ground for an Institution to exercise new authority early.
 
@@ -980,6 +1042,8 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
 </details>
 
 <br>
+
+Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal).
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 
@@ -1082,8 +1146,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Two governance layers:** [Governance](subcore_03.070_band_accountability.md#governance) in **Chapter Three** covers:
   - (1) the **Constitutional Contract Layer** — who may govern, by what legitimacy mechanism, and on what durable terms ([Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)); and
   - (2) **Stakeholder System Participation** — materially rights-affecting decisions within structures, rules, and processes already authorized for a specified system, institution, or bounded decision domain.
-- **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by:
-  - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) — this Article;
+- **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
   - **Article X-B** (*Governance Participation and Voting Entitlement*); and
   - **Article X-C** (*Stakeholder Role and Participation Rights*).
 - **Foundational voting preserved:** That domain layer is not a substitute for equal-weight rules at the authorization layer (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility)).
@@ -1329,7 +1392,11 @@ This sub-Article sets out the structural safeguards for the covered bodies named
   - collusion;
   - structural capture.
 
-  Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates **Articles XI** (*Conscience, Expression, Silence, and Press*), **XII** (*Assembly, Association, and Cooperative Interaction*), **XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and **XVIII** (*Info-Sphere Integrity*).
+  Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates:
+  - **Article XI** (*Conscience, Expression, Silence, and Press*);
+  - **Article XII** (*Assembly, Association, and Cooperative Interaction*);
+  - **Article XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
+  - **Article XVIII** (*Info-Sphere Integrity*).
 - **Separated duties:** [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*) sets the floor for keeping duties apart on every materially binding act:
   - distinct seats to start, approve, record, and challenge the act ([§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
   - independence from whoever controls the actor ([§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)).
@@ -1403,10 +1470,10 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with:
-  - [Article XV-A](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
-  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
-  - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
+  - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
+  - [Article XV-A](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
   - [Article XVI-E](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*),
@@ -1532,9 +1599,9 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
 - Read with:
-  - [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
+  - [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVI-E](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*); and
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*) and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*).
@@ -1572,7 +1639,7 @@ This sub-Article applies to influence contact under [Article XV-B](#article-xv-b
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
 - Downstream: [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out); [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
-  - [Article XI-C](#article-xi-c-right-of-silence) (*Right of Silence*), whose *No oaths of belief* provision makes this oath the one permitted constitutional oath, apart from an oath or affirmation to tell the truth when giving facts; and
+  - [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), whose *No oaths of belief* provision makes this oath the one permitted constitutional oath, apart from an oath or affirmation to tell the truth when giving facts; and
   - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 </details>
 
@@ -1605,7 +1672,7 @@ This sub-Article sets the oath that ties every public office to this Constitutio
 
 **What enforcers add:**
 
-- **Added promises:** an enforcer's oath also promises to respect the rights of every sentient they act on, including the right of silence under [Article XI-C](#article-xi-c-right-of-silence) (*Right of Silence*), and to use the least force and restriction that will do the job, under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- **Added promises:** an enforcer's oath also promises to respect the rights of every sentient they act on, including the right of silence under [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), and to use the least force and restriction that will do the job, under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - **Systems used in enforcement:** a system cannot take an oath. The sentient who directs a system in an enforcement act, and the [Operating Party](subcore_03.085_band_oversight.md#operating-party) that deploys it, have each taken the oath and answer for what the system does.
 
 **Acts before the oath:**

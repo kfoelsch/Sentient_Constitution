@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
-"""Tests for REF-DENSITY-01 (three or more cross-references in one sentence)."""
+"""Tests for REF-DENSITY-01 (three or more cross-references in one sentence or two adjacent ones)."""
 
 from __future__ import annotations
 
 import unittest
 
-from reference_density_audit import scan_text, sentence_refs
+import argparse
+import contextlib
+import io
+import tempfile
+from pathlib import Path
+
+from reference_density_audit import SPREAD_REASON, report, scan_text, sentence_refs
 
 
 class ReferenceDensityTests(unittest.TestCase):
@@ -30,9 +36,37 @@ class ReferenceDensityTests(unittest.TestCase):
     def test_two_references_pass(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Read **Article VI-A** (*Dignity*) and **Article VI-C** (*Nondiscrimination*)."), [])
 
-    def test_counts_per_sentence(self) -> None:
-        line = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It also follows **Article VI-C** (*C*)."
+    def test_references_spread_across_adjacent_sentences_flag(self) -> None:
+        line = (
+            "The three narrow gates on this right are in **Article XIII-A** (*Locks*). "
+            "**Article XIII-C** (*Recertification*) states a wait, and **Article XIII-D** (*Practice*) "
+            "states two further requirements. This Article sets out the right:"
+        )
+        findings = scan_text("core_x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].reason, SPREAD_REASON)
+        self.assertEqual(findings[0].count, 3)
+
+    def test_spread_is_reported_once_per_line(self) -> None:
+        line = (
+            "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It also follows **Article VI-C** (*C*). "
+            "And **Article VI-D** (*D*) and **Article VI-E** (*E*)."
+        )
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
+    def test_spread_needs_a_reference_in_each_sentence(self) -> None:
+        line = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It is plain. It also follows **Article VI-C** (*C*)."
         self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_spread_does_not_cross_lines(self) -> None:
+        text = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*).\n\nIt also follows **Article VI-C** (*C*).\n"
+        self.assertEqual(scan_text("core_x.md", text), [])
+
+    def test_crowded_sentence_is_not_also_reported_as_spread(self) -> None:
+        line = "It follows **Article VI-A** (*A*), **Article VI-B** (*B*), and **Article VI-C** (*C*). See **Article VI-D** (*D*)."
+        findings = scan_text("core_x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].reason, "")
 
     def test_section_cites_and_ids(self) -> None:
         refs = sentence_refs("See Chapter Two §7.1, Subcore 10-D §3.2, and CI-4.240 for the rule.")
@@ -112,6 +146,48 @@ class ReferenceDensityTests(unittest.TestCase):
 
     def test_inline_code_does_not_count(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Use `Article VI-A`, `Article VI-B`, and `Article VI-C` as keys."), [])
+
+
+class ReferenceDensityBaselineTests(unittest.TestCase):
+    CROWDED = (
+        "- It does not narrow **Article VI-A** (*Dignity and Equal Moral Standing*), "
+        "**Article VI-C** (*Nondiscrimination*), or **Article VII** (*Self-Ownership*).\n"
+    )
+    OTHER = (
+        "- It is read with **Article IX-A** (*Likeness*), **Article IX-B** (*Data*), "
+        "and **Article IX-C** (*Publication*).\n"
+    )
+
+    def _args(self, **kw):
+        base = dict(paths=None, ignore_baseline=False, strict=False, advisory=False,
+                    write_baseline=False, limit=0)
+        base.update(kw)
+        return argparse.Namespace(**base)
+
+    def _run(self, root, text, **kw):
+        findings = scan_text("core_x.md", text)
+        with contextlib.redirect_stdout(io.StringIO()):
+            return report(root, findings, self._args(**kw))
+
+    def test_baseline_is_shrink_only(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.assertEqual(self._run(root, self.CROWDED, write_baseline=True), 0)
+            # an old finding in the baseline passes
+            self.assertEqual(self._run(root, self.CROWDED), 0)
+            # a new crowded sentence fails even with the baseline
+            self.assertEqual(self._run(root, self.CROWDED + self.OTHER), 1)
+            # fixing the old finding leaves a stale entry, which fails until the baseline shrinks
+            self.assertEqual(self._run(root, "- Fixed.\n"), 1)
+            self.assertEqual(self._run(root, "- Fixed.\n", write_baseline=True), 0)
+            self.assertEqual(self._run(root, "- Fixed.\n"), 0)
+
+    def test_strict_ignores_the_baseline(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._run(root, self.CROWDED, write_baseline=True)
+            self.assertEqual(self._run(root, self.CROWDED, strict=True), 1)
+            self.assertEqual(self._run(root, self.CROWDED, strict=True, advisory=True), 0)
 
 
 if __name__ == "__main__":

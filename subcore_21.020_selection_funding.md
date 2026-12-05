@@ -37,7 +37,7 @@ A funding rule protects a selection only if it is hard to get around. If adopter
     - [Flourishing](core_00.000_preamble.md#flourishing): those who govern answer to the sentients they serve, not to their funders;
     - [Continuity](core_00.000_preamble.md#continuity): outcome review catches new channels of influence before they entrench;
 - Chapter Four Articles:
-  - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*);
+  - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*).
 
 <a id="3-disclosure-register-and-protected-identity-route"></a>

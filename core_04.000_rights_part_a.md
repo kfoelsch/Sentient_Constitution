@@ -198,8 +198,8 @@ Unless a more specific article supplies a different rule, recurring issues route
 **Rights floors and supply**
 - **Survival essentials and keeping them accessible**
   - **Article III-A** (*Survival*) — the floor for food, water, shelter, and what you need to keep going
-  - **Article XXII-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
   - **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XIX** (*Audit, Transparency, and Independent Verification*) — for challenging a decision or auditing how essentials are being delivered
+  - **Article XXII-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
 - **System alignment certification** — [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification); [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 **Verification and remedy**
@@ -243,7 +243,7 @@ The Rights Floor is the same for every sentient, including one with a verified v
 - **What a lock may close:** a gated pathway, meaning a role, an authority, or a form of participation that a sentient may be kept from because of a verified risk. A gated pathway is not itself a Rights-Floor minimum.
   - A lock may close a gated pathway only when that gated pathway is tied to the verified risk.
   - Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
-  - Expression is not a gated pathway. Where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, or gaslighting, a lock may bar only that conduct, on the terms in [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*).
+  - Expression is not a gated pathway. Where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, or gaslighting, a lock may bar only that conduct, on the terms in [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*).
 - **What a liberty restriction requires:** detention, imprisonment, suspension, and comparable restrictions are not locks. They limit freedom and movement themselves, which this chapter protects, so they are allowed only on the floors in [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*):
   - a verified danger that makes the restriction necessary for containment or safety, and the full process protections owed before liberty is restricted;
   - the least restrictive measure that works, with explicit duration limits, a review schedule, and conditions for restoring liberty;
@@ -1268,7 +1268,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Institutional guarantees and dependent systems:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites. Those guarantees may also be used to secure education. They may not be used to defeat any floor in this Article. Some systems that sentients significantly depend on control access to education. They may supply it, set its price, host it, or cut it off. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
-- **Equal standing:** **Articles VI-A** (*Dignity and Equal Moral Standing*) and **VI-C** (*Nondiscrimination*) apply jointly where enforcement is at issue.
+- **Equal standing:** These apply jointly where enforcement is at issue:
+  - **Article VI-A** (*Dignity and Equal Moral Standing*); and
+  - **Article VI-C** (*Nondiscrimination*).
 
 #### Article IV-A: Equal Educational Access
 <details>
@@ -1304,7 +1306,10 @@ This Article sets out what education is for, the equal-access floor, and its lim
   - take part in governance under this Constitution and in the systems where they hold a [stakeholder role](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights); and
   - reduce avoidable harm.
 - **Equal access and accessibility:** The fair-access and accessibility principles in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education) apply to both admission and progress in education, including disability accommodations and support for differences in how learners sense, think, or function.
-- **Limits:** Beyond the limits in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education), any restriction or difference in treatment must also be consistent with **Articles VI-A** (*Dignity and Equal Moral Standing*) and **VI-C** (*Nondiscrimination*) and with Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) where they apply.
+- **Limits:** Beyond the limits in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education), any restriction or difference in treatment must also be consistent with the following, where they apply:
+  - **Article VI-A** (*Dignity and Equal Moral Standing*);
+  - **Article VI-C** (*Nondiscrimination*); and
+  - Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
 #### Article IV-B: Capability-Building Education Right
 <details>
@@ -1531,7 +1536,13 @@ This Article sets the minimum rules for sharing the load fairly between systems.
   - **What does not count:** Do not treat a press release, a one-time grant, an opaque transfer, an off-map transfer, or the fact that a system meets the [survival floor](#article-iii-a-survival) or stays within [market-concentration limits](core_02.010_values_principles_continuity_aim.md#11-market-structure) as Proportionate Cross-System Support.
   - **No formula precondition:** Adequacy is judged on the flows mapped now under **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*). No allocation formula or numeric target is a precondition.
 - **How certification checks it:** Certification evaluates this floor under [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation), which sets what it must verify, how its depth scales with system class, what goes on the **System Certification Record**, and when it runs.
-- **When support falls short:** Shortfalls are certification defects, with the consequences set in [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes). Persistent imbalances also remain open to audit under **Article XIX-A** (*Auditability and Observable Evidence*) and challenge under [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*), whether or not a certification is pending.
+- **When support falls short:** Shortfalls are certification defects, with the consequences set in:
+  - [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation); and
+  - [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
+
+  Whether or not a certification is pending, persistent imbalances also remain open to:
+  - audit under **Article XIX-A** (*Auditability and Observable Evidence*); and
+  - challenge under [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*).
 - **Between certifications:** These duties do not pause between reviews, and they also bind systems below the certification trigger. Keeping support adequate and flows mapped is what lets the next certification, audit, or challenge rely on them.
 
 ---

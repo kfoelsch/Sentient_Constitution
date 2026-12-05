@@ -133,6 +133,8 @@ Recognized mechanism families fall into three groups:
 
 ##### 3.1.2 Sortition Integrity and Anti-Capture Use
 
+Implementation: [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption).
+
 Sortition is governed by these rules:
 
 - **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The bodies it may serve and the capture routes it guards against are listed in [Subcore 21-D §3 Anti-Capture Uses](subcore_21.040_sortition_integrity.md#3-anti-capture-uses).
@@ -216,10 +218,10 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
 2. **Opposition protection** — dissenting sentients, proposals, and coalitions have real, not merely formal, freedom to oppose incumbent authority:
     - **Freedoms protected:** to organize, to communicate, and to challenge incumbent authority, all without retaliation.
     - **Rights it is consistent with:**
-        - **Article XI-B** (*Expression*);
-        - **Article XI-D** (*Press and Journalistic Activity*);
-        - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
         - **Article X-A** (*Freedom from Manipulation*);
+        - **Article XI-B** (*Ordinary Expression*);
+        - **Article XI-E** (*Press and Journalistic Activity*);
+        - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
         - **Article XVII-A** (*Protected Activity*).
 3. **Peaceful-succession guarantee** — the mechanism must say how power is handed to someone new or renewed for those who hold it, and that handover must happen on the terms the mechanism states. Blocking the handover, or making it materially harder, counts as a failure of the mechanism, to be challenged and corrected under the **Failure and Correction** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism).
 
@@ -230,7 +232,7 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
 Money given or spent to influence a selection is limited by these rules:
 
 - **What the boundaries are and where they apply:**
-    - **Money is not speech:** Under [**Article XI-B**](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*), giving or spending to influence a selection is conduct, not expression. Contributions to campaigns, candidates, nominees, and appointers can and should be limited, and the limits below are not limits on expression. The purpose is that a selection reflects the authorizing community, not the money behind a candidate.
+    - **Money is not speech:** Under [**Article XI-B**](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*), giving or spending to influence a selection is conduct, not expression. Contributions to campaigns, candidates, nominees, and appointers can and should be limited, and the limits below are not limits on expression. The purpose is that a selection reflects the authorizing community, not the money behind a candidate.
     - **Scope:** These boundaries apply where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment. They do not apply to sortition, which has its own integrity requirement above, or to the ratification votes of member bodies in federated or treaty designs.
     - **Mechanism-neutral:** These boundaries require a contribution cap but do not require a candidate spending limit or public financing. An adopter may set a spending limit for candidates and nominees; if it does, the limit must be viewpoint-neutral and high enough for a challenger to compete. A design in which undisclosed or ineligible funding can decide a selection fails the **contested selection** check above. Where external law forbids a boundary, the adopter applies it as far as that law allows and publishes the gap, as [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law) provides.
     - **Opposition protection:** These rules must not be used to deter the organizing, communication, and dissent protected by **opposition protection** above.

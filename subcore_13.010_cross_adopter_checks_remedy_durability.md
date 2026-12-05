@@ -83,6 +83,8 @@ This section sets out how a gatekeeper check crosses from one adopter to another
 <a id="4-remedy-system-durability-and-parity"></a>
 ### 4. Remedy-System Durability and Parity
 
+Implementation: [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+
 *In plain terms: remedy bodies need real staff, money, and independence, and remedies must be funded at least as well as locks and enforcement.*
 
 Forums, oversight bodies, complaint offices, technical review bodies, and rights-sensitive administrative systems must have sufficient:

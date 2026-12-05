@@ -421,9 +421,8 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) (S3-N);
-  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through
-  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*);
-  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*).
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*).
 </details>
 
 <details>
@@ -544,7 +543,7 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - the facts show a risk of serious harm to others, or of defeating an independent check on a body, a forum, or a certification, that cannot wait for the merits; and
   - a narrower safeguard would not be enough.
 
-  The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*Burden of Proof, Traceability, and Verification*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Expression*)](core_04.015_rights_part_c.md#article-xi-b-expression) requires.
+  The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*Burden of Proof, Traceability, and Verification*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Ordinary Expression*)](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) requires.
 - **What a hold may not rest on:** A hold may not be used against dissenters, reporters, or worker organizers, and it may not rest on:
   - mere belief, identity, membership of a group, or reputation;
   - protected reporting; or

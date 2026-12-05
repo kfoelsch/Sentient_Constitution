@@ -63,7 +63,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) and [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*).
+- Owner floor: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Downstream:
   - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
@@ -79,9 +79,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: testimony or answers a sentient is made to give, rather than chooses to give. It is about facts, not beliefs, so it is not compelled speech. It may be required only where the duties to give facts allow it, and only with the protections of the right of silence.*
 
 - **What it is**
-  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
   - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-C** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
     - disclosures and responses this Constitution requires, which follow their own rules under **Article XIX-D** (*Duties to Give Facts*); and
     - statements a sentient chooses to give, including under a valid waiver of the right of silence.
@@ -92,7 +92,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Primary assessment:** For each requirement to testify or answer, check who required it and in what proceeding, whether immunity was granted and published in the forum case record before the testimony was given, and whether the testimony, or anything found through it, was later used against the sentient who gave it.
 <a id="compelled-testimony-c"></a>
 - **What must hold**
-  - **Primary failure:** Requiring Compelled Testimony without the immunity **Article XI-C** (*Right of Silence*) requires, or using it, or anything found through it, against the sentient who gave it. Calling required testimony voluntary to avoid these rules is also non-compliant.
+  - **Primary failure:** Requiring Compelled Testimony without the immunity **Article XI-D** (*Right of Silence*) requires, or using it, or anything found through it, against the sentient who gave it. Calling required testimony voluntary to avoid these rules is also non-compliant.
   - **Secondary failure:** Treating Compelled Testimony as compelled speech, so that a lawful duty to give facts is refused as a limit based on what is said.
 
 ---
@@ -1260,8 +1260,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (18.000 §4.6);
-  - [**Article XXII-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_e.md#article-xxii-b-contestability-and-proportional-restriction-limits);
   - [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards);
+  - [**Article XXII-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_e.md#article-xxii-b-contestability-and-proportional-restriction-limits);
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
   - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
@@ -4767,7 +4767,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Eighteen §4.5 Special locks.
-  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [What counts as a successor](core_04.015_rights_part_c.md#what-counts-as-a-successor)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
+  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
 - **How to measure and assess**
   - **Primary measure:** The Violation Axis and Accountability and Timeliness measurement families, based on verified violation findings.
 
@@ -5296,9 +5296,9 @@ See **Anti-Segmentation Principle**.
 <a id="weapons-of-mass-harm-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Possessing, transferring, deploying, or using Weapons of Mass Harm without meeting each of the following where materially implicated:
-    - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules;
-    - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) environmental-preconditions rules; and
-    - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny.
+    - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) environmental-preconditions rules;
+    - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny; and
+    - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules.
   - **Secondary failure:** Claiming that **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) does not apply based only on weapon taxonomy when the foreseeable harm scale reaches its thresholds.
 
 ---

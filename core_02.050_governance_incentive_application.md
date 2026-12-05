@@ -315,9 +315,9 @@ Important governance choices cannot be set once and forgotten. They must be rech
   - [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding);
   - [§11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
 - Downstream:
-  - [Article XXVI-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
   - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*dependency maps*);
   - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*exit and portability*);
+  - [Article XXVI-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
   - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 </details>
 
@@ -1139,6 +1139,15 @@ This subsection sets out why market signals are not constitutional proof:
   - [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*), for conflict and procedure rules where institutions supervise such activity.
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+- [Critical System Stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
+
+</details>
 <br>
 
 *In plain terms: how tightly you run these systems has to match how much is actually at stake. This chapter does not write the gambling code — adopting law and the systems and institutions adopted corpora do that.*

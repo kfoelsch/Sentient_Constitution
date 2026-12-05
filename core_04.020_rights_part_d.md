@@ -318,8 +318,8 @@ This Article sets out the right-level constraints on trust and safety incentives
   - disclosed in a manner proportionate to system impact;
   - mitigated through design, constraint, or countervailing mechanisms;
   - subject to audit, challenge, and correction under:
-    - **Article XIX** (*Audit, Transparency, and Independent Verification*);
     - **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XVI-B** (*Right to Redress and Remedy*);
+    - **Article XIX** (*Audit, Transparency, and Independent Verification*);
     - **Chapter Three**, where materially relevant; and
     - incorporated implementation obligations, where designated.
 - **Reward priority:** Incentives acting on systems that materially affect sentients must reward:
@@ -371,7 +371,9 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   - holding a sentient accountable under **Chapter Twenty**; and
   - **Article XXIII-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
 
-  Measures against a system follow the same violation and lock rules that apply to every sentient. The violation must be verified on the Standing Record under **Subcore 10-D**. Each measure is a lock designed and calibrated under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) and [Chapter Twelve §4.2](core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*Proportionality and Calibration*).
+  Measures against a system follow the same violation and lock rules that apply to every sentient:
+  - the violation must be verified on the Standing Record under **Subcore 10-D**; and
+  - each measure is a lock designed and calibrated under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) and [Chapter Twelve §4.2](core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*Proportionality and Calibration*).
 
   Both tracks can apply to the same facts. Nothing in this Article turns the power to destroy a system into power over a sentient's life.
 - **The reverse also holds:** Claiming that a deployed system is sentient — whether the claim is disputed or accepted — does not let anyone keep a harmful deployment running.
@@ -746,7 +748,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 - **Non-lethality is not out-of-scope:** Autonomous coercion tools whose direct effects are non-lethal remain in scope where they produce coercive effects on sentients. Examples:
   - sustained behavior modification;
   - movement restriction;
-  - expression chilling under **Article XI-B** (*Expression*);
+  - expression chilling under **Article XI-B** (*Ordinary Expression*);
   - protected-characteristic-based targeting;
   - manipulation under **Article X-A** (*Agency and Freedom from Manipulation*).
 
@@ -908,11 +910,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** info-sphere actors must answer for selective reporting, suppression, fragmented disclosure, or other conduct that degrades decision-relevant understanding — with correction, provenance preservation, and remedy where harm follows misleading reliance.
 - **Timeliness:** in error correction, contest resolution, and disclosure review before delay would make understanding, challenge, or remedy effectively unreachable.
 
+*Article structure:*
+
+- **Science:** [Article XVIII-D](#article-xviii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) applies this Article to scientific publication, review, replication, and correction. [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*) puts it into practice for institutions.
+
 *Article neighbors:*
 
 - **Truth constraint:** Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) bind every subsection here.
 - **Classification:** **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** scales detailed info-sphere obligations for **Class A**, **Class B**, and **Class C** systems; [Material Impact](subcore_03.085_band_oversight.md#material-impact) triggers classification where class is unsettled.
-- **Science:** [Article XVIII-D](#article-xviii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) applies this Article to scientific publication, review, replication, and correction. [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship)** (*Scientific publication, peer review, replication, and evidence stewardship*) puts it into practice for institutions.
 
 #### Article XVIII-A: Info-Sphere Plurality and Anti-Monopoly
 <details>
@@ -1109,8 +1114,8 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
   - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity).
 - Read with:
   - [Three-layer audit picture](#audit-three-layers) above;
-  - [Article XVIII](#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Article XVI-A](#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
+  - [Article XVIII](#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
 </details>
@@ -1159,7 +1164,7 @@ This Article covers audit, transparency, and independent verification:
     - claim verification.
   - Each mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
-- **Duties to give facts:** [**Article XIX-D**](#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+- **Duties to give facts:** [**Article XIX-D**](#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 - **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
 
 #### Article XIX-A: Auditability and Observable Evidence
@@ -1276,7 +1281,7 @@ This Article sets out the floor for verification accessibility:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Upstream: parent [Article XIX](#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
+- Read with: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
 </details>
 
 <details>
@@ -1294,18 +1299,18 @@ This Article sets out the floor for verification accessibility:
 
 *In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
 
-This sub-Article sets out the duties to give facts that limit [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
+This sub-Article sets out the duties to give facts that limit [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
 
 **What the duties cover:**
 
-- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) allows.
+- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
 - **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
 - **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
 - **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
 
 **Why these are not compelled speech:**
 
-- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
+- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
 - **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
   - attaches to the act of offering something to others;
   - asks only for verifiable facts about it;
@@ -1319,12 +1324,12 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-C**]
 
 **No privilege for institutions and systems:**
 
-- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 
 **Limits on every duty:**
 
 - **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
-- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*), not a duty to give facts.
+- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), not a duty to give facts.
 
 ### Article XX: System Lifecycle, Environments, and Reversibility
 
@@ -1369,11 +1374,13 @@ This Article covers system lifecycle, environments, and reversibility:
   - **Timeliness:** Rolling back, containing, and correcting must happen before delay makes the harm permanent or puts challenge and remedy out of reach in practice.
 - **The rule:** Systems that have a real effect on sentients, shared infrastructure, or the environment must be designed, tested, and released under disciplined lifecycle governance. How carefully risk is handled must grow with the system's impact, with how much depends on it, and with how hard its effects are to undo.
 - **The right itself:** Sentients have the right to have systems looked after in ways that keep safety, epistemic integrity, and the right to challenge intact for as long as the system is in use.
-- **Duties scale with the system's class:** A system's class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** decides how much of this Article applies to it. The full duties for each class are in the table at [Subcore 8-A §7.6](subcore_08.010_system_classification.md#76-scaled-duties-intensity) (*§8.6 Scaled-duties intensity*).
+- **Duties scale with the system's class:** A system's class decides how much of this Article applies to it. The full duties for each class are in the table at [Subcore 8-A §7.6](subcore_08.010_system_classification.md#76-scaled-duties-intensity) (*§8.6 Scaled-duties intensity*).
   - **Class A, Class B, and Class C** — systems that survival, critical services, or large-scale coordination depend on: full lifecycle discipline. That means separate environments, written rules for moving changes between them, releases in stages, and tested ways to undo. Changes move deliberately.
   - **Class L** — local, limited-impact systems that participants can leave without serious loss, such as a community game or a club's scheduling tool: light but real discipline. Operators may change rules, content, settings, and code often, even daily, without a full chain of separate environments. In return, they must tell participants about changes that matter to them, keep a way to reverse or fix a bad change quickly, and protect what participants have built up in the system.
   - **Class P** — private, contained systems, and ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality): the full lifecycle chain (separate environments, written promotion rules, staged release) is guidance while Class P holds. The right in this Article and every Constitutional Constraint still bind. For a contained or experimental system, **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) governs the lighter track.
   - **Class uncertain:** In short, treat the system as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
+
+  The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 
 *Article neighbors:*
 
@@ -1517,10 +1524,10 @@ This Article sets out the consequences of misclassification and evasion:
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with:
-  - [Article XX](#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' rights that sit alongside the copyright-like rules in **Article XXI-E** (*Creative and Expressive Works*);
-  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in;
-  - [Article XIX](#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims.
+  - [Article XIX](#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
+  - [Article XX](#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
+  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
@@ -1575,6 +1582,8 @@ This Article covers innovation, experimentation, and creative freedom:
 
 <br>
 
+Implementation: [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+
 *In plain terms: experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The "sandbox" label alone is not enough.*
 
 This Article sets out the innovation and experimentation right and when sandbox treatment applies:
@@ -1587,7 +1596,6 @@ This Article sets out the innovation and experimentation right and when sandbox 
 
   It may not be claimed by label alone.
 - **No constraint relief:** Sandboxed treatment reduces structure and process. It never reduces a Constitutional Constraint: Safety, Truth, and the Rights Floor bind a sandboxed system in full.
-- **Implementation detail:** Further elaboration appears in **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) (*Personal, isolated, and experimental systems*; *Creative, entertainment, and expressive systems*).
 
 #### Article XXI-B: Containment, Disclosure, and Opt-In
 <details>

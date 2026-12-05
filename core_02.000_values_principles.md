@@ -800,10 +800,10 @@ It is not limited to the tradeoff-stack context in which it also operates as an 
     - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
     - [Article XX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xx-system-lifecycle-environments-and-reversibility),
     - [Article XXI: Innovation, Experimentation, and Creative Freedom](core_04.020_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom),
+    - [Article XXIII: Justice After Verified Violation](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation),
     - [Article XXVI: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvi-comprehensibility-and-complexity-stewardship),
-    - [Article XXVII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response),
-    - [Article XXVIII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards), and
-    - [Article XXIII: Justice After Verified Violation](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation).
+    - [Article XXVII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response), and
+    - [Article XXVIII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards).
   - This also covers any Chapter Four Rights Floors whose exercise or restriction turns on risk, evidence, disclosure, or system integrity.
 </details>
 
@@ -931,8 +931,8 @@ This principle states how every actor under this Constitution engages risk. It a
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
     - [Article XVI: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems),
     - [Article XVIII: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity),
-    - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
     - [Article XVIII-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_d.md#article-xviii-d-scientific-publication-review-and-replication-integrity),
+    - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
     - [Article XXVIII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards), and
     - [Article XXIX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxix-a-retrospective-review-and-disclosure).
   - This also covers any Chapter Four Rights Floor context where truthfulness, evidence, disclosure, or contestability is at stake.
@@ -991,8 +991,8 @@ Systems may not undermine the ability of sentients to understand what is happeni
 - Downstream: Shapes the rights surface for reliable empirical evidence, expert-evidence standards, scientific publication and replication integrity, independent verification, lifecycle testing, root-cause review, and safety-sensitive disclosure.
   - Especially
     - [Article XVI: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems),
-    - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
     - [Article XVIII-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_d.md#article-xviii-d-scientific-publication-review-and-replication-integrity),
+    - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
     - [Article XXVII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response), and
     - [Article XXIX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxix-a-retrospective-review-and-disclosure).
 - Read with: [Chapter Seventeen §3.2 — Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2)(*including shared standards and anti-displacement*) where expert-evidence standards, technical questions for ruling, or evidence-stewardship disputes are material; [CF-16.440](corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md#cf-16440-technical-specialist-forums-and-specialist-chambers) (*Technical specialist forums and specialist chambers*) for adopted specialist routes.
@@ -1063,8 +1063,8 @@ Even then, keep as much honesty and checkability as you safely can. Use protecte
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 - Downstream: Rights surface:
-  - [Article VI-D: Accessibility](core_04.010_rights_part_b.md#article-vi-d-accessibility),
   - [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education),
+  - [Article VI-D: Accessibility](core_04.010_rights_part_b.md#article-vi-d-accessibility),
   - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
   - [Article XXVI: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvi-comprehensibility-and-complexity-stewardship).
 - Cross-reference: layering used to evade oversight is also reached by [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (13.000 §5.4) which applies to standing and forum enforcement.
@@ -1183,8 +1183,8 @@ This section states the principle-layer duty that supports those floors.
 - Downstream: [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) — the Continuity development of recovery and self-healing that Trust relies on.
 - Downstream: Shapes the rights surface for agency, reliable reliance, transparency, standing, and anti-capture review.
   - Especially
-    - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
+    - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article XVI: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems),
     - [Article XVIII: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity),
     - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification),
@@ -1339,8 +1339,8 @@ The right to this correction is stated in [Article XVI-B](core_04.020_rights_par
   - [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) where concrete applications require collision handling.
 - Downstream: Frames the rights surface for equal status, education, self-ownership, publication and likeness control, agency, cooperative interaction, due process, standing, and anti-capture review.
   - Especially
-    - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights),
     - [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education),
+    - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights),
     - [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership),
     - [Article IX: Likeness, Experiential Data, and Publication Rights](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights),
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
@@ -1530,10 +1530,10 @@ If limiting freedom clashes with other constitutional values or rights, first ma
 - [Business Creation](subcore_03.090_band_participation.md#business-creation)
 
 **Which rights articles still control.** Section 7.2 applies the Freedom principle; the Chapter Four Rights Floor still determines what these rights protect and how they may be limited:
-- **[Article XII-A](core_04.015_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)** — gathering, associating, and acting together in physical, digital, or shared-compute spaces for expression, politics, culture, community, and similar purposes
 - **[Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*)** — collective organization in productive and economic activity (unions, cooperatives, guilds, worker councils, and comparable forms used to shape the terms of work)
-- **[Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)** — [System Creation](subcore_03.090_band_participation.md#system-creation) (forming and running non-commercial institutions) and [Business Creation](subcore_03.090_band_participation.md#business-creation) (forming and running commercial enterprises)
 - **[Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*)** and **[Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)** — stakeholder rights once a created institution or enterprise materially affects others
+- **[Article XII-A](core_04.015_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)** — gathering, associating, and acting together in physical, digital, or shared-compute spaces for expression, politics, culture, community, and similar purposes
+- **[Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)** — [System Creation](subcore_03.090_band_participation.md#system-creation) (forming and running non-commercial institutions) and [Business Creation](subcore_03.090_band_participation.md#business-creation) (forming and running commercial enterprises)
 
 **When the full definition cluster applies.** The anti-segmentation rule applies when [Assembly](subcore_03.090_band_participation.md#assembly), [Collective Organization](subcore_03.090_band_participation.md#collective-organization), [System Creation](subcore_03.090_band_participation.md#system-creation), or [Business Creation](subcore_03.090_band_participation.md#business-creation) is material in a way that makes those questions travel together.
 
@@ -1750,7 +1750,7 @@ The following principles explain expression and the harm line:
 
 **Labels and topics do not change the test.** A religious, political, ideological, cultural, artistic, or commercial label does not turn expression that harms others, or treats them in ways forbidden under **[Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*)**, into protected expression. A topic or point of view does not turn protected expression into harm. **[Article XI-A](core_04.015_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of conscience, religion, and comparable worldview*)** protects holding and manifesting belief consistently with the rights of others.
 
-**Limiting expression is different from using it as evidence.** A limit on expression must meet [§7.1 Limitation Discipline](#71-limitation-discipline) and **[Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*)**, and a limit aimed at what is said faces the strictest review there. Using what a sentient has said as evidence of intent, purpose, or authority is not a limit. It follows the evidence rules of the chapter that asks the question, such as [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), and it may not become a penalty for the speech itself.
+**Limiting expression is different from using it as evidence.** A limit on expression must meet [§7.1 Limitation Discipline](#71-limitation-discipline) and **[Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*)**, and a limit aimed at what is said faces the strictest review there. Using what a sentient has said as evidence of intent, purpose, or authority is not a limit. It follows the evidence rules of the chapter that asks the question, such as [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), and it may not become a penalty for the speech itself.
 
 **Scope.** This subsection explains how the rules for limiting freedom and the definitions in Chapter Three apply to expression. It does not add new kinds of harm or new reasons to limit freedom beyond those already allowed by [§7.1 Limitation Discipline](#71-limitation-discipline).
 

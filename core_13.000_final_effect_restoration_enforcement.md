@@ -67,9 +67,9 @@ After the earlier steps, the results have to land somewhere concrete. If they be
   - [§5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
   - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - Chapter Four Articles:
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
   - [Article XXII-B](core_04.030_rights_part_e.md#article-xxii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*);
   - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*);
-  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
   - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 ### 3. Final Standing Effect
@@ -362,7 +362,7 @@ Verified remedy, lock, safeguard, and review obligations remain actionable acros
 
 Forums and implementation systems must be able to look through formal structure to functional control, benefit, continuity, and responsibility. Reincorporation, shells, contractual layering, nominal ownership transfer, asset stripping, record fragmentation, successor relabeling, forum shopping, misuse of confidentiality, and transfer of custody do not erase verified duties. Look-through decisions must remain evidence-based, actor-specific, contestable, proportionate, and reviewable. Where the verified facts warrant, consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions. The Institutional Authority Standing Lock on a sentient who used the institution to carry out a violation is separate from these institution-level consequences and does not replace them.
 
-**Forming a successor despite an outstanding lock.** Forming a [successor](core_04.015_rights_part_c.md#what-counts-as-a-successor) that the outstanding-lock gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*) bars, or having another sentient form one, is evasion of the lock. So is forming one after notice of the case that leads to the lock, once the lock attaches. Anyone who knowingly forms a successor for a locked sentient commits evasion of the lock too, and so does anyone who forms one for the sentient knowing of the case that leads to the lock, once the lock attaches. These consequences follow:
+**Forming a successor despite an outstanding lock.** Forming a successor ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)) that the outstanding-lock gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*) bars, or having another sentient form one, is evasion of the lock. So is forming one after notice of the case that leads to the lock, once the lock attaches. Anyone who knowingly forms a successor for a locked sentient commits evasion of the lock too, and so does anyone who forms one for the sentient knowing of the case that leads to the lock, once the lock attaches. These consequences follow:
 
 - The successor is not closed for that reason. It goes on under an independent lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward.
 - The locked sentient's authority in it ends, and so does any arrangement to gain authority.

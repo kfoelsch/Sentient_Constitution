@@ -35,8 +35,8 @@
   - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2 — LEQU baseline, measurement dimensions, route descriptors, slot grammar, constitutional inputs, the LEQU scale, standard contribution measures, illustrations, and the hand-off to Question 3*);
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) (*designation only — does not reopen Question 2 measurement*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision and routing*);
-  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*timely resolution*);
-  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*justice constraints*).
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*justice constraints*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*timely resolution*).
 - Read with: [*Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
 - Read with: [README.md](README.md) (*reading order*); [doc_architecture.md](doc_architecture.md) (*non-binding editorial maps unless adopted*).
 - Worked examples (they add no rule): every full vignette in the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) opens at Question 1, for example:
@@ -288,7 +288,7 @@ Having no Standing Record is the ordinary state of a sentient, institution, or s
 
 #### 4.3 Protected Dissent Is Not a Trigger
 
-Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.015_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
+Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.015_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-E**](core_04.015_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
 - It does not open, extend, or aggravate a violation Standing Record, it is not a severity input under **section 10.2**, and repeating it does not make it a pattern.
 - Separable conduct that independently violates a constitutional floor is recorded on its own terms, without aggravation for the viewpoint, cause, or target of the protest, reporting, or disclosure.
 
@@ -860,8 +860,8 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
   - [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
   - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5) (*contests of Standing Records once they reach a forum*);
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*tier windows that custody may not extend*) and
-  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*); and
+  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
   - **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) (*Essential Records and where their physical backups are held*).
 - Downstream: [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (*Question 2 measures only Standing Records entered under §7 and this section*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects trace to an attributed record*).
 

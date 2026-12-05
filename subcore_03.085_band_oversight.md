@@ -294,7 +294,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
   - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
 - Downstream:
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-  - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*);
+  - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
   - [Article XVII-C](core_04.020_rights_part_d.md#article-xvii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*);
   - [Chapter Twenty-Three §4](core_23.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
@@ -312,7 +312,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - review is independent of the actor and the decision is published with its reasons, open to challenge under [Contestability](subcore_03.070_band_accountability.md#contestability); and
     - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly.
     <a id="highest-scrutiny"></a>
-  - **In scope — highest scrutiny:** The strictest level of the same standard. It applies only where a provision expressly names it — including credible causal pathways to existential risk or irreversible loss of ecological recovery capacity under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), content-based restriction of expression under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*) and final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*). On top of everything heightened scrutiny requires:
+  - **In scope — highest scrutiny:** The strictest level of the same standard. It applies only where a provision expressly names it — including credible causal pathways to existential risk or irreversible loss of ecological recovery capacity under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), content-based restriction of expression under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*) and final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*). On top of everything heightened scrutiny requires:
     - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
     - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
     - reviewers must be functionally independent of the original decision and of anyone who benefits from it.
@@ -361,7 +361,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; and
     - publication.
-    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-D](core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
+    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-E](core_04.015_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
   - **Out of scope:** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **How to measure and assess**
@@ -372,7 +372,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; or
     - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-D** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;

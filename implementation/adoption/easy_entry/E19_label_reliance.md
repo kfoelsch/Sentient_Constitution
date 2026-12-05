@@ -69,7 +69,7 @@ See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-surviva
 
 - **“A small shop cannot test everything.”** Correct, and the duty is scaled to how much is actually on the line. A household seller is not held to a national producer’s standard. What is not allowed is hiding the gap: saying plainly “not tested” is an answer; a blank that reads as “safe” is not.
 
-- **“Forcing labels is forcing speech.”** This Constitution draws that line on purpose. No one can be made to state or carry a message of opinion, belief, identity, or affiliation ([Article XI-B](../../../core_04.015_rights_part_c.md#article-xi-b-expression)). Facts about the thing being offered are the price of offering it, and they can never be used to silence a warning, a criticism, or a report of harm. A secret recipe can stay secret. A hazard or an allergen cannot.
+- **“Forcing labels is forcing speech.”** This Constitution draws that line on purpose. No one can be made to state or carry a message of opinion, belief, identity, or affiliation ([Article XI-B](../../../core_04.015_rights_part_c.md#article-xi-b-ordinary-expression)). Facts about the thing being offered are the price of offering it, and they can never be used to silence a warning, a criticism, or a report of harm. A secret recipe can stay secret. A hazard or an allergen cannot.
 
 - **“There is no inspector here. Words on a foreign site do nothing.”** Honest. This Constitution binds a body that has agreed to follow it, not a shop, a maker, or an app that did not agree. The case is what a seller or platform that agreed would owe you — not a claim that yours has adopted it.
 

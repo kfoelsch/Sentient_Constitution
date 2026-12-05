@@ -291,7 +291,7 @@ No-offset and contribution visibility remain governed by [Subcore 10-B §4.4 Lin
 
 *In plain terms: a public apology or acknowledgment, if used on a restorative pathway, must be voluntary, sincere, and non-degrading. Refusal alone does not raise sanctions. A fake or abusive apology does not count as repair.*
 
-Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 
 - The choice is permitted where it supports repair, trust restoration, or community healing.
 - Such expression must be:
@@ -414,16 +414,18 @@ Design a lock in this order:
 <a id="41-definition-and-attachment"></a>
 #### 4.1 Definition and Attachment
 
-*In plain terms: every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, and limits on keeping a sentient away from particular settings or sentients. Special violation rules and special locks use all of them.*
+*In plain terms: every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, limits on keeping a sentient away from particular settings or sentients, a test for which look-alike bodies count as successors, and a rule that services others depend on go on. Special violation rules and special locks use all of them.*
 
-This subsection has six parts:
+This subsection has eight parts:
 
 - [§4.1.1 Attachment Fields](#411-attachment-fields);
 - [§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to);
 - [§4.1.3 Risk Qualifiers](#413-risk-qualifiers);
 - [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict);
-- [§4.1.5 Separation Limits](#415-separation-limits); and
-- [§4.1.6 Carry-through to Special Rules and Special Locks](#416-carry-through-to-special-rules-and-special-locks).
+- [§4.1.5 Separation Limits](#415-separation-limits);
+- [§4.1.6 Carry-through to Special Rules and Special Locks](#416-carry-through-to-special-rules-and-special-locks);
+- [§4.1.7 Successors](#417-successors); and
+- [§4.1.8 Continuity of Services](#418-continuity-of-services).
 
 <a id="411-attachment-fields"></a>
 ##### 4.1.1 Attachment Fields
@@ -514,6 +516,32 @@ Where a lock separates a sentient from settings, networks, associations, or othe
 *In plain terms: special violation rules and special locks use these same parts and cannot fall below them.*
 
 Special violation rules and special locks later in this section do not replace this subsection. Each must fill the same attachment fields ([§4.1.1 Attachment Fields](#411-attachment-fields)), apply the same verified-finding gate ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)), apply the same qualifiers where risk reduction is the purpose ([§4.1.3 Risk Qualifiers](#413-risk-qualifiers)), and respect what a lock does not itself restrict ([§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict)).
+
+<a id="417-successors"></a>
+##### 4.1.7 Successors
+
+*In plain terms: a lock cannot be escaped by setting up a look-alike. An Operating Party that carries on the locked authority, or is held open for the locked sentient, is a successor and the lock reaches it. Being in the same trade or hiring former colleagues is not enough.*
+
+This test applies wherever a lock, or a gate or limit on a lock, speaks of a successor, including the gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*) and the special locks in [§4.5 Special Locks](#45-special-locks). The party that says an Operating Party is a successor must show it.
+
+<a id="what-counts-as-a-successor"></a>
+- **What counts as a successor:** an Operating Party shown on verified facts to meet at least one of these. For a lock on the Operating Party itself, only the first applies.
+  - **It carries on the locked authority:** it serves one or more of the same functions or protected subjects as the institution or enterprise the lock concerns, and takes over any material part of its assets, dependents, staff, data, contracts, or control.
+  - **It is held open for the sentient:** it is arranged so that the sentient can direct it now or take authority in it later, such as by a nominee, option, veto, appointment right, debt, or promise, and that authority is within the lock's gated pathway.
+- **What is not enough:** being in the same trade or field, or hiring former colleagues, by itself. Where the locked sentient has no authority and no arrangement to gain any, one that a forum order creates or approves, an arm's-length buyer, and a workers' cooperative formed by the workers are not successors.
+- **Forming one despite the lock:** this is evasion of the lock, with the consequences in [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). The successor is not closed for that reason.
+- **Forming one before the lock:** forming a successor after the sentient has notice of the case that leads to the lock counts as forming it despite the lock, once the lock attaches.
+- **Helping a locked sentient form one:** anyone who knowingly forms a successor for a locked sentient evades the lock too. So does anyone who forms one for the sentient knowing of the case that leads to the lock, once the lock attaches.
+
+<a id="418-continuity-of-services"></a>
+##### 4.1.8 Continuity of Services
+
+*In plain terms: a lock keeps a sentient or an Operating Party out of the authority it names, but the services others depend on go on, unless the Operating Party has been dissolved.*
+
+Where a lock or an Interim Hold bars a sentient from authority in an Operating Party, or a lock sits on the Operating Party itself, its services go on, with one exception:
+
+- **If the Operating Party is not dissolved:** it goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This includes one under an Anti-Constitutional Trust Lock: a new lawful holder is enough for it to go on, although the lock still bars what its gated pathway names.
+- **If the Operating Party is dissolved:** while its lock ([§4.5.6 Dissolution Reformation Lock](#456-dissolution-reformation-lock)) stands, it does not go on, under any holder or interim steward. The receiver or successor that its dissolution order names may carry its services forward.
 
 <a id="42-proportionality-and-calibration"></a>
 #### 4.2 Proportionality and Calibration
@@ -826,7 +854,7 @@ A capacity lock closes a capacity that the sentient used to carry out a verified
 
 **Protection and correction:**
 
-- **Routes closed with the sentient's own:** an intermediary, affiliate, shell, successor, branch, or system acting for the sentient ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
+- **Routes closed with the sentient's own:** an intermediary, affiliate, shell, successor ([§4.1.7 Successors](#417-successors)), branch, or system acting for the sentient ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Protected subjects or interests:** the sentients harmed by the verified violation and those exposed to the same harm through the same capacity.
 - **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment) and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require.
 - **Not special locks:** these are ordinary locks chosen under [§4.2 Proportionality and Calibration](#42-proportionality-and-calibration). They are not mandatory special locks under [§4.5 Special Locks](#45-special-locks).
@@ -862,7 +890,7 @@ The four locks fill the gated-pathway and risk fields as follows:
 
 *In plain terms: when a sentient's own speech was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, fraud, or a call to violence, a lock can bar the sentient from repeating that conduct. It never bans a point of view or a topic, and it never reaches dissent, criticism, testimony, or whistleblowing.*
 
-An expression lock closes expression conduct that a sentient used to carry out a verified violation. Speech that is the means of harm is judged as conduct under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*), and this lock is how that conduct is kept from recurring.
+An expression lock closes expression conduct that a sentient used to carry out a verified violation. Speech that is the means of harm is judged as conduct under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*), and this lock is how that conduct is kept from recurring.
 
 This rule fills the attachment fields as follows:
 
@@ -875,7 +903,7 @@ This rule fills the attachment fields as follows:
   - a named false claim the sentient knowingly spread to defraud, to falsify a custody or verification record, or to flood the info-sphere.
 - **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability.md#cruelty), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), or another Chapter Three definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](subcore_03.090_band_participation.md#hard-content) is never a finding.
 - **Choosing the form:**
-  - The lock is a limit based on what is said, so it must pass [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny) under **Article XI-B** (*Expression*). The verified violation finding is the evidence that review needs.
+  - The lock is a limit based on what is said, so it must pass [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny) under **Article XI-B** (*Ordinary Expression*). The verified violation finding is the evidence that review needs.
   - It is drawn as narrowly as the conduct allows: a no-contact bar toward the sentients harmed comes before any limit on what the sentient may say to others.
   - Where an influence-pathway lock or a reach or scale lock ([§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks); [§4.4.7 Capacity Locks](#447-capacity-locks)) can contain the risk, that lock is used instead ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)).
 
@@ -960,7 +988,7 @@ The full terms are in [Subcore 12-A — §3.2 Stakeholder-Participation Standing
 The full terms are in [Subcore 12-A — §3.3 Institutional Authority Standing Lock](subcore_12.010_special_locks.md#33-institutional-authority-standing-lock). Its guarantees are:
 
 - **Trigger:** a verified violation finding, still open or not repaired in a way that matters, that the subject made real use of an institution, an enterprise, or an office in one to carry out the violation: by directing it, by hiding who controls it, by a knowingly false formation check statement or certification evidence, by retaliation, by suppressing a protected report, or by keeping a misaligned reward after notice.
-- **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([What counts as a successor](core_04.015_rights_part_c.md#what-counts-as-a-successor)). The lock follows the authority, not the label.
+- **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([§4.1.7 Successors](#417-successors)). The lock follows the authority, not the label.
 - **What it leaves open:** forming or leading other institutions or enterprises that are not successors; joining, working in, or being served by any of them in a role without that authority; the existence of the institution itself; passive holdings without control; and wages, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
 - **The institution is not stopped:** it fills the authority with another lawful holder, and a body that knowingly seats the subject, directly or through a nominee, or anyone who knowingly forms a successor for the subject, commits evasion of the lock.
 - **How it lifts:** only on an independent restoration finding, including an authenticity finding shown in conduct, control, and rewards. Founder status, capital, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
@@ -999,7 +1027,7 @@ The full terms are in [Subcore 12-A — §3.5 Anti-Constitutional Trust Lock](su
 The full terms are in [Subcore 12-A — §3.6 Dissolution Reformation Lock](subcore_12.010_special_locks.md#36-dissolution-reformation-lock). Its guarantees are:
 
 - **Trigger:** a final dissolution order, including a forum wind-down order, or a final retirement order for a System.
-- **Whom it binds:** the dissolved Chartered Party, its successors, and its controlled entities; never a sentient who belonged to it, and never an Operating Party that is a single sentient or a group of sentients acting together.
+- **Whom it binds:** the dissolved Chartered Party, its successors ([§4.1.7 Successors](#417-successors)), and its controlled entities; never a sentient who belonged to it, and never an Operating Party that is a single sentient or a group of sentients acting together.
 - **What it closes:** re-forming, reviving, or running the dissolved Chartered Party under any name or form, through its successors, controlled or proxy-held entities, or any Operating Party under common control with them. The lock follows the activity and the control, not the label.
 - **What it leaves open:** any sentient forming or leading a different Operating Party, including one doing similar work; good-faith purchasers, independent successors, and workers' cooperatives; members and workers joining other Operating Parties; the receiver the order names; the remedy and records duties of the order; and the Rights-Floor minimums.
 - **Two forms, never on time alone:** the permanent form ends only on a set-aside of the order or material new verified facts, and is still re-reviewed at each review interval; the restorable form also ends on a published independent finding that the cause is resolved, remedy delivered, and safeguards in place.

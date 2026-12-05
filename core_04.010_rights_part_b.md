@@ -463,14 +463,17 @@ This Article protects each sentient's ownership of their own body and their gene
     - Any other alternative counts only if it gives others comparable protection under the same balance, for example regular testing combined with isolation after a positive result, where that actually reduces spread.
   - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXIII-B**](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
   - **Open and temporary:** the requirement has an end date; the evidence and the LEQU estimates behind it are published; it is reviewed regularly; and any sentient affected can challenge it before an independent reviewer under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
-  - **Limits on enforcement:** physical force is never used under this public-health rule to give a measure to any sentient's body. An exposure limit may change where or how a sentient works or takes part, but it may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route. Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*).
+  - **Limits on enforcement:**
+    - Physical force is never used under this public-health rule to give a measure to any sentient's body.
+    - An exposure limit may change where or how a sentient works or takes part. It may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route.
+    - Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*).
 
 #### Article VII-B: Self-Ownership of Mind
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Read with: **Article X-A** (*Agency and Freedom from Manipulation*) where freedom from manipulation or freedom of focus is materially at issue; **Article XI-C** (*Right of Silence*), which protects a sentient's own words as this Article protects their inner states.
+- Read with: **Article X-A** (*Agency and Freedom from Manipulation*) where freedom from manipulation or freedom of focus is materially at issue; **Article XI-D** (*Right of Silence*), which protects a sentient's own words as this Article protects their inner states.
 </details>
 
 <details>
@@ -544,7 +547,9 @@ This Article sets out the floor for anything done without a sentient's consent d
   - be open to independent review under **Procedural Fairness**;
   - keep the ability to undo it.
   
-  This floor applies before the involuntary-deprivation thresholds of **Article XXIII** (*Justice After Verified Violation*) come into play. It does not weaken **Article VII-A** (*Self-Ownership of Body*) non-intrusion or **Article VII-B** (*Self-Ownership of Mind*) protections.
+  This floor applies before the involuntary-deprivation thresholds of **Article XXIII** (*Justice After Verified Violation*) come into play. It does not weaken:
+  - the non-intrusion protections of **Article VII-A** (*Self-Ownership of Body*); or
+  - the protections of **Article VII-B** (*Self-Ownership of Mind*).
 - **When the sentient cannot decide:** Where a sentient is unconscious or otherwise unable to make or express a decision:
   - those acting may provide only the care the crisis actually requires;
   - they must follow any wishes the sentient made known beforehand — such as an advance directive or a refusal of a specific treatment — and, where none are known, act on the sentient's own values and preferences as far as those can be ascertained;
@@ -570,8 +575,8 @@ This Article sets out the floor for anything done without a sentient's consent d
 
 - **Developing sentients:** When the sentient is still developing, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)'s *Best-Interest Standard* and *Graduated Capability* govern the reasoning behind the intervention.
   - Carers, family members, and parent-system actors are bound by:
-    - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
-    - **Article VIII-A** (*Family and Care Relationships*); and
+    - **Article VIII-A** (*Family and Care Relationships*);
+    - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); and
     - **Article VIII-E** (*Non-Separation*).
 
     They may not use a crisis to override the sentient's own preferences where those can be ascertained.
@@ -1073,7 +1078,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Info-sphere and definitions:** Likeness, reputation in the info-sphere, experiential and derived data, and outward publication are read together with **Article XVIII** (*Info-Sphere Integrity*) and the **Chapter Three** clustered definitions.
-- **Self-ownership extension:** They extend **Article VII** (*Self-Ownership*) without narrowing **Articles VII-A** (*Self-Ownership of Body*) and **VII-B** (*Self-Ownership of Mind*).
+- **Self-ownership extension:** They extend **Article VII** (*Self-Ownership*) without narrowing:
+  - **Article VII-A** (*Self-Ownership of Body*); or
+  - **Article VII-B** (*Self-Ownership of Mind*).
 
 #### Article IX-A: Self-Ownership of Likeness and Reputation
 <details>
@@ -1240,8 +1247,8 @@ This Article sets out the freedom to publish in good faith and its limits:
 - Read with:
   - [**Def.C1** *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work) (joint invocation with **Articles III-C** (*Labor and Economic Floor*), **III-D** (*Safe Working Conditions*), and **III-E** (*Rest and Recuperation*), and
   - [**Def.C3** (*Privacy (Informational)*)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) where materially implicated). For copyright-like terms over creative work, read with
-  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*) and the shared reward rules in
-  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
+  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), for the shared reward rules; and
+  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*).
 </details>
 
 <details>
@@ -1363,8 +1370,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Freedom** ([Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency)): This Article is the rights-level expression of the Freedom principle. Any limit on the floors here must pass [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and a claim that a limit was unavoidable must be proven, not asserted.
-- **Bounded agency:** Self-determination operates within **Chapter Two** bounded-agency limits — **Safety**, epistemic integrity, and systemic stability — and extends **Article VII** (*Self-Ownership*) without narrowing **Articles VII-A** (*Self-Ownership of Body*) and **VII-B** (*Self-Ownership of Mind*).
-- **Conscience, expression, and association:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the floors for belief, expression, silence, and press, **Article XII** (*Assembly, Association, and Cooperative Interaction*) states the floors for assembly and protest and for association, and **Article XIII** (*Institutional Formation, Authority, and Practice*) states the floor for institutional formation; together they give agency its outward form.
+- **Bounded agency:** Self-determination operates within **Chapter Two** bounded-agency limits — **Safety**, epistemic integrity, and systemic stability — and extends **Article VII** (*Self-Ownership*) without narrowing:
+  - **Article VII-A** (*Self-Ownership of Body*); or
+  - **Article VII-B** (*Self-Ownership of Mind*).
+- **Conscience, expression, and association:** These Articles together give agency its outward form:
+  - **Article XI** (*Conscience, Expression, Silence, and Press*) states the floors for belief, expression, silence, and press;
+  - **Article XII** (*Assembly, Association, and Cooperative Interaction*) states the floors for assembly and protest and for association; and
+  - **Article XIII** (*Institutional Formation, Authority, and Practice*) states the floor for institutional formation.
 - **Stakeholder and voting floors:** **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) builds on the stakeholder participation and foundational voting floors in this Article for domain-level governance, without substituting for equal-weight rules at the authorization layer.
 - **Chapter Three definitions:** [Self-Determination](subcore_03.090_band_participation.md#self-determination) and [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) are defined in Chapter Three.
 

@@ -112,8 +112,8 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
   - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);
 - Chapter Four Articles:
-  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
@@ -242,6 +242,7 @@ A covered System or Institution publishes its [System Charter](subcore_03.075_ba
   - **What the registrar does:** It checks that nothing required is missing and gives a dated receipt.
   - **What the registrar never does:** It never grants permission and never rules on class or content.
   - **A late or missing receipt:** It never stops the Chartered Party from operating.
+- **Readiness before operations:** For an Institution of Class A, B, or C, lodging also opens the readiness review in [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). It may not begin to exercise material authority over others until it is found ready; forming and getting ready go on meanwhile.
 
 <a id="36-if-a-system-charter-or-institutional-charter-is-missing"></a>
 #### 3.6 If a System Charter or Institutional Charter Is Missing
@@ -499,7 +500,8 @@ A System Charter states, in plain language that affected sentients and auditors 
 11. **Stewardship planning and evaluation:** how the Chartered Party plans for, and evaluates its progress against, the stewardship guidance that bears on it, by Charter Pointer to its stewardship plan and progress report where [Subcore 7-C §7](subcore_07.030_public_stewardship_office.md#7-stewardship-plans-and-progress-reports) requires them, or a statement that it does not plan against the outlook where it does not.
 12. **Risks and the plan for them:** the material harms reasonably foreseeable from the authority it claims, and, in proportion to its class and to the harm at stake, how it will prevent, detect, contain, and repair them and how it could stop or hand over safely, or a Charter Pointer to a published plan that says so.
     - **The test:** [Subcore 9-E §3.4.1 Readiness for the Risks](subcore_09.050_new_material_authority_system_reopening.md#341-readiness-for-the-risks) says what a plan must hold. A short plan is enough where the risks are small. An unorthodox plan is examined under [Subcore 9-E §3.4.3 Unorthodox Risk Plans](subcore_09.050_new_material_authority_system_reopening.md#343-unorthodox-risk-plans).
-    - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct. It does not stop the Chartered Party from forming, publishing, or carrying on.
+    - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct, and it does not stop the Chartered Party from forming or publishing.
+    - **In place before operations:** an Institution has its plan in place before it begins to exercise material authority over others, and in Class A, B, or C waits for a finding of readiness. A plan found missing or not reasonable, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed is grounds for dissolution ([Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)).
 
 <a id="52-charter-pointers"></a>
 #### 5.2 Charter Pointers
@@ -835,11 +837,11 @@ One kind of statement is conduct and counts against the holder: a verified state
   - It is evidence of intent to harm and of misalignment with fair treatment of those the Chartered Party or office affects.
   - It weighs more where the holder's office or the Chartered Party gives power over those others.
   - A statement alone never meets the ground for an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold): the hold also needs independent verified facts of conduct, control, or reward.
-  - Where speech is part of the basis for the hold, it is shown by clear, verified evidence, open doubt counts against the hold, and the highest scrutiny that [**Article XI-B** (*Expression*)](core_04.015_rights_part_c.md#article-xi-b-expression) applies to limits based on what is said is recorded as applying.
+  - Where speech is part of the basis for the hold, it is shown by clear, verified evidence, open doubt counts against the hold, and the highest scrutiny that [**Article XI-B** (*Ordinary Expression*)](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) applies to limits based on what is said is recorded as applying.
 - **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XII-C** (*Collective Harm Boundary and Enforcement Interface*)](core_04.015_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface)).
 - **How it is found:** The statement must be verified and read in context. It comes from what is already public, from what was said in or about the Chartered Party or office, or from a protected report. No Chartered Party may surveil a founder's or holder's private speech or associations to look for one.
 - **Answer and resolution:** The holder may answer, show the context, and show by action that the statement no longer holds. A bare retraction does not erase it.
-- **Not a penalty for speech:** Using a statement as evidence is not a limit on expression ([Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line)), and the statement stays protected as speech under [**Article XI-B** (*Expression*)](core_04.015_rights_part_c.md#article-xi-b-expression). Its only effect is on who holds authority over those it concerns.
+- **Not a penalty for speech:** Using a statement as evidence is not a limit on expression ([Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line)), and the statement stays protected as speech under [**Article XI-B** (*Ordinary Expression*)](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression). Its only effect is on who holds authority over those it concerns.
 
 <a id="76-staff-safeguards-check"></a>
 #### 7.6 Staff Safeguards Check
