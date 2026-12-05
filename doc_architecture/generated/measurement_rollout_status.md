@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-11-24T12:56:25+00:00
+Generated: 2026-12-05T02:16:42+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **319/319** terms pass tier audit.
+Approved progress: **320/320** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -250,6 +250,7 @@ Approved progress: **319/319** terms pass tier audit.
 | Attributable Action | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Attribution Integrity | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Collective Accountability Failure | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Compelled Testimony | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Competency Bar | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Competency Clearance | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Constitutional Archive | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |

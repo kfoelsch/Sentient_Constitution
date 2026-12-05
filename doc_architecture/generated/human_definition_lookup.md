@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **320** registry terms carry a source gloss.
+Coverage: **0** of **321** registry terms carry a source gloss.
 
 ## Start here
 
@@ -79,6 +79,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Collective Organization | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#collective-organization) |
 | Combatant / Non-Combatant Distinction | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) |
 | Commercial Compliance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#commercial-compliance) |
+| Compelled Testimony | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#compelled-testimony) |
 | Competency Bar | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#competency-bar) |
 | Competency Clearance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#competency-clearance) |
 | Consent | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#consent) |

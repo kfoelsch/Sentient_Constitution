@@ -880,12 +880,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-HUM-004
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
 - **Summary:** A nationwide peaceful protest includes a protected sit-in that slows a forum for a week; officials seek an anti-constitutional designation and standing records against organizers. **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): peaceful protest and protected civil disobedience satisfy no criterion through message, intensity, popularity, or aim; criteria 5 and 6 need separable force, coercion, usurpation, or nullification. [Subcore 10-B §4.3](../subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger): protest is not a verified trigger and does not open a violation Standing Record. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty §5.5; Chapter Fourteen §4.3; Article XI-F.
+- **Read with:** Chapter Twenty §5.5; Chapter Fourteen §4.3; Article XI-E.
 
 ### Scenario ID: RS-HUM-005
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
-- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-E and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-E puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty §5.5; Article XI-E; Chapter Twenty-One §4.3 exclusions.
+- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-D and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-D puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
+- **Read with:** Chapter Twenty §5.5; Article XI-D; Chapter Twenty-One §4.3 exclusions.
 
 ### Scenario ID: RS-HUM-006
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
@@ -1349,13 +1349,13 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-XI-SILENCE-002
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** A forum needs a payroll clerk's account of who ordered a false entry. It grants immunity in the forum case record and compels the clerk to answer. Later, another forum opens a case against the clerk and offers the clerk's answers, and a ledger found only because of them, as evidence. **Expect:** both are barred under [Article XI-C](../core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) (*Answers only with immunity*). The case may go on only on evidence obtained independently of the answers.
+- **Summary:** A forum needs a payroll clerk's account of who ordered a false entry. It grants immunity in the forum case record and requires the clerk's account as Compelled Testimony. Later, another forum opens a case against the clerk and offers the clerk's answers, and a ledger found only because of them, as evidence. **Expect:** both are barred under [Article XI-C](../core_04.010_rights_part_b.md#article-xi-c-right-of-silence) (*Right of Silence*) (*Compelled Testimony only with immunity*). The case may go on only on evidence obtained independently of the answers.
 - **Read with:** Article XI-C; CF-16.420.
 
 ### Scenario ID: RS-XI-SILENCE-003
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** A Class B operator named in a Public Risk Office warning says its officers have a right of silence and refuses to publish a response or hand over its incident logs. An AI sentient that runs part of the system is asked to recount what it was thinking during the incident. **Expect:** the operator holds no privilege under [Article XI-D](../core_04.010_rights_part_b.md#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) (*No privilege for institutions and systems*): its response, logs, and records of operation remain due. Each officer may still decline to answer for themselves. The AI sentient's memory and inner states are protected as its testimony would be; the operator's logs are records.
-- **Read with:** Article XI-D; Article XI-C; Subcore 7-E §5; Chapter Seven §3.
+- **Summary:** A Class B operator named in a Public Risk Office warning says its officers have a right of silence and refuses to publish a response or hand over its incident logs. An AI sentient that runs part of the system is asked to recount what it was thinking during the incident. **Expect:** the operator holds no privilege under [Article XVIII-D](../core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) (*No privilege for institutions and systems*): its response, logs, and records of operation remain due. Each officer may still decline to answer for themselves. The AI sentient's memory and inner states are protected as its testimony would be; the operator's logs are records.
+- **Read with:** Article XVIII-D; Article XI-C; Subcore 7-E §5; Chapter Seven §3.
 
 ### Scenario ID: RS-XI-SILENCE-004
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
