@@ -223,7 +223,7 @@ Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institut
 
 **Safeguards:**
 
-- The party that imposes the requirement bears the burden.
+- The party that imposes the requirement bears the burden of showing that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
 - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
 - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 
