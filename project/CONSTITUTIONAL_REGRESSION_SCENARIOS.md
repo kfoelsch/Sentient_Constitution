@@ -259,8 +259,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-009 | CH1 | draft |
 | RS-CH2-RISK-010 | CH1 | draft |
 | RS-CH4-PL-004 | RS | draft |
+| RS-CH2-RISK-011 | CH1 | draft |
 
-**Matrix row count:** 227 (pass=166, draft=61, fail=0).
+**Matrix row count:** 228 (pass=166, draft=62, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1413,6 +1414,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** Electrical installation requires a practice license. The Public Risk Office, short of staff, lets the license's review date pass without a review, and a newly qualified electrician argues that the license requirement has lapsed and starts work without one. **Expect:** the requirement stays as it stands, because a missed review never ends a protection under [Chapter Two §15.7](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*Missed Windows Escalate*); the review goes at once to the backup forum, which orders it finished within the Tier C outer bound ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the electrician may send the matter to the backup and may challenge the requirement meanwhile; the miss is published as a defect of the office. The forum finds that the office's director had shelved the review queue for months without cause: neglect, so standing consequences follow for the director under [Chapter Twelve §4.4.1](../core_12.000_violation_consequences.md#441-negligence-and-neglect) (*Negligence and Neglect*). Staff who flagged the backlog in time are not answerable for it.
 - **Read with:** Chapter Two §15.7; Subcore 11-A §4.5; Article XIII-D; Subcore 7-E §4; Chapter Twelve §4.4.1.
+
+### Scenario ID: RS-CH2-RISK-011
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A city council asks the Public Policy Office to evaluate a new zoning rule before its vote. The office misses its evaluation period. The council wants to vote at once. **Expect:** on the first miss the vote waits while the evaluation goes to the backup under [Chapter Two §15.7](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*Missed Windows Escalate*) and [Subcore 7-B §6](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*Timing, Response, and No Veto*); the miss is published as a defect of the office. The backup also misses its window. On this second miss the council may vote, recording that no evaluation was available; the matter goes at once to an Integrity Forum, which decides within the Tier A outer bound and may condition or reverse the rule from then on; the office and the backup are each presumed to have neglected the matter and must show reasonable care, and where neglect is found it weighs more heavily on their standing than a first miss. Nothing the council or residents did in good faith meanwhile becomes a violation.
+- **Read with:** Chapter Two §15.7; Subcore 7-B §6; Chapter Seventeen §3.5; Chapter Twelve §3.2.
 
 
 ## 6) Scoring and evaluation

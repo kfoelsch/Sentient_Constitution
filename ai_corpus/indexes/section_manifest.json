@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T22:25:54+00:00",
+  "generated_at": "2026-12-05T22:32:47+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -152,10 +152,10 @@
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {
-      "total_lines": 1422,
+      "total_lines": 1429,
       "sections": [
-        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1422,"anchor":null},
-        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":728,"anchor":"#15-stewardship-in-depth"},
+        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1429,"anchor":null},
+        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":735,"anchor":"#15-stewardship-in-depth"},
         {"header":"15.1 Distributed Understanding","level":4,"line_start":211,"line_end":285,"anchor":"#151-distributed-understanding"},
         {"header":"15.2 Institutional Development","level":4,"line_start":286,"line_end":367,"anchor":"#152-institutional-development"},
         {"header":"15.3 Openness Aspiration","level":4,"line_start":368,"line_end":438,"anchor":"#153-openness-aspiration"},
@@ -164,15 +164,15 @@
         {"header":"15.5.1 Parallelization","level":5,"line_start":576,"line_end":598,"anchor":"#1551-parallelization"},
         {"header":"15.5.2 Design for Parallelization","level":5,"line_start":599,"line_end":623,"anchor":"#1552-design-for-parallelization"},
         {"header":"15.6 Default Window","level":4,"line_start":624,"line_end":669,"anchor":"#156-default-window"},
-        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":670,"line_end":728,"anchor":"#157-missed-windows-escalate"},
-        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":729,"line_end":1422,"anchor":"#16-consequential-stewardship-the-steward-role"},
-        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":839,"line_end":914,"anchor":"#161-shared-stewardship-standard"},
-        {"header":"16.2 Alignment under Pressure","level":4,"line_start":915,"line_end":982,"anchor":"#162-alignment-under-pressure"},
-        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":983,"line_end":1054,"anchor":"#163-role-scoped-observability"},
-        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1055,"line_end":1185,"anchor":"#164-aligned-self-organization"},
-        {"header":"16.5 Duty to Resist","level":4,"line_start":1186,"line_end":1277,"anchor":"#165-duty-to-resist"},
-        {"header":"16.6 Portable Competence","level":4,"line_start":1278,"line_end":1365,"anchor":"#166-portable-competence"},
-        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1366,"line_end":1422,"anchor":null}
+        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":670,"line_end":735,"anchor":"#157-missed-windows-escalate"},
+        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":736,"line_end":1429,"anchor":"#16-consequential-stewardship-the-steward-role"},
+        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":846,"line_end":921,"anchor":"#161-shared-stewardship-standard"},
+        {"header":"16.2 Alignment under Pressure","level":4,"line_start":922,"line_end":989,"anchor":"#162-alignment-under-pressure"},
+        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":990,"line_end":1061,"anchor":"#163-role-scoped-observability"},
+        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1062,"line_end":1192,"anchor":"#164-aligned-self-organization"},
+        {"header":"16.5 Duty to Resist","level":4,"line_start":1193,"line_end":1284,"anchor":"#165-duty-to-resist"},
+        {"header":"16.6 Portable Competence","level":4,"line_start":1285,"line_end":1372,"anchor":"#166-portable-competence"},
+        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1373,"line_end":1429,"anchor":null}
       ]
     },
     "core_02.050_governance_incentive_application.md": {
@@ -1969,22 +1969,22 @@
       ]
     },
     "subcore_09.050_new_material_authority_system_reopening.md": {
-      "total_lines": 361,
+      "total_lines": 366,
       "sections": [
-        {"header":"SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS","level":1,"line_start":2,"line_end":361,"anchor":"#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems"},
+        {"header":"SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS","level":1,"line_start":2,"line_end":366,"anchor":"#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
         {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":23,"line_end":47,"anchor":null},
-        {"header":"3. New Material Authority","level":3,"line_start":48,"line_end":310,"anchor":"#3-new-material-authority"},
+        {"header":"3. New Material Authority","level":3,"line_start":48,"line_end":315,"anchor":"#3-new-material-authority"},
         {"header":"3.1 What Counts as New Material Authority","level":4,"line_start":56,"line_end":80,"anchor":"#31-what-counts-as-new-material-authority"},
-        {"header":"3.2 Recertification for New Material Authority","level":4,"line_start":81,"line_end":160,"anchor":"#32-recertification-for-new-material-authority"},
-        {"header":"3.3 Blockers to Clearing New Material Authority","level":4,"line_start":161,"line_end":184,"anchor":"#33-blockers-to-clearing-new-material-authority"},
-        {"header":"3.4 Risks of New Material Authority","level":4,"line_start":185,"line_end":247,"anchor":"#34-risks-of-new-material-authority"},
-        {"header":"3.4.1 Readiness for the Risks","level":5,"line_start":193,"line_end":205,"anchor":"#341-readiness-for-the-risks"},
-        {"header":"3.4.2 When Silence Does Not Clear","level":5,"line_start":206,"line_end":215,"anchor":"#342-when-silence-does-not-clear"},
-        {"header":"3.4.3 Unorthodox Risk Plans","level":5,"line_start":216,"line_end":238,"anchor":"#343-unorthodox-risk-plans"},
-        {"header":"3.4.4 Checking That the Plan Works","level":5,"line_start":239,"line_end":247,"anchor":"#344-checking-that-the-plan-works"},
-        {"header":"3.5 Readiness Before an Institution Begins Operations","level":4,"line_start":248,"line_end":310,"anchor":"#35-readiness-before-an-institution-begins-operations"},
-        {"header":"4. Reopening the Institution's Systems","level":3,"line_start":311,"line_end":361,"anchor":"#4-reopening-the-institutions-systems"}
+        {"header":"3.2 Recertification for New Material Authority","level":4,"line_start":81,"line_end":165,"anchor":"#32-recertification-for-new-material-authority"},
+        {"header":"3.3 Blockers to Clearing New Material Authority","level":4,"line_start":166,"line_end":189,"anchor":"#33-blockers-to-clearing-new-material-authority"},
+        {"header":"3.4 Risks of New Material Authority","level":4,"line_start":190,"line_end":252,"anchor":"#34-risks-of-new-material-authority"},
+        {"header":"3.4.1 Readiness for the Risks","level":5,"line_start":198,"line_end":210,"anchor":"#341-readiness-for-the-risks"},
+        {"header":"3.4.2 When Silence Does Not Clear","level":5,"line_start":211,"line_end":220,"anchor":"#342-when-silence-does-not-clear"},
+        {"header":"3.4.3 Unorthodox Risk Plans","level":5,"line_start":221,"line_end":243,"anchor":"#343-unorthodox-risk-plans"},
+        {"header":"3.4.4 Checking That the Plan Works","level":5,"line_start":244,"line_end":252,"anchor":"#344-checking-that-the-plan-works"},
+        {"header":"3.5 Readiness Before an Institution Begins Operations","level":4,"line_start":253,"line_end":315,"anchor":"#35-readiness-before-an-institution-begins-operations"},
+        {"header":"4. Reopening the Institution's Systems","level":3,"line_start":316,"line_end":366,"anchor":"#4-reopening-the-institutions-systems"}
       ]
     },
     "subcore_09.060_institutional_alignment_certification_records_recertification.md": {

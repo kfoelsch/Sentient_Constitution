@@ -691,14 +691,14 @@ This principle does not:
 
 <br>
 
-*In plain terms: a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing.*
+*In plain terms: a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.*
 
 **Missed windows escalate** is the rule that a body's failure to act on time is a failure to be corrected, never a decision. It binds every body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
 
 **What a missed window never does:**
 
 - **Ends no protection:** missing the window for a review, finding, or renewal never ends a requirement, protection, or duty that exists to protect sentients from harm, and never lowers it.
-- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves.
+- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves. The one exception is a second miss on a go-ahead that a sentient is waiting for, as *When a sentient waits for a go-ahead* below provides.
 
 **What follows instead:**
 
@@ -714,11 +714,18 @@ This principle does not:
 - **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
 - **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
 
+**When a sentient waits for a go-ahead:** where a sentient may not act until a body gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
+
+- **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahead until the backup has decided or its window has ended.
+- **Second miss, the sentient may go ahead:** if the backup also misses its window, the go-ahead is given by default, with the interim protection and reliance limits the governing rule provides.
+- **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup. It decides the matter within the Tier A outer bound, and may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
+- **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body and by the backup, each of which must show it took reasonable care. Where neglect or other misconduct is found, it weighs more heavily on the standing of the bodies and role holders responsible than a first miss does, and may support a lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), including on the role holder's authority to decide such matters.
+- **Grave risk never clears by default:** where the matter is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm, a second miss does not give the go-ahead. It escalates again, to the Integrity Forum, and the sentient waits for its decision.
+
 **Windows that protect a sentient:** some windows exist so that delay cannot be used against a sentient. These keep their effect when a body misses them, and the miss is still escalated, published, and answered for as above:
 
 - **Measures against a named sentient:** an Interim Hold, an emergency measure, or another restriction placed on a named sentient before a decision about them ends when its window ends, as its governing rule provides.
 - **Extraordinary powers:** an emergency declaration, an emergency substitution, or another power that lapses unless confirmed or renewed lapses on time, because silence never approves.
-- **Delay is not a ban:** where a rule lets a sentient go ahead when a body misses its window, so that delay cannot become a refusal, the sentient may go ahead. Silence still does not clear what is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm.
 
 This principle does not:
 
