@@ -202,6 +202,45 @@ Draft provenance
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="staging-subcore-3-c-section-6-mr"></a>
+### 6. सुरक्षा-बंधनांतर्गत निरीक्षणीयता आणि सत्यापन नियम — स्टेजिंग भर
+
+<details>
+<summary><strong><span style="color: #2563eb;">ट्रेस</span></strong></summary>
+
+- पूर्वस्रोत: तत्त्वे: [Subcore 3-C, section 5 — मागोव्याच्या आवश्यकतेची निरीक्षणीयता](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — ज्ञानविषयक प्रकटीकरण मर्यादा](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
+- पुढील भाग: [Subcore 3-C, section 7 — अनुपालन पुराव्याचा निकष](#7-compliance-evidence-standard); **[Subcore 4-A — डेटा प्रकार](subcore_04.050_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*माहितीचे प्रकार आणि हाताळणी*), तसेच [CS-4.340](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements) (*प्रणाली आवश्यकता*) — वापरकर्त्याला दिसणारी क्षमता-पृष्ठे, प्रमाणपत्रे आणि माहिती-प्रकार हाताळणी.**
+- सोबत वाचा: [Chapter Three समूहित व्याख्या (पूर्वानुमेयता)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — वाजवीपणे पूर्वानुमेय परिस्थितीत सत्यापन रोखतील असे डिझाइन-निर्णय, सांगितलेल्या सुरक्षा कारणाची पर्वा न करता, अनुपालनभंग आहेत; [Chapter Three सत्य (घटनात्मक बंधन)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) आणि [Chapter Three सुरक्षितता (घटनात्मक बंधन)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K) — क्रिप्टोग्राफी आणि माहिती-प्रकार हाताळणीने **sections 3, 4 किंवा 6** यांची जागा घेऊ नये; वातावरण-विभाजनाच्या मर्यादा महत्त्वाच्या असताना **Articles VII-A, VII-B, XVII-A आणि XVIII-A** देखील लागू होतात.
+
+</details>
+
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [पूर्वानुमेयता](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*सोप्या शब्दांत: सुरक्षिततेमुळे प्रकटीकरण किंवा लेखापरीक्षण कसे, केव्हा आणि कोणाला होईल हे मर्यादित करता येते; पण मागोवा घेणे, सत्यापन करणे आणि स्वतंत्र तपासणी शक्य करणे ही जबाबदारी नाहीशी होत नाही.*
+
+Section 5 निरीक्षणीयता आवश्यक ठरवते. **सुरक्षा, गैरवापर-प्रतिबंध आणि प्रतिकूल धोका** यांमुळे प्रकटीकरण, लेखापरीक्षण किंवा सत्यापनावर प्रमाणबद्ध मर्यादा योग्य ठरू शकतात. त्या मर्यादांमुळे **sections 4 आणि 5** मधील जबाबदाऱ्या कमी होत नाहीत.
+
+**प्रणालींनी हे करणे आवश्यक आहे:**
+- गैरफायदा घेणे, नियंत्रण चुकवणे किंवा प्रणालीगत हानी यांसह पूर्वानुमेय धोका हाताळताना, प्रणालीवरील परिणाम, अवलंबित्व आणि धोका यांच्या प्रमाणात असलेल्या पद्धती वापरून, तो धोका हाताळणारी सर्वात कमी प्रतिबंधक मर्यादा लावावी.
+- स्वतंत्र लेखापरीक्षण, सत्यापन आणि आव्हान देण्याचे अधिकार साध्य होऊ शकतील त्या कमाल पातळीवर जपावेत.
+- प्रत्येक मर्यादा वस्तुनिष्ठदृष्ट्या आवश्यक, प्रमाणबद्ध, मर्यादित व्याप्तीची, लेखापरीक्षणयोग्य आणि बनावट कारणावर आधारित नसल्याची खात्री करावी; तिचे समर्थन आणि व्याप्ती स्वतंत्रपणे सत्यापित करता आली पाहिजे; शक्य असल्यास तिचा कालावधी मर्यादित असावा.
+- स्वतंत्र प्रमाणीकरण हे अनुपालनाचा दावा करणाऱ्या प्रणाली किंवा घटकापासून स्वतंत्र ठेवावे.
+
+**प्रणालींनी हे करू नये:**
+- सुरक्षा, गोपनीयता किंवा गैरवापराच्या धोक्याचा आधार घेऊन वस्तुनिष्ठदृष्ट्या संबंधित अनुपालन पुरावा तयार करणे, राखणे किंवा स्वतंत्रपणे प्रमाणित करणे टाळू नये.
+- वाजवीपणे पूर्वानुमेय परिस्थितीत निरीक्षणीयता, मागोवा, सत्यापन किंवा लेखापरीक्षण रोखेल अशा प्रकारे रचना किंवा मांडणी करू नये.
+
+मर्यादेमुळे अर्थपूर्ण स्वतंत्र प्रमाणीकरण रोखले जात असल्यास, खालील सर्व अटी पूर्ण नसतील तर संबंधित अनुपालनाचे दावे **अनुपालनभंग** ठरतात:
+- अधिक सुरक्षित सत्यापनाचा मार्ग वाजवीपणे साध्य होऊ शकत नाही.
+- हा निर्णय स्वतंत्रपणे समर्थित आणि लेखापरीक्षणयोग्य आहे.
+- उरलेली पद्धत अनुपालन ठरवण्यासाठी पुरेशी ज्ञानविषयक अखंडता जपते.
+
+क्रिप्टोग्राफी आणि माहिती-प्रकार हाताळणीने:
+- घटनात्मक मजकूर आणि **[Subcore 4-A — डेटा प्रकार](subcore_04.050_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*माहितीचे प्रकार आणि हाताळणी*)** यांच्याशी सुसंगत राहिले पाहिजे;
+- वस्तुनिष्ठदृष्ट्या संबंधित ठिकाणी या अध्यायानुसार संपूर्ण अनुपालन सत्यापन शक्य केले पाहिजे; आणि
+- [सत्य (घटनात्मक बंधन)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [सुरक्षितता (घटनात्मक बंधन)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) किंवा **sections 4, 5 किंवा 6** मधील जबाबदाऱ्यांची जागा घेऊ नये.
+
 ### 1. एकमेव अंमलबजावणी आणि भार वाटप
 
 *सोप्या भाषेत: जर तुम्ही अनुपालन दावा करता, तर तुम्ही ते सिद्ध करता — एका पाच-पायरी तपासून. कोणतीही पायरी चुकली की दावा पडतो.*

@@ -198,6 +198,51 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 
 ---
 
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **Terjemahan staging §6 dari sumber saat ini (belum terintegrasi):** Blok ini menerjemahkan §6 pada sumber yang dipatok. Teksnya tetap terpisah dari isi lama di bawah; blok ini tidak menomori ulang isi lama dan tidak menyatakan bahwa seluruh berkas telah setia pada sumber.
+
+<a id="6-security-constrained-observability-and-verification-rule"></a>
+#### §6 Aturan Observabilitas dan Verifikasi dengan Batasan Keamanan
+
+<details>
+<summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
+
+- **Hulu:** prinsip dalam [Subcore 3-C §5 — Persyaratan Observabilitas Ketelusuran](#5-observability-of-traceability-requirement); [Bab Dua §12.2 — Batasan Pengungkapan Epistemik](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- **Hilir:** [Subcore 3-C §7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard); **[Subcore 4-A — Jenis Data](subcore_04.050_data_types.md#subcore-4-a-data-types) dan [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis informasi dan penanganannya*)**, serta [CS-4.340](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements) (*Persyaratan sistem*) — permukaan kemampuan yang dihadapi pengguna, kredensial, dan penanganan jenis informasi.
+- **Baca bersama:** [Definisi berkelompok Bab Tiga (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M): pilihan desain yang secara dapat diperkirakan menghalangi verifikasi dalam kondisi yang secara wajar dapat diperkirakan adalah ketidakpatuhan, apa pun alasan keamanan yang dinyatakan; [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) dan [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K): penanganan kriptografis dan jenis informasi tidak menggantikan **§§3, 4, atau 6**; **Articles VII-A**, **VII-B**, **XVII-A**, dan **XVIII-A** berlaku ketika batas pemisahan lingkungan bersifat material.
+
+</details>
+
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*Dalam bahasa sederhana: keamanan dapat membatasi bagaimana, kapan, dan kepada siapa pengungkapan atau audit dilakukan — tetapi tidak menghapus kewajiban untuk menelusuri, memverifikasi, dan memungkinkan pemeriksaan independen.*
+
+§5 mensyaratkan observabilitas. **Keamanan, pencegahan penyalahgunaan, dan risiko adversarial** dapat membenarkan batas yang proporsional pada pengungkapan, audit, atau verifikasi. Batas itu **tidak** menghapus kewajiban dalam **§§4 dan 5**.
+
+**Sistem harus:**
+- menerapkan batas **paling sedikit membatasi** yang tetap menangani risiko yang dapat diperkirakan, termasuk eksploitasi, pengelakan, atau bahaya sistemik, dengan metode yang sebanding dengan dampak, ketergantungan, dan risiko sistem;
+- mempertahankan **hak audit, verifikasi, dan gugatan independen semaksimal mungkin**;
+- memastikan setiap batas **diperlukan secara material**, **proporsional**, **cakupannya sempit**, **dapat diaudit**, dan **bukan dalih**; alasan dan cakupannya harus **dapat diverifikasi secara independen**, dan jika memungkinkan dibatasi waktu; dan
+- menjaga agar **validasi independen** tetap bebas dari pengaruh sistem atau pelaku yang menyatakan kepatuhan.
+
+**Sistem tidak boleh:**
+- menggunakan keamanan, kerahasiaan, atau risiko penyalahgunaan untuk menghindari pembuatan, pemeliharaan, atau validasi independen atas bukti kepatuhan yang relevan secara material; atau
+- dirancang atau disusun sehingga secara dapat diperkirakan menghalangi observabilitas, ketelusuran, keterverifikasian, atau keter-audit-an dalam kondisi yang secara wajar dapat diperkirakan.
+
+Jika suatu batas menghalangi validasi independen yang bermakna, klaim kepatuhan terkait adalah **tidak patuh**, kecuali semua hal berikut terpenuhi:
+- tidak ada jalur validasi yang lebih aman yang secara wajar dapat dicapai;
+- penentuan itu dibenarkan secara independen dan dapat diaudit; dan
+- metode yang tersisa mempertahankan integritas epistemik yang cukup untuk menentukan kepatuhan.
+
+**Kriptografi dan penanganan jenis informasi:**
+- harus selaras dengan Konstitusi dan **[Subcore 4-A — Jenis Data](subcore_04.050_data_types.md#subcore-4-a-data-types) serta [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis informasi dan penanganannya*)**;
+- tetap harus memungkinkan verifikasi kepatuhan penuh berdasarkan bab ini, jika relevan secara material; dan
+- tidak boleh menggantikan [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), atau kewajiban dalam **§§4, 5, atau 6**.
+
+---
+
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. Penegakan Eksklusif dan Alokasi Beban
 

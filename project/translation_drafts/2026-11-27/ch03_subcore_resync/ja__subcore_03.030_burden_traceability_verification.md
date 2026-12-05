@@ -198,6 +198,51 @@ Draft provenance
 
 ---
 
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **現行ソース§6のステージング訳（未統合）：** 固定したソースの§6を訳したブロック。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の忠実性を示すものではない。
+
+<a id="6-security-constrained-observability-and-verification-rule"></a>
+#### §6 セキュリティ制約下の可観測性および検証の規則
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace（追跡関係）</span></strong></summary>
+
+- **上流：** [Subcore 3-C §5 — 追跡可能性要件の可観測性](#5-observability-of-traceability-requirement)の原則；[第二章 §12.2 — 認識論的開示制約](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints)（2.020）。
+- **下流：** [Subcore 3-C §7 — 遵守証拠基準](#7-compliance-evidence-standard)；**[Subcore 4-A — データ型](subcore_04.050_data_types.md#subcore-4-a-data-types)および[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取扱い）**、ならびに[CS-4.340](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements)（システム要件）—利用者向け能力面、資格情報、情報種別の取扱い。
+- **併読：** [第三章のクラスター定義（Foreseeability）](subcore_03.085_band_oversight.md#foreseeability)（S3-M）—合理的に予見できる条件下で検証を妨げる設計上の選択は、表明されたセキュリティ上の理由にかかわらず不遵守である；[Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)（S3-M）および[Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint)（S3-K）—暗号技術および情報種別の取扱いは**§§3、4、または6**に代わるものではない；環境分離の制約が重要となる場合は**Articles VII-A、VII-B、XVII-A、XVIII-A**も参照する。
+
+</details>
+
+<strong><span style="color: #2563eb;">定義：</span></strong> [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*平易に言えば：セキュリティは、開示や監査をどのように、いつ、誰に行うかを制限し得る。しかし、追跡し、検証し、独立した確認を可能にする義務をなくすことはできない。*
+
+§5は可観測性を求める。**セキュリティ、悪用防止、および敵対的リスク**は、開示、監査、または検証に対する相応の制限を正当化し得る。その制限によって**§§4および5**の義務がなくなることはない。
+
+**システムは次をしなければならない：**
+- 悪用、回避、またはシステム上の危害を含む予見可能なリスクに対処できる範囲で、**最も制限の小さい**制限を適用する。方法はシステムの影響、依存性、およびリスクに応じたものとする。
+- **独立した監査、検証、および異議申立ての権利を実現可能な最大限で維持する。**
+- 各制限を**実質的に必要**で、**相応**、**狭く限定**され、**監査可能**かつ**口実でない**ものとする。その理由と範囲は**独立して検証可能**でなければならず、可能な場合は**期間を限定**する。
+- **独立した検証**を、遵守を主張するシステムまたは行為者から独立させる。
+
+**システムは次をしてはならない：**
+- セキュリティ、機密性、または悪用リスクを持ち出して、実質的に関連する遵守証拠の作成、維持、または独立検証を避けること。
+- 合理的に予見できる条件下で、可観測性、追跡可能性、検証可能性、または監査可能性を予見可能な形で妨げるよう設計または構成すること。
+
+制限によって意味のある独立検証が妨げられる場合、次のすべてを満たさない限り、関連する遵守主張は**不遵守**である：
+- より安全な検証経路を合理的に実現できない。
+- その判断が独立して正当化され、監査可能である。
+- 残る方法が、遵守判断に十分な認識論的完全性を保つ。
+
+**暗号技術および情報種別の取扱い：**
+- 憲法ならびに**[Subcore 4-A — データ型](subcore_04.050_data_types.md#subcore-4-a-data-types)および[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取扱い）**に適合しなければならない。
+- 実質的に関連する場合、本章に基づく完全な遵守検証を引き続き可能にしなければならない。
+- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)、[Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint)、または**§§4、5、もしくは6**の義務に代わるものとしてはならない。
+
+---
+
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. 排他的執行と負担の割当
 

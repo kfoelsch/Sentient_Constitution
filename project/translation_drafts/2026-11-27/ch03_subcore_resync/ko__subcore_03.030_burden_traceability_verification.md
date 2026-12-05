@@ -202,6 +202,45 @@ Draft provenance
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="staging-subcore-3-c-section-6-ko"></a>
+### 6. 보안 제약 관찰 가능성 및 검증 규칙 — 스테이징 추가
+
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상위 원칙: [Subcore 3-C, section 5 — 추적 가능성 요건의 관찰 가능성](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — 인식론적 공개 제약](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
+- 하위 항목: [Subcore 3-C, section 7 — 준수 증거 기준](#7-compliance-evidence-standard); **[Subcore 4-A — 데이터 유형](subcore_04.050_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**, 그리고 **[CS-4.340](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements) (*시스템 요구사항*) — 사용자 대면 기능 표면, 자격 증명 및 정보 유형 처리.**
+- 함께 읽기: [Chapter Three 군집 정의 (예견 가능성)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — 합리적으로 예견 가능한 조건에서 검증을 막을 것이 예상되는 설계 선택은 명시된 보안 근거와 무관하게 비준수이다; [Chapter Three 진실 (헌법상 제약)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) 및 [Chapter Three 안전 (헌법상 제약)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K) — 암호학 및 정보 유형 처리는 **sections 3, 4 또는 6**을 대체해서는 안 된다; 환경 분리 제약이 중요한 경우 **Articles VII-A, VII-B, XVII-A 및 XVIII-A**도 함께 읽는다.
+
+</details>
+
+<strong><span style="color: #2563eb;">정의:</span></strong> [예견 가능성](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*쉬운 말로: 보안은 공개나 감사가 어떻게, 언제, 누구에게 이루어지는지를 좁힐 수 있지만, 추적하고 검증하며 독립적으로 점검할 수 있게 할 의무를 없애지는 못한다.*
+
+§5는 관찰 가능성을 요구한다. **보안, 오용 방지 및 적대적 위험**은 공개, 감사 또는 검증에 비례적인 제한을 정당화할 수 있다. 그러한 제한은 **sections 4 및 5**의 의무를 없애지 않는다.
+
+**시스템은 다음을 해야 한다:**
+- 악용, 우회 또는 체계적 피해를 포함해 예견 가능한 위험을 다루면서, 시스템 영향, 의존성 및 위험에 비례하는 방법을 사용하고, 그 위험에 대응하는 가장 덜 제한적인 한도를 적용한다.
+- 독립적인 감사, 검증 및 이의 제기 권리를 달성 가능한 최대 수준으로 보존한다.
+- 모든 제한이 실질적으로 필요하고, 비례적이며, 범위가 좁고, 감사 가능하며, 구실에 불과하지 않도록 한다. 그 정당화와 범위는 독립적으로 검증할 수 있어야 하며, 가능하면 기간을 제한해야 한다.
+- 독립적 검증이 준수를 주장하는 시스템이나 행위자로부터 독립되어 있도록 한다.
+
+**시스템은 다음을 해서는 안 된다:**
+- 보안, 기밀성 또는 오용 위험을 내세워 실질적으로 관련 있는 준수 증거를 만들거나 유지하거나 독립적으로 검증할 의무를 피한다.
+- 합리적으로 예견 가능한 조건에서 관찰 가능성, 추적 가능성, 검증 가능성 또는 감사 가능성을 막을 것이 예상되도록 설계되거나 구성된다.
+
+제한 때문에 의미 있는 독립 검증이 막히는 경우, 다음이 모두 참이 아니라면 관련 준수 주장은 **비준수**이다:
+- 더 안전한 검증 경로를 합리적으로 달성할 수 없다.
+- 그 판단은 독립적으로 정당화되고 감사 가능하다.
+- 남은 방법은 준수 여부를 판단하기에 충분한 인식론적 무결성을 보존한다.
+
+암호학 및 정보 유형 처리는 다음을 충족해야 한다:
+- 헌법 및 **[Subcore 4-A — 데이터 유형](subcore_04.050_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**에 부합한다.
+- 실질적으로 관련이 있는 경우 이 장에 따른 완전한 준수 검증을 여전히 허용한다.
+- [진실 (헌법상 제약)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)이나 [안전 (헌법상 제약)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), 또는 **sections 4, 5 또는 6**의 의무를 대체하지 않는다.
+
 ### 1. 전속 집행과 부담 배분
 
 *쉬운 말로: 준수를 주장하면, 그것을 증명하십시오 — 하나의 다섯 단계 점검을 통해. 어느 단계든 빠지면 그 주장은 실패합니다.*

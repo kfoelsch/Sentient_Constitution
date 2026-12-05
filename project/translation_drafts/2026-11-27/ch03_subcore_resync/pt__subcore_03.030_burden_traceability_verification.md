@@ -203,6 +203,53 @@ A §4 exige um mapa de rastreabilidade; esta seção exige que o sistema exponha
   - exigir dependência do sistema ou do agente que afirma conformidade além do estritamente necessário.
 
 
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #6-security-constrained-observability-and-verification-rule; AI-assisted; unreviewed. -->
+
+> **Adição de preparação da §6 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado inalterado. Não renumera esse corpo nem comprova a fidelidade do arquivo inteiro.
+
+<a id="6-security-constrained-observability-and-verification-rule"></a>
+#### §6 Regra de observabilidade e verificação sob restrições de segurança
+
+<details>
+<summary><strong>Rastreio</strong></summary>
+
+- **Origem — princípios:** [Subcore 3-C, §5 — Requisito de observabilidade da rastreabilidade](#5-observability-of-traceability-requirement); [Capítulo Dois, §12.2 — Restrições de divulgação epistêmica](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
+- **Destino:** [Subcore 3-C, §7 — Padrão de evidência de conformidade](#7-compliance-evidence-standard); [Subcore 4-A — Tipos de dados](subcore_04.050_data_types.md#subcore-4-a-data-types), [CS-4.305 — Tipos e tratamento de informações](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) e [CS-4.340 — Requisitos do sistema](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements), quanto a interfaces de capacidade voltadas ao usuário, credenciais e tratamento por tipo de informação.
+- **Leia com:** [Previsibilidade](subcore_03.085_band_oversight.md#foreseeability) (S3-M): decisões de projeto que previsivelmente impeçam a verificação em condições razoavelmente previsíveis são não conformes, qualquer que seja a justificativa de segurança declarada; [Verdade](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) e [Segurança](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K): criptografia e tratamento por tipo de informação não substituem as **seções 3**, **4** ou **6**; aplicam-se também os **Artigos VII-A**, **VII-B**, **XVII-A** e **XVIII-A** quando forem materiais as restrições de separação de ambientes.
+
+</details>
+
+<strong><span style="color: #2563eb;">Definição:</span></strong> [Previsibilidade](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*Em termos simples: a segurança pode limitar como, quando e a quem se divulgam informações ou se realiza uma auditoria — mas não elimina o dever de rastrear, verificar e permitir uma conferência independente.*
+
+A §5 exige observabilidade. **Segurança, prevenção de uso indevido e risco adversarial** podem justificar limites proporcionais à divulgação, auditoria ou verificação. Esses limites **não** eliminam os deveres das **seções 4** e **5**.
+
+**Os sistemas devem:**
+
+- aplicar o limite **menos restritivo** que ainda trate o risco previsível, inclusive exploração, burla ou dano sistêmico, por métodos proporcionais ao impacto, à dependência e ao risco do sistema;
+- preservar o **máximo possível** dos direitos de auditoria, verificação e contestação independentes;
+- garantir que cada limite seja **materialmente necessário**, **proporcional**, **estritamente delimitado**, **auditável** e **não pretextual**; sua justificativa e seu escopo devem ser **verificáveis de forma independente** e, quando viável, o limite deve ter **prazo determinado**; e
+- manter a **validação independente** independente do sistema ou ator que afirma conformidade.
+
+**Os sistemas não devem:**
+
+- invocar segurança, confidencialidade ou risco de uso indevido para evitar criar, manter ou validar de forma independente evidências de conformidade materialmente relevantes; nem
+- ser projetados ou estruturados de modo a bloquear previsivelmente observabilidade, rastreabilidade, verificabilidade ou auditabilidade em condições razoavelmente previsíveis.
+
+Se um limite impedir validação independente significativa, as alegações de conformidade associadas são **não conformes**, salvo se todas estas condições forem atendidas:
+
+- nenhuma via de validação mais segura é razoavelmente alcançável;
+- essa conclusão é justificada de forma independente e auditável; e
+- o método restante preserva integridade epistêmica suficiente para determinar a conformidade.
+
+**Criptografia e tratamento por tipo de informação:**
+
+- devem estar alinhados à Constituição, ao [Subcore 4-A — Tipos de dados](subcore_04.050_data_types.md#subcore-4-a-data-types) e à [CS-4.305 — Tipos e tratamento de informações](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling);
+- ainda devem permitir verificação plena da conformidade sob este capítulo, quando materialmente relevante; e
+- não devem substituir [Verdade](subcore_03.085_band_oversight.md#truth-constitutional-constraint) ou [Segurança](subcore_03.075_band_continuity.md#safety-constitutional-constraint), nem os deveres das **seções 4**, **5** ou **6**.
+
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. Execução exclusiva e alocação do ônus
 
