@@ -80,3 +80,8 @@ Added separate staging translations of pinned source §§1–2 to the six Group-
 ### Additive translation of pinned Subcore 3-C §3 — Group B
 
 Added a staging translation of pinned source §3, “Exclusive Enforcement and Burden Allocation,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#3-exclusive-enforcement-and-burden-allocation`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The new passage preserves the five-step burden/evidence pipeline and remains a separately labeled staging block; existing legacy text, headings, and links are unchanged. The additions are AI-assisted, unreviewed, and not synchronization-ready. Forward references to current-source §§4–7 and full-file reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §4 — Group B
+
+Added a staging translation of pinned source §4, “Definition Traceability Requirement,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#4-definition-traceability-requirement`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a`. The new text covers the source traceability rule and its O/M/A/C path while preserving the existing legacy body and links. These are separate staging blocks, not integrated replacements; they remain AI-assisted, unreviewed, and not synchronization-ready. Current §§5–8 and destination-aware link reconciliation remain outstanding.

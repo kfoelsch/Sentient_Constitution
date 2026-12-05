@@ -115,6 +115,48 @@ Seguem-se três regras:
 
 ---
 
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #4-definition-traceability-requirement; AI-assisted; unreviewed. -->
+
+> **Adição de preparação da §4 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem atesta a fidelidade do arquivo inteiro.
+
+<a id="4-definition-traceability-requirement"></a>
+#### §4 Requisito de rastreabilidade das definições
+
+<details>
+<summary><strong>Rastreio</strong></summary>
+
+- **Origem:**
+  - [Subcore 3-C, §3 — Execução exclusiva e alocação do ônus da prova](#3-exclusive-enforcement-and-burden-allocation);
+  - [Subcore 3-A, §3 — Componentes da definição e satisfação conjunta](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+  - [Subcore 3-A, §4 — Requisito de integridade das definições](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+  - [Subcore 3-B, §3 — Integridade das definições e restrições contra evasão](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+  - [Subcore 3-B, §4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B) — regras substantivas de definição e não conformidade; **§4** estabelece somente o requisito do mapa de rastreio e não repete essas regras.
+- **Destino:** [Subcore 3-C, §5 — Requisito de observabilidade da rastreabilidade](#5-observability-of-traceability-requirement); [§6 — Regra de observabilidade e verificação sob restrições de segurança](#6-security-constrained-observability-and-verification-rule); [§7 — Padrão de evidência de conformidade](#7-compliance-evidence-standard).
+
+</details>
+
+<br>
+
+*Em termos simples: mostre um mapa verificável que ligue cada parte de toda definição aplicável — O, M, A e C — ao que o sistema realmente faz, antes que as **seções 5** e **6** avaliem se alguém consegue verificá-lo e se a prova é válida.*
+
+Esta seção exige um **mapa estruturado de rastreabilidade**. Para cada definição que se aplique materialmente ao comportamento do sistema — inclusive cada definição do **Capítulo Três** que seja materialmente exigida — o mapa deve ligar cada parte a comportamentos observáveis e a efeitos no mundo real:
+
+- **o que é (O)** — a que o termo se refere;
+- **como é medido (M)** — qual medida se aplica em cada camada;
+- **como é avaliado (A)** — como o termo deve ser avaliado; e
+- **o que deve valer (C)** — o que deve ser verdadeiro na prática.
+
+O mapa de rastreabilidade também deve:
+
+- ser **mantido** durante atualizações do sistema, mudanças de versão e contextos de implantação; não manter a rastreabilidade ao longo do tempo é não conformidade;
+- ser **verificado** nas condições operacionais e de avaliação exigidas pelos Subcores 3-A e 3-B;
+- ser expresso em termos observáveis e verificáveis de forma independente — aplicam-se os padrões das **seções 5** e **6** ao decidir se o sistema é suficientemente aberto à verificação sob restrições de segurança e se as evidências são suficientes; e
+- ser bidirecional, de modo que:
+  - cada componente da definição (O/M/A/C) corresponda a comportamentos e efeitos observáveis do sistema, inclusive efeitos diretos, indiretos, atrasados e agregados quando materialmente relevantes; e
+  - todos os comportamentos do sistema materialmente relevantes sejam mapeados de forma completa e representativa, sem omitir comportamentos ou condições materialmente relevantes.
+
+A não invocação ou a aplicação incorreta de qualquer definição do **Capítulo Três** materialmente exigida invalida integralmente a avaliação, as evidências e a determinação de conformidade correspondentes. A rastreabilidade parcial, seletiva ou não representativa não está em conformidade.
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. Execução exclusiva e alocação do ônus
 

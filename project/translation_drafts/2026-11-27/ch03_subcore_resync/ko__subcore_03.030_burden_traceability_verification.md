@@ -111,6 +111,49 @@ Draft provenance
 - 쉬운 언어 버전이 3-A부터 3-C까지의 정의 또는 검증 규칙과 다르게 말하면, 쉬운 언어 버전이 아니라 해당 subcore의 규칙이 적용됩니다.
 - 전문용어, 겹겹이 쌓인 복잡성, 또는 불투명성을 이용해 [이의제기 가능성](subcore_03.070_band_accountability.md#contestability)이나 [Article XVII: 감사, 투명성 및 독립 검증](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)에 대한 접근을 막는 것은 이 장과 **Chapter Two §5.2 쉬운 언어 접근성(참여 및 관리 책무)**에 따른 비준수입니다.
 
+
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source anchor #4-definition-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **현행 출처 §4의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §4를 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
+
+<a id="staging-current-source-4-definition-traceability-requirement"></a>
+#### §4 정의 추적성 요건
+
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상위:
+  - [Subcore 3-C §3 — 배타적 집행과 입증 책임 배분](#staging-current-source-3-exclusive-enforcement-and-burden-allocation);
+  - [Subcore 3-A §3 — 정의 구성요소와 공동 충족](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction);
+  - [Subcore 3-A §4 — 정의 무결성 요건](subcore_03.010_definition_structure.md#4-definition-integrity-requirement);
+  - [Subcore 3-B §3 — 정의 무결성과 회피 금지 제약](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints);
+  - [Subcore 3-B §4 — 관찰 가능한 시스템 행동으로 인한 비준수](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) — 실체적 정의와 비준수 규칙을 다룬다. §4는 추적 지도 요건만 명시하며 그 규칙을 다시 말하지 않는다.
+- 하위: [Subcore 3-C §5 — 추적 가능성 요건의 관찰 가능성](#5-observability-of-traceability-requirement); [Subcore 3-C §6 — 보안 제약 아래의 관찰 가능성 및 검증 규칙](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C §7 — 준수 증거 기준](#7-compliance-evidence-standard).
+
+</details>
+
+<br>
+
+*쉬운 말로: 적용되는 각 정의의 구성요소(O, M, A, C)에서 시스템이 실제로 하는 일까지 이어지는, 확인 가능한 지도를 보여야 합니다. 그런 다음 **§5**와 **§6**에서 누가 이를 검증할 수 있는지, 증명이 유효한지를 판단합니다.*
+
+이 절은 **구조화된 추적 지도**를 요구합니다. 시스템 행동에 실질적으로 적용되는 모든 정의, 즉 실질적으로 요구되는 **Chapter Three**의 각 정의에 대해 지도는 각 구성요소를 **관찰 가능한** 행동 및 현실 세계의 효과와 연결해야 합니다.
+
+- **무엇인가 (O)** — 그 용어가 무엇에 관한 것인지
+- **어떻게 측정되는가 (M)** — 각 계층에 어떤 측정값이 적용되는지
+- **어떻게 판단되는가 (A)** — 그 용어를 어떻게 평가해야 하는지
+- **무엇이 성립해야 하는가 (C)** — 실제로 무엇이 참이어야 하는지
+
+추적 지도는 다음 사항도 충족해야 합니다.
+
+- 시스템 업데이트, 버전 변경, 배포 맥락 전반에 걸쳐 **유지**되어야 합니다. 시간이 지나도 추적을 유지하지 못하면 비준수입니다.
+- Subcores 3-A와 3-B가 요구하는 운영 및 평가 조건 아래에서 **검증**되어야 합니다.
+- 관찰하고 독립적으로 확인할 수 있는 용어로 제시되어야 합니다. 시스템이 보안 제한 아래에서 검증할 수 있을 만큼 공개되어 있는지, 증거가 충분한지 판단할 때는 **§§5–6**의 기준을 적용합니다.
+- 양방향이어야 합니다. 즉,
+  - 정의의 각 구성요소(O/M/A/C)는 실질적으로 관련되는 직접·간접·지연·집계 효과를 포함하여, 관찰 가능한 시스템 행동 및 효과에 연결되어야 합니다.
+  - 실질적으로 관련되는 모든 시스템 행동은 빠짐없이 대표성 있게 지도화되어야 하며, 실질적으로 관련되는 행동이나 조건을 누락해서는 안 됩니다.
+
+실질적으로 요구되는 **Chapter Three** 정의를 호출하거나 올바르게 적용하지 못하면 관련 평가, 증거, 준수 판정이 모두 무효가 됩니다. 부분적·선택적·비대표적인 추적은 비준수입니다.
+
 ---
 
 ---

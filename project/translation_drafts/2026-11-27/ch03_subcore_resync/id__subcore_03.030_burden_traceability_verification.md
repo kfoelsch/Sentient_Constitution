@@ -111,6 +111,48 @@ Tiga aturan berlaku:
 - jika versi bahasa sederhana berbeda dari aturan definisi atau verifikasi dalam Subcore 3-A sampai 3-C, aturan subcore tersebut yang berlaku, bukan versi bahasa sederhananya; dan
 - penggunaan jargon, kompleksitas bertumpuk, atau ketertutupan untuk menghalangi akses [Contestability](../../subcore_03.070_band_accountability.md#contestability) atau [Pasal XVII: Audit, Transparansi, dan Verifikasi Independen](../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) merupakan ketidakpatuhan menurut subcore ini dan **Bab Dua §5.2 Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)**.
 
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **Terjemahan staging §4 dari sumber saat ini (belum terintegrasi):** Blok ini mengikuti §4 pada sumber yang dipatok. Isinya tetap terpisah dari teks lama di bawah; penomoran teks lama tidak diubah dan blok ini tidak menyatakan kesetiaan seluruh berkas.
+
+<a id="4-definition-traceability-requirement"></a>
+#### §4 Persyaratan Ketertelusuran Definisi
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace (Peta Ketertelusuran)</span></strong></summary>
+
+- **Hulu:**
+  - [Subcore 3-C, §3 — Penegakan Eksklusif dan Alokasi Beban Pembuktian](#3-exclusive-enforcement-and-burden-allocation);
+  - [Subcore 3-A, §3 — Komponen Definisi dan Pemenuhan Bersama](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+  - [Subcore 3-A, §4 — Persyaratan Integritas Definisi](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+  - [Subcore 3-B, §3 — Integritas Definisi dan Batas Anti-Pengelakan](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+  - [Subcore 3-B, §4 — Ketidakpatuhan dari Perilaku Sistem yang Teramati](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B) — aturan substantif tentang definisi dan ketidakpatuhan; **§4** di sini hanya menetapkan persyaratan peta-jejak dan tidak mengulang aturan tersebut.
+- **Hilir:** [Subcore 3-C, §5 — Persyaratan Keteramatan Ketertelusuran](#5-observability-of-traceability-requirement); [Subcore 3-C, §6 — Aturan Keteramatan dan Verifikasi Berbatas-Keamanan](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C, §7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard).
+
+</details>
+
+<br>
+
+*Dalam bahasa sederhana: tunjukkan peta yang dapat diperiksa dari setiap bagian definisi yang berlaku—O, M, A, dan C—ke hal yang benar-benar dilakukan sistem, sebelum **§§5–6** menilai apakah peta itu dapat diverifikasi dan apakah buktinya memadai.*
+
+Bagian ini mewajibkan **peta jejak terstruktur**. Untuk setiap definisi yang secara material berlaku pada perilaku sistem—termasuk setiap definisi Bab Tiga yang secara material diwajibkan—peta tersebut harus menghubungkan setiap komponennya dengan perilaku yang dapat diamati dan dampak di dunia nyata:
+
+- **apa itu (O)** — hal yang dimaksud oleh istilah tersebut;
+- **bagaimana diukur (M)** — ukuran yang berlaku pada tiap lapisan;
+- **bagaimana dinilai (A)** — cara istilah itu harus dinilai;
+- **apa yang harus berlaku (C)** — keadaan yang harus benar dalam praktik.
+
+Peta jejak juga harus:
+
+- **dipelihara** sepanjang pembaruan sistem, perubahan versi, dan konteks penerapan; kegagalan menjaga penelusuran dari waktu ke waktu merupakan ketidakpatuhan;
+- **diverifikasi** menurut kondisi operasional dan penilaian yang diwajibkan Subcore 3-A dan 3-B;
+- dinyatakan dengan cara yang dapat diamati dan diperiksa secara independen — standar **§§5–6** berlaku saat menentukan apakah sistem cukup terbuka untuk diverifikasi dengan batas keamanan dan apakah buktinya memadai;
+- dua arah, sehingga:
+  - setiap komponen definisi (O/M/A/C) dipetakan ke perilaku serta dampak sistem yang dapat diamati, termasuk dampak langsung, tidak langsung, tertunda, dan agregat jika material; dan
+  - semua perilaku sistem yang material dipetakan secara lengkap dan mewakili, tanpa menghilangkan perilaku atau kondisi yang material.
+
+Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibkan secara material membatalkan sepenuhnya evaluasi, bukti, dan penentuan kepatuhan terkait. Penelusuran parsial, selektif, atau tidak representatif merupakan ketidakpatuhan.
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

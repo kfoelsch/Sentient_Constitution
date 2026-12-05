@@ -111,6 +111,48 @@ Draft provenance
 - 平易な言葉の版がSubcore 3-Aから3-Cの定義または検証の規則と異なる内容を述べる場合は、平易な言葉の版ではなく、当該サブコアの規則が適用される。
 - 専門用語、複雑さの積み重ね、または不透明さを使って[争訟可能性](../../subcore_03.070_band_accountability.md#contestability)または[第XVII条：監査、透明性、独立検証](../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)へのアクセスを妨げることは、本サブコアおよび**第二章 §5.2 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）**に基づく不遵守である。
 
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **現行ソース§4のステージング訳（未統合）：** 固定したソースの§4を訳したブロック。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の忠実性を示すものではない。
+
+<a id="4-definition-traceability-requirement"></a>
+#### §4 定義の追跡可能性要件
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace（追跡関係）</span></strong></summary>
+
+- **上流：**
+  - [Subcore 3-C §3 — 排他的執行と立証責任の配分](#3-exclusive-enforcement-and-burden-allocation);
+  - [Subcore 3-A §3 — 定義の構成要素と共同充足](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)（S3-A §3）；
+  - [Subcore 3-A §4 — 定義の完全性要件](subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）；
+  - [Subcore 3-B §3 — 定義の完全性および回避防止の制約](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints)（S3-B）；
+  - [Subcore 3-B §4 — 観察可能なシステム行動からの不遵守](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)（S3-B）— 定義と不遵守に関する実体規則。本節の**§4**が定めるのはトレース・マップ要件だけであり、これらの規則を再述しない。
+- **下流：** [Subcore 3-C §5 — 追跡可能性の観測可能性要件](#5-observability-of-traceability-requirement)；[Subcore 3-C §6 — セキュリティ制約下の観測可能性および検証の規則](#6-security-constrained-observability-and-verification-rule)；[Subcore 3-C §7 — 遵守証拠基準](#7-compliance-evidence-standard)。
+
+</details>
+
+<br>
+
+*平易に言えば：適用される各定義の構成要素—O、M、A、C—からシステムが実際に行うことまで、検証可能な地図を示す。そのうえで**§§5–6**が、誰かが検証できるか、証拠が十分かを判断する。*
+
+本節は**構造化されたトレース・マップ**を要求する。システムの行動に実質的に適用されるすべての定義（実質的に必要な第三章の定義をすべて含む）について、その各構成要素を観察可能な行動および現実世界の影響に結び付けなければならない。
+
+- **それが何か（O）** — 用語が何を指すか。
+- **どう測定するか（M）** — 各層でどの測定方法が適用されるか。
+- **どう評価するか（A）** — その用語をどのように評価しなければならないか。
+- **何が成立しなければならないか（C）** — 実務上、何が真でなければならないか。
+
+トレース・マップは、さらに次の要件を満たさなければならない。
+
+- システムの更新、バージョン変更、および配備状況を通じて**維持**されること。時間の経過に伴うトレースの維持に失敗すれば不遵守となる。
+- Subcore 3-Aおよび3-Bが求める運用条件と評価条件の下で**検証**されること。
+- 観察でき、独立に確認できる形で示されること。セキュリティ上の制約がある場合に、システムが検証に十分開かれているか、証拠が十分かを判断する際には**§§5–6**の基準を適用する。
+- 双方向であること。すなわち、
+  - 定義の各構成要素（O/M/A/C）が、実質的に関係する場合には直接的、間接的、遅延した、集計された影響を含め、観察可能なシステムの行動と影響に対応付けられること。
+  - 実質的に関係するシステムの行動がすべて、重要な行動や条件を省くことなく、完全かつ代表的にマップされること。
+
+実質的に必要な第三章の定義を呼び出さない、または正しく適用しない場合、関連する評価、証拠、および遵守判断はすべて無効となる。部分的、選択的、または代表性を欠くトレースは不遵守である。
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
