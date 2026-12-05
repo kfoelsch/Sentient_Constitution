@@ -2151,4 +2151,11 @@ Committed on branch `work`.
 - **Registry:** `implementation_map.json` grows from 21 to 35 units (the fixed sections and Subcore 11-A §4.5); `--write` inserted their widgets and lines. The REF-DENSITY-01 baseline shrinks from 522 to 519.
 - No duty, authority, threshold, clock, or scope changed. Committed on `work`.
 
+**One thousand two hundred and eighty-sixth move (NAV-IMPL-PROSE-01 backlog cleared; 2026-12-05; wording and navigation, no change of meaning).** Decision (custodian, asked in session, via the coordinating session: resolve the three findings that move one thousand two hundred and eighty-five left in the NAV-IMPL-PROSE-01 baseline; keep each rule in the body in custody or routing wording and move the pure pointer into the widget, Trace, or inline line). What changed:
+
+- **Chapter Two §19.5.4:** the "**Implementation custody:**" list becomes a "**Who writes the detailed rules:**" item: the chapter states direction; the detailed licensing, criminal, tax, and cross-border enforcement rules go to adopting law and designated incorporated documents, among them Subcore 8-A and the implementation text listed for the subsection, which cover classification and stewardship scaling and conflict and procedure rules. The four file IDs leave the body; the section's Implementation widget and Trace already list them with their roles.
+- **Chapter Seventeen §5:** the anti-delay item keeps "(restricted evidence does not slow the clock)" and drops "see CF-16.445 §5.3"; the section's inline `Implementation:` line names CF-16.445.
+- **Subcore 3-K, *Trust Degradation and Misleading Reliance*:** the secondary failure keeps its pointer to Chapter Two §14.4.4; CJS-25.110 §3 moves to a new "Implementation owner" line in the entry's Trace, the form a definition entry uses.
+- The `implementation_prose` baseline is now empty, and the REF-DENSITY-01 baseline shrinks from 519 to 518 (the old §19.5.4 list was one of its entries). No rule, audit, or threshold changed. Committed on `work`.
+
 **Next file:** [README.md](README.md)

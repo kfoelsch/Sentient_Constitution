@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T20:14:06+00:00",
+  "generated_at": "2026-12-05T20:29:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -175,9 +175,9 @@
       ]
     },
     "core_02.050_governance_incentive_application.md": {
-      "total_lines": 1327,
+      "total_lines": 1324,
       "sections": [
-        {"header":"CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION","level":1,"line_start":1,"line_end":1327,"anchor":null},
+        {"header":"CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION","level":1,"line_start":1,"line_end":1324,"anchor":null},
         {"header":"17. Governance under Stewardship Discipline","level":3,"line_start":24,"line_end":485,"anchor":"#17-governance-under-stewardship-discipline"},
         {"header":"17.1 Governance as Authorized Structure","level":4,"line_start":78,"line_end":152,"anchor":"#171-governance-as-authorized-structure"},
         {"header":"17.2 Institutional Secularism and Worldview Neutrality","level":4,"line_start":153,"line_end":201,"anchor":null},
@@ -186,7 +186,7 @@
         {"header":"17.5 Modular Architecture and Dependency Discipline","level":4,"line_start":305,"line_end":395,"anchor":"#175-modular-architecture-and-dependency-discipline"},
         {"header":"17.6 Standardization","level":4,"line_start":396,"line_end":485,"anchor":"#176-standardization"},
         {"header":"18. Systemic Evaluation Requirement","level":3,"line_start":486,"line_end":562,"anchor":"#18-systemic-evaluation-requirement"},
-        {"header":"19. Incentive Alignment and System Capture","level":3,"line_start":563,"line_end":1260,"anchor":"#19-incentive-alignment-and-system-capture"},
+        {"header":"19. Incentive Alignment and System Capture","level":3,"line_start":563,"line_end":1257,"anchor":"#19-incentive-alignment-and-system-capture"},
         {"header":"19.1 Alignment Requirement","level":4,"line_start":644,"line_end":779,"anchor":"#191-alignment-requirement"},
         {"header":"19.1.1 What Incentives Must Do","level":5,"line_start":681,"line_end":700,"anchor":"#1911-what-incentives-must-do"},
         {"header":"19.1.2 What Incentives Must Not Do","level":5,"line_start":701,"line_end":723,"anchor":"#1912-what-incentives-must-not-do"},
@@ -197,13 +197,13 @@
         {"header":"19.3 Misalignment Detection","level":4,"line_start":833,"line_end":922,"anchor":"#193-misalignment-detection"},
         {"header":"19.3.1 Capture Escalation Triggers","level":5,"line_start":892,"line_end":922,"anchor":"#1931-capture-escalation-triggers"},
         {"header":"19.4 Misalignment Correction and Capture Response","level":4,"line_start":923,"line_end":989,"anchor":"#194-misalignment-correction-and-capture-response"},
-        {"header":"19.5 Contingent Claims, Games of Chance, and Event-Contract Markets","level":4,"line_start":990,"line_end":1179,"anchor":"#195-contingent-claims-games-of-chance-and-event-contract-markets"},
+        {"header":"19.5 Contingent Claims, Games of Chance, and Event-Contract Markets","level":4,"line_start":990,"line_end":1176,"anchor":"#195-contingent-claims-games-of-chance-and-event-contract-markets"},
         {"header":"19.5.1 What May Not Be Rewarded","level":5,"line_start":1065,"line_end":1089,"anchor":"#1951-what-may-not-be-rewarded"},
         {"header":"19.5.2 Who Decides Outcomes","level":5,"line_start":1090,"line_end":1108,"anchor":"#1952-who-decides-outcomes"},
         {"header":"19.5.3 Market Signals Are Not Constitutional Proof","level":5,"line_start":1109,"line_end":1129,"anchor":"#1953-market-signals-are-not-constitutional-proof"},
-        {"header":"19.5.4 Proportionate Controls and Implementation Custody","level":5,"line_start":1130,"line_end":1179,"anchor":"#1954-proportionate-controls-and-implementation-custody"},
-        {"header":"19.6 Keeping Responsibility When Ownership or Structure Changes","level":4,"line_start":1180,"line_end":1260,"anchor":"#196-keeping-responsibility-when-ownership-or-structure-changes"},
-        {"header":"20. Integrated Application","level":3,"line_start":1261,"line_end":1327,"anchor":"#20-integrated-application"}
+        {"header":"19.5.4 Proportionate Controls and Implementation Custody","level":5,"line_start":1130,"line_end":1176,"anchor":"#1954-proportionate-controls-and-implementation-custody"},
+        {"header":"19.6 Keeping Responsibility When Ownership or Structure Changes","level":4,"line_start":1177,"line_end":1257,"anchor":"#196-keeping-responsibility-when-ownership-or-structure-changes"},
+        {"header":"20. Integrated Application","level":3,"line_start":1258,"line_end":1324,"anchor":"#20-integrated-application"}
       ]
     },
     "core_03.000_definitions_home.md": {
@@ -1180,9 +1180,9 @@
       ]
     },
     "subcore_03.075_band_continuity.md": {
-      "total_lines": 7195,
+      "total_lines": 7196,
       "sections": [
-        {"header":"SUBCORE 3-K: CONTINUITY DEFINITIONS","level":1,"line_start":2,"line_end":7195,"anchor":"#subcore-3-k-continuity-definitions"},
+        {"header":"SUBCORE 3-K: CONTINUITY DEFINITIONS","level":1,"line_start":2,"line_end":7196,"anchor":"#subcore-3-k-continuity-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":26,"line_end":35,"anchor":null},
         {"header":"2. Why These Continuity Terms Are Defined","level":3,"line_start":36,"line_end":52,"anchor":null},
         {"header":"Continuity: Independent Terms","level":3,"line_start":53,"line_end":1819,"anchor":"#adoption-charter"},
@@ -1285,7 +1285,7 @@
         {"header":"Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage","level":4,"line_start":5291,"line_end":5308,"anchor":"#indigenous-continuity-language-culture-heritage-semi-independent"},
         {"header":"Indigenous Continuity","level":4,"line_start":5309,"line_end":5388,"anchor":"#indigenous-continuity-constitutional"},
         {"header":"Language, Culture, and Heritage","level":4,"line_start":5389,"line_end":5456,"anchor":"#language-culture-and-heritage-constitutional"},
-        {"header":"Continuity: Dependent Clusters","level":3,"line_start":5457,"line_end":7195,"anchor":"#language-culture-and-heritage-constitutional-c"},
+        {"header":"Continuity: Dependent Clusters","level":3,"line_start":5457,"line_end":7196,"anchor":"#language-culture-and-heritage-constitutional-c"},
         {"header":"Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work","level":4,"line_start":5462,"line_end":6049,"anchor":"#labor-and-economic-floor-cluster"},
         {"header":"Fair Compensation","level":5,"line_start":5534,"line_end":5615,"anchor":"#fair-compensation-constitutional"},
         {"header":"Safe Conditions","level":5,"line_start":5616,"line_end":5689,"anchor":"#safe-conditions-constitutional"},
@@ -1308,10 +1308,10 @@
         {"header":"Protected Internal-State Boundary","level":5,"line_start":6802,"line_end":6847,"anchor":"#protected-internal-state-boundary-constitutional"},
         {"header":"Identity Data Protection","level":5,"line_start":6848,"line_end":6868,"anchor":"#identity-data-protection"},
         {"header":"Surveillance Boundary","level":5,"line_start":6869,"line_end":6920,"anchor":"#surveillance-boundary"},
-        {"header":"Def.C4 Trust and Trustworthiness","level":4,"line_start":6921,"line_end":7195,"anchor":"#trust-and-trustworthiness-cluster"},
+        {"header":"Def.C4 Trust and Trustworthiness","level":4,"line_start":6921,"line_end":7196,"anchor":"#trust-and-trustworthiness-cluster"},
         {"header":"Trust","level":5,"line_start":6978,"line_end":7016,"anchor":"#trust"},
         {"header":"Trustworthiness","level":5,"line_start":7017,"line_end":7087,"anchor":"#trustworthiness"},
-        {"header":"Trust Degradation and Misleading Reliance","level":5,"line_start":7088,"line_end":7195,"anchor":"#trust-degradation-and-misleading-reliance"}
+        {"header":"Trust Degradation and Misleading Reliance","level":5,"line_start":7088,"line_end":7196,"anchor":"#trust-degradation-and-misleading-reliance"}
       ]
     },
     "subcore_03.080_band_integrative.md": {

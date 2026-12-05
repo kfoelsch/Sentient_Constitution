@@ -1168,13 +1168,10 @@ Authorization, design, and operation must do four things:
   - coordination among actors to affect the event that decides the outcome; and
   - scale dynamics — how risks change as volume, participation, or exposure grows.
 
-**Implementation custody:**
+**Who writes the detailed rules:** this chapter states constitutional direction and does not write the detailed licensing, criminal, tax, or cross-border enforcement rules for gambling and contingent settlement. Those rules go to adopting law and to designated incorporated documents, among them [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this subsection, which cover:
 
-- **What this chapter states:** constitutional direction.
-- **What it does not write:** the detailed licensing, criminal, tax, or cross-border enforcement rules for gambling and contingent settlement.
-- **Where those details belong:** adopting law and designated incorporated documents, including:
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** for classifying and scaling stewardship of materially impactful systems; and
-  - [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) for conflict and procedure rules where institutions supervise or constitutionally govern such activity.
+- classifying and scaling stewardship of materially impactful systems; and
+- conflict and procedure rules where institutions supervise or constitutionally govern such activity.
 
 <a id="196-keeping-responsibility-when-ownership-or-structure-changes"></a>
 #### 19.6 Keeping Responsibility When Ownership or Structure Changes

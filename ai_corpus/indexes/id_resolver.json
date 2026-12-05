@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-05T20:07:45+00:00",
+  "generated_at": "2026-12-05T20:29:45+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -901,7 +901,7 @@
     {"term":"Training-Data Use","file":"subcore_03.075_band_continuity.md","anchor":"#training-data-use-constitutional","line_start":5910,"line_end":5966},
     {"term":"Transparency","file":"subcore_03.085_band_oversight.md","anchor":"#transparency","line_start":1178,"line_end":1245},
     {"term":"Trust","file":"subcore_03.075_band_continuity.md","anchor":"#trust","line_start":6978,"line_end":7016},
-    {"term":"Trust Degradation and Misleading Reliance","file":"subcore_03.075_band_continuity.md","anchor":"#trust-degradation-and-misleading-reliance","line_start":7088,"line_end":7195},
+    {"term":"Trust Degradation and Misleading Reliance","file":"subcore_03.075_band_continuity.md","anchor":"#trust-degradation-and-misleading-reliance","line_start":7088,"line_end":7196},
     {"term":"Trustworthiness","file":"subcore_03.075_band_continuity.md","anchor":"#trustworthiness","line_start":7017,"line_end":7087},
     {"term":"Truth (Constitutional Constraint)","file":"subcore_03.085_band_oversight.md","anchor":"#truth-constitutional-constraint","line_start":1882,"line_end":1921},
     {"term":"Two Constitutional Aims","file":"core_02.000_values_principles.md","anchor":"#two-constitutional-aims","line_start":127,"line_end":127},

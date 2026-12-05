@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-05T11:54:04+00:00",
+  "generated_at": "2026-12-05T20:29:43+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 321,
   "definitions": [
@@ -308,7 +308,7 @@
     {"term":"Training-Data Use","source_file":"subcore_03.075_band_continuity.md","anchor":"#training-data-use-constitutional","line_start":5910,"line_end":5966,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work","cluster_file":"subcore_03.075_band_continuity.md","line":5525}},
     {"term":"Transparency","source_file":"subcore_03.085_band_oversight.md","anchor":"#transparency","line_start":1178,"line_end":1245,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.O1 Transparency, Auditability, and Verification","cluster_file":"subcore_03.085_band_oversight.md","line":1160}},
     {"term":"Trust","source_file":"subcore_03.075_band_continuity.md","anchor":"#trust","line_start":6978,"line_end":7016,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C4 Trust and Trustworthiness","cluster_file":"subcore_03.075_band_continuity.md","line":6968}},
-    {"term":"Trust Degradation and Misleading Reliance","source_file":"subcore_03.075_band_continuity.md","anchor":"#trust-degradation-and-misleading-reliance","line_start":7088,"line_end":7195,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C4 Trust and Trustworthiness","cluster_file":"subcore_03.075_band_continuity.md","line":6970}},
+    {"term":"Trust Degradation and Misleading Reliance","source_file":"subcore_03.075_band_continuity.md","anchor":"#trust-degradation-and-misleading-reliance","line_start":7088,"line_end":7196,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C4 Trust and Trustworthiness","cluster_file":"subcore_03.075_band_continuity.md","line":6970}},
     {"term":"Trustworthiness","source_file":"subcore_03.075_band_continuity.md","anchor":"#trustworthiness","line_start":7017,"line_end":7087,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C4 Trust and Trustworthiness","cluster_file":"subcore_03.075_band_continuity.md","line":6969}},
     {"term":"Truth (Constitutional Constraint)","source_file":"subcore_03.085_band_oversight.md","anchor":"#truth-constitutional-constraint","line_start":1882,"line_end":1921,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.O2 Truth and Epistemic Integrity","cluster_file":"subcore_03.085_band_oversight.md","line":1750}},
     {"term":"Two Constitutional Aims","source_file":"core_02.000_values_principles.md","anchor":"#two-constitutional-aims","line_start":127,"line_end":127,"category":"principle_layer","cluster_membership":null},
