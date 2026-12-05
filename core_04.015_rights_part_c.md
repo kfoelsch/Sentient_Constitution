@@ -128,14 +128,16 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those who limit belief, speech, silence, or reporting must justify the limit and answer for any reach beyond it.
 - **Timeliness:** in remedy when conscience, expression, silence, or press rights are contested.
 
+*Article structure:*
+
+- **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*) states the freedom to believe;
+- **Article XI-B** (*Ordinary Expression*) states the freedom to speak;
+- **Article XI-C** (*Hard Content*) states when sexual, violent, and disturbing expression is protected and where that protection ends;
+- **Article XI-D** (*Right of Silence*) states the freedom not to speak; and
+- **Article XI-E** (*Press and Journalistic Activity*) states the freedom to report.
+
 *Article neighbors:*
 
-- **Structure:**
-  - **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*) states the freedom to believe;
-  - **Article XI-B** (*Ordinary Expression*) states the freedom to speak;
-  - **Article XI-C** (*Hard Content*) states when sexual, violent, and disturbing expression is protected and where that protection ends;
-  - **Article XI-D** (*Right of Silence*) states the freedom not to speak; and
-  - **Article XI-E** (*Press and Journalistic Activity*) states the freedom to report.
 - **Consent and harm boundaries:** **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article.
 - **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering, dissent, and peaceful protest; this Article covers belief and speech.
 - **Publication:** Where publication is involved, the expression and press floors in **Article XI-B** (*Ordinary Expression*) and **Article XI-E** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
@@ -479,13 +481,15 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** associations and institutions must answer for imposition, harassment, collective harm, or exploitation that defeats cooperative protections.
 - **Timeliness:** in remedy when association, consent, or harm-boundary rights are contested.
 
+*Article structure:*
+
+- **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) states the freedom to gather, dissent, and protest peacefully.
+- These Articles state the consent and harm boundaries that apply to that freedom, to the freedoms in **Article XI** (*Conscience, Expression, Silence, and Press*), and to the freedoms in **Article XIII** (*Institutional Formation, Authority, and Practice*):
+  - **Article XII-B** (*Non-Imposition and Consent in Association*); and
+  - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
+
 *Article neighbors:*
 
-- **Structure:**
-  - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) states the freedom to gather, dissent, and protest peacefully.
-  - These Articles state the consent and harm boundaries that apply to that freedom, to the freedoms in **Article XI** (*Conscience, Expression, Silence, and Press*), and to the freedoms in **Article XIII** (*Institutional Formation, Authority, and Practice*):
-    - **Article XII-B** (*Non-Imposition and Consent in Association*); and
-    - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
 - **Belief and speech:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the freedoms to believe, speak, stay silent, and report.
 - **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
@@ -729,13 +733,15 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those who impose a gate, wait, or license must justify it and answer for any reach beyond it.
 - **Timeliness:** in remedy when formation, authority, or practice rights are contested.
 
+*Article structure:*
+
+- **Article XIII-A** (*Locks and Holds on Institutional Authority*) states the only gates on the right stated next;
+- **Article XIII-B** (*Institutional Formation and Business Creation*) states the right to form and run institutions and enterprises;
+- **Article XIII-C** (*Recertification for New Material Authority*) states a wait for new material authority; and
+- **Article XIII-D** (*Practice Licenses and Practice Clearances*) states further requirements for named acts.
+
 *Article neighbors:*
 
-- **Structure:**
-  - **Article XIII-A** (*Locks and Holds on Institutional Authority*) states the only gates on the right stated next;
-  - **Article XIII-B** (*Institutional Formation and Business Creation*) states the right to form and run institutions and enterprises;
-  - **Article XIII-C** (*Recertification for New Material Authority*) states a wait for new material authority; and
-  - **Article XIII-D** (*Practice Licenses and Practice Clearances*) states further requirements for named acts.
 - **Consent and harm boundaries:** **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Silence, and Press*) and **Article XII** (*Assembly, Association, and Cooperative Interaction*).
 - **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
 
@@ -1136,8 +1142,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Two governance layers:** [Governance](subcore_03.070_band_accountability.md#governance) in **Chapter Three** covers:
   - (1) the **Constitutional Contract Layer** — who may govern, by what legitimacy mechanism, and on what durable terms ([Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)); and
   - (2) **Stakeholder System Participation** — materially rights-affecting decisions within structures, rules, and processes already authorized for a specified system, institution, or bounded decision domain.
-- **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by:
-  - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) — this Article;
+- **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
   - **Article X-B** (*Governance Participation and Voting Entitlement*); and
   - **Article X-C** (*Stakeholder Role and Participation Rights*).
 - **Foundational voting preserved:** That domain layer is not a substitute for equal-weight rules at the authorization layer (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility)).

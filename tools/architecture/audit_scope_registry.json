@@ -574,6 +574,9 @@
   "list-label-echo-audit": {
    "scope": "corpus"
   },
+  "article-neighbors-self-audit": {
+   "scope": "corpus"
+  },
   "lexical-vocabulary-audit": {
    "scope": "corpus"
   },

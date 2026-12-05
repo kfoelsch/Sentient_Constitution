@@ -721,10 +721,11 @@ Chapter Three organizes **224 canonical definitions** across principle layer, co
 1. `*In plain terms:*`
 2. `This Article states **constitutional floors**…` + **Flourishing** / **Continuity** bullets where used
 3. Tetrad block — `Legitimate pursuit runs through the Constitutional Tetrad, scaled to material stake:` followed by four bullets: **Participation**, **Oversight**, **Accountability**, **Timeliness** (match **Article III** intro style).
-4. `*Article neighbors:*` — use bullets when coordination spans multiple neighboring articles, layers, or non-substitution rules; a single short sentence may remain inline.
-5. Subarticles (`#### Article …`)
+4. `*Article structure:*` — where used, the Article's own subarticles and what each states, in the Article's own words.
+5. `*Article neighbors:*` — use bullets when coordination spans multiple neighboring articles, layers, or non-substitution rules; a single short sentence may remain inline.
+6. Subarticles (`#### Article …`)
 
-When no aims/tetrad block exists, place `*Article neighbors:*` after the article scope sentence and before the first subarticle.
+When no aims/tetrad block exists, place `*Article structure:*` and `*Article neighbors:*` after the article scope sentence and before the first subarticle.
 
 **When to use**
 
@@ -735,7 +736,7 @@ When no aims/tetrad block exists, place `*Article neighbors:*` after the article
 
 **Do not** use `*Article neighbors:*` for operative rights bullets, Trace contents, O/M/A/C widget rows, or implementation-owner routing to `corpus_systems` / `corpus_institutions` unless that routing is expressed as article-to-article coordination for readers.
 
-**Do not** list the article's own subarticles as neighbors. Subarticles belong to their parent article; describe their content in the article's own intro or in the subarticles themselves. Subarticles of *other* articles may be cited when explaining coordination with that article.
+**Do not** list the article itself or its own subarticles as neighbors: an Article is not its own neighbor. Subarticles belong to their parent article; list them under `*Article structure:*`, just before `*Article neighbors:*`, or describe them in the subarticles themselves. An item may still name one of the article's own subarticles when it explains how that subarticle is read with another article. Subarticles of *other* articles may be cited when explaining coordination with that article. A subarticle's own `*Article neighbors:*` block may name its sibling subarticles. `make article-neighbors-self-audit` enforces this at Article level (**ARTICLE-NEIGHBORS-SELF-01**; blocking, in `make regression`).
 
 ### File-top placement template (NAV-PLACEMENT-01)
 
@@ -1966,5 +1967,18 @@ Committed on branch `work`.
 **One thousand two hundred and sixty-fifth move (Article XI-C audience routing in plain words; 2026-12-05; wording only).** Decision (custodian, asked in session: "please rewrite for average humans", quoting *Audience routing for hard content* in **Article XI-C** (*Hard Content*)). The item now says that when hard content is aimed at developing sentients, such as children, or at similarly vulnerable audiences, or is likely to reach them by default, it may be labeled, routed, or placed behind access controls, and lists the four tests those controls must pass: truly needed (**Necessity**), no heavier than the risk (**Proportionality**), reaching only the content and audiences at risk (narrow tailoring), and the lightest measure that works (least-restrictive-effective means), under **Chapter Two §7.1** (*Limitation Discipline*), read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*). Its three sub-items stay. The matching assessment step in the Chapter Three definition of Hard Content gets the same plain wording and list. "Such as children" is an example only; the scope stays developing sentients and comparably vulnerable audiences.
 
 **Effect on a rule:** none. Wording only. Committed on branch `work`.
+
+**One thousand two hundred and sixty-sixth move (an Article is not its own neighbor: *Article structure:* blocks and ARTICLE-NEIGHBORS-SELF-01; 2026-12-05; layout only, no change of meaning).** Decision (custodian, asked in session: "Logically, … would not say that you are a neighbor to yourself. Therefore, we should have the structure of the article itself within the neighbor section. Please fix, and resolve any other cases of this. (Do we need an audit script here?)"; read as: take the Article's own structure out of the neighbors section). What changed:
+
+- **Nine Articles in Chapter Four:** each Article-level `*Article neighbors:*` block that listed the Article's own subarticles now has those items in a new `*Article structure:*` block placed just before it, with the same wording:
+  - Articles XI, XII and XIII (Part C) lose their **Structure** items;
+  - Article XXII (Part E) loses its **Subarticles** item, now one bullet per subarticle;
+  - Articles XXV and XXVI (Part E) lose their **Rights detail** lists of their own subarticles (Article XXVI keeps its CS-4.315 pointer under **Where the details live**); and
+  - Article XVIII (Part D) moves its **Science** item (Article XVIII-D) into the structure block, and a stray `**` after its CI-4.270 link is removed.
+- **Article XIV:** the scope item listed "Article XIV — this Article" among the Articles that address the second governance layer; it now says the layer "is addressed by this Article, read with" Articles X-B and X-C.
+- **Kept as neighbor items:** items that read one of the Article's own subarticles with another Article (for example Article VII-E read with Article XII-B, Article XI-B and XI-E read with Article IX-C) stay under `*Article neighbors:*`, because the neighbor is the other Article. Subarticle-level neighbor blocks (Article XV's) may name sibling subarticles and are unchanged.
+- **Rule (GLOSS-ARTICLE-NEIGHBORS):** the typical intro stack gains `*Article structure:*` before `*Article neighbors:*`, and the existing "do not list the article's own subarticles as neighbors" line now says where they go and names the audit. This narrows nothing and adds no duty; it states where an existing layout rule puts the text.
+- **New audit ARTICLE-NEIGHBORS-SELF-01:** `tools/article_neighbors_self_audit.py` (`make article-neighbors-self-audit`, with `make article-neighbors-self-audit-test`; both in `make regression`, so preflight runs the audit). It reads the whole binding corpus and flags, in an Article-level neighbors block, a **Structure** or **Subarticles** item, an item about only the Article's own subarticle, or a nested item that opens with the Article itself or its own subarticle. It found these twelve items in nine Articles before the fix and none after. It is registered in `audit_registry.json` and `audit_scope_registry.json` (scope: corpus).
+- Committed on `work`.
 
 **Next file:** [README.md](README.md)

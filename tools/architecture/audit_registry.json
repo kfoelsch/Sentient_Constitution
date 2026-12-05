@@ -277,6 +277,12 @@
       "run": "auto",
       "writes": false
     },
+    "article-neighbors-self-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false,
+      "note": "ARTICLE-NEIGHBORS-SELF-01; in make regression; an Article's own subarticles go under *Article structure:*"
+    },
     "list-label-echo-audit": {
       "category": "layout",
       "run": "auto",
@@ -791,6 +797,11 @@
       "writes": false
     },
     "heading-runin-echo-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "article-neighbors-self-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false
