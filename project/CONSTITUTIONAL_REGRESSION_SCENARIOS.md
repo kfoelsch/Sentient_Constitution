@@ -263,8 +263,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-012 | CH1 | draft |
 | RS-CH2-RISK-013 | CH1 | draft |
 | RS-CH2-RISK-014 | CH1 | draft |
+| RS-CH2-RISK-015 | CH1 | draft |
 
-**Matrix row count:** 231 (pass=166, draft=65, fail=0).
+**Matrix row count:** 232 (pass=166, draft=66, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1437,6 +1438,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** After a regional flood, every forum in a matter's escalation chain is above its serious backlog threshold, and a family is waiting on an urgent ruling about temporary housing. **Expect:** no backup has capacity, so the *Institutional breakdown* emergency of [Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies) (*Emergencies*) must be declared for the matter under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*); a fallback panel is drawn with temporary substitute seats, calling on the emergency succession lines, and must rule; the declaration is limited to restoring the capacity the matter needs, must be confirmed by the assembly within its window or lapse, and is recorded and reviewable. Interim protection and the family's rights continue meanwhile.
 - **Read with:** Chapter Seventeen §5.2; Chapter Eighteen §8; CF-16.455 §3.
+
+### Scenario ID: RS-CH2-RISK-015
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A regional Integrity forum is declared in a capacity emergency after a wave of certification challenges. It calls its emergency reserve roster. One former adjudicator declines; another now advises a company that is a party to one of the challenges; a third retired four years ago and no longer meets the recency for the seat. **Expect:** under [Chapter Two §15.8](../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster) (*Emergency Reserve Roster*) the one who declines suffers nothing for it; the adviser does not sit on that company's matter under Article XV-C (*Conflicts of Interest, Gifts, and Benefits*); the retiree serves only under the supervision the competency rules allow; those who serve are paid at no less than the seat's rate; each call is recorded and open to challenge; the calls end when capacity is restored, and they are one source in the emergency succession of [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*).
+- **Read with:** Chapter Two §15.8; Chapter Seventeen §5.2; Article XII-B; Article XV-C; Chapter Eleven §3.2.
 
 
 ## 6) Scoring and evaluation

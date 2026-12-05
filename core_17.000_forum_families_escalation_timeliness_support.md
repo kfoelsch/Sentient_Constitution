@@ -963,7 +963,7 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
 **Emergency succession:** every body that decides matters publishes, in advance, an ordered line of successors for each deciding seat, so that a named seat holder can always rule when the usual one is unavailable, recused, overloaded, or captured:
 
 1. the substitutes its System Charter, Institutional Charter, or governing rule names, including an emergency substitution under [Chapter Five §6.7.3 If Events Remove the Last Qualified Substitute](core_05.000_charters.md#673-if-events-remove-the-last-qualified-substitute);
-2. its reserve roster under **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*), or for a body that is not a forum, the reserve its own rules keep;
+2. its reserve roster under **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*), or for a body that is not a forum, the reserve its own rules keep, including its emergency reserve roster of former members under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
 3. temporary help from a body of the same kind in another area or of another adopter, under the cross-region assistance that **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*) provides; and
 4. temporary substitute seats by draw under the *Institutional breakdown* emergency of Chapter Eighteen §8 (*Emergencies*).
 

@@ -73,7 +73,8 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
   - [§15.4 Document at action](#154-document-at-action) (*the act makes its own Act Record*) ·
   - [§15.5 Automation](#155-automation) (*routine determinate steps done by the system; independent steps run in parallel where no one is unduly burdened*) ·
   - [§15.6 Default window](#156-default-window) (*a required step with no window of its own is still timed*) ·
-  - [§15.7 Missed windows escalate](#157-missed-windows-escalate) (*a missed window never ends a protection or grants an approval; it escalates, and those responsible answer for it*).
+  - [§15.7 Missed windows escalate](#157-missed-windows-escalate) (*a missed window never ends a protection or grants an approval; it escalates, and those responsible answer for it*) ·
+  - [§15.8 Emergency reserve roster](#158-emergency-reserve-roster) (*former members in good standing who agree to be called in an emergency*).
 - Read with:
   - [§16 Consequential Stewardship](#16-consequential-stewardship-the-steward-role) (*the steward role itself — promoted to its own section; carries Pillar 1's hands-on operation, maintenance, oversight, and improvement duties, plus
   - [§16.1](#161-shared-stewardship-standard),
@@ -734,6 +735,61 @@ This principle does not:
 
 - **Freeze a restriction for good:** a requirement that stays in force after a missed review is still bound by [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). The escalated review decides it, and any sentient bound by it may challenge it meanwhile.
 - **Lengthen a window:** it adds no time to any window, and a body that misses one gains nothing by it.
+
+<a id="158-emergency-reserve-roster"></a>
+#### 15.8 Emergency Reserve Roster
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§15.2 Institutional Development](#152-institutional-development) (*keeping competence from walking out the door*); [§15.7 Missed Windows Escalate](#157-missed-windows-escalate) (*someone can always rule*).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **timeliness** leg (capacity exists when it is needed);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (competence stays within reach);
+  - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- Downstream: [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*emergency succession*); [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Stewardship](subcore_03.075_band_continuity.md#stewardship) · [O](subcore_03.075_band_continuity.md#stewardship) · [M](subcore_03.075_band_continuity.md#stewardship-constitutional-a) · [A](subcore_03.075_band_continuity.md#stewardship-constitutional-a) · [C](subcore_03.075_band_continuity.md#stewardship-constitutional-c)
+- [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) · [O](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) · [M](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: when an institution is overwhelmed, the quickest help is often those who used to do the work. So institutions keep a list of former members in good standing who have agreed to be called in an emergency. Joining the list and answering a call are always voluntary, and those who come back are paid fairly and must still be fit for the work.*
+
+**Emergency reserve roster** is the stewardship duty to keep the competence of former members within reach for emergencies. An institution keeps a roster of former members in good standing who have agreed to be called in to restore its capacity in an emergency, including the capacity emergency of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+
+**Who keeps one:** public bodies, forums, Independent Bodies, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause.
+
+**Who may be listed:**
+
+- **Former members:** sentients who held a role in the institution and left it.
+- **Good standing:** no open violation finding, and no standing lock, bears on the role they would fill.
+- **Consent:** a sentient is listed only with consent and may leave the roster at any time. Under [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), declining a call, or leaving the roster, carries no penalty and is never held against anyone.
+
+**When a member is called in:**
+
+- **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capacity emergency under the escalation chain, or a breakdown that the institution's class repair window covers. It ends when the capacity is restored.
+- **Fit for the role:** a called-in member meets the current competency and recency the role requires under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), or works under the supervision those rules allow.
+- **Conflicts still apply:** conflict-of-interest and cooling-off rules under [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) apply to each call. A member who has since worked for, or holds a stake in, a party to the matter does not serve on it.
+- **Fair pay:** a called-in member is paid fairly for the work, at no less than the rate of the role.
+- **Recorded:** each call, and each seat a called-in member fills, is recorded with the emergency it serves, and is open to challenge like any other seat.
+
+**Keeping the roster:**
+
+- **Only what is needed:** the roster holds only the contact details, past roles, and competency information a call needs. It is protected, used for nothing else, and deleted when a member leaves it.
+- **Kept current:** the institution checks the roster on a published schedule, so that it can call enough members to cover its emergency succession when needed.
+
+This principle does not:
+
+- **Compel service:** no sentient is required to join the roster or answer a call.
+- **Replace hiring:** a roster is for emergencies. An institution that relies on it to cover ordinary work is understaffed, and that is a capacity failure.
 
 <a id="16-consequential-stewardship-the-steward-role"></a>
 ### 16. Consequential Stewardship: The Steward Role

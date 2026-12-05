@@ -2248,4 +2248,11 @@ Committed on branch `work`.
 - **Regression scenarios:** RS-CH2-RISK-012 (three steps miss, the fourth rules), RS-CH2-RISK-013 (an overloaded backup is skipped; the late body cannot pick the forum), RS-CH2-RISK-014 (no backup has capacity after a flood; an emergency is declared for the matter).
 - Committed on `work`.
 
+**One thousand two hundred and ninety-ninth move (emergency reserve roster of former members; 2026-12-05; CHANGE IN MEANING).** Decision (custodian, in session: "Related: institutions should keep lists of previous members in good standing that can be called in for emergencies. Probably a stewardship principle."). **Effect on a rule:** a new must for public bodies, forums, Independent Bodies, and Institutions of Class C or higher; a should for others. What changed:
+
+- **New Chapter Two §15.8 (*Emergency Reserve Roster*):** those bodies keep a roster of former members in good standing (no open violation finding or standing lock bearing on the role) who have consented to be listed; listing and answering a call are voluntary, and declining or leaving carries no penalty (Article XII-B). A call is made only to restore capacity in a declared emergency, a capacity emergency under Chapter Seventeen §5.2, or a breakdown within the class repair window, and ends when capacity is restored. A called-in member meets current competency and recency under Chapter Eleven §3.2 or serves under supervision; Article XV-C conflict and cooling-off rules apply to each call; pay is no less than the role's rate; each call is recorded and challengeable. The roster holds only what a call needs, is protected, and is checked on a published schedule. The principle compels no service, and relying on the roster for ordinary work is a capacity failure.
+- **Matching edits:** Chapter Two §15 subsection list; Chapter Seventeen §5.2 *Emergency succession* step 2 names the roster as a source of successors.
+- **Regression scenario:** RS-CH2-RISK-015 (a capacity emergency calls the roster: a refusal, a conflict, and a lapsed recency).
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)
