@@ -771,9 +771,11 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those who separate sentients, claim authority over derived sentients, or decide for developing sentients must answer for decisions that fail the best-interest standard or treat relationships as ownership.
 - **Timeliness:** in review and remedy when separations, stewardship, or restrictions are contested.
 
+**Self-ownership in relationships:** This Article extends the protections of **Article VII** (*Self-Ownership*) into relationships without narrowing them, and no relationship gives anyone authority over another sentient's self-ownership.
+
 *Article neighbors:*
 
-- **Self-ownership:** **Article VII** (*Self-Ownership*) protects each sentient's own body and mind. This Article extends those protections into relationships without narrowing them, and no relationship gives anyone authority over another sentient's self-ownership.
+- **Self-ownership:** **Article VII** (*Self-Ownership*) protects each sentient's own body and mind.
 - **Consent in association:** **Article XII-B** (*Non-Imposition and Consent in Association*) supplies the consent and non-imposition norms that family, care, and instantiation decisions rely on.
 
 #### Article VIII-A: Family and Care Relationships
@@ -1367,9 +1369,11 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** systems and operators must answer for surveillance, manipulative design, unjustified exclusion, or power concentration that defeats meaningful agency.
 - **Timeliness:** in remedy when those floors are contested.
 
+**Limits on these floors:** Any limit on the floors in this Article must pass [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and a claim that a limit was unavoidable must be proven, not asserted.
+
 *Article neighbors:*
 
-- **Freedom** ([Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency)): This Article is the rights-level expression of the Freedom principle. Any limit on the floors here must pass [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and a claim that a limit was unavoidable must be proven, not asserted.
+- **Freedom** ([Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency)): This Article is the rights-level expression of the Freedom principle.
 - **Bounded agency:** Self-determination operates within **Chapter Two** bounded-agency limits — **Safety**, epistemic integrity, and systemic stability — and extends **Article VII** (*Self-Ownership*) without narrowing:
   - **Article VII-A** (*Self-Ownership of Body*); or
   - **Article VII-B** (*Self-Ownership of Mind*).
