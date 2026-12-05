@@ -1155,6 +1155,21 @@
       "RS-CH2-RISK-011",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-012",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-013",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-014",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2543,6 +2558,24 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A city council asks the Public Policy Office to evaluate a new zoning rule before its vote. The office misses its evaluation period. The council wants to vote at once. **Expect:** on the first miss the vote waits while the evaluation goes to the backup under [Chapter Two §15.7](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*Missed Windows Escalate*) and [Subcore 7-B §6](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*Timing, Response, and No Veto*); the miss is published as a defect of the office. The backup also misses its window. On this second miss the council may vote, recording that no evaluation was available; the matter goes at once to an Integrity Forum, which decides within the Tier A outer bound and may condition or reverse the rule from then on; the office and the backup are each presumed to have neglected the matter and must show reasonable care, and where neglect is found it weighs more heavily on their standing than a first miss. Nothing the council or residents did in good faith meanwhile becomes a violation.",
       "read_with": "Chapter Two §15.7; Subcore 7-B §6; Chapter Seventeen §3.5; Chapter Twelve §3.2."
+    },
+    {
+      "id": "RS-CH2-RISK-012",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A tenant's complaint that a landlord institution cut off heating in winter goes to an Institutional forum, which misses its window. The next Institutional forum outside its control line misses too, and so does the first backup family. **Expect:** under [Chapter Two §15.7](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*Missed Windows Escalate*) and [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) the matter moves along the published chain without anyone asking: each step begins within the Tier A intake target, each miss is published as a defect, and the second and third misses are presumed neglect and weigh more heavily on the standing of those responsible. The second backup family rules within its window, and its ruling is final for the chain and open to the ordinary appeal routes. Interim protection for the tenant runs throughout.",
+      "read_with": "Chapter Two §15.7; Chapter Seventeen §5.2; Chapter Sixteen §6.3; Chapter Seventeen §5 (Interim Protection)."
+    },
+    {
+      "id": "RS-CH2-RISK-013",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A public body misses its window to answer a disability-access request. The named backup, a regional Institutional forum, is above its published serious backlog threshold. The public body asks that the matter go to a forum it considers friendly. **Expect:** the overloaded backup is skipped under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*Capacity*), and the matter goes to the next step in the chain with capacity, at the same level or higher; the skip is entered on the Forum Case Record with the figures read; the public body's preference counts for nothing. The overloaded forum's skip is a capacity failure heard outside it under Chapter Sixteen §6.5 and draws reserve and surge capacity under CF-16.470 §4. Overload does not excuse the forum's own later misses unless it reported them and asked for help in time.",
+      "read_with": "Chapter Seventeen §5.2; Chapter Sixteen §6.5; CF-16.445 §6; CF-16.470 §4."
+    },
+    {
+      "id": "RS-CH2-RISK-014",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "After a regional flood, every forum in a matter's escalation chain is above its serious backlog threshold, and a family is waiting on an urgent ruling about temporary housing. **Expect:** no backup has capacity, so the *Institutional breakdown* emergency of [Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies) (*Emergencies*) must be declared for the matter under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*); a fallback panel is drawn with temporary substitute seats, calling on the emergency succession lines, and must rule; the declaration is limited to restoring the capacity the matter needs, must be confirmed by the assembly within its window or lapse, and is recorded and reviewable. Interim protection and the family's rights continue meanwhile.",
+      "read_with": "Chapter Seventeen §5.2; Chapter Eighteen §8; CF-16.455 §3."
     }
   ]
 }

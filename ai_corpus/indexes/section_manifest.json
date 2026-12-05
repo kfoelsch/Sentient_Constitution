@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T22:32:47+00:00",
+  "generated_at": "2026-12-05T23:44:06+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -152,10 +152,10 @@
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {
-      "total_lines": 1429,
+      "total_lines": 1432,
       "sections": [
-        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1429,"anchor":null},
-        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":735,"anchor":"#15-stewardship-in-depth"},
+        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1432,"anchor":null},
+        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":738,"anchor":"#15-stewardship-in-depth"},
         {"header":"15.1 Distributed Understanding","level":4,"line_start":211,"line_end":285,"anchor":"#151-distributed-understanding"},
         {"header":"15.2 Institutional Development","level":4,"line_start":286,"line_end":367,"anchor":"#152-institutional-development"},
         {"header":"15.3 Openness Aspiration","level":4,"line_start":368,"line_end":438,"anchor":"#153-openness-aspiration"},
@@ -164,15 +164,15 @@
         {"header":"15.5.1 Parallelization","level":5,"line_start":576,"line_end":598,"anchor":"#1551-parallelization"},
         {"header":"15.5.2 Design for Parallelization","level":5,"line_start":599,"line_end":623,"anchor":"#1552-design-for-parallelization"},
         {"header":"15.6 Default Window","level":4,"line_start":624,"line_end":669,"anchor":"#156-default-window"},
-        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":670,"line_end":735,"anchor":"#157-missed-windows-escalate"},
-        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":736,"line_end":1429,"anchor":"#16-consequential-stewardship-the-steward-role"},
-        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":846,"line_end":921,"anchor":"#161-shared-stewardship-standard"},
-        {"header":"16.2 Alignment under Pressure","level":4,"line_start":922,"line_end":989,"anchor":"#162-alignment-under-pressure"},
-        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":990,"line_end":1061,"anchor":"#163-role-scoped-observability"},
-        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1062,"line_end":1192,"anchor":"#164-aligned-self-organization"},
-        {"header":"16.5 Duty to Resist","level":4,"line_start":1193,"line_end":1284,"anchor":"#165-duty-to-resist"},
-        {"header":"16.6 Portable Competence","level":4,"line_start":1285,"line_end":1372,"anchor":"#166-portable-competence"},
-        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1373,"line_end":1429,"anchor":null}
+        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":670,"line_end":738,"anchor":"#157-missed-windows-escalate"},
+        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":739,"line_end":1432,"anchor":"#16-consequential-stewardship-the-steward-role"},
+        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":849,"line_end":924,"anchor":"#161-shared-stewardship-standard"},
+        {"header":"16.2 Alignment under Pressure","level":4,"line_start":925,"line_end":992,"anchor":"#162-alignment-under-pressure"},
+        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":993,"line_end":1064,"anchor":"#163-role-scoped-observability"},
+        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1065,"line_end":1195,"anchor":"#164-aligned-self-organization"},
+        {"header":"16.5 Duty to Resist","level":4,"line_start":1196,"line_end":1287,"anchor":"#165-duty-to-resist"},
+        {"header":"16.6 Portable Competence","level":4,"line_start":1288,"line_end":1375,"anchor":"#166-portable-competence"},
+        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1376,"line_end":1432,"anchor":null}
       ]
     },
     "core_02.050_governance_incentive_application.md": {
@@ -741,9 +741,9 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 984,
+      "total_lines": 1030,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":984,"anchor":null},
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1030,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":81,"line_end":109,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
         {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":408,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
@@ -766,9 +766,10 @@
         {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":627,"line_end":692,"anchor":null},
         {"header":"Referral Distinguished from Expansion","level":4,"line_start":693,"line_end":700,"anchor":null},
         {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":701,"line_end":709,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":932,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
-        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":890,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":933,"line_end":984,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":978,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":891,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
+        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":978,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":979,"line_end":1030,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {

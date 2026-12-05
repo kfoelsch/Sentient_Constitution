@@ -723,7 +723,8 @@ This subsection sets out how Chapter Ten designation relates to independent revi
   - **CF-16.445 §5.1** (*stage targets and outer bounds*);
   - **[CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)** (*accessible challenge and service pathways*);
   - [Chapters Ten – Sixteen application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes);
-  - [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) (*same outer bounds as default restore-challenge windows*).
+  - [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) (*same outer bounds as default restore-challenge windows*);
+  - [§5.2 Escalation Chain, Capacity, and Emergency Succession](#52-escalation-chain-capacity-and-emergency-succession) (*the chain a missed window follows until a ruling*).
 - Tetrad leg(s): **timeliness** (cross-cutting enforcement); **participation** and **oversight** (accessible intake and published milestones). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with: Timeliness measurement family (*Timely Resolution and anti-delay and resolution-pathway discipline*);
   - [Materiality](subcore_03.085_band_oversight.md#materiality);
@@ -927,6 +928,51 @@ This subsection sets the requirements and the operating rules for emergency meas
   - **Chapter Two**-consistent justification (**Necessity** and **Proportionality**);
   - **documented independent reauthorization**;
   - [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) amendment procedure where permanence would amend this Constitution, and [Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) incorporation where it would newly bind implementation text in the adopted corpus.
+
+<a id="52-escalation-chain-capacity-and-emergency-succession"></a>
+#### 5.2 Escalation Chain, Capacity, and Emergency Succession
+
+*In plain terms: when a body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared to find the capacity. Every deciding seat has a named line of successors, so someone can always rule.*
+
+This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). It does not lengthen any window, and it does not change who decides a matter on its merits when no window is missed.
+
+**The escalation chain:** a matter whose window is missed moves along these steps, in order, until a final ruling is made:
+
+1. **The named backup:** the backup that the rule governing the matter names.
+2. **A forum with jurisdiction:** where the late body is not a forum and no backup is named, the forum with jurisdiction over the matter's primary stakes under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes). It decides the matter itself where it may, or orders the late body to finish by a new date, or has another body that holds that power do it, as [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
+3. **Another forum of the same family:** a forum of the same family that is outside the late forum's control line, serving the same area or a wider one.
+4. **The backup families:** the first and then the second backup family in the pairs of [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule), or the backup the family named in advance under **CF-16.455 §4** (*Fallback Venues and Backup Forums*).
+5. **The fallback panel:** a panel drawn under the *Institutional breakdown* emergency of [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with temporary substitute seats by draw, sitting under **CF-16.455 §3** (*Temporary Quorum and Provisional Authority*). It must rule and may not decline. If it misses its window, a new panel is drawn at once, and so on until a ruling is made.
+
+**How each step runs:**
+
+- **Clock:** each step begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets another window.
+- **Never lower:** a matter never moves to a body less independent of the late body, or lower in the chain, than the one that missed.
+- **Final ruling:** a ruling ends the chain. It is open to the ordinary appeal and challenge routes, which keep their own windows.
+- **Every miss counts:** each missed step is published as a defect of the body that missed it, and each carries the consequences in Chapter Two §15.7 (*Missed Windows Escalate*), heavier for the second and later misses on the same matter.
+
+**Capacity:** a matter goes only to a backup that has the capacity to rule on it in time:
+
+- **Published measure:** a backup has capacity when its published figures are below its serious backlog threshold under **CF-16.445 §6** (*Performance Thresholds and Alerts*), or for a body that is not a forum, below the matching threshold its own capacity rules publish under **CI-19.210 §4** (*Durability, Backlog, and Publication*), and it can begin within the intake target.
+- **Skip to the next with capacity:** a backup without capacity is skipped, and the matter goes to the next step in the chain that has it, never to a lower or less independent one.
+- **By the rule, not by choice:** routing follows the published chain and the published figures. No party, and not the late body, chooses the backup, and each skip is entered on the Forum Case Record with the figures read.
+- **Overload is a defect:** a body that is skipped for overload, or that is over its threshold for longer than its class repair window, is a capacity failure heard outside it under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), and draws reserve and surge capacity under **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*).
+- **Not an excuse:** overload does not excuse a missed window unless the body reported it, and asked for help, before the window ended.
+- **No backup with capacity:** where no step of the chain has capacity, the *Institutional breakdown* emergency of Chapter Eighteen §8 (*Emergencies*) must be declared for the matter, and its fallback panel rules on it. The declaration is limited to restoring the capacity the matter needs, lapses unless confirmed, is recorded, and is reviewable like any other emergency. Escalation, interim protection, and the waiting sentient's rights continue meanwhile.
+
+**Emergency succession:** every body that decides matters publishes, in advance, an ordered line of successors for each deciding seat, so that a named seat holder can always rule when the usual one is unavailable, recused, overloaded, or captured:
+
+1. the substitutes its System Charter, Institutional Charter, or governing rule names, including an emergency substitution under [Chapter Five §6.7.3 If Events Remove the Last Qualified Substitute](core_05.000_charters.md#673-if-events-remove-the-last-qualified-substitute);
+2. its reserve roster under **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*), or for a body that is not a forum, the reserve its own rules keep;
+3. temporary help from a body of the same kind in another area or of another adopter, under the cross-region assistance that **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*) provides; and
+4. temporary substitute seats by draw under the *Institutional breakdown* emergency of Chapter Eighteen §8 (*Emergencies*).
+
+**Limits on succession:**
+
+- **Same protections:** a successor holds the seat only for the matter or the time the succession covers. It ends when its check window ends, unless confirmed, as emergency substitution does.
+- **Outside the captured chain:** where capture or compromise is credibly alleged, no successor may come from the chain in question, under **CF-16.455 §5** (*Capture-Sensitive Fallback Operation*).
+- **Recorded and reviewable:** each succession is entered on the record of the matter, with the reason, and is open to challenge and review like the seat it fills.
+- **Competent:** a successor meets the competency and recency the seat requires, or serves under the supervision those rules allow.
 
 <a id="6-forum-support-before-during-and-after-review--oversight-architecture"></a>
 
