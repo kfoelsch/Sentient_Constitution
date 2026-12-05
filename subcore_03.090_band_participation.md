@@ -3690,20 +3690,25 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: hard content is expression that is sexual or intimate, is about violence, or could badly harm someone's mental health. It is still protected expression between sentients who can handle it — showing or talking about something is not doing it. The rules on the real-world conduct still apply, and when hard content reaches children or other vulnerable audiences it gets careful routing, not a blanket ban.*
+*In plain terms: hard content is expression that is sexual or intimate, is about violence, or could badly harm someone's mental health. It is still protected expression between sentients who can handle it — showing or talking about something is not doing it. That protection holds only when any real sentient it shows agreed to its making and sharing, and only for those who chose to receive it; content used on purpose to harm someone loses it. The rules on the real-world conduct still apply, and when hard content reaches children or other vulnerable audiences it gets careful routing, not a blanket ban.*
 
 - **What it is**
   - **In scope:** [Expression](subcore_03.090_band_participation.md#expression), communicated among sentients with capacity, that falls into one or more of three categories:
     - **sexual or intimate** expression;
     - **violent** expression — depiction, discussion, reportage, or art about violence; and
     - **severe-psychological-harm-risk** expression — testimony, reportage, art, or discussion that foreseeably risks severe [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) to those who receive it.
-  - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the **Article XI-B** (*Expression*) floor and is limited only on the same terms as other expression.
+  - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the **Article XI-B** (*Expression*) floor and is limited only on the same terms as other expression, within the consent and harm limits below.
+  - **Consent and harm limits** (**Article XI-B** (*Expression*), *Consent and harm limits on hard content*):
+    - **consent of those depicted:** hard content that depicts or identifies a real sentient is in scope only when made and shared with that sentient's consent. Sexual or intimate depictions have no exception ([Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)). For violent depictions and depictions that risk severe psychological harm, journalism, comparable reportage, and survivor testimony follow **Article XI-D** (*Press and Journalistic Activity*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) instead;
+    - **consent of those who receive it:** open, labeled publication is in scope; sending or pushing hard content directly to a sentient who has not chosen to receive it is not; and
+    - **purpose of harm:** hard content made, sent, or used for the express purpose of harming a sentient is not in scope. That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern, and must not be inferred from how disturbing the content is.
   - **Conduct read-with by category:**
     - **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), **Article VII-A** (*Self-Ownership of Body*), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
     - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
     - **severe-psychological-harm-risk:** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) and **Def.P4** for developing sentients.
   - **Out of scope:**
     - the underlying conduct — sexual contact, sexual services, sexualized recording or exposure of sentients, sexual exploitation, committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or imposing severe psychological harm outside limitation discipline — which is governed by the conduct rules above, not by this term; and
+    - content that falls outside the consent and harm limits above, which is assessed under the ordinary limits on [Expression](subcore_03.090_band_participation.md#expression) and the conduct rules above, and is not punishable for that reason alone; and
     - expression that is only offensive, unpopular, or uncomfortable without falling into one of the three categories, which is ordinary [Expression](subcore_03.090_band_participation.md#expression) and does not trigger hard-content audience routing.
 <a id="hard-content-a"></a>
 - **How to measure and assess**
@@ -3711,14 +3716,15 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - Decide whether the material is hard content: expression among sentients with capacity that falls into at least one of the three categories.
+    - Check the consent and harm limits: whether any real sentient depicted consented to the making and sharing (or, for violent or severe-harm depictions, whether the journalism or survivor-testimony route applies); whether the content was published openly or sent directly to a sentient who had not chosen to receive it; and whether verified evidence shows an express purpose of harm.
     - Separate the expression from any underlying conduct, and assess that conduct under its own rules.
     - Where hard content is directed at, or foreseeably reaches by default, [developing sentients](subcore_03.090_band_participation.md#developing-sentient) or comparably vulnerable audiences, check labeling, routing, or access controls against [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), narrow tailoring, and least-restrictive-effective means under **Chapter Two §7.1** (*Limitation Discipline*), read with [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard) and [Graduated Capability](subcore_03.090_band_participation.md#graduated-capability).
     - Check that the label is not being used as a pretext: adult-to-adult expression, survivor testimony, journalism, and comparable reportage stay protected.
 <a id="hard-content-c"></a>
 - **What must hold**
-  - **Primary failure:** treating hard content as outside protected expression, or erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline.
+  - **Primary failure:** treating hard content as outside protected expression, or erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline; or protecting as hard content a depiction of a real sentient made or shared without that sentient's consent, or hard content sent directly to a sentient who had not chosen to receive it.
   - **Secondary failure:** using a hard-content, trauma, or harm label to silence survivor testimony, journalism, or comparable reportage, or stretching hard-content audience controls to ordinary expression.
-  - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act.
+  - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act; or finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
 
 ---
 
