@@ -133,6 +133,35 @@ Pemanggilan selektif, penghilangan definisi yang relevan secara material, dan pe
 
 ---
 
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### Tambahan staging — §4 Aturan Klaster Dependen
+
+*Dalam bahasa sederhana: anggota klaster harus dibaca dan dipenuhi bersama — tak satu pun boleh menjadi jalan pintas untuk menghindari persyaratan bersama.*
+
+**Klaster Dependen** adalah kelompok definisi yang harus dipenuhi bersama, dalam cakupan yang ditetapkan oleh tiap klaster. [§4.1 Pemanggilan Bersama dan Pemenuhan](#41-joint-invocation-and-satisfaction) dan [§4.2 Interaksi Definisi Mandiri dan Konteks Penuh](#42-standalone-definitions-interaction-and-full-context) berlaku bagi setiap klaster. Klaster dependen **Def.O1–Def.I1** berada dalam berkas pita konstitusional — lihat [Klaster A-Z](#clusters-a-z) dan [kompas](#6-compass-and-definition-map).
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+
+#### 4.1 Pemanggilan Bersama dan Pemenuhan
+
+Jika suatu definisi — atau bagian mana pun darinya — termasuk dalam klaster dependen, definisi atau bagian itu tidak boleh diterapkan, dipenuhi, atau dinilai secara tersendiri. Jika anggota klaster merupakan bagian dari satu persyaratan, semuanya harus dipenuhi. Memenuhi hanya sebagian bukanlah kepatuhan.
+
+Ini adalah versi klaster dari [Prinsip Anti-Segmentasi](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle): suatu persyaratan tidak boleh dipecah menjadi bagian-bagian agar hanya bagian yang mudah yang dipenuhi.
+
+Setiap klaster menunjukkan penerapan aturan ini dalam catatan singkat berlabel **Anti-bypass**. Catatan itu:
+- menyebut bagian-bagian klaster, yang disebut *kompartemen*;
+- menyebut kewajiban yang dilindungi oleh bagian-bagian tersebut; dan
+- diakhiri dengan tautan kembali ke Prinsip Anti-Segmentasi.
+
+Catatan itu tidak mengulangi aturan ini, karena aturan ini sudah berlaku bagi setiap klaster.
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+
+#### 4.2 Interaksi Definisi Mandiri dan Konteks Penuh
+
+Definisi yang termasuk dalam klaster dependen tetap terikat oleh klaster itu, sekalipun diberi label Mandiri atau Semi-Mandiri. Ketika klaster berlaku, semua anggotanya harus dipenuhi bersama dalam seluruh konteks dunia nyata sistem. Tidak satu pun anggota boleh dipisahkan, diberi label ulang, atau diterapkan sendiri dengan cara yang mengubah apakah sistem mematuhi aturan.
+
 <a id="chapter-five-foundational-definitions"></a>
 # BAB LIMA: DEFINISI FONDASIONAL
 

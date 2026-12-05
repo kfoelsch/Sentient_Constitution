@@ -133,6 +133,33 @@ A invocação seletiva, a omissão de definições materialmente relevantes e a 
 
 ---
 
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### Adição de staging — §4 Regras para agrupamentos dependentes
+
+*Em termos simples: os membros de um agrupamento devem ser lidos e cumpridos em conjunto — nenhum deles é um atalho individual para evitar requisitos conjuntos.*
+
+Um **agrupamento dependente** é um grupo de definições que devem ser cumpridas em conjunto, dentro do escopo declarado por cada agrupamento. [§4.1 Invocação e cumprimento conjuntos](#41-joint-invocation-and-satisfaction) e [§4.2 Interação com definições independentes e contexto integral](#42-standalone-definitions-interaction-and-full-context) aplicam-se a todos os agrupamentos. Os agrupamentos dependentes **Def.O1–Def.I1** ficam nos arquivos das faixas constitucionais — consulte [Agrupamentos A–Z](#clusters-a-z) e a [bússola](#6-compass-and-definition-map).
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+#### 4.1 Invocação e cumprimento conjuntos
+
+Se uma definição — ou qualquer parte dela — pertencer a um agrupamento dependente, não poderá ser aplicada, cumprida ou avaliada isoladamente. Quando os membros do agrupamento forem partes de um único requisito, todos deverão ser cumpridos. Cumprir apenas alguns deles não é conformidade.
+
+Esta é a versão para agrupamentos do [Princípio Antissegmentação](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle): um requisito não pode ser dividido em partes para que apenas as partes convenientes sejam cumpridas.
+
+Cada agrupamento mostra como isso se aplica a ele em uma nota breve chamada **Anticontorno**. Essa nota:
+- identifica as partes do agrupamento, chamadas de *compartimentos*;
+- identifica os deveres que essas partes protegem; e
+- termina com um link para o Princípio Antissegmentação.
+
+A nota não repete esta regra, pois ela já se aplica a todos os agrupamentos.
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+#### 4.2 Interação com definições independentes e contexto integral
+
+Uma definição que pertença a um agrupamento dependente continua vinculada a ele, mesmo que seja rotulada como Independente ou Semindependente. Quando o agrupamento se aplicar, todos os seus membros deverão ser cumpridos em conjunto, no contexto integral do mundo real do sistema. Nenhum membro poderá ser separado, rotulado de novo ou aplicado isoladamente de modo a alterar a conformidade do sistema.
+
 <a id="chapter-five-foundational-definitions"></a>
 # CAPÍTULO CINCO: DEFINIÇÕES FUNDACIONAIS
 

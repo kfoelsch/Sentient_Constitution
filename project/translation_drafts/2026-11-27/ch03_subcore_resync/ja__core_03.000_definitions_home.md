@@ -133,6 +133,35 @@ Draft provenance
 
 ---
 
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### ステージング追加 — §4 依存クラスターの規則
+
+*平易に言えば、クラスターの構成員は一体として読み、充足されなければなりません。共同要件を回避する近道として、どの構成員も単独で使うことはできません。*
+
+**依存クラスター**とは、各クラスターが定める範囲内で、共同して満たさなければならない定義の集まりです。[§4.1 共同の呼び出しと充足](#41-joint-invocation-and-satisfaction)および[§4.2 独立定義との関係と全体的な文脈](#42-standalone-definitions-interaction-and-full-context)は、すべてのクラスターに適用されます。依存クラスター **Def.O1–Def.I1** は憲法上の帯ファイルに置かれています。[クラスター A–Z](#clusters-a-z)と[羅針盤](#6-compass-and-definition-map)を参照してください。
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+
+#### 4.1 共同の呼び出しと充足
+
+ある定義、またはその一部が依存クラスターに属する場合、それを単独で適用、充足、または判定してはなりません。クラスターの構成員が一つの要件を形作る部分なら、そのすべてを満たさなければなりません。一部だけを満たしても、遵守にはなりません。
+
+これは[反分割原則](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)をクラスターに適用したものです。要件を都合のよい部分だけ満たせるように分割してはなりません。
+
+各クラスターは、**Anti-bypass（迂回防止）**と表示された短い注記で、この原則がそのクラスターにどう適用されるかを示します。その注記は次のことをします。
+- クラスターの部分を**構成区分**として特定する。
+- それらの部分が保護する義務を特定する。
+- 最後に反分割原則へのリンクを置く。
+
+この注記はこの規則を繰り返しません。この規則はすでにすべてのクラスターに適用されるためです。
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+
+#### 4.2 独立定義との関係と全体的な文脈
+
+依存クラスターに属する定義は、独立または半独立と表示されていても、そのクラスターに拘束されたままです。クラスターが適用されるときは、システムの現実世界での全体的な文脈の中で、その構成員すべてを一緒に満たさなければなりません。遵守の有無が変わるような方法で、構成員を切り離したり、ラベルを付け替えたり、単独で適用したりしてはなりません。
+
 <a id="chapter-five-foundational-definitions"></a>
 # 第五章：基礎定義
 

@@ -128,6 +128,36 @@ Draft provenance
 ---
 
 <a id="chapter-five-foundational-definitions"></a>
+
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### 스테이징 추가 — §4 종속 클러스터 규칙
+
+*쉽게 말해: 클러스터의 구성원들은 함께 읽고 함께 충족해야 한다. 어떤 구성원도 공동 요건을 우회하는 단독 지름길이 될 수 없다.*
+
+**종속 클러스터**란 각 클러스터가 정한 범위 안에서 함께 충족해야 하는 정의들의 집합이다. [§4.1 공동 호출과 충족](#41-joint-invocation-and-satisfaction) 및 [§4.2 독립 정의와의 상호작용 및 전체 맥락](#42-standalone-definitions-interaction-and-full-context)은 모든 클러스터에 적용된다. 종속 클러스터 **Def.O1–Def.I1**은 헌법상 띠 파일에 있다. [클러스터 A–Z](#clusters-a-z)와 [나침반](#6-compass-and-definition-map)을 참조한다.
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+#### 4.1 공동 호출과 충족
+
+정의 또는 그 일부가 종속 클러스터에 속하면, 그것을 단독으로 적용하거나 충족하거나 판단해서는 안 된다. 클러스터 구성원들이 하나의 요건을 이루는 부분들이라면 모두 충족되어야 한다. 일부만 충족하는 것은 준수가 아니다.
+
+이는 [분할 금지 원칙](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)의 클러스터 적용이다. 요건을 나누어 편리한 부분만 충족할 수는 없다.
+
+각 클러스터는 **우회 방지**라는 짧은 주석에서 이 규칙이 해당 클러스터에 어떻게 적용되는지 보여 준다. 그 주석은:
+- 클러스터의 구성 부분을 *구획*이라 부르며 그 부분들을 밝히고;
+- 그 부분들이 보호하는 의무를 밝히며; 그리고
+- 분할 금지 원칙으로 돌아가는 링크로 끝난다.
+
+이 주석은 이미 모든 클러스터에 적용되는 이 규칙을 되풀이하지 않는다.
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+#### 4.2 독립 정의와의 상호작용 및 전체 맥락
+
+종속 클러스터에 속하는 정의는 독립 또는 준독립으로 표시되어도 해당 클러스터의 구속을 계속 받는다. 클러스터가 적용될 때에는 시스템의 현실 세계 전체 맥락에서 모든 구성원을 함께 충족해야 한다. 시스템의 준수 여부를 바꾸는 방식으로 어떤 구성원도 떼어 내거나, 다시 표시하거나, 단독 적용해서는 안 된다.
+
+---
+
 # 제5장: 기초 정의
 
 <details>
