@@ -47,7 +47,7 @@ This kit does **not**:
 - Let two markdown declarations, a mutual compact note, or “we follow it” practice claim constitutional protection while dodging matching obligations
 - Bind host products, operators, vendors, or other non-consenting parties ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
 - Create a Chapter Fourteen Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
-- Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXI-A](../../core_04.030_rights_part_d.md#article-xxi-a-standing-distinction))
+- Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXII-A](../../core_04.030_rights_part_d.md#article-xxii-a-standing-distinction))
 - Authorize [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) joining (there are no published existing-adopter joining rules yet)
 - Drop the **pre-release** banner or substitute for a publication cut ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md))
 
@@ -219,9 +219,9 @@ Two parties must not be each other’s **sole** final merits path. [Chapter Sixt
 
 | If this is true | Then |
 |---|---|
-| An independent review path exists that is not the other signatory (published backup, external reviewer, or a forum family the parties do not solely staff) | Name it on the adoption document. Keep [Article XV-A](../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) reachable. |
+| An independent review path exists that is not the other signatory (published backup, external reviewer, or a forum family the parties do not solely staff) | Name it on the adoption document. Keep [Article XVI-A](../../core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) reachable. |
 | No such path exists yet | Do **not** claim Chapter Twenty-Nine adoption. Cooperate as operations-guide users. Keep declarations. Use steward doors. Do not invent a two-party “forum” as ceremony. Naming independent review without founding families: [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md#5-independent-review-naming-not-a-forum-family). |
-| A party wants standing effects, certification badges, or LEQU scores to decide who counts | Refuse. Those are not sentience-status determinations ([Article XXI-A](../../core_04.030_rights_part_d.md#article-xxi-a-standing-distinction)). |
+| A party wants standing effects, certification badges, or LEQU scores to decide who counts | Refuse. Those are not sentience-status determinations ([Article XXII-A](../../core_04.030_rights_part_d.md#article-xxii-a-standing-distinction)). |
 
 Remedy capacity remains [Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems). Paper remedy pathways without capacity are not a substitute.
 

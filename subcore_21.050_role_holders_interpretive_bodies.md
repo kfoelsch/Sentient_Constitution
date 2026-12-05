@@ -37,8 +37,8 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
     - [Flourishing](core_00.000_preamble.md#flourishing): roles are filled on published merit, not patronage;
     - [Continuity](core_00.000_preamble.md#continuity): succession coverage and rotation keep institutions working and uncaptured;
 - Chapter Four Articles:
-  - [Article XIV-C](core_04.010_rights_part_b.md#article-xiv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XXVII](core_04.030_rights_part_d.md#article-xxvii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+  - [Article XV-C](core_04.010_rights_part_b.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XXVIII](core_04.030_rights_part_d.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <a id="3-role-criteria-appointment-standards-and-removal-pathways"></a>
 
@@ -50,7 +50,7 @@ This section states institutional owner duties: each institution must publish ro
 
 **Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Everyone who passes the gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
 
-**Oath of office.** For each public office, the role criteria include the oath of office under [**Article XIV-F**](core_04.010_rights_part_b.md#article-xiv-f-oath-of-office) (*Oath of Office*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No power of the office may be used before the oath. An act taken before it binds no one, and an enforcement act taken before it is void, as that Article states. A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers.
+**Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-F**](core_04.010_rights_part_b.md#article-xv-f-oath-of-office) (*Oath of Office*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No power of the office may be used before the oath. An act taken before it binds no one, and an enforcement act taken before it is void, as that Article states. A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers.
 
 **Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
 
@@ -61,7 +61,7 @@ This section states institutional owner duties: each institution must publish ro
 - limits on using non-public information from the role after leaving it; and
 - a record of clearances and refusals.
 
-These rules implement the post-service conflicts in [**Article XIV-C**](core_04.010_rights_part_b.md#article-xiv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+These rules implement the post-service conflicts in [**Article XV-C**](core_04.010_rights_part_b.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in **CJS-3.110 §6** (*integrity assurance and resilience operations*).
 
 <a id="4-interpretive-body-composition-controls"></a>
 
@@ -69,7 +69,7 @@ These rules implement the post-service conflicts in [**Article XIV-C**](core_04.
 
 *In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-Interpretive-body composition controls (**Article XXVII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
+Interpretive-body composition controls (**Article XXVIII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
 
 - Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
 - No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.

@@ -23,7 +23,7 @@
 - Read with:
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
   - [Chapter Four §2.1](core_04.000_rights_part_a.md#21-practical-enforcement) (4.000 §2.1) (*practical enforcement of the Rights Floor*);
-  - [Article XV-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy);
+  - [Article XVI-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy);
   - [Subcore 3-C §3](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (*a different use of "enforcement": the exclusive pathway for the evaluation standards in Subcores 3-A to 3-C, not the carrying out of outcomes*).
 </details>
 
@@ -78,9 +78,9 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);
 - Chapter Four Articles:
-  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXII-B](core_04.030_rights_part_d.md#article-xxii-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXVIII-C](core_04.040_rights_part_e.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXIII-B](core_04.030_rights_part_d.md#article-xxiii-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXIX-C](core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-what-must-be-carried-out-and-from-when"></a>
 ### 3. What Must Be Carried Out, and From When
@@ -107,7 +107,7 @@ This section says who carries an outcome out and how that seat stays separate fr
 
 - **Named in the outcome:** every outcome names the actor bound by it and the enforcement body that carries it out or verifies that it was carried out, with the time limit under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines).
 - **When no one is named:** where an outcome names no enforcement body to carry it out, the forum that issued it names one on the request of any party, inside the intake target of the matter's tier ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)). The gap does not excuse anyone bound in the meantime.
-- **Oath of office:** each sentient who carries out outcomes for an enforcement body, including under delegated authority, takes the oath of office under [**Article XIV-F**](core_04.010_rights_part_b.md#article-xiv-f-oath-of-office) (*Oath of Office*) before first using enforcement power, with its promises to respect the rights of every sentient they act on and to use the least force and restriction that will do the job. An enforcement act taken before the oath is void. Where a system carries out an enforcement act, the sentient who directs it and the Operating Party that deploys it have each taken the oath and answer for it.
+- **Oath of office:** each sentient who carries out outcomes for an enforcement body, including under delegated authority, takes the oath of office under [**Article XV-F**](core_04.010_rights_part_b.md#article-xv-f-oath-of-office) (*Oath of Office*) before first using enforcement power, with its promises to respect the rights of every sentient they act on and to use the least force and restriction that will do the job. An enforcement act taken before the oath is void. Where a system carries out an enforcement act, the sentient who directs it and the Operating Party that deploys it have each taken the oath and answer for it.
 - **Separate seats:** the enforcement body that carries an outcome out acts within the outcome. It is not the body that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
 - **Reaching the bound actor:** where the bound actor has a System Charter or Institutional Charter, the outcome is served through the enforcement contact that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10), and serving it there counts as serving the bound actor.
 - **Institutional detail:** how institutions are sanctioned and supervised when they are the bound actor is set out in [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*); remedy-system capacity is set out in [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
@@ -119,7 +119,7 @@ This section says who carries an outcome out and how that seat stays separate fr
 
 This section says which clocks apply to carrying an outcome out and what follows when one is missed.
 
-- **The clocks:** remedy commencement, correction milestones, lock review, and reassessment follow [Chapter Thirteen §5.5 Timely Implementation](core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation), the tier windows of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXVIII-C** (*Timely Resolution and Anti-Delay Floor*). This chapter adds no clock table.
+- **The clocks:** remedy commencement, correction milestones, lock review, and reassessment follow [Chapter Thirteen §5.5 Timely Implementation](core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation), the tier windows of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*). This chapter adds no clock table.
 - **A missed time limit is non-performance:** any sentient affected by the outcome, or the body that verifies it, may bring the missed limit to the forum that issued the outcome. The forum may:
   - order completion by a new date;
   - order another enforcement body to carry the outcome out, at the cost of the actor bound by it where that actor can lawfully bear it ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)); and
@@ -147,7 +147,7 @@ This section gathers the rules that stop an outcome from being refused, stalled,
 This section sets the limits on carrying an outcome out.
 
 - **No wider than the outcome:** carrying an outcome out may not reach further, last longer, or cost the bound actor more than the outcome requires.
-- **No reach into body or mind:** no outcome is carried out by intruding into a body or a mind, the limit [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) and the Care and Stewardship Lock already set for those locks. A suspension or a health-crisis intervention follows its own floor under **Article XXII-B** (*Restriction Floors*) or **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this section.
+- **No reach into body or mind:** no outcome is carried out by intruding into a body or a mind, the limit [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) and the Care and Stewardship Lock already set for those locks. A suspension or a health-crisis intervention follows its own floor under **Article XXIII-B** (*Restriction Floors*) or **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this section.
 - <a id="mal-enforcement"></a>**Mal-enforcement can be challenged:** carrying an outcome out further, longer, or more harshly than it requires, or outside the limits this chapter and [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) set on how it is carried out, is mal-enforcement. The bound actor, or any sentient affected, may challenge it before the forum that issued the outcome, and mal-enforcement found on that challenge is remedied under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on the same terms as any other harm.
 - **The outcome ends when it ends:** when an outcome is complete, or a lock ends or is lifted, carrying it out stops at once, and the Forum Case Record says so ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)).
 

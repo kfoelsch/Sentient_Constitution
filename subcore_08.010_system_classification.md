@@ -71,7 +71,7 @@ If every system carried the full weight of every duty, small and private systems
 - Chapter Two principles: [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement);
 - Chapter Four Articles:
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-  - [Article XV](core_04.020_rights_part_c.md#article-xv-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
+  - [Article XVI](core_04.020_rights_part_c.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
 
 ### 3. Criticality, Concentration, Temporal, and Adversarial Factors
 
@@ -238,7 +238,7 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
 - **Contingent claims and event markets**
   - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
   - Constitutional direction: [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Stewardship scale: **CS-21.305 — Critical system stewardship**
-  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XVII** (*Info-Sphere Integrity*)](core_04.020_rights_part_c.md#article-xvii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.020_rights_part_c.md#article-xviii-a-auditability-and-observable-evidence)
+  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XVIII** (*Info-Sphere Integrity*)](core_04.020_rights_part_c.md#article-xviii-info-sphere-integrity) and [**Article XIX-A** (*Auditability and Observable Evidence*)](core_04.020_rights_part_c.md#article-xix-a-auditability-and-observable-evidence)
   - This layer does **not** set licensing, criminal, or tax rules for gambling
 
 <a id="63-scarce-capacity-api-and-traffic-priority-handling"></a>
@@ -334,7 +334,7 @@ Duty intensity is scaled by [Materiality](subcore_03.085_band_oversight.md#mater
 
 *In plain terms: pick the class by comparing thresholds side by side — survival path, core-function necessity, coordination shaping, bounded external effects, or private containment.*
 
-**Informed participation (general floor, not a class eligibility test):** participants must be able to **reasonably understand** role and impact. Intensity scales with class under transparency and comprehensibility duties ([§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity); [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) / **Article XXV** (*Comprehensibility and Complexity Stewardship*)).
+**Informed participation (general floor, not a class eligibility test):** participants must be able to **reasonably understand** role and impact. Intensity scales with class under transparency and comprehensibility duties ([§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity); [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) / **Article XXVI** (*Comprehensibility and Complexity Stewardship*)).
 
 **Class A — threshold**
 - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
@@ -616,7 +616,7 @@ Per-class Trace and citation homes remain on [§8.6 Scaled Duties](#86-scaled-du
 | **Failure integrity** | Failure modes explicitly modeled, minimized, and continuously tested; defaults fail-safe or survival-preserving; uncontrolled or unbounded [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) is unacceptable | Explicitly modeled and disclosed; fail-safe or fail-contained where possible; designed to prevent uncontrolled or unbounded cascading failure or systemic disruption | Observable, controlled, and non-deceptive; **must not** silently propagate or escalate beyond the system’s dependency domain | Observable and contained; **prevent** escalation to broader systemic harm | Failures **remain within** the private boundary; **must not** externalize material harm |
 | **Resilience and continuity** | Continuous operation within survival-relevant tolerances; redundancy, geographic and systemic distribution, fallback/recovery for essential function, and contingency for degraded performance; controlled, observable, survival-preserving degradation under partial failure; treat prolonged disruption as a critical emergency | High-assurance continuity with redundancy, fallback modes, and cross-system recovery; treat prolonged disruption as a systemic risk event | Strong recovery expected; coordinated recovery that minimizes cascading disruption across dependent participants and systems | Reasonable recovery; prolonged disruption should **not** create disproportionate participant harm | Basic recovery, rollback, or correction where feasible; **no** formal continuity guarantees required |
 | **Governance** | Formal, multi-layered, and capture-resistant; constrained-scope authority, independent oversight and audit, emergency protocols, and accountability in normal and crisis conditions; test structures against failure, capture, and adversarial manipulation; Class A organizational and steward intensity continues under [CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md) (**CSS-A**; [Integrated Risk Governance (Class A/B)](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-11-integrated-risk-governance-class-ab)) | Formal, structured, and enforceable; clear authority/accountability; independent oversight or audit where appropriate; stakeholder representation/challenge; safeguards against concentration of power or systemic capture; Class B intensity continues under [CS-21.305](corpus_systems/cs_21.305_critical_system_stewardship.md) (**CSS-B**; [Integrated Risk Governance (Class A/B)](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-11-integrated-risk-governance-class-ab)) | Structured and accountable; clear responsibility; stakeholder feedback and challenge/dispute resolution; safeguards against capture, hidden control, and unilateral decisions that materially affect participants; Critical System Steward overlay under [§13 Classification as Steward](#13-classification-as-steward) only when gated | Lightweight but real; basic accountability, feedback, correction, and dispute handling; safeguards against avoidable opacity, arbitrariness, and abuse within bounded scope | **No** formal external governance or participatory requirements while validly Class P |
-| **Comprehensibility / CS-4.315** | **Maximum** ([CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) / **Article XXV** (*Comprehensibility and Complexity Stewardship*)) | **Strict / high-assurance** | **Strong** — complexity audits when scale, coupling, or coordination depth warrant | **Proportionate** — deeper disclosure on contest; adversarial robustness scaled to bounded impact | **Internal / minimal external** — no standing independent complexity audits or public CS-4.315 reporting while Class P holds; CS-4.315 and corresponding [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) terms still guide design so opaque or brittle behavior does not cause material externalization that forces reclassification |
+| **Comprehensibility / CS-4.315** | **Maximum** ([CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) / **Article XXVI** (*Comprehensibility and Complexity Stewardship*)) | **Strict / high-assurance** | **Strong** — complexity audits when scale, coupling, or coordination depth warrant | **Proportionate** — deeper disclosure on contest; adversarial robustness scaled to bounded impact | **Internal / minimal external** — no standing independent complexity audits or public CS-4.315 reporting while Class P holds; CS-4.315 and corresponding [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) terms still guide design so opaque or brittle behavior does not cause material externalization that forces reclassification |
 
 ### 8. Class A: Survival-Critical, Foundational, and Irreplaceable Systems
 
@@ -662,7 +662,7 @@ See **§7.5** (*Reclassification Edges*) — **Into A** row.
 - Topic routing (mandatory read-with): [§5](#5-boundaries-timeframes-and-resilience) (*Boundaries, Timeframes, and Resilience*).
 - Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXV** (*Comprehensibility and Complexity Stewardship*);
+  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXVI** (*Comprehensibility and Complexity Stewardship*);
   - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
   - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
@@ -725,7 +725,7 @@ See **§7.5** (*Reclassification Edges*) — **B → A** / **Into A** rows.
 - Topic routing (mandatory read-with): [§5](#5-boundaries-timeframes-and-resilience) (*Boundaries, Timeframes, and Resilience*).
 - Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXV** (*Comprehensibility and Complexity Stewardship*);
+  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXVI** (*Comprehensibility and Complexity Stewardship*);
   - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
   - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
@@ -785,7 +785,7 @@ See **§7.5** (*Reclassification Edges*) — **C → B** and **Into A** rows.
 - Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — Coordination dependency often coincides).
 - Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXV** (*Comprehensibility and Complexity Stewardship*);
+  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXVI** (*Comprehensibility and Complexity Stewardship*);
   - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*),
   - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
@@ -846,7 +846,7 @@ See **§7.5** (*Reclassification Edges*) — **L → C or higher** row.
 - Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — Limited dependency often coincides).
 - Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXV** (*Comprehensibility and Complexity Stewardship*);
+  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXVI** (*Comprehensibility and Complexity Stewardship*);
   - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
   - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
@@ -906,7 +906,7 @@ See **§7.5** (*Reclassification Edges*) — **P → at least L** row and Class 
 - Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — No meaningful external dependency often coincides).
 - Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXV** (*Comprehensibility and Complexity Stewardship*);
+  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XXVI** (*Comprehensibility and Complexity Stewardship*);
   - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
   - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),

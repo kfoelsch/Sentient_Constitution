@@ -92,9 +92,9 @@ Without a shared scale, the same harm could be called minor in one place and gra
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:
-  - [Article XXI-A](core_04.030_rights_part_d.md#article-xxi-a-standing-distinction) (*Standing Distinction*);
-  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-justice-after-verified-violation) (*Justice After Verified Violation*);
-  - [Article XXVI](core_04.030_rights_part_d.md#article-xxvi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-standing-distinction) (*Standing Distinction*);
+  - [Article XXIII](core_04.030_rights_part_d.md#article-xxiii-justice-after-verified-violation) (*Justice After Verified Violation*);
+  - [Article XXVII](core_04.030_rights_part_d.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
 
 ### 3. Question 2 — How Good or Bad Was It?
 <details>
@@ -246,7 +246,7 @@ Check this before you pick a Contribution Axis slot:
 | Harm pushed onto others, or a burden that was hidden | Caps the benefit credited to the disputed pathway (the specific route the benefit is credited to), or rules it out. |
 | Verified capture risk (the arrangement could be taken over by narrow interests), structural dependency (sentients are built into relying on it), or exit and lock-in design (it is hard to leave) | Limits the credit for good stewardship. |
 | Verified repair of an accessibility or participation barrier | May raise how much the benefit matters (its materiality) and support the **Access and Inclusion** benefit-route descriptor under **section 5.1**. |
-| A significant reward that came from an incentive setup that works against the Constitution, from anti-constitutional conduct, or from a materially flawed process | Does not count as benefit by default. In that case, apply [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) and the Adoption Transition limit in [Article XXX-A](core_04.040_rights_part_e.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). |
+| A significant reward that came from an incentive setup that works against the Constitution, from anti-constitutional conduct, or from a materially flawed process | Does not count as benefit by default. In that case, apply [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) and the Adoption Transition limit in [Article XXXI-A](core_04.040_rights_part_e.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). |
 
 ##### 4.2.2 How the Way a Harm Was Caused Is Recorded
 
@@ -291,13 +291,13 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 | --- | --- |
 | Diffusion (how responsibility is spread out: who played which causal role, held which authority or control, could foresee the harm, benefited, concealed it, or could have prevented it) | It is not part of **sentient scope**, and it does not permit blaming anyone for belonging to a group. |
 | Going along with a harm or failing to resist it | May support a finding of duty-based, aggravated, or collective-accountability character only when the link to that specific actor required by **Chapter Ten sections 6.1 and 6.3** is verified. |
-| A mistake made without knowledge, intent, recklessness, or negligence (an honest error) | Opens no actor-specific violation record. The harm is still recorded as an event and remedy is still owed. The root cause is analyzed under **Article XXVI** (*Root Cause Analysis and Adaptive Response*), and where the conditions an institution or system gave made the error likely, the violation record opens on that institution or system as structural enablement. See **Chapter Fourteen section 6.3** and [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect). |
+| A mistake made without knowledge, intent, recklessness, or negligence (an honest error) | Opens no actor-specific violation record. The harm is still recorded as an event and remedy is still owed. The root cause is analyzed under **Article XXVII** (*Root Cause Analysis and Adaptive Response*), and where the conditions an institution or system gave made the error likely, the violation record opens on that institution or system as structural enablement. See **Chapter Fourteen section 6.3** and [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect). |
 
 **Misaligned rewards:**
 
 | **What you find** | **How to record it** |
 | --- | --- |
-| Knowingly accepting or keeping a significant reward that works against the Constitution, without timely protected reporting (reporting that is shielded from retaliation) | Recorded under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), subject to [Article XXX-A](core_04.040_rights_part_e.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). Only the verified constitutional loss it causes affects the slot. |
+| Knowingly accepting or keeping a significant reward that works against the Constitution, without timely protected reporting (reporting that is shielded from retaliation) | Recorded under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), subject to [Article XXXI-A](core_04.040_rights_part_e.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). Only the verified constitutional loss it causes affects the slot. |
 
 **Misaligned-reward boundary.** This chapter only measures how a verified misaligned reward (a reward that works against the Constitution) affects the Contribution Axis or the Violation Axis. [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) sets out the reporting duty, the exclusions, the consequences of giving up the reward (forfeiture), the correction duties, and the routing rules.
 
@@ -462,7 +462,7 @@ The Chapter Four Rights Floor applies in full, with every Article the verified f
   - merge the two axes; or
   - make every listed source apply to every Standing Record.
 - Contribution and violation are still measured separately.
-- **Article XXII** (*Justice After Verified Violation*) consequences stay outside Question 2.
+- **Article XXIII** (*Justice After Verified Violation*) consequences stay outside Question 2.
 - Chapter Fourteen designation review stays separate from the impact slot assigned here.
 
 ### 8. Unified Proportional LEQU Scale — Contribution and Violation Axes

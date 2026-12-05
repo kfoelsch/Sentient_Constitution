@@ -33,16 +33,16 @@ widgets (the ``<details>`` blocks), and the pointer lines "Upstream:", "Downstre
 pointers by design. A line that reads better inline can carry the marker
 ``<!-- ref-density: inline -->``.
 
-The audit also flags two titled references joined by a slash, as in "**Article XV-E**
-(*High-Autonomy Systems ...*) / **Article XV-F** (*Resilience ...*)": the slash leaves the
+The audit also flags two titled references joined by a slash, as in "**Article XVI-E**
+(*High-Autonomy Systems ...*) / **Article XVI-F** (*Resilience ...*)": the slash leaves the
 reader to work out how the two relate. Put the two references in a short list and say
 "and" or "or". A slash between two bare labels ("Article VII-A / VII-B") is not flagged,
 and "and" is not a trigger.
 
 It also flags an Article range in running text followed by an inline list of three or more
-items ("Articles XI-A through XI-E state ... conscience, expression, and press"), and a
-plural "Articles" with two titled cites, the second a bare numeral ("Articles XII-B (*...*)
-and XII-C (*...*)"). A range inside brackets is not flagged.
+items ("Articles XI-A through XII-A state ... conscience, expression, and press"), and a
+plural "Articles" with two titled cites, the second a bare numeral ("Articles XIII-B (*...*)
+and XIII-C (*...*)"). A range inside brackets is not flagged.
 
 Advisory: the audit prints its findings and exits 0. ``--strict`` exits 1 when it finds
 any. ``--report`` prints the count per file.
@@ -93,15 +93,15 @@ _CORPUS_ID = re.compile(r"\b(?:CI|CS|CJS|CF)-\d+\.\d+\b")
 # corpus ID, or a title in italics or bold (a Chapter Three definition or section title).
 _CITE_TEXT = re.compile(r"\bArticles?\b|\bChapter\b|\bSubcore\b|§|\b(?:CI|CS|CJS|CF)-\d|^\s*\*")
 # A titled reference (bold cite or link, then an italic title in brackets), a slash, and a
-# second bold cite or link: "**Article XV-E** (*Title*) / **Article XV-F** (*Title*)".
+# second bold cite or link: "**Article XVI-E** (*Title*) / **Article XVI-F** (*Title*)".
 _SLASH_PAIR = re.compile(
     r"(?:\*\*[^*\n]+\*\*|\[[^\]\n]+\]\([^)\s]+\))\s*\(\*[^*\n]+\*\)\s*/\s*(?:\*\*[^*\n]+\*\*|\[[^\]\n]+\]\([^)\s]+\))\s*\(\*"
 )
 # An Article range in running text (not in brackets) with a list of three or more items
-# after it: "Articles XI-A through XI-E state the freedoms: conscience, expression, and press".
+# after it: "Articles XI-A through XII-A state the freedoms: conscience, expression, and press".
 _RANGE = re.compile(rf"\bArticles?\s+{_ROMAN}(?:-[A-Z])?\s*(?:through|to|–)\s*(?:Article\s+)?{_ROMAN}(?:-[A-Z])?\b")
 _INLINE_LIST = re.compile(r"[^,;]+,\s+[^,;]+(?:,\s+[^,;]+)*,\s+(?:and|or)\s+\w")
-# "Articles XII-B (*Title*) and XII-C (*Title*)": the second titled cite is a bare numeral.
+# "Articles XIII-B (*Title*) and XIII-C (*Title*)": the second titled cite is a bare numeral.
 _PLURAL_PAIR = re.compile(
     rf"\bArticles\s+{_ROMAN}(?:-[A-Z])?\s*\(\*[^*\n]+\*\)\s*(?:,|and|or|/)\s*{_ROMAN}(?:-[A-Z])?\s*\(\*"
 )

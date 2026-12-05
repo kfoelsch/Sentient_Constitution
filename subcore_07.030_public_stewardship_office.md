@@ -68,7 +68,7 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 - Chapter Four Articles:
   - [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*);
   - [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*);
-  - [Article XXIX-A](core_04.040_rights_part_e.md#article-xxix-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXX-A](core_04.040_rights_part_e.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-independence-and-placement"></a>
 
@@ -182,7 +182,7 @@ Each stewardship plan answers the outlook for the body's own area and the sentie
 - **the focus risks:** the register risks and priorities that the outlook marks as material for bodies of its kind and class, at most a published number (by default, five), together with any others the body chooses to add;
 - what the body will do about each, by when, and with what resources, or why it will not act, in concrete steps for the first and second outlook horizons and as a stated direction for the third, fourth, and fifth outlook horizons;
 - any other planning the body judges important to the sentients it represents;
-- how the stakeholders it represents were heard in making the plan, through the routes [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
+- how the stakeholders it represents were heard in making the plan, through the routes [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
 - the indicators by which progress will be judged; and
 - for a public body, how the plan fits the governing authority's strategy under [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 
@@ -249,7 +249,7 @@ Each review ends with an **alignment rating** on a five-point ladder, so that re
 - **A rating below 3 opens the body to forum contest:**
     - **Who may bring it:** any sentient the body represents or materially affects, or the office itself; for a public body, any sentient;
     - **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
-    - **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+    - **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
     - **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
 
 <a id="76-failure-to-submit"></a>

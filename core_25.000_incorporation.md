@@ -124,8 +124,8 @@ Implementation text keeps improving, and adopters adopt it at different times. W
   - [§14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
 - Chapter Four Articles:
-  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXIX-B](core_04.040_rights_part_e.md#article-xxix-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*).
+  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXX-B](core_04.040_rights_part_e.md#article-xxx-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*).
 
 ### 3. Custody, Editions, and Operative Effect
 <details>

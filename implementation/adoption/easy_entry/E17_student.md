@@ -53,7 +53,7 @@ See: [Article IV](../../../core_04.000_rights_part_a.md#article-iv-right-to-sent
 - **Today:** Keep enrollment only if you drop the clinician, stay quiet, or accept unpaid hours dressed as “experience.”
 - **With this Constitution:** Family, school, or program relationship is not authority over your body and mind. A challenge to a high-stakes ranking is supposed to be possible without losing enrollment as punishment.
 
-See: [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body); [Article XI-B](../../../core_04.010_rights_part_b.md#article-xi-b-expression); [Article XV-A](../../../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../../../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy).
+See: [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body); [Article XI-B](../../../core_04.010_rights_part_b.md#article-xi-b-expression); [Article XVI-A](../../../core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy).
 
 **Unpaid “experience” can still be work.**
 - **Today:** The internship is required to finish. There is no pay, no rest, no safety talk. Refusing is treated as dropping out.

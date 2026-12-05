@@ -73,15 +73,15 @@ class ReferenceDensityTests(unittest.TestCase):
     def test_own_subcore_cite_does_not_count(self) -> None:
         text = (
             "# SUBCORE 4-B: INTEGRITY TRIGGERS\n\n"
-            "Subcore 4-B carries **Article XIV-C** (*Conflicts*) and **Article XIV-D** (*Funding Integrity*).\n"
+            "Subcore 4-B carries **Article XV-C** (*Conflicts*) and **Article XV-D** (*Funding Integrity*).\n"
         )
         self.assertEqual(scan_text("subcore_04.060_x.md", text), [])
         self.assertEqual(len(scan_text("core_x.md", text.split("\n", 2)[2])), 1)
 
     def test_slash_joined_titled_pair_flags(self) -> None:
         line = (
-            "- It is also governed by **Article XV-E** (*High-Autonomy Systems*) / "
-            "**Article XV-F** (*Resilience and Self-Healing Baseline*) continuity."
+            "- It is also governed by **Article XVI-E** (*High-Autonomy Systems*) / "
+            "**Article XVI-F** (*Resilience and Self-Healing Baseline*) continuity."
         )
         found = scan_text("core_x.md", line)
         self.assertEqual(len(found), 1)
@@ -99,15 +99,15 @@ class ReferenceDensityTests(unittest.TestCase):
         self.assertEqual(scan_text("core_x.md", text), [])
 
     def test_range_with_inline_list_flags(self) -> None:
-        line = "**Articles XI-A** through **XI-E** state the freedoms — conscience, expression, press, and assembly."
+        line = "**Articles XI-A** through **XII-A** state the freedoms — conscience, expression, press, and assembly."
         self.assertEqual(len(scan_text("core_x.md", line)), 1)
 
     def test_range_without_list_or_in_brackets_passes(self) -> None:
-        self.assertEqual(scan_text("core_x.md", "**Articles XI-A** through **XI-E** state the freedoms."), [])
-        self.assertEqual(scan_text("core_x.md", "Part C (Articles XV–XX): systems, security, audit, and innovation."), [])
+        self.assertEqual(scan_text("core_x.md", "**Articles XI-A** through **XII-A** state the freedoms."), [])
+        self.assertEqual(scan_text("core_x.md", "Part C (Articles XVI–XXI): systems, security, audit, and innovation."), [])
 
     def test_plural_titled_pair_flags(self) -> None:
-        line = "**Articles XII-B** (*Non-Imposition*) and **XII-C** (*Collective Harm*) state the boundaries."
+        line = "**Articles XIII-B** (*Non-Imposition*) and **XIII-C** (*Collective Harm*) state the boundaries."
         self.assertEqual(len(scan_text("core_x.md", line)), 1)
 
     def test_inline_code_does_not_count(self) -> None:

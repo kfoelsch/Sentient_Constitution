@@ -37,7 +37,7 @@ See: [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscri
 - **Today:** If the certification file is pretty, no one else may look.
 - **With this Constitution:** The audit floor still applies. Chapter Eight is one large process under it, not a way to close every other check.
 
-See: [Article XVIII](../../../core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification).
+See: [Article XIX](../../../core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification).
 
 ## What to open next
 

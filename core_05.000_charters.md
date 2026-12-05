@@ -112,10 +112,10 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
   - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);
 - Chapter Four Articles:
-  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XI-F](core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
-  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXV-A](core_04.030_rights_part_d.md#article-xxv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
+  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXVI-A](core_04.030_rights_part_d.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
 ### 3. When System and Institutional Charters Are Required
 
@@ -136,7 +136,7 @@ Every later check (certification, standing, forum review) asks whether a system 
   - **CI-8.210** (*Classification-linked institutional obligations*);
   - [Chapter Three System Charter](subcore_03.075_band_continuity.md#system-charter) (S3-K);
   - [Chapter Three Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) (S3-K);
-  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 </details>
 
 <details>
@@ -348,7 +348,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 - Downstream: [§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required); [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity).
 - Read with:
   - [Interim Hold](subcore_03.070_band_accountability.md#interim-hold);
@@ -361,7 +361,7 @@ flowchart TB
 
 *In plain terms: you do not need anyone's permission to form a system, institution, or business. Five narrow limits can apply. Three are gates: an unresolved lock can keep one sentient out of one controlling office and from forming its successor, a short hold on specific verified facts can do the same, and a lock on an Operating Party itself can bar that Operating Party. The fourth can require a license or clearance before a named high-risk act. The fifth makes an Institution wait for its recertification before it exercises new material authority. A Chartered Party that a forum has dissolved is barred from coming back, and the bar is permanent when the dissolution rested on widespread anti-constitutional conduct, or on serious harm that can't be undone and was never put right. None stops a new Operating Party from forming, unless it is the successor of a locked one, and none stops an Operating Party from running what it already does. This chapter adds none.*
 
-**Articles XII-A** (*Locks and Holds on Institutional Authority*), **XII-C** (*Recertification for New Material Authority*), and **XII-D** (*Practice Licenses and Practice Clearances*) allow five narrow limits:
+**Articles XIII-A** (*Locks and Holds on Institutional Authority*), **XIII-C** (*Recertification for New Material Authority*), and **XIII-D** (*Practice Licenses and Practice Clearances*) allow five narrow limits:
 
 - **The first three are the only gates** on forming an Operating Party or holding authority in it. Each attaches to a named subject:
   - **An outstanding lock** ([§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient)) attaches to a named sentient in one office that controls the Chartered Party, and to that sentient forming its successor.
@@ -373,14 +373,14 @@ flowchart TB
 <a id="41-the-right-to-form"></a>
 #### 4.1 The Right to Form
 
-Anyone may form a new system, institution, or business. That right is set out in [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). This chapter adds the duty that comes next. Once what an Operating Party does is material to others in any one of the nine areas of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), it must say in public, ahead of time, what it claims authority to do ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)). Adopting a System Charter or Institutional Charter must not be read to narrow that right, or any Rights Floor protection.
+Anyone may form a new system, institution, or business. That right is set out in [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). This chapter adds the duty that comes next. Once what an Operating Party does is material to others in any one of the nine areas of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), it must say in public, ahead of time, what it claims authority to do ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)). Adopting a System Charter or Institutional Charter must not be read to narrow that right, or any Rights Floor protection.
 
-**Who the right to form does not cover.** Apart from the three gates in [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts), and [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself), **Article XII-B** (*Institutional Formation and Business Creation*) does not protect:
+**Who the right to form does not cover.** Apart from the three gates in [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts), and [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself), **Article XIII-B** (*Institutional Formation and Business Creation*) does not protect:
 
 - an Operating Party designed to break a Constitutional Constraint, to undermine Safety or Truth, or to concentrate power in ways [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) rules out; or
 - an Operating Party formed or run by a founder who is not authentically aligned with its stated purpose, as shown by verified conduct, control, and rewards, or who means to mislead others about its purpose, control, or interests, or to harm others.
 
-Forums decide these cases under that Article, and the only consequences are the three gates in **Article XII-A** (*Locks and Holds on Institutional Authority*): the outstanding-lock gate, the Interim Hold, and a lock on the Operating Party itself. A failed formation check is one piece of evidence the forum weighs, which means the formation check alone does not decide the case.
+Forums decide these cases under that Article, and the only consequences are the three gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*): the outstanding-lock gate, the Interim Hold, and a lock on the Operating Party itself. A failed formation check is one piece of evidence the forum weighs, which means the formation check alone does not decide the case.
 
 <a id="42-first-limit-an-outstanding-lock-on-a-sentient"></a>
 #### 4.2 First Limit: An Outstanding Lock on a Sentient
@@ -412,7 +412,7 @@ None of the three gates stops a new Operating Party from publishing its System C
 The fourth limit works on a named act, not on forming an Operating Party:
 
 - **Not a gate on an Operating Party:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XII-D** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
+- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XIII-D** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
   - **Practice license:** required for acts that risk serious or irreversible harm if done badly.
   - **Practice clearance:** required for acts that risk real but lesser harm if done badly.
 - **What it attaches to:** performing the act. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or operating.
@@ -424,7 +424,7 @@ The fourth limit works on a named act, not on forming an Operating Party:
 The fifth limit works on one act of an Institution, exercising new material authority, and not on forming an Operating Party:
 
 - **Not a gate on forming:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a wait that **Article XII-C** (*Recertification for New Material Authority*) states. An Institution that decides to take on new material authority does not exercise it until its recertification clears it. The authority is presumed cleared unless a named blocker is shown ([Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority)); see [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
+- **What it is:** a wait that **Article XIII-C** (*Recertification for New Material Authority*) states. An Institution that decides to take on new material authority does not exercise it until its recertification clears it. The authority is presumed cleared unless a named blocker is shown ([Subcore 9-F §4.2.3 Blockers to Clearing New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#423-blockers-to-clearing-new-material-authority)); see [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
 - **What counts:** the authority defined in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority).
 - **Who waits:** every Institution, in every class. Neither emergency nor urgency lifts the wait.
 - **What it attaches to:** exercising the new authority. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or running what it already does.
@@ -743,8 +743,8 @@ The same clock applies to certification seats. If the map does not name who star
   - [§3.5](#35-when-a-system-charter-or-institutional-charter-is-due);
   - [§5](#5-what-system-and-institutional-charters-must-state);
   - [§6](#6-the-charter-role-map-and-standing-record-custody);
-  - [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
-  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
+  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [What Systems Reward](core_00.000_preamble.md#what-systems-reward) and the
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions);
   - [Chapter Two §19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways) (2.050 §19.1.4);
@@ -770,7 +770,7 @@ The same clock applies to certification seats. If the map does not name who star
 
 *In plain terms: before a Chartered Party exercises authority over others, the sentients who hold its key offices are checked twice. Do they meet the published standard for the role, with no standing lock in the way? And do they hold the office in their own right and for the Chartered Party's stated purpose, and not as a front or a nominee? The answer comes from who directs them, what they are paid for, and what they have verifiably said and done, never from what they believe. This is a formation check and not a license.*
 
-This section is the **formation check**. It applies the three gates stated in [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits): the two that attach to a named sentient apply to covered offices, and the third applies to a Chartered Party that is itself under a lock. [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) is not narrowed by it. It applies to a Chartered Party of Class L or higher ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)).
+This section is the **formation check**. It applies the three gates stated in [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits): the two that attach to a named sentient apply to covered offices, and the third applies to a Chartered Party that is itself under a lock. [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) is not narrowed by it. It applies to a Chartered Party of Class L or higher ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)).
 
 <a id="71-what-is-covered"></a>
 #### 7.1 What Is Covered
@@ -789,8 +789,8 @@ The formation check sets out which offices it covers, who falls outside it, and 
 
 Before a sentient takes a covered office, the Chartered Party checks and records that:
 
-- no [standing lock](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [special lock](core_12.000_violation_consequences.md#45-special-locks), including the [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), is in force that blocks the gated pathway the office is (the outstanding-lock gate in **Article XII-A** (*Locks and Holds on Institutional Authority*));
-- no [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) (**Article XII-A** (*Locks and Holds on Institutional Authority*)) is in force on the sentient for that office;
+- no [standing lock](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [special lock](core_12.000_violation_consequences.md#45-special-locks), including the [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), is in force that blocks the gated pathway the office is (the outstanding-lock gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*));
+- no [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) (**Article XIII-A** (*Locks and Holds on Institutional Authority*)) is in force on the sentient for that office;
 - the published [competency bar](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for that gated pathway is met, with competency clearance where the gated pathway needs it; and
 - each conflict is disclosed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and cleared by a seat independent of the holder, and any cooling-off period under [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) is observed.
 
@@ -822,7 +822,7 @@ The formation check never asks what a sentient believes, values, or feels about 
 What this section does and does not decide:
 
 - This section decides only what evidence the formation check may use, under the principle in [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
-- What is forbidden is set by [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and **Article XI-F** (*Non-Imposition and Consent in Association*):
+- What is forbidden is set by [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and **Article XII-B** (*Non-Imposition and Consent in Association*):
   - Nothing here widens or narrows either.
   - Rules a voluntary community sets for its own members and practice, on terms its members accept, are governed by them.
 
@@ -836,7 +836,7 @@ One kind of statement is conduct and counts against the holder: a verified state
   - It weighs more where the holder's office or the Chartered Party gives power over those others.
   - A statement alone never meets the ground for an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold): the hold also needs independent verified facts of conduct, control, or reward.
   - Where speech is part of the basis for the hold, it is shown by clear, verified evidence, open doubt counts against the hold, and the highest scrutiny that [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression) applies to limits based on what is said is recorded as applying.
-- **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XI-G** (*Collective Harm Boundary and Enforcement Interface*)](core_04.010_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
+- **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XII-C** (*Collective Harm Boundary and Enforcement Interface*)](core_04.010_rights_part_b.md#article-xii-c-collective-harm-boundary-and-enforcement-interface)).
 - **How it is found:** The statement must be verified and read in context. It comes from what is already public, from what was said in or about the Chartered Party or office, or from a protected report. No Chartered Party may surveil a founder's or holder's private speech or associations to look for one.
 - **Answer and resolution:** The holder may answer, show the context, and show by action that the statement no longer holds. A bare retraction does not erase it.
 - **Not a penalty for speech:** Using a statement as evidence is not a limit on expression ([Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line)), and the statement stays protected as speech under [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression). Its only effect is on who holds authority over those it concerns.
@@ -899,7 +899,7 @@ What follows a failed or late formation check is in [§8 When a Holder Fails the
 
 The formation check is kept in proportion to what it protects:
 
-- The Chartered Party collects only what each of the three checks needs. Retaliation, surveillance, or targeting of founders is non-compliant under [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+- The Chartered Party collects only what each of the three checks needs. Retaliation, surveillance, or targeting of founders is non-compliant under [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 - The formation check scales with class and [material stake](core_00.000_preamble.md#material-stake). At Class L it is a short statement for the few covered offices, and for a sole founder it reduces to the disclosure of interests and of any outside control. More than that is [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
 
 <a id="8-when-a-holder-fails-the-formation-check"></a>
@@ -926,8 +926,8 @@ The formation check is kept in proportion to what it protects:
   - [§7](#7-formation-check-office-holder-standing-and-authenticity);
   - [§4](#4-the-right-to-form-and-five-narrow-limits);
   - [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing);
-  - [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
-  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
+  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4)
 - Downstream:
   - [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (S9-D §4.5);
@@ -960,9 +960,9 @@ A failed or late formation check is a defect to log and correct. On its own it i
 
 When a sentient fails the standing check:
 
-- **Out of the office:** The sentient may not hold that office. The role rules in [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) already say so, and where the cause is an outstanding lock or an Interim Hold, so does **Article XII-A** (*Locks and Holds on Institutional Authority*).
+- **Out of the office:** The sentient may not hold that office. The role rules in [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) already say so, and where the cause is an outstanding lock or an Interim Hold, so does **Article XIII-A** (*Locks and Holds on Institutional Authority*).
 - **Filling the seat:** Someone else takes the office, or a substitute does, and the change is recorded in a new dated version of the Role Map.
-- **No lawful holder:** If that leaves the Chartered Party without a lawful holder of a governing office and others depend on it, the forum with jurisdiction names an interim steward and does not stop the Chartered Party, as [Article XII-A](core_04.010_rights_part_b.md#article-xii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) provides for an outstanding lock and for an Interim Hold.
+- **No lawful holder:** If that leaves the Chartered Party without a lawful holder of a governing office and others depend on it, the forum with jurisdiction names an interim steward and does not stop the Chartered Party, as [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) provides for an outstanding lock and for an Interim Hold.
 
 <a id="83-when-the-facts-may-support-an-interim-hold"></a>
 #### 8.3 When the Facts May Support an Interim Hold

@@ -45,7 +45,7 @@ A binding vote is only as fair as its rules. If adopters could each decide what 
     - [Continuity](core_00.000_preamble.md#continuity): disputes are settled by a process all sides can trust;
 - Chapter Four Articles:
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*);
-  - [Article XIII-A](core_04.010_rights_part_b.md#article-xiii-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
+  - [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
 
 <a id="3-records-gates-and-method-neutrality"></a>
 
@@ -66,7 +66,7 @@ This section sets out the official record, gate, and method-neutrality requireme
   - tally; and
   - coercion resistance.
 - **Binding-effect gate:** No materially high-impact collective choice is binding unless:
-  - **Article XIII-A** (*Stakeholder System Participation and Representation*) legitimacy gates are satisfied;
+  - **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates are satisfied;
   - **dissent** and **alternative** recording duties are satisfied; and
   - **contest** pathways are satisfied.
 - **Method neutrality with comprehensibility:** The following methods are all constitutionally compatible when they satisfy core constraints:
@@ -90,7 +90,7 @@ Where material disagreement requires a **binding stakeholder choice** within an 
 
 - **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-collective-choice-decision-resolution-process).
 - **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility)).
-- **Stakeholder rights-collision discipline:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice) — read with **Article XXVIII-B** (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+- **Stakeholder rights-collision discipline:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice) — read with **Article XXIX-B** (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
 - **Emergency exception:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice) — read with:
   - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency);
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated;

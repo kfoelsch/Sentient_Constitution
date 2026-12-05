@@ -39,8 +39,8 @@ An Institution is often more powerful than any one sentient it affects, and it h
 - Chapter Two principles:
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
 - Chapter Four Articles:
-  - [Article XII-B](core_04.010_rights_part_b.md#article-xii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-non-capture-safeguards) (*Non-Capture Safeguards*).
+  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XV-A](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*).
 
 <a id="3-four-seats-in-an-institutional-certification"></a>
 ### 3. Four Seats in an Institutional Certification

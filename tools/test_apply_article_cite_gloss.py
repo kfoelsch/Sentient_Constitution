@@ -35,18 +35,18 @@ class GlossLineTests(unittest.TestCase):
 
     def test_repeated_title_after_bold_link_is_removed(self) -> None:
         t = "Assembly, Dissent, and Peaceful Protest"
-        line = f"**[Article XI-E](x.md#a) (*{t}*)** (*{t}*) \u2014 gathering"
+        line = f"**[Article XII-A](x.md#a) (*{t}*)** (*{t}*) \u2014 gathering"
         self.assertEqual(
             gloss_line(line, TITLES),
-            f"**[Article XI-E](x.md#a) (*{t}*)** \u2014 gathering",
+            f"**[Article XII-A](x.md#a) (*{t}*)** \u2014 gathering",
         )
 
     def test_repeated_title_with_double_closing_emphasis(self) -> None:
         t = "Justice Objective and Scope"
-        line = f"**Article XXII-A** (*{t}*)** (*{t}*)** (justice objective)"
+        line = f"**Article XXIII-A** (*{t}*)** (*{t}*)** (justice objective)"
         self.assertEqual(
             gloss_line(line, TITLES),
-            f"**Article XXII-A** (*{t}*)** (justice objective)",
+            f"**Article XXIII-A** (*{t}*)** (justice objective)",
         )
 
     def test_gloss_inside_link_text_repeated_after_link(self) -> None:
@@ -108,7 +108,7 @@ class PluralCiteTests(unittest.TestCase):
             f"**Articles VI-A** (*{VIA}*) and **VI-C** (*{VIC}*) apply.",
             "**Articles III-A** through **III-F** each apply.",
             "**Articles I–V** below state these floors.",
-            "Articles **I** through **XXX**, in five parts",
+            "Articles **I** through **XXXI**, in five parts",
             "**Articles II-A** to **II-F** | designs",
             "**What Articles VI-A and VI-C require here**",
             "Articles named in its Trace",
@@ -126,8 +126,8 @@ class WrongTitleTests(unittest.TestCase):
 
     def test_link_cite_with_another_articles_title(self) -> None:
         self.assertEqual(
-            gloss_line("[Article XV](x.md#a) (*Resilience and Self-Healing Baseline*) here", TITLES),
-            "[Article XV](x.md#a) (*Right to Reliable and Trustworthy Systems*) here",
+            gloss_line("[Article XVI](x.md#a) (*Resilience and Self-Healing Baseline*) here", TITLES),
+            "[Article XVI](x.md#a) (*Right to Reliable and Trustworthy Systems*) here",
         )
 
     def test_descriptive_parenthetical_is_left_alone(self) -> None:

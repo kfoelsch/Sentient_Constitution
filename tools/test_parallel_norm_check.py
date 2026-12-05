@@ -33,8 +33,8 @@ class ParallelNormCheckTests(unittest.TestCase):
 
     def test_clean_pointer_is_ok(self) -> None:
         text = (
-            "Open [Article XV-B](core_04.020_rights_part_c.md"
-            "#article-xv-b-right-to-redress-and-remedy). "
+            "Open [Article XVI-B](core_04.020_rights_part_c.md"
+            "#article-xvi-b-right-to-redress-and-remedy). "
             "The source binds."
         )
         payload = parallel_norm_check.check_text(self.indexes, text, None)

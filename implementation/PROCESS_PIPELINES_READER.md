@@ -52,8 +52,8 @@ flowchart TB
 
 These floors are already in Chapter Four. This page does not restate them as new duties.
 
-- **[Article XV-A](../core_04.020_rights_part_c.md#article-xv-a-reliability-and-trustworthiness-baseline) and [Article XV-B](../core_04.020_rights_part_c.md#article-xv-b-right-to-redress-and-remedy)** (*Right to Redress and Remedy*) — a real way to challenge, get review, and be made whole; good-faith reports must not be punished.
-- **[Article XVIII](../core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification)** (*Audit, Transparency, and Independent Verification*) — the audit floor. Three-layer picture (floor / property / process): [Article XVIII](../core_04.020_rights_part_c.md#audit-three-layers). Chapter Eight is one large audit process under that floor, not the only audit home.
+- **[Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy)** (*Right to Redress and Remedy*) — a real way to challenge, get review, and be made whole; good-faith reports must not be punished.
+- **[Article XIX](../core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification)** (*Audit, Transparency, and Independent Verification*) — the audit floor. Three-layer picture (floor / property / process): [Article XIX](../core_04.020_rights_part_c.md#audit-three-layers). Chapter Eight is one large audit process under that floor, not the only audit home.
 
 ## What this page does not do
 
