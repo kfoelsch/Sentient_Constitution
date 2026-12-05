@@ -20,8 +20,8 @@ Coverage: **482** of **756** headings carry a gloss (64%).
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (20/27 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (53/55 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (33/35 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (52/54 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (34/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (31/33 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (13/15 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
@@ -437,7 +437,7 @@ freedom is bounded, not disposable. Do not restrict someone's freedom unless you
 
 ##### 7.2 Assembly, Collective Organization, and Institutional Formation
 
-you cannot chop assembly, union-style organizing, platform access, or permission-to-operate questions into separate boxes in a way that keeps the paperwork friendly but defeats real collective action. This section does not replace the Rights Floor: **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*) still owns assembly, and **Article III-C** (*Labor and Economic Floor*) still owns labor organizing.
+you cannot chop assembly, union-style organizing, platform access, or permission-to-operate questions into separate boxes in a way that keeps the paperwork friendly but defeats real collective action. This section does not replace the Rights Floor: **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*) still owns assembly, and **Article III-C** (*Labor and Economic Floor*) still owns labor organizing.
 
 [Source](../../core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation)
 
@@ -1365,7 +1365,7 @@ systems that lean heavily on shared foundations must put enough back to keep the
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 53/55 headings glossed
+Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 52/54 headings glossed
 
 #### Part B: Personhood, Agency, Cooperation, and Stakeholder System Participation
 
@@ -1565,35 +1565,29 @@ the freedom to speak includes the freedom not to. No sentient can be made to sta
 
 [Source](../../core_04.010_rights_part_b.md#article-xi-c-right-of-silence)
 
-##### Article XI-D: Duties to Give Facts
-
-some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.
-
-[Source](../../core_04.010_rights_part_b.md#article-xi-d-duties-to-give-facts)
-
-##### Article XI-E: Press and Journalistic Activity
+##### Article XI-D: Press and Journalistic Activity
 
 journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face heightened scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-e-press-and-journalistic-activity)
+[Source](../../core_04.010_rights_part_b.md#article-xi-d-press-and-journalistic-activity)
 
-##### Article XI-F: Assembly, Dissent, and Peaceful Protest
+##### Article XI-E: Assembly, Dissent, and Peaceful Protest
 
 every sentient may gather, associate, and act together — in physical, digital, or shared-compute spaces — and may disagree and protest peacefully, including open, nonviolent civil disobedience. Doing so can never cost them standing, a vote, an office, certification, or their job, and surveillance, retaliation, or access-gating that quietly silences protest is not allowed.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-f-assembly-dissent-and-peaceful-protest)
+[Source](../../core_04.010_rights_part_b.md#article-xi-e-assembly-dissent-and-peaceful-protest)
 
-##### Article XI-G: Non-Imposition and Consent in Association
+##### Article XI-F: Non-Imposition and Consent in Association
 
 no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-g-non-imposition-and-consent-in-association)
+[Source](../../core_04.010_rights_part_b.md#article-xi-f-non-imposition-and-consent-in-association)
 
-##### Article XI-H: Collective Harm Boundary and Enforcement Interface
+##### Article XI-G: Collective Harm Boundary and Enforcement Interface
 
 freedom of action stops where verifiable material harm begins. Offense or disagreement alone is not enough; harm must run through a real material-impact pathway — including cumulative hostile-environment patterns that degrade participation, and especially where dependency, exit cost, or power asymmetry make the environment hard to leave.
 
-[Source](../../core_04.010_rights_part_b.md#article-xi-h-collective-harm-boundary-and-enforcement-interface)
+[Source](../../core_04.010_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)
 
 #### Article XII: Institutional Formation, Authority, and Practice
 
@@ -1693,7 +1687,7 @@ everyone who takes a public office, and everyone who holds enforcement power, fi
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.020_rights_part_c.md`](../../core_04.020_rights_part_c.md) · 33/35 headings glossed
+Source file: [`core_04.020_rights_part_c.md`](../../core_04.020_rights_part_c.md) · 34/36 headings glossed
 
 #### Part C: Trustworthy Systems, Security and Force Limits, Information Integrity, Verification, Lifecycle, and Sandboxed Innovation
 
@@ -1811,7 +1805,7 @@ science is public verification infrastructure. Evidence, replication, and correc
 
 #### Article XVIII: Audit, Transparency, and Independent Verification
 
-when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one.
+when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.
 
 [Source](../../core_04.020_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification)
 
@@ -1832,6 +1826,12 @@ no single actor, public or private, may corner oversight. Several independent re
 you must be able to actually get an audit or a challenge. Making checking too expensive, too slow, too hidden, or too hard to qualify for breaks this rule. A barrier can stay only if it passes the same strict test as a security limit on what can be observed — and whoever relies on the barrier has to prove it passes.
 
 [Source](../../core_04.020_rights_part_c.md#article-xviii-c-verification-accessibility)
+
+##### Article XVIII-D: Duties to Give Facts
+
+some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.
+
+[Source](../../core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts)
 
 #### Article XIX: System Lifecycle, Environments, and Reversibility
 

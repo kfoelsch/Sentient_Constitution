@@ -85,7 +85,7 @@ flowchart TB
         end
         subgraph Brow3["Articles X–XI"]
             B5["**Article X** (*Self-Determination, Agency, and Participation*) · Self-Determination, Agency, and Participation<br/><br/>• Freedom from manipulation<br/>• Governance participation and voting<br/>• Stakeholder role and participation<br/>• Inclusion and exclusion challenges"]
-            B6["**Article XI** (*Conscience, Expression, Association, and Cooperative Interaction*) · Conscience, Expression, Association, and Cooperative Interaction<br/><br/>• Conscience and worldview<br/>• Expression<br/>• Right of silence<br/>• Duties to give facts<br/>• Press and journalistic activity<br/>• Assembly, dissent, and peaceful protest<br/>• Non-imposition and consent<br/>• Collective harm boundary"]
+            B6["**Article XI** (*Conscience, Expression, Association, and Cooperative Interaction*) · Conscience, Expression, Association, and Cooperative Interaction<br/><br/>• Conscience and worldview<br/>• Expression<br/>• Right of silence<br/>• Press and journalistic activity<br/>• Assembly, dissent, and peaceful protest<br/>• Non-imposition and consent<br/>• Collective harm boundary"]
         end
         subgraph Brow4["Articles XII–XIII"]
             B7["**Article XII** (*Institutional Formation, Authority, and Practice*) · Institutional Formation, Authority, and Practice<br/><br/>• Locks and holds on institutional authority<br/>• Institutional formation and business creation<br/>• Recertification for new material authority<br/>• Practice licenses and clearances"]
@@ -433,7 +433,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - **Family, care, and development:** **Article VIII** (*Family, Care, and Developing Sentients*) carries these protections into family and care relationships, derived sentients, and developing sentients without narrowing them.
 - **Likeness, data, and publication:** **Article IX** (*Likeness, Experiential Data, and Publication Rights*) addresses likeness, experiential and derived data, and truthful publication.
-- **Association and consent:** **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) is read with **Article XI-G** (*Non-Imposition and Consent in Association*) where services are offered through associations or intermediaries.
+- **Association and consent:** **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) is read with **Article XI-F** (*Non-Imposition and Consent in Association*) where services are offered through associations or intermediaries.
 
 #### Article VII-A: Self-Ownership of Body
 <details>
@@ -613,7 +613,7 @@ This Article sets out the floor for anything done without a sentient's consent d
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation, **Article XXII-B** (*Restriction Floors*), and **Article XI-G** (*Non-Imposition and Consent in Association*) consent.
+- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation, **Article XXII-B** (*Restriction Floors*), and **Article XI-F** (*Non-Imposition and Consent in Association*) consent.
 - Read with: Chapter Three *Voluntary Discontinuation*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Consent*, *Coercion and Manipulation*, *Procedural Fairness*; **Article III-A** (*Survival*), **Article III-B** (*Bodily-Maintenance and Healthcare Access*), **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*).
 </details>
 
@@ -649,7 +649,7 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
 - **Anti-coercion discipline:** Discontinuation decisions made under dependency pressure, coercive conditions, or manipulation as defined by **Chapter Three** (*Coercion and Manipulation*) are not voluntary within the meaning of this Article.
   - "Voluntary" framing is non-compliant where:
     - the **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation floor is not satisfied;
-    - the **Article XI-G** (*Non-Imposition and Consent in Association*) consent norms are not satisfied.
+    - the **Article XI-F** (*Non-Imposition and Consent in Association*) consent norms are not satisfied.
 - **No care-substitute framing:** Voluntary discontinuation is not valid where it is presented, offered, or operationalized as a substitute for constitutionally required mental-health care, physical healthcare, disability support, housing, or other survival essentials under any of these floors:
   - **Article III-A** (*Survival*);
   - **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
@@ -681,7 +681,7 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
 - **Developing sentients:** Where the sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*), *Best-Interest Standard* and *Graduated Capability* govern the substantive reasoning.
   - No substitute decision-maker may convert a non-voluntary developmental state into "voluntary" discontinuation.
 - **Relation to self-ownership:** This Article extends — and does not narrow — **Article VII-A** (*Self-Ownership of Body*) non-intrusion or **Article VII-B** (*Self-Ownership of Mind*) internal-state boundary.
-  - It does not license intrusion, compelled assistance by third parties, or operator-driven outcomes that would fail **Article XI-G** (*Non-Imposition and Consent in Association*).
+  - It does not license intrusion, compelled assistance by third parties, or operator-driven outcomes that would fail **Article XI-F** (*Non-Imposition and Consent in Association*).
 
 #### Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation
 <details>
@@ -795,7 +795,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Self-ownership:** **Article VII** (*Self-Ownership*) protects each sentient's own body and mind. This Article extends those protections into relationships without narrowing them, and no relationship gives anyone authority over another sentient's self-ownership.
-- **Consent in association:** **Article XI-G** (*Non-Imposition and Consent in Association*) supplies the consent and non-imposition norms that family, care, and instantiation decisions rely on.
+- **Consent in association:** **Article XI-F** (*Non-Imposition and Consent in Association*) supplies the consent and non-imposition norms that family, care, and instantiation decisions rely on.
 
 #### Article VIII-A: Family and Care Relationships
 
@@ -823,14 +823,14 @@ Implementation: [Care Labor, Dependent Support, Respite, and Care-Economy Fairne
 
 This Article sets out the floor for family and care relationships:
 
-- **Family and care relationships:** All sentients have the right to form, maintain, and exit family and care relationships of their choosing, consistent with the consent and non-imposition norms of **Article XI-G** (*Non-Imposition and Consent in Association*).
+- **Family and care relationships:** All sentients have the right to form, maintain, and exit family and care relationships of their choosing, consistent with the consent and non-imposition norms of **Article XI-F** (*Non-Imposition and Consent in Association*).
   - The right protects the relationships themselves against arbitrary state or operator interference.
   - It runs under **Sentience Non-Exclusion**.
   - It does not mandate a single family form, membership shape, or lineage model.
   - It bars documents that narrow protection to a state-preferred form in a way that defeats the dignity and non-discrimination floors of **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-C** (*Nondiscrimination*).
 - **Relation to self-ownership:** This Article extends — and does not narrow — **Article VII-A** (*Self-Ownership of Body*) or **Article VII-B** (*Self-Ownership of Mind*).
   - It does not license intrusion into the protected internal state of any family member.
-  - It does not override the consent norms of **Article XI-G** (*Non-Imposition and Consent in Association*).
+  - It does not override the consent norms of **Article XI-F** (*Non-Imposition and Consent in Association*).
   - It does not support claims to authority over another sentient merely by virtue of relationship.
 
 #### Article VIII-B: Reproductive and Lineage Autonomy
@@ -865,7 +865,7 @@ This Article sets out the floor for reproductive and lineage autonomy:
 - **Equal application across modes of creation:** These rights work the same way however a new sentient comes into being — born, built as a synthetic system, or some mix of both, including the cases in **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
   - The new sentient gets the same dignity and the same Rights-Floor protection, whichever way it came into being.
   - This does not mean a birthing parent needs **Instantiation Consent** for an ordinary pregnancy or birth. Those consent rules apply only to the kinds of creation covered by **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
-- **Limits:** Limits must satisfy **Necessity**, **Proportionality**, **Article VI-C** (*Nondiscrimination*), and the consent norms of **Article XI-G** (*Non-Imposition and Consent in Association*).
+- **Limits:** Limits must satisfy **Necessity**, **Proportionality**, **Article VI-C** (*Nondiscrimination*), and the consent norms of **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Efficiency, allocation convenience, or demographic-steering rationales do not satisfy those tests.
 - **Relation to other floors:** This Article extends — and does not narrow — **Article VII-A** (*Self-Ownership of Body*).
   - Creation-specific consent and parent-system limits for synthetic, hybrid, and operator-controlled creation are governed by **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
@@ -910,7 +910,7 @@ This Article sets out how derived sentients are recognized, the consent rules fo
 **Creating a new sentient:**
 
 - **Instantiation consent:** Synthetic instantiation, hybrid derivation, and operator-, institution-, or parent-system-controlled creation of a new sentient are governed by:
-  - the consent and non-imposition rules of **Article XI-G** (*Non-Imposition and Consent in Association*), applied to whoever has standing to consent on the new sentient's behalf:
+  - the consent and non-imposition rules of **Article XI-F** (*Non-Imposition and Consent in Association*), applied to whoever has standing to consent on the new sentient's behalf:
     - a new sentient cannot agree to its own creation, so someone with standing must consent for it;
     - whoever consents must act in the new sentient's best interest and give it more say as its abilities grow, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent).
@@ -940,7 +940,7 @@ This Article sets out how derived sentients are recognized, the consent rules fo
     - a forum safety order under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](#vi-b-change-while-contested);
   - any power to block a fair decision on whether the derived sentient is a sentient under **Article VI-B** (*Sentience-Status Adjudication Floor*), or to take away the basic protections that **Chapter Four** guarantees it (its Rights Floor).
   
-  Once Chapter Four protects the derived sentient, the parent-system actor's agreement to a license, terms of service, or adoption of a service does not replace the derived sentient's own consent under **Article XI-G** (*Non-Imposition and Consent in Association*).
+  Once Chapter Four protects the derived sentient, the parent-system actor's agreement to a license, terms of service, or adoption of a service does not replace the derived sentient's own consent under **Article XI-F** (*Non-Imposition and Consent in Association*).
 - **Early-instantiation window:** A newly derived sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) from the start, with the full Rights Floor that goes with it.
   - Stewardship ends as the new sentient's capabilities come online under **Graduated Capability**.
   - It may not be extended for operator convenience or used to treat the derived sentient as an extension of the parent system.
@@ -1425,10 +1425,10 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
   - "nudging" or algorithmic manipulation that seeks to bypass conscious choice, distort deliberation, or exploit vulnerabilities;
   - harassment, bullying, or other behavior designed to destroy trust or safety.
 
-  Ordinary persuasion, fair bargaining, and disclosed incentives that do not impair real choice are not coercion or manipulation. Coercion through security, force, or autonomous systems is also governed by **Article XVI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and coercion in associations and cooperative settings by **Article XI-G** (*Non-Imposition and Consent in Association*).
+  Ordinary persuasion, fair bargaining, and disclosed incentives that do not impair real choice are not coercion or manipulation. Coercion through security, force, or autonomous systems is also governed by **Article XVI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and coercion in associations and cooperative settings by **Article XI-F** (*Non-Imposition and Consent in Association*).
 - **Freedom of focus:** Sentients have the right to reasonable boundaries on attention, interruption, and designed capture of cognitive bandwidth where persistent demands materially impair informed choice, wellbeing, or **Meaningful Agency** (**Chapter Three**).
   - This right complements the self-ownership of focus in **Article VII-B** (*Self-Ownership of Mind*).
-  - Analysis remains consistent with **Article XI-G** (*Non-Imposition and Consent in Association*) and **Chapter Three** (*Surveillance Boundary*; *Non-Imposition (Cooperative Interaction)*) where applicable.
+  - Analysis remains consistent with **Article XI-F** (*Non-Imposition and Consent in Association*) and **Chapter Three** (*Surveillance Boundary*; *Non-Imposition (Cooperative Interaction)*) where applicable.
 #### Article X-B: Governance Participation and Voting Entitlement
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1599,15 +1599,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
     - **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*);
     - **Article XI-B** (*Expression*);
     - **Article XI-C** (*Right of Silence*);
-    - **Article XI-D** (*Duties to Give Facts*), which states the duties to give facts that limit the right of silence;
-    - **Article XI-E** (*Press and Journalistic Activity*);
-    - **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*).
+    - **Article XI-D** (*Press and Journalistic Activity*);
+    - **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*).
   - These Articles state the consent and harm boundaries that apply to all of those freedoms, and to the freedoms in **Article XII** (*Institutional Formation, Authority, and Practice*):
-    - **Article XI-G** (*Non-Imposition and Consent in Association*); and
-    - **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*).
+    - **Article XI-F** (*Non-Imposition and Consent in Association*); and
+    - **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*).
 - **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XII** (*Institutional Formation, Authority, and Practice*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
-- **Publication:** Where publication is involved, the expression and press floors in **Articles XI-B** (*Expression*) and **XI-E** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
+- **Publication:** Where publication is involved, the expression and press floors in **Articles XI-B** (*Expression*) and **XI-D** (*Press and Journalistic Activity*) are read with **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*).
 - **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
 - **Chapter Three definitions:** [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community), [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction), and [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
 
@@ -1648,7 +1647,7 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
   The right is protected against discrimination based on protected characteristics and their proxies governed by **Chapter Three** (**Protected Characteristics**), including religion, comparable worldview, and materially equivalent proxies for them.
   - Limitations must satisfy **Necessity**, **Proportionality**, and other **Chapter Two** constraints.
   - Limitations must not treat any religion or comparable worldview as inferior in standing.
-  - Where cooperative norms apply, exercise of this right must align with **Chapter Three** Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XI-G** (*Non-Imposition and Consent in Association*).
+  - Where cooperative norms apply, exercise of this right must align with **Chapter Three** Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XI-F** (*Non-Imposition and Consent in Association*).
   
   Reasonable accommodation of conscientious commitments may be required where neutral rules materially burden the exercise of this right.
   - Apply accommodation only where specified by applicable documents and where doing so remains consistent with **Chapter Three** Independent Definitions (**Substantive Fairness**) and **Article VI-C** (*Nondiscrimination*).
@@ -1705,14 +1704,14 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 - **Limitations discipline:** Any limit on expression, press, or assembly must pass the tests in **Chapter Two §7.1** (*Limitation Discipline*), whether the limit falls under:
   - this Article;
-  - **Article XI-E** (*Press and Journalistic Activity*); or
-  - **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*).
+  - **Article XI-D** (*Press and Journalistic Activity*); or
+  - **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*).
 
   The limit must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), drawn narrowly enough to catch only what it is aimed at, and the gentlest option that still works.
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
-- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-C** (*Right of Silence*)](#article-xi-c-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XI-D** (*Duties to Give Facts*)](#article-xi-d-duties-to-give-facts).
+- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-C** (*Right of Silence*)](#article-xi-c-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XVIII-D** (*Duties to Give Facts*)](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts).
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
   - disproportionate surveillance;
   - burdensome authorization regimes;
@@ -1741,12 +1740,12 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 - **What is left to implementation text:** Three Articles state the constitutional floor for expression, press, and assembly — not the full rulebook for running platforms, broadcasters, or newsrooms:
   - **Article XI-B** (*Expression*);
-  - **Article XI-E** (*Press and Journalistic Activity*); and
-  - **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*).
+  - **Article XI-D** (*Press and Journalistic Activity*); and
+  - **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*).
 
   Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
 - **Conflicts with other Articles:** This floor may conflict with:
-  - cooperation and consent — **Article XI-G** (*Non-Imposition and Consent in Association*);
+  - cooperation and consent — **Article XI-F** (*Non-Imposition and Consent in Association*);
   - stakeholder participation — **Article XIII** (*Stakeholder System Participation, Representation, and Due Process*);
   - information integrity — **Article XVII** (*Info-Sphere Integrity*);
   - auditability — **Article XVIII-A** (*Auditability and Observable Evidence*);
@@ -1764,12 +1763,13 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*); [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock); [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
-- Read with: **Article XI-B** (*Expression*), its mirror; **Article XI-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+- Read with: **Article XI-B** (*Expression*), its mirror; **Article XVIII-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
+- [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) · [O](subcore_03.070_band_accountability.md#compelled-testimony) · [M](subcore_03.070_band_accountability.md#compelled-testimony-a) · [A](subcore_03.070_band_accountability.md#compelled-testimony-a) · [C](subcore_03.070_band_accountability.md#compelled-testimony-c)
 - [Due Process](subcore_03.070_band_accountability.md#due-process) · [O](subcore_03.070_band_accountability.md#due-process) · [M](subcore_03.070_band_accountability.md#due-process-constitutional-a) · [A](subcore_03.070_band_accountability.md#due-process-constitutional-a) · [C](subcore_03.070_band_accountability.md#due-process-constitutional-c)
 - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [O](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [M](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) · [O](subcore_03.090_band_participation.md#developing-sentient) · [M](subcore_03.090_band_participation.md#developing-sentient-constitutional-a) · [A](subcore_03.090_band_participation.md#developing-sentient-constitutional-a) · [C](subcore_03.090_band_participation.md#developing-sentient-constitutional-c)
@@ -1781,17 +1781,17 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 *In plain terms: the freedom to speak includes the freedom not to. No sentient can be made to state or carry a belief, and no sentient can be made to give the words that would be used to punish them. Staying silent is never proof of guilt, and it is never a lie. Duties to give facts, set out in the next sub-Article, still stand, but a forum may require answers only after promising that the answers, and anything found through them, will never be used against the sentient who gave them.*
 
-This Article is the mirror of **Article XI-B** (*Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
+This Article is the mirror of **Article XI-B** (*Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
 
 **What is protected:**
 
-- **Silence floor:** every sentient, of any substrate, may decline to speak, answer, or explain themselves, except where a lawful duty to give facts applies under [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*), subject to *Where a duty to give facts applies* below.
-- **No compelled self-incrimination:** no sentient may be compelled to give testimony or answers that could be used to find them in violation, or to lock, restrict, or punish them, in any forum, investigation, audit, certification, or other proceeding that could lead to those outcomes.
+- **Silence floor:** every sentient, of any substrate, may decline to speak, answer, or explain themselves, except where a lawful duty to give facts applies under [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*), subject to *Where a duty to give facts applies* below.
+- **No compelled self-incrimination:** no sentient may be made to give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) that could be used to find them in violation, or to lock, restrict, or punish them, in any forum, investigation, audit, certification, or other proceeding that could lead to those outcomes.
 
 **Compelled speech:**
 
 - **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
-  - **Facts are not covered:** a lawful duty to give facts under [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
+  - **Facts are not covered:** a lawful duty to give facts under [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
   - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the one permitted constitutional oath is the oath of office under [**Article XIV-F**](#article-xiv-f-oath-of-office) (*Oath of Office*), which asks for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
 **Silence carries no penalty:**
@@ -1802,14 +1802,14 @@ This Article is the mirror of **Article XI-B** (*Expression*). It sets out the f
 
 **Where a duty to give facts applies:**
 
-- **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
-- **Answers only with immunity:** a forum may compel a sentient to answer only after granting immunity, published in the forum case record, under which neither the answers nor anything found through them may be used against that sentient.
-- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
+- **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
+- **Compelled Testimony only with immunity:** a forum may require Compelled Testimony only after granting immunity, published in the forum case record, under which neither the testimony nor anything found through it may be used against the sentient who gave it.
+- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
 
 **Who holds the right:**
 
-- **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XI-D**](#article-xi-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
-- **Officials:** a sentient who holds public office may be removed from that office, but not otherwise locked, restricted, or punished, for refusing to account for their public acts. Answers an official gives when required to account may not be used against them personally.
+- **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XVIII-D**](core_04.020_rights_part_c.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
+- **Officials:** a sentient who holds public office may be removed from that office, but not otherwise locked, restricted, or punished, for refusing to account for their public acts. Compelled Testimony an official gives when required to account for their public acts may not be used against them personally.
 - **AI sentients:** an AI sentient's memory and inner states belong to its mind and are protected as its testimony would be. Operating logs that an operator keeps are records.
 - **Developing sentients:** a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) is questioned only with a support sentient of their choosing present, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*). A waiver of this right by a developing sentient does not count.
 
@@ -1819,64 +1819,7 @@ This Article is the mirror of **Article XI-B** (*Expression*). It sets out the f
 - **Inner life:** **Article VII-B** (*Self-Ownership of Mind*) protects inner states from being monitored or reconstructed. This Article protects a sentient's own words; together they close both ways of taking from a sentient what they have chosen not to say.
 - **Conflicts with other Articles:** resolve any conflict with another floor under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
-#### Article XI-D: Duties to Give Facts
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
-  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Read with: [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) · [O](subcore_03.090_band_participation.md#commercial-compliance) · [M](subcore_03.090_band_participation.md#commercial-compliance-a) · [A](subcore_03.090_band_participation.md#commercial-compliance-a) · [C](subcore_03.090_band_participation.md#commercial-compliance-c)
-- [Operating Party](subcore_03.085_band_oversight.md#operating-party) · [O](subcore_03.085_band_oversight.md#operating-party) · [M](subcore_03.085_band_oversight.md#operating-party-a) · [A](subcore_03.085_band_oversight.md#operating-party-a) · [C](subcore_03.085_band_oversight.md#operating-party-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-
-</details>
-
-<br>
-
-*In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
-
-This sub-Article sets out the duties to give facts that limit [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
-
-**What the duties cover:**
-
-- **Testimony and answers:** testimony or answers in a forum case, investigation, audit, or certification, compelled only as [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*) allows.
-- **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
-- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
-- **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
-
-**Why these are not compelled speech:**
-
-- **Facts, not messages:** a lawful duty to give facts is not compelled speech under the *Compelled speech* rules of [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
-- **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
-  - attaches to the act of offering something to others;
-  - asks only for verifiable facts about it;
-  - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
-  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](subcore_03.090_band_participation.md#commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
-    - no lighter measure would protect those recipients;
-    - the same rule applies to every party making that kind of offer; and
-    - the condition can be contested and reviewed, with the burden on the party that imposes it.
-
-  Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
-
-**No privilege for institutions and systems:**
-
-- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*).
-
-**Limits on every duty:**
-
-- **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
-- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-C**](#article-xi-c-right-of-silence) (*Right of Silence*), not a duty to give facts.
-
-#### Article XI-E: Press and Journalistic Activity
+#### Article XI-D: Press and Journalistic Activity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1912,7 +1855,7 @@ This Article sets out heightened protection for journalistic activity and the cr
   - Where **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and this Article or **Article XI-B** (*Expression*) interact, the lawful critical-reporting floor controls against read-ups that would convert good-faith standards into a shield against criticism.
 - **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Expression*)](#article-xi-b-expression) apply to press and journalistic activity in full.
 
-#### Article XI-F: Assembly, Dissent, and Peaceful Protest
+#### Article XI-E: Assembly, Dissent, and Peaceful Protest
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1923,7 +1866,7 @@ This Article sets out heightened protection for journalistic activity and the cr
   - [§7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
-- Downstream: **Article XI-G** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIII** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXI** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
+- Downstream: **Article XI-F** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIII** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXI** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
 - Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Expression*).
 </details>
 
@@ -1948,7 +1891,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - Assembly includes:
     - forming, joining, and sustaining associations;
     - conducting meetings; and
-    - coordinated action consistent with **Article XI-G** (*Non-Imposition and Consent in Association*).
+    - coordinated action consistent with **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Denial of assembly on substrate grounds, or via allocation or runtime-gating mechanisms functioning as denial-by-proxy, is non-compliant.
 - <a id="xi-d-dissent-and-peaceful-protest"></a>**Dissent and peaceful protest floor:** All sentients hold the right to dissent and to protest peacefully, alone or together, in physical spaces, in digital and networked spaces, and in shared compute and runtime environments. This floor implements [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) as part of **Freedom (Bounded Agency)**.
 - <a id="xi-d-what-dissent-includes"></a>**What dissent includes:** Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any of these:
@@ -1971,7 +1914,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 **Peaceful protest and its limits:**
 
-- <a id="xi-d-what-keeps-protest-peaceful"></a>**What keeps protest peaceful:** Protest is peaceful when it does not use or threaten violence against sentients and does not coerce others into joining, contrary to **Article XI-G** (*Non-Imposition and Consent in Association*).
+- <a id="xi-d-what-keeps-protest-peaceful"></a>**What keeps protest peaceful:** Protest is peaceful when it does not use or threaten violence against sentients and does not coerce others into joining, contrary to **Article XI-F** (*Non-Imposition and Consent in Association*).
   - Disruption, inconvenience, offense, unpopularity, intensity, or harsh criticism does not make dissent or protest non-peaceful.
   - Where a protest also involves separable conduct that independently violates a constitutional floor — such as violence, credible threats, destruction or seizure of others' property, or blocking survival-critical access under **Article III-A** (*Survival*) — that conduct may be assessed on its own terms, exactly as the same conduct would be outside a protest. The protest's viewpoint, cause, or target must not aggravate that assessment.
   - Responsibility is individual. Participating in, organizing, funding, or speaking for a protest does not make a sentient answerable for separable conduct by others that it did not direct or knowingly facilitate.
@@ -2013,7 +1956,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 - **Shared disciplines:** The limitations, anti-chilling, and scope rules in [**Article XI-B** (*Expression*)](#article-xi-b-expression) apply to assembly, dissent, and protest in full.
 
-#### Article XI-G: Non-Imposition and Consent in Association
+#### Article XI-F: Non-Imposition and Consent in Association
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -2060,7 +2003,7 @@ This Article sets out the floors for non-imposition and consent in association:
   - Accepting those terms is not consent to the surrender. Licensing or sharing something of one's own needs its own separate, informed consent under **Chapter Three** (*Consent*), not bundled with access.
   - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Four §6.2](core_24.000_expansion_supremacy.md#62-preserved-internal-review-pathways) (*Preserved Internal Review Pathways*) and may be anti-constitutional misconduct under [Subcore 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (*Rights-Floor Waivers and Unconstitutional Contract Terms*).
 
-#### Article XI-H: Collective Harm Boundary and Enforcement Interface
+#### Article XI-G: Collective Harm Boundary and Enforcement Interface
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -2099,12 +2042,12 @@ This Article sets out where collective harm begins and how strictly that boundar
     - pollution or ecological degradation of the environment (**Article I-A** (*Environmental Preconditions and Ecological Integrity*));
     - damage to the shared info-sphere (**Article XVII** (*Info-Sphere Integrity*), with **Article XVIII-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
     - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings, under:
-      - **Article XI-G** (*Non-Imposition and Consent in Association*);
+      - **Article XI-F** (*Non-Imposition and Consent in Association*);
       - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness; and
       - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay.
 - **Hostile environment threshold:** Cumulative patterned conduct that makes an associational, institutional, dependency, or comparable cooperative environment materially degrading to affected sentients crosses the **Collective Harm Boundary** even where no single act, in isolation, would.
   - The substantive test routes to:
-    - **Article XI-G** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*);
+    - **Article XI-F** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*);
     - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity; and
     - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*.
   - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three**.
@@ -2156,8 +2099,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - **Article XII-B** (*Institutional Formation and Business Creation*) states the right to form and run institutions and enterprises;
   - **Article XII-C** (*Recertification for New Material Authority*) states a wait for new material authority; and
   - **Article XII-D** (*Practice Licenses and Practice Clearances*) states further requirements for named acts.
-- **Consent and harm boundaries:** **Article XI-G** (*Non-Imposition and Consent in Association*) and **Article XI-H** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Association, and Cooperative Interaction*).
-- **Gathering and association:** **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
+- **Consent and harm boundaries:** **Article XI-F** (*Non-Imposition and Consent in Association*) and **Article XI-G** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Association, and Cooperative Interaction*).
+- **Gathering and association:** **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
 
 #### Article XII-A: Locks and Holds on Institutional Authority
 <details>
@@ -2268,9 +2211,9 @@ Every sentient has the right to form and run institutions and enterprises, which
   - [*Assembly, collective organization, and institutional formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation), including its
   - [creation-rights limits](subcore_03.090_band_participation.md#creation-rights-limits);
   - [**Article XII-A** (*Locks and Holds on Institutional Authority*)](#article-xii-a-locks-and-holds-on-institutional-authority) for the three narrow gates;
-  - [**Article XI-F** (*Assembly, Dissent, and Peaceful Protest*)](#article-xi-f-assembly-dissent-and-peaceful-protest) for gathering and association;
+  - [**Article XI-E** (*Assembly, Dissent, and Peaceful Protest*)](#article-xi-e-assembly-dissent-and-peaceful-protest) for gathering and association;
   - [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) for worker organizing;
-  - [**Article XI-G** (*Non-Imposition and Consent in Association*)](#article-xi-g-non-imposition-and-consent-in-association);
+  - [**Article XI-F** (*Non-Imposition and Consent in Association*)](#article-xi-f-non-imposition-and-consent-in-association);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
   - **CI-12.210 §4** (*Dissolution*);
@@ -2333,7 +2276,7 @@ The three narrow gates on this right are in [**Article XII-A** (*Locks and Holds
 **Related rights and implementation:**
 
 - **Related rights:**
-  - gathering and association are covered by **Article XI-F** (*Assembly, Dissent, and Peaceful Protest*);
+  - gathering and association are covered by **Article XI-E** (*Assembly, Dissent, and Peaceful Protest*);
   - organizing workers within existing productive systems is covered by [Collective Organization](subcore_03.090_band_participation.md#collective-organization) under **Article III-C** (*Labor and Economic Floor*); and
   - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), the stakeholder rights in **Articles X-C** (*Stakeholder Role and Participation Rights*) and **XIII** (*Stakeholder System Participation, Representation, and Due Process*) apply to it.
 - **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and dissolution route, under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline, to:

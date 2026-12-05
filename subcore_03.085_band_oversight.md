@@ -361,7 +361,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; and
     - publication.
-    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-E](core_04.010_rights_part_b.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
+    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-D](core_04.010_rights_part_b.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
   - **Out of scope:** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **How to measure and assess**
@@ -372,7 +372,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; or
     - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XVI-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-D** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;

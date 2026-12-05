@@ -304,6 +304,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Collective Organization](subcore_03.090_band_participation.md#collective-organization)
 - [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
 - [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance)
+- [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony)
 - [Competency Bar](subcore_03.070_band_accountability.md#competency-bar)
 - [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance)
 - [Consent](subcore_03.090_band_participation.md#consent)

@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 320,
+  "term_count": 321,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -440,6 +440,13 @@
       "anchor": "#commercial-compliance",
       "plain_terms": null,
       "href": "../../subcore_03.090_band_participation.md#commercial-compliance"
+    },
+    {
+      "term": "Compelled Testimony",
+      "file": "subcore_03.070_band_accountability.md",
+      "anchor": "#compelled-testimony",
+      "plain_terms": null,
+      "href": "../../subcore_03.070_band_accountability.md#compelled-testimony"
     },
     {
       "term": "Competency Bar",
