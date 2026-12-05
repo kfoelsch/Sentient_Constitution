@@ -491,7 +491,7 @@ This subsection applies [Attribution Integrity](subcore_03.070_band_accountabili
 - All actions affecting **sentients**, **shared infrastructure**, **resource systems**, or the **info-sphere** must satisfy [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) through identifiable systems, agents, or sentients
 - Attribution must satisfy [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity), including **auditability (CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*))** and resistance to tampering, repudiation, or ambiguity
 
-For personnel/agents exercising **Critical System Stewardship** or **material** operational authority, the inspectable attributable-action surface lives in **[CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action)** as the default logging contract for mixed crews. This subsection remains the system-action attribution home.
+For personnel/agents exercising **Critical System Stewardship** or **material** operational authority, the inspectable attributable-action surface of **[CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action)** applies as the default logging contract for mixed crews. This subsection remains the system-action attribution home.
 
 **Step-up to full attribution.** Where systems **increase in impact**, they must step up to **full attribution**. The same applies when they:
 - **introduce persistent value, identity, or resource transfer**

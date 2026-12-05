@@ -329,13 +329,20 @@ flowchart TB
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)
+
+</details>
 <br>
 
 *In plain terms: certification has to check whether the system is classified honestly — not by what the operator calls it, but by what it actually does, what depends on it, and what could go wrong. Higher system classes mean stricter proof, shorter recertification intervals, and stronger resilience expectations. See [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) for one example system per system class and how evaluation applies to each of them.*
 
 Every System Certification Record for a materially impactful system must include an evaluation of the system's **system class**.
 
-The detailed rules live in [CS-8.305 — System classification machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery), and [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle). They cover:
+The detailed rules are in the implementation text listed for this section. They cover:
 
 - what the system classes are, how a system class is assigned, and the system class profiles;
 - how classification is governed;
@@ -668,9 +675,11 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
 
 <br>
 
+Implementation: [System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
+
 *In plain terms: certification also has to look at what kinds of data the system touches and whether it handles them appropriately — including whether types are still right on the current review cycle, and whether the underlying infrastructure is strong enough for that data at that system class. The type rules and the System Data Types Record live in the systems corpus; certification checks that the rules were actually applied and that the System Certification Record is honest.*
 
-System alignment certification must evaluate **data types and handling** as part of every materially impactful System Certification Record. This section states what certification must verify. The type taxonomy and handling mechanics live in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, together with:
+System alignment certification must evaluate **data types and handling** as part of every materially impactful System Certification Record. This section states what certification must verify. The type taxonomy and handling mechanics live in [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and its implementation text, together with:
 
 - canonical information-type definitions;
 - handling rules and separation requirements;

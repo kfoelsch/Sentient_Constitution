@@ -147,7 +147,7 @@ Sortition is governed by these rules:
   - facilitator control;
   - the implementation response; or
   - acceptance criteria.
-- **Implementation owner:** Operational safeguards for sortition integrity belong in designated implementation text and **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*). The safeguards they must cover are listed in [Subcore 21-D §5 Operational Safeguards](subcore_21.040_sortition_integrity.md#5-operational-safeguards).
+- **Operational safeguards:** Operational safeguards for sortition integrity belong in designated implementation text, listed for this subsection. The safeguards they must cover are listed in [Subcore 21-D §5 Operational Safeguards](subcore_21.040_sortition_integrity.md#5-operational-safeguards).
 
 <a id="313-auditability-publication-and-non-usurpation"></a>
 
@@ -324,7 +324,7 @@ Forums judge the very authorities that govern, so those authorities must not get
 **Authorization** works in practice only when a culture of integrity stands behind it:
 
 - **Many organizations together:** where governance is shared across a federation or several organizations, their integrity is judged by the **Chapter Three** definitions and designated implementation text.
-- **Where the details live:** the day-to-day methods, indicators, and procedures for checking integrity, accountability pathways, and how each organization behaves belong in designated implementation text. They must be applied under the traceability, observability, and verification requirements of [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md).
+- **Day-to-day methods:** the day-to-day methods, indicators, and procedures for checking integrity, accountability pathways, and how each organization behaves belong in designated implementation text. They must be applied under the traceability, observability, and verification requirements of [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md).
 - **No visible integrity, no presumed legitimacy:** for a public decision with materially high impact, a claim of legitimacy under [§3 Authorization and Legitimacy of Governing Authority](#3-authorization-and-legitimacy-of-governing-authority) is presumed to fall short when integrity cannot be observed.
 
 ### 5. Strategy, Stewardship Direction, and Ecosystem Value (Non-Corporate)
@@ -429,6 +429,7 @@ Stewardship direction under this section draws on public institutions that the g
 - **Policy impact evaluation:** the body that evaluates proposed binding policy before the final decision and reviews it after adoption, the Public Policy Office of [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do). Its reviews are an input to the [*Review and Correction Duty*](subcore_03.075_band_continuity.md#review-and-correction-duty), and the authority answers each material finding as that body's subcore file requires.
 - **Official statistics:** the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), which produces official statistics. The indicators that show direction is outcome-oriented under [§5.1 Stewardship Direction](#51-stewardship-direction), and the proxies used under [§5.2 Ecosystem Value Orientation](#52-ecosystem-value-orientation), come from that body's published figures or can be checked against them.
 - **Present risk:** the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), which watches material risks to others and warns of them. The authority answers each warning that names a public body as that body's subcore file requires, and its strategy takes account of the Public Risk Register.
+- **Safety data:** the [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), which gathers reports of incidents, injuries, near misses, and outcomes and publishes safety statistics. The authority's strategy takes account of those statistics.
 - **Public finances and obligations to the future:** the bodies that report public spending, debt, and the obligations later generations will carry. The authority's strategy states how it takes those obligations into account.
 
 These institutions are bounded:

@@ -1098,6 +1098,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- Read with: [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) (S4-A) and its implementation text, for how likeness and reputation information is sorted, labeled, and handled day to day.
 </details>
 
 <details>
@@ -1112,6 +1113,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 </details>
 
 <br>
+
+Implementation: [Information Types and Handling](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling).
 
 *In plain terms: every sentient owns their reputation and their likeness. Others may use a sentient's image, voice, or recognizable depiction only with consent or for genuine factual reporting — not for impersonation, identity-targeted generation, or scoring.*
 
@@ -1133,7 +1136,6 @@ This Article sets out self-ownership of reputation and likeness and the limits o
 - **Limits on the factual-reporting exception:** Factual reporting and documentary depiction must remain materially tied to an accurate account of observable events. They do not create general authority for unrelated identity-linked reuse.
   - Such use must not substitute gratuitous intimate or irrelevant personal exposure where it is not materially relevant to the reported facts.
   - Such use must not rely on deceptive editing, misattribution, or synthetic likeness held out as authentic beyond what the truth claim supports.
-- **Where the detailed rules live:** How likeness and reputation information is sorted, labeled, and handled day to day is spelled out in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
 
 #### Article IX-B: Experiential and Derived Data Rights
 <details>
@@ -1436,6 +1438,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with: [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1), for how voting entitlement works in practice.
 </details>
 
 <details>
@@ -1464,7 +1467,6 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - One sentient is one distinct subject under the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient), and holds one vote. Running in more than one place, or acting through branches, does not add votes.
   - Age, substrate (the kind of body or system a sentient exists in), and lineage (ancestry or origin) may not be used to change how much a vote counts. This follows **Article VI-C** (*Nondiscrimination*) and the Chapter Three definition of [*Sentience Non-Exclusion*](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Where equal votes stop:** This rule covers setting up and authorizing the system of authority itself. Once a system, institution, or decision area has been properly set up, rights-affecting decisions made inside its [Governance](subcore_03.070_band_accountability.md#governance) — its structures, rules, allocation of authority, and processes — follow ordinary **Stakeholder Weight**, where each stakeholder's say matches how much the decision affects them.
-  - [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) sets out how this works in practice.
 #### Article X-C: Stakeholder Role and Participation Rights
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

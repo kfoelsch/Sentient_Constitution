@@ -135,6 +135,7 @@ Its full text is in [Subcore 11-A — §4 Competency Bars and Clearances in Deta
 - **Capacity, not condition:** reassessment after a change in capacity looks at the capacity the role needs now, not at disability or health status, and considers accommodation, support, or a narrower gated pathway before withdrawal.
 - **Readable result:** every clearance result states the outcome, the bar, the evidence, the effect of currentness, the review route, and the reassessment triggers ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
 - **Locks control:** clearance never opens a gated pathway that a standing lock blocks.
+- **Practice licenses and clearances:** a practice license or practice clearance for a named act is earned by open, equal routes with no single issuer, an essential service always has a public issuer of last resort, a sub-license covers emergencies and shortages, and the requirement ends at each review unless it is shown again to be needed ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
 
 Gated pathway outcomes after bars and clearances are stated under [§3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect).
 

@@ -1,0 +1,77 @@
+# Chapter Three / Subcores 3-A–3-C resync — Group B
+
+**Status (2026-11-27):** Draft starters created for `id`, `ja`, `ko`, `mr`, `pt`, and `ru`. Each current source file has one draft per locale (24 total). These are carried-forward translation materials only; section/heading/body/link reconciliation is in progress and independent fluent review has not occurred. Do not copy into `translations/`.
+
+## Source crosswalk and raw material
+
+| Current source | Existing locale raw material | Mapping basis | Current source SHA-256 |
+|---|---|---|---|
+| `core_03.000_definitions_home.md` | `translations/<locale>/core_05__definitions_home.md` | Current Chapter Three definitions home; legacy Chapter Five definitions home | `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418` |
+| `subcore_03.010_definition_structure.md` | `translations/<locale>/core_02_definition_structure.md` | Current Subcore 3-A; legacy Chapter Two definition structure | `6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0` |
+| `subcore_03.020_definition_integrity.md` | `translations/<locale>/core_03_definition_integrity.md` | Current Subcore 3-B; legacy Chapter Three definition integrity | `16668b35e47635750f5f97dd804a1a54d1af59511dfe45509f8c0e4495d83cd3` |
+| `subcore_03.030_burden_traceability_verification.md` | `translations/<locale>/core_04_burden_traceability_verification.md` | Current Subcore 3-C; legacy Chapter Four burden/traceability/verification | `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a` |
+
+The Chapter Three/Subcore assignments follow `tools/architecture/chapter_numbers.json` and current source headings, not filename-number inference. Each draft records the current working-tree source hashes, base commit `da1576d8d`, edition `SC-Corpus-2026.11.25`, locale, AI-assisted carry-forward method, and unreviewed/in-progress status. Legacy headers, headings, IDs, and links are intentionally retained as raw material pending their source-by-source reconciliation.
+
+## Initial structural delta census
+
+Current source numbered heading sets differ substantially from the legacy translation structure:
+
+- Definitions home: current `1, 2, 3, 3.1–3.1.5, 4, 4.1–4.2, 5–7, 7.1–7.2`; legacy translation begins with `1, 1.1, 2, 2.1, 2.2`.
+- Subcore 3-A: current `1–5`, including `3.1–3.4` and `4.1–4.4`; legacy translation has `1, 1.1–1.4, 2, 2.1–2.4, 3`.
+- Subcore 3-B: current `1–5`, with children under current `4.1`; legacy translation has `1, 2, 2.1–2.6, 3, 3.1–3.4`.
+- Subcore 3-C: current `1–8`; legacy translation has `1–6`.
+
+Current explicit HTML IDs / legacy explicit IDs per raw translation are: definitions home 25/20; Subcore 3-A 3/18; Subcore 3-B 1/15; Subcore 3-C 1/7. These differences require a passage/anchor crosswalk; the simple file mapping does not certify body coverage. No unsupported ID injection or global renumbering has been done in this starter pass.
+
+## First action and limits
+
+Created `id__`, `ja__`, `ko__`, `mr__`, `pt__`, and `ru__` drafts for all four current filenames by carrying forward the corresponding existing localized source text. Added provenance and a visible warning that the draft is not ready for synchronization. The draft bodies still contain legacy section ownership, headers, labels, anchors, and relative links; substantive reconciliation and destination-aware validation remain open. No files under `translations/` were modified.
+
+## Subcore 3-A source comparison — assigned six locales
+
+**Status:** Structural comparison only; no locale body is certified as current-source complete. Checked against the pinned source SHA-256 `6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0` in all six carried-forward drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`).
+
+Current source sections are `1 Purpose, Role, and Scope`; `2 Why Definitions Need a Fixed Structure`; `3 Definition Components and Joint Satisfaction` with `3.1`–`3.4`; `4 Definition Integrity Requirement` with `4.1`–`4.4`; and `5 Consistency across the Definition Stack`. Each legacy draft still has only three top-level sections: purpose/role with component subsections `1.1`–`1.4`; definition integrity with subsections `2.1`–`2.4`; and consistency as §3. The source-to-draft heading correspondence is: legacy component subsections 1.1–1.4 → current §§3.1–3.4; legacy integrity section 2 and subsections 2.1–2.4 → current §4 and §§4.1–4.4; legacy consistency §3 → current §5. Legacy section 1 only partially corresponds to current §1 and does not establish coverage of current scope details. Current §2 is a separate section with no corresponding legacy heading.
+
+The drafts also retain old Chapter Two / standalone-chapter framing and cross-references. Do not renumber in place based on headings alone: the bodies must first be mapped and reconciled against the current source, including newly introduced scope, fixed-structure, and joint-satisfaction content.
+
+**Additive draft update:** Added a clearly labeled staging translation of current-source §2, “Why Definitions Need a Fixed Structure,” to each of the six Subcore 3-A locale drafts. Each addition records the source anchor and pinned SHA-256 in an HTML provenance comment. Existing legacy sections were left untouched; this addition does not reconcile or certify them, does not establish a final section placement, and has not received independent fluent review. All six files remain AI-assisted, unreviewed, in progress, and not ready for synchronization.
+
+## Definitions-home source comparison — Group B
+
+**Checked:** `core_03.000_definitions_home.md` against the six Group-B drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`), using the pinned source SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418` recorded above. The comparison found a source/target structure mismatch too broad for safe label-only reconciliation: the current source is 926 lines and has sections 1–7, while the carried-forward drafts are 483–489 lines and retain legacy Chapter Five organization. In particular, the current source's §§1–5 (chapter purpose/scope, canonical home, independent-definition rules, dependent-cluster rules, and proof overview) do not have a complete corresponding translated section set; §§6–7 add the current compass/directory and two complete examples. The drafts' existing directory and measurement crosswalk do not match the current source map. Existing legacy anchors and relative links also point into the old Chapter Two-to-Five layout.
+
+**Disposition:** no translated body was marked reconciled, and no headings, anchors, or links were changed on the basis of filename or number alone. All six drafts remain carried-forward, AI-assisted, unreviewed, and not ready for synchronization. The pair requires a source-section crosswalk and new/revised translation of the current source sections, followed by destination-aware link checks. This finding is a coverage limit, not a fluent or fidelity review.
+
+**Additive continuation:** a staging translation of pinned source §2, “Why Definitions Have One Home” (anchor `#2-why-definitions-have-one-home`), was added to all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source SHA-256 above, is explicitly labeled as a staging addition, and leaves the legacy body untouched. This single-section addition does not reconcile the remaining source sections, existing headings, directory, or links. All additions remain AI-assisted, unreviewed, and draft-only; independent fluent review and the broader source-to-draft crosswalk remain outstanding.
+
+## Subcore 3-B source comparison — Group B
+
+**Checked:** `subcore_03.020_definition_integrity.md` against the six Group-B drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). The pinned source was read from base commit `da1576d8d`; its SHA-256 `16668b35e47635750f5f97dd804a1a54d1af59511dfe45509f8c0e4495d83cd3` matches the pin recorded above. The working-tree source has since changed (SHA-256 `c0935f38ca4a0d3cb363b21f57a21ad878963d206960707e942eae6c0b94c9d4`) and was not used for this comparison.
+
+The six drafts retain the legacy three-part organization. The pinned source-to-draft correspondence is only a content-level starting point:
+
+| Pinned English source | Legacy draft material | Status |
+|---|---|---|
+| §1 Purpose, Role, and Scope | No equivalent section | Missing; requires translation and insertion |
+| §2 Why Definition Integrity Exists | No equivalent section | Missing; requires translation and insertion |
+| §3 Definition Integrity and Anti-Evasion Constraints | Legacy §1 | Related body exists, but heading, anchors, trace references, and internal destinations are stale |
+| §4 Non-Compliance from Observable System Behavior | Legacy §2 | Related body exists; legacy §2.1 maps by topic to §4.1, and legacy §§2.3–2.6 map by topic to §§4.2–4.5; headings, IDs, and references remain unreconciled |
+| §4.1 Common Evasion Patterns | Legacy §2.1 | Related body exists; anchors and references remain legacy-numbered |
+| §4.1.1 Formal Label and Representation Gaming | Legacy §2.1.1 | Related body exists; anchors and references remain legacy-numbered |
+| Reduction language within §4.1 | Legacy §2.2 Reductive Evasion | Related material exists but is not a separate section in the pinned source; its disposition and merging into §4.1 remain open |
+| §5 Non-Compliance Finding Profiles | Legacy §3 | Related body exists; headings and references remain stale |
+| §§5.1–5.4 | Legacy §§3.1–3.4 | Topics correspond; numbering, IDs, and references remain stale |
+
+**Disposition:** this was a section-level coverage and structure check only. It did not reconcile prose line by line, resolve terminology, repair links or HTML IDs, or establish fidelity or fluency for any locale. No locale draft was changed in this pass. All six remain AI-assisted, unreviewed, and not ready for synchronization.
+
+
+### Additive translation of pinned Subcore 3-B §§1–2 — Group B
+
+Added separate staging translations of pinned source §§1–2 to the six Group-B drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each records source commit `da1576d8d`, SHA-256 `16668b35e47635750f5f97dd804a1a54d1af59511dfe45509f8c0e4495d83cd3`, and source anchors `purpose-role-and-scope` and `why-definition-integrity-exists`. Additions sit before the legacy §1 marker; the legacy body is preserved unchanged. Labels state the addition is not integrated, does not renumber the body, and does not establish whole-file fidelity. The remainder of each draft remains unreconciled, including legacy numbering, IDs, cross-references, link destinations, and body coverage. All additions are AI-assisted, unreviewed, and draft-only. `make preflight` was run after each locale-file edit.
+
+
+### Additive translation of pinned Subcore 3-C §§1–2 — Group B
+
+Added separate staging translations of pinned source §§1–2 to the six Group-B Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each block records source commit `da1576d8d`, SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`, and source anchors `purpose-role-and-scope` and `why-the-burden-of-proof-exists`. Additions precede the legacy §1 marker; all legacy text remains unchanged. The remainder of each draft is unreconciled, and all new text remains AI-assisted, unreviewed, and draft-only. Preflight passed after the `id`, `ja`, `ko`, `mr`, and `pt` locale edits. The individual `ru`-specific preflight was interrupted because it was unusually slow; the final preflight over the complete set passed (92/92).

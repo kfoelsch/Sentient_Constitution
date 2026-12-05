@@ -954,6 +954,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 <br>
 
+Implementation: [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
+
 *In plain terms: no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.*
 
 This Article sets out the floors for info-sphere plurality and against monopoly over the mediation of truth:
@@ -962,7 +964,7 @@ This Article sets out the floors for info-sphere plurality and against monopoly 
   - Survival- and ecology-related data must have robust, geographically distributed storage.
 - **Plurality, contestability, and audit:** The interpretation of reality must remain plural, transparent, and contestable.
   - **Article XIX** (*Audit, Transparency, and Independent Verification*) and **Subcores 3-A to 3-C** govern records and independent verification for systems under this Constitution.
-  - For **Class A**, **Class B**, and **Class C** summarization, ranking, mediation, or interpretation systems, operational detail appears in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and related protocol layers. That detail covers:
+  - For **Class A**, **Class B**, and **Class C** summarization, ranking, mediation, or interpretation systems, operational detail appears in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), its implementation text, and related protocol layers. That detail covers:
     - disclosure of reasoning approach;
     - provenance and uncertainty treatment;
     - contestability;
@@ -1374,6 +1376,13 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+
+</details>
 <br>
 
 *In plain terms: when a system can affect sentients or the world outside it, it has to be built, tested, and released in careful steps. Experiments must be kept apart from the live system. And there must be a way to undo the harm, or at least contain it, if something goes wrong. Calling a system "experimental" or "low-impact" does not let anyone skip these safeguards while it is actually affecting the outside world.*
@@ -1398,10 +1407,7 @@ This Article covers system lifecycle, environments, and reversibility:
 
   The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 
-**Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
-
-- **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; and
-- **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*).
+**No narrowing:** [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
 **Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
 
@@ -1555,6 +1561,13 @@ This Article sets out the consequences of misclassification and evasion:
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+
+</details>
 <br>
 
 *In plain terms: you are free to experiment, invent, and create. Projects that affect only you and others who chose to take part may run under lighter rules — but calling something a "sandbox" does not make it one. Once a project starts affecting others, or others start depending on it, the full rules apply. Inventors and creators can be rewarded for their work, but only in ways that are narrow and temporary, and never by locking up knowledge, tools, or infrastructure that others need to live, learn, repair, or check the facts.*
@@ -1577,10 +1590,7 @@ This Article covers innovation, experimentation, and creative freedom:
   - **Accountability:** Innovators and operators must answer for leaking uncontained risk onto others, enrolling sentients without real choice, delaying the move to full obligations, or using rewards to suppress repair, safety work, interoperability, research, education, or migration.
   - **Timeliness:** The move to the lifecycle requirements of **Article XX** (*System Lifecycle, Environments, and Reversibility*), and the reassessment of exclusive rights, must happen before delay or lock-in puts higher obligations, broad access, or remedy out of reach in practice.
 
-**Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
-
-- **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*); and
-- **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) — System classification and handling**.
+**No narrowing:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>

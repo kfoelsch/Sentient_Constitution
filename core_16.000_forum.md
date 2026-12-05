@@ -592,13 +592,14 @@ A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#a
 
 #### 5.7 Keeping Forum Case Records
 
+Implementation: [Standard Records, Forms, and Evidence Artifacts](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-standard-records-forms-and-evidence-artifacts).
+
 Forum Case Records are kept where the sentients who need them can reach them and where no single failure can erase them.
 
 - The public part of a Forum Case Record is kept in the [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library). The restricted part is kept whole in the [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive), and every sealed item leaves a marker in the Library.
 - A custodian independent of the forum that made the entries keeps the Library and the Archive.
 - When a matter closes, each non-routine entry gets a physical backup, held offline and apart from the forum's own systems. Routine entries do not need one, and doubt resolves as non-routine.
 - An [Essential Record](subcore_03.070_band_accountability.md#essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
-- Mechanics are in [CF-16.465 §7.1 Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup) and [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
 
 <a id="6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture"></a>
 
@@ -655,7 +656,7 @@ When one sentient files a case, the forum **may** widen the proceeding to cover 
 When a lawful order or published rule sends a matter to another forum, the move is one automated step: "go here."
 - The case keeps its Forum Case Record, intake kind, tier, and the time already counted. Only the lead changes. Nothing is re-filed, re-opened, or re-proved.
 - The same step updates the docket portal and alerts the parties, the representatives, and both forums. No one has to carry the matter across by hand.
-- The order or published rule decides where the matter goes. The step does not decide that, and it cannot be used to steer a matter. The mechanics are in [CF-16.415 §12 Transfer Procedure](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-12-transfer-procedure).
+- The order or published rule decides where the matter goes. The step does not decide that, and it cannot be used to steer a matter.
 
 <a id="63-cross-forum-anti-self-judging-rule"></a>
 

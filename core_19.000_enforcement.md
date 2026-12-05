@@ -101,6 +101,15 @@ This section says which outcomes must be carried out and from what moment they b
 <a id="4-who-carries-outcomes-out"></a>
 ### 4. Who Carries Outcomes Out
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Institutional Accountability and Sanctions](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions)
+- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
+
+</details>
+<br>
+
 *In plain terms: every outcome names who must act and by when. The one who carries it out is not the one who decided it, and nobody may hide behind not having been named.*
 
 This section says who carries an outcome out and how that seat stays separate from the one that decided it.
@@ -110,7 +119,7 @@ This section says who carries an outcome out and how that seat stays separate fr
 - **Oath of office:** each sentient who carries out outcomes for an enforcement body, including under delegated authority, takes the oath of office under [**Article XV-F**](core_04.015_rights_part_c.md#article-xv-f-oath-of-office) (*Oath of Office*) before first using enforcement power, with its promises to respect the rights of every sentient they act on and to use the least force and restriction that will do the job. An enforcement act taken before the oath is void. Where a system carries out an enforcement act, the sentient who directs it and the Operating Party that deploys it have each taken the oath and answer for it.
 - **Separate seats:** the enforcement body that carries an outcome out acts within the outcome. It is not the body that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
 - **Reaching the bound actor:** where the bound actor has a System Charter or Institutional Charter, the outcome is served through the enforcement contact that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10), and serving it there counts as serving the bound actor.
-- **Institutional detail:** how institutions are sanctioned and supervised when they are the bound actor is set out in [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*); remedy-system capacity is set out in [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+- **Institutional detail:** how institutions are sanctioned and supervised when they are the bound actor, and remedy-system capacity, are set out in the implementation text listed for this section.
 
 <a id="5-time-limits-and-missed-deadlines"></a>
 ### 5. Time Limits and Missed Deadlines

@@ -886,7 +886,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 - [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
 - [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
-- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
+- [Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-4-dissolution)
 
 </details>
 <br>
@@ -1040,8 +1040,10 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
 - Read with:
   - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these requirements must not narrow;
-  - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); and
-  - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
+  - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2);
+  - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards;
+  - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) for the competence and the practice level; and
+  - [Subcore 7-E §4 Watching and Assessing Risk](subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (S7-E §4) for the risk finding.
 - Downstream: **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
 </details>
 
@@ -1057,7 +1059,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 <br>
 
-Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal).
+Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 
@@ -1073,47 +1075,12 @@ Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institut
 
 Each may be required only where all of the following hold:
 
-- **When it may be required:**
-  - **Risk finding:**
-    - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
-    - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
-    - The finding states the competence the acts require and names the practice level.
-    - The finding names a license where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
-    - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
-  - **Avoidable Burden test (nothing lighter protects them):**
-    - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-    - The party that keeps the requirement shows that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
-    - The test is applied to each listed act and each practice level.
-    - The lesser the harm in the finding, the more likely a lighter measure is enough.
-  - **Decided in the open:**
-    - The adopting document decides, by a published and contestable route, whether a finding is enough to require a license or clearance.
-    - The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
-- **How it is earned and used:**
-  - **Open routes and no monopoly:**
-    - The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable.
-    - Examination, portfolio, apprenticeship, peer-verified experience, and clearance from another jurisdiction count on equal proof.
-    - More than one independent issuer may license or clear, and no issuer is the only route.
-    - Incumbent practitioners may not hold control of the panel that sets the criteria or of an issuer's governing authority.
-  - **Issuer of last resort:**
-    - An issuer of last resort is a public issuer that the adopting document designates, funds, and publishes. It decides the application of any sentient whom no other issuer will or can decide in time.
-    - *Essential services:* each act listed for an essential service always has one. An essential service is care under [**Article III-B**](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*), emergency response, or work that the essentials of [**Article III-A**](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) depend on. Where none is designated or the one designated fails, the forum names an interim issuer at once, and the requirement goes on.
-    - *Other listed acts:* these are examined for market tightness. Where the options to earn the license or clearance are limited, an issuer of last resort is designated for the act.
-    - It applies the same published criteria as any issuer, no higher and no lower, and it is never the only route.
-  - **Sub-licenses:**
-    - In an emergency, or where an essential service has no sentient licensed or cleared to perform the act, a *sub-license* may be granted for specific acts to a sentient who shows the competence those acts require.
-    - What the sentient verifiably does under the sub-license counts as credit toward the full license or clearance.
-  - **Care in use:**
-    - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
-    - A learner may act under a supervisor who holds the license or clearance.
-    - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
-    - A decision runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
-    - The requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
-- **Safeguards:**
-  - The party that imposes the requirement bears the burden.
-  - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
-  - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
+- **A published risk finding:** the Public Risk Office has found, in the open, that the acts can harm a sentient who cannot judge or avoid the risk, and whether lighter measures would protect them.
+- **Nothing lighter works:** the body that adopts the requirement shows, on the office's finding, that it is necessary and proportionate, because lighter measures would not protect those at risk.
+- **Decided in the open:** whether a finding is enough is decided by a published route that can be challenged, and the requirement may be lighter than the finding supports, never heavier.
+- **Kept current:** the Public Risk Office reviews its finding within a practice review interval of at most three years for a license and five for a clearance. The requirement is lowered or ended when the renewed finding is lower. A missed review does not end the requirement: it is escalated, and those responsible answer for it, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 
-**Implementation:** The issuers, equivalent routes, fees, and review of a practice license or practice clearance, and the joint professional practice route, go to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
+**Limits:** the Public Risk Office's published finding must show the risk and assess whether lighter measures would protect those at risk; a technical specialist forum sets only the competence and the practice level. The body that adopts the requirement carries the burden of showing it is justified on that finding, and decides by the published route. The sentient who must hold the license or clearance never has to prove that it is unneeded. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
 
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 

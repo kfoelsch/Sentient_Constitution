@@ -143,7 +143,7 @@ Different disputes need different expertise, and some questions are too large fo
 
 *In plain terms: adopters keep six genuinely different forum tracks — sentient, technical, institutional, environment, integrity, and constitutional — in the same order as the default-venue table in **Chapter Sixteen section 4**. **Integrity** forums map interlocking process and system failure through **alignment** rulings and **coordinate** referred component issues on **one** lead record (**section 3.5**). Each family's **first-touch desk** (**intake triage body**) and mixed-stakes safeguards are in **Chapter Sixteen section 4** — those desks are **not** a separate top-level forum for final merits. Expert panels and other **internal chambers** sit **inside** these families — not as a dodge around primary-stakes routing. Shared standards, anti-displacement, and provisional operational-law issuance live in this section (**§3.2** (*Technical Forum Domains*) and **§3.7** (*Provisional Implementation Operational Law*)); Constitutional disposition is in **§3.6** (*Constitutional Forums*); certification when stakes merge is in **section 4**.*
 
-Operational family inventory, local title flexibility, and non-collapse mechanics live in [**CF-16.405**](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*). Local titles may vary, but they do not change **Chapter Twenty-Two section 4**’s default venue table.
+Local titles may vary, but they do not change **Chapter Twenty-Two section 4**’s default venue table.
 
 <a id="62-chambers"></a>
 
@@ -256,6 +256,8 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 #### 3.4 Environment Forums
 
+Implementation: [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+
 **Primary stakes.** **Environment Forums** hear disputes whose **primary** stake is:
 - **ecological integrity**;
 - **environmental preconditions**;
@@ -267,7 +269,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 **Who can be a party.** Anyone can be a party to an ecological case, not only systems, and an Environment Forum must also take part in reviewing any system whose alignment materially affects the environment, as [§3.5 Integrity Forums](#35-integrity-forums) requires.
 
-**Representative filing.** A case whose primary stake is [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) or ecological integrity may be opened by a published representative — an affected community, indigenous-continuity holder, or designated guardian — in the life-supporting system's own interest. This does not make the system a sentient. Appointment, recusal, and publication of representatives live in [**CF-16.415**](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
+**Representative filing.** A case whose primary stake is [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) or ecological integrity may be opened by a published representative — an affected community, indigenous-continuity holder, or designated guardian — in the life-supporting system's own interest. This does not make the system a sentient. The implementation text listed for this subsection covers the appointment, recusal, and publication of representatives.
 
 **Illustrative matters.** This family includes contests over:
 - ecological integrity or environmental-precondition baselines and violations;
@@ -743,7 +745,7 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 
 <br>
 
-Implementation: [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility).
+Implementation: [Metric Registry and Reporting Taxonomy](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
 
 *In plain terms: forum families must keep material disputes moving on published clocks that ordinary sentients can feel — roughly a week for the worst emergencies (three days for the steps that stop the harm), two weeks for ordinary material harm, and one to three months at most for coordination-default, bounded, or contained matters — not warehouse cases while harm compounds. The same five classes set how often certified systems and Institutions are checked, from every three months to every three years, with an audit halfway between. A true emergency gets a shorter clock for the steps that stop the harm. Each dispute gets an urgency tier from the harm; later-stage windows may stretch when coordination gets harder, but that stretch is not a reason to relabel the urgency. Moving quickly is not an excuse to skip fact-checking, punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.*
 
@@ -801,7 +803,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
   - A new [Materiality](subcore_03.085_band_oversight.md#materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is the stake.
 <a id="time-scale-settings"></a>
 - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and not by the panel that will hear the matter, and published with its windows. A party may ask for review of it at routing. It is the tier's own column unless one of the settings below applies. The setting never changes the urgency label, the tier's certification class, or any time given to a party to respond. A challenge to a tier, a setting, or a class never pauses a clock, and the more urgent reading governs until it is decided.
-  - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends. Numeric tables live in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*).
+  - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends.
   - **Faster for emergency (Tier A only):** the **Emergency setting** applies where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it.
     - The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral. They must finish within **3 days** of the start of the measure or of the deferral, whichever is earlier.
     - Independent review of the measure must begin sooner, inside the **prompt-review window** of 24 hours (see **Prompt review** below).
@@ -811,7 +813,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
 
 **Stages and outer bounds:**
 
-- **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-Two**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. Numeric target tables live in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*) and must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
+- **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-Two**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. The numeric target tables in the implementation text listed for this section must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
   1. forum access and intake;
   2. evidence preservation;
   3. **Question 1** standing finding and **Standing Record** opening under **Chapter Ten sections 4–5**;
@@ -830,6 +832,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
 **Windows for particular steps:**
 
 - **Default window:** A required step that states no window of its own takes the default window under [Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window). In this chapter's terms, that is the Tier C window above for a step not directly about a System or an Institution.
+- **Missed window:** a missed window never ends a protection or grants an approval by default. It is escalated, published, and answered for under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and the **Overrun review** above and [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule) carry it out.
 - **Restore-challenge after emergency containment:** The same outer bounds are the default windows for restoring notice and challenge after an emergency measure under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) that deferred them.
   - The window runs from the start of the measure, or from when notice or challenge was deferred, whichever is earlier.
   - Emergency deferral of notice or challenge is **Tier A** unless a documented lower-urgency showing is recorded and accepted by the independent reviewer inside the prompt-review window; without that acceptance the Tier A window applies, and a continuation is likewise decided by that reviewer.
@@ -873,7 +876,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
   - delay regimes designed to exhaust claimants;
   - self-created delay, procedural layering, forum shopping, or record fragmentation used to prolong resolution without milestone justification;
   - treating allegations as verified standing inputs to buy time ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
-  - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock; see [CF-16.445 §5.3](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-53-restricted-evidence-timing) (*Restricted-evidence timing*));
+  - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock);
   - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
   - treating a met throughput, closure, or docket target as timely resolution while the harm the matter concerns continues;
   - efficiency claims contrary to Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) that:
@@ -958,7 +961,7 @@ This subsection sets the requirements and the operating rules for emergency meas
 
 *In plain terms: forums need help before a case exists, while deciding, and after — inspectors and forensics build an explainable record; they do not become a second merits forum.*
 
-Forum families must maintain or obtain access to **independent** support across the review lifecycle. Support roles may gather, preserve, reconstruct, test, and explain evidence. Their work must remain **contestable**. They must **not** themselves exercise **binding** **merits** authority, assign Subcore 10-D standing slots, or substitute for a lawfully constituted merits panel. Operational detail lives in [**CF-16.430**](corpus_forum/cf_16.430_forum_forensic_analytical_support.md#cf-16430-forum-forensic-and-analytical-support) (*Forum Forensic and Analytical Support*) and [**CF-16.435**](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
+Forum families must maintain or obtain access to **independent** support across the review lifecycle. Support roles may gather, preserve, reconstruct, test, and explain evidence. Their work must remain **contestable**. They must **not** themselves exercise **binding** **merits** authority, assign Subcore 10-D standing slots, or substitute for a lawfully constituted merits panel.
 
 - **Before review:**
   - Capacity: Forum families must be able to obtain independent **inspection** or **inquiry** capacity for material risk, harm patterns, or precondition failure **without waiting for a filed case**.

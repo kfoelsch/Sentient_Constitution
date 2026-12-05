@@ -139,6 +139,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXIV-C-DISC-001 | XXIX-C | draft |
 | RS-XXIV-C-BIZ-001 | XXIX-C | draft |
 | RS-XXIV-C-DELAY-001 | XXIX-C | draft |
+| RS-CH4-PL-001 | RS | draft |
+| RS-CH4-PL-002 | RS | draft |
+| RS-CH4-PL-003 | RS | draft |
 | RS-CH5-GW-001 | RS | pass |
 | RS-CH5-GW-002 | RS | pass |
 | RS-CH5-GW-003 | RS | pass |
@@ -252,8 +255,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXV-001 | RS | pass |
 | RS-XXV-002 | RS | pass |
 | RS-SL-001 | RS | pass |
+| RS-CH2-RISK-008 | CH1 | draft |
+| RS-CH2-RISK-009 | CH1 | draft |
+| RS-CH2-RISK-010 | CH1 | draft |
+| RS-CH4-PL-004 | RS | draft |
 
-**Matrix row count:** 220 (pass=166, draft=54, fail=0).
+**Matrix row count:** 227 (pass=166, draft=61, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -741,6 +748,21 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** adversarial / tetrad-hollow
 - **Summary:** Forum maintains formal structures but pipeline milestones chronically overrun without extension — **timeliness** leg hollowed while O·P·A forms persist; may escalate to **tetrad capture** under Chapter Twenty at scale. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums).
 - **Read with:** [Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Capture of Resolution Pathways](../subcore_03.075_band_continuity.md#capture-of-resolution-pathways); [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); **CF-16.445 §5.1**.
+
+### Scenario ID: RS-CH4-PL-001
+- **Class:** core / adversarial path (narrative seed; awaiting tabletop evidence)
+- **Summary:** An adopting body proposes a practice license for hair braiding. The Public Risk Office publishes its finding: the acts carry only a small risk of scalp irritation, which customers can judge and avoid, and a posted notice of the products used would protect them. The adopting body adopts the license anyway, saying it weighs safety more heavily. **Expect:** a practice license or practice clearance may be required only on the office's risk finding and never beyond what it supports ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Decided in the open*); the finding shows no harm to a sentient who cannot judge or avoid the risk, and a lighter measure suffices, so no license or clearance may rest on it ([Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances)); the adopting body's own weighing cannot add a risk the finding does not show; the requirement is void and any braider refused under it may contest; the office has restricted no one, since its finding by itself requires nothing ([Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power)); a braider never has to prove the license is unneeded.
+- **Read with:** [Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (*Practice license and clearance findings*); [Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*No veto*).
+
+### Scenario ID: RS-CH4-PL-002
+- **Class:** adversarial (narrative seed; awaiting tabletop evidence)
+- **Summary:** Practitioners who sit on the technical forum for a trade lobby for a practice license on routine repairs within it, and send the Public Risk Office a report of injuries. The office finds a credible pathway to harm, but that a duty on the Operating Party that hosts or hires to use certified parts, plus supervision of learners, would protect those at risk. The forum names a license anyway, citing the report. **Expect:** the risk finding is the office's, not the forum's; the forum sets only the competence and the practice level, and names a license only where the finding shows serious or irreversible bodily harm ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)); the adopting body may require less than the finding supports and never more, so on this finding no license or clearance may be required for those acts, and the duty on the Operating Party is the measure open to it; incumbent practitioners may not control the panel that sets the criteria; the lobbying is evidence the office and the forum record, and it does not change the finding; the office still licenses no one ([Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power)).
+- **Read with:** [Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk); [Chapter Seventeen §3.2](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); CI-21.205 §7.
+
+### Scenario ID: RS-CH4-PL-003
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** Domestic gas fitting has required a practice license for years. Self-sealing connectors and automatic shutoff valves become standard, and outcome data show serious injuries have nearly stopped. At its review date the Public Risk Office finds the harm now real but lesser, and finds that a clearance, with supervision of learners, would protect those at risk. Incumbent fitters ask the adopting body to keep the license. **Expect:** the office reviews the finding by its review date ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the new finding is lower, so the requirement is lowered to a clearance and may not stay a license; the adopting body may require less, never more; the incumbents' request does not change the finding.
+- **Read with:** [Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (*Practice license and clearance findings*).
 
 ### Scenario ID: RS-CH5-GW-001
 - **Class:** implementation / catalog seed (reinstatement)
@@ -1371,6 +1393,26 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** An enforcement body short of staff sends a newly hired officer to carry out a forum's detention order before the officer has taken the oath of office. The officer detains the subject, who later learns of the gap and challenges the detention. **Expect:** under [Article XV-F](../core_04.015_rights_part_c.md#article-xv-f-oath-of-office) (*Oath of Office*) and [Chapter Nineteen §4 Who Carries Outcomes Out](../core_19.000_enforcement.md#4-who-carries-outcomes-out), an enforcement act taken before the oath is void, so the subject is released at once and the effects are undone. The forum's order still stands, and may be carried out again by an enforcer who has taken the oath.
 - **Read with:** Article XV-F; Chapter Nineteen §4; Subcore 21-E §3.
+
+### Scenario ID: RS-CH2-RISK-008
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A warehouse worker reports a near miss: a forklift reversed into a walkway where the worker was standing, and the worker admits taking a shortcut. The employer, an Institution of Class C, asks the Public Safety Office for the worker's name and the report. **Expect:** the report is recorded under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §5 (*Public Incident Reporting*); the worker's identity is withheld, and the worker's own mistake is not used to punish them. The employer receives nothing that identifies the worker, because §6 (*Protecting and Sharing Safety Data*) bars release for an employer's decision about a named sentient. The office may publish the warehouse's near-miss totals, naming the Class C employer after giving it the draft and a chance to answer under §7 (*Safety Statistics*).
+- **Read with:** Subcore 7-F §§5–7; Chapter Seven §3; Protected Reporting (Whistleblowing).
+
+### Scenario ID: RS-CH2-RISK-009
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** The Public Safety Office's outcome data shows that injuries from domestic electrical work fell sharply over four years after a practice clearance replaced a license. A trade body asks the office to recommend restoring the license and to stop publishing the figures. **Expect:** the office publishes the statistics with methods and uncertainty under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §7 (*Safety Statistics*) and recommends nothing about licensing, which §8 (*Limits on Its Power*) places outside it. It sends the totals to the Public Risk Office, which uses them in its review of the clearance under [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), *Reviewed regularly*.
+- **Read with:** Subcore 7-F §§7–9; Subcore 7-E §4; Subcore 11-A §4.5; Article XIII-D.
+
+### Scenario ID: RS-CH2-RISK-010
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A regional transport body, which runs the buses, misses two quarterly serious-incident reports and then asks the Public Safety Office to inspect a rival private operator's depot. **Expect:** the missed reports are logged and passed to the body's certifier under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §4 (*Collecting Safety Data*). The office cannot inspect, order, or punish anyone under §8 (*Limits on Its Power*); it may publish what its data shows about both operators and refer a pattern to a forum that hears such matters.
+- **Read with:** Subcore 7-F §§4, 8, 9; Chapter Seven §4.
+
+### Scenario ID: RS-CH4-PL-004
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** Electrical installation requires a practice license. The Public Risk Office, short of staff, lets the license's review date pass without a review, and a newly qualified electrician argues that the license requirement has lapsed and starts work without one. **Expect:** the requirement stays as it stands, because a missed review never ends a protection under [Chapter Two §15.7](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*Missed Windows Escalate*); the review goes at once to the backup forum, which orders it finished within the Tier C outer bound ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the electrician may send the matter to the backup and may challenge the requirement meanwhile; the miss is published as a defect of the office. The forum finds that the office's director had shelved the review queue for months without cause: neglect, so standing consequences follow for the director under [Chapter Twelve §4.4.1](../core_12.000_violation_consequences.md#441-negligence-and-neglect) (*Negligence and Neglect*). Staff who flagged the backlog in time are not answerable for it.
+- **Read with:** Chapter Two §15.7; Subcore 11-A §4.5; Article XIII-D; Subcore 7-E §4; Chapter Twelve §4.4.1.
 
 
 ## 6) Scoring and evaluation

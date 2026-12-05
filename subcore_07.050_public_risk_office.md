@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-E**. It was added on 2026-12-04.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
-> **Read with:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*).
+> **Read with:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*).
 > **Downstream:** adopted implementation text that sets the register fields, the warning and response templates, and the referral forms.
 
 </details>
@@ -28,7 +28,7 @@
 
 **Chapter scope:** The office:
 
-- watches and assesses material risks to others across every field (§4 *Watching and Assessing Risk*);
+- watches and assesses material risks to others across every field (§4 *Watching and Assessing Risk*), including the risk finding on which a practice license or practice clearance may be required;
 - keeps the Public Risk Register and issues warnings (§5 *The Public Risk Register and Warnings*);
 - refers risks to the forums and other bodies that can act on them (§6 *Referral*);
 - works within firm limits on its power (§7 *Limits on Its Power*); and
@@ -112,6 +112,8 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 - **Both sides:** each assessment weighs the risks of restricting, delaying, and not acting with the risks of acting, as Chapter Two §4.1 (*Weighing both sides*) requires, and names the lightest measure it knows of that would answer the risk.
 - **How sure it is:** each finding carries a rung of the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), applied under its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
 
+**Practice license and clearance findings:** the office makes the risk finding on which a practice license or practice clearance may be required, under [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances). For a named family of acts it states the credible causal pathway to harm to a sentient who cannot judge or avoid the risk, how serious that harm is, and, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk. It applies the measurement standards the Technical Forum Domains keep and states its confidence as above. A technical forum sets the competence and the practice level. Each finding carries a review date within the practice review interval, no more than three years after it for a license and five years for a clearance; the office reviews it by then, and sooner when new evidence suggests the risk has changed or any sentient asks. A missed review leaves the requirement as it stands and is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+
 **Where its information comes from:**
 
 - **Its own access:** it may obtain the information its duties need under Chapter Seven §3 (*Access to information*), from public bodies and from any body whose risk to others it is assessing.
@@ -146,7 +148,7 @@ The office refers a risk to the body whose duty it is to act on it:
 
 **To forums:**
 
-- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask for a standard where none exists, to ask whether a method is verified for a kind of risk, or to ask for the risk finding under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) that a practice license or practice clearance needs;
+- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask for a standard where none exists, to ask whether a method is verified for a kind of risk, or to ask for the competence and the practice level that a practice license or practice clearance needs under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), once the office has made its risk finding;
 - **New material authority:** filing evidence under [Subcore 9-E §3.4.2 When Silence Does Not Clear](subcore_09.050_new_material_authority_system_reopening.md#342-when-silence-does-not-clear) that new material authority risks Irreversible Harm or catastrophic harm; and
 - **Other matters:** to the forum family that [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) assigns, where a risk raises a question that forum may decide.
 
@@ -168,11 +170,11 @@ The office refers a risk to the body whose duty it is to act on it:
 - **No restriction:** the office does not lock, halt, suspend, restrict, license, refuse a license, fine, order, or punish anyone. A warning or a register entry binds no one and does not by itself restrict anyone.
 - **No finding of violation:** a warning is not a violation finding. Whether going ahead against a warning counts as a failure under [Subcore 12-A §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock), or as notice, is for the forum that hears the case, on its own review of the evidence.
 - **No standards or decisions:** it does not set technical standards or decide any matter that belongs to a forum.
-- **No veto:** it cannot block a proposal, a certification, or a license.
+- **No veto:** it cannot block a proposal, a certification, or a license. One narrow exception: a practice license or practice clearance may be required only on the office's risk finding, and never beyond what that finding supports ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)). A finding that the risk is small, or that a lighter measure would protect those at risk, therefore means no such requirement may rest on it. This is an assessment, not a license or a refusal of one: the office still licenses no one, and its finding by itself requires nothing.
 
 **How it must work:**
 
-- **No restriction through others:** the office may not ask any body to restrict anyone without the assessment Chapter Two §4.1 (*Restricting in risk's name*) requires. Its own finding is evidence for that body, never a substitute for that body's own reasons.
+- **No restriction through others:** the office may not ask any body to restrict anyone without the assessment Chapter Two §4.1 (*Restricting in risk's name*) requires. Its own finding is evidence for that body, never a substitute for that body's own reasons. For a practice license or practice clearance, the finding is also the outer bound of what the adopting body may require, and that body still gives its own reasons and carries the burden of justifying the requirement.
 - **Proportion:** it asks only for the information its duties need, names only those who carry a risk, and does not publish what would identify a sentient under Chapter Seven §3 (*Information handling and privacy*).
 - **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of warnings, referrals, or restrictions that follow from its work.
 
@@ -192,6 +194,8 @@ The office refers a risk to the body whose duty it is to act on it:
 - **This office:** present risks, and risks that may arrive or need action within the first outlook horizon (5 years) of Subcore 7-C §4 (*Long-Term Outlook*);
 - **The Public Stewardship Office:** longer-term risks, in its Long-Term Risk Register;
 - **Shared risks:** where a risk is in both registers, each entry links the other, and each office keeps its own findings. A risk that moves from one horizon to the other is passed on with its history.
+
+**The Public Safety Office:** [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) records what happened, and this office judges what may happen. This office uses its safety data, in totals unless that office's rules allow more, for its findings and for the reviews of practice licenses and practice clearances, and may score its past warnings against that office's outcome data.
 
 **The Public Policy Office:** where a proposal bears on a risk in the register, this office gives the Public Policy Office its findings for that evaluation. It does not evaluate the proposal itself.
 
@@ -214,4 +218,4 @@ The office refers a risk to the body whose duty it is to act on it:
 
 **Previous file:** [subcore_07.040_public_information_office.md](subcore_07.040_public_information_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.060_public_safety_office.md](subcore_07.060_public_safety_office.md)

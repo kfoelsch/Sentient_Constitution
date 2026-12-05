@@ -117,7 +117,6 @@ Those systems must meet the standards below, and each body has its own role:
 - **Who answers for performance:** accountability for staffing, funding, backlog, succession, and performance remains with the [primary-stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) forum family:
   - ordinarily [Institutional](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) forums; or
   - [Integrity](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forums where capture, process failure, or system-alignment collapse is primary.
-- **Implementation detail:** [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*) owns the institutional implementation detail for remedy-system capacity.
 
 The following violate this rule where they foreseeably nullify challenge or remedy:
 

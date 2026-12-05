@@ -735,20 +735,19 @@ For stewards and operators under the [Two Constitutional Aims](core_00.000_pream
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [§19.1.5 Constitutional Outcome Claims Discipline](#1915-constitutional-outcome-claims-discipline) (*outcome claims may not rest on symbolic participation*).
+- Read with:
+  - [§19.1.5 Constitutional Outcome Claims Discipline](#1915-constitutional-outcome-claims-discipline) (*outcome claims may not rest on symbolic participation*);
+  - [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) for authorized roles, competency, and paths into work that actually matters for stewards and operators; and
+  - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) for the principle-layer picture of hands-on work and community competence.
 </details>
 
 <br>
 
+Implementation: [Critical System Stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship).
+
 *In plain terms: sentients who run shared systems need real jobs with real skill and real say — not titles, suggestion boxes, or committees that cannot change anything. How those jobs are defined, who can grow into them, and how they are held to account is spelled out later. This subsection only says what those paths have to do: they have to make participation real, and the more that is actually at stake, the more real they have to be.*
 
-**Where the detail lives:**
-
-- [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) for authorized roles, competency, and paths into work that actually matters for stewards and operators;
-- [**CS-21.305**](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship) (*Critical system stewardship*) for how that duty is carried in high-impact systems; and
-- [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) for the principle-layer picture of hands-on work and community competence.
-
-Those paths:
+Role-depth and material-responsibility paths:
 
 - **Must do:** support [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), which means affected sentients can actually act, not just be consulted. Advance the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) by strengthening the **participation** and **accountability** legs of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): a real say, and real answerability. Scale the effort to the [material stake](core_00.000_preamble.md#material-stake).
 - **Must not:** treat **symbolic** participation — a title, a suggestion box, or an advisory seat with no effect — as a **substitute** for **consequential** duty where impact requires the latter.
@@ -1167,13 +1166,10 @@ Authorization, design, and operation must do four things:
   - coordination among actors to affect the event that decides the outcome; and
   - scale dynamics — how risks change as volume, participation, or exposure grows.
 
-**Implementation custody:**
+**Who writes the detailed rules:** this chapter states constitutional direction and does not write the detailed licensing, criminal, tax, or cross-border enforcement rules for gambling and contingent settlement. Those rules go to adopting law and to designated incorporated documents, among them [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this subsection, which cover:
 
-- **What this chapter states:** constitutional direction.
-- **What it does not write:** the detailed licensing, criminal, tax, or cross-border enforcement rules for gambling and contingent settlement.
-- **Where those details belong:** adopting law and designated incorporated documents, including:
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** for classifying and scaling stewardship of materially impactful systems; and
-  - [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) for conflict and procedure rules where institutions supervise or constitutionally govern such activity.
+- classifying and scaling stewardship of materially impactful systems; and
+- conflict and procedure rules where institutions supervise or constitutionally govern such activity.
 
 <a id="196-keeping-responsibility-when-ownership-or-structure-changes"></a>
 #### 19.6 Keeping Responsibility When Ownership or Structure Changes

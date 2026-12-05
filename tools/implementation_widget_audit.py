@@ -10,7 +10,11 @@ implementation files that own their detail. For each unit the audit requires:
   it (NAV-DAC-12-SPACER: one ``<br>`` after the last widget of a stack);
 * the widget or line sits last in the unit's opening stack (after Trace and O/M/A/C), before
   the first prose;
-* every row is ``[Title](path#anchor)`` with the owner file's own title and a live anchor;
+* every row is ``[Title](path#anchor)`` with the owner file's own title and the anchor of its first
+  heading; an owner registered with a section ("CI-21.205 §7") shows that section's title and
+  links that section's heading (move 1291);
+* NAV-IMPL-SECTION-01: when the unit's Trace cites exactly one section of an owner the registry
+  lists whole, the registry must name that section, so the link lands on the text it carries out;
 * an owner's ``Core home`` is the unit's chapter, unless the registry gives a ``why``;
 * no Implementation widget or line appears anywhere that the registry does not list;
 * a body item labeled "Implementation…:" (for example "Implementation:", "Implementation detail:",
@@ -20,6 +24,8 @@ implementation files that own their detail. For each unit the audit requires:
   hands detail to a file may stay, once the unit's widget lists it. Lines inside a widget
   (Trace, O/M/A/C, a definition card) are not read for this check, and a Chapter Three definition
   entry may name the file instead on an "Implementation owner" line of its own Trace.
+  Pointer sentences ("see CS-…", "the mechanics live in CF-…") and "Where the details live:"
+  items are caught by the sibling rule NAV-IMPL-PROSE-01 (``implementation_prose_audit.py``).
 
 Coverage (implementation files in no unit) is reported, not gated, while the rollout is partial.
 ``--write`` inserts the block for a unit that has none. The audit reads every corpus file.
@@ -38,7 +44,8 @@ from pathlib import Path
 REGISTRY = "tools/architecture/implementation_map.json"
 SUMMARY = "Implementation (non-operative)"
 SUMMARY_LINE = f'<summary><strong><span style="color: #2563eb;">{SUMMARY}</span></strong></summary>'
-ID_RE = re.compile(r"^(CJS|CS|CI|CF)-(\d+)\.(\d+)$")
+ID_RE = re.compile(r"^(CJS|CS|CI|CF)-(\d+)\.(\d+)(?: §(\d+(?:\.\d+)*))?$")
+SECTION_CITE_RE = re.compile(r"\b((?:CJS|CS|CI|CF)-\d+\.\d+) §(\d+(?:\.\d+)*)")
 HEADING_RE = re.compile(r"^#{1,6}\s+(.*?)\s*$")
 ROW_RE = re.compile(r"^\[(?P<title>.+)\]\((?P<path>[^)#\s]+)#(?P<anchor>[^)\s]+)\)$")
 ENTRY_RE = re.compile(r"\[[^\]]+\]\([^)\s]+\)")
@@ -55,7 +62,7 @@ def owner_info(root: Path, ident: str) -> dict | None:
     match = ID_RE.match(ident)
     if not match:
         return None
-    prefix, chapter, section = match.group(1).lower(), int(match.group(2)), match.group(3)
+    prefix, chapter, section, part = match.group(1).lower(), int(match.group(2)), match.group(3), match.group(4)
     found = sorted(glob.glob(str(root / f"corpus_*/{prefix}_{chapter:02d}.{section}_*.md")))
     if len(found) != 1:
         return None
@@ -66,11 +73,20 @@ def owner_info(root: Path, ident: str) -> dict | None:
     title = h1.split(":", 1)[1].strip() if re.match(r"^(CJS|CS|CI|CF)-\d+\.\d+:", h1) else h1
     anchors = {slug(m.group(1)) for line in text.split("\n") for m in [HEADING_RE.match(line)] if m}
     anchors |= set(ANCHOR_ID_RE.findall(text))
+    anchor = slug(h1)
+    if part:
+        # A section owner ("CI-21.205 §7"): the row names and links that section (move 1291).
+        base = ident.split(" ", 1)[0]
+        sec_re = re.compile(rf"^{re.escape(base)} §{re.escape(part)}(?::|\s)\s*(.*)$")
+        sec = next((m for line in text.split("\n") if (h := HEADING_RE.match(line)) and (m := sec_re.match(h.group(1)))), None)
+        if sec is None:
+            return None
+        title, anchor = sec.group(1).strip(), slug(sec.group(0))
     home = re.search(r"^Core home: (\d+)", text, re.MULTILINE)
     return {
         "path": path.relative_to(root).as_posix(),
         "title": title,
-        "anchor": slug(h1),
+        "anchor": anchor,
         "anchors": anchors,
         "home": home.group(1) if home else None,
     }
@@ -222,6 +238,17 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
         impl_widgets = [w for w in widgets if lines[w[0] + 1].strip() == SUMMARY_LINE]
         inline = lines[after].startswith("Implementation: ") if after < len(lines) else False
         label = f"{name}: {heading}"
+        # A link should land on the text it carries out: when the unit's Trace cites one section of a
+        # file the registry lists whole, the registry names that section instead (move 1291).
+        stack_text = "\n".join(
+            "\n".join(lines[s : e + 1]) for s, e in widgets if lines[s + 1].strip() != SUMMARY_LINE)
+        cited: dict[str, set[str]] = {}
+        for base, part in SECTION_CITE_RE.findall(stack_text):
+            cited.setdefault(base, set()).add(part)
+        for ident in owners:
+            if " " not in ident and len(cited.get(ident, set())) == 1:
+                part = next(iter(cited[ident]))
+                findings.append(f"{label}: NAV-IMPL-SECTION-01: the Trace cites {ident} §{part} only; register the owner as '{ident} §{part}' so the link lands on that section")
         if write and not impl_widgets and not inline:
             if len(infos) > 1 and widgets:
                 # One <br> only after the last widget: the new widget takes the stack's <br>.
@@ -263,7 +290,7 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
                     findings.append(f"{label}: NAV-IMPL-WIDGET-01: a <br> must follow the Implementation widget, as it follows O/M/A/C")
     listed: dict[tuple[str, str], set[str]] = {}
     for unit in registry.get("units", []):
-        listed[(unit["file"], unit["heading"])] = set(unit["owners"])
+        listed[(unit["file"], unit["heading"])] = {o.split(" ", 1)[0] for o in unit["owners"]}
     for path in corpus_files(root):
         rel = path.relative_to(root).as_posix()
         if not (rel.startswith("core_") or rel.startswith("subcore_")):
@@ -306,9 +333,11 @@ def check_rows(label: str, rows: list[str], infos: list[dict]) -> list[str]:
         if match.group("path") != info["path"]:
             findings.append(f"{label}: NAV-IMPL-WIDGET-01: entry order or target differs from the registry at {info['path']}")
         elif match.group("title") != info["title"]:
-            findings.append(f"{label}: NAV-IMPL-WIDGET-01: title '{match.group('title')}' is not the file's title '{info['title']}'")
+            findings.append(f"{label}: NAV-IMPL-WIDGET-01: title '{match.group('title')}' is not the owner's title '{info['title']}' (the file's, or its section's when the registry names one)")
         elif match.group("anchor") not in info["anchors"]:
             findings.append(f"{label}: NAV-IMPL-WIDGET-01: #{match.group('anchor')} is not a heading or anchor in {info['path']}")
+        elif match.group("anchor") != info["anchor"]:
+            findings.append(f"{label}: NAV-IMPL-WIDGET-01: the entry links #{match.group('anchor')}, the registry owner's heading is #{info['anchor']}")
     return findings
 
 

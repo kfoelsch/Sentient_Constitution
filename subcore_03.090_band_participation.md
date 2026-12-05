@@ -2215,7 +2215,7 @@ A particular adopter may refuse such instrumentally coerced inflows under:
 - [Feasibility](subcore_03.070_band_accountability.md#feasibility)
 without extinguishing baseline recognition elsewhere.
 
-How regimes recognize each other across borders — the forms, handoffs, and procedures — lives in adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) (typically [CI-16.210](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md#ci-16210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*)). Those procedures may spell out mechanics; they may not shrink this Rights Floor.
+How regimes recognize each other across borders — the forms, handoffs, and procedures — goes to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) (typically [CI-16.210](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md#ci-16210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*)). Those procedures may spell out mechanics; they may not shrink this Rights Floor.
 
 **Topic group members.** This group comprises:
 - [Movement and Relocation](subcore_03.090_band_participation.md#movement-and-relocation) — right to move within and between jurisdictions, and to relocate when staying would impair rights.
