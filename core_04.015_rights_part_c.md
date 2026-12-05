@@ -800,7 +800,10 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Lock on the Operating Party itself:**
 
-- **Who:** an Operating Party under a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks), or an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it, or a [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), with its successors, controlled entities, and nominee- or shell-held entities.
+- **Who:** an Operating Party under any of these locks, with its successors, controlled entities, and nominee- or shell-held entities:
+  - a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks);
+  - an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it; or
+  - a [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks).
 - **What is barred:** what the lock's gated pathway names. A dissolved Operating Party may not come back under any name or form, and no sentient may take or exercise authority in one that does.
 - **When it ends:** as the lock's entry states. A dissolution lock is permanent only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm.
 

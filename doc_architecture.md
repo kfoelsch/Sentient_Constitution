@@ -2027,4 +2027,6 @@ Committed on branch `work`.
 - **Counts:** 404 findings before this sitting (move 1270 already fixed one); 388 after, all baselined; Chapter Four (core_04.000 to core_04.040) from 16 to 0.
 - Committed on `work`.
 
+**One thousand two hundred and seventy-second move (Article XIII-A lock "Who" item as sub-items; 2026-12-05; layout only, no change of meaning).** Decision (custodian, asked in session: "subbullets here please", on the "Who:" item of the lock on the Operating Party itself). In Article XIII-A, the item now reads "an Operating Party under any of these locks, with its successors, controlled entities, and nominee- or shell-held entities:" followed by three sub-items: a Dissolution Reformation Lock; an Anti-Constitutional Trust Lock whose final anti-constitutional-misconduct designation names it; or a Risk Authority Standing Lock. REF-DENSITY-01 did not flag the sentence because it counts a link only when its text is a cite or an italic or bold title; plain-text links to defined terms, like these three lock names, count as glossary words. "With its successors …" attaches to the Operating Party under any of the three locks, as before. Committed on `work`.
+
 **Next file:** [README.md](README.md)
