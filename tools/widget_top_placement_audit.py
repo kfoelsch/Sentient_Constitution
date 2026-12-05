@@ -23,6 +23,14 @@ Rules:
                    between them). ``<br>`` belongs after the last stack widget
                    before operative content.
 
+  NAV-NEIGHBORS-OPEN-01 — the one widget allowed mid-body and open by
+                   default. ``<details open>`` is used only for the
+                   *Article neighbors* widget, and that widget sits in the
+                   direct content of a Chapter Four Article or subarticle
+                   (``### Article …`` / ``#### Article …``), after the opening
+                   stack and the intro prose it follows, at most once per unit.
+                   It is never part of an opening stack.
+
 Does not require every section to carry Trace or O/M/A/C; it only constrains
 placement when those widgets exist in the unit's direct content.
 """
@@ -53,6 +61,11 @@ READER_GUIDANCE_RE = re.compile(
     r'<summary><strong><span style="color: #2563eb;">'
     r"Reader guidance \(non-operative\):"
 )
+NEIGHBORS_SUMMARY = (
+    '<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>'
+)
+DETAILS_OPEN_TAG = "<details open>"
+ARTICLE_UNIT_RE = re.compile(r"^#{3,4}\s+Article\s+[IVXLC]+(?:-[A-Z])?\s*:")
 INLINE_DEFINITION_RE = re.compile(
     r'<strong><span style="color: #2563eb;">Definition:</span></strong>'
 )
@@ -138,6 +151,8 @@ def classify_details(lines: list[str], open_idx: int, end: int) -> str | None:
         return "placement"
     if READER_GUIDANCE_RE.search(summary):
         return "reader"
+    if summary == NEIGHBORS_SUMMARY:
+        return "neighbors"
     return "other"
 
 
@@ -145,7 +160,7 @@ def details_close_idx(lines: list[str], open_idx: int, end: int) -> int | None:
     depth = 0
     for idx in range(open_idx, end):
         stripped = lines[idx].strip()
-        if stripped == "<details>":
+        if stripped in ("<details>", DETAILS_OPEN_TAG):
             depth += 1
         elif stripped == "</details>":
             depth -= 1
@@ -503,6 +518,59 @@ def audit_section_widgets(
     return findings
 
 
+def audit_open_widgets(lines: list[str], rel: str) -> list[str]:
+    """NAV-NEIGHBORS-OPEN-01: where open widgets may sit, and which widgets may be open."""
+    findings: list[str] = []
+    heading_idx = None
+    seen_in_unit = 0
+    for idx, line in enumerate(lines):
+        stripped = line.strip()
+        if heading_level(line) is not None:
+            heading_idx = idx
+            seen_in_unit = 0
+            continue
+        if not stripped.startswith("<details") or stripped == "<details>":
+            continue
+        kind = classify_details(lines, idx, len(lines))
+        if stripped != DETAILS_OPEN_TAG or kind != "neighbors":
+            findings.append(
+                f"{rel}:{idx + 1}: NAV-NEIGHBORS-OPEN-01: only the Article neighbors widget "
+                f"opens with <details open>; other widgets are collapsed <details> ({stripped[:40]!r})"
+            )
+            continue
+        if heading_idx is None or not ARTICLE_UNIT_RE.match(lines[heading_idx].strip()):
+            findings.append(
+                f"{rel}:{idx + 1}: NAV-NEIGHBORS-OPEN-01: the Article neighbors widget belongs "
+                f"in a Chapter Four Article or subarticle, under its ### or #### Article heading"
+            )
+            continue
+        seen_in_unit += 1
+        if seen_in_unit > 1:
+            findings.append(
+                f"{rel}:{idx + 1}: NAV-NEIGHBORS-OPEN-01: one Article neighbors widget per Article or subarticle"
+            )
+        # It follows the intro prose: some visible prose outside widgets precedes it in the unit.
+        prose_before = False
+        depth = 0
+        for j in range(heading_idx + 1, idx):
+            s = lines[j].strip()
+            if s in ("<details>", DETAILS_OPEN_TAG):
+                depth += 1
+                continue
+            if s == "</details>":
+                depth -= 1
+                continue
+            if depth == 0 and s and s != "<br>" and not ANCHOR_RE.match(s):
+                prose_before = True
+                break
+        if not prose_before:
+            findings.append(
+                f"{rel}:{idx + 1}: NAV-NEIGHBORS-OPEN-01: the Article neighbors widget sits after the "
+                f"opening stack and the intro prose, not in the opening stack"
+            )
+    return findings
+
+
 def audit_file(path: Path, root: Path) -> list[str]:
     rel = path.relative_to(root).as_posix()
     if rel.startswith("archive/") or rel.startswith("core_05-05_definitions_"):
@@ -510,6 +578,7 @@ def audit_file(path: Path, root: Path) -> list[str]:
 
     lines = path.read_text(encoding="utf-8").splitlines()
     findings = audit_file_top_stack(lines, rel)
+    findings.extend(audit_open_widgets(lines, rel))
 
     for idx, line in enumerate(lines):
         level = heading_level(line)

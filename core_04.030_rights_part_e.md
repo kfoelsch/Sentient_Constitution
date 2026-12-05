@@ -482,12 +482,15 @@ This Article states the justice floors that apply once a violation has been veri
 
 **Standing:** Justice measures under this Article are separate from standing under [**Article XXII** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status) and are not a standing-label workaround.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Conflict resolution, review, and timeliness:** Disputes over constitutional Rights Floors, retrospective review, rights collisions, and anti-delay discipline are governed by [**Article XXIX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxix-timely-retrospective-review-and-restorative-alignment).
 - **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), read with **Article XXIII-B** (*Restriction Floors*) for any restriction an emergency measure imposes.
 - **Standing:** [**Article XXII** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status) governs standing.
 - **Timely redress:** Read with [**Article XVI-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*timely redress access*).
+
+</details>
 
 <a id="article-xxiii-a-justice-objective-and-scope"></a>
 #### Article XXIII-A: Justice Objective and Scope
@@ -705,10 +708,13 @@ Standing: standing status, competency bars, competency clearances, and standing 
 
 **Movement and refuge floor:** Where one action implicates both this Article and **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*), both apply without either narrowing the other.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Movement and refuge floor:** **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*) states the Rights-Floor counterpart for physical, jurisdictional, and regime-to-regime movement.
 - **Implementation layer:** Interoperability, portability, and exit procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+
+</details>
 
 
 #### Article XXIV-A: Portability Rights
@@ -928,10 +934,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Article XXV-C** (*Non-Statelessness*); and
 - **Article XXV-D** (*Limitation, Custody, and Emergency Discipline*).
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Systems-exit floor:** **Article XXIV** (*Interoperability, Portability, and Exit Integrity*).
 - **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+
+</details>
 
 
 
@@ -1189,13 +1198,16 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Article XXVI-A** (*Proportional Comprehensibility Right*); and
 - **Article XXVI-B** (*Complexity Audit and Modularity Requirements*).
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Principle layer:**
   - [Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (*plain-language and complexity-as-defeat discipline*);
   - [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (*avoidable-burden minimization and simplification carve-outs*);
   - [Chapter Two Part E §15.1](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding) (*distributed understanding keyed to materiality and dependency*).
 - **Where the details live:** [**CS-4.315**](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+
+</details>
 
 #### Article XXVI-A: Proportional Comprehensibility Right
 <details>
@@ -1348,11 +1360,15 @@ Diagnostic rigor must remain auditable and challengeable. It must be consistent 
 
 **Lifecycle and recovery:** Read with **Article XX** (*System Lifecycle, Environments, and Reversibility*), automatic recovery must not suppress evidence needed for root-cause analysis, consistent with this Article's preference for reversibility.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Evidence and challenge:** Read with **Article XIX** (*Audit, Transparency, and Independent Verification*) and **Article XVI-A** (*Reliability and Trustworthiness Baseline*).
 - **Lifecycle and recovery:** Read with **Article XX** (*System Lifecycle, Environments, and Reversibility*).
 - **Implementation routing:** adopted implementation text carries out adaptive response without substituting for the Rights Floors stated here.
+
+</details>
+
 #### Article XXVII-A: Diagnostic Rigor and Causal Attribution
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1486,12 +1502,15 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Institutional routing:** **[CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) implement composition and conflict controls without substituting for the Rights Floors stated here.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Forum supervision:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIII** (*Justice After Verified Violation*)](#article-xxiii-justice-after-verified-violation).
 - **Non-entrenchment:** [**Article XXX-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXVIII-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
+
+</details>
 
 #### Article XXVIII-A: Bounded Interpretive Mandate and Public Reasons
 

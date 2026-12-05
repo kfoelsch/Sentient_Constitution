@@ -403,11 +403,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those who touch bodies, minds, or personal boundaries must answer for unauthorized intrusion, reconstructing internal states, manipulative capture, or extraction that defeats self-ownership.
 - **Timeliness:** in remedy when those floors are contested.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Family, care, and development:** **Article VIII** (*Family, Care, and Developing Sentients*) carries these protections into family and care relationships, derived sentients, and developing sentients without narrowing them.
 - **Likeness, data, and publication:** **Article IX** (*Likeness, Experiential Data, and Publication Rights*) addresses likeness, experiential and derived data, and truthful publication.
 - **Association and consent:** **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) is read with **Article XII-B** (*Non-Imposition and Consent in Association*) where services are offered through associations or intermediaries.
+
+</details>
 
 #### Article VII-A: Self-Ownership of Body
 <details>
@@ -773,10 +776,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Self-ownership in relationships:** This Article extends the protections of **Article VII** (*Self-Ownership*) into relationships without narrowing them, and no relationship gives anyone authority over another sentient's self-ownership.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Self-ownership:** **Article VII** (*Self-Ownership*) protects each sentient's own body and mind.
 - **Consent in association:** **Article XII-B** (*Non-Imposition and Consent in Association*) supplies the consent and non-imposition norms that family, care, and instantiation decisions rely on.
+
+</details>
 
 #### Article VIII-A: Family and Care Relationships
 
@@ -1077,12 +1083,15 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** platforms and publishers must answer for impersonation, unauthorized extraction, false attribution, or publication that defeats likeness and data protections.
 - **Timeliness:** in remedy when those protections are contested.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Info-sphere and definitions:** Likeness, reputation in the info-sphere, experiential and derived data, and outward publication are read together with **Article XVIII** (*Info-Sphere Integrity*) and the **Chapter Three** clustered definitions.
 - **Self-ownership extension:** They extend **Article VII** (*Self-Ownership*) without narrowing:
   - **Article VII-A** (*Self-Ownership of Body*); or
   - **Article VII-B** (*Self-Ownership of Mind*).
+
+</details>
 
 #### Article IX-A: Self-Ownership of Likeness and Reputation
 <details>
@@ -1371,7 +1380,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Limits on these floors:** Any limit on the floors in this Article must pass [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and a claim that a limit was unavoidable must be proven, not asserted.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Freedom** ([Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency)): This Article is the rights-level expression of the Freedom principle.
 - **Bounded agency:** Self-determination operates within **Chapter Two** bounded-agency limits — **Safety**, epistemic integrity, and systemic stability — and extends **Article VII** (*Self-Ownership*) without narrowing:
@@ -1383,6 +1393,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - **Article XIII** (*Institutional Formation, Authority, and Practice*) states the floor for institutional formation.
 - **Stakeholder and voting floors:** **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) builds on the stakeholder participation and foundational voting floors in this Article for domain-level governance, without substituting for equal-weight rules at the authorization layer.
 - **Chapter Three definitions:** [Self-Determination](subcore_03.090_band_participation.md#self-determination) and [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) are defined in Chapter Three.
+
+</details>
 
 #### Article X-A: Agency and Freedom from Manipulation
 <details>

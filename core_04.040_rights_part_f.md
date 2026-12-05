@@ -116,12 +116,15 @@ Adjudication and dispute resolution in the constitutional sense are defined in *
 
 Both are members of the [*Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability) cluster.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Timeliness floor:** Resolution velocity, anti-delay discipline, and materiality-tier milestones are governed by **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*), implemented through [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - **Timely redress:** Read with [**Article XVI-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*timely redress access*).
 - **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Retrospective review of an emergency measure is governed by **Article XXIX-A** (*Retrospective Review and Disclosure*).
 - **Justice after verified violation:** Governed by **Article XXIII** (*Justice After Verified Violation*).
+
+</details>
 
 Adopted governance implementation provides:
 

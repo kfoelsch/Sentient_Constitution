@@ -1,18 +1,29 @@
 #!/usr/bin/env python3
-"""Tests for ARTICLE-NEIGHBORS-SELF-01 (an Article is not its own neighbor)."""
+"""Tests for the Article neighbors widget audit.
+
+ARTICLE-NEIGHBORS-SELF-01 (an Article is not its own neighbor), ARTICLE-NEIGHBORS-WIDGET-01
+(the widget is open by default, not a plain label), and ARTICLE-NEIGHBORS-ORIENT-01 (no rule
+wording inside it).
+"""
 
 from __future__ import annotations
 
 import unittest
 
-from article_neighbors_self_audit import scan_text
+from article_neighbors_self_audit import RULE, RULE_ORIENT, RULE_WIDGET, SUMMARY, scan_text
 
 HEAD = "### Article XII: Assembly\n\nIntro.\n\n"
+OPEN = f"<details open>\n{SUMMARY}\n\n"
+CLOSE = "\n</details>\n"
+
+
+def widget(items: str) -> str:
+    return OPEN + items + CLOSE
 
 
 class ArticleNeighborsSelfTests(unittest.TestCase):
-    def _lines(self, text: str) -> list[int]:
-        return [f.line for f in scan_text("core_04.015_rights_part_c.md", text)]
+    def _lines(self, text: str, rule: str = RULE) -> list[int]:
+        return [f.line for f in scan_text("core_04.015_rights_part_c.md", text) if f.rule == rule]
 
     def test_flags_structure_item(self) -> None:
         text = HEAD + (
@@ -72,6 +83,53 @@ class ArticleNeighborsSelfTests(unittest.TestCase):
     def test_does_not_confuse_numerals(self) -> None:
         text = "### Article X: Agency\n\n*Article neighbors:*\n\n- **Rights detail:**\n  - **Article XII-A** (*Assembly*).\n"
         self.assertEqual(self._lines(text), [])
+
+    # --- the open widget form (ARTICLE-NEIGHBORS-WIDGET-01) ---
+
+    def test_open_widget_passes(self) -> None:
+        text = HEAD + widget("- **Belief and speech:** Read with **Article XI** (*Conscience*).\n")
+        self.assertEqual([f.rule for f in scan_text("core_04.015_rights_part_c.md", text)], [])
+
+    def test_plain_label_is_flagged(self) -> None:
+        text = HEAD + "*Article neighbors:*\n\n- **Belief:** **Article XI** (*Conscience*).\n"
+        self.assertEqual(self._lines(text, RULE_WIDGET), [5])
+
+    def test_collapsed_widget_is_flagged(self) -> None:
+        text = HEAD + widget("- **Belief:** **Article XI** (*Conscience*).\n").replace("<details open>", "<details>")
+        self.assertEqual(self._lines(text, RULE_WIDGET), [5])
+
+    def test_self_listing_found_inside_widget(self) -> None:
+        text = HEAD + widget("- **Structure:**\n  - **Article XII-A** (*Assembly*).\n")
+        self.assertEqual(self._lines(text), [8])
+
+    def test_own_subarticle_lead_sentence_inside_widget(self) -> None:
+        text = HEAD + widget("**Article XII-A** (*Assembly*) covers gathering.\n")
+        self.assertEqual(self._lines(text), [8])
+
+    # --- orientation, not rules (ARTICLE-NEIGHBORS-ORIENT-01) ---
+
+    def test_rule_wording_is_flagged(self) -> None:
+        for phrase in ("must remain consistent", "may not be used", "shall apply", "applies to the freedoms",
+                       "apply to these", "binds every subsection", "cannot narrow"):
+            with self.subTest(phrase=phrase):
+                text = HEAD + widget(f"- **X:** **Article XI** (*Conscience*) {phrase}.\n")
+                self.assertEqual(self._lines(text, RULE_ORIENT), [8])
+
+    def test_rule_wording_flagged_in_subarticle_widget(self) -> None:
+        text = HEAD + "#### Article XII-F: Influence\n\n" + widget("- **X:** these cannot narrow it.\n")
+        self.assertEqual(self._lines(text, RULE_ORIENT), [10])
+
+    def test_orientation_wording_passes(self) -> None:
+        text = HEAD + widget(
+            "- **Consent:** Read with **Article XII-B** (*Consent*).\n"
+            "- **Systems:** See **Article XVI-E** (*Systems*) for systems held to the same rules.\n"
+            "- **Forum:** routing implements this Article without substituting for its floors.\n"
+        )
+        self.assertEqual(self._lines(text, RULE_ORIENT), [])
+
+    def test_article_titles_are_not_read(self) -> None:
+        text = HEAD + widget("- **X:** Read with **Article IX** (*What Binds Us and Cannot Be Sold*).\n")
+        self.assertEqual(self._lines(text, RULE_ORIENT), [])
 
 
 if __name__ == "__main__":

@@ -571,10 +571,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Certification:** Where a system's or an institution's conduct triggers this Article, alignment certification evaluates it under [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Certification applies this floor; it does not narrow it.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Environmental survival:** Read with **Article I** (*Environmental Survival*).
 - **Chapter Three scaling:** Read with Chapter Three where ecological footprint, intergenerational responsibility, and materiality apply.
+
+</details>
 
 **Where the practical details live:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
@@ -839,10 +842,15 @@ This Article sets out the operator's continuity duties before, during, and after
   Operators can still be held to constitutional standards when their conduct qualifies as **Negligence** under Chapter Three. This includes harm that builds up over time because maintenance, support, or continuity duties were neglected.
 - **Successor and formal-structure duties:** Restructuring, sale, receivership, or insolvency does not by itself extinguish the duties in this Article or in **Article II-E** (*Data Handling and Network Dependency*).
 
-*Article neighbors:* When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
 
 - **Challenge, review, and remediation:** **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XVI-B** (*Right to Redress and Remedy*); and
 - **Justice and restitution:** **Article XXIII** (*Justice After Verified Violation*).
+
+</details>
 
 ### Article III: Survival and Essential Access
 
@@ -1275,10 +1283,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Article VI-A** (*Dignity and Equal Moral Standing*); and
 - **Article VI-C** (*Nondiscrimination*).
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Survival and essential access:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites.
 - **Equal standing:** Read with **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-C** (*Nondiscrimination*).
+
+</details>
 
 #### Article IV-A: Equal Educational Access
 <details>

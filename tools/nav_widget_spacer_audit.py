@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Audit widget stack spacing and Markdown list boundaries in O/M/A/C widgets.
 
-Rules: NAV-DAC-12-SPACER and NAV-DAC-12-MARKDOWN in tools/architecture/rule_registry.json.
-One <br> follows the last widget of a stack, none separates stacked widgets, and
-O/M/A/C list content is separated from its summary and closing HTML tag by blank lines.
+Rules: NAV-DAC-12-SPACER, NAV-DAC-12-MARKDOWN, and NAV-NEIGHBORS-OPEN-01 in
+tools/architecture/rule_registry.json. One <br> follows the last widget of a stack, none
+separates stacked widgets, and O/M/A/C list content is separated from its summary and
+closing HTML tag by blank lines. The open *Article neighbors* widget (``<details open>``)
+sits mid-body, not in a stack: no <br> follows it, and its content is separated from its
+summary and closing tag by blank lines, as for O/M/A/C.
 """
 
 from __future__ import annotations
@@ -31,7 +34,14 @@ PLACEMENT_RE = re.compile(
 INLINE_DEFINITION_RE = re.compile(
     r'<strong><span style="color: #2563eb;">Definition:</span></strong>'
 )
+NEIGHBORS_SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>'
 DETAILS_CLOSE = "</details>"
+DETAILS_OPENERS = ("<details>", "<details open>")
+
+
+def is_details_open(stripped: str) -> bool:
+    """A widget opener: collapsed ``<details>`` or the open neighbors form ``<details open>``."""
+    return stripped in DETAILS_OPENERS
 DEC_SUMMARY_LINE = DEC_SUMMARY
 
 
@@ -51,6 +61,8 @@ def widget_kind(opening: str) -> str | None:
         return "reader"
     if PLACEMENT_RE.search(opening):
         return "placement"
+    if NEIGHBORS_SUMMARY in opening:
+        return "neighbors"
     return None
 
 
@@ -64,12 +76,12 @@ def next_nonempty(lines: list[str], start: int) -> tuple[int, str] | None:
 def definition_widget_markdown_findings(
     lines: list[str], open_idx: int, rel: str
 ) -> list[str]:
-    """Require blank lines around Markdown list content inside an O/M/A/C widget."""
+    """Require blank lines around Markdown content inside an O/M/A/C or Article neighbors widget."""
     depth = 0
     close_idx = None
     for idx in range(open_idx, len(lines)):
         stripped = lines[idx].strip()
-        if stripped == "<details>":
+        if is_details_open(stripped):
             depth += 1
         elif stripped == DETAILS_CLOSE:
             depth -= 1
@@ -80,11 +92,12 @@ def definition_widget_markdown_findings(
         return []  # Other audits report unclosed details blocks.
 
     summary_idx = next(
-        (idx for idx in range(open_idx + 1, close_idx) if lines[idx].strip() == DEC_SUMMARY_LINE),
+        (idx for idx in range(open_idx + 1, close_idx) if lines[idx].strip() in (DEC_SUMMARY_LINE, NEIGHBORS_SUMMARY)),
         None,
     )
     if summary_idx is None:
         return []
+    label = "O/M/A/C" if lines[summary_idx].strip() == DEC_SUMMARY_LINE else "Article neighbors"
 
     findings: list[str] = []
     first_content = next(
@@ -93,7 +106,7 @@ def definition_widget_markdown_findings(
     )
     if first_content is not None and first_content == summary_idx + 1:
         findings.append(
-            f"{rel}:{first_content + 1}: add a blank line after the O/M/A/C summary so its Markdown rows render"
+            f"{rel}:{first_content + 1}: add a blank line after the {label} summary so its Markdown rows render"
         )
 
     last_content = next(
@@ -102,7 +115,7 @@ def definition_widget_markdown_findings(
     )
     if last_content is not None and last_content == close_idx - 1:
         findings.append(
-            f"{rel}:{close_idx + 1}: add a blank line before </details> to close the O/M/A/C Markdown list"
+            f"{rel}:{close_idx + 1}: add a blank line before </details> to close the {label} Markdown list"
         )
     return findings
 
@@ -118,7 +131,7 @@ def audit_file(path: Path, root: Path) -> list[str]:
     i = 0
     while i < len(lines):
         line = lines[i]
-        if line.strip() == "<details>":
+        if is_details_open(line.strip()):
             findings.extend(definition_widget_markdown_findings(lines, i, rel))
         if INLINE_DEFINITION_RE.search(line):
             nxt = next_nonempty(lines, i + 1)
@@ -138,7 +151,7 @@ def audit_file(path: Path, root: Path) -> list[str]:
             opening_chunk = lines[start] + "\n" + opening_chunk
             if lines[start].strip() == DETAILS_CLOSE:
                 depth += 1
-            if lines[start].strip() == "<details>":
+            if is_details_open(lines[start].strip()):
                 depth -= 1
             start -= 1
         kind = widget_kind(opening_chunk)
@@ -151,7 +164,16 @@ def audit_file(path: Path, root: Path) -> list[str]:
         nxt_idx, nxt_line = nxt
         nxt_stripped = nxt_line.strip()
 
-        if nxt_stripped == "<details>":
+        if kind == "neighbors":
+            if nxt_stripped == "<br>":
+                findings.append(
+                    f"{rel}:{nxt_idx + 1}: remove <br> after the open Article neighbors widget; "
+                    f"it sits mid-body, not in a widget stack (NAV-NEIGHBORS-OPEN-01)"
+                )
+            i += 1
+            continue
+
+        if is_details_open(nxt_stripped):
             i += 1
             continue
 
@@ -161,7 +183,7 @@ def audit_file(path: Path, root: Path) -> list[str]:
 
         if nxt_stripped == "<br>":
             after_br = next_nonempty(lines, nxt_idx + 1)
-            if after_br and after_br[1].strip() == "<details>":
+            if after_br and is_details_open(after_br[1].strip()):
                 findings.append(
                     f"{rel}:{nxt_idx + 1}: remove <br> between stacked widgets; put one <br> only after the last widget"
                 )
