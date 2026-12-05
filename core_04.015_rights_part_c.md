@@ -869,9 +869,15 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 <br>
 
-*In plain terms: anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may apply to an institution's new material authority (**Article XIII-C** (*Recertification for New Material Authority*)) and to certain risky acts (**Article XIII-D** (*Practice Licenses and Practice Clearances*)).*
+*In plain terms: anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules, listed below, may apply to an institution's new material authority and to certain risky acts.*
 
-The three narrow gates on this right are in [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority). [**Article XIII-C** (*Recertification for New Material Authority*)](#article-xiii-c-recertification-for-new-material-authority) states a wait for new material authority, and [**Article XIII-D** (*Practice Licenses and Practice Clearances*)](#article-xiii-d-practice-licenses-and-practice-clearances) states two further requirements for named acts. This Article sets out the right to form institutions and enterprises, the authentic-formation condition, and its limits:
+Three neighboring Articles limit this right:
+
+- [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) states the three narrow gates on it;
+- [**Article XIII-C** (*Recertification for New Material Authority*)](#article-xiii-c-recertification-for-new-material-authority) states a wait for new material authority; and
+- [**Article XIII-D** (*Practice Licenses and Practice Clearances*)](#article-xiii-d-practice-licenses-and-practice-clearances) states two further requirements for named acts.
+
+This Article sets out the right to form institutions and enterprises, the authentic-formation condition, and its limits:
 
 **The right and its condition:**
 

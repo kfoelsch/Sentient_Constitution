@@ -1632,7 +1632,7 @@ only three things may keep someone from holding power in an institution or busin
 
 ##### Article XIII-B: Institutional Formation and Business Creation
 
-anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules may apply to an institution's new material authority (**Article XIII-C** (*Recertification for New Material Authority*)) and to certain risky acts (**Article XIII-D** (*Practice Licenses and Practice Clearances*)).
+anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules, listed below, may apply to an institution's new material authority and to certain risky acts.
 
 [Source](../../core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)
 

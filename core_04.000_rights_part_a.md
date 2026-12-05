@@ -1536,7 +1536,13 @@ This Article sets the minimum rules for sharing the load fairly between systems.
   - **What does not count:** Do not treat a press release, a one-time grant, an opaque transfer, an off-map transfer, or the fact that a system meets the [survival floor](#article-iii-a-survival) or stays within [market-concentration limits](core_02.010_values_principles_continuity_aim.md#11-market-structure) as Proportionate Cross-System Support.
   - **No formula precondition:** Adequacy is judged on the flows mapped now under **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*). No allocation formula or numeric target is a precondition.
 - **How certification checks it:** Certification evaluates this floor under [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation), which sets what it must verify, how its depth scales with system class, what goes on the **System Certification Record**, and when it runs.
-- **When support falls short:** Shortfalls are certification defects, with the consequences set in [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes). Persistent imbalances also remain open to audit under **Article XIX-A** (*Auditability and Observable Evidence*) and challenge under [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*), whether or not a certification is pending.
+- **When support falls short:** Shortfalls are certification defects, with the consequences set in:
+  - [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation); and
+  - [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
+
+  Whether or not a certification is pending, persistent imbalances also remain open to:
+  - audit under **Article XIX-A** (*Auditability and Observable Evidence*); and
+  - challenge under [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*).
 - **Between certifications:** These duties do not pause between reviews, and they also bind systems below the certification trigger. Keeping support adequate and flows mapped is what lets the next certification, audit, or challenge rely on them.
 
 ---

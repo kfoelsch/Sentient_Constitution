@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for REF-DENSITY-01 (three or more cross-references in one sentence)."""
+"""Tests for REF-DENSITY-01 (three or more cross-references in one sentence or two adjacent ones)."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ import io
 import tempfile
 from pathlib import Path
 
-from reference_density_audit import report, scan_text, sentence_refs
+from reference_density_audit import SPREAD_REASON, report, scan_text, sentence_refs
 
 
 class ReferenceDensityTests(unittest.TestCase):
@@ -36,9 +36,37 @@ class ReferenceDensityTests(unittest.TestCase):
     def test_two_references_pass(self) -> None:
         self.assertEqual(scan_text("core_x.md", "Read **Article VI-A** (*Dignity*) and **Article VI-C** (*Nondiscrimination*)."), [])
 
-    def test_counts_per_sentence(self) -> None:
-        line = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It also follows **Article VI-C** (*C*)."
+    def test_references_spread_across_adjacent_sentences_flag(self) -> None:
+        line = (
+            "The three narrow gates on this right are in **Article XIII-A** (*Locks*). "
+            "**Article XIII-C** (*Recertification*) states a wait, and **Article XIII-D** (*Practice*) "
+            "states two further requirements. This Article sets out the right:"
+        )
+        findings = scan_text("core_x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].reason, SPREAD_REASON)
+        self.assertEqual(findings[0].count, 3)
+
+    def test_spread_is_reported_once_per_line(self) -> None:
+        line = (
+            "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It also follows **Article VI-C** (*C*). "
+            "And **Article VI-D** (*D*) and **Article VI-E** (*E*)."
+        )
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
+    def test_spread_needs_a_reference_in_each_sentence(self) -> None:
+        line = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*). It is plain. It also follows **Article VI-C** (*C*)."
         self.assertEqual(scan_text("core_x.md", line), [])
+
+    def test_spread_does_not_cross_lines(self) -> None:
+        text = "It follows **Article VI-A** (*A*) and **Article VI-B** (*B*).\n\nIt also follows **Article VI-C** (*C*).\n"
+        self.assertEqual(scan_text("core_x.md", text), [])
+
+    def test_crowded_sentence_is_not_also_reported_as_spread(self) -> None:
+        line = "It follows **Article VI-A** (*A*), **Article VI-B** (*B*), and **Article VI-C** (*C*). See **Article VI-D** (*D*)."
+        findings = scan_text("core_x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].reason, "")
 
     def test_section_cites_and_ids(self) -> None:
         refs = sentence_refs("See Chapter Two §7.1, Subcore 10-D §3.2, and CI-4.240 for the rule.")

@@ -39,6 +39,12 @@ reader to work out how the two relate. Put the two references in a short list an
 "and" or "or". A slash between two bare labels ("Article VII-A / VII-B") is not flagged,
 and "and" is not a trigger.
 
+References spread across sentences count too (move 1276): two adjacent sentences on one
+line, each with at least one reference, that hold three or more distinct references between
+them are reported once for the line ("... are in **Article XIII-A**. **Article XIII-C** states
+..., and **Article XIII-D** states ..."). Splitting a crowded sentence in two does not make it
+easier to follow; a list does.
+
 It also flags an Article range in running text followed by an inline list of three or more
 items ("Articles XI-A through XII-A state ... conscience, expression, and press"), and a
 plural "Articles" with two titled cites, the second a bare numeral ("Articles XIII-B (*...*)
@@ -206,12 +212,35 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         if _POINTER_LINE.match(stripped):
             continue
         line = _INLINE_CODE.sub(" ", raw)
-        for sentence in split_sentences(line):
-            refs = sentence_refs(sentence, own)
+        sentences = split_sentences(line)
+        per_sentence = [sentence_refs(sentence, own) for sentence in sentences]
+        line_flagged = False
+        for sentence, refs in zip(sentences, per_sentence):
             reason = "" if len(refs) >= THRESHOLD else structure_reason(sentence)
             if reason or len(refs) >= THRESHOLD:
                 findings.append(Finding(rel_path, idx, len(refs), tuple(refs), sentence.strip(), reason))
+                line_flagged = True
+        if not line_flagged:
+            spread = spread_finding(rel_path, idx, sentences, per_sentence)
+            if spread:
+                findings.append(spread)
     return findings
+
+
+SPREAD_REASON = "references spread across sentences"
+
+
+def spread_finding(rel_path: str, idx: int, sentences: list[str], per_sentence: list[list[str]]) -> Finding | None:
+    """Two adjacent sentences, each with a reference, that hold three or more between them."""
+    for i in range(len(sentences) - 1):
+        first, second = per_sentence[i], per_sentence[i + 1]
+        if not first or not second:
+            continue
+        refs = list(dict.fromkeys(first + second))
+        if len(refs) >= THRESHOLD:
+            text = f"{sentences[i].strip()} {sentences[i + 1].strip()}"
+            return Finding(rel_path, idx, len(refs), tuple(refs), text, SPREAD_REASON)
+    return None
 
 
 def parse_args() -> argparse.Namespace:
@@ -282,7 +311,10 @@ def report(root: Path, findings: list[Finding], args) -> int:
     shown = shown_findings[: args.limit] if args.limit else shown_findings
     for f in shown:
         snippet = f.sentence if len(f.sentence) <= 160 else f.sentence[:157] + "..."
-        what = f.reason or f"{f.count} references"
+        if f.reason == SPREAD_REASON:
+            what = f"{f.count} {SPREAD_REASON}"
+        else:
+            what = f.reason or f"{f.count} references"
         print(f"  {f.file}:{f.line}: {RULE}: {what}; consider a list: {snippet}")
     if len(shown) < len(shown_findings):
         print(f"  ... and {len(shown_findings) - len(shown)} more")

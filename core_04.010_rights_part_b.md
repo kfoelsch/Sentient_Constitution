@@ -463,7 +463,10 @@ This Article protects each sentient's ownership of their own body and their gene
     - Any other alternative counts only if it gives others comparable protection under the same balance, for example regular testing combined with isolation after a positive result, where that actually reduces spread.
   - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXIII-B**](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
   - **Open and temporary:** the requirement has an end date; the evidence and the LEQU estimates behind it are published; it is reviewed regularly; and any sentient affected can challenge it before an independent reviewer under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
-  - **Limits on enforcement:** physical force is never used under this public-health rule to give a measure to any sentient's body. An exposure limit may change where or how a sentient works or takes part, but it may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route. Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*).
+  - **Limits on enforcement:**
+    - Physical force is never used under this public-health rule to give a measure to any sentient's body.
+    - An exposure limit may change where or how a sentient works or takes part. It may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route.
+    - Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*).
 
 #### Article VII-B: Self-Ownership of Mind
 <details>
@@ -544,7 +547,9 @@ This Article sets out the floor for anything done without a sentient's consent d
   - be open to independent review under **Procedural Fairness**;
   - keep the ability to undo it.
   
-  This floor applies before the involuntary-deprivation thresholds of **Article XXIII** (*Justice After Verified Violation*) come into play. It does not weaken **Article VII-A** (*Self-Ownership of Body*) non-intrusion or **Article VII-B** (*Self-Ownership of Mind*) protections.
+  This floor applies before the involuntary-deprivation thresholds of **Article XXIII** (*Justice After Verified Violation*) come into play. It does not weaken:
+  - the non-intrusion protections of **Article VII-A** (*Self-Ownership of Body*); or
+  - the protections of **Article VII-B** (*Self-Ownership of Mind*).
 - **When the sentient cannot decide:** Where a sentient is unconscious or otherwise unable to make or express a decision:
   - those acting may provide only the care the crisis actually requires;
   - they must follow any wishes the sentient made known beforehand — such as an advance directive or a refusal of a specific treatment — and, where none are known, act on the sentient's own values and preferences as far as those can be ascertained;

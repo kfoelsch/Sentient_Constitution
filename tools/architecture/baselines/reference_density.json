@@ -3,6 +3,10 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
+      "key": "core_00.000_preamble.md::a8c919a9f7c0",
+      "snippet": "The question is whether the systems we depend on truly support [**Flourishing**](#flourishing) and [**Continuity**](#continuity) over time. That review scales t"
+    },
+    {
       "key": "core_01.000_constitutional_map.md::930098227d34",
       "snippet": "**Route disputes and keep remedy timely** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope) and [Chapter Seventeen](core_17.000_forum_families_e"
     },
@@ -15,6 +19,10 @@
       "snippet": "**What it is:** a cross-cutting character floor under [§3 Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) — it does not add substantive work of "
     },
     {
+      "key": "core_02.000_values_principles.md::576ba2e1376a",
+      "snippet": "**Safety** and **Truth** are non-negotiable principle constraints that bound every other Chapter Two principle — including [§3 Foundational Objective: Wellbeing"
+    },
+    {
       "key": "core_02.000_values_principles.md::61ef42ddbc22",
       "snippet": "- [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (a means toward Flourishing that is also the substance o"
     },
@@ -25,6 +33,18 @@
     {
       "key": "core_02.000_values_principles.md::a75e8894e633",
       "snippet": "The standing model — [Subcore 10-B — **Standing Records**](subcore_10.020_standing_assessment.md) and [Subcore 10-D — **Standing Measurement**](subcore_10.040_s"
+    },
+    {
+      "key": "core_02.000_values_principles.md::ae9e56a91d65",
+      "snippet": "The right to this correction is stated in [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*"
+    },
+    {
+      "key": "core_02.000_values_principles.md::e0d824526ab0",
+      "snippet": "Safety is a non-negotiable principle constraint on system design, operation, and governance — a named constituent of [**Flourishing**](#flourishing) and a floor"
+    },
+    {
+      "key": "core_02.000_values_principles.md::f46808c477bb",
+      "snippet": "[**Flourishing**](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional) is **sentient wellbeing sustained through truth, safety, trustworthiness, a"
     },
     {
       "key": "core_02.010_values_principles_continuity_aim.md::d5b1d969406a",
@@ -63,6 +83,10 @@
       "snippet": "- Routine, determinate stewardship steps done by the system, and independent steps run side by side where no one is unduly burdened — [**Constitutional Efficien"
     },
     {
+      "key": "core_02.050_governance_incentive_application.md::0b8675fc76f4",
+      "snippet": "Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence"
+    },
+    {
       "key": "core_02.050_governance_incentive_application.md::6c813e0370c2",
       "snippet": "- It stays subject to [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and **[Subcore 4-"
     },
@@ -91,12 +115,28 @@
       "snippet": "**Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer) to **CS-8."
     },
     {
+      "key": "core_07.000_independent_bodies.md::d3bfe4617269",
+      "snippet": "Their purpose is to decide disputes and review acts under this Constitution, each family for the primary stakes that [Chapter Sixteen §4 Default Venue and Prima"
+    },
+    {
       "key": "core_07.000_independent_bodies.md::f019889d2f14",
       "snippet": "It handles each data type under Subcore 4-A (*Data Types*), applies [**Article II-E**](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-depen"
     },
     {
       "key": "core_08.000_system_alignment_certification_evaluation.md::ea5e4caf845f",
       "snippet": "The detailed evaluation and domain tests are in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md); forum seats and sequence are in [Sub"
+    },
+    {
+      "key": "core_10.000_standing_assessment.md::52d967b9af14",
+      "snippet": "The integration record, processing order, and handoff rules are in [Subcore 10-E](subcore_10.050_integration_record_processing_order.md) and [Subcore 10-F](subc"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::95a671f33b21",
+      "snippet": "**Lock precedence:** an applicable standing lock under [§3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-s"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::ef05a4350619",
+      "snippet": "**Independence:** past help does not set the remedy, the correction duties, the safeguards, or the locks under [§3 Violation, Correction, and Prevention](core_1"
     },
     {
       "key": "core_12.000_violation_consequences.md::161a1c53d4d5",
@@ -123,8 +163,16 @@
       "snippet": "**Article VII-A** (*Self-Ownership of Body*), **Article VII-B** (*Self-Ownership of Mind*), **Article VIII-B** (*Reproductive and Lineage Autonomy*), and **Arti"
     },
     {
+      "key": "core_12.000_violation_consequences.md::ce1e823b0a32",
+      "snippet": "**Prevention** — standing locks and related gated pathway limits — begins in [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks),"
+    },
+    {
       "key": "core_12.000_violation_consequences.md::d7bc5022c134",
       "snippet": "- **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment), [Article XXIII-B](core_04.030_rights_part_e.md"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::f226c71d9513",
+      "snippet": "Each lock attaches only to a verified violation finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)); an Interim Hold is not a lock ([§4.6 I"
     },
     {
       "key": "core_12.000_violation_consequences.md::fd6a9558a009",
@@ -133,6 +181,14 @@
     {
       "key": "core_13.000_final_effect_restoration_enforcement.md::5f5d61e5e1be",
       "snippet": "- **Bounded exceptions:** [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claim"
+    },
+    {
+      "key": "core_13.000_final_effect_restoration_enforcement.md::aca155e981c9",
+      "snippet": "Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutio"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::2ef0f2f339bc",
+      "snippet": "Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.015_rights_"
     },
     {
       "key": "core_14.000_misconduct_designation.md::3e09f75bd8c7",
@@ -145,6 +201,10 @@
     {
       "key": "core_14.000_misconduct_designation.md::8faeb424a965",
       "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) establishes what happened (Question 1), [Subcore 1"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::b67e5789ff46",
+      "snippet": "No track replaces another: repair does not cancel a lock, a lock does not cancel repair, and voluntary expression stands in for neither ([Chapter Twelve §3.1.4 "
     },
     {
       "key": "core_16.000_forum.md::19320dfa8fd7",
@@ -173,6 +233,18 @@
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::c06159f4e55b",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c365586061c6",
+      "snippet": "They must **not** themselves exercise **binding** **merits** authority, assign Subcore 10-D standing slots, or substitute for a lawfully constituted merits pane"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::e768570a816e",
+      "snippet": "The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-trace"
+    },
+    {
+      "key": "core_19.000_enforcement.md::873fcd443478",
+      "snippet": "- **No reach into body or mind:** no outcome is carried out by intruding into a body or a mind, the limit [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_vio"
     },
     {
       "key": "core_19.000_enforcement.md::dae74a52e9bd",
@@ -207,8 +279,24 @@
       "snippet": "- Every forum family is an **Independent Body** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-ind"
     },
     {
+      "key": "core_21.000_governance.md::e1e9009f3c3d",
+      "snippet": "- Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**"
+    },
+    {
+      "key": "core_21.000_governance.md::e79edb8327c3",
+      "snippet": "- **Official statistics:** the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), w"
+    },
+    {
       "key": "core_23.000_amendment_ratification.md::5646e73721ad",
       "snippet": "- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1](subcore_07.020_public_policy_office.md#41-the-mate"
+    },
+    {
+      "key": "core_23.000_amendment_ratification.md::7c86c0b0d7da",
+      "snippet": "It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](subcore_03.075_band_continuity.md#charter"
+    },
+    {
+      "key": "core_24.000_expansion_supremacy.md::47206d4831be",
+      "snippet": "Cross-jurisdiction coordination and anti-evasion execution follow **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320"
     },
     {
       "key": "core_24.000_expansion_supremacy.md::5fb968f2c84b",
@@ -243,8 +331,40 @@
       "snippet": "Forum-specific continuity, fallback, and emergency-adjudication controls remain in **CF-16.450** (*Forum continuity*), **CF-16.455** (*Fallback operation*), and"
     },
     {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::0c95e6f2be24",
+      "snippet": "This subsection implements, and must not narrow, [Chapter Seventeen §3.5 Integrity Forums](../core_17.000_forum_families_escalation_timeliness_support.md#35-int"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::248e845973f0",
+      "snippet": "Each forum family must have an intake triage body — its first-touch desk — under [Chapter Sixteen §4](../core_16.000_forum.md#4-default-venue-and-primary-stakes"
+    },
+    {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::47f1cfad58fe",
       "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::5cb5e5c3e476",
+      "snippet": "This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](../core_05.000_charters.md#35-when-a-"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::79776db4f432",
+      "snippet": "This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custod"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::a2867425de95",
+      "snippet": "This subsection implements the rule in [CF-16.445 §5.3 Restricted-Evidence Timing](cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-53-restri"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::d02aa40804ee",
+      "snippet": "This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custod"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::dfb17560ed6d",
+      "snippet": "This section implements [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judgi"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::ec21c9a4a93b",
+      "snippet": "**What it decides under:** Published criteria that are at least as protective as **Subcore 4-A** (*Data Types*) for **Type S** data, which must stay minimized, "
     },
     {
       "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::dbe70cd6785c",
@@ -263,6 +383,10 @@
       "snippet": "- the system's classification under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*), its stewardship level under CS-21.30"
     },
     {
+      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::d6a19b35e708",
+      "snippet": "Where feasible in cross-forum anti-self-judging cases, the **CF-16.410 §12** (*Certifier for Inability-to-Form Findings*) certifier should include or obtain rev"
+    },
+    {
       "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::ec575dbbf180",
       "snippet": "It works with [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) and **CS-8.305"
     },
@@ -279,6 +403,10 @@
       "snippet": "Access to restricted evidence must also satisfy **Chapter Three** (*Auditability*, *Verifiability*, *Transparency*),   **Subcores 3-A to 3-C** security-constrai"
     },
     {
+      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::372285c435c4",
+      "snippet": "When the investigative service is designated to verify independently, it produces the standing finding that a Chapter Fourteen Standing Record may rest on under"
+    },
+    {
       "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::8b82817054ac",
       "snippet": "For non-forum security-support or enforcement-adjacent bodies, apply **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), [**CI-6.205**]"
     },
@@ -289,6 +417,26 @@
     {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::77205b660e42",
       "snippet": "Remedy systems under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (*Remedy-System Durability*), *"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::7f75d439632d",
+      "snippet": "Map to **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*) Tier A, run at the **Emergency setting** in **CF-16.445 §5.1** (*Stage targets and outer bo"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::92d477faa9a6",
+      "snippet": "Forums publish urgency-scaled metrics and stage targets under **CF-16.445 §5** (*Metric Registry and Reporting Taxonomy*). Institutions publish compatible **not"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::e044b486d80b",
+      "snippet": "When **backlog**, **accessibility**, **accuracy**, **publication**, **forum-damage**, **constitutional-alignment**, or **remediation-closure** failures cross **"
+    },
+    {
+      "key": "corpus_forum/cf_16.450_forum_continuity.md::956670981cd3",
+      "snippet": "Where forum continuity materially depends on constitutional systems, this section must be read with [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_ve"
+    },
+    {
+      "key": "corpus_forum/cf_16.450_forum_continuity.md::fa5d9f2f02eb",
+      "snippet": "During continuity-mode operation, forum-facing communications must apply [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs"
     },
     {
       "key": "corpus_forum/cf_16.455_fallback_operation.md::59c8be11cad8",
@@ -323,8 +471,16 @@
       "snippet": "Some institutional topics are **deliberately** split across **CI** sections — for example functional lanes (**CI-6.205** (*Institutional design, separation of p"
     },
     {
+      "key": "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md::d1b76e97a9e8",
+      "snippet": "Facts and standing measurement remain governed by [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happene"
+    },
+    {
       "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::011727725dfc",
       "snippet": "- **CF-16.445 §5.1** (*Stage targets and outer bounds*), [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resoluti"
+    },
+    {
+      "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::771b1834e5ec",
+      "snippet": "Apply **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) **Representation and participation legitimacy controls** and **CJS-3.12"
     },
     {
       "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::ecb99d57d070",
@@ -345,6 +501,10 @@
     {
       "key": "corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md::7c3ccbdb41db",
       "snippet": "Shared resource-dependency evaluation lives in **CJS-3.130 §16** (*dependency integrity and disclosure terms*); severe control-failure and resilience terms live"
+    },
+    {
+      "key": "corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md::8ec46517ef38",
+      "snippet": "Taxes, access charges, and similar revenue are covered in **CI-4.210 §1** (*Public Revenue, User Fees, and Class-Aligned Burden*) and **CI-4.210 §2** (*Recurrin"
     },
     {
       "key": "corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md::e533422f09e2",
@@ -405,6 +565,10 @@
     {
       "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::5cb3016825ac",
       "snippet": "- **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) classification examples; **CS-21.305** (*Critical system stewardshi"
+    },
+    {
+      "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::8b90dd3edeff",
+      "snippet": "Apply **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*) **High-vulnerability personal-service pathway integrity**. **CI-"
     },
     {
       "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::c513a6a48d30",
@@ -479,20 +643,40 @@
       "snippet": "**Anti-pretext safeguards:** Institutions must maintain safeguards against **discriminatory**, **pretextual**, or **selective** enforcement under **Articles VI-"
     },
     {
+      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::dd71cd43e6b4",
+      "snippet": "Apply **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) **Property-custody and incentive-separation control chain** for the shared f"
+    },
+    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::13314070a378",
       "snippet": "- Binding stakeholder-choice **substance** — decision sequence, weighting model, and rights-collision record — remains under [Def.P2 Binding Stakeholder Choice]"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::1b0512ac46a1",
+      "snippet": "The lane map does not place the verify-or-authorize seat, which belongs to the forums assigned under [Subcore 8-D §3.2 Supervisory Sequence](../subcore_08.040_s"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::5b7de1972c22",
       "snippet": "**Alignment and contest hooks** — how a mismatch between the System Charter or Institutional Charter and behavior, overdue review, or operation outside chartere"
     },
     {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::6d8804ca2958",
+      "snippet": "Seat types, their boundaries, and the wrong-seat rule are fixed in [CI-21.205 §6](ci_21.205_appointment_competency_rotation_removal.md#ci-21205-6-seat-catalog--"
+    },
+    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::95adfd4de57c",
       "snippet": "- **For each covered office, the standing check:** the lock check, including any Institutional Authority Standing Lock, and the check for an [Interim Hold](../s"
     },
     {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::963895e1e175",
+      "snippet": "For a certification seat, silence is a defect the **CI-6.205 §2** (*Functional Separation Lanes*) lane map covers in the meantime, not a reason a certification "
+    },
+    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::d38cb8896346",
       "snippet": "**Classification assumptions** — system class, stewardship level, or equivalent burden assumptions relied on, with a [Charter Pointer](../subcore_03.075_band_co"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::e5d25293efd8",
+      "snippet": "- System Certification Record duties remain with [Subcore 8-F §3 System Certification Record](../subcore_08.060_system_alignment_certification_records_recertifi"
     },
     {
       "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::2a1e1e39991a",
@@ -515,8 +699,20 @@
       "snippet": "- **The basic idea** — when an institution's duties depend on system class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Class"
     },
     {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::41a7130a6b9d",
+      "snippet": "Apply **CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*) **Survival-critical access and voluntary-market interface** for the sha"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::ac2ee40e3a6d",
+      "snippet": "**Article XIII-A** (*Locks and Holds on Institutional Authority*) sets the three narrow gates on who may hold authority, on a locked sentient forming a successo"
+    },
+    {
       "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::b096b67a28c0",
       "snippet": "**CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*) through **CI-8.210 §3.4** (*Home-based authority: term and renewal"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::d39ef8a6c164",
+      "snippet": "Where a multi-member body uses a different deciding-bench balance or materially different hybrid staging, the document must publish substitute capture safeguard"
     },
     {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::302cb753c07b",
@@ -531,6 +727,10 @@
       "snippet": "- a duty to **open or join** dissolution review or alignment-supervision review within the **intake target** of the matching tier ([CF-16.445 §5.1](../corpus_fo"
     },
     {
+      "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::0409af3552b6",
+      "snippet": "Cross-institution procedural terms are in **CJS-25.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) and **CJS-3.125 §13** (*pr"
+    },
+    {
       "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::169540ad4572",
       "snippet": "Shared due-process minimums live in **CJS-25.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) and **CJS-3.125 §13** (*procedur"
     },
@@ -543,8 +743,20 @@
       "snippet": "Shared coordination minimums live in **CJS-3.110 §6** (*integrity assurance and resilience operations*); forum routing and transfer detail lives in **CF-16.415*"
     },
     {
+      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::5a68f6c4e4a8",
+      "snippet": "Where retention itself creates a documented Safety risk, the compatible measure is sealed custody under independent control (**CS-4.350 §8** (*Preservation duri"
+    },
+    {
+      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::66e659fbfa73",
+      "snippet": "- any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-19.210** (*R"
+    },
+    {
       "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::67cbe221732a",
       "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*Syst"
+    },
+    {
+      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::a57d5e971561",
+      "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIII-B](../core_04.03"
     },
     {
       "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::04e98201f78f",
@@ -555,12 +767,28 @@
       "snippet": "This subsection implements, and must not narrow, [Chapter Twelve §3.4](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (*Remed"
     },
     {
+      "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::50b0685c3302",
+      "snippet": "- **Tripwire:** Where remedy commencement or restoration review for a lock class exceeds its [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Ant"
+    },
+    {
+      "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::59f17888f726",
+      "snippet": "Chronic institutional failure routes through **CI-12.210** (*Institutional failure and dissolution*). A claim that this family or a remedy system it funds is it"
+    },
+    {
+      "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::677262e96669",
+      "snippet": "Each remedy system must also publish, for each lock class it administers or funds, the [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](../core_12.000"
+    },
+    {
       "key": "corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md::1c6d19c41a8c",
       "snippet": "- **Held by, for example:** the record-opening authority under Chapter Fourteen §7 (*Record Custody and Opening Authority*); the countersigner of an alignment c"
     },
     {
       "key": "corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md::bef5c91ed893",
       "snippet": "Three shared rulebooks govern what gets stricter for higher-impact systems — apply them locally, do not reinvent them: **CJS-25.110 §4** (*Class-Scaled Lane Sta"
+    },
+    {
+      "key": "corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md::e18f6a68799e",
+      "snippet": "**Class scaling:** A small adopter may host two seat types in one office only under a published, auditable, contestable merged-hosting safeguard under Chapter S"
     },
     {
       "key": "corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md::e68326cfee87",
@@ -591,12 +819,24 @@
       "snippet": "Four scales set how fast something moves: the tier labels A, B, C, L, and P ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipli"
     },
     {
+      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::7ce93c5c30c4",
+      "snippet": "When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-oper"
+    },
+    {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::91fc98aa18b3",
       "snippet": "Where owner text says a \"reasonable\" period or timeframe, it means **14 days**, the Tier B outer bound (the forum response time for a Tier B matter), whatever c"
     },
     {
+      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::d534a1d7941a",
+      "snippet": "Applicability, combined satisfaction, and the [Fullest Protective Effect](../subcore_03.080_band_integrative.md#fullest-protective-effect) rule for jointly appl"
+    },
+    {
       "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::0aca78207074",
       "snippet": "- cross-implementation topic routing and domain-specific joint rules (**CJS-0.105 §1** (*Cross-File Routing*), **CJS-25.105 §7** (*Intentional Overlap (Non-Dupl"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::72164988c830",
+      "snippet": "How to read guidepost **oDef** entries (**What it is** / **How to measure and assess** / **What must hold**): [CJS-3.140 §13](cjs_03.140_odef_parse_mechanics.md"
     },
     {
       "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::906f3f42eb05",
@@ -611,12 +851,28 @@
       "snippet": "- **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold a"
     },
     {
+      "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::76bdc7ac8b60",
+      "snippet": "This file is the joint-structure implementation home for **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interf"
+    },
+    {
       "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::e1e93755c78e",
       "snippet": "[CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.13"
     },
     {
+      "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::63fdddaa466c",
+      "snippet": "*In plain terms: this is the machine-facing auditability checklist for **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3"
+    },
+    {
       "key": "corpus_joint_structure/cjs_03.115_audit_process.md::4d194d62cbf4",
       "snippet": "The Rights Floor stays in **Article XIX** (*Audit, Transparency, and Independent Verification*); the machine-facing checklists live in the **CJS-3.110 §3 (*Over"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_03.120_participation_operations.md::36cb09acdfe8",
+      "snippet": "Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option "
+    },
+    {
+      "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::27963fb72da5",
+      "snippet": "Where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying "
     },
     {
       "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::9684d96769e1",
@@ -633,6 +889,22 @@
     {
       "key": "corpus_joint_structure/cjs_06.105_support_hosting_classification.md::538d9a673912",
       "snippet": "When an institution supervises systems under [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machine"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::04ee0455ecb4",
+      "snippet": "It starts from Question 1's verified facts, uses the dimension pass in [Subcore 10-D §4 Magnitude and Severity Input Dimensions](../subcore_10.040_standing_meas"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::55a791ab1b1f",
+      "snippet": "A forum produces a verified violation finding → an axis-pure **violation Standing Record** opens under [§4 Question 1 — What Happened?](../subcore_10.020_standi"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::55ce60016cdb",
+      "snippet": "- **Rules applied:** This example does not create a Flooding Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-speci"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::a88e5a8444fc",
+      "snippet": "Had this tenant applied for the school-shuttle driving shift they considered in the summer, they would have met a **published competency bar** for that trust-se"
     },
     {
       "key": "corpus_joint_structure/cjs_25.105_drafting_contracts.md::2ef0dfa63661",
@@ -655,6 +927,10 @@
       "snippet": "Before using role, role-holder, stewardship, operator, accountable-role, or lane terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition "
     },
     {
+      "key": "corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md::06036e26ace8",
+      "snippet": "This rule covers roles with materially binding effect where [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classif"
+    },
+    {
       "key": "corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md::0cd172ed0967",
       "snippet": "For implementation routing, **Class A**, **Class B**, and **Class C** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md"
     },
@@ -669,6 +945,10 @@
     {
       "key": "corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md::7a9fef849f5c",
       "snippet": "Domain detail remains in **CI-6.205** (*Institutional design, separation of powers, and authority custody*), **CI-21.205** (*Appointment, competency, rotation, "
+    },
+    {
+      "key": "corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md::af300d538711",
+      "snippet": "The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) (*o"
     },
     {
       "key": "corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md::c008fa103b55",
@@ -723,6 +1003,10 @@
       "snippet": "How those failures count as **certification defects** live under **[Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_cert"
     },
     {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::4291342f0826",
+      "snippet": "When [System Alignment Certification](../subcore_03.075_band_continuity.md#system-alignment-certification) runs for a materially impactful system, **[Subcore 8-"
+    },
+    {
       "key": "corpus_systems/cs_04.305_information_types_and_handling.md::b74db5f1f490",
       "snippet": "*System Data Types Record duty:* let affected sentients contest the file so type findings feeding System Alignment Certification stay challengeable under **Arti"
     },
@@ -763,6 +1047,14 @@
       "snippet": "Validation and review rigor must scale with **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) classification (and *"
     },
     {
+      "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::c2ce0939d304",
+      "snippet": "**Class L:** Simplified validation records are permitted where effects remain bounded and local under **CS-8.305 (*System classification machinery*) and Subcore"
+    },
+    {
+      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::0e1e33671d71",
+      "snippet": "Adaptive allocation, cause-aligned mitigation, and ecosystem risk response under **§2** (*System Health and Degradation Awareness*) through **§7** (*Transparenc"
+    },
+    {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::18da15129130",
       "snippet": "**Where such conditions are identified**, affected systems and participants may **initiate challenge and review processes** (**Article XVI-A** (*Reliability and"
     },
@@ -773,6 +1065,10 @@
     {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::34805e192ab1",
       "snippet": "The root cause analysis record must indicate confidence in identified causes and scale allocation to severity and confidence while preserving the auditability, "
+    },
+    {
+      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::498c06718309",
+      "snippet": "It implements Sentient Constitution Chapter Four, **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article XXVII** (*Root Cause Analy"
     },
     {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::4c5199aeba08",
@@ -797,6 +1093,10 @@
     {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::e8bbe99b9d57",
       "snippet": "This subsection ties this file's adaptive-allocation and root-cause architecture to Sentient Constitution Chapter Four, **Article XVI-F** (*Resilience and Self-"
+    },
+    {
+      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::f7ca8037f6c5",
+      "snippet": "**Persistent concentration** that degrades system resilience or ecosystem stability may trigger **system-level review** under **Article XIX-A** (*Auditability a"
     },
     {
       "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::0d5ca3a470ec",
@@ -831,6 +1131,10 @@
       "snippet": "Funding-related decisions apply **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), **Article XIX-A** (*Auditability and Obse"
     },
     {
+      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::5e8ff327d452",
+      "snippet": "It implements Sentient Constitution Chapter Four, **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairn"
+    },
+    {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::68ee1333f12a",
       "snippet": "Opacity or unverifiable flows are subject to review under **Article XIX-A** (*Auditability and Observable Evidence*), **Article XVI-A** (*Reliability and Trustw"
     },
@@ -861,6 +1165,10 @@
     {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::c77f30a72db8",
       "snippet": "That alignment includes ecosystem-aware stewardship under **Sentient Constitution Chapter Four**, **Articles I-B** (*Ecological Footprint and Transparency*) and"
+    },
+    {
+      "key": "corpus_systems/cs_04.340_system_requirements.md::4d147e7097fb",
+      "snippet": "This file implements the **CS-4.345** (*System lifecycle*) rule that the constitution defines required capabilities and outcomes, and that specific technical im"
     },
     {
       "key": "corpus_systems/cs_04.340_system_requirements.md::5b0c4b1d5295",
@@ -895,6 +1203,14 @@
       "snippet": "**Systems-layer indicators (non-exhaustive):** concealed dependencies; concealed stakeholders; concealed risk exposure; **Class P** or \"experimental\" labeling u"
     },
     {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::3f75ccff8171",
+      "snippet": "- **Documentation:** document environments and transitions under **Article XX-A** (*Lifecycle Governance and Environment Separation*), and expose deployment pat"
+    },
+    {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::5db35bc3d912",
+      "snippet": "Continuation past default expiry requires documented reauthorization under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*). That of"
+    },
+    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::692306c1f166",
       "snippet": "Rights-floor eligibility, reduced-requirement conditions, disclosure, containment, and prohibited externalization are owned by **[Article XXI-A](../core_04.020_"
     },
@@ -911,8 +1227,20 @@
       "snippet": "**Open hardware, open software, open systems:** Operational design and stewardship should **align** with **CJS-3.130 §17** (*Continuity: Interoperability, Porta"
     },
     {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::9420a4b0bb68",
+      "snippet": "It does not create rights and must not be read to narrow **Article XVI-F** (*Resilience and Self-Healing Baseline*), **Chapter Two §10** (*Resilience and Self-H"
+    },
+    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::9ef5a818a34d",
       "snippet": "Requirements in this file must be applied proportionally to system scope, impact, and dependency under **CS-8.305** (*System classification machinery*) and **Su"
+    },
+    {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::aa82ccc4ddfb",
+      "snippet": "For self-healing tie-breaking under uncertainty, safe failure, quarantine, or controlled handoff preference and [Reversibility](../subcore_03.075_band_continuit"
+    },
+    {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::b5a32afbf5da",
+      "snippet": "Procedural emergency controls, conflict resolution, proportionality, continuation burden, and review of restrictions and emergency measures remain governed by ["
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::cc33d64f5c2e",
@@ -951,6 +1279,10 @@
       "snippet": "- **Why:** so class findings that feed System Alignment Certification stay challengeable under **Article XVI-A** (*Reliability and Trustworthiness Baseline*) an"
     },
     {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::436c7cb4677b",
+      "snippet": "**CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) is how systems get a class from what they actually do and what can go"
+    },
+    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::4ec6f3e3cc24",
       "snippet": "- class-scaled assurance matches CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and **[CS-4.345 §7](cs_04.345_design_tes"
     },
@@ -983,8 +1315,16 @@
       "snippet": "How certification verifies that interval and §3.5 Reclassification requirement reassessment, and treats failure to update after material change as a **certifica"
     },
     {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c21e3e860979",
+      "snippet": "Certification under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** check"
+    },
+    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c5cfb194f053",
       "snippet": "How those failures count as **certification defects**, and any standing bridge, live under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_a"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::cb87db1d7212",
+      "snippet": "When [System Alignment Certification](../subcore_03.075_band_continuity.md#system-alignment-certification) runs for a materially impactful system, **[Subcore 8-"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::ec1471ab35be",
@@ -999,8 +1339,32 @@
       "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) owns evaluation; [Subcore 8"
     },
     {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::23a77ae621cc",
+      "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§9 Illust"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::305a53137dd9",
+      "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§7 Illust"
+    },
+    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::3f01732cdefa",
       "snippet": "The table below names one illustrative system per system class; [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::45f151aaacee",
+      "snippet": "Every factor in [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](../subcore_08.020_system_alignment_certification_evaluation.md#41-govern"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::7ef3897b6284",
+      "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§6 Illust"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::80cfb19dfef2",
+      "snippet": "A **Class C** scheduling platform must not keep a token accessibility paragraph while shift, booking, or vendor UI materially excludes participants; when coordi"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::89dacbe00553",
+      "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§10 Illus"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::8b44bebeb0e5",
@@ -1011,12 +1375,36 @@
       "snippet": "- **Binding text stays in Chapter Eight:** system class scaling, including participation and proportionality ([Subcore 8-B §3.2 How System Class Scales Every Ev"
     },
     {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::c112995cb1bd",
+      "snippet": "A **Class C** scheduling platform must not evade cross-system review while it quietly becomes the payments, identity, or staffing chokepoint for institutions th"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::cf5d625a6a27",
+      "snippet": "*In plain terms: the system class table in [§2 Illustrative System Class Profiles](#cs-8320-2-illustrative-system-class-profiles) says higher system classes nee"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::d6b5b9961d7c",
+      "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§8 Illust"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::d92fe1aa156a",
+      "snippet": "A **Class C** scheduling platform must not keep a token fairness paragraph while shift, vendor, or booking logic materially ranks or excludes participants; when"
+    },
+    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::de2d77dae8ea",
       "snippet": "*Rules illustrated here:* [Subcore 9-B §3 Institution Class Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-clas"
     },
     {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::e0f0f353cf12",
+      "snippet": "A **Class C** scheduling platform must not keep a token education paragraph while training-slot, recommendation, or credential-routing logic materially ranks or"
+    },
+    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::ec5a3b2d2bed",
       "snippet": "- pointers to domain evaluations in [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::fb2925d23367",
+      "snippet": "A **Class C** scheduling platform must not keep a token trustworthiness paragraph while reliability badges or vendor scores materially shape staffing or procure"
     },
     {
       "key": "corpus_systems/cs_21.305_critical_system_stewardship.md::18fa1f795680",
@@ -1055,8 +1443,16 @@
       "snippet": "Where they differ in stringency from the system's class profile, the stricter one governs, under the [Fullest Protective Effect](../subcore_03.080_band_integrat"
     },
     {
+      "key": "corpus_systems/cs_21.305_critical_system_stewardship.md::958449a7de5f",
+      "snippet": "The statements must stay inside the foundational requirements (**Chapter Two**, **Chapter Four, Articles IV and VI through X**, and **Chapter Three** where mate"
+    },
+    {
       "key": "corpus_systems/cs_21.305_critical_system_stewardship.md::98e9eaab6c18",
       "snippet": "- **Class L and Class P:** They stay outside this overlay unless reclassification under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*Syste"
+    },
+    {
+      "key": "corpus_systems/cs_21.305_critical_system_stewardship.md::9902cf8626d3",
+      "snippet": "- **Made at action:** The set is produced by the action itself, by automated capture wherever the system allows, and not written up afterward ([Chapter Two §15."
     },
     {
       "key": "corpus_systems/cs_21.305_critical_system_stewardship.md::9fea9e179cf8",
@@ -1093,6 +1489,10 @@
     {
       "key": "subcore_03.070_band_accountability.md::50c94c56df65",
       "snippet": "- overt [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm), "
+    },
+    {
+      "key": "subcore_03.070_band_accountability.md::cb2df812a454",
+      "snippet": "- The final numeric Violation Axis slot is a Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified-scale measurement bas"
     },
     {
       "key": "subcore_03.070_band_accountability.md::d561c94adfd0",
@@ -1183,6 +1583,10 @@
       "snippet": "- **Owner floor:** implements [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, "
     },
     {
+      "key": "subcore_03.075_band_continuity.md::da4f5f2a7a79",
+      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.050_data_types.md#105-type-i-identity-and-attribution-data) (Subcore "
+    },
+    {
       "key": "subcore_03.075_band_continuity.md::e3a9db7100f6",
       "snippet": "- **Owner floor:** implements [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preco"
     },
@@ -1205,6 +1609,10 @@
     {
       "key": "subcore_03.085_band_oversight.md::0ca3d2e756e0",
       "snippet": "Whole-system review under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-cert"
+    },
+    {
+      "key": "subcore_03.085_band_oversight.md::0da361b9dd16",
+      "snippet": "For a System, that is [§7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestabil"
     },
     {
       "key": "subcore_03.085_band_oversight.md::210e29d03962",
@@ -1255,6 +1663,10 @@
       "snippet": "It never gates forming or operating an Operating Party, apart from the narrow limits in **Articles XIII-A** (*Locks and Holds on Institutional Authority*), **XI"
     },
     {
+      "key": "subcore_03.090_band_participation.md::317f6f3971e5",
+      "snippet": "**Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recog"
+    },
+    {
       "key": "subcore_03.090_band_participation.md::35ec1f222c40",
       "snippet": "- **Owner floor:** implements [Article XXV](core_04.030_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Ref"
     },
@@ -1267,12 +1679,20 @@
       "snippet": "- **Owner floor:** implements [Article VIII-A](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Ar"
     },
     {
+      "key": "subcore_03.090_band_participation.md::5d62109b1834",
+      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](subcore_04.050_data_types.md#105-type-i-identity-and-a"
+    },
+    {
       "key": "subcore_03.090_band_participation.md::5fa33c71e685",
       "snippet": "- **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual service"
     },
     {
       "key": "subcore_03.090_band_participation.md::629283f88a8c",
       "snippet": "- Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecyc"
+    },
+    {
+      "key": "subcore_03.090_band_participation.md::88ed707ba169",
+      "snippet": "- **Out of scope:** ordinary calendar time, informal \"years of life\" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The ["
     },
     {
       "key": "subcore_03.090_band_participation.md::b356e13419a5",
@@ -1287,6 +1707,30 @@
       "snippet": "**Sentient Constitution Chapter Four** (Articles **I**–**XXXI**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, repr"
     },
     {
+      "key": "subcore_04.050_data_types.md::1ce7b52844df",
+      "snippet": "This rule applies to **core personal data**: the Type I contact and location information and persistent device and advertising identifiers named in [§10.5 Type "
+    },
+    {
+      "key": "subcore_04.050_data_types.md::4cb13939bcb7",
+      "snippet": "**Disclosure posture:** **Presumptive accessibility** under the **open / accessible by default** band ([§6.0 Access-posture bands](#60-access-posture-bands)). N"
+    },
+    {
+      "key": "subcore_04.050_data_types.md::63968e1e46ec",
+      "snippet": "The rights end with the term under **Article XXI-E** (*Creative and Expressive Works*) or **Article XXI-F** (*Inventions, Processes, and Functional Systems*). T"
+    },
+    {
+      "key": "subcore_04.050_data_types.md::85231ff61444",
+      "snippet": "Findings, reports, eligibility rules for deeper access, and related artifacts from material audit, verification, or independent review follow the **[CJS-3.115 §"
+    },
+    {
+      "key": "subcore_04.050_data_types.md::9517f297ec4c",
+      "snippet": "It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Typ"
+    },
+    {
+      "key": "subcore_04.050_data_types.md::c549eeccd468",
+      "snippet": "**Disclosure posture:** **Not public by default** under the **audit-accessible, not public** band ([§6.0 Access-posture bands](#60-access-posture-bands)). Acces"
+    },
+    {
       "key": "subcore_04.050_data_types.md::d1e4dd13b6dd",
       "snippet": "Survival-, environment-, and substrate-critical data handling remains grounded in **Articles I–III** and **VI** (*Equal Basic Rights*); participation, oversight"
     },
@@ -1295,12 +1739,24 @@
       "snippet": "These principles govern how classifications are applied, enforced, and interacted with across systems, and ensure alignment with **Chapter Four, Articles I thro"
     },
     {
+      "key": "subcore_04.060_integrity_triggers_gifts_funding.md::cc08c8f50036",
+      "snippet": "Standing Records remain under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), and contribution an"
+    },
+    {
       "key": "subcore_07.010_electoral_office.md::f93c537dcd4f",
       "snippet": "The office runs every election, recall vote, and community referendum under [Chapter Eighteen §7 Community Referendums](core_18.000_assemblies.md#7-community-re"
     },
     {
       "key": "subcore_08.010_system_classification.md::0b2671f74ebe",
       "snippet": "Whole-system evaluation under **[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-syste"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::447402ac6d35",
+      "snippet": "Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::af88bd8c26ef",
+      "snippet": "An Operating Party that claims Class P carries the burden of showing it ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_trac"
     },
     {
       "key": "subcore_08.010_system_classification.md::ccc45285f1d3",
@@ -1347,12 +1803,24 @@
       "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.050_data_types.md#106-type-n-neurocognitive-and-internal-data"
     },
     {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::7cc40eb15ffc",
+      "snippet": "This is scaled to system class and material impact under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-"
+    },
+    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::852c83e2516e",
       "snippet": "This must work for sentients as they are now, including those who cannot easily answer or get through a long process ([Chapter Two §3.1.5 Present Capability and"
     },
     {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::926323a45412",
+      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §3.5]"
+    },
+    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::9effe6df65d6",
       "snippet": "- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.050_data_types.md#106-type-n-neurocognitive-and-internal-data) (Subcore 4"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::bebfad83935c",
+      "snippet": "This factor does not narrow the handling of any **[Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_system"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
@@ -1371,8 +1839,16 @@
       "snippet": "Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.m"
     },
     {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::5e6b730c98e7",
+      "snippet": "Detailed forum process stays with the **Forums and jurisdiction** owner layer ([Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-foru"
+    },
+    {
       "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::a3008512319a",
       "snippet": "Full forum definitions and routing detail stay in [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [CF-16.405](corp"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::a68edc9c1309",
+      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integra"
     },
     {
       "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::ba3df71828ac",
@@ -1383,6 +1859,10 @@
       "snippet": "- **Challenge paths:** the named [Subcore 8-F — contestability paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability"
     },
     {
+      "key": "subcore_08.050_system_certification_record_contents.md::ad1e0c7b5a04",
+      "snippet": "- **Whole-system evaluation findings:** the material findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certi"
+    },
+    {
       "key": "subcore_08.050_system_certification_record_contents.md::b4631fa90d43",
       "snippet": "- **System Classification Record:** the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record), or its required contents"
     },
@@ -1391,12 +1871,20 @@
       "snippet": "- The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline"
     },
     {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::62edcfcc7b90",
+      "snippet": "- **Evaluation misalignment:** misalignment or a defect reflected on the System Certification Record under any Chapter Eight evaluation that applied, from [Subc"
+    },
+    {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::7111d7232d6f",
       "snippet": "- [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation), [Subcore 8-B §4 Whole-System "
     },
     {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::8110f7c44ed5",
       "snippet": "- It runs from when the System Certification Record is opened (step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_f"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::8e3eb0e55682",
+      "snippet": "What the System Certification Record must contain is set out in full in [Subcore 8-E §3 Minimum Contents of the System Certification Record](subcore_08.050_syst"
     },
     {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::981b70b5308e",
@@ -1435,6 +1923,10 @@
       "snippet": "- **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-eval"
     },
     {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::26ce7e63d88e",
+      "snippet": "Suspension, receivership, structural separation, and dissolution stay with the forum with jurisdiction under **CI-12.210** (*Institutional failure and dissoluti"
+    },
+    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::5673516b1dfb",
       "snippet": "The protections covered are **Article I-B** (*Ecological Footprint and Transparency*), **Article II** (*Material Stewardship and Durable-Use Integrity*), **Arti"
     },
@@ -1451,8 +1943,16 @@
       "snippet": "- [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recer"
     },
     {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::f567215b1a81",
+      "snippet": "- **Reclassification for new material authority:** A Class P Institution that decides to take on new material authority is reclassified to at least Class L when"
+    },
+    {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::6627805b5cdd",
       "snippet": "- **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::a197a1f03227",
+      "snippet": "- Where the Institution holds no certification yet and the only denial ground is a System ground, the Institution's pass ends on its own institutional findings,"
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::cbdc25452b3d",
@@ -1475,8 +1975,16 @@
       "snippet": "It also covers a defect in the Institution's own conduct under an evaluation in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_align"
     },
     {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::b6412059bb0b",
+      "snippet": "The notice opens a first certification limited to the new authority, judged against the Institutional Charter and the evaluations in [Subcore 9-B §4 Whole-Insti"
+    },
+    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::9111a53904ad",
       "snippet": "Evasion of this Chapter is governed by Subcore 3-B ([Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::9a43492d64e3",
+      "snippet": "[Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance) applies, reading Institutio"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::b11935b19d7a",
@@ -1491,6 +1999,14 @@
       "snippet": "- a material defect found under an evaluation that was required of the Institution's own conduct under [Subcore 9-B §4 Whole-Institution Certification Evaluatio"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::5b4213231909",
+      "snippet": "- **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Wi"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::63ee873498c4",
+      "snippet": "Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the "
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::89e5dfc12946",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
     },
@@ -1499,8 +2015,16 @@
       "snippet": "- Forum outputs must **not** substitute dispute narratives, routing convenience, or panel preference for demonstrable verified inputs ([§4.5 Verified-Input Gate"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::d5236f76fac4",
+      "snippet": "- **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Ch"
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::dafc766ee660",
       "snippet": "This section adds what is specific to Standing Records: who is excluded from a Standing Record ([§7.4 No Self-Custody](#74-no-self-custody)); how that exclusion"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::f23e6c00dbc3",
+      "snippet": "Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Art"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::6fd8023e12a2",
@@ -1513,6 +2037,14 @@
     {
       "key": "subcore_10.060_standing_integration.md::82e099668fb3",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::85adae9bb1a7",
+      "snippet": "- it decides violation consequences from the violation Standing Record alone: remedy and correction, then locks ([§3 Violation, Correction, and Prevention](core"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::f42b66ed64a2",
+      "snippet": "If a forum verifies a pipeline error or material new facts—including later-discovered effects—it may set the Standing Record aside or require it to be updated, "
     },
     {
       "key": "subcore_11.010_recency_competency_clearance.md::6b407c9a8036",
@@ -1533,6 +2065,10 @@
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::a5cc71a928af",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
+    },
+    {
+      "key": "subcore_20.010_special_enforcement_procedure.md::ca36ca9638ba",
+      "snippet": "The freeze-first rule in [§3.1 Freezes](#31-freezes), prior notice to third parties, and the protected minimum in [§3.2 The Protected Minimum](#32-the-protected"
     },
     {
       "key": "subcore_21.030_voting_entitlement.md::282925d5ad2e",
