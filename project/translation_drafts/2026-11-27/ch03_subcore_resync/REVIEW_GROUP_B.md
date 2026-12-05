@@ -85,3 +85,8 @@ Added a staging translation of pinned source §3, “Exclusive Enforcement and B
 ### Additive translation of pinned Subcore 3-C §4 — Group B
 
 Added a staging translation of pinned source §4, “Definition Traceability Requirement,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#4-definition-traceability-requirement`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a`. The new text covers the source traceability rule and its O/M/A/C path while preserving the existing legacy body and links. These are separate staging blocks, not integrated replacements; they remain AI-assisted, unreviewed, and not synchronization-ready. Current §§5–8 and destination-aware link reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §5 — Group B
+
+Added a staging translation of pinned source §5, “Observability of Traceability Requirement,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each block records the source anchor `#5-observability-of-traceability-requirement`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a`. The additions cover observability and access requirements and preserve the existing legacy text. They are unintegrated staging blocks, AI-assisted, unreviewed, and not synchronization-ready. Current §§6–8 and destination-aware link reconciliation remain outstanding.

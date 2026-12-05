@@ -157,6 +157,52 @@ O mapa de rastreabilidade também deve:
 
 A não invocação ou a aplicação incorreta de qualquer definição do **Capítulo Três** materialmente exigida invalida integralmente a avaliação, as evidências e a determinação de conformidade correspondentes. A rastreabilidade parcial, seletiva ou não representativa não está em conformidade.
 
+
+
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #5-observability-of-traceability-requirement; AI-assisted; unreviewed. -->
+
+> **Adição de preparação da §5 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem atesta a fidelidade do arquivo inteiro.
+
+<a id="5-observability-of-traceability-requirement"></a>
+#### §5 Requisito de observabilidade da rastreabilidade
+
+<details>
+<summary><strong>Rastreio</strong></summary>
+
+- **Origem — Princípios:** [Subcore 3-C, §4 — Requisito de rastreabilidade das definições](#4-definition-traceability-requirement).
+- **Destino:** [Subcore 3-C, §6 — Regra de observabilidade e verificação sob restrições de segurança](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C, §7 — Padrão de evidência de conformidade](#7-compliance-evidence-standard).
+- **Leia com:** [Definições agrupadas do Capítulo Três (Previsibilidade)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — a verificabilidade teórica que não seja praticável em condições razoavelmente previsíveis é não conformidade.
+- **Leia com:** [Definições agrupadas do Capítulo Três (Previsibilidade)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — a opacidade causada pelo projeto deve ser avaliada em condições razoavelmente previsíveis, e não sob operação ideal.
+
+</details>
+
+<strong><span style="color: #2563eb;">Definição:</span></strong> [Previsibilidade](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*Em termos simples: a §4 exige um mapa de rastreabilidade; esta seção exige que o sistema exponha o suficiente de si para que partes autorizadas ou afetadas possam conferir esse mapa na prática, e não apenas em teoria. Arquitetura opaca, dependências externas e componentes de caixa-preta não são desculpas.*
+
+A §4 exige um mapa de rastreabilidade; esta seção exige que o sistema exponha o suficiente para que esse mapa possa ser conferido na prática.
+
+**Os sistemas devem:**
+
+- **Dar acesso suficiente para conferir o mapa de rastreabilidade:**
+  - fornecer observabilidade, instrumentação e acesso suficientes aos componentes, dados e interações para satisfazer plenamente a **§4** — a partes devidamente autorizadas ou afetadas, com métodos, recursos e condições de acesso proporcionais;
+  - fornecer acesso dentro de prazos que preservem a capacidade de detectar, contestar e responder à não conformidade; e
+  - estruturar as informações para que sejam completas e utilizáveis na verificação, sem ocultá-las por fragmentação, agregação ou ruído.
+- **Tratar lacunas de acesso como falhas, não como desculpas:**
+  - tratar como **não conformidade** a incapacidade de observar, medir ou verificar qualquer parte de O/M/A/C materialmente relevante nas condições de avaliação deste subcore;
+  - tratar limitações decorrentes do projeto do sistema, da opacidade arquitetônica, de dependências externas ou de componentes de terceiros como **falhas de projeto** a corrigir por modificação, restrição ou exclusão, nunca como isenções deste requisito; e
+  - tratar as partes afetadas da definição e quaisquer alegações de conformidade delas dependentes como **não conformes** quando não for possível obter rastreabilidade completa.
+
+**Os sistemas não devem:**
+
+- **Criar nem desculpar obstáculos à verificação:**
+  - depender de componentes ou dependências que impeçam satisfazer este requisito em condições **razoavelmente previsíveis**.
+- **Dificultar a verificação independente na prática:**
+  - impor custos, complexidade, demora, restrições de acesso ou condições informacionais que prejudiquem materialmente a verificação independente;
+  - basear-se na verificabilidade **teórica** quando a verificação **prática** não for alcançável em condições razoavelmente previsíveis; se a verificação for tecnicamente possível, mas não praticável, as alegações de conformidade são **não conformes**; e
+  - exigir dependência do sistema ou do agente que afirma conformidade além do estritamente necessário.
+
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. Execução exclusiva e alocação do ônus
 

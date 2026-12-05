@@ -155,6 +155,49 @@ Draft provenance
 
 ---
 
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **現行ソース§5のステージング訳（未統合）：** 固定したソースの§5を訳したブロック。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の忠実性を示すものではない。
+
+<a id="5-observability-of-traceability-requirement"></a>
+#### §5 トレース可能性の可観測性要件
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace（追跡関係）</span></strong></summary>
+
+- **上流：** [Subcore 3-C §4 — 定義の追跡可能性要件](#4-definition-traceability-requirement)の原則。
+- **下流：** [Subcore 3-C §6 — セキュリティ制約下の可観測性および検証の規則](#6-security-constrained-observability-and-verification-rule)；[Subcore 3-C §7 — 遵守証拠基準](#7-compliance-evidence-standard)。
+- **併読：** [第三章のクラスター定義（Foreseeability）](subcore_03.085_band_oversight.md#foreseeability)（S3-M）—合理的に予見可能な条件の下で実際には達成できない理論上の検証可能性は、不遵守である。
+- **併読：** [第三章のクラスター定義（Foreseeability）](subcore_03.085_band_oversight.md#foreseeability)（S3-M）—設計による不透明性は、最良条件での運用ではなく、合理的に予見可能な条件に照らして評価する。
+
+</details>
+
+<strong><span style="color: #2563eb;">定義：</span></strong> [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*平易に言えば：§4はトレース・マップを求める。本節は、適切な権限を持つ者または影響を受ける者が理論上だけでなく実際にそのマップを確認できるよう、システムに十分な開示を求める。不透明な構造、外部依存、ブラックボックスの構成要素は免責理由にならない。*
+
+§4はトレース・マップを求める。本節は、そのマップを実際に確認できるだけの情報をシステムに開示させる。
+
+**システムは次をしなければならない：**
+- **トレース・マップを確認できる十分なアクセスを提供する：**
+  - §4を完全に満たすため、構成要素、データ、相互作用に対する十分な**可観測性、計測機能、およびアクセス**を、適切な権限を持つ者または影響を受ける者に、方法、資源、アクセス条件を比例させて提供する。
+  - 不遵守を検知し、異議を申し立て、対応する能力が保たれる時間内にアクセスを提供する。
+  - 情報を完全で検証に使える形に整え、断片化、集約、またはノイズによって不明瞭にしない。
+- **アクセスの欠落を言い訳ではなく失敗として扱う：**
+  - 本章の評価条件の下で、実質的に関連するO/M/A/Cの部分を観察、測定、または検証できない場合は**不遵守**として扱う。
+  - システム設計、アーキテクチャの不透明性、外部依存、または第三者の構成要素による制約は、**設計上の失敗**として扱い、変更、制限、または除外によって対処する。これらを本要件の免除理由にしてはならない。
+  - 完全なトレースができない場合、影響を受ける定義部分と、それに依存するすべての遵守主張を**不遵守**として扱う。
+
+**システムは次をしてはならない：**
+- **確認を妨げる障害を組み込み、または容認する：**
+  - 合理的に**予見可能な**条件の下で本要件の充足を妨げる構成要素または依存先に依拠する。
+- **独立した確認を実際に困難にする：**
+  - 独立検証を実質的に損なう費用、複雑さ、遅延、アクセス制限、または情報条件を課す。
+  - 合理的に予見可能な条件の下で**実際の**検証が達成できないのに、**理論上の**検証可能性に依拠する。技術的には可能でも実際には達成できない場合、遵守主張は**不遵守**である。
+  - 真に必要な範囲を超えて、遵守を主張するシステムまたは行為者への依存を求める。
+
+---
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. 排他的執行と負担の割当
 

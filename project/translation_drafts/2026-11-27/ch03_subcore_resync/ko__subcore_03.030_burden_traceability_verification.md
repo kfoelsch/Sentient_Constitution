@@ -156,6 +156,49 @@ Draft provenance
 
 ---
 
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **현행 출처 §5의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §5를 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
+
+<a id="staging-current-source-5-observability-of-traceability-requirement"></a>
+#### §5 추적 가능성 요건의 관찰 가능성
+
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상위 원칙: [Subcore 3-C §4 — 정의 추적 가능성 요건](#staging-current-source-4-definition-traceability-requirement).
+- 하위: [Subcore 3-C §6 — 보안 제약 아래의 관찰 가능성 및 검증 규칙](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C §7 — 준수 증거 기준](#7-compliance-evidence-standard).
+- 함께 읽기: [Chapter Three 군집 정의(예견 가능성)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — 합리적으로 예견 가능한 조건에서 실제로 달성할 수 없는 이론상 검증 가능성은 비준수입니다.
+- 함께 읽기: [Chapter Three 군집 정의(예견 가능성)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — 설계로 인한 불투명성은 최선의 경우가 아니라 합리적으로 예견 가능한 조건을 기준으로 평가해야 합니다.
+
+</details>
+
+<strong><span style="color: #2563eb;">정의:</span></strong> [예견 가능성](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*쉬운 말로: §4는 추적 지도를 요구합니다. 이 절은 권한이 있거나 영향을 받는 당사자가 이론상으로만이 아니라 실제로 지도를 확인할 수 있도록 시스템이 충분한 부분을 드러내야 한다고 요구합니다. 불투명한 구조, 외부 의존성, 블랙박스 구성요소도 예외가 아닙니다.*
+
+§4가 추적 지도를 요구한다면, 이 절은 그 지도를 실제로 확인할 수 있을 만큼 시스템이 충분히 드러나도록 요구합니다.
+
+**시스템은 다음을 해야 합니다.**
+- **추적 지도를 확인하기에 충분한 접근을 제공해야 합니다.**
+  - §4를 완전히 충족할 만큼 구성요소, 데이터, 상호작용에 대한 **관찰 가능성, 계측 및 접근**을 제공해야 합니다. 적절한 권한이 있거나 영향을 받은 당사자에게 비례적인 방법, 자원 및 접근 조건으로 제공해야 합니다.
+  - 비준수를 발견하고 이의를 제기하며 대응할 능력이 보존되는 시간 안에 접근을 제공해야 합니다.
+  - 정보는 완전하고 검증에 쓸 수 있도록 구성해야 합니다. 분할, 집계 또는 잡음으로 가려서는 안 됩니다.
+- **접근의 공백을 변명이 아니라 실패로 다뤄야 합니다.**
+  - 이 장의 평가 조건에서 실질적으로 관련된 O/M/A/C 요소를 관찰·측정·검증하지 못하면 비준수로 다뤄야 합니다.
+  - 시스템 설계, 구조적 불투명성, 외부 의존성 또는 제3자 구성요소에서 비롯된 한계는 수정·제약·배제로 해결할 **설계 실패**로 다뤄야 하며, 이 요건의 면제로 삼아서는 안 됩니다.
+  - 완전한 추적을 달성할 수 없으면 영향을 받는 정의 요소와 그에 의존하는 준수 주장도 비준수로 다뤄야 합니다.
+
+**시스템은 다음을 해서는 안 됩니다.**
+- **확인을 가로막는 장애를 내장하거나 변명으로 삼아서는 안 됩니다.**
+  - 합리적으로 예견 가능한 조건에서 이 요건을 충족하지 못하게 하는 구성요소나 의존성에 의존해서는 안 됩니다.
+- **독립적 확인을 실제로 어렵게 해서는 안 됩니다.**
+  - 독립 검증을 실질적으로 저해하는 비용, 복잡성, 지연, 접근 제한 또는 정보 조건을 부과해서는 안 됩니다.
+  - 합리적으로 예견 가능한 조건에서 **실제** 검증이 불가능한 경우 **이론상** 검증 가능성에 의존해서는 안 됩니다. 기술적으로 가능해도 실제로 달성할 수 없다면 준수 주장은 비준수입니다.
+  - 엄격히 필요한 범위를 넘어 준수 주장 시스템이나 행위자에 의존하도록 요구해서는 안 됩니다.
+
+---
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

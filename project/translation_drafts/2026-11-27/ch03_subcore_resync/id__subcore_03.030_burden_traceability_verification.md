@@ -155,6 +155,49 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 
 ---
 
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **Terjemahan staging §5 dari sumber saat ini (belum terintegrasi):** Blok ini menerjemahkan §5 pada sumber yang dipatok. Blok ini tetap terpisah dari teks lama di bawah; tidak menomori ulang teks itu dan tidak menyatakan kesetiaan seluruh berkas.
+
+<a id="5-observability-of-traceability-requirement"></a>
+#### §5 Persyaratan Keteramatan Ketertelusuran
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- **Hulu:** Prinsip dalam [Subcore 3-C §4 — Persyaratan Ketertelusuran Definisi](#4-definition-traceability-requirement).
+- **Hilir:** [Subcore 3-C §6 — Aturan Keteramatan dan Verifikasi Berbatas-Keamanan](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C §7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard).
+- **Baca bersama:** [Definisi Berkelompok Bab Tiga (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — keterverifikasian teoretis yang tidak dapat dicapai secara praktis dalam kondisi yang sewajarnya dapat diperkirakan merupakan ketidakpatuhan.
+- **Baca bersama:** [Definisi Berkelompok Bab Tiga (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — opasitas yang timbul dari rancangan dinilai berdasarkan kondisi yang sewajarnya dapat diperkirakan, bukan operasi dalam kondisi terbaik.
+
+</details>
+
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*Dalam bahasa sederhana: §4 mewajibkan peta jejak; bagian ini mewajibkan sistem membuka diri secukupnya agar pihak yang berwenang atau terdampak dapat memeriksa peta itu dalam praktik, bukan hanya dalam teori. Arsitektur opak, dependensi eksternal, dan komponen kotak hitam bukan alasan pengecualian.*
+
+§4 mewajibkan peta jejak; bagian ini mewajibkan sistem membuka diri secukupnya agar peta itu dapat diperiksa dalam praktik.
+
+**Sistem wajib:**
+- **Memberikan akses yang cukup untuk memeriksa peta jejak:**
+  - menyediakan **keteramatan, instrumentasi, dan akses** yang memadai ke komponen, data, dan interaksi agar §4 terpenuhi sepenuhnya — bagi pihak yang memiliki kewenangan atau terdampak secara tepat, dengan metode, sumber daya, dan syarat akses yang proporsional;
+  - memberikan akses dalam jangka waktu yang tetap memungkinkan ketidakpatuhan dideteksi, digugat, dan ditanggapi;
+  - menyusun informasi agar lengkap dan dapat digunakan untuk verifikasi, tanpa mengaburkannya melalui pemecahan, agregasi, atau derau.
+- **Memperlakukan kesenjangan akses sebagai kegagalan, bukan alasan:**
+  - menganggap kegagalan mengamati, mengukur, atau memverifikasi bagian O/M/A/C yang relevan secara material dalam kondisi evaluasi bab ini sebagai **ketidakpatuhan**;
+  - menganggap batasan akibat desain sistem, opasitas arsitektur, dependensi eksternal, atau komponen pihak ketiga sebagai **kegagalan desain** yang harus ditangani melalui modifikasi, pembatasan, atau pengecualian, bukan sebagai pengecualian dari persyaratan ini;
+  - menganggap bagian definisi yang terdampak dan setiap klaim kepatuhan yang bergantung padanya sebagai **tidak patuh** jika penelusuran penuh tidak dapat dicapai.
+
+**Sistem dilarang:**
+- **Membangun atau membenarkan penghalang pemeriksaan:**
+  - mengandalkan komponen atau dependensi yang menghalangi pemenuhan persyaratan ini dalam kondisi yang **sewajarnya dapat diperkirakan**.
+- **Mempersulit pemeriksaan independen dalam praktik:**
+  - menetapkan biaya, kerumitan, keterlambatan, pembatasan akses, atau syarat informasi yang secara material menghambat verifikasi independen;
+  - mengandalkan keterverifikasian **teoretis** ketika verifikasi **praktis** tidak dapat dicapai dalam kondisi yang sewajarnya dapat diperkirakan; jika verifikasi mungkin secara teknis tetapi tidak dapat dilakukan secara praktis, klaim kepatuhan adalah **tidak patuh**;
+  - mensyaratkan ketergantungan pada sistem atau pelaku yang menyatakan kepatuhan melebihi yang benar-benar diperlukan.
+
+---
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
 ### 1. Penegakan Eksklusif dan Alokasi Beban
 
