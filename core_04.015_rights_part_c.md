@@ -867,6 +867,14 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
+- [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
+- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
+
+</details>
 <br>
 
 *In plain terms: anyone may start and run something new — a school, a cooperative, a mutual-aid network, or a business — as long as they mean what they say and do not intend to mislead or harm others. Rules that look open on paper but shut out new or disfavored founders are not allowed. The locks and holds in **Article XIII-A** (*Locks and Holds on Institutional Authority*) are the only things that may block someone from holding power in one, from forming its successor, or from bringing one back. Separate rules, listed below, may apply to an institution's new material authority and to certain risky acts.*
@@ -944,13 +952,11 @@ This Article sets out the right to form institutions and enterprises, the authen
   - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), these stakeholder rights apply to it:
     - **Article X-C** (*Stakeholder Role and Participation Rights*); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*).
-- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and dissolution route, under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline, to:
-  - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*);
-  - [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
-  - [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*).
+- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and the dissolution route are left to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
 
   No implementation text may be read to narrow this right beyond:
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the readiness wait before operations under *Planning for risks is not a gate on forming* above;
   - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
   - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 
@@ -1036,6 +1042,8 @@ This Article sets out the right to form institutions and enterprises, the authen
 </details>
 
 <br>
+
+Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal).
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 

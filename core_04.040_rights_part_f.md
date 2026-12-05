@@ -607,6 +607,8 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 
 <br>
 
+Implementation: [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution).
+
 *In plain terms: non-compliant systems and property can be remediated during Adoption Transition — but only through narrow, documented, reviewable processes that protect basic Rights Floors, bar pretext, and do not turn into retaliation or political targeting. Ownership also does not shield property that is being used to carry out anti-constitutional conduct, though that case runs through the anti-constitutional misconduct chapter, not through Adoption Transition powers. How institutions carry that out — roles, triggers, custody, appeals, funds, and incentive mechanics — lives in **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).*
 
 This Article sets out the floors for remediating non-compliant property and systems and for voluntary turnover incentives:

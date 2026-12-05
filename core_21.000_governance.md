@@ -133,6 +133,8 @@ Recognized mechanism families fall into three groups:
 
 ##### 3.1.2 Sortition Integrity and Anti-Capture Use
 
+Implementation: [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption).
+
 Sortition is governed by these rules:
 
 - **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The bodies it may serve and the capture routes it guards against are listed in [Subcore 21-D §3 Anti-Capture Uses](subcore_21.040_sortition_integrity.md#3-anti-capture-uses).

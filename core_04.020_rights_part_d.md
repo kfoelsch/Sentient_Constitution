@@ -1582,6 +1582,8 @@ This Article covers innovation, experimentation, and creative freedom:
 
 <br>
 
+Implementation: [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+
 *In plain terms: experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The "sandbox" label alone is not enough.*
 
 This Article sets out the innovation and experimentation right and when sandbox treatment applies:
@@ -1594,7 +1596,6 @@ This Article sets out the innovation and experimentation right and when sandbox 
 
   It may not be claimed by label alone.
 - **No constraint relief:** Sandboxed treatment reduces structure and process. It never reduces a Constitutional Constraint: Safety, Truth, and the Rights Floor bind a sandboxed system in full.
-- **Implementation detail:** Further elaboration appears in **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) (*Personal, isolated, and experimental systems*; *Creative, entertainment, and expressive systems*).
 
 #### Article XXI-B: Containment, Disclosure, and Opt-In
 <details>

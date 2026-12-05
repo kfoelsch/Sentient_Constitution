@@ -12,7 +12,14 @@ implementation files that own their detail. For each unit the audit requires:
   the first prose;
 * every row is ``[Title](path#anchor)`` with the owner file's own title and a live anchor;
 * an owner's ``Core home`` is the unit's chapter, unless the registry gives a ``why``;
-* no Implementation widget or line appears anywhere that the registry does not list.
+* no Implementation widget or line appears anywhere that the registry does not list;
+* a body item labeled "Implementation…:" (for example "Implementation:", "Implementation detail:",
+  "Implementation routing:") that names an implementation file (a CI, CS, CJS, or CF ID) sits
+  under a registered unit whose widget or inline line lists that file (move 1282). Such an item
+  is a prose list of implementation files, which belongs in the widget; an operative sentence that
+  hands detail to a file may stay, once the unit's widget lists it. Lines inside a widget
+  (Trace, O/M/A/C, a definition card) are not read for this check, and a Chapter Three definition
+  entry may name the file instead on an "Implementation owner" line of its own Trace.
 
 Coverage (implementation files in no unit) is reported, not gated, while the rollout is partial.
 ``--write`` inserts the block for a unit that has none. The audit reads every corpus file.
@@ -100,7 +107,82 @@ def opening_stack(lines: list[str], heading_index: int) -> tuple[list[tuple[int,
 
 
 def corpus_files(root: Path) -> list[Path]:
-    return sorted(list(root.glob("core_*.md")) + list(root.glob("corpus_*.md")) + list(root.glob("corpus_*/*.md")))
+    return sorted(
+        list(root.glob("core_*.md"))
+        + list(root.glob("subcore_*.md"))
+        + list(root.glob("corpus_*.md"))
+        + list(root.glob("corpus_*/*.md"))
+    )
+
+
+PROSE_LABEL_RE = re.compile(r"^(\s*)(?:- )?(?:\*\*|\*)?Implementation\b[^:\n]{0,40}:")
+PROSE_ID_RE = re.compile(r"\b(?:CJS|CS|CI|CF)-\d+\.\d+")
+
+
+def _indent(line: str) -> int:
+    return len(line) - len(line.lstrip())
+
+
+def prose_items(lines: list[str]) -> list[tuple[int, list[str]]]:
+    """Body items labeled "Implementation…:" outside widgets, with the IDs their block names."""
+    found: list[tuple[int, list[str]]] = []
+    depth = 0
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        depth += stripped.count("<details") - stripped.count("</details>")
+        if depth > 0 or line.startswith("Implementation: ["):
+            continue
+        match = PROSE_LABEL_RE.match(line)
+        if not match:
+            continue
+        indent = len(match.group(1))
+        label_only = len(stripped) < 45 and stripped.endswith((":", ":**"))
+        block = [line]
+        for k in range(i + 1, len(lines)):
+            nxt = lines[k]
+            if not nxt.strip():
+                ahead = next((x for x in lines[k + 1 :] if x.strip()), "")
+                if _indent(ahead) > indent or (label_only and k == i + 1):
+                    continue
+                break
+            if _indent(nxt) <= indent and not (label_only and nxt.lstrip().startswith("- ") and _indent(nxt) == indent):
+                break
+            block.append(nxt)
+        ids = sorted(set(PROSE_ID_RE.findall(" ".join(block))))
+        if ids:
+            found.append((i, ids))
+    return found
+
+
+def trace_owners(lines: list[str], heading: str) -> set[str]:
+    """IDs that an "Implementation owner" line in the unit's own Trace names (the definition-entry form)."""
+    hits = find_heading(lines, heading)
+    if len(hits) != 1:
+        return set()
+    widgets, _ = opening_stack(lines, hits[0])
+    ids: set[str] = set()
+    for start, end in widgets:
+        reading = False
+        for line in lines[start:end]:
+            if line.startswith("- "):
+                reading = line.startswith("- Implementation")
+            if reading:
+                ids |= set(PROSE_ID_RE.findall(line))
+    return ids
+
+
+def ancestor_headings(lines: list[str], index: int) -> list[str]:
+    """Headings that contain line ``index``: the nearest one and each shallower one above it."""
+    chain: list[str] = []
+    level = 7
+    for k in range(index, -1, -1):
+        match = re.match(r"^(#{1,6})\s+(.*?)\s*$", lines[k])
+        if match and len(match.group(1)) < level:
+            chain.append(match.group(2))
+            level = len(match.group(1))
+            if level == 1:
+                break
+    return chain
 
 
 def find_heading(lines: list[str], heading: str) -> list[int]:
@@ -179,6 +261,25 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
                 follow = next((lines[k].strip() for k in range(end + 1, len(lines)) if lines[k].strip()), "")
                 if follow != "<br>":
                     findings.append(f"{label}: NAV-IMPL-WIDGET-01: a <br> must follow the Implementation widget, as it follows O/M/A/C")
+    listed: dict[tuple[str, str], set[str]] = {}
+    for unit in registry.get("units", []):
+        listed[(unit["file"], unit["heading"])] = set(unit["owners"])
+    for path in corpus_files(root):
+        rel = path.relative_to(root).as_posix()
+        if not (rel.startswith("core_") or rel.startswith("subcore_")):
+            continue
+        lines = path.read_text(encoding="utf-8").split("\n")
+        for index, ids in prose_items(lines):
+            owners: set[str] = set()
+            for heading in ancestor_headings(lines, index):
+                owners |= listed.get((rel, heading), set())
+                owners |= trace_owners(lines, heading)
+            missing = [ident for ident in ids if ident not in owners]
+            if missing:
+                findings.append(
+                    f"{rel}:{index + 1}: NAV-IMPL-WIDGET-01: an 'Implementation' item names {', '.join(missing)} in prose; "
+                    f"register the unit in {REGISTRY} so its widget or inline line lists the file, and keep only operative text in the body"
+                )
     for path in corpus_files(root):
         rel = path.relative_to(root).as_posix()
         text = path.read_text(encoding="utf-8").split("\n")
