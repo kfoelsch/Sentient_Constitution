@@ -59,7 +59,7 @@ flowchart TB
     end
     %% Invisible links force a two-wide grid: each link puts its target one level down.
     D0 ~~~ D1 & D2
-    D1 & D2 ~~~ D3
+    D1 & D2 ~~~ Drow2
     style Dgrid fill:none,stroke:none
     style Drow1 fill:none,stroke:none
     style Drow2 fill:none,stroke:none

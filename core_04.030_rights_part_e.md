@@ -75,7 +75,7 @@ flowchart TB
     D2 ~~~ D4
     D3 ~~~ D5
     D4 ~~~ D6
-    D5 & D6 ~~~ D7
+    D5 & D6 ~~~ Drow4
     style Dgrid fill:none,stroke:none
     style Drow1 fill:none,stroke:none
     style Drow2 fill:none,stroke:none

@@ -1929,4 +1929,10 @@ Committed on branch `work`.
 
 **Effect on a rule:** REF-ARTICLES-GLOSS no longer reaches Mermaid diagram labels (a narrower scope for the audit; prose cites are unchanged). No duty, authority, threshold, clock, or scope in the corpus changes. Committed on branch `work`.
 
+**One thousand two hundred and sixty-first move (Chapter Four Part diagrams: one center line for every row header; 2026-12-05; layout only).** Decision (custodian, asked in session: "This header: \"Articles XI–XII\" seems to be slightly off center, along with the next one. Please fix."). Each diagram was measured in three renderers: Mermaid 11, the Mermaid copy built into VS Code 1.149 (with the VS Code preview stylesheet), and GitHub. The Part box and the two-Article rows already shared one center line in all three. The single-Article last row did not: move one thousand two hundred and sixty linked its lone box to both boxes above it, and the layout then widened that row's frame unevenly, so its header and box sat about 5 pixels left of the rest of the diagram.
+
+**What changed:** the invisible link now points at the last row's frame instead of its box (`C3 & C4 ~~~ Crow3`), in Parts A, B, C, E, and F (Part D has no single-Article row). In Mermaid 11 every row header, row frame, the Part box, and the lone box now share one center line in all six diagrams. In VS Code's copy they do in Parts C and F. In Parts A, B, D, and E one box in a row is a few pixels wider than its partner, because a long phrase cannot wrap, so the header centers over the pair's outer edges and differs from the Part box by 2 to 4 pixels.
+
+**Effect on a rule:** none. Diagram links only; no label, duty, authority, threshold, clock, or scope changes. Committed on branch `work`.
+
 **Next file:** [README.md](README.md)
