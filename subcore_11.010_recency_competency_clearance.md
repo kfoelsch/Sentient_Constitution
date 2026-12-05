@@ -188,11 +188,12 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
   - A technical specialist forum has published a finding for a named family of acts under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440** (*Technical specialist forums and specialist chambers*).
   - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it.
   - The finding states the competence the acts require and names the practice level.
+  - The finding also assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
   - The finding names a license where the harm is serious or irreversible bodily harm, such as in surgery or electrical work.
   - The finding names a clearance where the harm is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
 - **Avoidable Burden test (nothing lighter protects them):**
   - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-  - The party that keeps the requirement shows that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
+  - The body that adopts the requirement shows, on the forum's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
   - The test is applied to each listed act and each practice level.
   - The lesser the harm in the finding, the more likely a lighter measure is enough.
 - **Decided in the open:**
@@ -223,7 +224,7 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
 
 **Safeguards:**
 
-- The party that imposes the requirement bears the burden of showing that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
+- The body that adopts the requirement bears the burden of showing, on the forum's finding, that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
 - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
 - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 

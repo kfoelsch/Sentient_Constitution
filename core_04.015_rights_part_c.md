@@ -1075,10 +1075,10 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
 Each may be required only where all of the following hold:
 
 - **A published risk finding:** a technical specialist forum has found, in the open, that the acts can harm a sentient who cannot judge or avoid the risk.
-- **Nothing lighter works:** the party that keeps the requirement shows that it is necessary and proportionate, because lighter measures would not protect those at risk.
+- **Nothing lighter works:** the body that adopts the requirement shows, on the forum's finding, that it is necessary and proportionate, because lighter measures would not protect those at risk.
 - **Decided in the open:** whether a finding is enough is decided by a published route that can be challenged.
 
-**Limits:** the party that imposes the requirement must prove that it is justified, meaning that a risk finding supports it and nothing lighter would work. The sentient who must hold the license or clearance never has to prove that it is unneeded. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
+**Limits:** the technical specialist forum's published finding must show the risk and assess whether lighter measures would protect those at risk. The body that adopts the requirement carries the burden of showing it is justified on that finding, and decides by the published route. The sentient who must hold the license or clearance never has to prove that it is unneeded. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
 
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 
