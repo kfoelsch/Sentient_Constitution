@@ -74,6 +74,45 @@ Draft provenance
 
 **Grounded in:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
 
+<!-- Staging translation of pinned Subcore 3-C §3; source commit da1576d8d; source anchor #3-exclusive-enforcement-and-burden-allocation; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **सध्याच्या स्रोताच्या §3 चे मसुद्यातील भाषांतर (असमाकलित)** हा भाग निश्चित केलेल्या सध्याच्या स्रोताच्या §3 चे भाषांतर आहे. खालील बदल न केलेल्या जुन्या भाषांतरापासून तो वेगळा आहे; त्यामुळे जुन्या मजकुराचे क्रमांक बदलत नाहीत किंवा संपूर्ण फाइलचे निष्ठापूर्ण भाषांतर झाल्याचे सिद्ध होत नाही.
+
+<a id="staging-current-source-3-exclusive-enforcement-and-burden-allocation"></a>
+#### §3 एकमेव अंमलबजावणी आणि भार-वाटप
+
+*सोप्या भाषेत: अनुपालनाचा दावा करणाऱ्याने एका पाच-टप्प्यांच्या तपासणीद्वारे तो सिद्ध करावा. कोणताही टप्पा चुकल्यास दावा अपयशी ठरतो.*
+
+हा विभाग पुराव्याचा भार कोणावर आहे आणि या प्रकरणाची अंमलबजावणी कशी होते हे सांगतो:
+
+- **दावा करणाऱ्यावर भार:** अनुपालनाचा दावा करणाऱ्या प्रणालीवर किंवा कर्त्यावर अनुपालन सिद्ध करण्याचा भार आहे.
+- **अंमलबजावणीचा एकमेव मार्ग:** या प्रकरणात इतरत्र संदर्भ दिलेली सर्व मूल्यमापन मानके फक्त या प्रकरणाच्या §§1 ते 6 द्वारेच अंमलात आणली जातात.
+- **एकात्मिक प्रक्रिया:** §§1 ते 6 मिळून एक पडताळणी प्रक्रिया बनवतात; कोणत्याही विभागातील अपयशामुळे संपूर्ण प्रक्रिया अपयशी ठरते.
+
+क्रमाने वाचा. प्रत्येक टप्पा मागील टप्प्यावर उभा आहे; एकही टप्पा वगळू नका.
+
+| टप्पा | सोपे काम | विभाग |
+| --- | --- | --- |
+| **1 — कोण सिद्ध करतो** | अनुपालनाचा दावा करणाऱ्यावर पुराव्याचा भार असतो | [§3 एकमेव अंमलबजावणी आणि भार-वाटप](#staging-current-source-3-exclusive-enforcement-and-burden-allocation) |
+| **2 — नकाशा दाखवा** | लागू व्याख्यांपासून निरीक्षणयोग्य वर्तनापर्यंतची संरचित मागोवा-साखळी | [§4 व्याख्या-मागोवा आवश्यकता](#4-definition-traceability-requirement) |
+| **3 — तपासता येण्याजोगे करा** | केवळ सिद्धांतात नव्हे, तर प्रत्यक्षात नकाशा पडताळता येईल इतकी माहिती प्रणालीने उघड करावी | [§5 मागोव्याची निरीक्षणयोग्यता आवश्यकता](#5-observability-of-traceability-requirement) |
+| **4 — सुरक्षा-मर्यादा** | वास्तविक सुरक्षा-मर्यादा मान्य आहेत; बहाण्याने अडथळे घालणे मान्य नाही | [§6 सुरक्षा-मर्यादित निरीक्षणयोग्यता व पडताळणी नियम](#6-security-constrained-observability-and-verification-rule) |
+| **5 — काय ग्राह्य आहे** | पुरावा वास्तविक, पूर्ण, स्वतंत्र आणि सातत्यपूर्ण असावा | [§7 अनुपालन-पुरावा मानक](#7-compliance-evidence-standard) |
+
+**सोप्या भाषेतील प्रवेशयोग्यता.** [Chapter Two §5.2 — सोप्या भाषेतील प्रवेशयोग्यता (सहभाग आणि कारभाराचे कर्तव्य)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) हे संवेदनक्षम प्राणी पुढील गोष्टींसाठी वापरतात त्या कारभारविषयक, न्यायनिर्णयविषयक आणि कार्यकारी सामग्रीला लागू होते:
+
+- हक्क वापरणे;
+- निर्णयांना आव्हान देणे; किंवा
+- अनुपालनाची पडताळणी करणे.
+
+यातून तीन नियम येतात:
+
+- सोपी भाषा Subcores 3-A ते 3-C यांच्या आवश्यकता बदलत किंवा कमी करत नाही.
+- सोप्या भाषेतील आवृत्ती व्याख्या किंवा Subcores 3-A ते 3-C मधील पडताळणी नियमांपेक्षा वेगळे काही सांगत असल्यास, सोप्या आवृत्तीऐवजी त्या subcores चे नियम लागू होतात.
+- [आव्हानक्षमता](subcore_03.070_band_accountability.md#contestability) किंवा [Article XVII: लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) यांपर्यंतचा प्रवेश रोखण्यासाठी तांत्रिक जार्गन, थरावर थर चढवलेली गुंतागुंत किंवा अस्पष्टता वापरणे हे या प्रकरणानुसार आणि **Chapter Two §5.2 सोप्या भाषेतील प्रवेशयोग्यता (सहभाग आणि कारभाराचे कर्तव्य)** नुसार अनुपालन न करणे आहे.
+
+---
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

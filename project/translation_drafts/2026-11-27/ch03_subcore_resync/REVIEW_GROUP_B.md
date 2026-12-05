@@ -75,3 +75,8 @@ Added separate staging translations of pinned source §§1–2 to the six Group-
 ### Additive translation of pinned Subcore 3-C §§1–2 — Group B
 
 Added separate staging translations of pinned source §§1–2 to the six Group-B Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each block records source commit `da1576d8d`, SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`, and source anchors `purpose-role-and-scope` and `why-the-burden-of-proof-exists`. Additions precede the legacy §1 marker; all legacy text remains unchanged. The remainder of each draft is unreconciled, and all new text remains AI-assisted, unreviewed, and draft-only. Preflight passed after the `id`, `ja`, `ko`, `mr`, and `pt` locale edits. The individual `ru`-specific preflight was interrupted because it was unusually slow; the final preflight over the complete set passed (92/92).
+
+
+### Additive translation of pinned Subcore 3-C §3 — Group B
+
+Added a staging translation of pinned source §3, “Exclusive Enforcement and Burden Allocation,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#3-exclusive-enforcement-and-burden-allocation`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The new passage preserves the five-step burden/evidence pipeline and remains a separately labeled staging block; existing legacy text, headings, and links are unchanged. The additions are AI-assisted, unreviewed, and not synchronization-ready. Forward references to current-source §§4–7 and full-file reconciliation remain outstanding.

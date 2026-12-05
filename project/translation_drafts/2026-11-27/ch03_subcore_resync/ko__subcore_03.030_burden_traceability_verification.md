@@ -74,6 +74,45 @@ Draft provenance
 
 **Grounded in:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
 
+<!-- Staging translation of pinned Subcore 3-C §3; source commit da1576d8d; source anchor #3-exclusive-enforcement-and-burden-allocation; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **현행 출처 §3의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §3을 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
+
+<a id="staging-current-source-3-exclusive-enforcement-and-burden-allocation"></a>
+#### §3 배타적 집행과 입증 책임 배분
+
+*쉬운 말로: 준수를 주장하는 자는 하나의 5단계 점검을 거쳐 이를 증명해야 합니다. 어느 한 단계라도 빠지면 그 주장은 실패합니다.*
+
+이 절은 입증 책임을 누가 지는지와 이 장이 어떻게 집행되는지를 정합니다.
+
+- **주장자에게 놓인 입증 책임:** 준수를 주장하는 시스템이나 행위자가 준수를 입증할 책임을 집니다.
+- **배타적 집행 경로:** 이 장의 다른 곳에서 참조하는 모든 평가 기준은 오직 이 장 §§1–6을 통해 집행됩니다.
+- **통합 절차:** §§1–6은 하나의 검증 절차를 이룹니다. 어느 한 절에서라도 실패하면 전체 절차가 실패합니다.
+
+순서대로 읽으십시오. 각 단계는 앞 단계에 이어지므로 어느 것도 건너뛰지 마십시오.
+
+| 단계 | 쉬운 설명 | 절 |
+| --- | --- | --- |
+| **1 — 누가 입증하는가** | 준수한다고 주장하는 자가 입증 책임을 집니다 | [§3 배타적 집행과 입증 책임 배분](#staging-current-source-3-exclusive-enforcement-and-burden-allocation) |
+| **2 — 지도를 제시하기** | 적용되는 정의에서 관찰 가능한 행동까지 이어지는 구조화된 추적 경로 | [§4 정의 추적 가능성 요건](#4-definition-traceability-requirement) |
+| **3 — 점검 가능하게 하기** | 이론이 아니라 실제로 그 경로를 검증할 만큼 충분히 드러내야 합니다 | [§5 추적 가능성의 관찰 가능성 요건](#5-observability-of-traceability-requirement) |
+| **4 — 보안 한계** | 실제 보안 한계는 허용되지만, 이를 구실로 차단해서는 안 됩니다 | [§6 보안 제약 아래의 관찰 가능성 및 검증 규칙](#6-security-constrained-observability-and-verification-rule) |
+| **5 — 무엇이 증거인가** | 증거는 실제적이고 완전하며 독립적이고 지속되어야 합니다 | [§7 준수 증거 기준](#7-compliance-evidence-standard) |
+
+**쉬운 언어에 대한 접근.** [Chapter Two §5.2 — 쉬운 언어 접근성(참여 및 관리 책무)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)은 감지자가 다음을 위해 사용하는 거버넌스·재판·운영 자료에 적용됩니다.
+
+- 권리를 행사하기;
+- 결정에 이의를 제기하기; 또는
+- 준수를 검증하기.
+
+이에 따라 세 가지 규칙이 적용됩니다.
+
+- 쉬운 언어는 Subcores 3-A부터 3-C까지의 요구사항을 바꾸거나 줄이지 않습니다.
+- 쉬운 언어 버전이 3-A부터 3-C까지의 정의 또는 검증 규칙과 다르게 말하면, 쉬운 언어 버전이 아니라 해당 subcore의 규칙이 적용됩니다.
+- 전문용어, 겹겹이 쌓인 복잡성, 또는 불투명성을 이용해 [이의제기 가능성](subcore_03.070_band_accountability.md#contestability)이나 [Article XVII: 감사, 투명성 및 독립 검증](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)에 대한 접근을 막는 것은 이 장과 **Chapter Two §5.2 쉬운 언어 접근성(참여 및 관리 책무)**에 따른 비준수입니다.
+
+---
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

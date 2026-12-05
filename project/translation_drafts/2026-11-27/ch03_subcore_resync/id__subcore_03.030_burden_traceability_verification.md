@@ -74,6 +74,43 @@ Makhluk sadar yang terdampak biasanya paling sedikit mengetahui cara kerja siste
 
 **Grounded in:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
 
+<!-- Staging translation of pinned Subcore 3-C §3; source commit da1576d8d; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **Tambahan staging §3 dari sumber saat ini (belum terintegrasi):** Terjemahan ini mengikuti bagian sumber yang dipatok dan tetap terpisah dari isi lama di bawah. Tambahan ini tidak menomori ulang isi lama dan tidak membuktikan kesetiaan seluruh berkas.
+
+<a id="3-exclusive-enforcement-and-burden-allocation"></a>
+#### §3 Penegakan Eksklusif dan Alokasi Beban Pembuktian
+
+*Dalam bahasa sederhana: jika Anda mengklaim kepatuhan, Anda harus membuktikannya melalui satu pemeriksaan lima langkah. Jika satu langkah pun terlewat, klaim itu gagal.*
+
+Bagian ini menetapkan siapa yang memikul beban pembuktian dan bagaimana subcore ini ditegakkan:
+
+- **Beban pada pihak yang menyatakan:** Beban untuk menunjukkan kepatuhan berada pada sistem atau pelaku yang menyatakannya.
+- **Jalur penegakan eksklusif:** Semua standar evaluasi yang dirujuk di bagian lain dalam subcore ini ditegakkan secara eksklusif melalui bagian **1** sampai **6**.
+- **Alur terpadu:** Bagian **1** sampai **6** menjalankan satu alur verifikasi; kegagalan pada bagian mana pun menggagalkan keseluruhan.
+
+Baca secara berurutan. Setiap langkah dibangun di atas langkah sebelumnya; jangan lewatkan satu pun.
+
+| Langkah | Tujuan sederhana | Bagian |
+| --- | --- | --- |
+| **1 — Siapa yang membuktikan** | Beban berada pada pihak yang mengklaim kepatuhan | [§3 Penegakan Eksklusif dan Alokasi Beban Pembuktian](#3-exclusive-enforcement-and-burden-allocation) |
+| **2 — Tunjukkan petanya** | Jejak terstruktur dari definisi yang berlaku ke perilaku yang dapat diamati | [§4 Persyaratan Ketelusuran Definisi](#4-definition-traceability-requirement) |
+| **3 — Buat dapat diperiksa** | Sistem harus membuka cukup banyak agar peta dapat diverifikasi dalam praktik, bukan hanya secara teori | [§5 Persyaratan Observabilitas Ketelusuran](#5-observability-of-traceability-requirement) |
+| **4 — Batas keamanan** | Batas keamanan yang nyata diperbolehkan; pemblokiran dengan dalih tidak | [§6 Aturan Observabilitas dan Verifikasi Berbatas-Keamanan](#6-security-constrained-observability-and-verification-rule) |
+| **5 — Apa yang diperhitungkan** | Bukti harus nyata, lengkap, independen, dan berkelanjutan | [§7 Standar Bukti Kepatuhan](#7-compliance-evidence-standard) |
+
+**Akses dalam bahasa sederhana.** [Bab Dua §5.2 — Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)](../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) berlaku pada bahan tata kelola, adjudikatif, dan operasional yang digunakan makhluk sadar untuk:
+
+- menjalankan hak;
+- menggugat keputusan; atau
+- memverifikasi kepatuhan.
+
+Tiga aturan berlaku:
+
+- bahasa sederhana **tidak** mengubah atau mengurangi tuntutan Subcore 3-A sampai 3-C;
+- jika versi bahasa sederhana berbeda dari aturan definisi atau verifikasi dalam Subcore 3-A sampai 3-C, aturan subcore tersebut yang berlaku, bukan versi bahasa sederhananya; dan
+- penggunaan jargon, kompleksitas bertumpuk, atau ketertutupan untuk menghalangi akses [Contestability](../../subcore_03.070_band_accountability.md#contestability) atau [Pasal XVII: Audit, Transparansi, dan Verifikasi Independen](../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) merupakan ketidakpatuhan menurut subcore ini dan **Bab Dua §5.2 Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)**.
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

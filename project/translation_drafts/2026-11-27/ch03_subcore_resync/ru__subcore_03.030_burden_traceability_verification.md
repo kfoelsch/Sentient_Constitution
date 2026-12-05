@@ -74,6 +74,44 @@ Draft provenance
 
 **Grounded in:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
 
+
+<!-- Staging translation of pinned Subcore 3-C §3; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #3-exclusive-enforcement-and-burden-allocation; AI-assisted; unreviewed. -->
+
+> **Стадированное добавление §3 из текущего источника (пока не интегрировано):** этот перевод остается отдельным от неизмененного прежнего текста. Он не перенумеровывает этот текст и не подтверждает точность всего файла.
+
+<a id="3-exclusive-enforcement-and-burden-allocation"></a>
+#### §3 Исключительное применение и распределение бремени доказывания
+
+*Простыми словами: тот, кто заявляет о соответствии требованиям, должен доказать это посредством единой проверки из пяти этапов. Если любой этап не пройден, заявление не подтверждается.*
+
+В этом разделе указано, кто несет бремя доказывания и как обеспечивается исполнение настоящей главы:
+
+- **Бремя заявителя:** бремя доказывания соответствия лежит на системе или субъекте, который заявляет о соответствии.
+- **Исключительный порядок исполнения:** все стандарты оценки, на которые ссылаются в других частях этой главы, применяются исключительно через разделы **1**–**6** этой главы.
+- **Единый процесс:** разделы **1**–**6** образуют единый процесс проверки; провал любого раздела означает провал всего процесса.
+
+Читайте по порядку. Каждый этап основывается на предыдущем; не пропускайте ни один.
+
+| Этап | Простая задача | Раздел |
+| --- | --- | --- |
+| **1 — Кто доказывает** | Бремя лежит на том, кто заявляет о соответствии | [§3 Исключительное применение и распределение бремени доказывания](#3-exclusive-enforcement-and-burden-allocation) |
+| **2 — Покажите карту** | Структурированная прослеживаемость от применимых определений к наблюдаемому поведению | [§4 Требование прослеживаемости определений](#4-definition-traceability-requirement) |
+| **3 — Сделайте проверяемым** | Системы должны раскрывать достаточно сведений, чтобы эту карту можно было проверить на практике, а не только в теории | [§5 Требование наблюдаемости прослеживаемости](#5-observability-of-traceability-requirement) |
+| **4 — Ограничения безопасности** | Реальные ограничения безопасности допустимы; блокировать проверку под предлогом нельзя | [§6 Правило наблюдаемости и проверки с учетом ограничений безопасности](#6-security-constrained-observability-and-verification-rule) |
+| **5 — Что считается доказательством** | Доказательства должны быть реальными, полными, независимыми и непрерывными | [§7 Стандарт доказательств соответствия](#7-compliance-evidence-standard) |
+
+**Доступность простого языка.** [Глава вторая §5.2 — Доступность простого языка (обязанность участия и ответственного управления)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) распространяется на управленческие, судебные и операционные материалы, которыми сентенты пользуются, чтобы:
+
+- осуществлять права;
+- оспаривать решения; или
+- проверять соответствие.
+
+Из этого следуют три правила:
+
+- простой язык **не** меняет и не снижает требования Subcores 3-A–3-C;
+- если версия простым языком отличается от определений или правил проверки в Subcores 3-A–3-C, применяются правила этих сабкоров, а не версия простым языком; и
+- использование жаргона, нагромождения сложности или непрозрачности для блокирования [оспоримости](subcore_03.070_band_accountability.md#contestability) или доступа к [Статье XVII: Аудит, прозрачность и независимая проверка](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) является несоблюдением требований настоящей главы и **Главы второй §5.2 — Доступность простого языка (обязанность участия и ответственного управления)**.
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

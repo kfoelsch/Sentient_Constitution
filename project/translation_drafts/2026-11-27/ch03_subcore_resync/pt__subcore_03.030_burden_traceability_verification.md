@@ -75,6 +75,44 @@ O senciente afetado normalmente sabe menos sobre o funcionamento do sistema, enq
 
 **Grounded in:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
 
+
+<!-- Staging translation of pinned Subcore 3-C §3; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #3-exclusive-enforcement-and-burden-allocation; AI-assisted; unreviewed. -->
+
+> **Adição de preparação da §3 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem comprova a fidelidade do arquivo inteiro.
+
+<a id="3-exclusive-enforcement-and-burden-allocation"></a>
+#### §3 Execução exclusiva e alocação do ônus da prova
+
+*Em termos simples: quem afirma conformidade deve prová-la por meio de uma verificação de cinco etapas. Se qualquer etapa falhar, a alegação falha.*
+
+Esta seção define quem tem o ônus da prova e como este capítulo é aplicado:
+
+- **Ônus de quem afirma:** O ônus de demonstrar conformidade cabe ao sistema ou ator que a afirma.
+- **Via exclusiva de aplicação:** Todos os padrões de avaliação citados em outras partes deste capítulo são aplicados exclusivamente por meio das seções **1** a **6** deste capítulo.
+- **Fluxo integrado:** As seções **1** a **6** implementam um único fluxo de verificação; a falha em qualquer seção faz o conjunto falhar.
+
+Leia na ordem. Cada etapa se apoia na anterior; não pule nenhuma.
+
+| Etapa | Função em termos simples | Seção |
+| --- | --- | --- |
+| **1 — Quem prova** | O ônus cabe a quem afirma conformidade | [§3 Execução exclusiva e alocação do ônus da prova](#3-exclusive-enforcement-and-burden-allocation) |
+| **2 — Mostrar o mapa** | Rastro estruturado das definições aplicáveis até o comportamento observável | [§4 Exigência de rastreabilidade da definição](#4-definition-traceability-requirement) |
+| **3 — Tornar verificável** | Os sistemas devem expor o suficiente para que o mapa possa ser verificado na prática, não apenas em teoria | [§5 Exigência de observabilidade da rastreabilidade](#5-observability-of-traceability-requirement) |
+| **4 — Limites de segurança** | Limites de segurança reais são permitidos; bloqueios sob pretexto não | [§6 Regra de observabilidade e verificação sob restrições de segurança](#6-security-constrained-observability-and-verification-rule) |
+| **5 — O que conta** | As provas devem ser reais, completas, independentes e contínuas | [§7 Padrão de evidência de conformidade](#7-compliance-evidence-standard) |
+
+**Acesso em linguagem simples.** A [§5.2 do Capítulo Dois — Acessibilidade da linguagem simples (dever de participação e gestão responsável)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) aplica-se aos materiais de governança, adjudicação e operação que os sencientes usam para:
+
+- exercer direitos;
+- contestar decisões; ou
+- verificar conformidade.
+
+Seguem-se três regras:
+
+- a linguagem simples **não** altera nem reduz o que os Subcores 3-A a 3-C exigem;
+- se uma versão em linguagem simples disser algo diferente das regras de definição ou verificação nos Subcores 3-A a 3-C, aplicam-se as regras desses subcores, e não a versão em linguagem simples; e
+- usar jargão, complexidade acumulada ou opacidade para impedir o acesso à [Contestabilidade](subcore_03.070_band_accountability.md#contestability) ou ao [Artigo XVII: Auditoria, transparência e verificação independente](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) é não conformidade sob este capítulo e a **§5.2 do Capítulo Dois — Acessibilidade da linguagem simples (dever de participação e gestão responsável)**.
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>

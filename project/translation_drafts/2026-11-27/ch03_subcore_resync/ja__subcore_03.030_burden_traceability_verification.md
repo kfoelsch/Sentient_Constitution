@@ -74,6 +74,43 @@ Draft provenance
 
 **Grounded in:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
 
+<!-- Staging translation of pinned Subcore 3-C §3; source commit da1576d8d; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+
+> **現行ソース§3のステージング訳（未統合）：** 固定したソースのこの節を訳したもの。下の旧本文とは別に置き、旧本文の番号を変更せず、ファイル全体の忠実性を示すものではない。
+
+<a id="3-exclusive-enforcement-and-burden-allocation"></a>
+#### §3 排他的執行と立証責任の配分
+
+*平易に言えば：遵守を主張するなら、一つの五段階の確認を通じてそれを立証しなければならない。どれか一段階でも欠ければ、その主張は失敗する。*
+
+本節は、立証責任を誰が負うか、また本サブコアをどのように執行するかを定める。
+
+- **主張者の負担：** 遵守を立証する負担は、それを主張するシステムまたは行為者が負う。
+- **排他的な執行経路：** 本サブコアの他の箇所で参照されるすべての評価基準は、本サブコアの**第1節から第6節**を通じてのみ執行される。
+- **統合された手順：** **第1節から第6節**は一つの検証手順を構成し、いずれかの節で失敗すれば全体が失敗する。
+
+順に読むこと。各段階は前の段階を踏まえて進むため、飛ばしてはならない。
+
+| 段階 | 平易な説明 | 節 |
+| --- | --- | --- |
+| **1 — 誰が立証するか** | 遵守を主張する者が立証責任を負う | [§3 排他的執行と立証責任の配分](#3-exclusive-enforcement-and-burden-allocation) |
+| **2 — 地図を示す** | 適用される定義から観察可能な行動までの構造化されたトレース | [§4 定義の追跡可能性要件](#4-definition-traceability-requirement) |
+| **3 — 検証可能にする** | 理論上だけでなく、実際に地図を検証できるだけの情報をシステムが開示する | [§5 追跡可能性の観測可能性要件](#5-observability-of-traceability-requirement) |
+| **4 — セキュリティ上の制限** | 実際のセキュリティ上の制限は認められるが、口実による遮断は認められない | [§6 セキュリティ制約下の観測可能性および検証の規則](#6-security-constrained-observability-and-verification-rule) |
+| **5 — 何が証拠となるか** | 証拠は実在し、完全で、独立しており、継続していなければならない | [§7 遵守証拠の基準](#7-compliance-evidence-standard) |
+
+**平易な言葉へのアクセス。** [第二章 §5.2 — 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）](../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)は、感知者が次の目的で使う統治、裁定、運用上の資料に適用される。
+
+- 権利を行使すること。
+- 決定に異議を申し立てること。
+- 遵守を検証すること。
+
+次の三つの規則が適用される。
+
+- 平易な言葉は、Subcore 3-Aから3-Cが求める内容を**変更も縮減もしない**。
+- 平易な言葉の版がSubcore 3-Aから3-Cの定義または検証の規則と異なる内容を述べる場合は、平易な言葉の版ではなく、当該サブコアの規則が適用される。
+- 専門用語、複雑さの積み重ね、または不透明さを使って[争訟可能性](../../subcore_03.070_band_accountability.md#contestability)または[第XVII条：監査、透明性、独立検証](../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)へのアクセスを妨げることは、本サブコアおよび**第二章 §5.2 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）**に基づく不遵守である。
+
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
