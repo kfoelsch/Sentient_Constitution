@@ -24,6 +24,13 @@ the operative text or is the canonical owner ("Operative threshold-setting rules
 are rules, not pointers, and stay. So does a whole item labeled "Canonical owner:", which assigns
 custody clause by clause.
 
+* **A where-label or "sets out" pointer (since move 1290):** a body label such as "Where the rules
+  live:", "Where the detail lives:", "Where the working details belong:", or "Detailed rules:",
+  whatever it names, and a sentence whose subject is a link to another document that only "sets
+  out how" or "sets out in full" something. A subcore or chapter pointer goes in the Trace "Read
+  with" line; an item that states custody or a duty keeps its text under a label that names its
+  rule.
+
 Also allowed: a "Worked examples" line. It points to illustrations (CJS-14.105 vignettes and the
 like) that add no rule, and the house style keeps it in the body beside the rule it illustrates.
 
@@ -61,8 +68,20 @@ BASELINE_NAME = "implementation_prose"
 ID_RE = re.compile(r"\b(?:CJS|CS|CI|CF)-\d+\.\d+")
 LABEL_RE = re.compile(
     r"^(\s*)(?:[-*+] )?(?:\*\*|\*)?"
-    r"(?:Implementation\b[^:\n]{0,40}|Where the (?:practical |detailed )?(?:details|rules) live\b[^:\n]{0,20}):"
+    r"(?:Implementation\b[^:\n]{0,40}):"
 )
+# A label whose only job is to say where rules or details are kept (move 1290). Flagged whether it
+# names an implementation file, a subcore, or a chapter: a pointer goes in the Trace "Read with"
+# line or the Implementation widget, and an item that states custody or a duty is labeled by its rule.
+WHERE_LABEL_RE = re.compile(
+    r"^\s*(?:[-*+] )?\*\*(?:Where the (?:practical |detailed |working )?(?:rules?|details?)\b[^:*\n]{0,30}"
+    r"|Detailed rules)\s*:\*\*",
+    re.IGNORECASE,
+)
+# A sentence whose subject is a link to another document and whose verb only says that document
+# "sets out how" or "sets out in full" something (move 1290). "This section sets out how…" is not
+# a pointer and does not match.
+SETS_OUT_RE = re.compile(r"^\s*(?:[-*+] )?\[[^\]]+\]\([^)#][^)]*\)[^.;]{0,120}?\bsets? out (?:in full|how)\b")
 WORKED_EXAMPLES_RE = re.compile(r"^\s*(?:[-*+] )?\*?Worked examples?\b", re.IGNORECASE)
 CUSTODY_ITEM_RE = re.compile(r"^\s*(?:[-*+] )?\*\*Canonical owner\b", re.IGNORECASE)
 POINTER_RE = re.compile(
@@ -98,7 +117,14 @@ class Finding:
 
     def format(self) -> str:
         preview = self.text if len(self.text) <= 140 else self.text[:137] + "..."
-        if self.kind == "label":
+        if self.kind == "where-label":
+            why = ("a body label says only where rules or details live; put a pure pointer in the Trace "
+                   "'Read with' line (subcore or chapter) or the Implementation widget (CI, CS, CJS, CF), and "
+                   "label an item that states custody or a duty by what it rules")
+        elif self.kind == "sets-out":
+            why = ("a sentence only says another document sets out how something works; put the pointer in "
+                   "the Trace 'Read with' line or the Implementation widget")
+        elif self.kind == "label":
             why = ("a body item labeled 'Implementation…' names an implementation file; list the file in the "
                    "unit's Implementation widget or inline line and keep only the rule in the body")
         else:
@@ -165,6 +191,13 @@ def scan_text(rel: str, text: str) -> list[Finding]:
         if ID_RE.search(" ".join(block)):
             findings.append(Finding(rel, idx + 1, "label", line.strip()))
             label_rows.update(rows)
+    for idx, line in lines:
+        if WHERE_LABEL_RE.match(line):
+            findings.append(Finding(rel, idx + 1, "where-label", line.strip()))
+            continue
+        if SETS_OUT_RE.match(line) and not RULE_WORDS_RE.search(line):
+            findings.append(Finding(rel, idx + 1, "sets-out", line.strip()))
+            continue
     for idx, line in lines:
         if idx in label_rows or not ID_RE.search(line) or WORKED_EXAMPLES_RE.match(line) or CUSTODY_ITEM_RE.match(line):
             continue

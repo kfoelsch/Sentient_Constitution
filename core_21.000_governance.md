@@ -324,7 +324,7 @@ Forums judge the very authorities that govern, so those authorities must not get
 **Authorization** works in practice only when a culture of integrity stands behind it:
 
 - **Many organizations together:** where governance is shared across a federation or several organizations, their integrity is judged by the **Chapter Three** definitions and designated implementation text.
-- **Where the details live:** the day-to-day methods, indicators, and procedures for checking integrity, accountability pathways, and how each organization behaves belong in designated implementation text. They must be applied under the traceability, observability, and verification requirements of [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md).
+- **Day-to-day methods:** the day-to-day methods, indicators, and procedures for checking integrity, accountability pathways, and how each organization behaves belong in designated implementation text. They must be applied under the traceability, observability, and verification requirements of [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md).
 - **No visible integrity, no presumed legitimacy:** for a public decision with materially high impact, a claim of legitimacy under [§3 Authorization and Legitimacy of Governing Authority](#3-authorization-and-legitimacy-of-governing-authority) is presumed to fall short when integrity cannot be observed.
 
 ### 5. Strategy, Stewardship Direction, and Ecosystem Value (Non-Corporate)

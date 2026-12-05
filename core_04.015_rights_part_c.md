@@ -1080,8 +1080,6 @@ Each may be required only where all of the following hold:
 
 **Limits:** the party that imposes the requirement must prove that it is justified, meaning that a risk finding supports it and nothing lighter would work. The sentient who must hold the license or clearance never has to prove that it is unneeded. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
 
-**Where the rules live:** [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) sets out in full the risk finding, the Avoidable Burden test, how the decision is made, how a license or clearance is earned and used, and the safeguards.
-
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 
 <details>

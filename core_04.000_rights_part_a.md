@@ -579,7 +579,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 </details>
 
-**Where the practical details live:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+**Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
 #### Article II-A: Material Stewardship and Lifecycle Honesty
 <details>

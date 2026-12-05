@@ -735,7 +735,10 @@ For stewards and operators under the [Two Constitutional Aims](core_00.000_pream
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [§19.1.5 Constitutional Outcome Claims Discipline](#1915-constitutional-outcome-claims-discipline) (*outcome claims may not rest on symbolic participation*).
+- Read with:
+  - [§19.1.5 Constitutional Outcome Claims Discipline](#1915-constitutional-outcome-claims-discipline) (*outcome claims may not rest on symbolic participation*);
+  - [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) for authorized roles, competency, and paths into work that actually matters for stewards and operators; and
+  - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) for the principle-layer picture of hands-on work and community competence.
 </details>
 
 <br>
@@ -744,12 +747,7 @@ Implementation: [Critical System Stewardship](corpus_systems/cs_21.305_critical_
 
 *In plain terms: sentients who run shared systems need real jobs with real skill and real say — not titles, suggestion boxes, or committees that cannot change anything. How those jobs are defined, who can grow into them, and how they are held to account is spelled out later. This subsection only says what those paths have to do: they have to make participation real, and the more that is actually at stake, the more real they have to be.*
 
-**Where the detail lives:**
-
-- [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) for authorized roles, competency, and paths into work that actually matters for stewards and operators; and
-- [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) for the principle-layer picture of hands-on work and community competence.
-
-Those paths:
+Role-depth and material-responsibility paths:
 
 - **Must do:** support [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), which means affected sentients can actually act, not just be consulted. Advance the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) by strengthening the **participation** and **accountability** legs of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): a real say, and real answerability. Scale the effort to the [material stake](core_00.000_preamble.md#material-stake).
 - **Must not:** treat **symbolic** participation — a title, a suggestion box, or an advisory seat with no effect — as a **substitute** for **consequential** duty where impact requires the latter.

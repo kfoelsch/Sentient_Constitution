@@ -26,10 +26,10 @@ class ImplementationProseTests(unittest.TestCase):
 
     def test_where_the_details_live_list_after_a_blank_line_fails(self):
         body = f"### Article XX: A\n\n**Where the details live:** These put this Article into practice:\n\n- {CS}; and\n- {CI}.\n"
-        self.assertEqual(kinds(body), [(3, "label")])
+        self.assertEqual(kinds(body), [(3, "where-label")])
 
-    def test_label_without_a_file_passes(self):
-        body = "### Article XX: A\n\n**Where the details live:** Subcore 8-A and the implementation text listed for this Article.\n"
+    def test_rule_label_without_a_file_passes(self):
+        body = "### Article XX: A\n\n**No narrowing:** Subcore 8-A and the implementation text listed for this Article cannot narrow it.\n"
         self.assertEqual(kinds(body), [])
 
     def test_pointer_sentences_fail(self):
@@ -52,6 +52,20 @@ class ImplementationProseTests(unittest.TestCase):
                          f"- **Canonical owner:** the process is in Subcore 8-B; the record contents live in {CI}."):
             with self.subTest(sentence=sentence):
                 self.assertEqual(kinds(f"## 5. S\n\n{sentence}\n"), [])
+
+    def test_where_labels_fail_whatever_they_name(self):
+        for label in ("**Where the rules live:** [Subcore 11-A §4.5](subcore_11.010_x.md#45) sets out the rules.",
+                      "- **Where the detail lives:**", "**Where the practical details live:** left to adopted text.",
+                      "- **Where the working details belong:** in adopting documents.", "**Detailed rules:** see Subcore 8-A."):
+            with self.subTest(label=label):
+                self.assertEqual(kinds(f"## 5. S\n\n{label}\n"), [(3, "where-label")])
+
+    def test_sets_out_pointer_fails_but_self_description_and_rules_pass(self):
+        self.assertEqual(kinds("## 5. S\n\n- [Chapter Twenty-One §6.1](core_21.000_g.md#61) sets out how this works in practice.\n"),
+                         [(3, "sets-out")])
+        self.assertEqual(kinds("## 5. S\n\nThis subsection sets out how forums handle risk:\n"), [])
+        self.assertEqual(kinds("## 5. S\n\n[Subcore 8-A](subcore_08.010_x.md#a) sets out how classes are set, and it may not narrow this Article.\n"), [])
+        self.assertEqual(kinds("## 5. S\n\n- **No narrowing:** [Subcore 8-A](subcore_08.010_x.md#a) cannot narrow the floors set here.\n"), [])
 
     def test_rules_naming_a_file_pass(self):
         for sentence in (f"Measures are governed by {CS}.", f"A dispute goes first to {CI}.",
