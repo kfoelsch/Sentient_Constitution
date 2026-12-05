@@ -814,21 +814,8 @@ Every sentient has the right to form and run institutions and enterprises, which
 **Protections on all three gates:**
 
 - **What stays open:**
-  - **Others are free:** a gate never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
-    - forming or running it;
-    - joining or working in it; or
-    - being served by it.
-
-    This does not protect helping a locked sentient form a successor.
-  - **Forming stays open:** subject to **Article XIII-B** (*Institutional Formation and Business Creation*), a gate never bars forming an Operating Party that:
-    - is not a successor;
-    - no lock on an Operating Party reaches; and
-    - a Risk Authority Standing Lock does not bar the sentient from forming.
-
-    Forming one does not lift a gate.
-  - **Services go on, with one exception:**
-    - **If the Operating Party is not dissolved:** it goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This includes one under an Anti-Constitutional Trust Lock: a new lawful holder is enough for it to go on, although the lock still bars what its gated pathway names.
-    - **If the Operating Party is dissolved:** while its lock stands, it does not go on, under any holder or interim steward. The receiver or successor that its dissolution order names may carry its services forward.
+  - others' freedom to form, run, join, work in, and be served by an Operating Party, and the sentient's own right to form one that is not a successor, as **Article XIII-B** (*Institutional Formation and Business Creation*) states under [*What a gate leaves open*](#what-a-gate-leaves-open); and
+  - the services an Operating Party gives, as [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) states.
 - **What a gate may not do:**
   - **Reach too far:** apart from forming a successor, and apart from a Risk Authority Standing Lock, which reaches the positions and activity it names in any Operating Party, a gate on a sentient reaches only authority held through:
     - the institution or enterprise concerned, or another one that the lock names;
@@ -924,6 +911,22 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
   - the recertification wait in **Article XIII-C** (*Recertification for New Material Authority*); and
   - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
+
+<a id="what-a-gate-leaves-open"></a>
+**What a gate leaves open:**
+
+- **Others are free:** a gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*) never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
+  - forming or running it;
+  - joining or working in it; or
+  - being served by it.
+
+  This does not protect helping a locked sentient form a successor ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)).
+- **Forming stays open:** subject to the authentic-formation condition above, a gate never bars forming an Operating Party that:
+  - is not a successor;
+  - no lock on an Operating Party reaches; and
+  - a Risk Authority Standing Lock does not bar the sentient from forming.
+
+  Forming one does not lift a gate.
 
 **Related rights and implementation:**
 

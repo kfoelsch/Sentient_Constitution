@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **486** of **762** headings carry a gloss (64%).
+Coverage: **487** of **763** headings carry a gloss (64%).
 
 ## Contents
 
@@ -32,7 +32,7 @@ Coverage: **486** of **762** headings carry a gloss (64%).
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
 - [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (5/6 glossed)
-- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (44/52 glossed)
+- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (45/53 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
@@ -2896,7 +2896,7 @@ a competency bar is the published standard for a gated pathway. Competency clear
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
-Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 44/52 headings glossed
+Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 45/53 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3026,7 +3026,7 @@ once a lock is needed under [§3.2 Prevention — General Standing Locks](../../
 
 ##### 4.1 Definition and Attachment
 
-every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, limits on keeping a sentient away from particular settings or sentients, and a test for which look-alike bodies count as successors. Special violation rules and special locks use all of them.
+every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, limits on keeping a sentient away from particular settings or sentients, a test for which look-alike bodies count as successors, and a rule that services others depend on go on. Special violation rules and special locks use all of them.
 
 [Source](../../core_12.000_violation_consequences.md#41-definition-and-attachment)
 
@@ -3071,6 +3071,12 @@ special violation rules and special locks use these same parts and cannot fall b
 a lock cannot be escaped by setting up a look-alike. An Operating Party that carries on the locked authority, or is held open for the locked sentient, is a successor and the lock reaches it. Being in the same trade or hiring former colleagues is not enough.
 
 [Source](../../core_12.000_violation_consequences.md#417-successors)
+
+###### 4.1.8 Continuity of Services
+
+a lock keeps a sentient or an Operating Party out of the authority it names, but the services others depend on go on, unless the Operating Party has been dissolved.
+
+[Source](../../core_12.000_violation_consequences.md#418-continuity-of-services)
 
 ##### 4.2 Proportionality and Calibration
 

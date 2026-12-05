@@ -414,17 +414,18 @@ Design a lock in this order:
 <a id="41-definition-and-attachment"></a>
 #### 4.1 Definition and Attachment
 
-*In plain terms: every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, limits on keeping a sentient away from particular settings or sentients, and a test for which look-alike bodies count as successors. Special violation rules and special locks use all of them.*
+*In plain terms: every lock is built from the same parts: fields the integration record must state, a verified violation finding to attach to, two risk qualifiers, a list of things it never cuts off, limits on keeping a sentient away from particular settings or sentients, a test for which look-alike bodies count as successors, and a rule that services others depend on go on. Special violation rules and special locks use all of them.*
 
-This subsection has seven parts:
+This subsection has eight parts:
 
 - [§4.1.1 Attachment Fields](#411-attachment-fields);
 - [§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to);
 - [§4.1.3 Risk Qualifiers](#413-risk-qualifiers);
 - [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict);
 - [§4.1.5 Separation Limits](#415-separation-limits);
-- [§4.1.6 Carry-through to Special Rules and Special Locks](#416-carry-through-to-special-rules-and-special-locks); and
-- [§4.1.7 Successors](#417-successors).
+- [§4.1.6 Carry-through to Special Rules and Special Locks](#416-carry-through-to-special-rules-and-special-locks);
+- [§4.1.7 Successors](#417-successors); and
+- [§4.1.8 Continuity of Services](#418-continuity-of-services).
 
 <a id="411-attachment-fields"></a>
 ##### 4.1.1 Attachment Fields
@@ -531,6 +532,16 @@ This test applies wherever a lock, or a gate or limit on a lock, speaks of a suc
 - **Forming one despite the lock:** this is evasion of the lock, with the consequences in [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). The successor is not closed for that reason.
 - **Forming one before the lock:** forming a successor after the sentient has notice of the case that leads to the lock counts as forming it despite the lock, once the lock attaches.
 - **Helping a locked sentient form one:** anyone who knowingly forms a successor for a locked sentient evades the lock too. So does anyone who forms one for the sentient knowing of the case that leads to the lock, once the lock attaches.
+
+<a id="418-continuity-of-services"></a>
+##### 4.1.8 Continuity of Services
+
+*In plain terms: a lock keeps a sentient or an Operating Party out of the authority it names, but the services others depend on go on, unless the Operating Party has been dissolved.*
+
+Where a lock or an Interim Hold bars a sentient from authority in an Operating Party, or a lock sits on the Operating Party itself, its services go on, with one exception:
+
+- **If the Operating Party is not dissolved:** it goes on under another lawful holder. If there is none and others depend on it, the forum names an interim steward. This includes one under an Anti-Constitutional Trust Lock: a new lawful holder is enough for it to go on, although the lock still bars what its gated pathway names.
+- **If the Operating Party is dissolved:** while its lock ([§4.5.6 Dissolution Reformation Lock](#456-dissolution-reformation-lock)) stands, it does not go on, under any holder or interim steward. The receiver or successor that its dissolution order names may carry its services forward.
 
 <a id="42-proportionality-and-calibration"></a>
 #### 4.2 Proportionality and Calibration
