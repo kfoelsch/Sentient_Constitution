@@ -1608,7 +1608,7 @@ every sentient may gather, associate, and act together — in physical, digital,
 
 ##### Article XII-B: Non-Imposition and Consent in Association
 
-no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
+no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
 
 [Source](../../core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association)
 

@@ -1015,7 +1015,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - **In scope:** Agreement to participation, data use, handling, or ongoing association that presupposes [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) for that decision and that is:
     - informed and voluntary for the specific decision;
     - made among options that are distinct from each other and meaningful;
-    - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits; and
+    - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits, except that leaving an association is governed by the freedom to leave in [**Article XII-B**](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), which has no feasibility limit; and
     - documented or observable to the degree required by impact and [dependency](subcore_03.075_band_continuity.md#dependency).
   - **Out of scope:**
     - mere awareness without agreement;

@@ -614,13 +614,12 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 - [Harm](subcore_03.070_band_accountability.md#harm) · [O](subcore_03.070_band_accountability.md#harm) · [M](subcore_03.070_band_accountability.md#harm-a) · [A](subcore_03.070_band_accountability.md#harm-a) · [C](subcore_03.070_band_accountability.md#harm-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Feasibility](subcore_03.070_band_accountability.md#feasibility) · [O](subcore_03.070_band_accountability.md#feasibility) · [M](subcore_03.070_band_accountability.md#feasibility-a) · [A](subcore_03.070_band_accountability.md#feasibility-a) · [C](subcore_03.070_band_accountability.md#feasibility-c)
 
 </details>
 
 <br>
 
-*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
+*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
 
 This Article sets out the floors for non-imposition and consent in association:
 
@@ -639,8 +638,11 @@ This Article sets out the floors for non-imposition and consent in association:
   - It scales to **Materiality**, dependency, and role.
 - **Informed consent in association:** All cooperative ventures — economic, social, or creative — must be entered into through informed and voluntary consent for the specific association.
   - The terms of conjoined efforts must be transparent and auditable.
-  - Participation must remain revocable without unjustified penalty where **Feasibility** permits under **Chapter Three**.
-- **No surrender of rights through general terms:** No system or institution may require a sentient to give up or waive a right as part of its general terms of service, user agreement, or similar standard terms, or as the price of using it.
+- **Freedom to leave:** A sentient may leave any association, group, or cooperative venture they belong to, formal or informal, whether or not it has written terms. No association may be formed or run so that its members cannot leave.
+  - Leaving may not be met with retaliation, loss of rights, or penalties beyond settling obligations fairly incurred before leaving.
+  - Leaving does not end duties owed to dependents under **Article VIII** (*Family, Care, and Developing Sentients*), or the duties of an office until it is handed over.
+  - Where leaving an association also means leaving a system, **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) applies.
+- **No surrender of rights through general terms:** No system, institution, or association may require a sentient to give up or waive a right as part of its general terms of service, user agreement, membership rules, or similar standard terms, or as the price of using it or belonging to it.
   - Accepting those terms is not consent to the surrender. Licensing or sharing something of one's own needs its own separate, informed consent under **Chapter Three** (*Consent*), not bundled with access.
   - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Four §6.2](core_24.000_expansion_supremacy.md#62-preserved-internal-review-pathways) (*Preserved Internal Review Pathways*) and may be anti-constitutional misconduct under [Subcore 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (*Rights-Floor Waivers and Unconstitutional Contract Terms*).
 
