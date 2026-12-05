@@ -233,10 +233,6 @@
     {
       "name": "practice review interval",
       "owner": "Subcore 11-A §4.5"
-    },
-    {
-      "name": "practice review grace period",
-      "owner": "Subcore 11-A §4.5"
     }
   ],
   "scaled_windows": [

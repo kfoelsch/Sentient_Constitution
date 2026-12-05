@@ -832,6 +832,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
 **Windows for particular steps:**
 
 - **Default window:** A required step that states no window of its own takes the default window under [Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window). In this chapter's terms, that is the Tier C window above for a step not directly about a System or an Institution.
+- **Missed window:** a missed window never ends a protection or grants an approval by default. It is escalated, published, and answered for under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and the **Overrun review** above and [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule) carry it out.
 - **Restore-challenge after emergency containment:** The same outer bounds are the default windows for restoring notice and challenge after an emergency measure under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) that deferred them.
   - The window runs from the start of the measure, or from when notice or challenge was deferred, whichever is earlier.
   - Emergency deferral of notice or challenge is **Tier A** unless a documented lower-urgency showing is recorded and accepted by the independent reviewer inside the prompt-review window; without that acceptance the Tier A window applies, and a continuation is likewise decided by that reviewer.

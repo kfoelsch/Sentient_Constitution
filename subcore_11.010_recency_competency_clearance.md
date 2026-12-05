@@ -205,8 +205,12 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
   - The Public Risk Office makes the risk finding, and the technical forum sets the competence criteria and the practice level. Neither issues clearances, decides individual cases, or decides how much risk is tolerable.
 - **Reviewed regularly:**
   - Each finding, and each requirement adopted on it, carries a published review date within the **practice review interval**: no more than three years after the finding for a license and no more than five years for a clearance. Implementation text may set shorter cycles, scaled to the harm.
-  - At each review the Public Risk Office renews, changes, or withdraws its finding. The requirement ends at its review unless the office has renewed its finding and the adopting body has renewed the requirement on it, so a missed review ends the requirement rather than extending it.
-  - One exception: where the review of an act listed for an essential service (as *Issuer of last resort* below defines it) is missed, the requirement continues for a **practice review grace period** of ninety days, and the office completes the review within it. The requirement ends when the grace period ends without a renewed finding.
+  - At each review the Public Risk Office renews, changes, or withdraws its finding, and the adopting body renews, lowers, or ends the requirement on it. A withdrawn finding ends the requirement.
+  - **Missed review:** a missed review never ends or lowers the requirement, and never renews it by default ([Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
+    - the requirement stays as it stands, and any sentient bound by it may challenge it meanwhile;
+    - the review goes at once to the backup forum, which orders the office to finish it by a new date within the Tier C outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), or has it done by another Public Risk Office shared under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*);
+    - any affected sentient, including one who must hold the license or clearance, may send it there; and
+    - the miss is published, and where neglect or other misconduct is found, standing consequences follow for the office and its responsible role holders.
   - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
   - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
 
@@ -230,7 +234,7 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
   - A learner may act under a supervisor who holds the license or clearance.
   - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
   - A decision runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
-  - The requirement ends at its review unless the office renews its finding and the Avoidable Burden showing is made again on it (*Reviewed regularly* above). The review results are published.
+  - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it (*Reviewed regularly* above). The review results are published.
 
 **Safeguards:**
 

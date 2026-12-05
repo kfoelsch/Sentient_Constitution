@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T21:56:44+00:00",
+  "generated_at": "2026-12-05T22:25:54+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -152,26 +152,27 @@
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {
-      "total_lines": 1362,
+      "total_lines": 1422,
       "sections": [
-        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1362,"anchor":null},
-        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":668,"anchor":"#15-stewardship-in-depth"},
-        {"header":"15.1 Distributed Understanding","level":4,"line_start":210,"line_end":284,"anchor":"#151-distributed-understanding"},
-        {"header":"15.2 Institutional Development","level":4,"line_start":285,"line_end":366,"anchor":"#152-institutional-development"},
-        {"header":"15.3 Openness Aspiration","level":4,"line_start":367,"line_end":437,"anchor":"#153-openness-aspiration"},
-        {"header":"15.4 Document at Action","level":4,"line_start":438,"line_end":520,"anchor":"#154-document-at-action"},
-        {"header":"15.5 Automation","level":4,"line_start":521,"line_end":622,"anchor":"#155-automation"},
-        {"header":"15.5.1 Parallelization","level":5,"line_start":575,"line_end":597,"anchor":"#1551-parallelization"},
-        {"header":"15.5.2 Design for Parallelization","level":5,"line_start":598,"line_end":622,"anchor":"#1552-design-for-parallelization"},
-        {"header":"15.6 Default Window","level":4,"line_start":623,"line_end":668,"anchor":"#156-default-window"},
-        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":669,"line_end":1362,"anchor":"#16-consequential-stewardship-the-steward-role"},
-        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":779,"line_end":854,"anchor":"#161-shared-stewardship-standard"},
-        {"header":"16.2 Alignment under Pressure","level":4,"line_start":855,"line_end":922,"anchor":"#162-alignment-under-pressure"},
-        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":923,"line_end":994,"anchor":"#163-role-scoped-observability"},
-        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":995,"line_end":1125,"anchor":"#164-aligned-self-organization"},
-        {"header":"16.5 Duty to Resist","level":4,"line_start":1126,"line_end":1217,"anchor":"#165-duty-to-resist"},
-        {"header":"16.6 Portable Competence","level":4,"line_start":1218,"line_end":1305,"anchor":"#166-portable-competence"},
-        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1306,"line_end":1362,"anchor":null}
+        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1422,"anchor":null},
+        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":728,"anchor":"#15-stewardship-in-depth"},
+        {"header":"15.1 Distributed Understanding","level":4,"line_start":211,"line_end":285,"anchor":"#151-distributed-understanding"},
+        {"header":"15.2 Institutional Development","level":4,"line_start":286,"line_end":367,"anchor":"#152-institutional-development"},
+        {"header":"15.3 Openness Aspiration","level":4,"line_start":368,"line_end":438,"anchor":"#153-openness-aspiration"},
+        {"header":"15.4 Document at Action","level":4,"line_start":439,"line_end":521,"anchor":"#154-document-at-action"},
+        {"header":"15.5 Automation","level":4,"line_start":522,"line_end":623,"anchor":"#155-automation"},
+        {"header":"15.5.1 Parallelization","level":5,"line_start":576,"line_end":598,"anchor":"#1551-parallelization"},
+        {"header":"15.5.2 Design for Parallelization","level":5,"line_start":599,"line_end":623,"anchor":"#1552-design-for-parallelization"},
+        {"header":"15.6 Default Window","level":4,"line_start":624,"line_end":669,"anchor":"#156-default-window"},
+        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":670,"line_end":728,"anchor":"#157-missed-windows-escalate"},
+        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":729,"line_end":1422,"anchor":"#16-consequential-stewardship-the-steward-role"},
+        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":839,"line_end":914,"anchor":"#161-shared-stewardship-standard"},
+        {"header":"16.2 Alignment under Pressure","level":4,"line_start":915,"line_end":982,"anchor":"#162-alignment-under-pressure"},
+        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":983,"line_end":1054,"anchor":"#163-role-scoped-observability"},
+        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1055,"line_end":1185,"anchor":"#164-aligned-self-organization"},
+        {"header":"16.5 Duty to Resist","level":4,"line_start":1186,"line_end":1277,"anchor":"#165-duty-to-resist"},
+        {"header":"16.6 Portable Competence","level":4,"line_start":1278,"line_end":1365,"anchor":"#166-portable-competence"},
+        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1366,"line_end":1422,"anchor":null}
       ]
     },
     "core_02.050_governance_incentive_application.md": {
@@ -740,9 +741,9 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 983,
+      "total_lines": 984,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":983,"anchor":null},
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":984,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":81,"line_end":109,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
         {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":408,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
@@ -765,9 +766,9 @@
         {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":627,"line_end":692,"anchor":null},
         {"header":"Referral Distinguished from Expansion","level":4,"line_start":693,"line_end":700,"anchor":null},
         {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":701,"line_end":709,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":931,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
-        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":889,"line_end":931,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":932,"line_end":983,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":932,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":890,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":933,"line_end":984,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -2187,18 +2188,18 @@
       ]
     },
     "subcore_11.010_recency_competency_clearance.md": {
-      "total_lines": 247,
+      "total_lines": 251,
       "sections": [
-        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":247,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
+        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":251,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":23,"line_end":45,"anchor":null},
         {"header":"3. Currentness Calculation","level":3,"line_start":46,"line_end":83,"anchor":"#3-currentness-calculation"},
-        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":84,"line_end":247,"anchor":"#4-competency-bars-and-clearances-in-detail"},
+        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":84,"line_end":251,"anchor":"#4-competency-bars-and-clearances-in-detail"},
         {"header":"4.1 What a Bar Requires","level":4,"line_start":97,"line_end":118,"anchor":"#41-what-a-bar-requires"},
         {"header":"4.2 Guarding against Gatekeeping","level":4,"line_start":119,"line_end":143,"anchor":"#42-guarding-against-gatekeeping"},
         {"header":"4.3 Continuity, Retesting, and Capacity Change","level":4,"line_start":144,"line_end":158,"anchor":"#43-continuity-retesting-and-capacity-change"},
         {"header":"4.4 What the Clearance Record Must Say","level":4,"line_start":159,"line_end":176,"anchor":"#44-what-the-clearance-record-must-say"},
-        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":177,"line_end":247,"anchor":"#45-practice-licenses-and-practice-clearances"}
+        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":177,"line_end":251,"anchor":"#45-practice-licenses-and-practice-clearances"}
       ]
     },
     "subcore_12.010_special_locks.md": {

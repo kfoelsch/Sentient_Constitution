@@ -72,7 +72,8 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
   - [§15.3 Openness aspiration](#153-openness-aspiration) ·
   - [§15.4 Document at action](#154-document-at-action) (*the act makes its own Act Record*) ·
   - [§15.5 Automation](#155-automation) (*routine determinate steps done by the system; independent steps run in parallel where no one is unduly burdened*) ·
-  - [§15.6 Default window](#156-default-window) (*a required step with no window of its own is still timed*).
+  - [§15.6 Default window](#156-default-window) (*a required step with no window of its own is still timed*) ·
+  - [§15.7 Missed windows escalate](#157-missed-windows-escalate) (*a missed window never ends a protection or grants an approval; it escalates, and those responsible answer for it*).
 - Read with:
   - [§16 Consequential Stewardship](#16-consequential-stewardship-the-steward-role) (*the steward role itself — promoted to its own section; carries Pillar 1's hands-on operation, maintenance, oversight, and improvement duties, plus
   - [§16.1](#161-shared-stewardship-standard),
@@ -664,6 +665,65 @@ This principle does not:
 
 - **Set the numbers:** The windows themselves stay in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and the stage-target tables it points to.
 - **Make speed the goal:** Efficiency is not raw speed ([§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)). A step that needs care is given the time that care needs, inside its window.
+
+<a id="157-missed-windows-escalate"></a>
+#### 15.7 Missed Windows Escalate
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§15.6 Default Window](#156-default-window) (*every required step has a window*); [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no duty ends because no one checked it), **accountability** leg (those who miss a window answer for it), and **timeliness** leg (a missed window is acted on at once);
+  - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (*how a restriction ends*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+- Downstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*overrun review and backup routing*); [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines); [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*a missed license review*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) · [O](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) · [M](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) · [O](subcore_03.075_band_continuity.md#avoidable-burden) · [M](subcore_03.075_band_continuity.md#avoidable-burden-a) · [A](subcore_03.075_band_continuity.md#avoidable-burden-a) · [C](subcore_03.075_band_continuity.md#avoidable-burden-c)
+
+</details>
+
+<br>
+
+*In plain terms: a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing.*
+
+**Missed windows escalate** is the rule that a body's failure to act on time is a failure to be corrected, never a decision. It binds every body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
+
+**What a missed window never does:**
+
+- **Ends no protection:** missing the window for a review, finding, or renewal never ends a requirement, protection, or duty that exists to protect sentients from harm, and never lowers it.
+- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves.
+
+**What follows instead:**
+
+- **What stands keeps standing:** the requirement, protection, or duty stays as it was until the review, finding, or decision is made, unless the backup below decides otherwise.
+- **Escalated at once:** the matter goes to the backup that the governing rule names. Where it names none, it goes to the backup forum under [Chapter Seventeen §5 Backup Routing under the Anti-Self-Judging Rule](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup begins within the Tier A intake target and finishes within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), unless the governing rule sets a window for it. The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
+- **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any body that oversees the late one, may send the matter to the backup.
+- **Published:** each missed window is logged as a defect of the body that missed it, with its reasons, and published.
+- **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the body and for the role holders responsible for the miss:
+  - the violation is assessed on their standing under [Chapter Ten](core_10.000_standing_assessment.md#chapter-ten-standing-assessment) (*Standing Assessment*), with neglect treated as a real duty failure under [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect);
+  - a lock may follow under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks);
+  - where an oversight or enforcement authority misses a window knowingly, recklessly, corruptly, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct); and
+  - a miss despite reasonable care is an honest error, and is not a violation by the role holder.
+- **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
+- **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
+
+**Windows that protect a sentient:** some windows exist so that delay cannot be used against a sentient. These keep their effect when a body misses them, and the miss is still escalated, published, and answered for as above:
+
+- **Measures against a named sentient:** an Interim Hold, an emergency measure, or another restriction placed on a named sentient before a decision about them ends when its window ends, as its governing rule provides.
+- **Extraordinary powers:** an emergency declaration, an emergency substitution, or another power that lapses unless confirmed or renewed lapses on time, because silence never approves.
+- **Delay is not a ban:** where a rule lets a sentient go ahead when a body misses its window, so that delay cannot become a refusal, the sentient may go ahead. Silence still does not clear what is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm.
+
+This principle does not:
+
+- **Freeze a restriction for good:** a requirement that stays in force after a missed review is still bound by [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). The escalated review decides it, and any sentient bound by it may challenge it meanwhile.
+- **Lengthen a window:** it adds no time to any window, and a body that misses one gains nothing by it.
 
 <a id="16-consequential-stewardship-the-steward-role"></a>
 ### 16. Consequential Stewardship: The Steward Role

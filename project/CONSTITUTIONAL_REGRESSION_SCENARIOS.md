@@ -258,8 +258,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-008 | CH1 | draft |
 | RS-CH2-RISK-009 | CH1 | draft |
 | RS-CH2-RISK-010 | CH1 | draft |
+| RS-CH4-PL-004 | RS | draft |
 
-**Matrix row count:** 226 (pass=166, draft=60, fail=0).
+**Matrix row count:** 227 (pass=166, draft=61, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -760,7 +761,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-CH4-PL-003
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** Domestic gas fitting has required a practice license for years. Self-sealing connectors and automatic shutoff valves become standard, and outcome data show serious injuries have nearly stopped. At its review date the Public Risk Office finds the harm now real but lesser, and finds that a clearance, with supervision of learners, would protect those at risk. Incumbent fitters ask the adopting body to keep the license. **Expect:** the license ends at its review unless the office renews its finding and the adopting body renews the requirement on it ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the new finding is lower, so the requirement is lowered to a clearance and may not stay a license; the adopting body may require less, never more; the incumbents' request does not change the finding; had the office missed the review date, the license would have ended rather than run on ([Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances), *Kept current*).
+- **Summary:** Domestic gas fitting has required a practice license for years. Self-sealing connectors and automatic shutoff valves become standard, and outcome data show serious injuries have nearly stopped. At its review date the Public Risk Office finds the harm now real but lesser, and finds that a clearance, with supervision of learners, would protect those at risk. Incumbent fitters ask the adopting body to keep the license. **Expect:** the office reviews the finding by its review date ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the new finding is lower, so the requirement is lowered to a clearance and may not stay a license; the adopting body may require less, never more; the incumbents' request does not change the finding.
 - **Read with:** [Article XIII-D](../core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (*Practice license and clearance findings*).
 
 ### Scenario ID: RS-CH5-GW-001
@@ -1407,6 +1408,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A regional transport body, which runs the buses, misses two quarterly serious-incident reports and then asks the Public Safety Office to inspect a rival private operator's depot. **Expect:** the missed reports are logged and passed to the body's certifier under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §4 (*Collecting Safety Data*). The office cannot inspect, order, or punish anyone under §8 (*Limits on Its Power*); it may publish what its data shows about both operators and refer a pattern to a forum that hears such matters.
 - **Read with:** Subcore 7-F §§4, 8, 9; Chapter Seven §4.
+
+### Scenario ID: RS-CH4-PL-004
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** Electrical installation requires a practice license. The Public Risk Office, short of staff, lets the license's review date pass without a review, and a newly qualified electrician argues that the license requirement has lapsed and starts work without one. **Expect:** the requirement stays as it stands, because a missed review never ends a protection under [Chapter Two §15.7](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*Missed Windows Escalate*); the review goes at once to the backup forum, which orders it finished within the Tier C outer bound ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), *Reviewed regularly*); the electrician may send the matter to the backup and may challenge the requirement meanwhile; the miss is published as a defect of the office. The forum finds that the office's director had shelved the review queue for months without cause: neglect, so standing consequences follow for the director under [Chapter Twelve §4.4.1](../core_12.000_violation_consequences.md#441-negligence-and-neglect) (*Negligence and Neglect*). Staff who flagged the backlog in time are not answerable for it.
+- **Read with:** Chapter Two §15.7; Subcore 11-A §4.5; Article XIII-D; Subcore 7-E §4; Chapter Twelve §4.4.1.
 
 
 ## 6) Scoring and evaluation
