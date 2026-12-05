@@ -1322,6 +1322,7 @@ Examples: `**Article XIX-C** (*Verification Accessibility*)`; `**Article XXIX-C*
 - **{title}** — text after the first colon in the owning heading in `core_06.0*_rights_part_*.md` (`### Article III: …` or `#### Article III-A: …`). Do not repeat the word *Article* inside the parentheses.
 - **Combined labels** (`**Article VII-A / VII-B**`): gloss each part, separated by `/`: `(*Self-Ownership of Body* / *Self-Ownership of Mind*)`.
 - **Plural cites (REF-ARTICLES-LIST).** A cite that names several Articles uses the same format for each one: bold the label and follow it with its title, with *Articles* written once before the first: `**Articles VI-A** (*Dignity and Equal Moral Standing*) and **VI-C** (*Nondiscrimination*)`. Not `Articles VI-A and VI-C`, `**Articles VI-A** and **VI-C**`, or `**Articles VI-A and VI-C**`. A span (`**Articles I–V**`, `**Articles III-A** through **III-F**`, `**Articles II-A** to **II-F**`) names a range, not a single Article, and needs no title; an Article listed beside a span still does (`**Articles I–IV** and **VI** (*Equal Basic Rights*)`). A plural cite inside a bold run-in label is part of that label and is left as written.
+- **Mermaid diagrams:** a label inside a ` ```mermaid ` fence is not body prose. Mermaid draws it as raw text, so bold and italic marks would show as asterisks. Write `Article {label} · {title}` without marks; the audit does not read these lines.
 - **Markdown links:** put the gloss on the same mention, after the link: `[Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*)`.
 - **The right title.** The title is the one in the cited label's own heading. A gloss that is another Article's title (`**V-B** (*Resource Allocation, Dependencies, and Ecosystem Funding*)`, Article V's title) is an error.
 - **One title per cite.** Never repeat the title after the cite or its link (`**Article V-B** (*Title*) (*Title*)`). Write the cite itself in bold (`**Article V-B**`), not italic (`*Article V-B*`) or bold-italic.
@@ -1918,5 +1919,14 @@ Committed on branch `work`.
 - **Left as they were:** translations, translation drafts, the archive, evidence, and historical migration tools. Dated records keep their labels; only their link targets changed.
 
 **Effect on a rule:** none. No Article is renumbered, and no duty, authority, threshold, interval, or scope changes. Chapter Four now has six parts, and the Part letters C–E and three file names change. Committed on branch `work`.
+
+**One thousand two hundred and sixtieth move (Chapter Four Part diagrams: plain Article labels, last box centered; REF-ARTICLES-GLOSS skips Mermaid blocks; 2026-12-05; layout only).** Decision (custodian, asked in session: "There are a bunch of minor formatting issues in the diagram in part C now, including the last box not being centered horizontally. We have this, for example: \"**Article XV** (*Non-Capture, Influence, and Anti-Corruption Safeguards*)\", which has visible *s to the viewer. Please fix."). Mermaid draws node and subgraph labels as raw text, so the bold and italic marks that `tools/apply_article_cite_gloss.py` had added to the Article boxes showed as literal asterisks, and each box repeated its title (`**Article XV** (*Title*) · Title`).
+
+**What changed:**
+- **All six Chapter Four part diagrams** (`core_04.000` to `core_04.040`): each Article box now reads `Article XV · Title`, and a subgraph that holds one Article is titled `Article XV`, as the two-Article rows are titled `Articles XIII–XIV`. Parts A–F carried the same marks, so all six are fixed.
+- **Last box centered** in Parts B, C, and F: the invisible link to the lone last box now comes from both boxes above it (`C3 & C4 ~~~ C5`), as Parts A and E already did. Checked by rendering every diagram before and after with Mermaid 11: the lone box now sits at the middle of the grid.
+- **Audit taught the legitimate use (AUDIT-SCOPE-01):** `tools/apply_article_cite_gloss.py` no longer glosses or reports lines inside a ` ```mermaid ` fence, because a diagram label is not a prose cite and its box already gives the title. A test for this is added to `tools/test_apply_article_cite_gloss.py`, and the REF-ARTICLES-GLOSS rule gains a *Mermaid diagrams* bullet saying so.
+
+**Effect on a rule:** REF-ARTICLES-GLOSS no longer reaches Mermaid diagram labels (a narrower scope for the audit; prose cites are unchanged). No duty, authority, threshold, clock, or scope in the corpus changes. Committed on branch `work`.
 
 **Next file:** [README.md](README.md)

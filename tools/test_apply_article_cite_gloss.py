@@ -158,6 +158,16 @@ class CheckFileTests(unittest.TestCase):
     def test_headings_are_not_flagged(self) -> None:
         self.assertEqual(self._kinds("#### Article V-B: Cross-System Fairness and Sustainability\n"), [])
 
+    def test_mermaid_labels_are_not_glossed(self) -> None:
+        text = (
+            "```mermaid\n"
+            "flowchart TB\n"
+            '    C5["Article V-B · Cross-System Fairness"]\n'
+            "```\n"
+            "Article V-B applies.\n"
+        )
+        self.assertEqual(self._kinds(text), [(5, "bare")])
+
 
 if __name__ == "__main__":
     unittest.main()

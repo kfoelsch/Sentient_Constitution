@@ -281,6 +281,29 @@ def fix_wrong_titles(line: str, titles: dict[str, str]) -> str:
 
 GENERATED_LABEL_ROW_RE = re.compile(r"^\|\s*(?:CS|CI|CJS|CF)-\d+[A-Za-z]?(?:\.\d+)*:")
 GLOSS_SPAN_RE = re.compile(r"\(\*.*?\*\)")
+# A Mermaid diagram is not prose: its node labels are drawn as raw text, so a
+# gloss there shows literal asterisks. Lines inside a ```mermaid fence are
+# neither glossed nor reported; the box already names the Article and its title.
+MERMAID_OPEN_RE = re.compile(r"^\s*```+\s*mermaid\b")
+FENCE_RE = re.compile(r"^\s*```")
+
+
+def mermaid_line_flags(lines: list[str]) -> list[bool]:
+    """Return one flag per line: True for a line inside a ```mermaid fence."""
+    flags: list[bool] = []
+    inside = False
+    for line in lines:
+        if inside:
+            flags.append(True)
+            if FENCE_RE.match(line):
+                inside = False
+            continue
+        if MERMAID_OPEN_RE.match(line):
+            inside = True
+            flags.append(True)
+            continue
+        flags.append(False)
+    return flags
 
 
 def gloss_line(line: str, titles: dict[str, str]) -> str:
@@ -314,8 +337,8 @@ def process_file(path: pathlib.Path, titles: dict[str, str], dry_run: bool) -> i
     lines = path.read_text(encoding="utf-8").splitlines()
     changed = 0
     out: list[str] = []
-    for line in lines:
-        if HEADING_RE.match(line):
+    for line, in_mermaid in zip(lines, mermaid_line_flags(lines)):
+        if in_mermaid or HEADING_RE.match(line):
             out.append(line)
             continue
         new_line = gloss_line(line, titles)
@@ -339,10 +362,11 @@ def check_file(
     cite whose named Articles lack titles), or ``bare``.
     """
     findings: list[tuple[int, str, str]] = []
-    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for number, (line, in_mermaid) in enumerate(zip(lines, mermaid_line_flags(lines)), 1):
         if only_lines is not None and number not in only_lines:
             continue
-        if HEADING_RE.match(line):
+        if in_mermaid or HEADING_RE.match(line):
             continue
         new_line = gloss_line(line, titles)
         if new_line == line:

@@ -50,16 +50,16 @@ flowchart TB
     subgraph Dgrid[" "]
         direction TB
         subgraph Drow1["Articles XXIX–XXX"]
-            D1["**Article XXIX** (*Timely Retrospective Review and Restorative Alignment*) · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
-            D2["**Article XXX** (*Constitutional Evolution and Non-Entrenchment*) · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
+            D1["Article XXIX · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
+            D2["Article XXX · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
         end
-        subgraph Drow2["**Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*)"]
-            D3["**Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*) · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
+        subgraph Drow2["Article XXXI"]
+            D3["Article XXXI · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
         end
     end
     %% Invisible links force a two-wide grid: each link puts its target one level down.
     D0 ~~~ D1 & D2
-    D1 ~~~ D3
+    D1 & D2 ~~~ D3
     style Dgrid fill:none,stroke:none
     style Drow1 fill:none,stroke:none
     style Drow2 fill:none,stroke:none
