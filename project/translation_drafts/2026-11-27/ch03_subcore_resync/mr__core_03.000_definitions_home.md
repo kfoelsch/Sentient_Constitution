@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; pinned commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed; unintegrated; partial; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### स्टेजिंग भर — §1 उद्देश, भूमिका आणि व्याप्ती
+
+*सोप्या भाषेत: हा अध्याय शब्दकोश आहे. प्रत्येक परिभाषित संज्ञेची एकच अधिकृत जागा असते; पुढील अध्याय त्या संज्ञा लागू करतात, त्यांची गुपचूप नव्याने व्याख्या करत नाहीत.*
+
+**उद्देश:** अधिकार-साखळी व अंतर्गत श्रेणीक्रम आणि कॉर्पस यांसह प्रत्येक मूलभूत संज्ञेचा अर्थ काय आहे आणि तिची एकमेव अधिकृत जागा कुठे आहे, याचे उत्तर अध्याय तीन देतो (**§2**).
+
+**भूमिका:** हा अध्याय व्याख्या-साखळीतील नामकरणाचा स्तर आहे. इतर स्तर ज्या संज्ञांवर काम करतात त्या येथे असतात.
+
+- या अध्यायाचे उपकोर यंत्रणा पुरवतात; हा अध्याय त्या यंत्रणा निश्चित मानतो.
+  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) प्रत्येक व्याख्या कशी बांधली जाते हे सांगतो.
+  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) लागू व्याख्या पूर्ण न करणे म्हणजे काय हे सांगतो.
+  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) अनुपालन कोणी सिद्ध करायचे आणि कसे हे सांगतो.
+- Subcore 3-D ते 3-O प्रत्येक व्याख्या पूर्ण स्वरूपात ठेवतात: प्रत्येक उद्दिष्ट आणि टेट्रॅडच्या प्रत्येक पायासाठी एक शीर्ष-व्याख्या फाइल (3-D ते 3-I), आणि प्रत्येक पट्ट्यासाठी एक पट्टा-व्याख्या फाइल (3-J ते 3-O). त्या [दिशादर्शकात](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) सूचीबद्ध आहेत. हा अध्याय त्यांचा आढावा देतो.
+- पुढील अध्याय आणि अंमलबजावणी मजकूर **§2** मधील नियमानुसार अध्याय तीनमधील संज्ञा लागू करतात.
+- [अध्याय चार](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) अधिकारांचा मूलभूत स्तर मांडतो. अधिकारांसाठी तो वाचा; अर्थलक्षण, लेखापरीक्षण आणि निवाड्यात संज्ञांचा नेमका अर्थ समजण्यासाठी येथे परत या.
+
+अध्याय तीनमधील व्याख्या लागू केल्यानंतर दुसरा कोणताही अध्याय ती कशी पूर्ण करतो, हे दोन नियम ठरवतात:
+
+- स्वतंत्र व्याख्या लागू केल्यावर तिचे अस्तित्व-विषयक, मापन, मूल्यांकन आणि अनुपालन हे सर्व भाग पूर्णपणे पूर्ण केले पाहिजेत (**§3**); आणि
+- अवलंबित समूहातील सदस्य एकत्र पूर्ण केले पाहिजेत; कोणताही सदस्य उरलेल्या सदस्यांना वगळण्याचा शॉर्टकट ठरत नाही (**§4**).
+
+**अध्यायाची व्याप्ती:** या अध्यायात पुढील बाबी येतात:
+
+- प्रमाणित अधिकृत जागा आणि पुनरावृत्ती-निषेधाचा नियम (**§2**);
+- स्वतंत्र व्याख्यांचे नियम (**§3**) आणि अवलंबित समूहांचे नियम (**§4**);
+- प्रत्येक हमीसाठी एका ओळीत सांगितलेले व्याख्या आणि पुरावे कसे कार्य करतात; संपूर्ण नियम अध्यायाच्या उपकोर फाइल्समध्ये आहेत (**§5**);
+- प्रत्येक व्याख्या कुठे सापडते हे सांगणारी अक्षरानुक्रमित सूची असलेला दिशादर्शक आणि व्याख्या-नकाशा (**§6**); आणि
+- प्रत्येक व्याख्येची रचना दाखवणारी दोन संपूर्ण उदाहरणे: एक स्वतंत्र व्याख्या आणि एक अवलंबित समूह (**§7**, अध्यायाचा शेवटचा विभाग).
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### स्टेजिंग भर — §2 व्याख्यांची एकच अधिकृत जागा का असावी

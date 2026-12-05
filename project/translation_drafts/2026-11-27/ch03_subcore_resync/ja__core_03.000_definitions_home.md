@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### ステージング追加 — §1 目的、役割、範囲
+
+*平易に言えば、この章は辞書です。定義された用語にはそれぞれ公式の本拠が一つあります。後の章はその用語を適用しますが、ひそかに再定義しません。*
+
+**目的：** 第三章は、基礎となる各用語の意味を明らかにします。これには権限スタックと内部階層、そしてコーパスが含まれます。また、それぞれに一つだけある公式の本拠がどこかを示します（**第2節**）。
+
+**役割：** この章は定義スタックの命名層であり、他の層が扱う用語を収めます。
+
+- この章のサブコアが仕組みを定め、この章はそれを確定したものとして扱います。
+  - [Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) は、各定義がどのように構成されるかを示します。
+  - [Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) は、適用される定義に従わないとはどういうことかを示します。
+  - [Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) は、誰がどのように遵守を証明しなければならないかを示します。
+- Subcore 3-D から 3-O は各定義の全文を収めます。各目的とテトラッドの脚には一つの頂点ファイル（3-D から 3-I）があり、各帯には一つの帯ファイル（3-J から 3-O）があります。これらは[羅針盤](#6-compass-and-definition-map)に列挙されています。この章はその概要です。
+- 後の章と実施文書は、第2節の規則に従って第三章の用語を適用します。
+- [第四章](../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)は権利の最低基準を定めます。権利そのものを読むために同章を読み、その後、解釈、監査、裁定における用語の正確な意味を確認するためにここへ戻ります。
+
+別の章が第三章の定義を呼び出したときに、どのように満たすかを定める規則は二つあります。
+
+- 独立定義は、いったん呼び出されたら、存在論、測定、評価、遵守の各部分をすべて満たさなければなりません（**第3節**）。
+- 依存クラスターの構成員は全て一緒に満たさなければならず、どの構成員も他を省く近道にはなりません（**第4節**）。
+
+**章の範囲：** この章は次を扱います。
+
+- 正規の本拠と重複を認めない規則（**第2節**）。
+- 独立定義（**第3節**）と依存クラスター（**第4節**）の規則。
+- 定義と証明の働きについて、各保証を一行で示します。詳細な規則はこの章のサブコアファイルにあります（**第5節**）。
+- 定義の所在を示すアルファベット順ディレクトリを含む羅針盤と定義マップ（**第6節**）。
+- 定義の構造の例として、独立定義一つと依存クラスター一つを全文で示します（**第7節**。この節で章を閉じます）。
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### ステージング追加 — §2 定義に唯一の本拠が必要な理由

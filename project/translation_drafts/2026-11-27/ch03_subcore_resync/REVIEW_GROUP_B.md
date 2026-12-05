@@ -105,3 +105,8 @@ Added a staging translation of pinned source §7, “Compliance Evidence Standar
 ### Additive translation of pinned Subcore 3-C §8 — Group B
 
 Added a staging translation of pinned source §8, “Relationship to System Alignment Certification,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#8-relationship-to-system-alignment-certification`, base commit `da1576d8d`, and SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The additions preserve legacy content and are separately labeled as AI-assisted, unintegrated, unreviewed staging text, not ready for synchronization. This completes additive draft coverage of current source §§1–8 for this six-locale pair only; it does not reconcile the legacy body, headings, links, or directory, and it is not a fidelity or fluent review.
+
+
+### Additive translation of pinned Chapter Three definitions-home §1 — Group B
+
+Added a staging translation of pinned `core_03.000_definitions_home.md` §1, “Purpose, Role, and Scope,” to the six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#1-purpose-role-and-scope`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. The additions precede the existing §2 staging block and preserve the legacy body. They remain AI-assisted, unreviewed, partial staging text, not ready for synchronization; current §§3–7, the legacy body, headings, links, and destination-aware reconciliation remain outstanding.

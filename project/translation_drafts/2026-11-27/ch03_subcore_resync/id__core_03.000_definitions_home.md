@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### Tambahan staging — §1 Tujuan, Peran, dan Cakupan
+
+*Dalam bahasa sederhana: bab ini adalah kamus. Setiap istilah yang didefinisikan memiliki satu tempat resmi; bab-bab berikutnya menerapkan istilah itu, bukan diam-diam mendefinisikannya ulang.*
+
+**Tujuan:** Bab Tiga menjawab apa arti setiap istilah dasar, termasuk Tumpukan Wewenang dan Hierarki Internal serta Korpus, dan di mana satu tempat resminya (**bagian 2**).
+
+**Peran:** Bab ini adalah lapisan penamaan dalam tumpukan definisi dan memuat istilah yang digunakan lapisan lainnya:
+
+- Subcore bab ini menyediakan mekanismenya, yang dianggap tetap oleh bab ini:
+  - [Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) menjelaskan bagaimana setiap definisi dibangun;
+  - [Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) menjelaskan arti kegagalan memenuhi definisi yang berlaku; dan
+  - [Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) menjelaskan siapa yang harus membuktikan kepatuhan, dan bagaimana.
+- Subcore 3-D sampai 3-O memuat setiap definisi secara lengkap: satu berkas tujuan untuk setiap tujuan dan kaki (3-D sampai 3-I) serta satu berkas pita untuk setiap pita (3-J sampai 3-O), yang tercantum dalam [kompas](../../core_03.000_definitions_home.md#6-compass-and-definition-map). Bab ini adalah ikhtisarnya.
+- Bab-bab berikutnya dan teks implementasi menerapkan istilah Bab Tiga menurut aturan di **bagian 2**.
+- [Bab Empat](../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) memuat Lantai Hak. Bacalah untuk hak-haknya, lalu kembali ke sini untuk ketepatan istilah dalam penafsiran, audit, dan ajudikasi.
+
+Dua aturan mengatur cara bab lain memenuhi suatu definisi Bab Tiga setelah memanggilnya:
+
+- definisi mandiri, setelah dipanggil, dipenuhi sepenuhnya pada bagian Ontologis, Pengukuran, Penilaian, dan Kepatuhannya (**bagian 3**); dan
+- anggota suatu klaster dependen dipenuhi bersama-sama, dan tidak ada anggota yang menjadi jalan pintas untuk menghindari yang lain (**bagian 4**).
+
+**Cakupan bab:** Bab ini mencakup:
+
+- tempat kanonik dan aturan tanpa duplikasi (**bagian 2**);
+- aturan untuk definisi mandiri (**bagian 3**) dan klaster dependen (**bagian 4**);
+- cara kerja definisi dan pembuktian, dinyatakan sebagai satu baris untuk tiap jaminan, dengan aturan lengkap dalam berkas subcore bab ini (**bagian 5**);
+- kompas dan peta definisi, beserta direktori alfabetis yang menunjukkan tempat tiap definisi (**bagian 6**); dan
+- dua definisi lengkap—satu definisi mandiri dan satu klaster dependen—ditampilkan sebagai contoh lengkap struktur setiap definisi (**bagian 7**, yang menutup bab ini).
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### Tambahan staging — §2 Mengapa Definisi Memiliki Satu Rumah

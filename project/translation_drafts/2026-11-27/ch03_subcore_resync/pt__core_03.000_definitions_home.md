@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of pinned current source §1. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="1-purpose-role-and-scope"></a>
+### Adição de staging — §1 Finalidade, papel e escopo
+
+*Em termos simples: este capítulo é o dicionário. Cada termo definido tem um único lugar oficial; os capítulos seguintes aplicam esses termos, não os redefinem às escondidas.*
+
+**Finalidade:** O Capítulo Três responde o que significa cada termo fundamental — inclusive a Pilha de Autoridade e Hierarquia Interna e o Corpus — e onde fica seu único lugar oficial (**seção 2**).
+
+**Papel:** O capítulo é a camada de nomenclatura da pilha de definições e contém os termos sobre os quais as demais camadas trabalham:
+
+- O subcore do capítulo fornece a mecânica, que este capítulo toma como fixa:
+  - [Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) diz como cada definição é estruturada;
+  - [Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) diz o que significa não cumprir uma definição aplicável; e
+  - [Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) diz quem deve provar a conformidade e como.
+- Os Subcores 3-D a 3-O contêm integralmente todas as definições: um arquivo de ápice para cada objetivo e perna (3-D a 3-I), e um arquivo de faixa para cada faixa (3-J a 3-O), relacionados na [bússola](../../core_03.000_definitions_home.md#6-compass-and-definition-map). Este capítulo é a visão geral.
+- Os capítulos posteriores e os textos de implementação aplicam os termos do Capítulo Três conforme a regra da **seção 2**.
+- O [Capítulo Quatro](../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) contém o Piso de Direitos. Leia-o para conhecer os direitos e depois volte a este capítulo para a precisão dos termos na interpretação, auditoria e adjudicação.
+
+Duas regras determinam como outro capítulo satisfaz uma definição do Capítulo Três depois de invocá-la:
+
+- uma definição independente, uma vez invocada, é satisfeita por inteiro em suas partes Ontológica, de Mensuração, de Avaliação e de Conformidade (**seção 3**); e
+- os membros de um agrupamento dependente são satisfeitos em conjunto, e nenhum membro serve de atalho para os demais (**seção 4**).
+
+**Escopo do capítulo:** O capítulo abrange:
+
+- o lugar canônico e a regra contra duplicação (**seção 2**);
+- as regras para definições independentes (**seção 3**) e para agrupamentos dependentes (**seção 4**);
+- como definições e prova se articulam, resumido em uma linha para cada garantia, com as regras completas nos arquivos de subcore do capítulo (**seção 5**);
+- a bússola e o mapa de definições, com seu diretório alfabético que indica onde cada definição se encontra (**seção 6**); e
+- duas definições completas — uma independente e um agrupamento dependente — apresentadas como exemplos integrais da estrutura de cada definição (**seção 7**, que encerra o capítulo).
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### Adição de staging — §2 Por que as definições têm um único lugar oficial

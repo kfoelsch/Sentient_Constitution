@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; pinned commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed; unintegrated; partial; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### 스테이징 추가 — §1 목적, 역할 및 범위
+
+*쉽게 말해: 이 장은 사전이다. 정의된 모든 용어에는 하나의 공식 본거지가 있으며, 뒤의 장들은 그 용어를 적용하되 조용히 다시 정의하지 않는다.*
+
+**목적:** 제3장은 권한 스택과 내부 위계, 코퍼스를 포함한 각 기초 용어의 의미와 공식 본거지가 어디인지 답한다 (**§2**).
+
+**역할:** 이 장은 정의 스택의 명명 계층으로서 다른 계층이 다루는 용어들을 보유한다.
+
+- 이 장의 하위 코어는 정의가 어떻게 구성되는지에 관한 메커니즘을 제공하며, 이 장은 그 메커니즘을 고정된 것으로 받아들인다.
+  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 모든 정의가 어떻게 구성되는지 말한다.
+  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)는 적용되는 정의를 충족하지 못한다는 것이 무엇인지 말한다.
+  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)는 누가 준수를 입증해야 하는지와 그 방법을 말한다.
+- Subcore 3-D부터 3-O까지는 모든 정의의 전체 내용을 담는다. 각 목적과 테트라드 다리마다 하나의 정점 파일(3-D부터 3-I까지), 각 밴드마다 하나의 밴드 파일(3-J부터 3-O까지)이 있으며, [나침반](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)에 나열되어 있다. 이 장은 그 개요다.
+- 뒤의 장들과 이행 문서는 **§2**의 규칙에 따라 제3장의 용어를 적용한다.
+- [제4장](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)은 권리의 바닥선을 둔다. 권리 자체는 그 장에서 읽고, 해석·감사·심의에서 용어를 정확히 이해하려면 이 장으로 돌아온다.
+
+다른 장이 제3장의 정의를 호출한 뒤 충족하는 방식은 두 규칙이 정한다.
+
+- 독립 정의는 한 번 호출되면 존재론, 측정, 평가, 준수의 모든 부분을 완전히 충족해야 한다 (**§3**).
+- 종속 클러스터의 구성원은 함께 충족해야 하며, 어느 구성원도 나머지를 건너뛰는 지름길이 될 수 없다 (**§4**).
+
+**장 범위:** 이 장은 다음을 다룬다.
+
+- 정식 본거지와 중복 금지 규칙 (**§2**)
+- 독립 정의 규칙 (**§3**)과 종속 클러스터 규칙 (**§4**)
+- 각 보장을 한 줄로 제시하는 정의와 증명의 작동 방식. 전체 규칙은 이 장의 하위 코어 파일에 있다 (**§5**)
+- 각 정의가 어디에 있는지 알려 주는 알파벳순 목록을 포함한 나침반과 정의 지도 (**§6**)
+- 모든 정의가 갖추는 구조의 예로, 독립 정의 하나와 종속 클러스터 하나를 전체 내용으로 보여 주는 두 가지 정의 (**§7**, 장의 마지막 절)
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### 스테이징 추가 — §2 정의마다 하나의 공식 본거지가 필요한 이유
