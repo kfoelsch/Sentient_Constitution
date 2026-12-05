@@ -50,6 +50,17 @@ class ArticleListOrderTests(unittest.TestCase):
         )
         self.assertEqual(self._lines(text), [2])
 
+    def test_indented_paragraph_ends_the_run(self) -> None:
+        text = (
+            "- **Lead:** these apply:\n"
+            "  - **Article XII-B** (*Consent*); and\n"
+            "  - **Article XII-C** (*Harm*).\n\n"
+            "  They apply as they do to:\n"
+            "  - **Article XI** (*Conscience*); and\n"
+            "  - **Article XII** (*Assembly*).\n"
+        )
+        self.assertEqual(self._lines(text), [])
+
     def test_marker_allows_meaningful_order(self) -> None:
         text = (
             "Applied in this order:\n\n"

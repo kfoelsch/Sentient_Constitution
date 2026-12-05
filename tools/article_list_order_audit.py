@@ -124,9 +124,10 @@ def find_runs(lines: list[str]) -> list[list[Item]]:
             else:
                 open_runs.setdefault(ind, []).append(Item(idx, idx + 1, key))
             continue
-        if not line.strip() or line.startswith((" ", "\t")):
+        if not line.strip():
             continue
-        close(0)
+        # a paragraph (indented or not) ends every run at its indent or deeper
+        close(indent_of(line))
     close(0)
     for run in runs:
         for pos, item in enumerate(run):

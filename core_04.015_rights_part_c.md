@@ -744,7 +744,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 *Article neighbors:*
 
-- **Consent and harm boundaries:** **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Silence, and Press*) and **Article XII** (*Assembly, Association, and Cooperative Interaction*).
+- **Consent and harm boundaries:** These Articles apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Silence, and Press*) and **Article XII** (*Assembly, Association, and Cooperative Interaction*):
+  - **Article XII-B** (*Non-Imposition and Consent in Association*); and
+  - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
 - **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
 
 #### Article XIII-A: Locks and Holds on Institutional Authority
