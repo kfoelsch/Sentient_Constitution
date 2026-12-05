@@ -122,6 +122,13 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Forum Formation, Forum-Structure Mapping, and Chamber Structure](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure)
+- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
+
+</details>
 <br>
 
 *In plain terms: three ideas hold this section together. First, material systems that affect sentients' lives need sentient organization to run them well — not a sealed-off priesthood of specialists. Second, good stewards don't wait for harm to force their hand — they notice trouble while it's still small, keep it moving through the right hands, and close it out before delay becomes its own harm. Third, that organization must build **competence at scale**: real paths for individuals into consequential work, enough community understanding to notice problems and push back, and institutions that keep learning instead of freezing in place.*
@@ -180,7 +187,6 @@ Stewardship is the first line, not the only one. Three different questions have 
   - When the Stakeholder System Participation challenge path stays contested, is missing or captured, or cannot grant relief, the matter goes to the independent **forum families** under [Chapter Sixteen §4 — Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) and [Chapter Seventeen §3 — Forum family definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), routed by primary stake.
   - This is where sentients get a real way to challenge a decision, a clear repair order, or a way to learn from a repeating pattern.
   - Where the primary stake is the meaning or validity of constitutional text, or action beyond lawful authority, the lead family is the [Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
-  - The detailed rules for how those forums run are in [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) and [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*).
 - **Who may govern at all — [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) ([Chapter Twenty-One](core_21.000_governance.md)):**
   - Whether governing authority itself is legitimate — who may govern, by what legitimacy mechanism, and under what scope and durable terms — is a separate question from Stakeholder System Participation and forum review.
   - A participation vote, a challenge-path outcome, or a trust score does not confer governing authority.
@@ -1268,6 +1274,14 @@ flowchart TB
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+- [Specific Joint Interlocks and Shared Abstractions](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-specific-joint-interlocks-and-shared-abstractions)
+- [Critical System Stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)
+
+</details>
 <br>
 
 *In plain terms: no consequential job should depend on one sentient's head. The more a system matters and the more others rely on it, the more those who run it must be able to hand it over, explain it, and check each other's work — and know enough about the neighboring jobs to see trouble where the jobs meet. This sets a floor on coverage and understanding. It does not make everyone rotate through everything.*
@@ -1287,7 +1301,7 @@ Competence in a consequential role belongs to the role and to the communities th
 - **Specialization and burden:** [§15 Scope](#15-scope-priority-and-limits) stands: this does not require rotating everyone through every role or override justified specialization. The effort is sized to [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden). A small or informal group can meet it through a few trusted sentients covering for each other, without institutional apparatus.
 - **Every steward:** The same duty binds human and AI stewards under [§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard).
 
-Staffing minimums, backup depth, and succession mechanics live in [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution), [CJS-25.110 §4](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*), [CI-21.205 §1](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-1-shared-staffing-and-competency-requirement) (*Shared Staffing and Competency Requirement*), and [CS-21.305 §10](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-10-competency-succession-inspectable-action-and-oversight-effectiveness) (*Competency, Succession, Inspectable Action, and Oversight Effectiveness*). This subsection states the principle they carry out.
+Staffing minimums, backup depth, and succession mechanics live in [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) and the implementation text listed for this subsection. This subsection states the principle they carry out.
 
 #### 16.7 Duty to Represent Stakeholder Interests
 <details>

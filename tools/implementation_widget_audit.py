@@ -20,6 +20,8 @@ implementation files that own their detail. For each unit the audit requires:
   hands detail to a file may stay, once the unit's widget lists it. Lines inside a widget
   (Trace, O/M/A/C, a definition card) are not read for this check, and a Chapter Three definition
   entry may name the file instead on an "Implementation owner" line of its own Trace.
+  Pointer sentences ("see CS-…", "the mechanics live in CF-…") and "Where the details live:"
+  items are caught by the sibling rule NAV-IMPL-PROSE-01 (``implementation_prose_audit.py``).
 
 Coverage (implementation files in no unit) is reported, not gated, while the rollout is partial.
 ``--write`` inserts the block for a unit that has none. The audit reads every corpus file.

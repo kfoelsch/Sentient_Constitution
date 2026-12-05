@@ -437,11 +437,13 @@ The rules below choose among incorporated texts by [Fullest Protective Effect](s
 
 <br>
 
+Implementation: [oDef Parse Mechanics](corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md#cjs-3140-odef-parse-mechanics).
+
 *In plain terms: when one situation touches more than one incorporated how-to file — or when your adoption paperwork brings those joint-structure duties into force — doing well on one file does not count as compliance if another material duty for the same facts is still unmet.*
 
 This subsection explains what happens when **more than one incorporated implementation file** applies to the same facts. Two other rules address different situations:
 
-- **Parts of one cluster:** You cannot comply with a single operational cluster in incorporated joint-structure text by meeting only part of it. See **[CJS-3.140 §14](corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md#cjs-3140-14-operational-clusters)** (*Operational Clusters*).
+- **Parts of one cluster:** You cannot comply with a single operational cluster in incorporated joint-structure text by meeting only part of it.
 - **Dependent cluster definitions:** Definitions in a Dependent cluster must be met together. See **[Chapter Three §4.1 Joint Invocation and Satisfaction](core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction)**.
 
 **When this subsection applies.** Within the valid scope of adoption and incorporation under **[Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge)**, these rules apply in either case:

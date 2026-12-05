@@ -1113,6 +1113,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 <br>
 
+Implementation: [Information Types and Handling](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling).
+
 *In plain terms: every sentient owns their reputation and their likeness. Others may use a sentient's image, voice, or recognizable depiction only with consent or for genuine factual reporting — not for impersonation, identity-targeted generation, or scoring.*
 
 This Article sets out self-ownership of reputation and likeness and the limits on the factual-reporting exception:
@@ -1133,7 +1135,7 @@ This Article sets out self-ownership of reputation and likeness and the limits o
 - **Limits on the factual-reporting exception:** Factual reporting and documentary depiction must remain materially tied to an accurate account of observable events. They do not create general authority for unrelated identity-linked reuse.
   - Such use must not substitute gratuitous intimate or irrelevant personal exposure where it is not materially relevant to the reported facts.
   - Such use must not rely on deceptive editing, misattribution, or synthetic likeness held out as authentic beyond what the truth claim supports.
-- **Where the detailed rules live:** How likeness and reputation information is sorted, labeled, and handled day to day is spelled out in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+- **Where the detailed rules live:** How likeness and reputation information is sorted, labeled, and handled day to day is spelled out in [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and its implementation text.
 
 #### Article IX-B: Experiential and Derived Data Rights
 <details>

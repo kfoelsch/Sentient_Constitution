@@ -440,6 +440,14 @@
   "implementation-widget-audit": {
    "scope": "corpus"
   },
+  "implementation-prose-audit": {
+   "scope": "corpus-except",
+   "except": [
+    "corpus_*.md",
+    "corpus_*/*.md"
+   ],
+   "reason": "The rule is about binding text (core and subcore) pointing into the implementation layer; implementation files route among their own layer by design."
+  },
   "external-link-audit": {
    "scope": "corpus"
   },

@@ -147,7 +147,7 @@ Sortition is governed by these rules:
   - facilitator control;
   - the implementation response; or
   - acceptance criteria.
-- **Implementation owner:** Operational safeguards for sortition integrity belong in designated implementation text and **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*). The safeguards they must cover are listed in [Subcore 21-D §5 Operational Safeguards](subcore_21.040_sortition_integrity.md#5-operational-safeguards).
+- **Operational safeguards:** Operational safeguards for sortition integrity belong in designated implementation text, listed for this subsection. The safeguards they must cover are listed in [Subcore 21-D §5 Operational Safeguards](subcore_21.040_sortition_integrity.md#5-operational-safeguards).
 
 <a id="313-auditability-publication-and-non-usurpation"></a>
 

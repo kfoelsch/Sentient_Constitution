@@ -297,6 +297,8 @@ Archival is not deletion. [Evidence Preservation](subcore_03.085_band_oversight.
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Enforcement Realism and Remedy Systems
 
+Implementation: [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+
 *In plain terms: standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.*
 
 Consequences under this chapter only count if real institutions can carry them out. This applies [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) to standing effects, including the redress that goes with them.
@@ -309,7 +311,6 @@ Consequences under this chapter only count if real institutions can carry them o
   - monitor follow-through;
   - enforce safeguards; and
   - review locks.
-- **Where the details live:** [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*) owns how a Remedy System is put into practice.
 - **Read with:** **Article XVI-B** (*Right to Redress and Remedy*), and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) for forum supervision.
 
 Standing integration fails if consequences exist only on paper. Adopters must keep the practical capacity, and keep it timely, to:

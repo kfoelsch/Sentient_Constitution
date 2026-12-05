@@ -1,0 +1,18 @@
+{
+  "rule": "NAV-IMPL-PROSE-01",
+  "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
+  "entries": [
+    {
+      "key": "core_02.050_governance_incentive_application.md::5423d2d67196",
+      "snippet": "**Implementation custody:**"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::e99f9ac65588",
+      "snippet": "- treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation "
+    },
+    {
+      "key": "subcore_03.075_band_continuity.md::e08c3a3e8b5c",
+      "snippet": "- **Secondary failure:** looking compliant in one implementation file while related duties that the same trust claim depends on remain unmet in another — see [C"
+    }
+  ]
+}

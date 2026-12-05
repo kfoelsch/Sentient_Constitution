@@ -267,6 +267,12 @@
       "run": "auto",
       "writes": false
     },
+    "implementation-prose-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false,
+      "note": "NAV-IMPL-PROSE-01; in make regression; shrink-only baseline implementation_prose"
+    },
     "heading-echo-topic-audit": {
       "category": "layout",
       "run": "auto",
@@ -753,6 +759,11 @@
       "writes": false
     },
     "implementation-widget-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "implementation-prose-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

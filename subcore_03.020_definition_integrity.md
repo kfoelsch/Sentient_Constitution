@@ -311,7 +311,9 @@ An institution's standing is affected when the institution is the subject being 
 
 #### 5.4 Operational Constraints
 
-A system can also be found non-compliant with the more detailed operating rules in the joint implementation corpus. For those findings, the joint implementation corpus, not this chapter, sets the default finding profiles (the labels that name the kind of problem) and says how they are applied. See [CJS-3.105 §1 Constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map).
+Implementation: [Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef).
+
+A system can also be found non-compliant with the more detailed operating rules in the joint implementation corpus. For those findings, the joint implementation corpus, not this chapter, sets the default finding profiles (the labels that name the kind of problem) and says how they are applied.
 
 ---
 

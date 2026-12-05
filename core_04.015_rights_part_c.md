@@ -1040,7 +1040,8 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
 - Read with:
   - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these requirements must not narrow;
-  - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); and
+  - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2);
+  - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for how a license or clearance is earned and used; and
   - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
 - Downstream: **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
 </details>
@@ -1089,31 +1090,14 @@ Each may be required only where all of the following hold:
     - The adopting document decides, by a published and contestable route, whether a finding is enough to require a license or clearance.
     - The forum sets the finding and the criteria. It does not issue clearances, decide individual cases, or decide how much risk is tolerable.
 - **How it is earned and used:**
-  - **Open routes and no monopoly:**
-    - The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable.
-    - Examination, portfolio, apprenticeship, peer-verified experience, and clearance from another jurisdiction count on equal proof.
-    - More than one independent issuer may license or clear, and no issuer is the only route.
-    - Incumbent practitioners may not hold control of the panel that sets the criteria or of an issuer's governing authority.
-  - **Issuer of last resort:**
-    - An issuer of last resort is a public issuer that the adopting document designates, funds, and publishes. It decides the application of any sentient whom no other issuer will or can decide in time.
-    - *Essential services:* each act listed for an essential service always has one. An essential service is care under [**Article III-B**](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*), emergency response, or work that the essentials of [**Article III-A**](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) depend on. Where none is designated or the one designated fails, the forum names an interim issuer at once, and the requirement goes on.
-    - *Other listed acts:* these are examined for market tightness. Where the options to earn the license or clearance are limited, an issuer of last resort is designated for the act.
-    - It applies the same published criteria as any issuer, no higher and no lower, and it is never the only route.
-  - **Sub-licenses:**
-    - In an emergency, or where an essential service has no sentient licensed or cleared to perform the act, a *sub-license* may be granted for specific acts to a sentient who shows the competence those acts require.
-    - What the sentient verifiably does under the sub-license counts as credit toward the full license or clearance.
-  - **Care in use:**
-    - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
-    - A learner may act under a supervisor who holds the license or clearance.
-    - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
-    - A decision runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
-    - The requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
+  - **Open, equal routes:** every route that shows the competence counts on equal proof, and no issuer is the only route.
+  - **Always a way in:** an act listed for an essential service always has a public issuer of last resort, and a sub-license can cover specific acts in an emergency or a shortage.
+  - **Light in use:** a learner may act under supervision, an emergency act is not barred, and the requirement ends at each review unless it is shown again to be needed.
+  - **Where the rules live:** [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) sets out how a license or clearance is earned and used.
 - **Safeguards:**
   - The party that imposes the requirement bears the burden.
   - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
   - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
-
-**Implementation:** The issuers, equivalent routes, fees, and review of a practice license or practice clearance, and the joint professional practice route, go to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
 
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 

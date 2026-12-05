@@ -143,7 +143,7 @@ Different disputes need different expertise, and some questions are too large fo
 
 *In plain terms: adopters keep six genuinely different forum tracks — sentient, technical, institutional, environment, integrity, and constitutional — in the same order as the default-venue table in **Chapter Sixteen section 4**. **Integrity** forums map interlocking process and system failure through **alignment** rulings and **coordinate** referred component issues on **one** lead record (**section 3.5**). Each family's **first-touch desk** (**intake triage body**) and mixed-stakes safeguards are in **Chapter Sixteen section 4** — those desks are **not** a separate top-level forum for final merits. Expert panels and other **internal chambers** sit **inside** these families — not as a dodge around primary-stakes routing. Shared standards, anti-displacement, and provisional operational-law issuance live in this section (**§3.2** (*Technical Forum Domains*) and **§3.7** (*Provisional Implementation Operational Law*)); Constitutional disposition is in **§3.6** (*Constitutional Forums*); certification when stakes merge is in **section 4**.*
 
-Operational family inventory, local title flexibility, and non-collapse mechanics live in [**CF-16.405**](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*). Local titles may vary, but they do not change **Chapter Twenty-Two section 4**’s default venue table.
+Local titles may vary, but they do not change **Chapter Twenty-Two section 4**’s default venue table.
 
 <a id="62-chambers"></a>
 
@@ -958,7 +958,7 @@ This subsection sets the requirements and the operating rules for emergency meas
 
 *In plain terms: forums need help before a case exists, while deciding, and after — inspectors and forensics build an explainable record; they do not become a second merits forum.*
 
-Forum families must maintain or obtain access to **independent** support across the review lifecycle. Support roles may gather, preserve, reconstruct, test, and explain evidence. Their work must remain **contestable**. They must **not** themselves exercise **binding** **merits** authority, assign Subcore 10-D standing slots, or substitute for a lawfully constituted merits panel. Operational detail lives in [**CF-16.430**](corpus_forum/cf_16.430_forum_forensic_analytical_support.md#cf-16430-forum-forensic-and-analytical-support) (*Forum Forensic and Analytical Support*) and [**CF-16.435**](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
+Forum families must maintain or obtain access to **independent** support across the review lifecycle. Support roles may gather, preserve, reconstruct, test, and explain evidence. Their work must remain **contestable**. They must **not** themselves exercise **binding** **merits** authority, assign Subcore 10-D standing slots, or substitute for a lawfully constituted merits panel.
 
 - **Before review:**
   - Capacity: Forum families must be able to obtain independent **inspection** or **inquiry** capacity for material risk, harm patterns, or precondition failure **without waiting for a filed case**.

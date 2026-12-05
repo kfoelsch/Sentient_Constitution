@@ -655,7 +655,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 **Incentives and implementation:**
 
 - **Voluntary incentive floor:** Time-bounded, published incentives for good-faith voluntary turnover or verified reporting may be included in Adoption Transition plans only when they exclude coerced or bad-faith claims, require **Article XXXI-B** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization for continuation, and keep incentive adjudication separate from enforcement execution where practical, so payout incentives do not control seizure or custody decisions. Program design is governed by **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
-- **Implementation custody:** The working details (triggers, valuation, appeals, custody, funds, reviews, and program operation) belong in **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*) and adopting documents. Those details must **not** narrow:
+- **Where the working details belong:** The working details (triggers, valuation, appeals, custody, funds, reviews, and program operation) belong in the implementation text listed for this subarticle and in adopting documents. Those details must **not** narrow:
   - this Article;
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*); or
   - **Article XXIII-B** (*Restriction Floors*).

@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, and what the clearance record must say. [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used. [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Eleven says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
 
@@ -85,7 +85,13 @@ The automatically calculated integration record displays, for each contribution 
 
 *In plain terms: what a bar may ask for, how bars are kept from becoming gates, how clearance continues, and what every clearance result must say.*
 
-This section has four parts: [§4.1 What a Bar Requires](#41-what-a-bar-requires); [§4.2 Guarding against Gatekeeping](#42-guarding-against-gatekeeping); [§4.3 Continuity, Retesting, and Capacity Change](#43-continuity-retesting-and-capacity-change); and [§4.4 What the Clearance Record Must Say](#44-what-the-clearance-record-must-say).
+This section has five parts:
+
+- [§4.1 What a Bar Requires](#41-what-a-bar-requires);
+- [§4.2 Guarding against Gatekeeping](#42-guarding-against-gatekeeping);
+- [§4.3 Continuity, Retesting, and Capacity Change](#43-continuity-retesting-and-capacity-change);
+- [§4.4 What the Clearance Record Must Say](#44-what-the-clearance-record-must-say); and
+- [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances).
 
 <a id="41-what-a-bar-requires"></a>
 #### 4.1 What a Bar Requires
@@ -166,6 +172,37 @@ The integration record must say, in plain view, for each clearance result:
   - whether the open clearance remains under default continuity or a published retesting schedule;
   - who may contest or review the bar or clearance, and by what route; and
   - what triggers reassessment, including material capacity change where applicable.
+
+<a id="45-practice-licenses-and-practice-clearances"></a>
+#### 4.5 Practice Licenses and Practice Clearances
+
+Implementation: [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal).
+
+*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement must be justified again at each review.*
+
+[Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states when a practice license or practice clearance may be required and the safeguards around it. This section sets out how one is earned and used:
+
+- **Open routes and no monopoly:**
+  - The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable.
+  - Examination, portfolio, apprenticeship, peer-verified experience, and clearance from another jurisdiction count on equal proof.
+  - More than one independent issuer may license or clear, and no issuer is the only route.
+  - Incumbent practitioners may not hold control of the panel that sets the criteria or of an issuer's governing authority.
+- **Issuer of last resort:**
+  - An issuer of last resort is a public issuer that the adopting document designates, funds, and publishes. It decides the application of any sentient whom no other issuer will or can decide in time.
+  - *Essential services:* each act listed for an essential service always has one. An essential service is care under [**Article III-B**](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*), emergency response, or work that the essentials of [**Article III-A**](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) depend on. Where none is designated or the one designated fails, the forum names an interim issuer at once, and the requirement goes on.
+  - *Other listed acts:* these are examined for market tightness. Where the options to earn the license or clearance are limited, an issuer of last resort is designated for the act.
+  - It applies the same published criteria as any issuer, no higher and no lower, and it is never the only route.
+- **Sub-licenses:**
+  - In an emergency, or where an essential service has no sentient licensed or cleared to perform the act, a *sub-license* may be granted for specific acts to a sentient who shows the competence those acts require.
+  - What the sentient verifiably does under the sub-license counts as credit toward the full license or clearance.
+- **Care in use:**
+  - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
+  - A learner may act under a supervisor who holds the license or clearance.
+  - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
+  - A decision runs on the [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+  - The requirement ends at each review unless the Avoidable Burden showing is made again. The review results are published.
+
+The issuers, equivalent routes, fees, and review of a practice license or practice clearance, and the joint professional practice route, go to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
 
 ---
 
