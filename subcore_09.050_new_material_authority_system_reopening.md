@@ -16,9 +16,9 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 9-E is the constitutional owner of two procedures of institutional recertification: the **recertification an Institution must pass before it exercises new material authority**, with what counts as such authority and the only blockers that may stop it, and the **reopening of each System in an Institution's portfolio** after a governance violation. [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 9-E is the constitutional owner of three procedures of institutional recertification: the **recertification an Institution must pass before it exercises new material authority**, with what counts as such authority and the only blockers that may stop it; the **readiness review an Institution of Class A, B, or C must pass before it begins operations** ([§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations)); and the **reopening of each System in an Institution's portfolio** after a governance violation. [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
-*In plain terms: Chapter Nine says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, and that bad governance reopens its systems. This file sets out both procedures step by step.*
+*In plain terms: Chapter Nine says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 
@@ -232,7 +232,7 @@ A risk plan is unorthodox where it relies, for a material part of preventing, de
 **Limits:**
 
 - **Unorthodox is not wrong:** that a method is new, unfamiliar, or unlike what others do is never by itself a blocker, a defect, or evidence of bad faith. What is judged is whether it protects others.
-- **Plans stated at formation:** an unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass. It does not stop the Chartered Party from forming or operating, and interim protection stays available.
+- **Plans stated at formation:** an unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass, or in the readiness review of [§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations) where that review applies. It does not stop the Chartered Party from forming, and outside that review it does not stop it from operating. Interim protection stays available.
 
 <a id="344-checking-that-the-plan-works"></a>
 
@@ -242,6 +242,52 @@ The lead forum checks the plan for the risks in practice, after the new authorit
 
 - **From first use:** from the moment the new authority is claimed or put into use, whether the certification is provisional or full, the lead forum begins to check on evidence whether the plan for its risks works in practice, and it states what it finds on the Institutional Certification Record no later than the audit midpoint of the Institution's class ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *Review cadence*).
 - **What may follow:** where the plan does not work, the forum adds or tightens certification conditions, which may narrow the new authority, or reopens review. It does not by itself end the authority or change the status the Institution holds for what it already does.
+
+<a id="35-readiness-before-an-institution-begins-operations"></a>
+
+#### 3.5 Readiness Before an Institution Begins Operations
+
+*In plain terms: a new institution of Class A, B, or C may set itself up, raise funds, hire, and install and test its equipment at once. It does not start using power over others until a forum has found its risk plan adequate and what the plan says must be ready first is ready. Silence is never approval. Smaller institutions are not held up: a weak plan is a defect they fix.*
+
+This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) to an Institution's first exercise of material authority, as **Article XIII-B** (*Institutional Formation and Business Creation*) states under *Planning for risks is not a gate on forming*.
+
+**What waits and what does not:**
+
+- **What waits:** An Institution of Class A, B, or C does not begin to exercise material authority over others until the lead forum has found it ready under this section. Ready means two things:
+  - the plan its Institutional Charter states ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 12) meets [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks) for the authority that Institutional Charter claims; and
+  - every measure the plan says must be in place before operations, such as equipment, staff, procedures, or funds, is in place and has been independently verified.
+- **Which class counts:** the class the Institution holds on record. While its class is disputed, the more critical class counts, as for a missing Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
+- **What stays open:** forming, publishing its Institutional Charter, raising funds, hiring and training staff, and acquiring, installing, and testing equipment, so long as testing puts no one at material risk who has not agreed to it. The wait never bars a sentient from forming, joining, or working in an Operating Party, and it is not a license.
+- **Other classes:** An Institution of Class L or Class P does not wait. A missing or weak plan is a certification defect to correct, found at its first certification pass under [Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running).
+- **Systems:** A System goes live only through its own certification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate). This section adds nothing to that gate. Where an Institution's first operations run through a System, both apply.
+
+**How readiness is decided:**
+
+- **Opening the review:** Lodging the Institutional Charter under [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) opens the review, which goes to the lead forum of institutional alignment certification. The registrar still only checks that nothing is missing.
+- **Who shows it:** The Institution shows its readiness on evidence, in proportion to its class and to the harm at stake. A short plan is enough where the risks are small, and the plan is judged against the risks of that authority and not against what larger or richer Institutions do.
+- **Who decides:** A sentient reviewer in the lead forum decides. An automated screen may check that the plan and its verification records are complete, but it never finds an Institution ready or not ready. An unorthodox plan goes through [§3.4.3 Unorthodox Risk Plans](#343-unorthodox-risk-plans).
+- **What may be found:** Only two findings can keep the Institution waiting: blocker 6, *Not ready for the risks*, and blocker 4, *Concealment*, of [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority). What that section says is not a blocker cannot keep the Institution waiting either. Other questions about the Institution go to its first certification pass and do not keep it waiting.
+- **Certification conditions:** The forum may find the Institution ready subject to certification conditions. A certification condition required before operations must be independently verified before the Institution begins.
+- **Before a refusal:** The Institution is told what is missing and the evidence, and may answer inside the tier window. The decision states on the Institutional Certification Record what is missing and what would supply it, and the Institution may supply it and ask again at any time.
+
+**Time and escalation:**
+
+- **The clock:** The forum decides inside the outer bound of the tier with the same letter as the Institution's class, counted from the lodging ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
+- **Silence never approves:** If the forum misses its clock, the review goes at once to another forum in the same family, which decides inside the Tier A outer bound. Each missed clock is a forum defect, and the review moves on the same way until a forum decides. The Institution keeps everything that stays open in the meantime.
+- **Fees and waits:** The review's cost and depth follow [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and they may not become a barrier.
+
+**Challenge and the role of others:**
+
+- **Challenge:** The Institution may challenge a finding that it is not ready, and an affected sentient may challenge a finding that it is, on the route in [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification), inside Tier A windows.
+- **Evidence from others:** An affected sentient, an auditor, or the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) may put evidence about the risks to the forum before it decides. The Public Risk Office may refer an Institution to the forum. It never decides readiness.
+
+**Institutions already operating:**
+
+- **No stop:** An Institution of Class A, B, or C that is already exercising material authority when this section takes effect, or that reaches Class A, B, or C while operating, does not stop.
+- **Next certification:** Its readiness is decided at its next certification pass, by the test in this section. Until then a plan that falls short of [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks) is a certification defect to correct.
+- **If it is not ready then:** The forum sets certification conditions with deadlines for what is missing. Narrowing what it does before then needs an Interim Hold or interim protection on their own terms, and the continuity of services in [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) applies.
+
+**Not a gate on forming:** This wait is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*). It applies on the same terms to every Institution of its class, and it may not be used to shut out new or smaller Institutions or to protect incumbents. The party that says an Institution is of Class A, B, or C bears the burden of showing it where the class is not already on record.
 
 <a id="4-reopening-the-institutions-systems"></a>
 ### 4. Reopening the Institution's Systems

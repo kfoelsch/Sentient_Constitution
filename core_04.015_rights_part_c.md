@@ -723,7 +723,7 @@ This Article sets out where collective harm begins and how strictly that boundar
 
 <br>
 
-*In plain terms: **Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.*
+*In plain terms: **Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a check that a large institution is ready for its risks before it starts operating, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.*
 
 This Article states **constitutional floors** for forming and running institutions and enterprises under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -910,11 +910,17 @@ This Article sets out the right to form institutions and enterprises, the authen
   
   Retaliation, surveillance, or targeting of founders and participants is also non-compliant. Apart from the following, no gate of any kind may stand on forming or operating an institution or enterprise, and no sentient needs a license or clearance before forming or running one:
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the readiness wait before an Institution of Class A, B, or C begins operations, under *Planning for risks is not a gate on forming* below, which never stands on forming;
   - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
   - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
-- **Planning for risks is not a gate on forming:** An Operating Party that needs a System Charter or an Institutional Charter must name in it the material harms it can reasonably foresee from the authority it claims, and say how it plans to deal with them ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 12). A missing or weak plan is a defect to be recorded and fixed; it does not stop anyone from forming or running one. If the facts meet the test for an Interim Hold or for interim protection, those still apply under their own rules.
+- **Planning for risks is not a gate on forming:** An Operating Party that needs a System Charter or an Institutional Charter must name in it the material harms it can reasonably foresee from the authority it claims, and say how it plans to deal with them ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 12). Forming and getting ready always stay open: setting up, raising funds, hiring and training staff, and acquiring, installing, and testing equipment. Starting operations depends on the class:
+  - **Class A, B, or C:** an Institution of one of these classes may not begin to exercise material authority over others until a forum has found its plan adequate and the measures the plan says must be in place before operations are in place. Silence never counts as approval: a forum that misses its deadline passes the question to another forum, and the wait goes on until one decides. [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations) states how this works.
+  - **Every other class:** a missing or weak plan is a defect to be recorded and fixed; it does not stop anyone from forming or running one.
+
+  This readiness wait is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*). If the facts meet the test for an Interim Hold or for interim protection, those still apply under their own rules.
 - **Any other limit must be justified:** Any other limit must satisfy [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline): necessary, proportionate, reversible where possible, and subject to oversight. So must each of these:
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+  - the readiness wait before operations above;
   - the recertification wait in **Article XIII-C** (*Recertification for New Material Authority*); and
   - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 

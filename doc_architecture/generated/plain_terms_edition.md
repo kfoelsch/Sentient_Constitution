@@ -1620,7 +1620,7 @@ freedom of action stops where verifiable material harm begins. Offense or disagr
 
 #### Article XIII: Institutional Formation, Authority, and Practice
 
-**Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.
+**Article XIII** (*Institutional Formation, Authority, and Practice*) protects the right to start and run institutions and businesses. It also states the only things that may stand in the way: a lock or hold on a named sentient or institution, a check that a large institution is ready for its risks before it starts operating, a wait before an Institution uses new material authority, and a license or clearance for a few named acts.
 
 [Source](../../core_04.015_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice)
 

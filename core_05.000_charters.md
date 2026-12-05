@@ -242,6 +242,7 @@ A covered System or Institution publishes its [System Charter](subcore_03.075_ba
   - **What the registrar does:** It checks that nothing required is missing and gives a dated receipt.
   - **What the registrar never does:** It never grants permission and never rules on class or content.
   - **A late or missing receipt:** It never stops the Chartered Party from operating.
+- **Readiness before operations:** For an Institution of Class A, B, or C, lodging also opens the readiness review in [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). It may not begin to exercise material authority over others until it is found ready; forming and getting ready go on meanwhile.
 
 <a id="36-if-a-system-charter-or-institutional-charter-is-missing"></a>
 #### 3.6 If a System Charter or Institutional Charter Is Missing
