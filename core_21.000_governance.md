@@ -216,10 +216,10 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
 2. **Opposition protection** — dissenting sentients, proposals, and coalitions have real, not merely formal, freedom to oppose incumbent authority:
     - **Freedoms protected:** to organize, to communicate, and to challenge incumbent authority, all without retaliation.
     - **Rights it is consistent with:**
+        - **Article X-A** (*Freedom from Manipulation*);
         - **Article XI-B** (*Ordinary Expression*);
         - **Article XI-E** (*Press and Journalistic Activity*);
         - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
-        - **Article X-A** (*Freedom from Manipulation*);
         - **Article XVII-A** (*Protected Activity*).
 3. **Peaceful-succession guarantee** — the mechanism must say how power is handed to someone new or renewed for those who hold it, and that handover must happen on the terms the mechanism states. Blocking the handover, or making it materially harder, counts as a failure of the mechanism, to be challenged and corrected under the **Failure and Correction** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism).
 

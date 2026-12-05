@@ -577,6 +577,9 @@
   "article-neighbors-self-audit": {
    "scope": "corpus"
   },
+  "article-list-order-audit": {
+   "scope": "corpus"
+  },
   "lexical-vocabulary-audit": {
    "scope": "corpus"
   },

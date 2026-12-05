@@ -150,6 +150,9 @@ Each evaluation below runs on the Institution's own conduct only where its trigg
 - **Article III-A** (*Survival*):
   - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to survival essentials.
   - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
+- **Article III-F** (*Safe Products and Health Information*):
+  - **Applies when:** the Institution supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, or carries the information about them.
+  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
 - **Article IV** (*Right to Sentient-Centered Education*):
   - **Applies when:** the Institution ranks, assesses, recommends, places, or credential-gates sentients in educational or training contexts, or gates retraining and lifelong-learning pathways.
   - **Evaluated under:** [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation).
@@ -159,9 +162,6 @@ Each evaluation below runs on the Institution's own conduct only where its trigg
 - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), including **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*):
   - **Applies when:** the Institution allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies on which other systems or sentients rely.
   - **Evaluated under:** [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation).
-- **Article III-F** (*Safe Products and Health Information*):
-  - **Applies when:** the Institution supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, or carries the information about them.
-  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
 - **Article VI-C** (*Nondiscrimination*):
   - **Applies when:** the Institution classifies, ranks, prices, gates, excludes, or allocates burdens and benefits among sentients.
   - **Evaluated under:** [Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation).

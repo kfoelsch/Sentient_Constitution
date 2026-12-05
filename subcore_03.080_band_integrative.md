@@ -246,8 +246,8 @@ A constitution with many parts can be played off against itself: one rule cited 
 - Owner floor:
   - [Chapter Twenty-One §3 Authorization and Legitimacy of Governing Authority](core_21.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (27.000 §3);
   - [Chapter Twenty-One §3.1 Mechanism Families, Auditability, and Pluralism](core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1);
-  - [Article XIV-A: Stakeholder System Participation and Representation](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation);
-  - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
+  - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
+  - [Article XIV-A: Stakeholder System Participation and Representation](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - Read with:
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),

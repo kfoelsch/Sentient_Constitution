@@ -421,9 +421,8 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) (S3-N);
-  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through
-  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*);
-  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*).
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*).
 </details>
 
 <details>

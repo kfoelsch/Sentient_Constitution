@@ -112,8 +112,8 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
   - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);
 - Chapter Four Articles:
-  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 

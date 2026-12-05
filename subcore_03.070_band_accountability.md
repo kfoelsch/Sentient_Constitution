@@ -1260,8 +1260,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (18.000 §4.6);
-  - [**Article XXII-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_e.md#article-xxii-b-contestability-and-proportional-restriction-limits);
   - [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards);
+  - [**Article XXII-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_e.md#article-xxii-b-contestability-and-proportional-restriction-limits);
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
   - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
@@ -5296,9 +5296,9 @@ See **Anti-Segmentation Principle**.
 <a id="weapons-of-mass-harm-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Possessing, transferring, deploying, or using Weapons of Mass Harm without meeting each of the following where materially implicated:
-    - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules;
-    - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) environmental-preconditions rules; and
-    - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny.
+    - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) environmental-preconditions rules;
+    - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny; and
+    - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules.
   - **Secondary failure:** Claiming that **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) does not apply based only on weapon taxonomy when the foreseeable harm scale reaches its thresholds.
 
 ---

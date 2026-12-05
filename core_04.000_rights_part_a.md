@@ -198,8 +198,8 @@ Unless a more specific article supplies a different rule, recurring issues route
 **Rights floors and supply**
 - **Survival essentials and keeping them accessible**
   - **Article III-A** (*Survival*) — the floor for food, water, shelter, and what you need to keep going
-  - **Article XXII-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
   - **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XIX** (*Audit, Transparency, and Independent Verification*) — for challenging a decision or auditing how essentials are being delivered
+  - **Article XXII-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
 - **System alignment certification** — [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification); [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 **Verification and remedy**

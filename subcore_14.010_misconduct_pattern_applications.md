@@ -1195,8 +1195,8 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 - Upstream:
   - [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5) (*forum disclosure omission and recusal-process impact*);
-  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum recusal and enforcement routing*), applying the general floor in
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*), the general floor;
+  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum recusal and enforcement routing*), which applies that floor;
   - **CF-16.410** (*panel formation, disclosure, recusal, and lawful bench constitution*).
 - Forum routing: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (22.000 §4) (*Integrity default lead*); [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6) (*cross-forum anti-self-judging rule*).
 - Read with:

@@ -570,8 +570,8 @@ This Article sets out the floor for anything done without a sentient's consent d
 
 - **Developing sentients:** When the sentient is still developing, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)'s *Best-Interest Standard* and *Graduated Capability* govern the reasoning behind the intervention.
   - Carers, family members, and parent-system actors are bound by:
-    - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
-    - **Article VIII-A** (*Family and Care Relationships*); and
+    - **Article VIII-A** (*Family and Care Relationships*);
+    - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); and
     - **Article VIII-E** (*Non-Separation*).
 
     They may not use a crisis to override the sentient's own preferences where those can be ascertained.
@@ -1240,8 +1240,8 @@ This Article sets out the freedom to publish in good faith and its limits:
 - Read with:
   - [**Def.C1** *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work) (joint invocation with **Articles III-C** (*Labor and Economic Floor*), **III-D** (*Safe Working Conditions*), and **III-E** (*Rest and Recuperation*), and
   - [**Def.C3** (*Privacy (Informational)*)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) where materially implicated). For copyright-like terms over creative work, read with
-  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*) and the shared reward rules in
-  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
+  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), for the shared reward rules; and
+  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*).
 </details>
 
 <details>

@@ -314,8 +314,8 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - **Consent of those depicted:** Hard content that depicts or identifies a real sentient is protected only when it is made and shared with that sentient's consent. Shared beyond what that sentient agreed to, it loses hard-content protection.
     - **Sexual or intimate depictions:** there is no exception. Consent is read under [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) and **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
     - **Violent depictions and depictions that risk severe psychological harm:** journalism, comparable reportage, and survivor testimony about a real, identifiable sentient need not have that sentient's consent. A survivor's testimony about what was done to them does not need the consent of the sentient who did it. These follow instead:
-      - **Article XI-E** (*Press and Journalistic Activity*);
-      - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
+      - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*);
+      - **Article XI-E** (*Press and Journalistic Activity*); and
       - the bar in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) on gratuitous intimate or irrelevant personal exposure.
     - **Withdrawn consent:** Withdrawing consent, and what happens to hard content already shared, follow **Subcore 4-A** (*Data Types*):
       - [Subcore 4-A §6.0](subcore_04.050_data_types.md#60-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
@@ -685,21 +685,21 @@ This Article sets out where collective harm begins and how strictly that boundar
     - pollution or ecological degradation of the environment (**Article I-A** (*Environmental Preconditions and Ecological Integrity*));
     - damage to the shared info-sphere (**Article XVIII** (*Info-Sphere Integrity*), with **Article XIX-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
     - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings, under:
-      - **Article XII-B** (*Non-Imposition and Consent in Association*);
-      - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness; and
-      - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay.
+      - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness;
+      - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay; and
+      - **Article XII-B** (*Non-Imposition and Consent in Association*).
 - **Hostile environment threshold:** Cumulative patterned conduct that makes an associational, institutional, dependency, or comparable cooperative environment materially degrading to affected sentients crosses the **Collective Harm Boundary** even where no single act, in isolation, would.
   - The substantive test routes to:
-    - **Article XII-B** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*);
-    - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity; and
-    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*.
+    - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity;
+    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*; and
+    - **Article XII-B** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*).
   - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three**.
   - Formal-rule compliance, neutral-form policy, or absence of a single identifiable originating act does not defeat the threshold where cumulative effect, pattern, or designed conditions supply the material-impact pathway under **Chapter Three**.
 - **Strictness levels (dependency, exit cost, power asymmetry):** The hostile-environment threshold tightens as any of the following escalate:
   - dependency on the environment for survival, education, participation, or access to the floors of:
     - **Article III-A** (*Survival*);
-    - **Article IV-A** (*Equal Educational Access*); or
-    - **Article III-C** (*Labor and Economic Floor*);
+    - **Article III-C** (*Labor and Economic Floor*); or
+    - **Article IV-A** (*Equal Educational Access*);
   - practical exit cost — including captive-channel structure, foreseeable retaliation, and absence of comparable alternatives;
   - power asymmetry between originators and affected sentients, read with **Article X-A** (*Agency and Freedom from Manipulation*) and **Chapter Two §11** (*Market Structure*) non-concentration discipline.
   
@@ -855,10 +855,10 @@ Every sentient has the right to form and run institutions and enterprises, which
 - Read with: Chapter Three
   - [*Assembly, collective organization, and institutional formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation), including its
   - [creation-rights limits](subcore_03.090_band_participation.md#creation-rights-limits);
-  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) for the three narrow gates;
-  - [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*)](#article-xii-a-assembly-dissent-and-peaceful-protest) for gathering and association;
   - [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) for worker organizing;
+  - [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*)](#article-xii-a-assembly-dissent-and-peaceful-protest) for gathering and association;
   - [**Article XII-B** (*Non-Imposition and Consent in Association*)](#article-xii-b-non-imposition-and-consent-in-association);
+  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) for the three narrow gates;
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
   - **CI-12.210 §4** (*Dissolution*);
@@ -940,8 +940,8 @@ The three narrow gates on this right are in [**Article XIII-A** (*Locks and Hold
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation), and
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
 - Read with:
-  - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right this wait must not narrow;
-  - [Article XIII-A](#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) for the three narrow gates, which this wait is not; and
+  - [Article XIII-A](#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) for the three narrow gates, which this wait is not;
+  - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right this wait must not narrow; and
   - [Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document) (5.000 §9.1) for the amendment that adds new material authority.
 - Downstream: [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority).
 </details>
@@ -1464,10 +1464,10 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with:
-  - [Article XV-A](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
-  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
-  - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
+  - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
+  - [Article XV-A](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
   - [Article XVI-E](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*),
@@ -1593,9 +1593,9 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
 - Read with:
-  - [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+  - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
+  - [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVI-E](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*); and
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*) and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*).

@@ -318,8 +318,8 @@ This Article sets out the right-level constraints on trust and safety incentives
   - disclosed in a manner proportionate to system impact;
   - mitigated through design, constraint, or countervailing mechanisms;
   - subject to audit, challenge, and correction under:
-    - **Article XIX** (*Audit, Transparency, and Independent Verification*);
     - **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XVI-B** (*Right to Redress and Remedy*);
+    - **Article XIX** (*Audit, Transparency, and Independent Verification*);
     - **Chapter Three**, where materially relevant; and
     - incorporated implementation obligations, where designated.
 - **Reward priority:** Incentives acting on systems that materially affect sentients must reward:
@@ -1112,8 +1112,8 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
   - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity).
 - Read with:
   - [Three-layer audit picture](#audit-three-layers) above;
-  - [Article XVIII](#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Article XVI-A](#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
+  - [Article XVIII](#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
 </details>
@@ -1520,10 +1520,10 @@ This Article sets out the consequences of misclassification and evasion:
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with:
-  - [Article XX](#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' rights that sit alongside the copyright-like rules in **Article XXI-E** (*Creative and Expressive Works*);
-  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in;
-  - [Article XIX](#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims.
+  - [Article XIX](#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
+  - [Article XX](#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
+  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 

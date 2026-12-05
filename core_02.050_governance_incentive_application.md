@@ -315,9 +315,9 @@ Important governance choices cannot be set once and forgotten. They must be rech
   - [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding);
   - [§11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
 - Downstream:
-  - [Article XXVI-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
   - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*dependency maps*);
   - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*exit and portability*);
+  - [Article XXVI-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
   - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 </details>
 

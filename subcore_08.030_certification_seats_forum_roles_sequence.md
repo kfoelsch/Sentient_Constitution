@@ -121,8 +121,8 @@ Where an institution is involved, Institutional Forums:
 - Supply the component findings on what the institution is allowed and charged to do, the scope it is supervised under, how it is classified, and whether it is meeting its duties, when those questions arise in a certification; and
 - Decide whether certification would preserve or defeat constitutionally protected floors. This applies when those floors are materially involved and any of these is true: an institution is a necessary party; the operator or steward is institutional; or institutional mandate or supervised compliance is the primary stake. The floors are the Chapter Four Rights Floors in the [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) table. The decision includes evaluation under the matching domain section there, where its trigger applies. The floors are:
   - **Article III-A** (*Survival*);
-  - **Article IV-A** (*Equal Educational Access*);
   - **Article IV** (*Right to Sentient-Centered Education*);
+  - **Article IV-A** (*Equal Educational Access*);
   - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*);
   - **Article VI-C** (*Nondiscrimination*);
   - **Article VI-D** (*Accessibility*);

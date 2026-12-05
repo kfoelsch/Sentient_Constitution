@@ -467,9 +467,9 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
 <a id="xxviii-a-existing-instantiations-adoption-transition-window"></a>
 - **Existing instantiations — Adoption Transition window, not retroactive violation:** Systems and derived entities already instantiated when an adopter's adopting document takes effect are not, by that fact alone, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) instantiation-consent violations.
   - Their continued operation after the effective date starts a published Adoption Transition window, stated in the Adoption Transition plan and scaled to the system's class, to bring them within:
+    - **Article VI-B** (*Sentience-Status Adjudication Floor*);
     - **Article VIII-A** (*Family and Care Relationships*);
-    - **Article VIII-E** (*Non-Separation*);
-    - **Article VI-B** (*Sentience-Status Adjudication Floor*); and
+    - **Article VIII-E** (*Non-Separation*); and
     - the applicable Chapter Eight path.
   - From the effective date, the restraint duties in the Rights-Floor adoption provision above and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
   - Missing the Adoption Transition window without a documented **Article XXXI-B** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
