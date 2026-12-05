@@ -291,7 +291,7 @@ No-offset and contribution visibility remain governed by [Subcore 10-B §4.4 Lin
 
 *In plain terms: a public apology or acknowledgment, if used on a restorative pathway, must be voluntary, sincere, and non-degrading. Refusal alone does not raise sanctions. A fake or abusive apology does not count as repair.*
 
-Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 
 - The choice is permitted where it supports repair, trust restoration, or community healing.
 - Such expression must be:
@@ -862,7 +862,7 @@ The four locks fill the gated-pathway and risk fields as follows:
 
 *In plain terms: when a sentient's own speech was the means of a verified violation, such as bullying, harassment, abuse, gaslighting, threats, fraud, or a call to violence, a lock can bar the sentient from repeating that conduct. It never bans a point of view or a topic, and it never reaches dissent, criticism, testimony, or whistleblowing.*
 
-An expression lock closes expression conduct that a sentient used to carry out a verified violation. Speech that is the means of harm is judged as conduct under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*), and this lock is how that conduct is kept from recurring.
+An expression lock closes expression conduct that a sentient used to carry out a verified violation. Speech that is the means of harm is judged as conduct under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*), and this lock is how that conduct is kept from recurring.
 
 This rule fills the attachment fields as follows:
 
@@ -875,7 +875,7 @@ This rule fills the attachment fields as follows:
   - a named false claim the sentient knowingly spread to defraud, to falsify a custody or verification record, or to flood the info-sphere.
 - **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability.md#cruelty), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), or another Chapter Three definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](subcore_03.090_band_participation.md#hard-content) is never a finding.
 - **Choosing the form:**
-  - The lock is a limit based on what is said, so it must pass [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny) under **Article XI-B** (*Expression*). The verified violation finding is the evidence that review needs.
+  - The lock is a limit based on what is said, so it must pass [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny) under **Article XI-B** (*Ordinary Expression*). The verified violation finding is the evidence that review needs.
   - It is drawn as narrowly as the conduct allows: a no-contact bar toward the sentients harmed comes before any limit on what the sentient may say to others.
   - Where an influence-pathway lock or a reach or scale lock ([§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks); [§4.4.7 Capacity Locks](#447-capacity-locks)) can contain the risk, that lock is used instead ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)).
 

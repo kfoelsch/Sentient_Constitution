@@ -470,7 +470,7 @@ This Article protects each sentient's ownership of their own body and their gene
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Read with: **Article X-A** (*Agency and Freedom from Manipulation*) where freedom from manipulation or freedom of focus is materially at issue; **Article XI-C** (*Right of Silence*), which protects a sentient's own words as this Article protects their inner states.
+- Read with: **Article X-A** (*Agency and Freedom from Manipulation*) where freedom from manipulation or freedom of focus is materially at issue; **Article XI-D** (*Right of Silence*), which protects a sentient's own words as this Article protects their inner states.
 </details>
 
 <details>

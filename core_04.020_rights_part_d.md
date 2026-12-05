@@ -746,7 +746,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 - **Non-lethality is not out-of-scope:** Autonomous coercion tools whose direct effects are non-lethal remain in scope where they produce coercive effects on sentients. Examples:
   - sustained behavior modification;
   - movement restriction;
-  - expression chilling under **Article XI-B** (*Expression*);
+  - expression chilling under **Article XI-B** (*Ordinary Expression*);
   - protected-characteristic-based targeting;
   - manipulation under **Article X-A** (*Agency and Freedom from Manipulation*).
 
@@ -1159,7 +1159,7 @@ This Article covers audit, transparency, and independent verification:
     - claim verification.
   - Each mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
-- **Duties to give facts:** [**Article XIX-D**](#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+- **Duties to give facts:** [**Article XIX-D**](#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 - **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
 
 #### Article XIX-A: Auditability and Observable Evidence
@@ -1276,7 +1276,7 @@ This Article sets out the floor for verification accessibility:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Upstream: parent [Article XIX](#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
+- Read with: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
 </details>
 
 <details>
@@ -1294,18 +1294,18 @@ This Article sets out the floor for verification accessibility:
 
 *In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
 
-This sub-Article sets out the duties to give facts that limit [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
+This sub-Article sets out the duties to give facts that limit [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
 
 **What the duties cover:**
 
-- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) allows.
+- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
 - **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
 - **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
 - **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
 
 **Why these are not compelled speech:**
 
-- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
+- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
 - **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
   - attaches to the act of offering something to others;
   - asks only for verifiable facts about it;
@@ -1319,12 +1319,12 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-C**]
 
 **No privilege for institutions and systems:**
 
-- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 
 **Limits on every duty:**
 
 - **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
-- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*), not a duty to give facts.
+- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), not a duty to give facts.
 
 ### Article XX: System Lifecycle, Environments, and Reversibility
 

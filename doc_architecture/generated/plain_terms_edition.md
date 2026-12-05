@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **484** of **760** headings carry a gloss (64%).
+Coverage: **485** of **761** headings carry a gloss (64%).
 
 ## Contents
 
@@ -21,7 +21,7 @@ Coverage: **484** of **760** headings carry a gloss (64%).
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.015_rights_part_c.md` (26/28 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.015_rights_part_c.md` (27/29 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_d.md` (34/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_e.md` (31/33 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_f.md` (13/15 glossed)
@@ -1544,7 +1544,7 @@ when participation boundaries matter to **sentients** or **affected** **parties*
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md) · 26/28 headings glossed
+Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md) · 27/29 headings glossed
 
 #### Part C: Expression, Association, and Institutions
 
@@ -1570,23 +1570,29 @@ public authority is secular and may not establish or favor any religion or world
 
 [Source](../../core_04.015_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview)
 
-##### Article XI-B: Expression
+##### Article XI-B: Ordinary Expression
 
-every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.
+every sentient may form, hold, and share views — political, artistic, scientific, religious, intimate, or disturbing — and no one may be shut out of that because of what kind of being they are. Sexual, violent, and disturbing expression is protected too, under **Article XI-C** (*Hard Content*). Limits must be necessary, proportionate, and narrow; viewpoint bans are not allowed, and measures that quietly chill speech count as restrictions. Money is not speech: limits on political contributions and spending are allowed.
 
-[Source](../../core_04.015_rights_part_c.md#article-xi-b-expression)
+[Source](../../core_04.015_rights_part_c.md#article-xi-b-ordinary-expression)
 
-##### Article XI-C: Right of Silence
+##### Article XI-C: Hard Content
+
+sexual, violent, and disturbing expression is still expression, and it is protected like ordinary expression. That protection holds only when any real sentient it shows agreed to its making and sharing, and only for those who chose to receive it; it ends when the content is used on purpose to harm someone. When it reaches children or other vulnerable audiences, it gets careful labeling and routing, not a blanket ban.
+
+[Source](../../core_04.015_rights_part_c.md#article-xi-c-hard-content)
+
+##### Article XI-D: Right of Silence
 
 the freedom to speak includes the freedom not to. No sentient can be made to state or carry a belief, and no sentient can be made to give the words that would be used to punish them. Staying silent is never proof of guilt, and it is never a lie. Duties to give facts, set out in the next sub-Article, still stand, but a forum may require answers only after promising that the answers, and anything found through them, will never be used against the sentient who gave them.
 
-[Source](../../core_04.015_rights_part_c.md#article-xi-c-right-of-silence)
+[Source](../../core_04.015_rights_part_c.md#article-xi-d-right-of-silence)
 
-##### Article XI-D: Press and Journalistic Activity
+##### Article XI-E: Press and Journalistic Activity
 
 journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face heightened scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.
 
-[Source](../../core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity)
+[Source](../../core_04.015_rights_part_c.md#article-xi-e-press-and-journalistic-activity)
 
 #### Article XII: Assembly, Association, and Cooperative Interaction
 

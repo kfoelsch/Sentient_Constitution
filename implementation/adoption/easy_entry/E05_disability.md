@@ -77,7 +77,7 @@ See: [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliabi
 
 - A second, softer set of rights, access treated as optional charity, or a guarantee of your preferred format in every setting.
 - Winning a preference contest against someone else’s basic protection.
-- Erasing adult-to-adult expression under a vulnerability pretext ([Article XI-B](../../../core_04.015_rights_part_c.md#article-xi-b-expression) audience-routing discipline).
+- Erasing adult-to-adult expression under a vulnerability pretext ([Article XI-B](../../../core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) audience-routing discipline).
 - Enforcement against a clinic, school, or employer that has not adopted it.
 
 ## If you want to look further

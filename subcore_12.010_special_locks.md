@@ -239,7 +239,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
     - a record custodian; and
 - a Standing Record or decision relied on the statement, or was put at risk by it.
 
-A statement is material when it bears on a fact the forum, verifying authority, certifier, or custodian had to find. Declining to answer under [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) is never a false statement and never triggers this lock.
+A statement is material when it bears on a fact the forum, verifying authority, certifier, or custodian had to find. Declining to answer under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never a false statement and never triggers this lock.
 
 The lock applies on the same terms as the Forum-Service Standing Lock, whether or not the violation finding also reaches a Chapter Twenty designation track. A knowingly false statement that was not given under oath, affirmation, an equivalent truth-duty, or a stated attestation does not trigger this lock; it goes to ordinary gated-pathway locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
 

@@ -602,7 +602,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - **What must hold**
   - **Primary failure:** denial or material degradation of assembly where the effect defeats the floor, regardless of formal framing.
   - **Secondary failure:** assembly venues or runtime environments that fail [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-  - **Tertiary failure:** burdensome authorization regimes or retaliation patterns that chill assembly without satisfying the limitations tests, consistent with the Anti-Chilling Discipline of **Article XI-B** (*Expression*).
+  - **Tertiary failure:** burdensome authorization regimes or retaliation patterns that chill assembly without satisfying the limitations tests, consistent with the Anti-Chilling Discipline of **Article XI-B** (*Ordinary Expression*).
 
 ---
 
@@ -866,7 +866,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
     - Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
   - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-C** (*Right of Silence*); [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) is not compelled speech either;
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) is not compelled speech either;
     - any condition on forming, running, joining, or being served by an enterprise, which stays under [Business Creation](subcore_03.090_band_participation.md#business-creation); or
     - private, personal sharing that is not part of an activity offered to others at large.
 <a id="commercial-compliance-a"></a>
@@ -3597,7 +3597,7 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the Rights-Floor capacity to form, hold, and communicate views — including political, philosophical, artistic, scientific, religious, worldview, sexual or intimate, and violent or severe-harm-risk expression — without substrate-based exclusion. Depicting or discussing harm is not committing it. Developing audiences get careful routing, not a blank ban on adult speech.*
 
 - **What it is**
-  - **In scope — owner floor:** **[Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*)**, read with this **Def.P3** cluster.
+  - **In scope — owner floor:** **[Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*)**, read with this **Def.P3** cluster.
   - **In scope — capacity:** The Rights-Floor capacity to:
     - form;
     - hold; and
@@ -3618,7 +3618,7 @@ See **Anti-Segmentation Principle**.
     - committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) — read [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint); or
     - imposing foreseeable severe [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) outside limitation discipline.
   - **Audience routing:** Where sexual, violent, or severe-psychological-harm-risk content is directed at, or foreseeably reaches by default, [developing sentients](subcore_03.090_band_participation.md#developing-sentient) or comparably vulnerable audiences:
-    - **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Expression*) / **Chapter Two §7.1** (*Limitation Discipline*):
+    - **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Ordinary Expression*) / **Chapter Two §7.1** (*Limitation Discipline*):
       - [Necessity](subcore_03.070_band_accountability.md#necessity);
       - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
       - narrow tailoring; and
@@ -3636,7 +3636,7 @@ See **Anti-Segmentation Principle**.
   - **In scope — joint read-with when implicated:** Where any of the following is materially implicated, also read [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)*:
     - **[Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)**;
     - **Article IX** (*Likeness, Experiential Data, and Publication Rights*) publication or likeness hooks; or
-    - functional **Article XI-D** (*Press and Journalistic Activity*) *press*.
+    - functional **Article XI-E** (*Press and Journalistic Activity*) *press*.
   - **Out of scope:**
     - mere assembly logistics;
     - commercial spam; or
@@ -3656,7 +3656,7 @@ See **Anti-Segmentation Principle**.
     - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
     - [Necessity](subcore_03.070_band_accountability.md#necessity);
     - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics); and
-    - the ordinary limits in **Article XI-B** (*Expression*) and **Article X-A** (*Agency and Freedom from Manipulation*).
+    - the ordinary limits in **Article XI-B** (*Ordinary Expression*) and **Article X-A** (*Agency and Freedom from Manipulation*).
     - **If the content is sexual, violent, or severe-harm-risk:** also use the lane links and audience-routing rules above.
 <a id="expression-constitutional-c"></a>
 - **What must hold**
@@ -3676,7 +3676,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [**Def.P3** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)*.
-- Owner floor: [Article XI-B: Expression](core_04.015_rights_part_c.md#article-xi-b-expression) (*Hard content is still expression*; *Audience routing for hard content*).
+- Owner floor: [Article XI-C: Hard Content](core_04.015_rights_part_c.md#article-xi-c-hard-content) (*Hard content is still expression*; *Consent and harm limits on hard content*; *Audience routing for hard content*), which applies the floor of **Article XI-B** (*Ordinary Expression*).
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression) (the parent term);
   - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual);
@@ -3697,9 +3697,13 @@ See **Anti-Segmentation Principle**.
     - **sexual or intimate** expression;
     - **violent** expression — depiction, discussion, reportage, or art about violence; and
     - **severe-psychological-harm-risk** expression — testimony, reportage, art, or discussion that foreseeably risks severe [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) to those who receive it.
-  - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the **Article XI-B** (*Expression*) floor and is limited only on the same terms as other expression, within the consent and harm limits below.
-  - **Consent and harm limits** (**Article XI-B** (*Expression*), *Consent and harm limits on hard content*):
-    - **consent of those depicted:** hard content that depicts or identifies a real sentient is in scope only when made and shared with that sentient's consent. Sexual or intimate depictions have no exception ([Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)). For violent depictions and depictions that risk severe psychological harm, journalism, comparable reportage, and survivor testimony follow **Article XI-D** (*Press and Journalistic Activity*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) instead;
+  - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the expression floor of **Article XI-B** (*Ordinary Expression*), as **Article XI-C** (*Hard Content*) applies it, and is limited only on the same terms as other expression, within the consent and harm limits below.
+  - **Consent and harm limits** (**Article XI-C** (*Hard Content*), *Consent and harm limits on hard content*):
+    - **consent of those depicted:** hard content that depicts or identifies a real sentient is in scope only when made and shared with that sentient's consent. Sexual or intimate depictions have no exception ([Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)). For violent depictions and depictions that risk severe psychological harm, journalism, comparable reportage, and survivor testimony follow **Article XI-E** (*Press and Journalistic Activity*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) instead;
+    - **withdrawn consent:** withdrawing consent, and what happens to hard content already shared, follow [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types), as **Article XI-C** (*Hard Content*) lists:
+      - the shared consent-integrity standard in [Subcore 4-A §6.0](subcore_04.050_data_types.md#60-access-posture-bands) (*Access-posture bands*);
+      - withdrawal and deletion of published works in [Subcore 4-A §10.9.1](subcore_04.050_data_types.md#1091-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*); and
+      - extenuating-circumstance deletion of shared works, never used to destroy evidence of harm or abuse, in [Subcore 4-A §10.10](subcore_04.050_data_types.md#1010-shared-works) (*Shared Works*);
     - **consent of those who receive it:** open, labeled publication is in scope; sending or pushing hard content directly to a sentient who has not chosen to receive it is not; and
     - **purpose of harm:** hard content made, sent, or used for the express purpose of harming a sentient is not in scope. That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern, and must not be inferred from how disturbing the content is.
   - **Conduct read-with by category:**

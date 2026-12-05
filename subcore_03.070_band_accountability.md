@@ -63,7 +63,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) and [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*).
+- Owner floor: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Downstream:
   - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
@@ -79,9 +79,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: testimony or answers a sentient is made to give, rather than chooses to give. It is about facts, not beliefs, so it is not compelled speech. It may be required only where the duties to give facts allow it, and only with the protections of the right of silence.*
 
 - **What it is**
-  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-C**](core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*).
+  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
   - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-C** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
     - disclosures and responses this Constitution requires, which follow their own rules under **Article XIX-D** (*Duties to Give Facts*); and
     - statements a sentient chooses to give, including under a valid waiver of the right of silence.
@@ -92,7 +92,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Primary assessment:** For each requirement to testify or answer, check who required it and in what proceeding, whether immunity was granted and published in the forum case record before the testimony was given, and whether the testimony, or anything found through it, was later used against the sentient who gave it.
 <a id="compelled-testimony-c"></a>
 - **What must hold**
-  - **Primary failure:** Requiring Compelled Testimony without the immunity **Article XI-C** (*Right of Silence*) requires, or using it, or anything found through it, against the sentient who gave it. Calling required testimony voluntary to avoid these rules is also non-compliant.
+  - **Primary failure:** Requiring Compelled Testimony without the immunity **Article XI-D** (*Right of Silence*) requires, or using it, or anything found through it, against the sentient who gave it. Calling required testimony voluntary to avoid these rules is also non-compliant.
   - **Secondary failure:** Treating Compelled Testimony as compelled speech, so that a lawful duty to give facts is refused as a limit based on what is said.
 
 ---

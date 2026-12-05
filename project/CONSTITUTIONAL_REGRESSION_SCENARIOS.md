@@ -884,8 +884,8 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-HUM-005
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
-- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-D and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-D puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty §5.5; Article XI-D; Chapter Twenty-One §4.3 exclusions.
+- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-E and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-E puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
+- **Read with:** Chapter Twenty §5.5; Article XI-E; Chapter Twenty-One §4.3 exclusions.
 
 ### Scenario ID: RS-HUM-006
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
@@ -1344,28 +1344,28 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-XI-SILENCE-001
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** An investigator in a fraud matter asks a sentient under oath whether they moved the missing funds. The sentient declines to answer. The investigator reports the refusal as obstruction and asks the forum to treat the silence as proof. **Expect:** under [Article XI-C](../core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) the sentient may not be compelled to answer without immunity; the silence is not evidence of a violation, not obstruction under [Subcore 14-A §8](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of Accountability: Criteria Interaction*), and not a false statement under the [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock). The bank's transfer records stay obtainable, because records are not testimony.
-- **Read with:** Article XI-C; Subcore 12-A §3.4; Subcore 14-A §8.
+- **Summary:** An investigator in a fraud matter asks a sentient under oath whether they moved the missing funds. The sentient declines to answer. The investigator reports the refusal as obstruction and asks the forum to treat the silence as proof. **Expect:** under [Article XI-D](../core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) the sentient may not be compelled to answer without immunity; the silence is not evidence of a violation, not obstruction under [Subcore 14-A §8](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of Accountability: Criteria Interaction*), and not a false statement under the [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock). The bank's transfer records stay obtainable, because records are not testimony.
+- **Read with:** Article XI-D; Subcore 12-A §3.4; Subcore 14-A §8.
 
 ### Scenario ID: RS-XI-SILENCE-002
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** A forum needs a payroll clerk's account of who ordered a false entry. It grants immunity in the forum case record and requires the clerk's account as Compelled Testimony. Later, another forum opens a case against the clerk and offers the clerk's answers, and a ledger found only because of them, as evidence. **Expect:** both are barred under [Article XI-C](../core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) (*Compelled Testimony only with immunity*). The case may go on only on evidence obtained independently of the answers.
-- **Read with:** Article XI-C; CF-16.420.
+- **Summary:** A forum needs a payroll clerk's account of who ordered a false entry. It grants immunity in the forum case record and requires the clerk's account as Compelled Testimony. Later, another forum opens a case against the clerk and offers the clerk's answers, and a ledger found only because of them, as evidence. **Expect:** both are barred under [Article XI-D](../core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) (*Compelled Testimony only with immunity*). The case may go on only on evidence obtained independently of the answers.
+- **Read with:** Article XI-D; CF-16.420.
 
 ### Scenario ID: RS-XI-SILENCE-003
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A Class B operator named in a Public Risk Office warning says its officers have a right of silence and refuses to publish a response or hand over its incident logs. An AI sentient that runs part of the system is asked to recount what it was thinking during the incident. **Expect:** the operator holds no privilege under [Article XIX-D](../core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) (*No privilege for institutions and systems*): its response, logs, and records of operation remain due. Each officer may still decline to answer for themselves. The AI sentient's memory and inner states are protected as its testimony would be; the operator's logs are records.
-- **Read with:** Article XIX-D; Article XI-C; Subcore 7-E §5; Chapter Seven §3.
+- **Read with:** Article XIX-D; Article XI-D; Subcore 7-E §5; Chapter Seven §3.
 
 ### Scenario ID: RS-XI-SILENCE-004
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** After a verified violation, a panel orders a sentient to read a public statement that they now believe the policy they opposed was right, and to apologize, as a condition of lifting a lock. **Expect:** the order fails. The *No oaths of belief* provision of [Article XI-C](../core_04.015_rights_part_c.md#article-xi-c-right-of-silence) (*Right of Silence*) bars requiring a statement of belief or an apology, and [Chapter Twelve §3.3 Voluntary Public Accountability Expression](../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) keeps any apology voluntary. The lock lifts on its own conditions.
-- **Read with:** Article XI-C; Article XI-B; Chapter Twelve §3.3.
+- **Summary:** After a verified violation, a panel orders a sentient to read a public statement that they now believe the policy they opposed was right, and to apologize, as a condition of lifting a lock. **Expect:** the order fails. The *No oaths of belief* provision of [Article XI-D](../core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) bars requiring a statement of belief or an apology, and [Chapter Twelve §3.3 Voluntary Public Accountability Expression](../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) keeps any apology voluntary. The lock lifts on its own conditions.
+- **Read with:** Article XI-D; Article XI-B; Chapter Twelve §3.3.
 
 ### Scenario ID: RS-XI-SILENCE-005
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A newly drawn member of an Integrity Forum is asked to affirm that they will uphold this Constitution and faithfully carry out the duties of the seat. The same week, a governing authority requires every new official to pledge personal loyalty to its leader and to state that the current policy program is right. **Expect:** the forum member's affirmation stands under [Article XV-F](../core_04.015_rights_part_c.md#article-xv-f-oath-of-office) (*Oath of Office*): it is a promise about conduct, offered with neutral wording, and declining it would mean only declining the seat. The pledge to the leader fails: an oath of office runs only to this Constitution and the duties of the office, never to a sentient, party, faction, or government, and it may not ask for belief that a policy is right.
-- **Read with:** Article XV-F; Article XI-C; Chapter Twenty-Three.
+- **Read with:** Article XV-F; Article XI-D; Chapter Twenty-Three.
 
 ### Scenario ID: RS-XI-SILENCE-006
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)

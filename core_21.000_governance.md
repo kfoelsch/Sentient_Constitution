@@ -216,8 +216,8 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
 2. **Opposition protection** — dissenting sentients, proposals, and coalitions have real, not merely formal, freedom to oppose incumbent authority:
     - **Freedoms protected:** to organize, to communicate, and to challenge incumbent authority, all without retaliation.
     - **Rights it is consistent with:**
-        - **Article XI-B** (*Expression*);
-        - **Article XI-D** (*Press and Journalistic Activity*);
+        - **Article XI-B** (*Ordinary Expression*);
+        - **Article XI-E** (*Press and Journalistic Activity*);
         - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
         - **Article X-A** (*Freedom from Manipulation*);
         - **Article XVII-A** (*Protected Activity*).
@@ -230,7 +230,7 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
 Money given or spent to influence a selection is limited by these rules:
 
 - **What the boundaries are and where they apply:**
-    - **Money is not speech:** Under [**Article XI-B**](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*), giving or spending to influence a selection is conduct, not expression. Contributions to campaigns, candidates, nominees, and appointers can and should be limited, and the limits below are not limits on expression. The purpose is that a selection reflects the authorizing community, not the money behind a candidate.
+    - **Money is not speech:** Under [**Article XI-B**](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*), giving or spending to influence a selection is conduct, not expression. Contributions to campaigns, candidates, nominees, and appointers can and should be limited, and the limits below are not limits on expression. The purpose is that a selection reflects the authorizing community, not the money behind a candidate.
     - **Scope:** These boundaries apply where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment. They do not apply to sortition, which has its own integrity requirement above, or to the ratification votes of member bodies in federated or treaty designs.
     - **Mechanism-neutral:** These boundaries require a contribution cap but do not require a candidate spending limit or public financing. An adopter may set a spending limit for candidates and nominees; if it does, the limit must be viewpoint-neutral and high enough for a challenger to compete. A design in which undisclosed or ineligible funding can decide a selection fails the **contested selection** check above. Where external law forbids a boundary, the adopter applies it as far as that law allows and publishes the gap, as [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law) provides.
     - **Opposition protection:** These rules must not be used to deter the organizing, communication, and dissent protected by **opposition protection** above.
