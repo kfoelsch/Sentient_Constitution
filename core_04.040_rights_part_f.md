@@ -47,22 +47,19 @@ Chapter Four, Part F, is the constitutional owner of **Rights Floors for conflic
 ```mermaid
 flowchart TB
     D0["Part F<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
-    subgraph Dgrid[" "]
-        direction TB
-        subgraph Drow1["Articles XXIX–XXX"]
-            D1["Article XXIX · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
-            D2["Article XXX · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
-        end
-        subgraph Drow2["Article XXXI"]
-            D3["Article XXXI · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
-        end
-    end
-    %% Invisible links force a two-wide grid: each link puts its target one level down.
-    D0 ~~~ D1 & D2
-    D1 & D2 ~~~ Drow2
-    style Dgrid fill:none,stroke:none
-    style Drow1 fill:none,stroke:none
-    style Drow2 fill:none,stroke:none
+    %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
+    %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
+    DH1["Articles XXIX–XXX"]
+    D1["Article XXIX · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
+    D2["Article XXX · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
+    DH2["Article XXXI"]
+    D3["Article XXXI · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
+    D0 ~~~ DH1
+    DH1 ~~~ D1 & D2
+    D1 & D2 ~~~~ DH2
+    DH2 ~~~ D3
+    style DH1 fill:none,stroke:none
+    style DH2 fill:none,stroke:none
     style D0 fill:none,stroke:#2563eb,color:#ffffff
     style D1 fill:none,stroke:#ea580c,color:#ffffff
     style D2 fill:none,stroke:#9333ea,color:#ffffff

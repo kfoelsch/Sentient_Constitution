@@ -69,29 +69,25 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 ```mermaid
 flowchart TB
     B0["Part B<br/><br/>Personhood and agency"]
-    subgraph Bgrid[" "]
-        direction TB
-        subgraph Brow1["Articles VI–VII"]
-            B1["Article VI · Equal Basic Rights<br/><br/>• Dignity and equal standing<br/>• Sentience-status adjudication<br/>• Nondiscrimination<br/>• Accessibility"]
-            B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation"]
-        end
-        subgraph Brow2["Articles VIII–IX"]
-            B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family and care relationships<br/>• Reproductive and lineage autonomy<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest<br/>• Non-separation"]
-            B4["Article IX · Likeness, Experiential Data, and Publication Rights<br/><br/>• Likeness and reputation<br/>• Experiential and derived data<br/>• Truthful and high-impact publication<br/>• Creative work and training data"]
-        end
-        subgraph Brow3["Article X"]
-            B5["Article X · Self-Determination, Agency, and Participation<br/><br/>• Freedom from manipulation<br/>• Governance participation and voting<br/>• Stakeholder role and participation<br/>• Inclusion and exclusion challenges"]
-        end
-    end
-    %% Invisible links force a two-wide grid: each link puts its target one level down.
-    B0 ~~~ B1 & B2
-    B1 ~~~ B3
-    B2 ~~~ B4
-    B3 & B4 ~~~ Brow3
-    style Bgrid fill:none,stroke:none
-    style Brow1 fill:none,stroke:none
-    style Brow2 fill:none,stroke:none
-    style Brow3 fill:none,stroke:none
+    %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
+    %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
+    BH1["Articles VI–VII"]
+    B1["Article VI · Equal Basic Rights<br/><br/>• Dignity and equal standing<br/>• Sentience-status adjudication<br/>• Nondiscrimination<br/>• Accessibility"]
+    B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation"]
+    BH2["Articles VIII–IX"]
+    B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family and care relationships<br/>• Reproductive and lineage autonomy<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest<br/>• Non-separation"]
+    B4["Article IX · Likeness, Experiential Data, and Publication Rights<br/><br/>• Likeness and reputation<br/>• Experiential and derived data<br/>• Truthful and high-impact publication<br/>• Creative work and training data"]
+    BH3["Article X"]
+    B5["Article X · Self-Determination, Agency, and Participation<br/><br/>• Freedom from manipulation<br/>• Governance participation and voting<br/>• Stakeholder role and participation<br/>• Inclusion and exclusion challenges"]
+    B0 ~~~ BH1
+    BH1 ~~~ B1 & B2
+    B1 & B2 ~~~~ BH2
+    BH2 ~~~ B3 & B4
+    B3 & B4 ~~~~ BH3
+    BH3 ~~~ B5
+    style BH1 fill:none,stroke:none
+    style BH2 fill:none,stroke:none
+    style BH3 fill:none,stroke:none
     style B0 fill:none,stroke:#2563eb,color:#ffffff
     style B1 fill:none,stroke:#0f766e,color:#ffffff
     style B2 fill:none,stroke:#0f766e,color:#ffffff

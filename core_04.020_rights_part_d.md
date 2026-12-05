@@ -50,31 +50,26 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustwo
 ```mermaid
 flowchart TB
     C0["Part D<br/><br/>Trustworthy systems, security and force limits,<br/>information integrity, verification, lifecycle, and sandboxed innovation"]
-    subgraph Cgrid[" "]
-        direction TB
-        subgraph Crow1["Articles XVI–XVII"]
-            C1["Article XVI · Right to Reliable and Trustworthy Systems<br/><br/>• Reliability baseline<br/>• Challenge, review, and redress<br/>• False trust limits<br/>• Incentive alignment<br/>• High-autonomy process integrity<br/>• Resilience and self-healing"]
-            C2["Article XVII · Security, Intelligence, Force, and Autonomous Coercive Systems<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
-        end
-        subgraph Crow2["Articles XVIII–XIX"]
-            C3["Article XVIII · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
-            C4["Article XIX · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts"]
-        end
-        subgraph Crow3["Articles XX–XXI"]
-            C5["Article XX · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
-            C6["Article XXI · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
-        end
-    end
-    %% Invisible links force a two-wide grid: each link puts its target one level down.
-    C0 ~~~ C1 & C2
-    C1 ~~~ C3
-    C2 ~~~ C4
-    C3 ~~~ C5
-    C4 ~~~ C6
-    style Cgrid fill:none,stroke:none
-    style Crow1 fill:none,stroke:none
-    style Crow2 fill:none,stroke:none
-    style Crow3 fill:none,stroke:none
+    %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
+    %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
+    CH1["Articles XVI–XVII"]
+    C1["Article XVI · Right to Reliable and Trustworthy Systems<br/><br/>• Reliability baseline<br/>• Challenge, review, and redress<br/>• False trust limits<br/>• Incentive alignment<br/>• High-autonomy process integrity<br/>• Resilience and self-healing"]
+    C2["Article XVII · Security, Intelligence, Force, and Autonomous Coercive Systems<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
+    CH2["Articles XVIII–XIX"]
+    C3["Article XVIII · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
+    C4["Article XIX · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts"]
+    CH3["Articles XX–XXI"]
+    C5["Article XX · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
+    C6["Article XXI · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
+    C0 ~~~ CH1
+    CH1 ~~~ C1 & C2
+    C1 & C2 ~~~~ CH2
+    CH2 ~~~ C3 & C4
+    C3 & C4 ~~~~ CH3
+    CH3 ~~~ C5 & C6
+    style CH1 fill:none,stroke:none
+    style CH2 fill:none,stroke:none
+    style CH3 fill:none,stroke:none
     style C0 fill:none,stroke:#2563eb,color:#ffffff
     style C1 fill:none,stroke:#16a34a,color:#ffffff
     style C2 fill:none,stroke:#db2777,color:#ffffff

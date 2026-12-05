@@ -1935,4 +1935,12 @@ Committed on branch `work`.
 
 **Effect on a rule:** none. Diagram links only; no label, duty, authority, threshold, clock, or scope changes. Committed on branch `work`.
 
+**One thousand two hundred and sixty-second move (Chapter Four Part diagrams: row headings as nodes on the center line; 2026-12-05; layout only).** Decision (custodian, asked in session: "It doesn't look like it took that time", after move one thousand two hundred and sixty-one, about the "Articles XI–XII" heading and the one after it in Part C; the custodian then granted screen access so the session could see the VS Code preview). In the custodian's VS Code 1.149 preview, the box labels do not wrap, so the two boxes in a row have different widths. A subgraph title centers on its frame, and the frame hugs the outer edges of the two boxes, while the layout puts the Part box, the single-Article box, and the midpoint between the two box columns on one center line. Measured in that preview on Part C, "Articles XI–XII" sat about 15 CSS pixels and "Articles XIII–XIV" about 38 CSS pixels right of the Part C box's center. Move one thousand two hundred and sixty-one did not reach this, because the renderers it was checked in wrapped the labels to equal widths. A heading placed as a node inside its row's frame was also tried; it centered on the frame the same way.
+
+**What changed:** in all six diagrams (`core_04.000` to `core_04.040`), the row frames and the grid frame are gone. Each row heading ("Articles XI–XII", "Article XV", "Constitutional interpretation", and so on) is now a borderless node with the same text, one level above its boxes (`CH1 ~~~ C1 & C2`). The link from one row's boxes to the next heading spans two levels (`C1 & C2 ~~~~ CH2`), so the gap between rows stays wider than the gap between a heading and its boxes. No label text changes.
+
+**Checked:** in the custodian's VS Code preview of Part C, both headings, "Article XV", the Part C box, and the Article XV box now share one center line within a pixel (before: 15 and 38 CSS pixels off). In Mermaid 11 all six diagrams put every heading, the Part box, and every single-Article box on the center line, to the pixel. GitHub is checked after the push.
+
+**Effect on a rule:** none. Diagram layout only; no duty, authority, threshold, clock, or scope changes. Committed on branch `work`.
+
 **Next file:** [README.md](README.md)
