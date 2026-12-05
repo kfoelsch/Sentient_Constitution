@@ -112,7 +112,7 @@ Draft provenance
 - 전문용어, 겹겹이 쌓인 복잡성, 또는 불투명성을 이용해 [이의제기 가능성](subcore_03.070_band_accountability.md#contestability)이나 [Article XVII: 감사, 투명성 및 독립 검증](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)에 대한 접근을 막는 것은 이 장과 **Chapter Two §5.2 쉬운 언어 접근성(참여 및 관리 책무)**에 따른 비준수입니다.
 
 
-<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source anchor #4-definition-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source anchor #4-definition-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **현행 출처 §4의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §4를 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
 
@@ -156,7 +156,7 @@ Draft provenance
 
 ---
 
-<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **현행 출처 §5의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §5를 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
 
@@ -202,7 +202,7 @@ Draft provenance
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
-<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
 <a id="staging-subcore-3-c-section-6-ko"></a>
 ### 6. 보안 제약 관찰 가능성 및 검증 규칙 — 스테이징 추가
 
@@ -241,7 +241,7 @@ Draft provenance
 - 실질적으로 관련이 있는 경우 이 장에 따른 완전한 준수 검증을 여전히 허용한다.
 - [진실 (헌법상 제약)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)이나 [안전 (헌법상 제약)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), 또는 **sections 4, 5 또는 6**의 의무를 대체하지 않는다.
 
-<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
 <a id="staging-subcore-3-c-section-7-ko"></a>
 ### 7. 준수 증거 기준 — 스테이징 추가
 
@@ -299,6 +299,41 @@ Draft provenance
 - 증거가 위의 **증거는 다음을 해야 한다** 요건을 충족하기에 충분하지 않은 경우.
 
 불확실성 때문에 실질적으로 관련 있는 정의 구성요소의 준수를 확정적으로 입증할 수 없으면 [Subcore 3-B §4.5 — 불확실성 무결성과 이용 금지 제약](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint)을 적용한다. 입증 책임이 충족되지 않으면 기본값은 **비준수**이다.
+
+<!-- Staging translation of pinned Subcore 3-C §8; source commit da1576d8d; source anchor #8-relationship-to-system-alignment-certification; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="staging-subcore-3-c-section-8-ko"></a>
+### 8. 시스템 정렬 인증과의 관계 — 스테이징 추가
+
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상위: [정의 구조 및 구성요소 요건](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (S3-A); [정의 무결성, 회피 및 비준수](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) (S3-B); [Subcore 3-C §§1–6](#3-exclusive-enforcement-and-burden-allocation).
+- 하위: [Subcore 8-B — 시스템 정렬 인증](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B); [Subcore 10-B — 스탠딩 기록](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- 함께 읽기: [Subcore 8-D §4 — 인증 결과](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) — Subcore 3-A부터 3-C까지에 따른 검증된 비준수는 기존 인증과 관계없이 인증을 다시 열거나 무효화할 수 있다.
+
+</details>
+
+<br>
+
+*쉬운 말로: Subcore 3-A부터 3-C까지는 모든 준수 주장이 따라야 할 규칙, 즉 정의가 무엇을 뜻하는지, 어떤 행동이 그 정의를 위반하는지, 증거를 어떻게 제시해야 하는지를 정한다. Chapter Eight는 공식 정렬 인증이 필요한 시스템에 그 규칙을 적용하는, 별도의 포럼 감독 인증 절차다. 현재 인증은 §§2부터 4까지의 규칙을 우회할 수 있는 허가가 아니다.*
+
+이 절은 **비운용적**이다. **소관 경계**만 밝힌다.
+
+**Subcore 3-A, 3-B, 3-C**는 지속적으로 적용되는 정의와 검증의 기반을 제공한다:
+- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — 정의를 구성하고 내부 일관성을 유지하는 방법 (O/M/A/C)
+- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — 비준수와 회피를 포함해 정의를 실제 행동에 적용하는 방법
+- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)** (제1절부터 제6절) — 입증 책임, 추적 지도, 관찰 가능성, 보안 한계, 증거 기준
+
+이는 인증 여부와 관계없이 준수 여부를 평가할 때마다 적용된다.
+
+**[Subcore 8-B — 시스템 정렬 인증](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)**은 중요한 경우 포럼 감독하에 **인증 절차**를 제공한다. 여기에는 시스템 전체 평가 영역, 시스템 및 기관 인증 기록 의무, 인증 결과, 인증 간격, 다툼 가능성의 연쇄, 그리고 Chapter Fourteen으로 이어지는 검증된 입력 경로가 포함된다. 이는 Subcore 3-A부터 3-C까지를 **적용**하며, 이를 **다시 서술하지 않는다**.
+
+독자는 다음을 다음과 같이 취급해서는 안 된다:
+- **시스템 또는 기관 인증 기록**을 Subcore 3-A부터 3-C까지에 따른 지속적인 준수 의무의 대체물로 취급해서는 안 된다;
+- Chapter Eight의 인증, 조건부 인증 또는 재인증이 이 장의 입증·추적·증거 기준을 낮춘다고 취급해서는 안 된다;
+- 시스템이 과거에 인증되었다는 이유로 **Subcore 3-A부터 3-C까지**를 선택 사항으로 취급해서는 안 된다. 해당 하위 코어에 따른 검증된 비준수는 Chapter Eight의 인증을 다시 열거나 무효화할 수 있다.
+
+---
 
 ### 1. 전속 집행과 부담 배분
 

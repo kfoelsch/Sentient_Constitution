@@ -111,7 +111,7 @@ Draft provenance
 - 平易な言葉の版がSubcore 3-Aから3-Cの定義または検証の規則と異なる内容を述べる場合は、平易な言葉の版ではなく、当該サブコアの規則が適用される。
 - 専門用語、複雑さの積み重ね、または不透明さを使って[争訟可能性](../../subcore_03.070_band_accountability.md#contestability)または[第XVII条：監査、透明性、独立検証](../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)へのアクセスを妨げることは、本サブコアおよび**第二章 §5.2 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）**に基づく不遵守である。
 
-<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **現行ソース§4のステージング訳（未統合）：** 固定したソースの§4を訳したブロック。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の忠実性を示すものではない。
 
@@ -155,7 +155,7 @@ Draft provenance
 
 ---
 
-<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **現行ソース§5のステージング訳（未統合）：** 固定したソースの§5を訳したブロック。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の忠実性を示すものではない。
 
@@ -198,7 +198,7 @@ Draft provenance
 
 ---
 
-<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **現行ソース§6のステージング訳（未統合）：** 固定したソースの§6を訳したブロック。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の忠実性を示すものではない。
 
@@ -239,6 +239,93 @@ Draft provenance
 - 憲法ならびに**[Subcore 4-A — データ型](subcore_04.050_data_types.md#subcore-4-a-data-types)および[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取扱い）**に適合しなければならない。
 - 実質的に関連する場合、本章に基づく完全な遵守検証を引き続き可能にしなければならない。
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)、[Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint)、または**§§4、5、もしくは6**の義務に代わるものとしてはならない。
+
+---
+
+
+<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #7-compliance-evidence-standard; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+
+> **現行ソース§7のステージング訳（未統合）：** このブロックは固定したソースの§7を訳したもの。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の照合が済んだことを示すものではない。
+
+<a id="staging-7-compliance-evidence-standard-ja"></a>
+#### §7 遵守証拠基準
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace（追跡関係）</span></strong></summary>
+
+- **上流：** [Subcore 3-C §3 — 排他的執行と立証責任の配分](#3-exclusive-enforcement-and-burden-allocation)；[Subcore 3-A §3 — 定義の構成要素と共同充足](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)；[Subcore 3-A §4 — 定義の完全性要件](subcore_03.010_definition_structure.md#4-definition-integrity-requirement)；[Subcore 3-A §5 — 定義スタック全体の一貫性](subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack)；および[Subcore 3-B §§3–4](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) — 実体的な定義と不遵守の規則。§7は証拠層の要件のみを定め、それらの規則を再述しない。
+- **下流：** [Subcore 10-B — スタンディング記録](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)。
+- **併読：** [Subcore 3-C §4 — 定義の追跡可能性要件](#4-definition-traceability-requirement)；[第二章 §12 — 憲法上の衝突解決手続](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)；[二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)；[Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint)；[Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)；および[認識論的完全性](subcore_03.085_band_oversight.md#epistemic-integrity)。
+
+</details>
+
+*平易に言えば：証拠は実在しなければならない。追跡地図につながり、実際の条件下で点検され、可能な限り独立しており、完全で、時間を通じて維持されていること。都合のよい断片だけを選ぶこと、代理指標だけの証明、自分に有利な自己申告は証拠として認められない。*
+
+§§4–6は追跡、可観測性、およびセキュリティ上の制限を定める。本節は、§3の立証責任を満たすために証拠が示すべき事項を定める。この基準は[実質的利害](core_00.000_preamble.md#material-stake)、すなわちシステムの影響、依存性、およびリスクに応じて尺度を合わせる。
+
+**証拠は次を満たさなければならない：**
+- **システムが実際に動作する形で遵守を示す：**
+  - 必要な評価範囲と条件のもとで**Subcores 3-Aおよび3-B**への遵守を実証し、§4に適合する追跡記録と§5の可観測性を含める。
+  - 実際のシステムの挙動、運用、および影響を代表する条件下で生成・評価される。
+- **依拠に足る強さを備える：**
+  - **観察可能**かつ**検証可能**である。
+  - 要求された範囲に対して**完全**である。
+  - 時間を通じて**維持**される。
+  - システムの影響、依存性、およびリスクに見合う厳格さを備え、独立監査と敵対的テストに耐えるのに**十分**である。
+  - 合理的に実現可能な場合は**独立検証**を用いる。用いない場合、その理由は比例性の制約に照らして正当化されなければならない。
+- **関連規則に従う：**
+  - 証拠の生成、開示、および検証について§6の制限に従い、該当する場合は暗号技術と情報種別の取扱いも含める。
+  - 同一の評価において憲法上の価値または制約が衝突する場合、[第二章 §12 — 憲法上の衝突解決手続](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)と整合する。
+  - 遵守、分類、または統治に実質的に関係する**経験的**、**予測的**、または**因果的**な主張については、比例性に応じて**科学的完全性**を反映する。具体的には：
+    - 検証または再検討できる方法を用いる。
+    - 前提と限界を記録する。
+    - 意思決定に関係する帰無結果または再現失敗を隠さない。
+    - 新たな証拠に基づいて結論を改訂できる。
+
+次のいずれかに当たる場合、遵守の主張は§3の立証責任を満たさない：
+- システムが必要な定義またはその一部を、[Subcore 3-A §4.1 — 中核的完全性条件](subcore_03.010_definition_structure.md#41-core-integrity-conditions)のもとで満たさない場合、または[Subcore 3-B §4 — 観察可能なシステム挙動による不遵守](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)により不遵守となる場合。この不履行に依存する本章上のすべての遵守主張も失敗する。
+- 存在する証拠、または本章が要求する証拠が提出されない場合。
+- 代替的な測定手段またはシステム自身の申告だけに依拠する場合、要求事項の一部しか扱わない場合、もしくは都合のよい範囲だけを選ぶ場合で、それをシステムの証明として提出すれば[Subcore 3-B §4](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)上の不遵守となる場合。
+- 証拠が上記の**証拠は満たさなければならない**要件を満たすのに不十分な場合。
+
+実質的に関係する定義構成要素について、確定的に遵守を立証できない不確実性がある場合は、[Subcore 3-B §4.5 — 不確実性の完全性と非搾取の制約](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint)を適用する。立証責任が満たされない場合、状態は**不遵守**を既定とする。
+
+
+<!-- Staging translation of pinned Subcore 3-C §8; source commit da1576d8d; source anchor #8-relationship-to-system-alignment-certification; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+
+> **固定したソース§8のステージング訳（未統合）：** このブロックは現行ソースの§8を訳したもの。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の照合が済んだことを示すものではない。
+
+<a id="staging-8-relationship-to-system-alignment-certification-ja"></a>
+#### §8 システム整合認証との関係
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace（追跡関係）</span></strong></summary>
+
+- **上流：** [Subcore 3-A — 定義の構造と構成要件](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)；[Subcore 3-B — 定義の完全性、回避、および不遵守](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)；[Subcore 3-C §§1–3 — 排他的執行と立証責任の配分](#3-exclusive-enforcement-and-burden-allocation)。
+- **下流：** [Subcore 8-B — システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)；[Subcore 10-B — スタンディング記録](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)。
+- **併読：** [Subcore 8-D §4 — 認証結果](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) — Subcore 3-Aから3-Cに基づく不遵守の検証結果は、以前に認証されていたかどうかにかかわらず、認証を再開させ、または失効させ得る。
+
+</details>
+
+*平易に言えば：Subcore 3-Aから3-Cは、あらゆる遵守の主張が満たすべき規則を定める — 定義の意味、行動がそれに違反する場合、および証拠の示し方である。第八章は、システムに正式な整合認証が必要なときにそれらの規則を用いる、フォーラムの監督を受ける別個の認証手続である。現在有効な認証も、第二章から第四章を回避する許可証ではない。*
+
+本節は**非運用的**であり、**所管の境界**だけを示す。
+
+**Subcore 3-A、3-B、および3-C**は、継続して適用される定義・検証の基盤を担う：
+- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — 定義の構築方法と内部整合性の維持方法（O/M/A/C）
+- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — 不遵守と回避を含め、定義を実際の行動にどう適用するか
+- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)**（第**1**節から第**6**節）— 立証責任、追跡地図、可観測性、セキュリティ上の制限、および証拠基準
+
+これらは、認証の有無を問わず、遵守を評価するたびに適用される。
+
+**[Subcore 8-B — システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)**は、必要な場合にフォーラムが監督する**認証手続**を担う。これには、システム全体の評価領域、システムおよび機関の認証記録に関する義務、認証結果、認証間隔、異議申立ての経路、および第十四章への検証済み入力の橋渡しが含まれる。同SubcoreはSubcore 3-Aから3-Cを**適用**し、**再述しない**。
+
+読者は次のように扱ってはならない：
+- **システム認証記録または機関認証記録**を、Subcore 3-Aから3-Cに基づく継続的遵守の代わりとすること
+- **第八章**の認証、条件付き認証、または再認証によって、本章の立証、追跡、または証拠の基準を下げること
+- システムが以前認証されたことを理由に**Subcore 3-Aから3-C**を任意とみなすこと — これらの章に基づく不遵守の検証結果は、第八章の認証を再開させ、または失効させ得る
+
+---
 
 ---
 

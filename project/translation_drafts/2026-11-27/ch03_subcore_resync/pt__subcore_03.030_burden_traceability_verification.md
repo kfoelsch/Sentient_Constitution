@@ -115,7 +115,7 @@ Seguem-se três regras:
 
 ---
 
-<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #4-definition-traceability-requirement; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #4-definition-traceability-requirement; AI-assisted; unreviewed. -->
 
 > **Adição de preparação da §4 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem atesta a fidelidade do arquivo inteiro.
 
@@ -159,7 +159,7 @@ A não invocação ou a aplicação incorreta de qualquer definição do **Capí
 
 
 
-<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #5-observability-of-traceability-requirement; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #5-observability-of-traceability-requirement; AI-assisted; unreviewed. -->
 
 > **Adição de preparação da §5 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem atesta a fidelidade do arquivo inteiro.
 
@@ -203,7 +203,7 @@ A §4 exige um mapa de rastreabilidade; esta seção exige que o sistema exponha
   - exigir dependência do sistema ou do agente que afirma conformidade além do estritamente necessário.
 
 
-<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #6-security-constrained-observability-and-verification-rule; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #6-security-constrained-observability-and-verification-rule; AI-assisted; unreviewed. -->
 
 > **Adição de preparação da §6 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado inalterado. Não renumera esse corpo nem comprova a fidelidade do arquivo inteiro.
 
@@ -250,8 +250,46 @@ Se um limite impedir validação independente significativa, as alegações de c
 - não devem substituir [Verdade](subcore_03.085_band_oversight.md#truth-constitutional-constraint) ou [Segurança](subcore_03.075_band_continuity.md#safety-constitutional-constraint), nem os deveres das **seções 4**, **5** ou **6**.
 
 
+<!-- Staging translation of pinned Subcore 3-C §8; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #8-relationship-to-system-alignment-certification; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+
+> **Adição de preparação da §8 da fonte atual (ainda não integrada):** este bloco permanece separado do texto legado, que não foi alterado, e não comprova a fidelidade do arquivo inteiro.
+
+<a id="8-relationship-to-system-alignment-certification"></a>
+#### §8 Relação com a Certificação de Alinhamento do Sistema
+
+<details>
+<summary><strong>Relações e fundamento</strong></summary>
+
+- **A montante:** [Estrutura e requisitos dos componentes da definição](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (S3-A); [Integridade das definições, evasão e não conformidade](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) (S3-B); [Capítulos Três e Quatro](#3-exclusive-enforcement-and-burden-allocation).
+- **A jusante:** [Subcore 8-B — Certificação de Alinhamento do Sistema](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B); [Subcore 10-B — Registros de standing](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- **Leia junto com:** [Subcore 8-D — §4 — Resultados da Certificação](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) — a não conformidade verificada sob os Subcores 3-A a 3-C pode reabrir ou invalidar a certificação, independentemente de certificação anterior.
+
+</details>
+
+<br>
+
+*Em termos simples: os Subcores 3-A a 3-C estabelecem as regras que toda alegação de conformidade deve cumprir — o significado das definições, quando o comportamento as viola e como as provas devem ser apresentadas. O Capítulo Oito é um processo separado de certificação, supervisionado por um fórum, que aplica essas regras quando um sistema precisa de certificação formal de alinhamento. Uma certificação vigente não libera o sistema de cumprir os Subcores 3-A a 3-C.*
+
+Esta seção é **não operativa**. Ela estabelece apenas uma **fronteira de competência**.
+
+**Os Subcores 3-A, 3-B e 3-C** fornecem a base permanente de definições e verificação:
+- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — como as definições são construídas e mantidas internamente consistentes (O/M/A/C);
+- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — como as definições se aplicam ao comportamento real, inclusive não conformidade e evasão;
+- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)** (seções **1** a **6**) — ônus da prova, mapas de rastreabilidade, observabilidade, limites de segurança e padrões de evidência.
+
+Eles se aplicam sempre que a conformidade é avaliada, com ou sem certificação.
+
+**[Subcore 8-B — Certificação de Alinhamento do Sistema](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)** fornece o processo de certificação supervisionado por fórum quando for material: domínios de avaliação do sistema como um todo, deveres relativos ao Registro de Certificação do Sistema e da Instituição, resultados e intervalo de certificação, cadeia de contestação e ponte de entradas verificadas para o Capítulo Quatorze. Ele **aplica** os Subcores 3-A a 3-C; não os repete.
+
+Os leitores não devem tratar:
+- um **Registro de Certificação do Sistema ou da Instituição** como substituto da conformidade contínua sob os Subcores 3-A a 3-C;
+- a certificação, certificação condicional ou recertificação do **Capítulo Oito** como redução dos padrões de prova, rastreabilidade ou evidência deste capítulo; ou
+- os **Subcores 3-A a 3-C** como opcionais porque um sistema foi certificado anteriormente — a não conformidade verificada segundo esses subcores pode reabrir ou invalidar a certificação do Capítulo Oito.
+
+---
+
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
-<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; source anchor #7-compliance-evidence-standard; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #7-compliance-evidence-standard; AI-assisted; unreviewed. -->
 
 > **Adição de preparação da §7 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem comprova a fidelidade do arquivo inteiro.
 

@@ -112,7 +112,7 @@ Draft provenance
 - [आव्हानक्षमता](subcore_03.070_band_accountability.md#contestability) किंवा [Article XVII: लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) यांपर्यंतचा प्रवेश रोखण्यासाठी तांत्रिक जार्गन, थरावर थर चढवलेली गुंतागुंत किंवा अस्पष्टता वापरणे हे या प्रकरणानुसार आणि **Chapter Two §5.2 सोप्या भाषेतील प्रवेशयोग्यता (सहभाग आणि कारभाराचे कर्तव्य)** नुसार अनुपालन न करणे आहे.
 
 
-<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source anchor #4-definition-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §4; source commit da1576d8d; source anchor #4-definition-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **सध्याच्या स्रोत §4 ची तात्पुरती भर (असमाकलित)** हा भाग पिन केलेल्या सध्याच्या स्रोताच्या §4 चे भाषांतर करतो. तो खालील बदल न केलेल्या जुन्या भाषांतरापासून वेगळा आहे; तो जुन्या मजकुराचे क्रमांक बदलत नाही किंवा संपूर्ण फाइलची निष्ठा सिद्ध करत नाही.
 
@@ -156,7 +156,7 @@ Draft provenance
 
 ---
 
-<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
+<!-- Staging translation of pinned Subcore 3-C §5; source commit da1576d8d; source anchor #5-observability-of-traceability-requirement; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unreviewed. -->
 
 > **सध्याच्या स्रोत §5 ची तात्पुरती भर (असमाकलित)** हा भाग पिन केलेल्या सध्याच्या स्रोताच्या §5 चे भाषांतर करतो. तो खालील बदल न केलेल्या जुन्या भाषांतरापासून वेगळा आहे; तो जुन्या मजकुराचे क्रमांक बदलत नाही किंवा संपूर्ण फाइलची निष्ठा सिद्ध करत नाही.
 
@@ -202,7 +202,7 @@ Draft provenance
 ---
 
 <a id="1-exclusive-enforcement-and-burden-allocation"></a>
-<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<!-- Staging translation of pinned Subcore 3-C §6; source commit da1576d8d; source anchor #6-security-constrained-observability-and-verification-rule; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
 <a id="staging-subcore-3-c-section-6-mr"></a>
 ### 6. सुरक्षा-बंधनांतर्गत निरीक्षणीयता आणि सत्यापन नियम — स्टेजिंग भर
 
@@ -241,7 +241,7 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
 - वस्तुनिष्ठदृष्ट्या संबंधित ठिकाणी या अध्यायानुसार संपूर्ण अनुपालन सत्यापन शक्य केले पाहिजे; आणि
 - [सत्य (घटनात्मक बंधन)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [सुरक्षितता (घटनात्मक बंधन)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) किंवा **sections 4, 5 किंवा 6** मधील जबाबदाऱ्यांची जागा घेऊ नये.
 
-<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
 <a id="staging-subcore-3-c-section-7-mr"></a>
 ### 7. अनुपालन पुरावा मानक — स्टेजिंग भर
 
@@ -299,6 +299,41 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
 - वरील **पुराव्याने पुढील गोष्टी केल्या पाहिजेत** या अटी पूर्ण करण्याइतका पुरावा नसतो.
 
 अनिश्चिततेमुळे वस्तुनिष्ठदृष्ट्या संबंधित व्याख्या-घटकांचे अनुपालन निश्चितपणे दाखवता येत नसेल, तर [Subcore 3-B §4.5 — अनिश्चितता-अखंडता आणि गैरफायदा न घेण्याचे बंधन](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) लागू करा. पुराव्याचा भार पूर्ण झाला नसेल, तर मूलभूत स्थिती **अनुपालनभंग** हीच राहते.
+
+<!-- Staging translation of pinned Subcore 3-C §8; source commit da1576d8d; source anchor #8-relationship-to-system-alignment-certification; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="staging-subcore-3-c-section-8-mr"></a>
+### 8. प्रणाली-संरेखन प्रमाणनाशी संबंध — स्टेजिंग भर
+
+<details>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+
+- पूर्वस्रोत: [व्याख्या-संरचना आणि घटक-आवश्यकता](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (S3-A); [व्याख्या-अखंडता, चुकवणे आणि अनुपालनभंग](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) (S3-B); [Subcore 3-C §§1–6](#3-exclusive-enforcement-and-burden-allocation).
+- पुढील भाग: [Subcore 8-B — प्रणाली-संरेखन प्रमाणन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B); [Subcore 10-B — स्टँडिंग नोंदी](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- सोबत वाचा: [Subcore 8-D §4 — प्रमाणनाचे निष्कर्ष](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) — Subcores 3-A ते 3-C अंतर्गत सिद्ध झालेला अनुपालनभंग, आधीचे प्रमाणन असले तरी, प्रमाणन पुन्हा उघडू किंवा निष्फळ ठरवू शकतो.
+
+</details>
+
+<br>
+
+*सोप्या भाषेत: Subcores 3-A ते 3-C प्रत्येक अनुपालन-दाव्याने पाळावयाचे नियम ठरवतात — व्याख्यांचा अर्थ काय, कोणत्या वर्तनामुळे त्यांचे उल्लंघन होते, आणि पुरावा कसा दाखवायचा. Chapter Eight ही स्वतंत्र, मंच-नियंत्रित प्रमाणन प्रक्रिया आहे; औपचारिक संरेखन प्रमाणन आवश्यक असलेल्या प्रणालीला ती हे नियम लागू करते. सध्याचे प्रमाणन Two through Four मधील नियमांना वळसा घालण्याची मुभा देत नाही.*
+
+हा विभाग **अकार्यकारी** आहे. तो फक्त **अधिकार-सीमा** सांगतो.
+
+**Subcores 3-A, 3-B आणि 3-C** सतत लागू असणारा व्याख्या व पडताळणीचा पाया देतात:
+- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — व्याख्या कशा रचल्या जातात आणि अंतर्गत सुसंगत कशा ठेवल्या जातात (O/M/A/C)
+- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — अनुपालनभंग आणि चुकवणे यांसह व्याख्या प्रत्यक्ष वर्तनाला कशा लागू होतात
+- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)** (विभाग **1** ते **6**) — पुराव्याचा भार, मागोवा-नकाशे, निरीक्षणक्षमता, सुरक्षा-मर्यादा आणि पुरावा-मानके
+
+प्रमाणन असो वा नसो, अनुपालनाचे मूल्यमापन होताना हे लागू होतात.
+
+**[Subcore 8-B — प्रणाली-संरेखन प्रमाणन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)** आवश्यकतेनुसार मंच-नियंत्रित **प्रमाणन प्रक्रिया** पुरवते: संपूर्ण-प्रणाली मूल्यमापन क्षेत्रे, प्रणाली व संस्थात्मक प्रमाणन-नोंदींची कर्तव्ये, प्रमाणनाचे निष्कर्ष, प्रमाणन-अंतर, आक्षेप घेण्याची साखळी आणि Chapter Fourteen कडे जाणारा सत्यापित-इनपुट दुवा. ते Subcores 3-A ते 3-C **लागू करते**; त्यांची पुनरावृत्ती **करत नाही**.
+
+वाचकांनी पुढील गोष्टी असे मानू नयेत:
+- **प्रणाली किंवा संस्थात्मक प्रमाणन-नोंद** ही Subcores 3-A ते 3-C अंतर्गत चालू अनुपालनाची जागा घेते;
+- Chapter Eight मधील प्रमाणन, सशर्त प्रमाणन किंवा पुनर्प्रमाणनामुळे या अध्यायातील पुरावा, मागोवा किंवा पुरावा-मानके कमी होतात;
+- प्रणालीला पूर्वी प्रमाणन मिळाले म्हणून **Subcores 3-A ते 3-C** ऐच्छिक ठरतात. त्या उप-अध्यायांखाली सिद्ध झालेला अनुपालनभंग Chapter Eight अंतर्गत प्रमाणन पुन्हा उघडू किंवा निष्फळ ठरवू शकतो.
+
+---
 
 ### 1. एकमेव अंमलबजावणी आणि भार वाटप
 
