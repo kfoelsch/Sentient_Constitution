@@ -51,7 +51,7 @@ See: [Article III-B](../../../core_04.000_rights_part_a.md#article-iii-b-bodily-
 - **Today:** Asking why the portal failed, or why the cut happened, is logged as attitude. The next roster disappears.
 - **With this Constitution:** Retaliation against good-faith reports is in the challenge floor. A workplace note is not, by itself, an official record of verified help or harm.
 
-See: [Article XVI-A](../../../core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy); [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default).
+See: [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy); [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default).
 
 **Human and machine workers do not get two stacks.**
 - **Today:** The model is constrained; the human crew is told to skip the rule and “take responsibility.” Or the reverse: extra duties only the machine has to follow.

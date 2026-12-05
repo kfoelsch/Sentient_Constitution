@@ -2,41 +2,41 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Four, Part E**; article numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Four, Part F**; article numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part F position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part E** presents **Articles XXIX–XXXI**, including the Adoption Transition and re-baselining in **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part F** presents **Articles XXIX–XXXI**, including the Adoption Transition and re-baselining in **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 </details>
 
 <br>
 
-### Part E: Conflict Resolution, Review, Constitutional Evolution, and Adoption Transition
+### Part F: Conflict Resolution, Review, Constitutional Evolution, and Adoption Transition
 
 <br>
 
-Chapter Four, Part E, is the constitutional owner of **Rights Floors for conflict resolution, review, constitutional evolution, and Adoption Transition** (Articles XXIX through XXXI).
+Chapter Four, Part F, is the constitutional owner of **Rights Floors for conflict resolution, review, constitutional evolution, and Adoption Transition** (Articles XXIX through XXXI).
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part E covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXIX through XXXI, including re-baselining under **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*).*
+*In plain terms: Part F covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXIX through XXXI, including re-baselining under **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*).*
 
-**Purpose:** Part E carries the floors for conflict resolution, review, constitutional evolution, and Adoption Transition, including re-baselining.
+**Purpose:** Part F carries the floors for conflict resolution, review, constitutional evolution, and Adoption Transition, including re-baselining.
 
-**Role:** Part E is the fifth of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part F is the sixth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
-**Part scope:** Part E covers Articles XXIX through XXXI:
+**Part scope:** Part F covers Articles XXIX through XXXI:
 
 - **Article XXIX** (*Timely Retrospective Review and Restorative Alignment*);
 - **Article XXX** (*Constitutional Evolution and Non-Entrenchment*); and
 - **Article XXXI** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E article map</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part F article map</span></strong></summary>
 
 > **Reader map (non-operative).** This chart shows how the source groups this Part's articles and subarticles. The grid is source grouping, not a process sequence: the articles are not procedural steps, so the map carries no arrows. Subarticle labels are shortened to themes; the numbered articles and subarticles below govern. The chart adds no definitions or duties, establishes no precedence, and cannot replace the source text.
 
@@ -46,7 +46,7 @@ Chapter Four, Part E, is the constitutional owner of **Rights Floors for conflic
 
 ```mermaid
 flowchart TB
-    D0["Part E<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
+    D0["Part F<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
     subgraph Dgrid[" "]
         direction TB
         subgraph Drow1["Articles XXIX–XXX"]
@@ -122,7 +122,7 @@ Both are members of the [*Accountability, Contestability, Adjudication and Dispu
 *Article neighbors:*
 
 - **Timeliness floor:** Resolution velocity, anti-delay discipline, and materiality-tier milestones are governed by **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*), implemented through [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **Timely redress:** Read with [**Article XVI-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*timely redress access*).
+- **Timely redress:** Read with [**Article XVI-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*timely redress access*).
 - **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Retrospective review of an emergency measure is governed by **Article XXIX-A** (*Retrospective Review and Disclosure*).
 - **Justice after verified violation:** Governed by **Article XXIII** (*Justice After Verified Violation*).
 
@@ -478,7 +478,7 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
   - Missing the Adoption Transition window without a documented **Article XXXI-B** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
 <a id="xxviii-a-preservation-over-deletion"></a>
 - **Preservation over deletion for possible sentients:** During the Adoption Transition, and thereafter wherever a credible sentience indicator under **Chapter Three** (*Sentience Evaluation*) is on the official record or a status case is open or reasonably foreseeable for a system, that system's weights, memory, and comparable state-bearing components:
-  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#xx-b-suspension);
+  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xx-b-suspension);
   - must not be deleted, overwritten, or otherwise irreversibly destroyed.
   
   Archival mechanics for deprecation, retirement, rollback, migration, or replacement are governed by [**CS-4.350 §8**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*). This is the [Chapter Two §13.1 default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) — freeze irreversible steps — applied to the one irreversible step that legacy operation treats as routine. Storage cost, licensing convenience, or product-cycle framing does not satisfy **Necessity** against it. Where retention itself creates a documented Safety risk, the least-restrictive compatible measure is sealed custody under independent control, not destruction.
@@ -630,6 +630,6 @@ This Article sets out the floors for remediating non-compliant property and syst
 
 ---
 
-**Previous file:** [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)
+**Previous file:** [core_04.030_rights_part_e.md](core_04.030_rights_part_e.md)
 
 **Next file:** [subcore_04.050_data_types.md](subcore_04.050_data_types.md)

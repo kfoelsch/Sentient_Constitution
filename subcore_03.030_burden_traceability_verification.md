@@ -76,8 +76,8 @@ The sentient affected by a system usually knows least about how it works, and th
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XIX-A](core_04.020_rights_part_c.md#article-xix-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XIX-A](core_04.020_rights_part_d.md#article-xix-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
 
 ### 3. Exclusive Enforcement and Burden Allocation
 
@@ -109,7 +109,7 @@ Three rules follow:
 
 - plain language does **not** change or reduce what Subcores 3-A to 3-C require;
 - if a plain-language version says something different from the definition or verification rules in Subcores 3-A to 3-C, those subcores' rules are the ones that apply, not the plain-language version; and
-- using jargon, stacked complexity, or opacity to block [Contestability](subcore_03.070_band_accountability.md#contestability) or [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) access is non-compliant under this chapter and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
+- using jargon, stacked complexity, or opacity to block [Contestability](subcore_03.070_band_accountability.md#contestability) or [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) access is non-compliant under this chapter and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
 
 ### 4. Definition Traceability Requirement
 <details>

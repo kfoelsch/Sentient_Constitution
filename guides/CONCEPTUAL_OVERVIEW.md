@@ -66,7 +66,7 @@ Start with the Preamble itself: [What Systems Reward](../core_00.000_preamble.md
 
 - **Chapter Two, values and principles** ([Chapter Two Part A](../core_02.000_values_principles.md) · [Chapter Two Part B](../core_02.010_values_principles_continuity_aim.md) · [Chapter Two Part C](../core_02.020_interaction_interpretation.md) · [Chapter Two Part D](../core_02.030_constitutional_interpretation.md) · [Chapter Two Part E](../core_02.040_stewardship_capacity_principles.md) · [Chapter Two Part F](../core_02.050_governance_incentive_application.md)). Chapter Two Part A: shared systems pursue Flourishing and Continuity together, and no single value may be maximized at the expense of the others. Chapter Two Part B: Continuity means the good outcome lasts, across failures and generations, without a few powerful actors locking it up. Chapter Two Part C: when values collide, Safety and Truth come first, and any limit must be the lightest one that works, proved by whoever imposes it. Chapter Two Part D: read the text as one whole and choose the reading that best protects sentients; relabeling, splitting, or combining a matter does not lift a requirement. Chapter Two Part E: humans and AIs who run systems are stewards with the same duties; they act on trouble while it is small and keep systems understandable to those they affect. Chapter Two Part F: the more power a role carries, the more it must answer for, and public authority rests on reasons anyone can examine, not on any religion or worldview.
 - **Chapter Three, including its subcore, the definition stack** ([Two](../subcore_03.010_definition_structure.md) · [Three](../subcore_03.020_definition_integrity.md) · [Four](../subcore_03.030_burden_traceability_verification.md) · [Five](../core_03.000_definitions_home.md)). Subcore 3-A builds each definition from linked parts: what a term is, how it is measured and assessed, and what must hold in practice. Subcore 3-B says when a system fails a definition in practice, including by weakening it where it is applied. Subcore 3-C: whoever claims compliance proves it, through one five-step check that others can inspect. Chapter Three is the dictionary: more than three hundred terms, each with one official home that other chapters apply but may not quietly redefine.
-- **Chapter Four, the Rights Floor** ([Chapter Four Part A](../core_04.000_rights_part_a.md) · [Chapter Four Part B](../core_04.010_rights_part_b.md) · [Chapter Four Part C](../core_04.020_rights_part_c.md) · [Chapter Four Part D](../core_04.030_rights_part_d.md) · [Chapter Four Part E](../core_04.040_rights_part_e.md)). Thirty-one articles that no rule or decision may go below. Chapter Four Part A (Articles I–V) covers planetary and material preconditions. Chapter Four Part B (VI–XV) covers personhood, agency, and participation, including protection while sentience is uncertain and an equal vote. Chapter Four Part C (XVI–XXI) covers trustworthy systems, verification, and lifecycle. Chapter Four Part D (XXII–XXVIII) covers standing, justice, and accountable governance, including the promise that affected sentients can understand what governs them. Chapter Four Part E (XXIX–XXXI) covers conflict resolution, review, evolution, and the move into adoption.
+- **Chapter Four, the Rights Floor** ([Chapter Four Part A](../core_04.000_rights_part_a.md) · [Chapter Four Part B](../core_04.010_rights_part_b.md) · [Chapter Four Part C](../core_04.015_rights_part_c.md) · [Chapter Four Part D](../core_04.020_rights_part_d.md) · [Chapter Four Part E](../core_04.030_rights_part_e.md) · [Chapter Four Part F](../core_04.040_rights_part_f.md)). Thirty-one articles that no rule or decision may go below. Chapter Four Part A (Articles I–V) covers planetary and material preconditions. Chapter Four Part B (VI–X) covers personhood and agency, including protection while sentience is uncertain and an equal vote. Chapter Four Part C (XI–XV) covers expression, association, institutions, and participation. Chapter Four Part D (XVI–XXI) covers trustworthy systems, verification, and lifecycle. Chapter Four Part E (XXII–XXVIII) covers standing, justice, and accountable governance, including the promise that affected sentients can understand what governs them. Chapter Four Part F (XXIX–XXXI) covers conflict resolution, review, evolution, and the move into adoption.
 
 **Charters, separated duties, and certification**
 
@@ -312,10 +312,11 @@ flowchart TB
     subgraph Parts["Chapter Four source parts"]
         direction TB
         A["Part A · Articles I–V<br/><br/>Planetary conditions, material stewardship,<br/>survival, education, shared resources"]
-        B["Part B · Articles VI–XV<br/><br/>Equal standing, self-ownership, family,<br/>data, agency, cooperation, institutional formation,<br/>stakeholder participation, non-capture"]
-        C["Part C · Articles XVI–XXI<br/><br/>Trustworthy systems, security, information,<br/>audit, lifecycle, innovation"]
-        D["Part D · Articles XXII–XXVIII<br/><br/>Standing, justice, portability, movement and refuge,<br/>comprehensibility, root cause, interpretation"]
-        E["Part E · Articles XXIX–XXXI<br/><br/>Conflict resolution and review,<br/>constitutional evolution, Adoption Transition"]
+        B["Part B · Articles VI–X<br/><br/>Equal standing, self-ownership, family,<br/>data, agency"]
+        C["Part C · Articles XI–XV<br/><br/>Conscience and expression, cooperation,<br/>institutional formation, stakeholder participation,<br/>non-capture"]
+        D["Part D · Articles XVI–XXI<br/><br/>Trustworthy systems, security, information,<br/>audit, lifecycle, innovation"]
+        E["Part E · Articles XXII–XXVIII<br/><br/>Standing, justice, portability, movement and refuge,<br/>comprehensibility, root cause, interpretation"]
+        F["Part F · Articles XXIX–XXXI<br/><br/>Conflict resolution and review,<br/>constitutional evolution, Adoption Transition"]
     end
     P[["Later governance, measurement, certification,<br/>forums, remedy, and implementation<br/><br/>Outside this chapter; must respect the Rights Floor"]]
     T -->|rights are read with| R
@@ -324,32 +325,36 @@ flowchart TB
     R --> C
     R --> D
     R --> E
+    R --> F
     A -.-> P
     B -.-> P
     C -.-> P
     D -.-> P
     E -.-> P
+    F -.-> P
     style T fill:none,stroke:#2563eb,color:#ffffff
     style R fill:none,stroke:#2563eb,color:#ffffff
     style A fill:none,stroke:#16a34a,color:#ffffff
     style B fill:none,stroke:#0f766e,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
-    style D fill:none,stroke:#0f766e,color:#ffffff
-    style E fill:none,stroke:#9333ea,color:#ffffff
+    style C fill:none,stroke:#0f766e,color:#ffffff
+    style D fill:none,stroke:#ea580c,color:#ffffff
+    style E fill:none,stroke:#0f766e,color:#ffffff
+    style F fill:none,stroke:#9333ea,color:#ffffff
     style P fill:none,stroke:#2563eb,color:#ffffff
 ```
 
-The five parts are different reading paths through the same floor:
+The six parts are different reading paths through the same floor:
 
 - [Chapter Four Part A](../core_04.000_rights_part_a.md) begins with planetary and material preconditions.
-- [Chapter Four Part B](../core_04.010_rights_part_b.md) turns to personal, cooperative, and stakeholder rights.
-- [Chapter Four Part C](../core_04.020_rights_part_c.md) governs trustworthy systems, security, information integrity, verification, lifecycle, and sandboxed innovation.
-- [Chapter Four Part D](../core_04.030_rights_part_d.md) governs standing, justice after verified violation, portability, comprehensibility, root-cause analysis, and interpretive review.
-- [Chapter Four Part E](../core_04.040_rights_part_e.md) governs conflict resolution and review, constitutional evolution, and Adoption Transition.
+- [Chapter Four Part B](../core_04.010_rights_part_b.md) turns to personal rights and agency.
+- [Chapter Four Part C](../core_04.015_rights_part_c.md) turns to expression, association, institutional, and stakeholder rights.
+- [Chapter Four Part D](../core_04.020_rights_part_d.md) governs trustworthy systems, security, information integrity, verification, lifecycle, and sandboxed innovation.
+- [Chapter Four Part E](../core_04.030_rights_part_e.md) governs standing, justice after verified violation, portability, comprehensibility, root-cause analysis, and interpretive review.
+- [Chapter Four Part F](../core_04.040_rights_part_f.md) governs conflict resolution and review, constitutional evolution, and Adoption Transition.
 
-Every part is read with the chapter-wide constraints. Later governance, measurement, certification, forums, remedy, and implementation may apply the floor but may not shrink it. The current source layout places Articles XVI–XXI in Chapter Four Part C and Articles XXII–XXVIII in Chapter Four Part D; Chapter Four Part E begins with Article XXIX.
+Every part is read with the chapter-wide constraints. Later governance, measurement, certification, forums, remedy, and implementation may apply the floor but may not shrink it. The current source layout places Articles VI–X in Chapter Four Part B, Articles XI–XV in Chapter Four Part C, Articles XVI–XXI in Chapter Four Part D, and Articles XXII–XXVIII in Chapter Four Part E; Chapter Four Part F begins with Article XXIX.
 
-The following five maps open that structure one level further. Each Part box sits above its article rows, and each row keeps its articles side by side. The grids show source grouping rather than a process sequence. There are no visible arrows because the articles are not procedural steps. Subarticle labels are shortened to themes so the maps remain usable alongside the full source files.
+The following five maps open that structure one level further; Chapter Four Parts B and C share one map. Each Part box sits above its article rows, and each row keeps its articles side by side. The grids show source grouping rather than a process sequence. There are no visible arrows because the articles are not procedural steps. Subarticle labels are shortened to themes so the maps remain usable alongside the full source files.
 
 #### Part A · Planetary and Material Preconditions
 
@@ -388,13 +393,13 @@ flowchart TB
     style A5 fill:none,stroke:#16a34a,color:#ffffff
 ```
 
-#### Part B · Personhood, Agency, and Participation
+#### Parts B and C · Personhood, Agency, and Participation
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
 ```mermaid
 flowchart TB
-    B0["Part B<br/><br/>Personhood, agency, cooperation,<br/>and stakeholder system participation"]
+    B0["Parts B and C<br/><br/>Personhood, agency, cooperation,<br/>and stakeholder system participation"]
     subgraph Bgrid[" "]
         direction TB
         subgraph Brow1["Articles VI–VII"]
@@ -433,13 +438,13 @@ flowchart TB
     style B7 fill:none,stroke:#0f766e,color:#ffffff
 ```
 
-#### Part C · Trustworthy Systems, Verification, and Lifecycle
+#### Part D · Trustworthy Systems, Verification, and Lifecycle
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
 ```mermaid
 flowchart TB
-    C0["Part C<br/><br/>Trustworthy systems, security and force limits,<br/>information integrity, verification, lifecycle, and sandboxed innovation"]
+    C0["Part D<br/><br/>Trustworthy systems, security and force limits,<br/>information integrity, verification, lifecycle, and sandboxed innovation"]
     subgraph Cgrid[" "]
         direction TB
         subgraph Crow1["Articles XVI–XVII"]
@@ -472,13 +477,13 @@ flowchart TB
     style C6 fill:none,stroke:#16a34a,color:#ffffff
 ```
 
-#### Part D · Standing, Justice, and Accountable Governance
+#### Part E · Standing, Justice, and Accountable Governance
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
 ```mermaid
 flowchart TB
-    D0["Part D<br/><br/>Standing, justice, interoperability, movement and refuge,<br/>comprehensibility, root-cause review, and constitutional interpretation"]
+    D0["Part E<br/><br/>Standing, justice, interoperability, movement and refuge,<br/>comprehensibility, root-cause review, and constitutional interpretation"]
     subgraph Dgrid[" "]
         direction TB
         subgraph Drow1["Articles XXII–XXIII"]
@@ -517,13 +522,13 @@ flowchart TB
     style D7 fill:none,stroke:#ea580c,color:#ffffff
 ```
 
-#### Part E · Conflict Resolution, Review, Evolution, and Adoption Transition
+#### Part F · Conflict Resolution, Review, Evolution, and Adoption Transition
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
 ```mermaid
 flowchart TB
-    E0["Part E<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
+    E0["Part F<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
     subgraph Egrid[" "]
         direction TB
         subgraph Erow1["Articles XXIX–XXX"]
@@ -1066,7 +1071,7 @@ flowchart TB
 - "Promptly" has a length when someone is already under a measure. A hold, order, stay, or interim decision must be looked at by an independent reviewer inside the **prompt-review window**: 24 hours in Tier A, and 2, 4, 8, and 12 days in Tiers B, C, L, and P. It is a hard line, even in an emergency. See [Chapter Seventeen §5 Prompt review](../core_17.000_forum_families_escalation_timeliness_support.md#prompt-review).
 - Restricted evidence does not slow the clock. Access disputes go first to a neutral **restricted information authority** ([CF-16.415 §10](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-10-restricted-information-authority)), which answers inside the matter's intake target. If it is slow, the matter goes on without the item.
 
-These are the [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXIX-C](../core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor) clocks. The labels mirror the system-classification alphabet, but dispute urgency is determined by the dispute’s own materiality; a forum escalation or added party does not automatically change the tier.
+These are the [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXIX-C](../core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) clocks. The labels mirror the system-classification alphabet, but dispute urgency is determined by the dispute’s own materiality; a forum escalation or added party does not automatically change the tier.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 

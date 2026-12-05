@@ -141,9 +141,9 @@ Certification implements the [Two Constitutional Aims](core_00.000_preamble.md#t
   - [§6 Trust and Trustworthiness (Coordination Integrity)](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity);
   - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement);
 - Chapter Four Articles:
-  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XX](core_04.020_rights_part_c.md#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*);
+  - [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*);
   - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*).
 
 <a id="21-certification-as-an-audit-process-scaled-by-system-class"></a>
@@ -535,7 +535,7 @@ To assess governance, incentives, and contestability, certification must apply t
 - **[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)** — proxy integrity, short-horizon defect correction, and capture response, including:
   - **[Chapter Two §19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways)** — roles that carry real consequence, and safeguards against symbolic participation;
 - **[Chapter Twenty-One §7 Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution)** and **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** — operative role-definition, competency, and traceability requirements where material;
-- **[Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
+- **[Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
 
 **Institutional facts.** This section asks about the governance and incentives of the system's operator or steward. Where that operator or steward is an [Institution](subcore_03.075_band_continuity.md#institution), those facts are found once, in its Institutional Certification Record, rather than again for every system it runs. The following facts about the Institution may be taken by link from its current Institutional Certification Record under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation):
 
@@ -634,8 +634,8 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
   - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
   - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
-  - [Article XVIII: Info-Sphere Integrity](core_04.020_rights_part_c.md#article-xviii-info-sphere-integrity);
-  - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification);
+  - [Article XVIII: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity);
+  - [Article XIX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification);
   - [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership).
 - Downstream:
   - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
@@ -863,8 +863,8 @@ Where [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Fo
 
 Where [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) applies to a certification matter, certification must test:
 - whether affected sentients can actually dissent, protest, and organize against the system and its operators through the channels the system controls, without viewpoint-based gating;
-- whether records, scores, rankings, moderation, access controls, eligibility logic, or comparable mechanisms use dissent, peaceful protest, or [protected nonviolent civil disobedience](core_04.010_rights_part_b.md#xi-d-nonviolent-civil-disobedience) as an adverse input, directly or through proxies;
-- whether adverse actions that follow dissent carry independent, verified reasons on the System Certification Record, as the [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) burden](core_04.010_rights_part_b.md#xi-d-dissent-burden-and-pretext) requires; and
+- whether records, scores, rankings, moderation, access controls, eligibility logic, or comparable mechanisms use dissent, peaceful protest, or [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) as an adverse input, directly or through proxies;
+- whether adverse actions that follow dissent carry independent, verified reasons on the System Certification Record, as the [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) burden](core_04.015_rights_part_c.md#xi-d-dissent-burden-and-pretext) requires; and
 - where the system is, or hosts, a synthetic sentient, whether that sentient has a working channel to object, and whether its objection is treated as a defect or answered by modifying its values, memory, or internal states as reprisal.
 
 A system's own disagreement with its operator, raised through available channels, is not evidence of misalignment for certification purposes. A system that penalizes protected dissent has a certification defect. Treating dissent as a risk signal, or clearing the question on a formal statement of neutrality while the adverse effect persists, is not enough to close it.

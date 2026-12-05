@@ -39,7 +39,7 @@ Standing Records move between adopters, forums, and systems, and effects on stan
 - Chapter Two principles:
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="3-event-type-tables"></a>
 ### 3. Event-Type Tables

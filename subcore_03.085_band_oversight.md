@@ -45,8 +45,8 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - [Flourishing](core_00.000_preamble.md#flourishing): agreed terms let oversight find harm to sentients;
     - [Continuity](core_00.000_preamble.md#continuity): consistent terms keep oversight effective over time;
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XIX-A](core_04.020_rights_part_c.md#article-xix-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*);
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XIX-A](core_04.020_rights_part_d.md#article-xix-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*);
 - Subcore 3-G: [Oversight (Tetrad Leg)](subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg).
 
 ---
@@ -188,7 +188,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Rights-Floor: **[Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
+- Downstream: Rights-Floor: **[Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
 - Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open. Implementation detail lives in **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*).
 - Read with:
   - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria),
@@ -229,7 +229,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Rights-Floor: **[Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXI-B](core_04.040_rights_part_e.md#article-xxxi-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
+- Downstream: Rights-Floor: **[Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXI-B](core_04.040_rights_part_f.md#article-xxxi-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
 - Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan under **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*), and may not narrow this definition.
 - Read with:
   - [Gate](subcore_03.085_band_oversight.md#gate),
@@ -294,8 +294,8 @@ An audit that can choose what to look at, or a system that can decide what is ma
   - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
 - Downstream:
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-  - [Article XI-B](core_04.010_rights_part_b.md#article-xi-b-expression) (*Expression*);
-  - [Article XVII-C](core_04.020_rights_part_c.md#article-xvii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
+  - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*);
+  - [Article XVII-C](core_04.020_rights_part_d.md#article-xvii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*);
   - [Chapter Twenty-Three §4](core_23.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
 
@@ -312,7 +312,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - review is independent of the actor and the decision is published with its reasons, open to challenge under [Contestability](subcore_03.070_band_accountability.md#contestability); and
     - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly.
     <a id="highest-scrutiny"></a>
-  - **In scope — highest scrutiny:** The strictest level of the same standard. It applies only where a provision expressly names it — including credible causal pathways to existential risk or irreversible loss of ecological recovery capacity under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), content-based restriction of expression under [Article XI-B](core_04.010_rights_part_b.md#article-xi-b-expression) (*Expression*) and final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*). On top of everything heightened scrutiny requires:
+  - **In scope — highest scrutiny:** The strictest level of the same standard. It applies only where a provision expressly names it — including credible causal pathways to existential risk or irreversible loss of ecological recovery capacity under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), content-based restriction of expression under [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-expression) (*Expression*) and final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*). On top of everything heightened scrutiny requires:
     - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
     - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
     - reviewers must be functionally independent of the original decision and of anyone who benefits from it.
@@ -361,7 +361,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; and
     - publication.
-    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-D](core_04.010_rights_part_b.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
+    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-D](core_04.015_rights_part_c.md#article-xi-d-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
   - **Out of scope:** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **How to measure and assess**
@@ -696,7 +696,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - **A challenge that names no crossing is returned, not decided:** The Operating Party asks the challenger to name one. That is a completeness step and not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again. At a forum, such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes) and is not refused at intake.
     - **Related challenges are heard once:** Challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under this entry, are heard as one matter under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
     - **A finding stands until something changes:** A finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as the reopening triggers of [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describe. A repeat challenge with neither is answered by pointing to the finding.
-    - **A challenge does not stop the Operating Party:** Classification gates no operation ([Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
+    - **A challenge does not stop the Operating Party:** Classification gates no operation ([Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
       - A pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct.
       - Where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal.
       - A challenge is review-worthy when it names a specific crossing in a named domain and the Operating Party's written showing leaves a real question about it; the Operating Party does not judge that for itself.
@@ -1414,7 +1414,7 @@ See **Anti-Segmentation Principle**.
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and
   - [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint).
 - Read with: **Article XIX** (*Audit, Transparency, and Independent Verification*); [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) Subcores 3-A to 3-C.
-- Steward door (non-operative): Next-step card: [Audit](implementation/STEWARD_ENTRY_DOORS.md#audit). This definition is the property layer of the audit stack; three-layer picture: [Article XIX](core_04.020_rights_part_c.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*).
+- Steward door (non-operative): Next-step card: [Audit](implementation/STEWARD_ENTRY_DOORS.md#audit). This definition is the property layer of the audit stack; three-layer picture: [Article XIX](core_04.020_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*).
 
 </details>
 
@@ -1629,7 +1629,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Owner floor: [Article XIX-C](core_04.020_rights_part_c.md#article-xix-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
+- Owner floor: [Article XIX-C](core_04.020_rights_part_d.md#article-xix-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
 - Read with:
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Transparency](subcore_03.085_band_oversight.md#transparency),
@@ -1648,7 +1648,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [Auditability](subcore_03.085_band_oversight.md#auditability). Constitutive conditions:
     - external detectability before independent validation counts;
-    - practical access ([Article XIX-C](core_04.020_rights_part_c.md#article-xix-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
+    - practical access ([Article XIX-C](core_04.020_rights_part_d.md#article-xix-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
     - independence from operator self-assertion;
     - proportionate burden under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - reliability under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
@@ -1673,7 +1673,7 @@ See **Anti-Segmentation Principle**.
   - **Secondary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether observed behavior can be independently validated by reproducible methods in practice.
 
     **Secondary assessment:** Confirm independent validation by methods that:
-    - affected and appropriately authorized parties can actually perform ([Article XIX-C](core_04.020_rights_part_c.md#article-xix-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([Article XIX-C](core_04.020_rights_part_d.md#article-xix-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
     - rest on externally detectable evidence — not internal claims or inferred intent;
     - are sized to system impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - remain reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).

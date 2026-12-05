@@ -39,8 +39,8 @@ A certification is trusted only if the sentients who rely on it know that the op
 - Chapter Two principles:
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
-  - [Article XVI](core_04.020_rights_part_c.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*);
-  - [Article XIX-B](core_04.020_rights_part_c.md#article-xix-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*).
+  - [Article XVI](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*);
+  - [Article XIX-B](core_04.020_rights_part_d.md#article-xix-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*).
 
 <a id="3-four-seats-in-a-certification"></a>
 ### 3. Four Seats in a Certification

@@ -75,8 +75,8 @@ The Constitution spreads its work across many chapters, a subcore, and four adop
   - [§5.2.4 Complexity-as-Defeat Discipline](core_02.000_values_principles.md#524-complexity-as-defeat-discipline);
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
 - Chapter Four Articles:
-  - [Article XXVI-A](core_04.030_rights_part_d.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*);
-  - [Article XXVI-B](core_04.030_rights_part_d.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*).
+  - [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*);
+  - [Article XXVI-B](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*).
 
 ### 3. How the Files Fit Together
 
@@ -117,7 +117,7 @@ The following points introduce the paths:
   - Before a materially binding act moves, identify and separate the initiating, verify-or-authorize, record, and contest seats under the applicable scaling and independence rules.
 - **System alignment certification** ([Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)):
   - Before a high-impact system is trusted at scale, gather and review evidence to determine whether it is constitutionally safe to rely on right now.
-  - Certification is one of two safeguards that work together: it makes a system worthy of trust, and the rights of sentients to challenge and audit it ([Article XVI](core_04.020_rights_part_c.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)) keep it honest. Neither replaces the other.
+  - Certification is one of two safeguards that work together: it makes a system worthy of trust, and the rights of sentients to challenge and audit it ([Article XVI](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)) keep it honest. Neither replaces the other.
 - **Standing Records** ([Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)) — when conduct or harm matters constitutionally, place verified facts in formal contribution or violation case files; rumors and reputation are not enough.
 - **Correction and remedy** ([Chapter Twelve §3.1 (*Remedy and Correction*)](core_12.000_violation_consequences.md#31-remedy-and-correction)):
   - After a verified violation, assess both what must be done to address its cause and stop it from continuing (**correction**) and what is owed to those harmed (**remedy**).

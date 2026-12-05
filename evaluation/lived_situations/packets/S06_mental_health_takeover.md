@@ -90,7 +90,7 @@ Beyond the sitting’s bounded reading path, open:
 - [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake; survival floors cannot be conditioned on surrendering decisions
 - [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
 - [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — usable participation; supported decision-making is not a quiet takeover
-- [Article XII-B](../../../core_04.010_rights_part_b.md#article-xii-b-non-imposition-and-consent-in-association)
+- [Article XII-B](../../../core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association)
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.
 

@@ -47,7 +47,7 @@ Who may vote decides who governs. If adopters could each choose when residence s
     - [Continuity](core_00.000_preamble.md#continuity): the electorate cannot be reshaped to entrench those in power;
 - Chapter Four Articles:
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*);
-  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-standing-and-participation-status) (*Standing and Participation Status*).
+  - [Article XXII](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status) (*Standing and Participation Status*).
 
 <a id="3-governance-voting-entitlement"></a>
 

@@ -56,7 +56,7 @@ The Constitution must be judged by what happens in the world, not only by what i
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): evidence about conditions and change helps sentients pursue flourishing and continuity;
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement

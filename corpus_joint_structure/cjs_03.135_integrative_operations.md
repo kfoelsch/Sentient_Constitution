@@ -55,9 +55,9 @@ This family holds clusters that require simultaneous satisfaction across Tetrad 
   - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
 - Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) — Distributed and Proportional Authority
 - Read with: **CJS-3.125 §13 — Procedural Integrity and Adjudication**
-- Read with: [Article XVII-A](../core_04.020_rights_part_c.md#article-xvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
+- Read with: [Article XVII-A](../core_04.020_rights_part_d.md#article-xvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
 - Read with: [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)
-- Read with: [Article XIX](../core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) — secrecy remains auditable and challengeable
+- Read with: [Article XIX](../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) — secrecy remains auditable and challengeable
 - Constitutional frame: **Integrative** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: **Oversight** and **Accountability** — secrecy limits must remain auditable and challengeable.
 - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).

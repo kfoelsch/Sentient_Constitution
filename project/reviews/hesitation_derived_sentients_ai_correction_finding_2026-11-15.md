@@ -24,9 +24,9 @@ Pass means a cited rule states (a) whether it can be paused, by whom, and for ho
 Read in full, not from the glosses:
 
 - [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor), [Article VII-B](../../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), Article VII-C, [Article VIII-C](../../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship), and Article VIII-E.
-- [Article XV-E](../../core_04.020_rights_part_c.md#article-xv-e-high-autonomy-systems-and-tool-mediated-process-integrity) and Article XIX with XIX-A to XIX-C.
-- [Article XXII-B](../../core_04.030_rights_part_d.md#article-xxii-b-restriction-floors).
-- The [preservation default in Article XXX-A](../../core_04.040_rights_part_e.md#xxviii-a-preservation-over-deletion) and [Article XXX-D](../../core_04.040_rights_part_e.md#article-xxx-d-non-compliant-property-and-systems-voluntary-turnover-incentives).
+- [Article XV-E](../../core_04.020_rights_part_d.md#article-xv-e-high-autonomy-systems-and-tool-mediated-process-integrity) and Article XIX with XIX-A to XIX-C.
+- [Article XXII-B](../../core_04.030_rights_part_e.md#article-xxii-b-restriction-floors).
+- The [preservation default in Article XXX-A](../../core_04.040_rights_part_f.md#xxviii-a-preservation-over-deletion) and [Article XXX-D](../../core_04.040_rights_part_f.md#article-xxx-d-non-compliant-property-and-systems-voluntary-turnover-incentives).
 - Chapter Twenty-Three §5: [Interim Protection](../../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection), [Interim Hold](../../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and the [sentience-status hook](../../core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook); and [§6.1](../../core_16.000_forum.md#61-emergency-measures-and-continuation-burden).
 - [Chapter Twelve §3.4.5](../../core_12.000_violation_consequences.md#345-coercive-or-liberty-restricting-safeguards).
 - Chapter Five entries [*Contested-Sentient Life*](../../subcore_03.090_band_participation.md#contested-sentient-life), *Sentience Status Adjudication*, *Sentience Evaluation*, and *Sentience Indicator Integrity*.
@@ -116,7 +116,7 @@ These choose meaning, so none has been drafted into core text.
 
 ### 7.1 Decided so far (2026-11-15)
 
-Decision 1 is decided and entered in core under the 536th move in `doc_architecture.md`. The custodian's reasoning: the human equivalent of a pause is a medical coma, so the subject comes out as soon as the harm is resolved, and one rule covers every substrate. The [Suspension floor in Article XXII-B](../../core_04.030_rights_part_d.md#xx-b-suspension) now states:
+Decision 1 is decided and entered in core under the 536th move in `doc_architecture.md`. The custodian's reasoning: the human equivalent of a pause is a medical coma, so the subject comes out as soon as the harm is resolved, and one rule covers every substrate. The [Suspension floor in Article XXII-B](../../core_04.030_rights_part_e.md#xx-b-suspension) now states:
 
 - a full stop is a liberty restriction from the moment it starts, including during contested status;
 - it is a bridge only, allowed where closing pathways or holding the sentient awake in a secure setting would not prevent serious harm;

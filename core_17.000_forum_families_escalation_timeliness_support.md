@@ -38,7 +38,7 @@
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*foundational definitions*);
   - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*interpretive constraints*);
   - [Chapter Four — Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) through
-  - [Chapter Four Part E](core_04.040_rights_part_e.md) (4.040) (*challenge, audit, and justice-article hooks*).
+  - [Chapter Four Part F](core_04.040_rights_part_f.md) (4.040) (*challenge, audit, and justice-article hooks*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§3](#3-forum-family-definitions--accountability-through-adjudication);
@@ -101,9 +101,9 @@ Different disputes need different expertise, and some questions are too large fo
   - [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
   - [§15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window);
 - Chapter Four Articles:
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXVIII-C](core_04.030_rights_part_d.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
-  - [Article XXIX-C](core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-forum-family-definitions--accountability-through-adjudication"></a>
 
@@ -421,9 +421,9 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) (S3-N);
-  - [Article XXIII-A](core_04.030_rights_part_d.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through
-  - [Article XXIII-B](core_04.030_rights_part_d.md#article-xxiii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*);
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*).
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*Justice Objective and Scope*) through
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*);
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*).
 </details>
 
 <details>
@@ -544,7 +544,7 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - the facts show a risk of serious harm to others, or of defeating an independent check on a body, a forum, or a certification, that cannot wait for the merits; and
   - a narrower safeguard would not be enough.
 
-  The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*Burden of Proof, Traceability, and Verification*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Expression*)](core_04.010_rights_part_b.md#article-xi-b-expression) requires.
+  The evidence level rises with how restrictive the hold is, as [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*Burden of Proof, Traceability, and Verification*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Expression*)](core_04.015_rights_part_c.md#article-xi-b-expression) requires.
 - **What a hold may not rest on:** A hold may not be used against dissenters, reporters, or worker organizers, and it may not rest on:
   - mere belief, identity, membership of a group, or reputation;
   - protected reporting; or
@@ -593,13 +593,13 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
   - the operation of an Operating Party by a sentient who is its only holder, which only the lighter rungs of the ladder (disclosure and monitoring, or an independent co-holder) may touch, unless harm to others is shown on the ground above; or
   - general property, as distinct from the specific weight, funds, or keys in contest.
 - **Applications:** A hold may be issued only in these applications, or where a provision of this Constitution or an incorporated text names it:
-  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.010_rights_part_b.md#article-xiii-a-locks-and-holds-on-institutional-authority), for authority in an Operating Party, where these further rules apply:
+  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority), for authority in an Operating Party, where these further rules apply:
     - **What must be shown:** besides the Interim Hold grounds above, the facts show that it is more likely than not that the sentient is misaligned with the Operating Party's stated purpose or with the Constitutional Constraints, or is forming or running it with intent to mislead others about its purpose, control, interests, or whom it serves, or with intent to harm others.
-    - **How it is judged:** misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation).
+    - **How it is judged:** misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation).
     - **Moving the authority:** while the hold lasts, the sentient may not move the held authority into a new institution or enterprise.
     - **The Operating Party goes on:** it goes on under another lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward and does not stop it.
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for a holder of a covered office at any time; and
-  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards), for a forum, certifier, record, or verify-or-authorize seat.
+  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards), for a forum, certifier, record, or verify-or-authorize seat.
 
   Other interim relief under this chapter stays available for what it already covers. Relief directed at a named sentient's exercise of a gated pathway on less than a verified finding follows this subsection.
 
@@ -711,10 +711,10 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Article XXIX-C](core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*timely, efficient, and just floor*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*timely, efficient, and just floor*);
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2);
-  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*challenge and redress access*);
+  - [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*challenge and redress access*);
   - [§4](#4-escalation-and-questions-for-ruling) (*escalation and questions for ruling clocks interact with*).
 - Downstream:
   - [§6](#6-forum-support-before-during-and-after-review--oversight-architecture) (*inspection, forensic, and follow-through support*);
@@ -898,7 +898,7 @@ This section implements **Article XXIX-C** (*Timely Resolution and Anti-Delay Fl
 
 *In plain terms: emergencies can justify temporary measures, but they must have a real clock, real review, and cannot become a permanent workaround around ordinary rights — including when someone invokes existential risk. Contain now; restore notice and challenge on the same stake-scaled clocks already used for forum resolution — not whenever someone later calls it “feasible.”*
 
-This subsection sets the requirements and the operating rules for emergency measures. Retrospective review of an emergency measure is governed by [**Article XXIX-A** (*Retrospective Review and Disclosure*)](core_04.040_rights_part_e.md#article-xxix-a-retrospective-review-and-disclosure). Any restriction an emergency measure imposes must also meet [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_d.md#article-xxiii-b-restriction-floors). It reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule above. It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*). Read with [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency), [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency), [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality); and with **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) where existential-risk scrutiny is materially implicated.
+This subsection sets the requirements and the operating rules for emergency measures. Retrospective review of an emergency measure is governed by [**Article XXIX-A** (*Retrospective Review and Disclosure*)](core_04.040_rights_part_f.md#article-xxix-a-retrospective-review-and-disclosure). Any restriction an emergency measure imposes must also meet [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors). It reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule above. It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*). Read with [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency), [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency), [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality); and with **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) where existential-risk scrutiny is materially implicated.
 
 - **Emergency application of the constraint principle:** Emergency measures apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) under imminent-harm conditions. Temporary measures to prevent imminent harm must be:
   - time-limited;
@@ -943,8 +943,8 @@ This subsection sets the requirements and the operating rules for emergency meas
 - Read with:
   - **[CF-16.430](corpus_forum/cf_16.430_forum_forensic_analytical_support.md#cf-16430-forum-forensic-and-analytical-support)** (*Forum Forensic and Analytical Support*);
   - **[CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface)** (*Independent Investigative Service and Prosecution Interface*);
-  - [Article XVI-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy);
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVI-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy);
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 </details>
 
 <details>

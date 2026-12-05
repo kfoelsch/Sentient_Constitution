@@ -71,10 +71,10 @@ Chapter Nine sets what an institution is evaluated on. The institution has every
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XV-A](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXVIII-B](core_04.030_rights_part_d.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
+  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
 
 <a id="3-forum-process"></a>
 
@@ -169,7 +169,7 @@ A forum host, a certifying body, an Institutional Certification Record office, a
   - **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*);
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*);
   - **CI-21.205 §1** (*Shared Staffing and Competency Requirement*);
-  - [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 
 </details>
 
@@ -318,7 +318,7 @@ Not Certified status does not open any of the three narrow gates in **Article XI
 - an Interim Hold on a named sentient's authority; and
 - a lock on an Operating Party itself. This binds an Institution only where a lock actually sits on it, such as the Dissolution Reformation Lock under **CI-12.210 §4** (*Dissolution*). Not Certified status is not such a lock.
 
-Whether an Operating Party falls outside the right to form, under *Authentic formation* in [Article XIII-B](core_04.010_rights_part_b.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This Chapter does not decide it.
+Whether an Operating Party falls outside the right to form, under *Authentic formation* in [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This Chapter does not decide it.
 
 ---
 

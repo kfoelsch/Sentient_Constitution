@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §4 was its section 4.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*), [Article XV-C](core_04.010_rights_part_b.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XV-D](core_04.010_rights_part_b.md#article-xv-d-funding-integrity) (*Funding Integrity*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*), [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-funding-integrity) (*Funding Integrity*).
 > **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
 
 </details>
@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 4-B is the constitutional owner of the **integrity trigger categories** every institution uses, and of the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-C](core_04.010_rights_part_b.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-D](core_04.010_rights_part_b.md#article-xv-d-funding-integrity) (*Funding Integrity*). Each institution's control map, named owners, and escalation routes stay in the institutions corpus.
+Subcore 4-B is the constitutional owner of the **integrity trigger categories** every institution uses, and of the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-funding-integrity) (*Funding Integrity*). Each institution's control map, named owners, and escalation routes stay in the institutions corpus.
 
 *In plain terms: this file names the kinds of corruption and capture every institution must watch for, and sets the gift register and funding-change log that make the gift and funding rules checkable. These are the same for every adopter.*
 
@@ -38,9 +38,9 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 - Chapter Two principles:
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:
-  - [Article XV-A](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
-  - [Article XV-C](core_04.010_rights_part_b.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XV-D](core_04.010_rights_part_b.md#article-xv-d-funding-integrity) (*Funding Integrity*).
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-funding-integrity) (*Funding Integrity*).
 
 <a id="3-integrity-trigger-categories"></a>
 

@@ -40,7 +40,7 @@ A right to contest is only as good as the forum that hears it. If adopters could
 - Chapter Two principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness);
 - Chapter Four Articles:
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 
 <a id="3-intake-table"></a>
 ### 3. Intake Table
@@ -166,7 +166,7 @@ A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability.
 
 *In plain terms: what in an adopter's transition can be contested, who hears it, and what the forum may and may not do.*
 
-A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) is a [Review Case](subcore_03.070_band_accountability.md#review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty. An affected sentient, institution, community, or oversight body may contest:
+A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) is a [Review Case](subcore_03.070_band_accountability.md#review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty. An affected sentient, institution, community, or oversight body may contest:
 
 - a gate decision, its criteria, or the evidence it rested on;
 - an enforcement-readiness declaration, as premature or as withheld;
@@ -177,7 +177,7 @@ A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#a
 Who hears the contest:
 
 - A contest of an enforcement-readiness declaration is decided by a party independent of the ledger owner ([**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxi-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*)).
-- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxi-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*) decides the contest, and this section applies from the time a forum is ready.
+- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxi-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*) decides the contest, and this section applies from the time a forum is ready.
 - The forum is chosen under **section 4**, so no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision or declaration holds a seat on the review.
 
 Routing follows the real issue in the contest:

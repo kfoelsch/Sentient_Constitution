@@ -37,7 +37,7 @@ Sortition protects against capture only while the draw is verifiable and the mem
     - [Flourishing](core_00.000_preamble.md#flourishing): bodies chosen by lot serve the community rather than patrons;
     - [Continuity](core_00.000_preamble.md#continuity): rotation and replacement rules keep bodies from entrenching;
 - Chapter Four Articles:
-  - [Article XV-B](core_04.010_rights_part_b.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
 <a id="3-anti-capture-uses"></a>
 
@@ -70,7 +70,7 @@ A sortition mechanism that exercises or materially shapes **governing authority*
 - conflict controls;
 - briefing and evidence rules;
 - facilitator or staff independence controls;
-- anti-lobbying and anti-intimidation safeguards, which apply the **Influence-contact boundaries** of [**Article XV-B**](core_04.010_rights_part_b.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest: private contact with selected members about the matter is barred except through the open briefing record; and
+- anti-lobbying and anti-intimidation safeguards, which apply the **Influence-contact boundaries** of [**Article XV-B**](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest: private contact with selected members about the matter is barred except through the open briefing record; and
 - contest routes for:
   - selection failure;
   - manipulation;
@@ -108,8 +108,8 @@ A mechanism that fills the seats of a wider body by lot from the elected members
   - each member's vote on every [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) is recorded in its Act Record;
   - each member's conduct is reviewed at the end of the term, by a seat independent of the wider body, and the review is published; and
   - removal for cause is available under [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
-- **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
-- **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](subcore_03.070_band_accountability.md#interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XV-B](core_04.010_rights_part_b.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
+- **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
+- **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](subcore_03.070_band_accountability.md#interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
 
 ---
 

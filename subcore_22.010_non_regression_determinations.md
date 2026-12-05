@@ -44,9 +44,9 @@ Protections are lost as easily through who decides as through what is written. I
     - [Flourishing](core_00.000_preamble.md#flourishing): protections sentients rely on are not traded away against the weaker class;
     - [Continuity](core_00.000_preamble.md#continuity): the floor holds across changes of power;
 - Chapter Four Articles:
-  - [Article XXVIII-A](core_04.030_rights_part_d.md#article-xxviii-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*);
-  - [Article XXVIII-B](core_04.030_rights_part_d.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXX-A](core_04.040_rights_part_e.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXVIII-A](core_04.030_rights_part_e.md#article-xxviii-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*);
+  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXX-A](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-trade-offs-between-classes"></a>
 

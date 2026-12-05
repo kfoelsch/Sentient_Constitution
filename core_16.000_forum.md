@@ -40,7 +40,7 @@
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*foundational definitions*);
   - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*interpretive constraints*);
   - [Chapter Four — Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) through
-  - [Chapter Four Part E](core_04.040_rights_part_e.md) (4.040) (*challenge, audit, and justice-article hooks*).
+  - [Chapter Four Part F](core_04.040_rights_part_f.md) (4.040) (*challenge, audit, and justice-article hooks*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§3](#3-forum-family-supervision-and-standards);
@@ -91,12 +91,12 @@ Chapter Sixteen is the constitutional owner of **forum supervision and standards
 - Read with:
   - [Chapter One §5](core_01.000_constitutional_map.md#5-key-governance-processes) (1.000 §5) and
   - [§3.2](core_00.000_preamble.md#32-governance-layers) (*process paths and governance-layer discipline*);
-  - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.010_rights_part_b.md#article-xiv-stakeholder-system-participation-representation-and-due-process);
+  - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process);
   - **CF-16.420 §4.2** (*Emergency, Exhaustion, and Timing Rules*);
   - [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) and [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) for contest, secondary review, and integrity monitoring, which does not replace assigned forum jurisdiction;
-  - [Article XVI-A: Reliability and Trustworthiness Baseline](core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) and
-  - [Article XVI-B: Right to Redress and Remedy](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy);
-  - [Article XXIII family](core_04.030_rights_part_d.md#article-xxiii-a-justice-objective-and-scope) (*justice constraints referenced in the Corpus placement widget*).
+  - [Article XVI-A: Reliability and Trustworthiness Baseline](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and
+  - [Article XVI-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy);
+  - [Article XXIII family](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*justice constraints referenced in the Corpus placement widget*).
 </details>
 
 <br>
@@ -150,11 +150,11 @@ A right that cannot be brought before someone independent is only a hope. Disput
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:
-  - [Article XIV-C](core_04.010_rights_part_b.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*Internal Roles, Accountability, and Due-Process Requirements*);
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXVIII-B](core_04.030_rights_part_d.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXVIII-C](core_04.030_rights_part_d.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
-  - [Article XXIX-C](core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XIV-C](core_04.015_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*Internal Roles, Accountability, and Due-Process Requirements*);
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
+  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-forum-family-supervision-and-standards"></a>
 
@@ -176,7 +176,7 @@ A right that cannot be brought before someone independent is only a hope. Disput
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, and **timeliness** legs;
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*);
-  - [Article XXIII-A](core_04.030_rights_part_d.md#article-xxiii-a-justice-objective-and-scope) (*justice objective and scope*).
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*justice objective and scope*).
 </details>
 
 <details>
@@ -305,7 +305,7 @@ Two limits keep that work in its place:
   - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*), and **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*) (*system classification, deployment, and recertification duties*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6)(*anti-constitutional-misconduct designation for qualifying Chapter Ten slots 7–9*);
   - [Chapter Fourteen §7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000 §7)(*due process for the anti-constitutional-misconduct designation read with this chapter and **Article XXIII** (*Justice After Verified Violation*)*);
-  - [Article XXIII-A](core_04.030_rights_part_d.md#article-xxiii-a-justice-objective-and-scope) (*justice objective and scope*).
+  - [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-justice-objective-and-scope) (*justice objective and scope*).
 </details>
 
 <details>
@@ -522,7 +522,7 @@ A forum works with four kinds of record, and none of them by itself changes anyo
   - final findings in that case.
 - A **System or Institutional Certification Record** states a certification outcome and its limits on reliance. It is kept under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) and [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 - A **Standing Record** is a Chapter Ten **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](subcore_03.070_band_accountability.md#standing-record)).
-- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
+- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
 
 These two rules keep the kinds of record apart:
 
@@ -615,8 +615,8 @@ Forum Case Records are kept where the sentients who need them can reach them and
   - [§6.4](#64-family-level-capture) (*family-level capture*);
   - [§6.5](#65-capacity-failure-is-heard-outside-the-starved-body) (*capacity failure*).
 - Read with:
-  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
   - **[CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*), anti-self-judging and family-level capture.
 </details>
 

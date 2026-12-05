@@ -7,7 +7,7 @@
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 >
-> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XIX** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../subcore_03.085_band_oversight.md#auditability). Three-layer picture: [Article XIX](../core_04.020_rights_part_c.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
+> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XIX** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../subcore_03.085_band_oversight.md#auditability). Three-layer picture: [Article XIX](../core_04.020_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
 
 </details>
 
@@ -145,7 +145,7 @@ Audit when any of the following applies (often more than one):
 
 ### Sibling Audit Modes (Owner Map)
 
-*In plain terms: auditing shows up in several places — this home coordinates them; it does not swallow their owner files. These modes use the three-layer stack ([picture in **Article XIX** (*Audit, Transparency, and Independent Verification*)](../core_04.020_rights_part_c.md#audit-three-layers): **Article XIX** (*Audit, Transparency, and Independent Verification*) floor, Auditability property, this file as how/when). They are not extra homes.*
+*In plain terms: auditing shows up in several places — this home coordinates them; it does not swallow their owner files. These modes use the three-layer stack ([picture in **Article XIX** (*Audit, Transparency, and Independent Verification*)](../core_04.020_rights_part_d.md#audit-three-layers): **Article XIX** (*Audit, Transparency, and Independent Verification*) floor, Auditability property, this file as how/when). They are not extra homes.*
 
 | Mode | Owner (do not restate doctrine here) |
 |---|---|

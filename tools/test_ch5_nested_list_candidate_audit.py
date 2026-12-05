@@ -280,6 +280,7 @@ class NestedListCandidateTests(unittest.TestCase):
                     "6",
                     "--file",
                     "core_04.010_rights_part_b.md",
+                    "core_04.015_rights_part_c.md",
                     "--top",
                     "3",
                 ]

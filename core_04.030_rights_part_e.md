@@ -2,34 +2,34 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Four, Part D**; article numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Four, Part E**; article numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part D** presents **Articles XXII–XXVIII** in that order.
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part E** presents **Articles XXII–XXVIII** in that order.
 
 </details>
 
 <br>
 
-### Part D: Standing, Justice, Interoperability, Movement and Refuge, Comprehensibility, Root-Cause Review, and Constitutional Interpretation
+### Part E: Standing, Justice, Interoperability, Movement and Refuge, Comprehensibility, Root-Cause Review, and Constitutional Interpretation
 
 <br>
 
-Chapter Four, Part D, is the constitutional owner of **Rights Floors for standing, justice, interoperability, movement and refuge, comprehensibility, root-cause review, and constitutional interpretation** (Articles XXII through XXVIII).
+Chapter Four, Part E, is the constitutional owner of **Rights Floors for standing, justice, interoperability, movement and refuge, comprehensibility, root-cause review, and constitutional interpretation** (Articles XXII through XXVIII).
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part D covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XXII through XXVIII.*
+*In plain terms: Part E covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XXII through XXVIII.*
 
-**Purpose:** Part D carries the standing, justice-after-violation, interoperability, movement-and-refuge, comprehensibility, root-cause, and interpretive-review floors.
+**Purpose:** Part E carries the standing, justice-after-violation, interoperability, movement-and-refuge, comprehensibility, root-cause, and interpretive-review floors.
 
-**Role:** Part D is the fourth of the five parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part E is the fifth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
-**Part scope:** Part D covers Articles XXII through XXVIII:
+**Part scope:** Part E covers Articles XXII through XXVIII:
 
 - **Article XXII** (*Standing and Participation Status*);
 - **Article XXIII** (*Justice After Verified Violation*);
@@ -40,7 +40,7 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for standin
 - **Article XXVIII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D article map</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E article map</span></strong></summary>
 
 > **Reader map (non-operative).** This chart shows how the source groups this Part's articles and subarticles. The grid is source grouping, not a process sequence: the articles are not procedural steps, so the map carries no arrows. Subarticle labels are shortened to themes; the numbered articles and subarticles below govern. The chart adds no definitions or duties, establishes no precedence, and cannot replace the source text.
 
@@ -50,7 +50,7 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for standin
 
 ```mermaid
 flowchart TB
-    D0["Part D<br/><br/>Standing, justice, interoperability, movement and refuge,<br/>comprehensibility, root-cause review, and constitutional interpretation"]
+    D0["Part E<br/><br/>Standing, justice, interoperability, movement and refuge,<br/>comprehensibility, root-cause review, and constitutional interpretation"]
     subgraph Dgrid[" "]
         direction TB
         subgraph Drow1["Articles XXII–XXIII"]
@@ -104,7 +104,7 @@ flowchart TB
 - Upstream: Principles: Chapter Two [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
 - Read with:
   - [Article VI-A](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*Dignity and Equal Moral Standing*) and
-  - [Article XIV](core_04.010_rights_part_b.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+  - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
   - [Article XXIV](#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*), where portability and exit floors live;
   - [Article XXV](#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*), where movement, refuge, and non-statelessness floors live.
@@ -211,7 +211,7 @@ This Article sets out how standing differs from competency bars, competency clea
   - blur together who qualifies for a role and who has inherent dignity or equal moral standing under **Article VI-A** (*Dignity and Equal Moral Standing*);
   - make role status a substitute for Rights-Floor minimums or for deciding whether someone is a [Stakeholder](subcore_03.090_band_participation.md#stakeholder) because a system actually affects them;
   - treat the absence of a Standing Record as an adverse fact, or require a Standing Record or a "no record" attestation as a condition of survival essentials, ordinary commerce, or participation as an affected party — having no Standing Record is the ordinary state under [Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*);
-  - treat dissent or peaceful protest under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.010_rights_part_b.md#xi-d-dissent-and-peaceful-protest)) as an adverse fact or weighting factor for any gated pathway; or
+  - treat dissent or peaceful protest under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.015_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) as an adverse fact or weighting factor for any gated pathway; or
   - assemble gated-pathway effects into a profile, ranking, or public display — [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation of Gated-Pathway Effects*).
 - <a id="anti-substitution-sentience-status-xviii"></a>**Scores don't decide who counts:** None of the following may be used to decide whether someone is a sentient being:
   - standing scores, Standing Records, competency bars, competency clearances, or standing locks;
@@ -482,10 +482,10 @@ This Article states the justice floors that apply once a violation has been veri
 
 *Article neighbors:*
 
-- **Conflict resolution, review, and timeliness:** Disputes over constitutional Rights Floors, retrospective review, rights collisions, and anti-delay discipline are governed by [**Article XXIX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_e.md#article-xxix-timely-retrospective-review-and-restorative-alignment).
+- **Conflict resolution, review, and timeliness:** Disputes over constitutional Rights Floors, retrospective review, rights collisions, and anti-delay discipline are governed by [**Article XXIX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxix-timely-retrospective-review-and-restorative-alignment).
 - **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), read with **Article XXIII-B** (*Restriction Floors*) for any restriction an emergency measure imposes.
-- **Standing:** [**Article XXII** (*Standing and Participation Status*)](core_04.030_rights_part_d.md#article-xxii-standing-and-participation-status) governs standing. Justice measures under this Article are separate and are not a standing-label workaround.
-- **Timely redress:** Read with [**Article XVI-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*timely redress access*).
+- **Standing:** [**Article XXII** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status) governs standing. Justice measures under this Article are separate and are not a standing-label workaround.
+- **Timely redress:** Read with [**Article XVI-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*timely redress access*).
 
 <a id="article-xxiii-a-justice-objective-and-scope"></a>
 #### Article XXIII-A: Justice Objective and Scope
@@ -534,7 +534,7 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Downstream: [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4)and [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*restraint to protect others and the other coercive or liberty-restricting safeguards*); [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (14.000 §7.2)(*Prevention — anti-constitutional locks*; imprisonment specialization).
-- Read with: [Article XXIX-C](core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
+- Read with: [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
@@ -656,7 +656,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration), and
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-- Read with: [Article XXII](#article-xxii-standing-and-participation-status) (*Standing and Participation Status*); [Article XXV](#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) where exit, substrate portability, or relocation crosses jurisdictions, federations, or adopter regimes; [Article XX](core_04.020_rights_part_c.md#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where deployment or dependency outgrows sandbox or lifecycle assumptions.
+- Read with: [Article XXII](#article-xxii-standing-and-participation-status) (*Standing and Participation Status*); [Article XXV](#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) where exit, substrate portability, or relocation crosses jurisdictions, federations, or adopter regimes; [Article XX](core_04.020_rights_part_d.md#article-xx-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where deployment or dependency outgrows sandbox or lifecycle assumptions.
 </details>
 
 <details>
@@ -1461,9 +1461,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *Article neighbors:*
 
 - **Forum supervision:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
-- **General anti-capture floor:** [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) — the independence and anti-capture safeguards for all governance bodies; **Articles XXVIII-C** and **XXVII-D** apply them at their strictest to **Constitutional Forums**.
+- **General anti-capture floor:** [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) — the independence and anti-capture safeguards for all governance bodies; **Articles XXVIII-C** and **XXVII-D** apply them at their strictest to **Constitutional Forums**.
 - **Challenge and justice:** **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIII** (*Justice After Verified Violation*)](#article-xxiii-justice-after-verified-violation) — interpretive review must preserve challenge rights and justice constraints without narrowing those floors.
-- **Non-entrenchment:** [**Article XXX-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_e.md#article-xxx-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXVIII-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
+- **Non-entrenchment:** [**Article XXX-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXVIII-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
 - **Institutional routing:** [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) — implement composition and conflict controls without substituting for the Rights Floors stated here.
 #### Article XXVIII-A: Bounded Interpretive Mandate and Public Reasons
 
@@ -1549,7 +1549,7 @@ This Article sets out the floors for independent challenge and secondary review 
 
 - Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with:
-  - [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*the general independence and anti-capture floor for all governance bodies*);
+  - [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*the general independence and anti-capture floor for all governance bodies*);
   - [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*forum disclosure omission and recusal-process impact*);
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
   - [Chapter Sixteen §4 (*Default Venue and Primary Stakes*)](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)and
@@ -1568,11 +1568,11 @@ This Article sets out the floors for independent challenge and secondary review 
 
 <br>
 
-*In plain terms: the general rules against capture in [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
+*In plain terms: the general rules against capture in [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
 
 This Article sets out the independence and external-review floors for Constitutional Forums:
 
-- **Strictest application of the non-capture safeguards:** **Constitutional Forums** — and the bodies that design, seat, rotate, and remove their panels under adopting documents — must meet every safeguard in [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (composition and conflict controls, ongoing disclosure and recusal, enforcement and routing, and no procedural gaming). No adopting document or forum procedure may relax those safeguards for them.
+- **Strictest application of the non-capture safeguards:** **Constitutional Forums** — and the bodies that design, seat, rotate, and remove their panels under adopting documents — must meet every safeguard in [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (composition and conflict controls, ongoing disclosure and recusal, enforcement and routing, and no procedural gaming). No adopting document or forum procedure may relax those safeguards for them.
 - **Recusal failure on a Constitutional Forum:** A verified failure to recuse by a **Constitutional Forum** panelist follows the **Article XV-A** (*Non-Capture Safeguards*) misconduct path and integrity-first routing. A **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have stepped aside.
 - **Mandatory external review:** At defined intervals, independent external review of **Constitutional Forums** is mandatory and is not reduced by material-stake scaling. By default, **Integrity** forums conduct this review under **[Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*)** and the **cross-forum anti-self-judging rule** in **[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*)**. The reviewing **Integrity** forum must be structurally separate from the **Constitutional** forum under review and must not include overlapping decision-makers from the reviewed body's recent interpretive panels. Where **Integrity** forum integrity itself is materially at issue, backup routing under **Chapter Twenty-Two §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*)** applies without narrowing this obligation. The review must assess:
   - capture indicators;
@@ -1585,7 +1585,7 @@ This Article sets out the independence and external-review floors for Constituti
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*general removal-for-cause and anti-pretext floors*).
+- Read with: [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*general removal-for-cause and anti-pretext floors*).
 </details>
 
 <details>
@@ -1599,15 +1599,15 @@ This Article sets out the independence and external-review floors for Constituti
 
 <br>
 
-*In plain terms: **Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.*
+*In plain terms: **Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.*
 
 This Article sets out the grounds for removing panelists, their periodic revalidation, and the guard against pretext:
 
-- **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-A** (*Non-Capture Safeguards*)](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
-- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXX-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_e.md#article-xxx-a-non-entrenchment-and-revisability). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
+- **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
+- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXX-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 ---
 
-**Previous file:** [core_04.020_rights_part_c.md](core_04.020_rights_part_c.md)
+**Previous file:** [core_04.020_rights_part_d.md](core_04.020_rights_part_d.md)
 
-**Next file:** [core_04.040_rights_part_e.md](core_04.040_rights_part_e.md)
+**Next file:** [core_04.040_rights_part_f.md](core_04.040_rights_part_f.md)

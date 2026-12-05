@@ -19,7 +19,7 @@
 - This file: purpose, role, and scope (§1); why special enforcement exists (§2); shared floors (§3); money, assets, and seizure (§4); potential violence and force (§5); root-cause evaluation (§6). The full procedure for §§4–6 is in [Subcore 20-A](subcore_20.010_special_enforcement_procedure.md#subcore-20-a-special-enforcement-procedure).
 - Downstream: [Chapter Twenty-Two §5](core_22.000_non_regression.md#5-anti-evasion-clause) (22.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
 - Read with:
-  - [Article XXIII: Justice After Verified Violation](core_04.030_rights_part_d.md#article-xxiii-justice-after-verified-violation) (*including the restriction floors*);
+  - [Article XXIII: Justice After Verified Violation](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation) (*including the restriction floors*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
   - [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
 </details>
@@ -58,7 +58,7 @@ Special enforcement exists because some outcomes cannot be delivered any other w
 
 The same powers can do lasting harm if they are used carelessly, so this chapter sets how they are used: freeze or seize no more than the outcome needs, leave what a household needs to live, and prefer non-lethal and indirect means wherever they will still achieve those three ends. Enforcement carried out this way, with as little trauma as the outcome allows, keeps sentients willing to come forward, to comply, and to repair, and it builds trust in enforcement rather than fear of it.
 
-The same logic applies to failure. When the same kind of outcome keeps going undelivered, the cause is usually in the design: a body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXVII** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_d.md#article-xxvii-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
+The same logic applies to failure. When the same kind of outcome keeps going undelivered, the cause is usually in the design: a body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXVII** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
 
 **Grounded in:**
 
@@ -77,8 +77,8 @@ The same logic applies to failure. When the same kind of outcome keeps going und
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:
   - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*);
-  - [Article XXIII-B](core_04.030_rights_part_d.md#article-xxiii-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXVII](core_04.030_rights_part_d.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXVII](core_04.030_rights_part_e.md#article-xxvii-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
 
 <a id="3-shared-floors"></a>
 ### 3. Shared Floors

@@ -41,9 +41,10 @@ CH1_FILES = [
 CH6_FILES = [
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
-    "core_04.020_rights_part_c.md",
-    "core_04.030_rights_part_d.md",
-    "core_04.040_rights_part_e.md",
+    "core_04.015_rights_part_c.md",
+    "core_04.020_rights_part_d.md",
+    "core_04.030_rights_part_e.md",
+    "core_04.040_rights_part_f.md",
 ]
 
 TETRAD_TERMS = ["participation", "oversight", "accountability", "timeliness"]

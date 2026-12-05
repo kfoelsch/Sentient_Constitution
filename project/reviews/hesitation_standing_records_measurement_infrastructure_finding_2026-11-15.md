@@ -34,7 +34,7 @@ Read in full, not from the glosses:
 - [Chapter Eleven §2.2 and §2.2.1 to §2.2.4](../../core_11.000_contribution_consequences.md#22-competency-bars-and-clearances).
 - [Chapter Twelve §2.2.1](../../core_12.000_violation_consequences.md#221-what-a-standing-lock-is), [§2.3](../../core_12.000_violation_consequences.md#23-voluntary-public-accountability-expression), [§3.1.3 to §3.1.5](../../core_12.000_violation_consequences.md#314-what-a-lock-does-not-itself-restrict), and the list of the seven special locks and the five fact families that create none.
 - [Chapter Thirteen §2, §2.1, §2.2, and §3.3](../../core_13.000_final_effect_restoration_enforcement.md#21-anti-aggregation-of-gated-pathway-effects).
-- [Article XXI-A](../../core_04.030_rights_part_d.md) (*Standing Distinction*) and Article VII-B (*Self-Ownership of Mind*) in `core_06.010_rights_part_b.md`.
+- [Article XXI-A](../../core_04.030_rights_part_e.md) (*Standing Distinction*) and Article VII-B (*Self-Ownership of Mind*) in `core_06.010_rights_part_b.md`.
 - `implementation/schemas/ch06_assessment.schema.json`, `implementation/CH06_NINE_SLOT_STANDING_SCALE.md` and `implementation/ch06_nine_slot_constants.json` (searched for sums, averages, totals and publication).
 - [ANNOUNCEMENT.md](../../implementation/adoption/ANNOUNCEMENT.md) (the standing-records paragraph and the Open questions block), README, START_HERE, and VISION (searched for "score", "reputation", "standing").
 

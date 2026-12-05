@@ -97,10 +97,10 @@ A constitution that cannot change will fail, and one that can be changed quietly
   - [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
 - Chapter Four Articles:
-  - [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
-  - [Article XXVIII-B](core_04.030_rights_part_d.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXX-B](core_04.040_rights_part_e.md#article-xxx-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*);
-  - [Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
+  - [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
+  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXX-B](core_04.040_rights_part_f.md#article-xxx-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*);
+  - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
 
 <a id="3-amendment-procedure-requirements"></a>
 ### 3. Amendment Procedure Requirements
@@ -110,7 +110,7 @@ A constitution that cannot change will fail, and one that can be changed quietly
 - Upstream: [§1](#1-purpose-role-and-scope) *Purpose*; [§2](#2-why-amendment-procedure-exists) why the procedure exists.
 - Subsections: [§3.1](#31-scope-of-the-procedure); [§3.2](#32-proposal-hearing-and-comment-window); [§3.3](#33-recorded-effectiveness).
 - Downstream: [§4](#4-heightened-review-for-rights-affecting-changes)–[§8](#8-procedural-test-4--contestability-and-independent-review-validity) the review and validity tests a proposal must pass; [§12](#12-ratification-and-adoption) adoption documents.
-- Read with: [Article XIV-A: Stakeholder System Participation and Representation](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) where cited for materially high-impact change record (operative cross-reference governs scope).
+- Read with: [Article XIV-A: Stakeholder System Participation and Representation](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) where cited for materially high-impact change record (operative cross-reference governs scope).
 </details>
 
 <br>
@@ -153,11 +153,11 @@ Every such change follows this chapter in full, including heightened review unde
   - [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (22.000 §4)Substantive Test 1 and who decides it.
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect; [§3.3](#33-recorded-effectiveness) recorded effectiveness.
 - Read with:
-  - [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) for materially high-impact changes;
+  - [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) for materially high-impact changes;
   - [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)and [§6.2](core_21.000_governance.md#62-records-gates-and-method-neutrality) (27.000 §6.2) electorate and records;
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)Tier C outer bound;
   - [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names);
-  - [Article XV-B](core_04.010_rights_part_b.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
+  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
 </details>
 
 <br>
@@ -231,7 +231,7 @@ Amendments take effect only on a stated effective date or event recorded in the 
 
 - Upstream: [Chapter Twenty-Three](#chapter-twenty-three-amendment-ratification-and-procedural-validity) validity stack; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor.
 - Downstream: [§5](#5-burden-of-justification-and-public-traceability) public justification; [§9](#9-review-triggers) automatic triggers list.
-- Read with: [Article XIV](core_04.010_rights_part_b.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) family for materially rights-affecting process design.
+- Read with: [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) family for materially rights-affecting process design.
 </details>
 
 <br>
@@ -311,7 +311,7 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
 - Downstream: [§9](#9-review-triggers) automatic heightened review; [§10](#10-provisional-effect-rule) irreversible effect timing.
-- Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) (*the general test this section applies*); [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXVIII](core_04.030_rights_part_d.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
+- Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) (*the general test this section applies*); [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
 </details>
 
 <br>
@@ -519,7 +519,7 @@ Adopters must maintain an identifiable adoption document. Examples include **joi
 
 - Upstream: [§12.2](#122-adoption-document) document pattern including joining.
 - Downstream: [§3.3](#33-recorded-effectiveness) undisclosed or bypassed procedure as invalidating.
-- Read with: [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.010_rights_part_b.md#article-xiv-b-weighted-participation-and-anti-token-constraints) where participation weight applies per operative cross-reference.
+- Read with: [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.015_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints) where participation weight applies per operative cross-reference.
 </details>
 
 <br>
@@ -533,7 +533,7 @@ Additional parties may **join** as adopters under rules published by existing ad
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§12.2](#122-adoption-document) adoption document.
-- Downstream: [Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
+- Downstream: [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
 - Read with: [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) and [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter).
 </details>
 
@@ -548,7 +548,7 @@ Besides the adoption document, an adopter keeps and publishes two documents: the
 
 The Adoption Transition Record is kept during the transition:
 
-- **When:** From the day the adopting document takes effect until the steady-state phase begins, the adopter keeps and publishes an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) with the contents [Article XXXI-A](core_04.040_rights_part_e.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) requires.
+- **When:** From the day the adopting document takes effect until the steady-state phase begins, the adopter keeps and publishes an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) with the contents [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) requires.
 - **Provisional entries:** It carries, marked provisional, the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
 - **Trust needs a forum:** An adopter that extends any level of trust above the public level must have at least a provisional forum authority assignment.
 

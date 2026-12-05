@@ -22,7 +22,7 @@
   - [material stake](core_00.000_preamble.md#material-stake);
   - [Chapter Two §16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1);
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§2](#2-why-the-jobs-are-separated);
@@ -63,9 +63,9 @@ Chapter Six is the constitutional owner of the **functional-independence and sep
 - Downstream: [§3](#3-four-seat-constitutional-requirement) through [§10](#10-relationship-to-later-processes); every later process that produces or changes a materially binding act.
 - Read with:
   - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) for verification substrate;
-  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) for challenge and redress;
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for independent-verification Rights Floors.
+  - [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) for challenge and redress;
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for independent-verification Rights Floors.
 </details>
 
 <br>
@@ -138,10 +138,10 @@ These examples do not show that any one system is flawless. They show that the i
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XV-A](core_04.010_rights_part_b.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
-  - [Article XV-C](core_04.010_rights_part_b.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXVIII-C](core_04.030_rights_part_d.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*).
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*).
 
 <a id="21-why-four-seats"></a>
 #### 2.1 Why Four Seats
@@ -259,7 +259,7 @@ Where scope is mixed or classification is uncertain, apply the highest applicabl
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§3](#3-four-seat-constitutional-requirement); [Authority-scaled answerability](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Article XXVIII](core_04.030_rights_part_d.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+- Upstream: [§3](#3-four-seat-constitutional-requirement); [Authority-scaled answerability](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - Downstream: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Chapter Eight certification component roles; Chapter Fourteen record custody; Chapter Twenty-Two forum anti-self-judging.
 - Read with: [Material Control Line](subcore_03.070_band_accountability.md#material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) for operational conflict and anti-self-judging safeguards.
 </details>
@@ -485,7 +485,7 @@ A sentient or small practice of Class L or higher may place its seats with a hos
 - **What the practice adopts:** The host's published map and Institutional Charter, by reference, for the acts they cover.
 - **Any work:** This route is open for all of the practice's acts, whether or not they need a practice license or practice clearance, so a practice with both kinds of work can use one host for all of it.
 - **The same rules:** The rules in [§7.3 Seats Held in Common](#73-seats-held-in-common) apply to the host and the practice, including the host's independence from the practice, the four seats and an independent route for the host's own acts, published admission limits, and the rule for a member that leaves.
-- **Listed acts:** For an act listed for a practice license or practice clearance under [Article XIII-D](core_04.010_rights_part_b.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), the host's standards also come from a technical forum finding, the host checks that each practitioner holds the license or clearance, and a public host of last resort admits any holder. For other work, the host admits and refuses only under the admission limits in [§7.3 Seats Held in Common](#73-seats-held-in-common), and it may not write competence criteria that keep a sentient out of work the Constitution does not gate.
+- **Listed acts:** For an act listed for a practice license or practice clearance under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), the host's standards also come from a technical forum finding, the host checks that each practitioner holds the license or clearance, and a public host of last resort admits any holder. For other work, the host admits and refuses only under the admission limits in [§7.3 Seats Held in Common](#73-seats-held-in-common), and it may not write competence criteria that keep a sentient out of work the Constitution does not gate.
 - **The host's added duties:** **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*) states the host's added duties and the safeguards against capture.
 - **Meets the requirement:** Joining a host this way meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement) for the acts the host's documents cover.
 

@@ -45,7 +45,7 @@ A binding vote is only as fair as its rules. If adopters could each decide what 
     - [Continuity](core_00.000_preamble.md#continuity): disputes are settled by a process all sides can trust;
 - Chapter Four Articles:
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*);
-  - [Article XIV-A](core_04.010_rights_part_b.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
+  - [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
 
 <a id="3-records-gates-and-method-neutrality"></a>
 

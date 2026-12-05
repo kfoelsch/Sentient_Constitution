@@ -733,7 +733,7 @@ def run_internal_regression_checks() -> None:
         "A system moves through a class transition under Article XX-C.\n"
         "Mode transitions must be trigger-defined.\n"
         "Labor displacement needs transition support.\n"
-        "See [the window](core_04.040_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window).\n"
+        "See [the window](core_04.040_rights_part_f.md#xxviii-a-existing-instantiations-adoption-transition-window).\n"
         "`transition window` inside backticks is documentation only.\n",
     )
     if len(adoption_transition_findings) != 6:
@@ -758,7 +758,7 @@ def run_internal_regression_checks() -> None:
         "Temporary interim measures must be time-limited.\n"
         "Mode transitions must be trigger-defined.\n"
         "Labor displacement needs transition support.\n"
-        "See [the article](core_04.020_rights_part_c.md#article-xx-c-transition-to-higher-obligation-regimes).\n"
+        "See [the article](core_04.020_rights_part_d.md#article-xx-c-transition-to-higher-obligation-regimes).\n"
         "`transitional recognition` inside backticks is documentation only.\n",
     )
     if len(transition_sense_findings) != 9:

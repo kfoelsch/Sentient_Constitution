@@ -20,7 +20,7 @@ Subcore 4-A is the constitutional owner of **data types**: how data is typed, th
 
 *In plain terms: this is where the Constitution says what kinds of data there are and how each kind must be handled, so that the Chapter Four Rights Floors rest on trustworthy data. Every material dataset gets a type, and the type sets who may see it and how it must be protected. This Subcore also sets rules for access, integrity, identity self-ownership, and Class A/B/C continuity. Systems must stay able to publish the truth, with safeguards that grow stronger as impact grows.*
 
-**Sentient Constitution Chapter Four** (Articles **I**–**XXXI**, presented in **Chapter Four Parts A–E**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XVIII** (*Info-Sphere Integrity*), **XIX** (*Audit, Transparency, and Independent Verification*), and **XXVI** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
+**Sentient Constitution Chapter Four** (Articles **I**–**XXXI**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XVIII** (*Info-Sphere Integrity*), **XIX** (*Audit, Transparency, and Independent Verification*), and **XXVI** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
 
 **Truthful publication:** Systems must preserve the practical ability to publish truthful information while maintaining safeguards for harm prevention, privacy, trust, and system integrity. Within its boundaries, a system must impose proportionate safeguards on publication where necessary to preserve trust, safety, and constitutional compliance, scaled to its class and potential impact.
 
@@ -90,8 +90,8 @@ Data about sentients can protect them or be used against them, and the differenc
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
   - [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*);
-  - [Article XVIII](core_04.020_rights_part_c.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*);
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*);
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 ### 3. Determination of Classification
 
@@ -1108,7 +1108,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
 **Accessibility posture:** Restricted by default (strong presumption); **time-bound** and **review-bound** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
-- [Article XVII-A](core_04.020_rights_part_c.md#article-xvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
+- [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — security monitoring and investigation that reaches sentients
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — protected-party, witness, and at-risk data held under this type
 
@@ -1239,9 +1239,9 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - Read with: [§10.4 Type H](#104-type-h-historical-relational-transactional-and-participation-data); [§10.5 Type I](#105-type-i-identity-and-attribution-data); [§10.6 Type N](#106-type-n-neurocognitive-and-internal-data);
   - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XXI-E](core_04.020_rights_part_c.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*);
-  - [Article XXI-F](core_04.020_rights_part_c.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*);
-  - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
+  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*);
+  - [Article XXI-F](core_04.020_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*);
+  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*);
   - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 
@@ -1309,7 +1309,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - Read with:
   - [Article IX-C](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) (*Truthful Publication and High-Impact Publication Limits*);
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
+  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
   - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*);
   - **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*).
 
@@ -1460,9 +1460,9 @@ These rules cover contributors who cannot act and contributors who disagree:
 - Topic routing (mandatory read-with): [§6.0](#60-access-posture-bands) (*Access-posture bands* — licensed or assigned; shared consent integrity).
 - Read with:
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XXI-D](core_04.020_rights_part_c.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*);
-  - [Article XXI-E](core_04.020_rights_part_c.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*);
-  - [Article XXI-F](core_04.020_rights_part_c.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); **Article III-C** (*Labor and Economic Floor*);
+  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*);
+  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*);
+  - [Article XXI-F](core_04.020_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); **Article III-C** (*Labor and Economic Floor*);
   - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 
 </details>
@@ -1528,10 +1528,10 @@ Examples include:
 
 - Topic routing (mandatory read-with): [§10.13](#1013-commercial-grants) (*Commercial grants* — grant record, consent, compensation, reserved rights, and purchasers' copies).
 - Topic routing (mandatory read-with): [§6.0](#60-access-posture-bands) (*Access-posture bands* — licensed or assigned; shared consent integrity).
-- Topic routing (mandatory read-with): [Article XXI-D](core_04.020_rights_part_c.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) — temporary, reviewable exclusivity and no durable enclosure; [Article XXI-E](core_04.020_rights_part_c.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXI-F](core_04.020_rights_part_c.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for the terms.
+- Topic routing (mandatory read-with): [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) — temporary, reviewable exclusivity and no durable enclosure; [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXI-F](core_04.020_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for the terms.
 - Read with:
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
-  - [Article XXIV-C](core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
+  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) —
   - [Access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls);
   - [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (*Market Concentration Threshold Mechanism (Adopter-Tunable)*).
@@ -1648,6 +1648,6 @@ The following rules complete the commercial-grant framework:
 
 ---
 
-**Previous file:** [core_04.040_rights_part_e.md](core_04.040_rights_part_e.md)
+**Previous file:** [core_04.040_rights_part_f.md](core_04.040_rights_part_f.md)
 
 **Next file:** [subcore_04.060_integrity_triggers_gifts_funding.md](subcore_04.060_integrity_triggers_gifts_funding.md)

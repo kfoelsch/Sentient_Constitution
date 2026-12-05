@@ -68,8 +68,8 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
   - [§5.1 Stewardship Direction](core_21.000_governance.md#51-stewardship-direction), which requires direction to be outcome-oriented and contestable;
   - [§5.2 Ecosystem Value Orientation](core_21.000_governance.md#52-ecosystem-value-orientation), which lets proxy indicators inform decisions only while they stay traceable to real outcomes;
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXX-A](core_04.040_rights_part_e.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXX-A](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-independence-and-placement"></a>
 
@@ -147,7 +147,7 @@ The emergency rules of [Chapter Seventeen §5.1 Emergency Measures and Continuat
     - **What else it covers:** the measure's likely effects and costs;
     - **When time is short:** a short-form evaluation comes first, and the full evaluation follows within the **emergency full-evaluation period**, which is 90 days after the measure took effect.
 - **An input, not the review:** the evaluation is evidence for the independent reviewer and for the body deciding continuation. It does not take the place of the independent review, and it never delays the protective steps or the restore-challenge window.
-- **Looking back:** once the measure ends, the office's review under §7 (*Review After Adoption*) is published as an input to the retrospective review required by [Article XXIX-A](core_04.040_rights_part_e.md#article-xxix-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*).
+- **Looking back:** once the measure ends, the office's review under §7 (*Review After Adoption*) is published as an input to the retrospective review required by [Article XXIX-A](core_04.040_rights_part_f.md#article-xxix-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*).
 - **No normalization:** a proposal to make an emergency measure permanent is a new proposal, evaluated in full under this section before it is adopted.
 
 <a id="45-evaluation-at-cost"></a>
@@ -185,7 +185,7 @@ Before any full evaluation, the office screens each proposal against this Consti
     - **In doubt:** a conflict is arguable. The evaluation goes ahead and includes an alignment section that names each provision at issue and the question it raises; and
     - **Not aligned:** the proposal plainly conflicts with binding text on any reasonable reading. The office declines a full evaluation and publishes a screening finding that names each provision and explains the conflict.
 - **Part of a proposal:** where only part of a proposal is not aligned, the office says which part, and may evaluate the rest.
-- **Not a ruling:** a screening finding is the office's published view, not an interpretation of the Constitution. Final interpretation belongs to the Constitutional Forums under [Chapter Seventeen §3.6 Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) and [Article XXVIII](core_04.030_rights_part_d.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+- **Not a ruling:** a screening finding is the office's published view, not an interpretation of the Constitution. Final interpretation belongs to the Constitutional Forums under [Chapter Seventeen §3.6 Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) and [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - **After a finding of not aligned:**
     - **Revise:** the sponsor may revise the proposal and submit it again for a fresh screen;
     - **Contest:** the sponsor, or any sentient with a [material stake](core_00.000_preamble.md#material-stake) in the proposal, may bring the finding before a Constitutional Forum. If the forum finds the proposal aligned or in doubt, the office evaluates it, and its time limit under §6 (*Timing, Response, and No Veto*) starts from the forum's decision; and

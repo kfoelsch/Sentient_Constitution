@@ -59,7 +59,7 @@ See: [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability
 - **Today:** “You didn’t complete the form” is the end.
 - **With this Constitution:** Challenge, review, and redress have to be real, and delay is part of the failure.
 
-See: [Article XVI-A](../../../core_04.020_rights_part_c.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_c.md#article-xvi-b-right-to-redress-and-remedy); [Article XXIX-C](../../../core_04.040_rights_part_e.md#article-xxix-c-timely-resolution-and-anti-delay-floor).
+See: [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy); [Article XXIX-C](../../../core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor).
 
 ## What you might reasonably object to
 
@@ -77,7 +77,7 @@ See: [Article XVI-A](../../../core_04.020_rights_part_c.md#article-xvi-a-reliabi
 
 - A second, softer set of rights, access treated as optional charity, or a guarantee of your preferred format in every setting.
 - Winning a preference contest against someone else’s basic protection.
-- Erasing adult-to-adult expression under a vulnerability pretext ([Article XI-B](../../../core_04.010_rights_part_b.md#article-xi-b-expression) audience-routing discipline).
+- Erasing adult-to-adult expression under a vulnerability pretext ([Article XI-B](../../../core_04.015_rights_part_c.md#article-xi-b-expression) audience-routing discipline).
 - Enforcement against a clinic, school, or employer that has not adopted it.
 
 ## If you want to look further
