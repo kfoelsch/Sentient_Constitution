@@ -315,9 +315,30 @@
     {
       "id": "GLOSS-ARTICLE-NEIGHBORS",
       "legacy_ref": "Article neighbors gloss placement",
-      "summary": "Chapter Four ### article intros use *Article neighbors:* for visible coordination prose after aims/tetrad blocks.",
-      "make_target": null,
-      "status": "advisory"
+      "summary": "Chapter Four Article and subarticle intros carry an open Article neighbors widget (<details open>) for visible coordination prose after the aims/tetrad blocks and *Article structure:*; it holds orientation only.",
+      "make_target": "article-neighbors-self-audit",
+      "status": "blocking"
+    },
+    {
+      "id": "ARTICLE-NEIGHBORS-WIDGET-01",
+      "legacy_ref": "Article neighbors widget form",
+      "summary": "Neighbors orientation is a <details open> widget with the summary 'Article neighbors' in the blue house style; a plain *Article neighbors:* label or a collapsed neighbors widget is flagged.",
+      "make_target": "article-neighbors-self-audit",
+      "status": "blocking"
+    },
+    {
+      "id": "ARTICLE-NEIGHBORS-ORIENT-01",
+      "legacy_ref": "Article neighbors widget wording",
+      "summary": "The Article neighbors widget holds orientation, not rules: must, may not, shall, applies/apply to, binds/bind, and cannot are flagged inside it (Article titles not read); the rule moves into the Article body.",
+      "make_target": "article-neighbors-self-audit",
+      "status": "blocking"
+    },
+    {
+      "id": "NAV-NEIGHBORS-OPEN-01",
+      "legacy_ref": "Open mid-body Article neighbors widget",
+      "summary": "<details open> is used only for the Article neighbors widget, which sits in the direct content of a Chapter Four Article or subarticle after the opening stack and intro prose, at most once per unit, with no <br> after it and blank lines around its content.",
+      "make_target": "widget-top-placement-audit",
+      "status": "blocking"
     },
     {
       "id": "OWNER-SINGLE-HOME",

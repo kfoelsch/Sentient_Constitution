@@ -49,7 +49,7 @@ def trace_and_rest(lines: list[str]) -> tuple[list[str], list[str]]:
     is_trace = False
     for raw in lines:
         stripped = raw.strip()
-        if stripped == "<details>":
+        if stripped in ("<details>", "<details open>"):
             depth += 1
             is_trace = False
             continue

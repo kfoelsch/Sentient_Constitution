@@ -287,7 +287,7 @@
       "category": "layout",
       "run": "auto",
       "writes": false,
-      "note": "ARTICLE-NEIGHBORS-SELF-01; in make regression; an Article's own subarticles go under *Article structure:*"
+      "note": "ARTICLE-NEIGHBORS-SELF-01, ARTICLE-NEIGHBORS-WIDGET-01, ARTICLE-NEIGHBORS-ORIENT-01; in make regression; the Article neighbors widget is open, holds orientation only, and lists no Article's own subarticles"
     },
     "list-label-echo-audit": {
       "category": "layout",
@@ -758,6 +758,11 @@
       "writes": false
     },
     "nav-widget-spacer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "widget-top-placement-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

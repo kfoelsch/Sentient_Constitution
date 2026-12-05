@@ -225,6 +225,8 @@ Keep constitutional concept + O/M/A/C boundary only; cite owner homes for instit
 | NAV-DAC-12-SPACER | One `<br>` after the last widget of a stack, none between stacked widgets; none after inline `Definition:` | `make nav-widget-spacer-audit`, `make nav-widget-spacer-audit-test` |
 | NAV-DAC-12-MARKDOWN | Blank lines around Markdown list content inside O/M/A/C `<details>` widgets | `make nav-widget-spacer-audit`, `make nav-widget-spacer-audit-test` |
 | NAV-IMPL-WIDGET-01 | Implementation widget and inline line | `make implementation-widget-audit` |
+| NAV-NEIGHBORS-OPEN-01 | The open, mid-body *Article neighbors* widget: the only `<details open>`, in a Chapter Four Article or subarticle after its opening stack and intro prose, once per unit, no `<br>` after it | `make widget-top-placement-audit`, `make widget-top-placement-audit-test`, `make nav-widget-spacer-audit` |
+| ARTICLE-NEIGHBORS-WIDGET-01, ARTICLE-NEIGHBORS-ORIENT-01, ARTICLE-NEIGHBORS-SELF-01 | The *Article neighbors* widget is open by default, holds orientation only (no rule wording), and lists no Article's own subarticles | `make article-neighbors-self-audit`, `make article-neighbors-self-audit-test` |
 | NAV-DAC-CH1-ORDER | Chapter Two O/M/A/C row order | `make ch1-dac-order-audit` |
 | NAV-PLACEMENT-01 | File-top Corpus placement widget | `make file-top-placement-audit` |
 | FILE-COPY-SUFFIX-01 | Copy-suffixed duplicate files (`name 2.ext`) are not corpus and may be removed freely | `make copy-suffix-check` (list), `make copy-suffix-clean` (delete); not part of `make regression`; see [Copy-suffixed duplicate files](#copy-suffixed-duplicate-files-file-copy-suffix-01) |
@@ -595,6 +597,7 @@ Collapsed **Definitions (O · M · A · C)** widget (same blue `<details>` styli
 - Collapsible O/M/A/C widget: `<br>` after `</details>` before operative prose.
 - Inline `Definition:` line: **no** `<br>` (standard paragraph break only).
 - **Stacked widgets share one `<br>`.** When widgets follow one another under a heading (Trace, O/M/A/C, Implementation, reader guidance, placement), the `<br>` goes only after the last of them, never between two. Enforced by `make nav-widget-spacer-audit`, with `make nav-widget-spacer-audit-test`.
+- **The open *Article neighbors* widget takes no `<br>`** (NAV-NEIGHBORS-OPEN-01). It is not part of a stack: it sits mid-body, open, and the next heading or paragraph follows it after one blank line. See [Article neighbors gloss](#article-neighbors-gloss-gloss-article-neighbors).
 
 **Inside the widget**
 
@@ -714,9 +717,22 @@ Chapter Three organizes **224 canonical definitions** across principle layer, co
 
 ### Article neighbors gloss (GLOSS-ARTICLE-NEIGHBORS)
 
-`*Article neighbors:*` — visible, article-scoped coordination prose for average readers. It explains how the current article sits next to neighboring articles, chapters, or interpretive hubs — extension, governance split, mutual reinforcement, certification non-substitution, or hub routing **without narrowing** upstream Rights Floors.
+The *Article neighbors* widget — visible, article-scoped coordination prose for average readers. It explains how the current article sits next to neighboring articles, chapters, or interpretive hubs — extension, governance split, mutual reinforcement, certification non-substitution, or hub routing **without narrowing** upstream Rights Floors. It is orientation, not rules (ARTICLE-NEIGHBORS-ORIENT-01).
 
-**Distinct from Trace.** Trace `Read with:` carries mandatory corpus routing for integrators and auditors (`Upstream:`, `Downstream:`, `Read with:`). `*Article neighbors:*` is reader-facing orientation in visible article prose. It does not replace Trace routing or CJS-0.1 integrator tables.
+**Form (ARTICLE-NEIGHBORS-WIDGET-01, NAV-NEIGHBORS-OPEN-01).** It is the one widget that is open by default and the one widget allowed mid-body. It keeps the house widget style (blue bold summary) so readers can tell it apart from the operative text around it, and it stays open so the coordination stays visible without a click. It sits where a plain `*Article neighbors:*` label used to sit: in the direct content of a `### Article …` or `#### Article …` unit, after the opening widget stack and the intro prose, once per unit. Blank lines go after the summary and before `</details>` so the Markdown inside renders, and no `<br>` follows it:
+
+```html
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Label:** Read with **Article N** (*Title*).
+
+</details>
+```
+
+A widget whose coordination is one short sentence holds that sentence as a paragraph instead of a list. Every other widget stays collapsed (`<details>`). GitHub and the Pages site render it open, with its list. Boundary chunks keep it inside its Article's chunk (they never split a widget). The plain-terms edition and the print pack carry only the *In plain terms* glosses and the Rights Floor one-liners, so they never held neighbors text and are unchanged.
+
+**Distinct from Trace.** Trace `Read with:` carries mandatory corpus routing for integrators and auditors (`Upstream:`, `Downstream:`, `Read with:`). The *Article neighbors* widget is reader-facing orientation in visible article prose. It does not replace Trace routing or CJS-0.1 integrator tables.
 
 **Typical intro stack** (when an article carries aims/tetrad framing):
 
@@ -724,10 +740,10 @@ Chapter Three organizes **224 canonical definitions** across principle layer, co
 2. `This Article states **constitutional floors**…` + **Flourishing** / **Continuity** bullets where used
 3. Tetrad block — `Legitimate pursuit runs through the Constitutional Tetrad, scaled to material stake:` followed by four bullets: **Participation**, **Oversight**, **Accountability**, **Timeliness** (match **Article III** intro style).
 4. `*Article structure:*` — where used, the Article's own subarticles and what each states, in the Article's own words.
-5. `*Article neighbors:*` — use bullets when coordination spans multiple neighboring articles, layers, or non-substitution rules; a single short sentence may remain inline.
+5. The open *Article neighbors* widget — use bullets when coordination spans multiple neighboring articles, layers, or non-substitution rules; a single short sentence may stand as a paragraph inside it. Rule items that the Article states about its neighbors (for example "both apply without either narrowing the other") come before it, in the body.
 6. Subarticles (`#### Article …`)
 
-When no aims/tetrad block exists, place `*Article structure:*` and `*Article neighbors:*` after the article scope sentence and before the first subarticle.
+When no aims/tetrad block exists, place `*Article structure:*` and the *Article neighbors* widget after the article scope sentence and before the first subarticle.
 
 **When to use**
 
@@ -736,9 +752,9 @@ When no aims/tetrad block exists, place `*Article structure:*` and `*Article nei
 - Certification, challenge, interpretive-hub, or info-sphere articles must be read together without substitution.
 - Article placement or sequencing materially affects how neighboring floors apply.
 
-**Do not** use `*Article neighbors:*` for operative rights bullets, Trace contents, O/M/A/C widget rows, or implementation-owner routing to `corpus_systems` / `corpus_institutions` unless that routing is expressed as article-to-article coordination for readers.
+**Do not** use the *Article neighbors* widget for operative rights bullets, Trace contents, O/M/A/C widget rows, or implementation-owner routing to `corpus_systems` / `corpus_institutions` unless that routing is expressed as article-to-article coordination for readers. A rule about a neighbor goes in the Article body as its own bold item, with a "read with…" or "see…" pointer left in the widget; `make article-neighbors-self-audit` flags must, may not, shall, applies to (apply to), binds (bind), and cannot inside the widget (**ARTICLE-NEIGHBORS-ORIENT-01**).
 
-**Do not** list the article itself or its own subarticles as neighbors: an Article is not its own neighbor. Subarticles belong to their parent article; list them under `*Article structure:*`, just before `*Article neighbors:*`, or describe them in the subarticles themselves. An item may still name one of the article's own subarticles when it explains how that subarticle is read with another article. Subarticles of *other* articles may be cited when explaining coordination with that article. A subarticle's own `*Article neighbors:*` block may name its sibling subarticles. `make article-neighbors-self-audit` enforces this at Article level (**ARTICLE-NEIGHBORS-SELF-01**; blocking, in `make regression`).
+**Do not** list the article itself or its own subarticles as neighbors: an Article is not its own neighbor. Subarticles belong to their parent article; list them under `*Article structure:*`, just before the *Article neighbors* widget, or describe them in the subarticles themselves. An item may still name one of the article's own subarticles when it explains how that subarticle is read with another article. Subarticles of *other* articles may be cited when explaining coordination with that article. A subarticle's own *Article neighbors* widget may name its sibling subarticles. `make article-neighbors-self-audit` enforces this at Article level (**ARTICLE-NEIGHBORS-SELF-01**; blocking, in `make regression`).
 
 ### File-top placement template (NAV-PLACEMENT-01)
 
@@ -2096,6 +2112,25 @@ Committed on branch `work`.
 - **Why the audit missed it:** `tools/implementation_widget_audit.py` only recognized the widget summary and lines starting "Implementation: " at the left margin, so a bulleted, bold "**Implementation:**" item listing files was invisible to it. It also read only `core_*` and `corpus_*` files, not `subcore_*` (an AUDIT-SCOPE-01 gap).
 - **Audit change (wider scope for NAV-IMPL-WIDGET-01):** the audit now flags any body item labeled "Implementation…:" outside a widget that names an implementation file (a CI, CS, CJS, or CF ID, in its line or its sub-items) which no registered widget or inline line of an enclosing unit lists, and it now reads `subcore_*` files. Six unit tests are added. The rule text above says so.
 - **Sweep:** nine such items in the binding corpus, all fixed, so no baseline is needed. Chapter Four: Article XIII-B; Article XIII-D (inline line for CI-21.205; the operative sentence naming CI-21.205 §7 stays); Article XXI-A (inline line for CS-4.345; the "Implementation detail: Further elaboration appears in …" pointer is removed); Article XXVII (widget for CS-4.325 and CS-4.345; "Implementation routing" now reads "adopted implementation text carries out adaptive response without substituting for the Rights Floors stated here"); Article XXXI-D (inline line for CI-4.275; the operative custody sentence stays). Elsewhere: Chapter Two §19.5.4 (widget for CS-8.305, CS-21.305, CI-6.210 and CI-16.205; the custody list stays, since it says which file holds which matter), Chapter Twenty-One §3.1.2 (inline line for CI-6.210), Subcore 3-L *Incentive Alignment* (a definition entry: its list of CS-21.305 and CI-4.215 moves to an "Implementation owner" line in its Trace, the form definition entries already use, and the routing sentence stays; the audit accepts that line, with a test), and Subcore 13-A §4 (inline line for CI-19.210). Each owner outside its unit's chapter has a `why` in `tools/architecture/implementation_map.json`, which now lists 21 units.
+- Committed on `work`.
+
+**One thousand two hundred and eighty-third move (Rules in *Article neighbors* move into the Article body; pointers there read as orientation; 2026-12-05; layout, no change of meaning).** Decision (custodian, asked in session, via the coordinating session: before the *Article neighbors* blocks become open widgets, any item in them that states a rule moves into the Article body, keeping its wording except for joining text, and any item that is only a pointer reads as "read with…" or "see…"). The GLOSS-ARTICLE-NEIGHBORS rule already said the block is not for operative bullets; 26 items had been flagged as stating rules. What changed, in Chapter Four:
+
+- **Moved into the body, just before *Article structure:* or *Article neighbors:*, as bold items:** Article II (*Environmental consistency*, *Certification*); Article IV (*Institutional guarantees and dependent systems*, *Equal standing*); Article V (*When certification applies* and *Staying certified*, now a body list headed **Certification of shared-resource systems:**); Article X (*Limits on these floors*: the §7.1 limitation sentence); Article XI and Article XIII (*Consent and harm boundaries*); Article XIV (*Foundational voting preserved*); Article XVI (*When this applies*); Article XVIII (*Truth constraint*); Article XX (*Where the details live*, *Lighter tracks have limits*, *Creative and entertainment systems*); Article XXI (*Where the details live*); Article XXII (*Owner layers*); Article XXIII (the standing-label sentence); Article XXIV (the both-apply sentence); Article XXVII (*Evidence and challenge*, *Lifecycle and recovery*); Article XXVIII (*Anti-capture at its strictest*, *Challenge and justice*, *Institutional routing*). One more rule found in the review moved too: Article VIII's "no relationship gives anyone authority over another sentient's self-ownership" (*Self-ownership in relationships*).
+- **Neighbors kept as orientation:** where a moved rule names another Article or a chapter, the block keeps a short "Read with…" or descriptive item for it, so the block still maps every neighbor. Article XV-B's *Systems and information* item now reads "See … for …". Articles V and XXII lose their blocks: what remained named only Subcores, not neighbors.
+- **Left as they were:** Article II's *Chapter Three scaling*; the "governed by" routing items in Articles XXIII and XXIX (a governance split, which the gloss allows); the non-substitution items (Article XVI *Read together*, Article XXVII *Implementation routing*, Article XXVIII *Forum supervision*); and Article XIX's *Classification* summary, which already says where its rule lives.
+- **Repairs on the way:** Article XXVIII's "**Articles XXVIII-C** and **XXVII-D**" named a subarticle that does not exist; it is now **Article XXVIII-D**, with both titles in a list (REF-ARTICLES-GLOSS, REF-DENSITY-01). A stray "**" in the CI-21.205 link and a missing blank line before Article XXVIII-A are fixed.
+- No rule, audit, or threshold changed. Committed on `work`.
+
+**One thousand two hundred and eighty-fourth move (*Article neighbors* becomes an open widget; the one widget allowed mid-body; NAV-NEIGHBORS-OPEN-01, ARTICLE-NEIGHBORS-WIDGET-01, ARTICLE-NEIGHBORS-ORIENT-01; 2026-12-05; layout and audits, no change of meaning).** Decision (custodian, asked in session, via the coordinating session: turn the *Article neighbors* sections into widgets that are open by default, where they sit now, with the summary "Article neighbors" in the house widget style; allow this one mid-body open widget in the house style and in the placement and spacer audits; make the neighbors audit require the open form and flag rule wording inside it; keep *Article structure:* in the body). Move one thousand two hundred and eighty-three first moved the rules out of these blocks. What changed:
+
+- **Chapter Four:** all 26 *Article neighbors* blocks (Parts A to F; Articles V and XXII lost theirs in move one thousand two hundred and eighty-three) are now `<details open>` widgets with the blue summary "Article neighbors", in place. The two one-sentence blocks (Article II-F and Article XV) hold their sentence as a paragraph inside the widget. The items' wording is unchanged. A missing blank line before Article XXVII-A is fixed.
+- **House style (rule changes):** [Article neighbors gloss](#article-neighbors-gloss-gloss-article-neighbors) now gives the widget form and template, says it is the one widget open by default and the one allowed mid-body, and says a rule about a neighbor goes in the body as its own item with a "read with…" or "see…" pointer left in the widget. The spacer rules say no `<br>` follows it. GLOSS-ARTICLE-NEIGHBORS is now blocking, through `make article-neighbors-self-audit`. The editorial rule registry table and `tools/architecture/rule_registry.json` list the new rules.
+- **New rule NAV-NEIGHBORS-OPEN-01 (placement, `make widget-top-placement-audit`):** `<details open>` is used only for the *Article neighbors* widget; that widget sits in the direct content of a `### Article …` or `#### Article …` unit, after the opening stack and some intro prose, once per unit. A new test file `tools/test_widget_top_placement_audit.py` (`make widget-top-placement-audit-test`, in `make regression`, six tests) covers it. The audit also counts `<details open>` when it pairs widget tags.
+- **Spacer audit (`make nav-widget-spacer-audit`):** it now pairs `</details>` with `<details open>` as well (before, the open widget's close would have been paired with the Trace above it), flags a `<br>` after the neighbors widget, and requires blank lines after its summary and before `</details>`, as for O/M/A/C. Four tests are added.
+- **Neighbors audit (`make article-neighbors-self-audit`), two new rules:** ARTICLE-NEIGHBORS-WIDGET-01 flags a plain `*Article neighbors:*` label or a collapsed neighbors widget; ARTICLE-NEIGHBORS-ORIENT-01 flags must, may not, shall, applies to (apply to), binds (bind), and cannot inside the widget, in Articles and subarticles, without reading Article titles. ARTICLE-NEIGHBORS-SELF-01 now reads the widget. Nine tests are added (sixteen in all). No findings in the corpus, so no baseline.
+- **Other readers of widget tags:** `tools/examples_link_audit.py` and `tools/impl_link_report.py` now count `<details open>` as a widget opener. Audits that skip widget bodies (reference density, structure density, section-cite names, and others that match `<details`) now skip the neighbors text too, as they skip Trace.
+- **Generated editions checked:** GitHub renders the widget open with its list (checked with GitHub's Markdown renderer); the Pages site build check passes and copies files unchanged; boundary chunks keep each widget inside its Article's chunk; the plain-terms edition and print pack never carried neighbors text, and only their line numbers moved.
 - Committed on `work`.
 
 **Next file:** [README.md](README.md)

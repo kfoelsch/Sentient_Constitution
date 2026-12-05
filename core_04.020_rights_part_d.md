@@ -141,10 +141,15 @@ If the system meets the importance threshold in **Article XVI** (*Right to Relia
 
 **Status is not proof:** A system being certified, officially recognized, or widely relied on does not mean it meets the minimum protections in this Article.
 
-*Article neighbors:*
+**When this applies:** This Article applies where system behavior materially gates or sustains **Chapter Four** Rights Floors — including survival essentials under **Article III-A** (*Survival*).
 
-- **When this applies:** Where system behavior materially gates or sustains **Chapter Four** Rights Floors — including survival essentials under **Article III-A** (*Survival*).
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Survival:** Read with **Article III-A** (*Survival*) where system behavior sustains survival essentials.
 - **Read together:** [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
+
+</details>
 
 #### Article XVI-A: Reliability and Trustworthiness Baseline
 <details>
@@ -509,7 +514,8 @@ This Article covers the exceptional powers of security, intelligence, force, and
   - Calling it combat, an emergency, a use of force, a secret operation, or a decision handed to an automated system does not turn a punishment killing into something this Article governs.
   - If a situation that began as secret security work, a use of force, or the use of an automated or coercive system turns into a question of punishing someone in this way, it is decided only under **Article XXIII-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*. Nothing in this Article may be used to interpret it.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Why this comes after **Article XVI** (*Right to Reliable and Trustworthy Systems*):** **Article XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) follows it because three things shape how these powers may be used and watched over:
   - how reliable systems are;
@@ -518,6 +524,8 @@ This Article covers the exceptional powers of security, intelligence, force, and
 
   **Article XVI-A** (*Reliability and Trustworthiness Baseline*) through **Article XVI-F** (*Resilience and Self-Healing Baseline*) set out all three.
 - **Freedom from manipulation:** Read **Article X-A** (*Agency and Freedom from Manipulation*) alongside **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) on surveillance and secret information-gathering.
+
+</details>
 
 #### Article XVII-A: Security, Intelligence, and Covert-Power Limits
 <details>
@@ -910,14 +918,19 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** info-sphere actors must answer for selective reporting, suppression, fragmented disclosure, or other conduct that degrades decision-relevant understanding — with correction, provenance preservation, and remedy where harm follows misleading reliance.
 - **Timeliness:** in error correction, contest resolution, and disclosure review before delay would make understanding, challenge, or remedy effectively unreachable.
 
+**Truth constraint:** Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) bind every subsection of this Article.
+
 *Article structure:*
 
 - **Science:** [Article XVIII-D](#article-xviii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) applies this Article to scientific publication, review, replication, and correction. [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*) puts it into practice for institutions.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-- **Truth constraint:** Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) bind every subsection here.
+- **Truth constraint:** Read with Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
 - **Classification:** **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** scales detailed info-sphere obligations for **Class A**, **Class B**, and **Class C** systems; [Material Impact](subcore_03.085_band_oversight.md#material-impact) triggers classification where class is unsettled.
+
+</details>
 
 #### Article XVIII-A: Info-Sphere Plurality and Anti-Monopoly
 <details>
@@ -1151,7 +1164,8 @@ This Article covers audit, transparency, and independent verification:
   - access fits what is at stake.
 - **Works with Subcores 3-A to 3-C:** These duties follow the rules in **Subcores 3-A to 3-C**, including who alone may enforce and who must prove what, the Compliance Evidence Standard, Definition Traceability, observability, and verification accessibility.
 
-*Article neighbors:*
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
 - **Oversight includes auditing:** Under the **oversight** check of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), this Article is where the right to audit lives.
   - How and when to run audits across implementations is set out in the **[CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (read with the **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) and **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) operator annexes).
@@ -1166,6 +1180,8 @@ This Article covers audit, transparency, and independent verification:
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
 - **Duties to give facts:** [**Article XIX-D**](#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 - **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
+
+</details>
 
 #### Article XIX-A: Auditability and Observable Evidence
 <details>
@@ -1382,13 +1398,21 @@ This Article covers system lifecycle, environments, and reversibility:
 
   The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 
-*Article neighbors:*
+**Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
 
-- **Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; and
-  - **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*).
-- **Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
-- **Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
+- **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; and
+- **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*).
+
+**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
+
+**Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Innovation and experimentation:** Read with **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) for the lighter **Class P** track.
+
+</details>
 
 #### Article XX-A: Lifecycle Governance and Environment Separation
 <details>
@@ -1553,12 +1577,17 @@ This Article covers innovation, experimentation, and creative freedom:
   - **Accountability:** Innovators and operators must answer for leaking uncontained risk onto others, enrolling sentients without real choice, delaying the move to full obligations, or using rewards to suppress repair, safety work, interoperability, research, education, or migration.
   - **Timeliness:** The move to the lifecycle requirements of **Article XX** (*System Lifecycle, Environments, and Reversibility*), and the reassessment of exclusive rights, must happen before delay or lock-in puts higher obligations, broad access, or remedy out of reach in practice.
 
-*Article neighbors:*
+**Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
 
-- **Where the details live:** These put this Article into practice, and they cannot narrow the floors set here:
-  - **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*); and
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) — System classification and handling**.
+- **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*); and
+- **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) — System classification and handling**.
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
 - **Science publication:** Rules for publishing, reviewing, replicating, and correcting scientific work are in [Article XVIII-D](#article-xviii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), as part of Info-Sphere Integrity.
+
+</details>
 
 #### Article XXI-A: Sandboxed Scope
 <details>

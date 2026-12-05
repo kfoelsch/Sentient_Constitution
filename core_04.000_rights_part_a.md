@@ -567,11 +567,17 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** producers and stewards must answer for misrepresenting lifecycle facts or forcing avoidable obsolescence.
 - **Timeliness:** timely repair, defect resolution, and continuity remedies, including remedies when support windows lapse.
 
-*Article neighbors:*
+**Environmental consistency:** Interpretation of this Article must remain consistent with **Article I** (*Environmental Survival*).
 
-- **Environmental consistency:** Interpretation must remain consistent with **Article I** (*Environmental Survival*).
+**Certification:** Where a system's or an institution's conduct triggers this Article, alignment certification evaluates it under [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Certification applies this floor; it does not narrow it.
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Environmental survival:** Read with **Article I** (*Environmental Survival*).
 - **Chapter Three scaling:** Read with Chapter Three where ecological footprint, intergenerational responsibility, and materiality apply.
-- **Certification:** where a system's or an institution's conduct triggers this Article, alignment certification evaluates it under [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Certification applies this floor; it does not narrow it.
+
+</details>
 
 **Where the practical details live:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
@@ -836,10 +842,15 @@ This Article sets out the operator's continuity duties before, during, and after
   Operators can still be held to constitutional standards when their conduct qualifies as **Negligence** under Chapter Three. This includes harm that builds up over time because maintenance, support, or continuity duties were neglected.
 - **Successor and formal-structure duties:** Restructuring, sale, receivership, or insolvency does not by itself extinguish the duties in this Article or in **Article II-E** (*Data Handling and Network Dependency*).
 
-*Article neighbors:* When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
 
 - **Challenge, review, and remediation:** **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XVI-B** (*Right to Redress and Remedy*); and
 - **Justice and restitution:** **Article XXIII** (*Justice After Verified Violation*).
+
+</details>
 
 ### Article III: Survival and Essential Access
 
@@ -1265,12 +1276,20 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accessibility** ([Chapter Two §5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)): sentients must be able to understand and actually use those paths, with the [Accessibility](subcore_03.090_band_participation.md#accessibility) they need — not access that exists only on paper.
 - **Limits** ([Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline)): any restriction or difference in treatment must be [necessary](subcore_03.070_band_accountability.md#necessity) and [proportionate](subcore_03.070_band_accountability.md#proportionality), reversible where possible, and subject to oversight.
 
-*Article neighbors:*
+**Institutional guarantees and dependent systems:** The institutional guarantees in **Article III** (*Survival and Essential Access*) may also be used to secure education. They may not be used to defeat any floor in this Article. Some systems that sentients significantly depend on control access to education. They may supply it, set its price, host it, or cut it off. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
 
-- **Institutional guarantees and dependent systems:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites. Those guarantees may also be used to secure education. They may not be used to defeat any floor in this Article. Some systems that sentients significantly depend on control access to education. They may supply it, set its price, host it, or cut it off. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
-- **Equal standing:** These apply jointly where enforcement is at issue:
-  - **Article VI-A** (*Dignity and Equal Moral Standing*); and
-  - **Article VI-C** (*Nondiscrimination*).
+**Equal standing:** These apply jointly with this Article where enforcement is at issue:
+
+- **Article VI-A** (*Dignity and Equal Moral Standing*); and
+- **Article VI-C** (*Nondiscrimination*).
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Survival and essential access:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites.
+- **Equal standing:** Read with **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-C** (*Nondiscrimination*).
+
+</details>
 
 #### Article IV-A: Equal Educational Access
 <details>
@@ -1422,7 +1441,7 @@ Put simply, the way resources move between systems that depend on each other mus
 
 These requirements keep shared infrastructure, and everyone who depends on it, from being worn down by hidden extraction or by imbalances that never get fixed.
 
-*Article neighbors:*
+**Certification of shared-resource systems:**
 
 - **When certification applies:** A system with significant impact that divides up, routes, funds, or draws from shared infrastructure or core dependencies that other systems or sentients rely on must go through [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
   - **Class sets the depth:** How closely the system is examined depends on its [Subcore 8-B — system class](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation). Class is set by what the system actually does, how much others depend on it, and how much could go wrong — not by what its operator calls it.

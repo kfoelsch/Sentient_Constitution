@@ -1,26 +1,43 @@
 #!/usr/bin/env python3
-"""Flag an Article's own structure listed under its ``*Article neighbors:*`` block.
+"""Audit the *Article neighbors* widget: its form, its wording, and self-listing.
+
+Three rules, all blocking (part of ``make regression``):
+
+* **ARTICLE-NEIGHBORS-WIDGET-01** (form): neighbors orientation is an open widget,
+  ``<details open>`` with the summary "Article neighbors", in the house widget style.
+  A plain ``*Article neighbors:*`` label, or a neighbors widget collapsed with
+  ``<details>``, is flagged.
+* **ARTICLE-NEIGHBORS-ORIENT-01** (wording): the widget is orientation, not rules.
+  Rule wording inside it (must, may not, shall, applies to / apply to, binds / bind,
+  cannot) is flagged: move the rule into the Article body and leave a "read with…"
+  or "see…" pointer (GLOSS-ARTICLE-NEIGHBORS in doc_architecture.md). Article titles
+  in ``(*…*)`` are not read.
+* **ARTICLE-NEIGHBORS-SELF-01** (self-listing), described below.
+
+Where the widget sits is checked by ``make widget-top-placement-audit``
+(NAV-NEIGHBORS-OPEN-01) and its spacing by ``make nav-widget-spacer-audit``.
+
+Self-listing: an Article's own structure listed in its neighbors widget.
 
 An Article is not its own neighbor. Its subarticles belong under
 ``*Article structure:*``, placed just before ``*Article neighbors:*``; the
 neighbors block names other Articles, chapters, subcores, and definitions
 (GLOSS-ARTICLE-NEIGHBORS in doc_architecture.md).
 
-Scope: every ``*Article neighbors:*`` block that sits at Article level, that is
+Scope: every neighbors widget (or older ``*Article neighbors:*`` block) that sits at Article level, that is
 after a ``### Article N:`` heading and before its first subarticle heading. A
 subarticle's own neighbors block may name its sibling subarticles, so it is not
 checked. Within an Article-level block, a finding is raised for:
 
 * a top-level item labelled ``Structure`` or ``Subarticles``;
-* a top-level item (or inline sentence) that opens with one of the Article's own
+* a top-level item (or lead sentence) that opens with one of the Article's own
   subarticles and names no other Article; and
 * a nested item that opens with the Article itself or one of its own subarticles.
 
 An item that coordinates one of the Article's subarticles with another Article
 (``Article VII-E is read with Article XII-B``) is a true neighbor item and passes.
 
-Rule ID: ARTICLE-NEIGHBORS-SELF-01 (blocking; part of ``make regression``;
-``--advisory`` reports without failing).
+``--advisory`` reports without failing.
 """
 
 from __future__ import annotations
@@ -39,6 +56,12 @@ from corpus_paths import binding_corpus_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "ARTICLE-NEIGHBORS-SELF-01"
+RULE_WIDGET = "ARTICLE-NEIGHBORS-WIDGET-01"
+RULE_ORIENT = "ARTICLE-NEIGHBORS-ORIENT-01"
+SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>'
+OPEN_TAG = "<details open>"
+RULE_WORDING_RE = re.compile(r"\b(must|may not|shall|appl(?:y|ies) to|binds?|cannot)\b", re.IGNORECASE)
+TITLE_RE = re.compile(r"\(\*[^*]+\*\)")
 
 ARTICLE_HEADING_RE = re.compile(r"^###\s+Article\s+([IVXLC]+)\s*:")
 HEADING_RE = re.compile(r"^#{1,6}\s")
@@ -58,13 +81,16 @@ class Finding:
     article: str
     reason: str
     text: str
+    rule: str = RULE
 
     def format(self) -> str:
         preview = self.text if len(self.text) <= 90 else self.text[:87] + "..."
-        return (
-            f"{self.file}:{self.line}: {RULE}: Article {self.article} neighbors block "
-            f"{self.reason}; move it under *Article structure:*: {preview!r}"
-        )
+        if self.rule == RULE:
+            return (
+                f"{self.file}:{self.line}: {RULE}: Article {self.article} neighbors widget "
+                f"{self.reason}; move it under *Article structure:*: {preview!r}"
+            )
+        return f"{self.file}:{self.line}: {self.rule}: {self.reason}: {preview!r}"
 
 
 def opens_with_own(text: str, numeral: str, *, subarticle_only: bool) -> bool:
@@ -94,6 +120,11 @@ def check_item(rel_path, numeral, line_no, text, children, findings) -> None:
             findings.append(Finding(rel_path, child_line, numeral, "lists itself or its own subarticle", child_text))
 
 
+def rule_wording(text: str) -> str | None:
+    match = RULE_WORDING_RE.search(TITLE_RE.sub("", text))
+    return match.group(1).lower() if match else None
+
+
 def scan_text(rel_path: str, text: str) -> list[Finding]:
     findings: list[Finding] = []
     lines = text.splitlines()
@@ -102,7 +133,8 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
     idx = 0
     while idx < len(lines):
         raw = lines[idx]
-        if FENCE_RE.match(raw.strip()):
+        stripped = raw.strip()
+        if FENCE_RE.match(stripped):
             in_fence = not in_fence
             idx += 1
             continue
@@ -114,28 +146,66 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
             numeral = heading.group(1)
         elif HEADING_RE.match(raw):
             numeral = None  # a subarticle or another section: not Article level
+
         block = NEIGHBORS_RE.match(raw)
-        if not (block and numeral):
+        widget = stripped.startswith("<details") and idx + 1 < len(lines) and lines[idx + 1].strip() == SUMMARY
+        if not (block or widget):
             idx += 1
             continue
-        inline = block.group("inline").strip()
-        if inline and opens_with_own(inline, numeral, subarticle_only=True) and not names_other_article(inline, numeral):
-            findings.append(Finding(rel_path, idx + 1, numeral, "describes only its own subarticle", inline))
+
+        # Collect the block's lines as (1-based line number, text).
+        body: list[tuple[int, str]] = []
+        if block:
+            findings.append(Finding(rel_path, idx + 1, numeral or "", "use the open Article neighbors widget "
+                                    "(<details open> with the summary \"Article neighbors\"), not a plain label",
+                                    raw.strip(), RULE_WIDGET))
+            inline = block.group("inline").strip()
+            if inline:
+                body.append((idx + 1, inline))
+            idx += 1
+            while idx < len(lines):
+                line = lines[idx]
+                if HEADING_RE.match(line) or FENCE_RE.match(line.strip()):
+                    break
+                if line.strip() and not line.startswith((" ", "\t")) and not TOP_ITEM_RE.match(line):
+                    break
+                body.append((idx + 1, line))
+                idx += 1
+        else:
+            if stripped != OPEN_TAG:
+                findings.append(Finding(rel_path, idx + 1, numeral or "", "the Article neighbors widget is open "
+                                        "by default: write <details open>", stripped, RULE_WIDGET))
+            idx += 2
+            while idx < len(lines) and lines[idx].strip() != "</details>":
+                body.append((idx + 1, lines[idx]))
+                idx += 1
+            idx += 1
+
+        # ARTICLE-NEIGHBORS-ORIENT-01: orientation, not rules.
+        for line_no, line in body:
+            word = rule_wording(line)
+            if word:
+                findings.append(Finding(rel_path, line_no, numeral or "", f"rule wording ('{word}') in the Article "
+                                        "neighbors widget; move the rule into the Article body and leave a "
+                                        "'read with…' or 'see…' pointer", line.strip(), RULE_ORIENT))
+
+        # ARTICLE-NEIGHBORS-SELF-01: Article level only.
+        if not numeral:
+            continue
         items: list[tuple[int, str, list[tuple[int, str]]]] = []
-        idx += 1
-        while idx < len(lines):
-            line = lines[idx]
-            if HEADING_RE.match(line) or FENCE_RE.match(line.strip()):
-                break
-            if line.strip() and not line.startswith((" ", "\t")) and not TOP_ITEM_RE.match(line):
-                break
+        for line_no, line in body:
+            if not line.strip():
+                continue
             top = TOP_ITEM_RE.match(line)
             child = CHILD_ITEM_RE.match(line)
             if top:
-                items.append((idx + 1, top.group("text"), []))
+                items.append((line_no, top.group("text"), []))
             elif child and items:
-                items[-1][2].append((idx + 1, child.group("text")))
-            idx += 1
+                items[-1][2].append((line_no, child.group("text")))
+            elif not line.startswith((" ", "\t")) and not items:
+                lead = line.strip()
+                if opens_with_own(lead, numeral, subarticle_only=True) and not names_other_article(lead, numeral):
+                    findings.append(Finding(rel_path, line_no, numeral, "describes only its own subarticle", lead))
         for line_no, item_text, children in items:
             check_item(rel_path, numeral, line_no, item_text, children, findings)
     return findings
@@ -161,10 +231,11 @@ def main() -> int:
     scope = binding_corpus_scope(root, include_support_docs=False)
     findings = [f for rel_path in scope for f in scan_file(root, rel_path)]
     if not findings:
-        print(f"PASS: {RULE} — no Article lists itself or its own subarticles as a neighbor.")
+        print(f"PASS: {RULE}, {RULE_WIDGET}, {RULE_ORIENT} — every Article neighbors widget is open, "
+              "holds orientation only, and lists no Article's own structure.")
         return 0
     status = "ADVISORY" if args.advisory else "FAIL"
-    print(f"{status}: {RULE} — {len(findings)} self-listing(s) in *Article neighbors:* blocks.")
+    print(f"{status}: {RULE} / {RULE_WIDGET} / {RULE_ORIENT} — {len(findings)} finding(s) in Article neighbors widgets.")
     for finding in findings:
         print(f"  {finding.format()}")
     return 0 if args.advisory else 1

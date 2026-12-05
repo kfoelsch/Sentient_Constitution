@@ -12,6 +12,7 @@ import nav_widget_spacer_audit as nwsa
 TRACE = '<details>\n<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>\n\n- Upstream: x\n\n</details>'
 OTHER = '<details>\n<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>\n\n- x\n\n</details>'
 DEC_SUMMARY = '<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>'
+NEIGHBORS = '<details open>\n<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>\n\n- **X:** Read with **Article I**.\n\n</details>'
 
 
 def dec_widget(*, blank_after: bool = True, blank_before_close: bool = True) -> str:
@@ -50,6 +51,24 @@ class SpacerTests(unittest.TestCase):
     def test_missing_blank_before_definitions_close_fails(self):
         out = findings(f"# H\n\n{dec_widget(blank_before_close=False)}\n<br>\n")
         self.assertTrue(any("blank line before </details>" in f for f in out))
+
+    def test_open_neighbors_widget_mid_body_passes(self):
+        body = f"### Article II: A\n\n{TRACE}\n<br>\n\nProse.\n\n{NEIGHBORS}\n\n#### Article II-A: B\n"
+        self.assertEqual(findings(body), [])
+
+    def test_br_after_neighbors_widget_fails(self):
+        body = f"### Article II: A\n\n{TRACE}\n<br>\n\nProse.\n\n{NEIGHBORS}\n<br>\n\nMore.\n"
+        self.assertTrue(any("NAV-NEIGHBORS-OPEN-01" in f for f in findings(body)))
+
+    def test_open_neighbors_widget_does_not_confuse_stack_pairing(self):
+        # The open widget's </details> must pair with <details open>, not with the Trace above.
+        body = f"### Article II: A\n\n{TRACE}\n<br>\n\nProse.\n\n{NEIGHBORS}\n\nMore prose.\n"
+        self.assertEqual(findings(body), [])
+
+    def test_missing_blank_after_neighbors_summary_fails(self):
+        widget = NEIGHBORS.replace("</summary>\n\n", "</summary>\n")
+        out = findings(f"# H\n\nProse.\n\n{widget}\n")
+        self.assertTrue(any("blank line after the Article neighbors summary" in f for f in out))
 
 
 if __name__ == "__main__":

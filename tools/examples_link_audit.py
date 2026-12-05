@@ -48,7 +48,7 @@ def split_widgets(lines: list[str]) -> tuple[list[tuple[int, str]], list[tuple[i
             fence = not fence
         if fence:
             continue
-        if stripped == "<details>":
+        if stripped in ("<details>", "<details open>"):
             depth += 1
             is_trace = False
             continue
