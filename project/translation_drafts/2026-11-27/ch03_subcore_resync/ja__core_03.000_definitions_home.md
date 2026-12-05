@@ -66,6 +66,73 @@ Draft provenance
   - その文書がローカルなラベルや略称を使うなら、その旨を明確にしなければなりません。その表現は新たな定義ではありません。用語の正規の本拠がそれを含むよう改正された場合に限り、公式となります。
 - 正規の本拠の外にある文言が、正規の定義を拡張、縮小、置換、または競合しているように見える場合は、正規の定義が支配します。可能なら、その外部文言は実施の詳細として読みます。そうできない場合、競合する文言は抵触する範囲で適用されません。
 
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### ステージング追加 — §3 独立定義
+
+*平易に言えば、独立定義は再利用できる意味上の組み立てブロックです。クラスターが一緒に満たすことを求めない限り、それ自体で成立します。*
+
+**独立定義**は、複数の定義にわたって呼び出せる再利用可能な意味上の組み立てブロックです。共有される存在論、測定、評価、遵守の構成要素を定めます。システムの振る舞い、成果、評価範囲、または遵守判定に実質的に関係するところで適用します。
+
+独立定義および半独立定義は、依存クラスター定義が明示的に求める場合を除き、他の定義との共同充足を必要としません（[第4節 — 依存クラスターの規則](#4-dependent-cluster-rules)）。[§3.1 呼び出し、充足、遵守](#31-invocation-satisfaction-and-compliance)は、独立定義が呼び出されるたびに適用されます。
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 呼び出し、充足、遵守
+
+*平易に言えば、独立定義が適用されるときは、呼び出し、追跡、完全な充足が必要です — 都合のよい部分だけを選んではなりません。*
+
+この小節には六つの項目があります。
+
+- [§3.1.1 必須の呼び出し](#311-required-invocation);
+- [§3.1.2 呼び出された定義の追跡可能性](#312-traceability-of-invoked-definitions);
+- [§3.1.3 完全な充足](#313-full-satisfaction);
+- [§3.1.4 他の定義との一貫性](#314-consistency-with-other-definitions);および
+- [§3.1.5 選択的な呼び出しと断片化は回避である](#315-selective-invocation-and-fragmentation-are-evasion)。
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 必須の呼び出し
+
+*平易に言えば、ある定義がその事案に関係するなら、それを使わなければなりません。*
+
+独立定義が遵守判定に実質的に関係する場合、その判定ではその定義を使用し、正しく適用しなければなりません。そのような定義を取り上げない、または誤って適用する遵守判定は有効ではありません。
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 呼び出された定義の追跡可能性
+
+*平易に言えば、評価で使われた定義は一部ずつ、システムが実際に行うことまで追跡可能でなければなりません。*
+
+システム評価で呼び出されるすべての独立定義は、定義の追跡可能性マッピングに明示的に記載しなければなりません（[Subcore 3-C §4 定義の追跡可能性要件](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)）。マッピングには各定義の次の構成要素を含めます。
+
+- 存在論（O）構成要素；
+- 測定（M）構成要素；
+- 評価（A）構成要素；および
+- 遵守（C）構成要素。
+
+呼び出された各独立定義について、追跡可能性マッピングは、その定義がシステムの観察可能な振る舞いおよびシステムが遵守しているかどうかと、どのようにつながるかを示さなければなりません。対象は、機能をすべて備えた実際の稼働システムであり、範囲を狭めた版または試験専用の版ではありません。
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 完全な充足
+
+*平易に言えば、定義の一部を満たすだけでは、定義を満たしたことになりません。*
+
+独立定義が呼び出されたら、システムはその四つの構成要素すべてを満たさなければなりません。すなわち、用語が何を指すか（O）、どのように測定するか（M）、どのように評価するか（A）、そして実務で何が成り立たなければならないか（C）です。[Subcore 3-A §3 定義構成要素と共同充足](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)が求めるとおり、各構成要素は一緒に満たされます。一部だけを満たすこと、または都合のよい部分だけを適用することは不遵守です。
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 他の定義との一貫性
+
+*平易に言えば、同じシステム、同じ時点、同じ条件に適用される他の定義と合わせて、一つの定義を読みます。*
+
+独立定義はそれ自体で成立しますが、孤立して適用するものではありません。同じシステムに適用される他のすべての定義と整合しなければならず、同じ機能、同じ評価条件、同じ時点で判定します。[Subcore 3-B §3 定義の誠実性と回避防止の制約](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints)および[§4 観察可能なシステムの振る舞いによる不遵守](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)がこれを求めます。
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 選択的な呼び出しと断片化は回避である
+
+*平易に言えば、有利な答えを得るために使う定義を選ぶのは回避です。システムを分割して各部分を合格させ、全体の不合格を隠すことも回避です。*
+
+選択的な呼び出し、実質的に関係する定義の省略、または遵守判定を変え、弱め、迂回する適用は回避です。また、求められる評価条件のもとでシステム全体を評価できなくするために、独立定義を使って遵守を断片化、孤立化、または再配分することも回避です。[Subcore 3-B §3 定義の誠実性と回避防止の制約](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints)および[§4 観察可能なシステムの振る舞いによる不遵守](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)がこれを規律します。
+
+---
+
 <a id="chapter-five-foundational-definitions"></a>
 # 第五章：基礎定義
 

@@ -66,6 +66,73 @@ Três regras mantêm cada termo definido em um só lugar:
   - Se esse texto usar um rótulo local ou uma abreviação, deve dizê-lo claramente. Essa formulação local não é uma nova definição. Só se torna oficial quando o lugar canônico do termo é emendado para incluí-la.
 - Se uma formulação fora do lugar canônico parecer ampliar, estreitar, substituir ou concorrer com a definição canônica, prevalece a definição canônica. Quando possível, leia a formulação externa como detalhe de implementação. Se isso não for possível, a formulação concorrente não se aplica na medida do conflito.
 
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### Adição de staging — §3 Definições independentes
+
+*Em termos simples: as definições independentes são blocos reutilizáveis. Elas se sustentam por si, a menos que um agrupamento exija que sejam cumpridas em conjunto.*
+
+As Definições independentes são blocos semânticos reutilizáveis que podem ser invocados em várias definições. Elas definem construtos compartilhados de ontologia, medição, avaliação e conformidade. Aplique-as sempre que forem materialmente relevantes para a conduta do sistema, os resultados, o escopo da avaliação ou a determinação de conformidade.
+
+Definições independentes e semindependentes não exigem cumprimento conjunto com outras definições, a menos que uma definição de agrupamento dependente o exija explicitamente ([seção 4 — Regras de agrupamentos dependentes](#4-dependent-cluster-rules)). [§3.1 Invocação, cumprimento e conformidade](#31-invocation-satisfaction-and-compliance) aplica-se sempre que uma Definição independente for invocada.
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 Invocação, cumprimento e conformidade
+
+*Em termos simples: quando uma definição independente se aplica, ela deve ser invocada, rastreada e cumprida por inteiro — sem escolher apenas as partes convenientes.*
+
+Esta subseção tem seis partes:
+
+- [§3.1.1 Invocação obrigatória](#311-required-invocation);
+- [§3.1.2 Rastreabilidade das definições invocadas](#312-traceability-of-invoked-definitions);
+- [§3.1.3 Cumprimento integral](#313-full-satisfaction);
+- [§3.1.4 Consistência com outras definições](#314-consistency-with-other-definitions); e
+- [§3.1.5 Invocação seletiva e fragmentação são evasão](#315-selective-invocation-and-fragmentation-are-evasion).
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 Invocação obrigatória
+
+*Em termos simples: se uma definição for relevante para o caso, ela precisa ser usada.*
+
+Quando uma Definição independente tiver relevância material para uma decisão de conformidade, essa decisão deve usar a definição e aplicá-la corretamente. Uma decisão de conformidade que deixe de fora tal definição, ou a aplique incorretamente, não é válida.
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 Rastreabilidade das definições invocadas
+
+*Em termos simples: cada definição usada em uma avaliação deve ser rastreável, parte por parte, ao que o sistema realmente faz.*
+
+Todas as Definições independentes invocadas na avaliação do sistema devem aparecer explicitamente nos mapeamentos de Rastreabilidade de Definições ([Subcore 3-C §4 — Requisito de rastreabilidade de definições](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)). Esses mapeamentos devem incluir cada componente da definição:
+
+- Ontológico (O);
+- Medição (M);
+- Avaliação (A); e
+- Conformidade (C).
+
+Para cada Definição independente invocada, o mapeamento de rastreabilidade deve mostrar como ela se conecta ao que se pode observar o sistema fazer e à conformidade do sistema. Deve fazê-lo para o sistema como ele realmente opera, com todas as suas funções, e não para uma versão reduzida ou apenas de teste.
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 Cumprimento integral
+
+*Em termos simples: cumprir parte de uma definição não significa cumpri-la.*
+
+Uma vez invocada uma Definição independente, o sistema deve cumprir todas as quatro partes: o que o termo é (O), como é medido (M), como é avaliado (A) e o que deve ser verdadeiro na prática (C). As partes são cumpridas em conjunto, conforme exige [Subcore 3-A §3 — Componentes da definição e satisfação conjunta](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction). Cumprir apenas algumas partes, ou aplicar apenas as que convêm, é não conformidade.
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 Consistência com outras definições
+
+*Em termos simples: uma definição é lida em conjunto com as demais que se aplicam ao mesmo sistema, ao mesmo tempo e nas mesmas condições.*
+
+Uma Definição independente se sustenta por si, mas não é aplicada isoladamente. Ela deve ser consistente com todas as outras definições aplicáveis ao mesmo sistema, avaliadas sobre as mesmas funções, nas mesmas condições de avaliação e no mesmo momento. [Subcore 3-B §3 — Integridade das definições e restrições contra evasão](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) e [§4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) exigem isso.
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 Invocação seletiva e fragmentação são evasão
+
+*Em termos simples: escolher quais definições usar para obter uma resposta mais favorável é evasão. Dividir um sistema em partes para que cada uma passe enquanto o todo falha também é evasão.*
+
+A invocação seletiva, a omissão de definições materialmente relevantes e a aplicação que altere, enfraqueça ou contorne a determinação de conformidade constituem evasão. Também constitui evasão usar Definições independentes para fragmentar, isolar ou redistribuir a conformidade de modo a impedir a avaliação do sistema completo nas condições de avaliação exigidas. [Subcore 3-B §3 — Integridade das definições e restrições contra evasão](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) e [§4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) regem essa conduta.
+
+---
+
 <a id="chapter-five-foundational-definitions"></a>
 # CAPÍTULO CINCO: DEFINIÇÕES FUNDACIONAIS
 

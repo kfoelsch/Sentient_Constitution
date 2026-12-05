@@ -110,3 +110,8 @@ Added a staging translation of pinned source §8, “Relationship to System Alig
 ### Additive translation of pinned Chapter Three definitions-home §1 — Group B
 
 Added a staging translation of pinned `core_03.000_definitions_home.md` §1, “Purpose, Role, and Scope,” to the six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#1-purpose-role-and-scope`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. The additions precede the existing §2 staging block and preserve the legacy body. They remain AI-assisted, unreviewed, partial staging text, not ready for synchronization; current §§3–7, the legacy body, headings, links, and destination-aware reconciliation remain outstanding.
+
+
+### Additive translation of pinned Chapter Three definitions-home §3 — Group B
+
+A staging translation of pinned `core_03.000_definitions_home.md` §3, “Independent Definitions,” including §3.1 and its children, is now present in all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records anchor `#3-independent-definitions`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. Legacy content remains unchanged. The source passage's “six parts” wording is retained as written although it lists five bullets. These additions are partial staging text, AI-assisted, unreviewed, and not ready for synchronization; current §§4–7 and whole-file reconciliation remain outstanding.

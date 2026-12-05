@@ -66,6 +66,67 @@ Draft provenance
   - 그런 문서가 현지 표지나 약칭을 사용하면 이를 분명히 밝혀야 한다. 그 현지 표현은 새로운 정의가 아니다. 해당 용어의 정식 본거지를 개정해 그 표현을 포함할 때에만 공식 표현이 된다.
 - 정식 본거지 밖의 문구가 정식 정의를 넓히거나 좁히거나 대체하거나 경쟁하는 것처럼 보이면 정식 정의가 우선한다. 가능하면 그 밖의 문구를 이행 세부사항으로 읽는다. 그렇게 할 수 없다면 충돌하는 문구는 충돌하는 범위에서 적용되지 않는다.
 
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### 스테이징 추가 — §3 독립 정의
+
+*쉽게 말해: 독립 정의는 여러 번 사용할 수 있는 구성 요소다. 클러스터가 함께 충족하라고 요구하지 않는 한 자체적으로 성립한다.*
+
+독립 정의는 여러 정의에서 호출할 수 있는 재사용 가능한 의미 구성 요소다. 이는 공유된 존재론, 측정, 평가 및 준수 구성 개념을 정한다. 시스템의 행태, 결과, 평가 범위 또는 준수 판정과 실질적으로 관련되는 모든 곳에 적용한다.
+
+독립 정의와 준독립 정의는 종속 클러스터 정의가 명시적으로 요구하지 않는 한 다른 정의와 공동 충족을 요구하지 않는다 ([§4 — 종속 클러스터 규칙](#4-dependent-cluster-rules)). [§3.1 호출, 충족 및 준수](#31-invocation-satisfaction-and-compliance)는 독립 정의가 호출될 때마다 적용된다.
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 호출, 충족 및 준수
+*쉽게 말해: 독립 정의가 적용되면 호출하고, 추적 가능하게 하며, 전부 충족해야 한다. 편리한 부분만 골라서는 안 된다.*
+
+이 하위 절은 여섯 부분으로 구성된다:
+
+- [§3.1.1 필수 호출](#311-required-invocation);
+- [§3.1.2 호출된 정의의 추적 가능성](#312-traceability-of-invoked-definitions);
+- [§3.1.3 완전한 충족](#313-full-satisfaction);
+- [§3.1.4 다른 정의와의 일관성](#314-consistency-with-other-definitions); 및
+- [§3.1.5 선택적 호출과 파편화는 회피다](#315-selective-invocation-and-fragmentation-are-evasion).
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 필수 호출
+*쉽게 말해: 어떤 정의가 사안에 중요하다면 사용해야 한다.*
+
+독립 정의가 준수 결정에 실질적으로 영향을 미치는 경우, 그 결정은 해당 정의를 사용하고 올바르게 적용해야 한다. 그러한 정의를 누락하거나 잘못 적용한 준수 결정은 유효하지 않다.
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 호출된 정의의 추적 가능성
+*쉽게 말해: 평가에서 사용하는 모든 정의는 시스템의 실제 행위와 각 부분별로 연결되어 추적 가능해야 한다.*
+
+시스템 평가에서 호출된 모든 독립 정의는 [정의 추적성 매핑](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)에 명시적으로 포함되어야 한다. 이 매핑에는 각 정의의 다음 구성요소가 포함되어야 한다:
+
+- 존재론적 (O) 구성요소;
+- 측정 (M) 구성요소;
+- 평가 (A) 구성요소; 및
+- 준수 (C) 구성요소.
+
+호출된 각 독립 정의에 대해, 추적성 매핑은 해당 정의가 시스템에서 관찰할 수 있는 행위 및 시스템의 준수 여부와 어떻게 연결되는지 보여야 한다. 시스템의 기능을 축소하거나 시험 전용 버전으로 바꾸지 말고, 실제로 작동하는 시스템 전체에 대해 이를 보여야 한다.
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 완전한 충족
+*쉽게 말해: 정의의 일부를 충족하는 것은 정의를 충족하는 것이 아니다.*
+
+독립 정의가 호출되면 시스템은 네 부분 모두를 충족해야 한다: 용어가 무엇인지 (O), 어떻게 측정되는지 (M), 어떻게 평가되는지 (A), 그리고 실제로 무엇이 성립해야 하는지 (C). [Subcore 3-A §3 정의 구성요소와 공동 충족](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)이 요구하듯 네 부분은 함께 충족된다. 일부만 충족하거나 자신에게 맞는 부분만 적용하는 것은 불준수다.
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 다른 정의와의 일관성
+*쉽게 말해: 하나의 정의는 같은 시스템, 같은 시점, 같은 조건에 적용되는 다른 정의들과 함께 읽는다.*
+
+독립 정의는 자체적으로 성립하지만 고립되어 적용되지는 않는다. 동일한 평가 조건과 동일한 시점에서 동일한 기능을 기준으로 판단할 때, 같은 시스템에 적용되는 다른 모든 정의와 일치해야 한다. [Subcore 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) 및 [§4 관찰 가능한 시스템 행태로부터의 불준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)가 이를 요구한다.
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 선택적 호출과 파편화는 회피다
+*쉽게 말해: 더 나은 답을 얻으려고 사용할 정의를 고르는 것은 회피다. 전체는 실패하는데 각 조각은 통과하도록 시스템을 나누는 것도 회피다.*
+
+선택적 호출, 실질적으로 관련된 정의의 누락, 준수 판정을 바꾸거나 약화하거나 우회하는 적용은 회피다. 독립 정의를 이용해 필요한 평가 조건에서 전체 시스템을 평가하지 못하도록 준수 여부를 파편화하거나, 고립시키거나, 재분배하는 것도 회피다. 그러한 행위에는 [Subcore 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) 및 [§4 관찰 가능한 시스템 행태로부터의 불준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)가 적용된다.
+
+---
+
 <a id="chapter-five-foundational-definitions"></a>
 # 제5장: 기초 정의
 

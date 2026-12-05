@@ -66,6 +66,73 @@ Tiga aturan menjaga setiap istilah terdefinisi tetap di satu tempat:
   - Jika teks itu memakai label lokal atau singkatan, teks tersebut harus menyatakannya dengan jelas. Rumusan lokal itu bukan definisi baru. Rumusan tersebut menjadi resmi hanya jika rumah kanonik istilah itu diamendemen untuk memasukkannya.
 - Jika rumusan di luar rumah kanonik tampak memperluas, mempersempit, mengganti, atau bersaing dengan definisi kanonik, definisi kanonik yang berlaku. Jika memungkinkan, baca rumusan luar itu sebagai rincian implementasi. Jika tidak, rumusan yang bersaing tidak berlaku sejauh terdapat konflik.
 
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### Tambahan staging — §3 Definisi Mandiri
+
+*Dalam bahasa sederhana: definisi mandiri adalah blok bangunan yang dapat digunakan kembali. Definisi ini berdiri sendiri, kecuali suatu klaster mewajibkan definisi-definisi itu dipenuhi bersama.*
+
+**Definisi Mandiri** adalah blok bangunan semantik yang dapat digunakan dalam berbagai definisi. Definisi ini menetapkan konstruksi ontologis, pengukuran, penilaian, dan kepatuhan yang dipakai bersama. Terapkan definisi tersebut di mana pun definisi itu relevan secara material bagi perilaku sistem, hasil, cakupan evaluasi, atau penentuan kepatuhan.
+
+Definisi Mandiri dan Semi-Mandiri tidak mensyaratkan pemenuhan bersama dengan definisi lain, kecuali definisi Klaster Dependen secara tegas mewajibkannya ([bagian 4 — Aturan Klaster Dependen](#4-dependent-cluster-rules)). [§3.1 Pemanggilan, Pemenuhan, dan Kepatuhan](#31-invocation-satisfaction-and-compliance) berlaku setiap kali suatu Definisi Mandiri dipanggil.
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 Pemanggilan, Pemenuhan, dan Kepatuhan
+
+*Dalam bahasa sederhana: ketika suatu definisi mandiri berlaku, definisi itu harus dipanggil, ditelusuri, dan dipenuhi sepenuhnya — tidak boleh memilih bagian yang nyaman saja.*
+
+Subbagian ini memiliki enam bagian:
+
+- [§3.1.1 Pemanggilan yang Diwajibkan](#311-required-invocation);
+- [§3.1.2 Ketertelusuran Definisi yang Dipanggil](#312-traceability-of-invoked-definitions);
+- [§3.1.3 Pemenuhan Penuh](#313-full-satisfaction);
+- [§3.1.4 Konsistensi dengan Definisi Lain](#314-consistency-with-other-definitions); dan
+- [§3.1.5 Pemanggilan Selektif dan Fragmentasi adalah Pengelakan](#315-selective-invocation-and-fragmentation-are-evasion).
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 Pemanggilan yang Diwajibkan
+
+*Dalam bahasa sederhana: jika suatu definisi penting bagi perkara, definisi itu harus digunakan.*
+
+Jika suatu Definisi Mandiri secara material berpengaruh pada keputusan kepatuhan, keputusan itu harus menggunakan definisi tersebut dan menerapkannya dengan benar. Keputusan kepatuhan yang mengabaikan definisi yang demikian atau menerapkannya secara keliru tidak sah.
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 Ketertelusuran Definisi yang Dipanggil
+
+*Dalam bahasa sederhana: setiap definisi yang digunakan dalam evaluasi harus dapat ditelusuri, bagian demi bagian, hingga apa yang benar-benar dilakukan sistem.*
+
+Semua Definisi Mandiri yang dipanggil dalam evaluasi sistem harus dicantumkan secara tegas dalam pemetaan Ketertelusuran Definisi ([Subcore 3-C §4 Persyaratan Ketertelusuran Definisi](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)). Pemetaan tersebut harus mencakup setiap komponen definisi:
+
+- Ontologis (O);
+- Pengukuran (M);
+- Penilaian (A); dan
+- Kepatuhan (C).
+
+Untuk setiap Definisi Mandiri yang dipanggil, pemetaan ketertelusuran harus menunjukkan hubungan definisi itu dengan hal-hal yang dapat diamati dilakukan sistem dan dengan penentuan apakah sistem mematuhi aturan. Pemetaan tersebut harus menggambarkan sistem sebagaimana benar-benar dijalankan, dengan seluruh fungsinya, bukan versi yang dipersempit atau hanya untuk pengujian.
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 Pemenuhan Penuh
+
+*Dalam bahasa sederhana: memenuhi sebagian dari suatu definisi bukan berarti memenuhinya.*
+
+Setelah suatu Definisi Mandiri dipanggil, sistem harus memenuhi keempat komponennya: apa arti istilah itu (O), bagaimana istilah itu diukur (M), bagaimana istilah itu dinilai (A), dan apa yang harus benar dalam praktik (C). Keempat komponen itu dipenuhi bersama, sebagaimana diwajibkan [Subcore 3-A §3 Komponen Definisi dan Pemenuhan Bersama](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction). Memenuhi hanya sebagian komponen, atau hanya menerapkan bagian yang menguntungkan, merupakan ketidakpatuhan.
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 Konsistensi dengan Definisi Lain
+
+*Dalam bahasa sederhana: suatu definisi dibaca bersama definisi lain yang berlaku bagi sistem yang sama, pada waktu yang sama, dan dalam kondisi yang sama.*
+
+Definisi Mandiri berdiri sendiri, tetapi tidak diterapkan secara terpisah. Definisi tersebut harus selaras dengan setiap definisi lain yang berlaku bagi sistem yang sama, dinilai atas fungsi yang sama, dalam kondisi evaluasi yang sama, dan pada titik waktu yang sama. [Subcore 3-B §3 Batasan Integritas Definisi dan Anti-Pengelakan](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) dan [§4 Ketidakpatuhan dari Perilaku Sistem yang Dapat Diamati](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) mewajibkan hal ini.
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 Pemanggilan Selektif dan Fragmentasi adalah Pengelakan
+
+*Dalam bahasa sederhana: memilih definisi yang akan digunakan demi memperoleh jawaban yang lebih menguntungkan adalah pengelakan. Begitu pula memecah sistem menjadi bagian-bagian agar tiap bagian lolos sementara keseluruhannya gagal.*
+
+Pemanggilan selektif, penghilangan definisi yang relevan secara material, dan penerapan yang mengubah, melemahkan, atau menghindari penentuan kepatuhan merupakan pengelakan. Demikian pula penggunaan Definisi Mandiri untuk memecah, mengisolasi, atau mendistribusikan ulang kepatuhan sehingga menghalangi evaluasi sistem secara menyeluruh dalam kondisi penilaian yang diwajibkan. [Subcore 3-B §3 Batasan Integritas Definisi dan Anti-Pengelakan](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) dan [§4 Ketidakpatuhan dari Perilaku Sistem yang Dapat Diamati](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) mengatur tindakan tersebut.
+
+---
+
 <a id="chapter-five-foundational-definitions"></a>
 # BAB LIMA: DEFINISI FONDASIONAL
 
