@@ -4767,7 +4767,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Eighteen §4.5 Special locks.
-  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [What counts as a successor](core_04.015_rights_part_c.md#what-counts-as-a-successor)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
+  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
 - **How to measure and assess**
   - **Primary measure:** The Violation Axis and Accountability and Timeliness measurement families, based on verified violation findings.
 

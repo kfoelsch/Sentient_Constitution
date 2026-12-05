@@ -809,13 +809,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 **Successors:**
 
-- <a id="what-counts-as-a-successor"></a>**What counts as a successor:** an Operating Party shown on verified facts to meet at least one of these. For a lock on the Operating Party itself, only the first applies.
-  - **It carries on the locked authority:** it serves one or more of the same functions or protected subjects as the institution or enterprise the lock concerns, and takes over any material part of its assets, dependents, staff, data, contracts, or control.
-  - **It is held open for the sentient:** it is arranged so that the sentient can direct it now or take authority in it later, such as by a nominee, option, veto, appointment right, debt, or promise, and that authority is within the lock's gated pathway.
-- **What is not enough:** being in the same trade or field, or hiring former colleagues, by itself. Where the locked sentient has no authority and no arrangement to gain any, one that a forum order creates or approves, an arm's-length buyer, and a workers' cooperative formed by the workers are not successors.
-- **Forming one despite the lock:** this is evasion of the lock, with the consequences in [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). The successor is not closed for that reason.
-- **Forming one before the lock:** forming a successor after the sentient has notice of the case that leads to the lock counts as forming it despite the lock, once the lock attaches.
-- **Helping a locked sentient form one:** anyone who knowingly forms a successor for a locked sentient evades the lock too. So does anyone who forms one for the sentient knowing of the case that leads to the lock, once the lock attaches.
+- <a id="what-counts-as-a-successor"></a>**What counts as a successor:** as [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors) states, including what is not enough and who evades a lock by forming one.
 
 **Protections on all three gates:**
 
