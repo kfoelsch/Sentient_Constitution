@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **321** registry terms carry a source gloss.
+Coverage: **0** of **322** registry terms carry a source gloss.
 
 ## Start here
 
@@ -246,6 +246,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Pilot | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#pilot) |
 | Portfolio | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#portfolio) |
 | Press and Journalistic Activity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#press-and-journalistic-activity) |
+| Primary Role | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#primary-role) |
 | Primary-Stakes Routing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#primary-stakes-routing) |
 | Privacy (Informational) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#privacy-informational) |
 | Procedural Fairness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#procedural-fairness) |
