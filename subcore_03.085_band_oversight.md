@@ -632,7 +632,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
       - Material when: the Operating Party's activity, alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, or lock in a state that cannot practically be reversed; or it creates a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
       - Not material: effects that stay local, bounded, and reversible.
-      - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Safeguards*), **Article XX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+      - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Out of scope:**
     - The scaling of duties to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality).
     - The duties themselves, which stay with their owners above.

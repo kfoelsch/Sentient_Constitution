@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T02:39:02+00:00",
+  "generated_at": "2026-12-06T03:22:22+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -315,9 +315,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1682,
+      "total_lines": 1697,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1682,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1697,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":100,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":101,"line_end":449,"anchor":null},
@@ -339,13 +339,15 @@
         {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1140,"line_end":1193,"anchor":null},
         {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1194,"line_end":1238,"anchor":null},
         {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1239,"line_end":1280,"anchor":null},
-        {"header":"Article XV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":1281,"line_end":1682,"anchor":null},
-        {"header":"Article XV-A: Non-Capture Safeguards","level":4,"line_start":1340,"line_end":1455,"anchor":null},
-        {"header":"Article XV-B: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1456,"line_end":1535,"anchor":null},
-        {"header":"Article XV-C: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1536,"line_end":1565,"anchor":null},
-        {"header":"Article XV-D: Funding Integrity","level":4,"line_start":1566,"line_end":1588,"anchor":null},
-        {"header":"Article XV-E: Authentic Voices and System-Mediated Influence","level":4,"line_start":1589,"line_end":1627,"anchor":null},
-        {"header":"Article XV-F: Oath of Office","level":4,"line_start":1628,"line_end":1682,"anchor":null}
+        {"header":"Article XV: Non-Capture, Influence, and Anti-Corruption Safeguards","level":3,"line_start":1281,"line_end":1697,"anchor":null},
+        {"header":"Article XV-A: Non-Capture Structure","level":4,"line_start":1342,"line_end":1407,"anchor":null},
+        {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1408,"line_end":1439,"anchor":null},
+        {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1440,"line_end":1470,"anchor":null},
+        {"header":"Article XV-D: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1471,"line_end":1550,"anchor":null},
+        {"header":"Article XV-E: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1551,"line_end":1580,"anchor":null},
+        {"header":"Article XV-F: Funding Integrity","level":4,"line_start":1581,"line_end":1603,"anchor":null},
+        {"header":"Article XV-G: Authentic Voices and System-Mediated Influence","level":4,"line_start":1604,"line_end":1642,"anchor":null},
+        {"header":"Article XV-H: Oath of Office","level":4,"line_start":1643,"line_end":1697,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
@@ -1542,13 +1544,14 @@
       ]
     },
     "subcore_04.060_integrity_triggers_gifts_funding.md": {
-      "total_lines": 115,
+      "total_lines": 133,
       "sections": [
-        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS, GIFTS, AND FUNDING","level":1,"line_start":2,"line_end":115,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":23,"line_end":46,"anchor":null},
-        {"header":"3. Integrity Trigger Categories","level":3,"line_start":47,"line_end":78,"anchor":"#3-integrity-trigger-categories"},
-        {"header":"4. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":79,"line_end":115,"anchor":"#4-gifts-apparent-conflicts-and-funding-integrity"}
+        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS, GIFTS, AND FUNDING","level":1,"line_start":2,"line_end":133,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":28,"anchor":null},
+        {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":29,"line_end":52,"anchor":null},
+        {"header":"3. Integrity Trigger Categories","level":3,"line_start":53,"line_end":84,"anchor":"#3-integrity-trigger-categories"},
+        {"header":"4. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":85,"line_end":117,"anchor":"#4-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"5. Recusal Failures and Review Routing","level":3,"line_start":118,"line_end":133,"anchor":"#5-recusal-failures-and-review-routing"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {

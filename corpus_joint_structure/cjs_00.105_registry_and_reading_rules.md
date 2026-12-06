@@ -364,7 +364,7 @@ The two extensions are different rules in different owners. Neither stands in fo
 | **Watch period** | period | Keeping a matter open after a verified resolution to see whether it holds | [CI-12.210 §3](../corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-3-notice-response-and-resolution) (*Notice, Response, and Resolution*) |
 | **Order term** | term | The life of a contraction order | [CI-19.205 §2](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-2-contraction-order) (*Contraction Order*) |
 | **Host replacement window** | window | Time for members to adopt another host after a host fails | [CI-21.205 §7](../corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice) (*Practice License, Practice Clearance, and Joint Professional Practice*) |
-| **Cooling-off period** | period | The gap before a former member, panelist, or staff member may take an influence role | [Article XV-C](../core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) |
+| **Cooling-off period** | period | The gap before a former member, panelist, or staff member may take an influence role | [Article XV-E](../core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) |
 
 **D. Records and phasing**
 

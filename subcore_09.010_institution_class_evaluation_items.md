@@ -40,7 +40,7 @@ An Institution decides a great deal for those who depend on it, and it has every
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*).
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
 
 <a id="3-institution-class-factors"></a>
 ### 3. Institution Class Factors

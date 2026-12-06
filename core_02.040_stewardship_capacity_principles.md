@@ -747,7 +747,7 @@ This principle does not:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **timeliness** leg (capacity exists when it is needed);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (competence stays within reach);
   - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
-  - [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+  - [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - Downstream: [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*emergency succession*); [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 </details>
 
@@ -778,7 +778,7 @@ This principle does not:
 
 - **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capacity emergency under the escalation chain, or a breakdown that the institution's class repair window covers. It ends when the capacity is restored.
 - **Fit for the role:** a called-in member meets the current competency and recency the role requires under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), or works under the supervision those rules allow.
-- **Conflicts still apply:** conflict-of-interest and cooling-off rules under [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) apply to each call. A member who has since worked for, or holds a stake in, a party to the matter does not serve on it.
+- **Conflicts still apply:** conflict-of-interest and cooling-off rules under [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) apply to each call. A member who has since worked for, or holds a stake in, a party to the matter does not serve on it.
 - **Fair pay:** a called-in member is paid fairly for the work, at no less than the rate of the role.
 - **Recorded:** each call, and each seat a called-in member fills, is recorded with the emergency it serves, and is open to challenge like any other seat.
 

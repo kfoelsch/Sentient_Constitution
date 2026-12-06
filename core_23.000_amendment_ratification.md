@@ -157,7 +157,7 @@ Every such change follows this chapter in full, including heightened review unde
   - [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)and [§6.2](core_21.000_governance.md#62-records-gates-and-method-neutrality) (27.000 §6.2) electorate and records;
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)Tier C outer bound;
   - [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names);
-  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
+  - [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
 </details>
 
 <br>
@@ -184,7 +184,7 @@ The **Constitutional Forum** takes up a proposal for determination when it has a
 Sign-off is counted from the electorate record published under [Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality), by a party independent of the proposers.
 - Each distinct subject signs once, as with one subject, one vote under **Chapter Twenty-One §6.1** (*Entitlement and Eligibility*).
 - Creating sentients, or inducing branches to elect to be distinct, in order to reach the share is non-compliant conduct by the creator.
-- Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XV-B** (*Influence-Contact and Lobbying Boundaries*).
+- Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XV-D** (*Influence-Contact and Lobbying Boundaries*).
 
 ##### 3.2.4 Counting a Forum or Steward Majority
 

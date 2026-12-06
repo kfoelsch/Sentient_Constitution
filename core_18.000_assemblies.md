@@ -76,7 +76,7 @@ General rules and budgets bind everyone, so they must be made in the open by a b
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
   - [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
-  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+  - [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
 <a id="3-what-assemblies-decide"></a>
 ### 3. What Assemblies Decide
@@ -128,7 +128,7 @@ Every assembly decides by these rules:
   - acting on a matter outside the tier's published list under section 4.
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
-- **Contact:** members are covered by [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
+- **Contact:** members are covered by [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
 
 <a id="6-executives"></a>
 ### 6. Executives
@@ -248,7 +248,7 @@ The bonds a member receives as pay are held on these terms:
 - **Locked:** they cannot be sold, transferred, or pledged as security until the **bond lock period** has passed, which is ten years from the day the member leaves office. On a member's death they pass to the heirs on the same terms.
 - **No hedging:** neither the member nor anyone in the member's household may sell short, insure, or otherwise offset the value of the polity's debt. Doing so is a violation, answered for under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
 - **No better treatment:** if the polity's debt is restructured or not paid in full, members' bonds bear at least the same loss as every other holder's, never less.
-- **A permitted stake:** holding these bonds is not a conflict of interest under [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Any other holding of the polity's debt by a member is governed by that sub-Article as usual.
+- **A permitted stake:** holding these bonds is not a conflict of interest under [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Any other holding of the polity's debt by a member is governed by that sub-Article as usual.
 
 <a id="103-the-outcome-part"></a>
 #### 10.3 The Outcome Part

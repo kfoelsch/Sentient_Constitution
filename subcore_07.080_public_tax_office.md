@@ -78,7 +78,7 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 
 - **Not under the executive:** no executive or minister directs the office's assessments, collection, forecasts, or certified figures.
 - **No pay by results:** Subcore 18-A §5.1 (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.
-- **No stake:** no decision-maker or senior staff member may advise taxpayers on tax, or hold a [material stake](core_00.000_preamble.md#material-stake) in a firm that does, during their term and the cooling-off period of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- **No stake:** no decision-maker or senior staff member may advise taxpayers on tax, or hold a [material stake](core_00.000_preamble.md#material-stake) in a firm that does, during their term and the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **Competency gate:** the gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
 - **No removal for a forecast:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A forecast or a certified figure that an assembly or executive dislikes is never a cause.
 

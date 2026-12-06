@@ -808,7 +808,7 @@ This rule fills the attachment fields as follows:
 **What the lock closes, and when:**
 
 - **Gated pathway:** the [Influence Pathway](subcore_03.070_band_accountability.md#influence-pathway), closed in one of two forms:
-  - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
+  - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
   - **No-contact lock:** also closes recorded contact with the bodies, office-holders, or systems it names. The sentient can still file on the matter's open Forum Case Record, and the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) stay in place.
 - **Finding:** a verified violation finding in which the sentient's use of an influence route was part of the violation.
 - **Choosing the form:** the on-record-only lock is the default. The no-contact lock applies only where an on-record-only lock could not contain the risk ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)). The Violation Axis slot does not decide the form.

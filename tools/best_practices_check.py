@@ -90,7 +90,7 @@ REVIEWS = [
     DomainReview(
         domain="Conflict integrity, anti-corruption, and anti-capture",
         external_sections="OECD Integrity 4/10/11; ISO 37001/37301 by analogy",
-        internal_anchor="SC Ch 1 sec. 7.2; Arts XIV-D, XV-D, XXVI; Ch 11; CI-6.210, CI-4.215, CI-12.210",
+        internal_anchor="SC Ch 1 sec. 7.2; Arts XIV-D, XV-F, XXVI; Ch 11; CI-6.210, CI-4.215, CI-12.210",
         design=2,
         operationalization=2,
         evidence=1,
@@ -165,7 +165,7 @@ REVIEWS = [
     DomainReview(
         domain="Remedy, redress, contestability, and restorative closure",
         external_sections="OHCHR III; OECD 2023 II; OECD Integrity 11/13",
-        internal_anchor="Arts XV-B, XVII, XX-B, XXVII, XXVIII; Ch 9; CI-16.205, CI-12.210; CS-4.320",
+        internal_anchor="Arts XV-D, XVII, XX-B, XXVII, XXVIII; Ch 9; CI-16.205, CI-12.210; CS-4.320",
         design=3,
         operationalization=2,
         evidence=2,

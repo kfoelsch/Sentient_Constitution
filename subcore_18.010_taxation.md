@@ -48,7 +48,7 @@ A tax is the most common way a polity takes something from the sentients it serv
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
   - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*);
   - [Article VI-D](core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*);
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
   - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 
 <a id="3-tests-every-tax-must-pass"></a>

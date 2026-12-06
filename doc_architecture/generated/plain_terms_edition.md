@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **491** of **771** headings carry a gloss (64%).
+Coverage: **493** of **773** headings carry a gloss (64%).
 
 ## Contents
 
@@ -21,7 +21,7 @@ Coverage: **491** of **771** headings carry a gloss (64%).
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.015_rights_part_c.md` (27/29 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.015_rights_part_c.md` (29/31 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_d.md` (34/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_e.md` (31/33 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_f.md` (13/15 glossed)
@@ -1556,7 +1556,7 @@ when participation boundaries matter to **sentients** or **affected** **parties*
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md) · 27/29 headings glossed
+Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md) · 29/31 headings glossed
 
 #### Part C: Expression, Association, and Institutions
 
@@ -1690,41 +1690,53 @@ roles must carry real responsibility, not just titles — and anyone facing a ma
 
 [Source](../../core_04.015_rights_part_c.md#article-xv-non-capture-influence-and-anti-corruption-safeguards)
 
-##### Article XV-A: Non-Capture Safeguards
+##### Article XV-A: Non-Capture Structure
 
-every body that makes decisions for others must be built so no single group can quietly take it over. Members disclose conflicts and step aside when compromised; nobody rigs vacancies or rotations; outsiders check the body regularly; and members can be removed for real cause but never as punishment for disagreeing. Keeping key duties in separate hands is one of the main defenses.
+every body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No body is the only judge of whether its own member should have stepped aside.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards)
+[Source](../../core_04.015_rights_part_c.md#article-xv-a-non-capture-structure)
 
-##### Article XV-B: Influence-Contact and Lobbying Boundaries
+##### Article XV-B: Procedural Integrity and External Review
 
-**Article XV-B** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XV-C** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XV-E** (*Authentic Voices and System-Mediated Influence*).
+nobody may rig vacancies, rotations, or recusals to stall a body or control it quietly, and outsiders check every covered body regularly.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-b-influence-contact-and-lobbying-boundaries)
+[Source](../../core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review)
 
-##### Article XV-C: Conflicts of Interest, Gifts, and Benefits
+##### Article XV-C: Removal for Cause and Revalidation
+
+members can be removed for real cause, through fair process, but never as punishment for disagreeing or to stop a review. The design of every covered body is checked again from time to time.
+
+[Source](../../core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)
+
+##### Article XV-D: Influence-Contact and Lobbying Boundaries
+
+**Article XV-D** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XV-G** (*Authentic Voices and System-Mediated Influence*).
+
+[Source](../../core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries)
+
+##### Article XV-E: Conflicts of Interest, Gifts, and Benefits
 
 members step aside when a fair-minded observer would doubt them, even without proof of bias, they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits)
+[Source](../../core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits)
 
-##### Article XV-D: Funding Integrity
+##### Article XV-F: Funding Integrity
 
 money can keep a deciding body running. It must never decide what the body decides.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-d-funding-integrity)
+[Source](../../core_04.015_rights_part_c.md#article-xv-f-funding-integrity)
 
-##### Article XV-E: Authentic Voices and System-Mediated Influence
+##### Article XV-G: Authentic Voices and System-Mediated Influence
 
 a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and no one may try to steer the system a body uses to sort or summarize what it receives.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-e-authentic-voices-and-system-mediated-influence)
+[Source](../../core_04.015_rights_part_c.md#article-xv-g-authentic-voices-and-system-mediated-influence)
 
-##### Article XV-F: Oath of Office
+##### Article XV-H: Oath of Office
 
 everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. A system cannot take the oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-f-oath-of-office)
+[Source](../../core_04.015_rights_part_c.md#article-xv-h-oath-of-office)
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
@@ -2126,13 +2138,13 @@ if a ruling affects you, you can ask a different body to look at it again — no
 
 ##### Article XXVIII-C: Constitutional Forum Independence and External Review
 
-the general rules against capture in [**Article XV-A** (*Non-Capture Safeguards*)](../../core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.
+the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.
 
 [Source](../../core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review)
 
 ##### Article XXVIII-D: Removal for Cause and Non-Entrenchment
 
-**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-A** (*Non-Capture Safeguards*)](../../core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.
+**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](../../core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.
 
 [Source](../../core_04.030_rights_part_e.md#article-xxviii-d-removal-for-cause-and-non-entrenchment)
 

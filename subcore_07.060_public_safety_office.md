@@ -90,7 +90,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 **Apart from those it records:**
 
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose incidents the office is recording.
-- **After leaving:** the cooling-off period of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
+- **After leaving:** the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
 - **Not paid by those it records:** no part of the office's funding comes from fees, charges, or gifts from a body whose incidents it records.
 
 **Seats and removal:**

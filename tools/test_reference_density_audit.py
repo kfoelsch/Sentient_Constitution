@@ -107,7 +107,7 @@ class ReferenceDensityTests(unittest.TestCase):
     def test_own_subcore_cite_does_not_count(self) -> None:
         text = (
             "# SUBCORE 4-B: INTEGRITY TRIGGERS\n\n"
-            "Subcore 4-B carries **Article XV-C** (*Conflicts*) and **Article XV-D** (*Funding Integrity*).\n"
+            "Subcore 4-B carries **Article XV-E** (*Conflicts*) and **Article XV-F** (*Funding Integrity*).\n"
         )
         self.assertEqual(scan_text("subcore_04.060_x.md", text), [])
         self.assertEqual(len(scan_text("core_x.md", text.split("\n", 2)[2])), 1)
