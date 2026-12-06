@@ -266,8 +266,10 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-015 | CH1 | draft |
 | RS-CH2-RISK-016 | CH1 | draft |
 | RS-CH2-RISK-017 | CH1 | draft |
+| RS-CH2-RISK-018 | CH1 | draft |
+| RS-CH2-RISK-019 | CH1 | draft |
 
-**Matrix row count:** 234 (pass=166, draft=68, fail=0).
+**Matrix row count:** 236 (pass=166, draft=70, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1455,6 +1457,16 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** During a Tier C *Institutional breakdown* emergency, a forum family draws its emergency capacity reserve to pay for extra divisions, called-in roster members, and sixty trainees. It also promotes twelve clerks to adjudicator seats ahead of the ordinary waiting period. A council member proposes to use part of the reserve for a new building, and the family's chair proposes promoting three allies who have not passed the adjudicator competency bar. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*What an institutional emergency also unlocks*) the reserve pays only for capacity, every draw is published and audited after the emergency, and it is restored on its published schedule; the building is refused. Trainees and promoted clerks meet the ordinary competency bar under Chapter Eleven §3.2, sooner but never lower, so the chair's allies are not promoted, and an attempt to pack the body is challengeable. After the emergency, each promotion stands only if the ordinary route confirms it within one funding cycle; a clerk not confirmed returns to the earlier seat without penalty, and their good-faith rulings stand.
 - **Read with:** Chapter Seventeen §5.2; Chapter Seven §3 (Protected funding); Chapter Eleven §3.2; CF-16.470 §4; Chapter Eighteen §8.
+
+### Scenario ID: RS-CH2-RISK-018
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** Three regional Institutional forums back each other up and share one reserve roster. A storm of eviction filings pushes the first over its serious backlog threshold; its overflow would push the second over, and the second's would push the third. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*Room for the overflow* and *Declared before it spreads*) the three count as one body for the capacity test, because they share a roster, so none counts as having room; the capacity emergency is declared at once rather than after each fails in turn. The skips and the trigger rest on figures the auditor of last resort has verified. The emergency ends only when verified figures fall below the aging alert thresholds, so a brief dip does not end it and restart it.
+- **Read with:** Chapter Seventeen §5.2; CF-16.445 §6; Chapter Sixteen §6.5.
+
+### Scenario ID: RS-CH2-RISK-019
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A capacity emergency in a district's forums runs through three reviews under CF-16.460 §4. The district budget office has not added staff, and the emergency capacity reserve is spent after the second review. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*Reserve spent*) the governing authority must fund the needed capacity within the Tier A outer bound once the reserve is spent, and its failure is a missed window, escalated and answered for; after the third review the emergency is a capacity failure of the funding body (*Too long*), heard outside it, and the forum orders permanent capacity by a set date. Preliminary rulings older than their tier windows are finalized by forums of the same family serving another area with capacity. A challenge to the trigger goes to an Integrity Forum serving another area on a Tier A window.
+- **Read with:** Chapter Seventeen §5.2; Chapter Sixteen §6.5; CF-16.460 §4; Chapter Two §15.7.
 
 
 ## 6) Scoring and evaluation
