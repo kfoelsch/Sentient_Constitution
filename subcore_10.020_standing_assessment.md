@@ -59,7 +59,9 @@ Chapter Ten is the constitutional owner of **the verified factual record (Questi
 
 **Role:** The chapter produces the verified Standing Record that the rest of the pipeline takes as fixed:
 
-- [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures it (Question 2), and Chapter Sixteen decides what follows (Question 3), with review limited to the anti-constitutional-misconduct designation in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) for qualifying Violation Axis slot 7 to 9 findings.
+- [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures it (Question 2).
+- Subcore 10-F decides what follows (Question 3).
+- Review is limited to the anti-constitutional-misconduct designation in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) for qualifying Violation Axis slot 7 to 9 findings.
 - Certification outcomes reach it only as verified inputs, through the gate in **Chapter Eight section 6** and **Chapter Nine section 6**.
 - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)'s four-seat rule is applied to Standing Records in **section 7**.
 
@@ -75,7 +77,7 @@ Chapter Ten is the constitutional owner of **the verified factual record (Questi
 Chapter scope for the standing frame itself, including what it does not measure, is stated in **section 3.1**. The chapter leaves:
 
 - how good or bad a verified fact was (Question 2) to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it);
-- what follows to [Subcore 10-F — Chapters Sixteen through Nineteen](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
+- what follows to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
 - forum supervision of Standing Records to [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (**section 4.7**, *Forum Boundary*).
 
 
@@ -506,7 +508,7 @@ Privacy, confidentiality, or the opacity of a system's internals does not exempt
 
 ##### 6.1.4 Additional Fields for Contribution Standing Records
 
-A contribution Standing Record also states its Question 2 contribution measurement and, where contribution is shared, how credit was allocated, counting less-visible support work. Any later Chapter Sixteen standing effect must rest on the measurement recorded there. The fields in full are in [Subcore 10-A §4.2 Additional Fields for Contribution Standing Records](subcore_10.010_standing_record_event_types_fields_custody.md#42-additional-fields-for-contribution-standing-records).
+A contribution Standing Record also states its Question 2 contribution measurement and, where contribution is shared, how credit was allocated, counting less-visible support work. Any later Subcore 10-F standing effect must rest on the measurement recorded there. The fields in full are in [Subcore 10-A §4.2 Additional Fields for Contribution Standing Records](subcore_10.010_standing_record_event_types_fields_custody.md#42-additional-fields-for-contribution-standing-records).
 
 <a id="615-additional-fields-for-violation-standing-records"></a>
 

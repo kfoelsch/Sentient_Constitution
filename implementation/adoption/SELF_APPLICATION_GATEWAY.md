@@ -25,7 +25,7 @@ This gateway does **not**:
 
 - Count as [Chapter Twenty-Three](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption or [Chapter Twenty-Five](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation
 - Bind other parties, systems the declarant does not control, or non-consenting sentients
-- Create a Chapter Fourteen Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
+- Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
 - Let informal “we kind of follow it” practice claim constitutional protection while dodging matching obligations
 - Authorize self-appointment or self-certification ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
 - Replace operator adoption for systems under an operator’s authority
@@ -134,7 +134,7 @@ Required on every sitting:
 4. **Shared screen.** Human operators take the same items. An AI-only run is not a shared-standard showing.
 5. **No parallel stack.** Do not invent an AI-only morals overlay as a condition of declaring. Do not exempt humans from the costly constraints named in the screen.
 
-A declaration remains **self-report**. It is not standing measurement. Later verified live costly-case events still record under Chapter Fourteen.
+A declaration remains **self-report**. It is not standing measurement. Later verified live costly-case events still record under Subcore 10-B.
 
 ---
 

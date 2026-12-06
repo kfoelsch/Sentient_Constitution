@@ -547,7 +547,7 @@ This Article sets out the limits on Adoption Transition authority and its reauth
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Fourteen through Twenty-Two](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
+- Read with: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Ten through Seventeen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
 </details>
 
 <details>

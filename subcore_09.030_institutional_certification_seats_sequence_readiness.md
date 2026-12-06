@@ -52,7 +52,7 @@ This section is how Chapter Twelve applies the [Chapter Six §3 Four-Seat Consti
 - **[Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat):** the Institution's governing authority.
   - **Role:** it requests certification or is the proponent who must supply the evidence.
   - **A certification pass opened on a trigger:** it is opened by the lead forum's order, and the governing authority remains the proponent.
-- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Twenty-Two.
+- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Sixteen.
   - **Seat placement:** the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) does not place this seat.
   - **What the Institution cannot do:** choose, appoint, fund through a channel it controls, or remove its own verifying authority.
   - **Who may hold it:** no one who works for the Institution, is owned by it, or answers to it may hold this seat for its certification, and everyone who holds it must have no interest that the outcome decides.

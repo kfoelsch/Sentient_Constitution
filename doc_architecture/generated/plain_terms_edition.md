@@ -2030,7 +2030,7 @@ some locks carry extra rules on top of [Article XXIII-D](../../core_04.030_right
 
 #### Article XXIV: Justice After Verified Violation
 
-**Article XXIV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*).
+**Article XXIV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
 
 [Source](../../core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation)
 
@@ -2042,7 +2042,7 @@ justice works through **violation**, **correction**, and **prevention**. Address
 
 ##### Article XXIV-B: Restriction Floors
 
-this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Sixteen**.
+this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Twelve**.
 
 [Source](../../core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors)
 

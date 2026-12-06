@@ -260,7 +260,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** The finding, made when an evaluation, a recertification, a reopened review, or a fresh review finds misalignment, that the cause is **design-caused**, **operating-caused**, or **not yet determined**. A cause finding that places the cause of a System's misalignment in the Institution's own governance, incentives, resourcing, [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), or [Portfolio](subcore_03.075_band_continuity.md#portfolio) is an **institutional cause**.
   - **Out of scope:**
     - the finding that a System is misaligned, which rests on its results and not on its cause;
-    - a violation finding for standing, which Chapters Fourteen and Nineteen own; or
+    - a violation finding for standing, which Chapter Ten owns; or
     - a defense that the design looks sound, offered against results that are in fact misaligned —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
@@ -820,7 +820,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What it is**
   - **In scope:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](subcore_03.075_band_continuity.md#cause-finding) that places the cause in the Institution. Only a material one reopens, and each determination reopens each System once.
   - **Out of scope:**
-    - a violation of standing, which Chapters Fourteen and Nineteen own; or
+    - a violation of standing, which Chapter Ten owns; or
     - the currency of a cited System's certification, which comes from the Systems' own System Certification Records —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Reopened Review](subcore_03.075_band_continuity.md#reopened-review); [Cited System](subcore_03.075_band_continuity.md#cited-system); [Cause Finding](subcore_03.075_band_continuity.md#cause-finding); [Institution](subcore_03.075_band_continuity.md#institution).
@@ -898,7 +898,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Full Certification](subcore_03.075_band_continuity.md#full-certification),
   - [Recertification](subcore_03.075_band_continuity.md#recertification), and
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
-- Distinguish: the "certification" that Chapter Twenty-Three §4 describes is a forum referring a question up to another forum. This entry is the forum-supervised process that tests whether an [Institution](subcore_03.075_band_continuity.md#institution) is aligned, and it is a different thing.
+- Distinguish: the "certification" that Chapter Seventeen §4 describes is a forum referring a question up to another forum. This entry is the forum-supervised process that tests whether an [Institution](subcore_03.075_band_continuity.md#institution) is aligned, and it is a different thing.
 
 </details>
 
@@ -918,7 +918,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Out of scope:**
     - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) of any System the Institution runs, which belongs to that System and is never repeated or overridden here;
     - any permission to form, join, or run an Institution, which [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
-    - forum-to-forum referral and sending for ruling under Chapter Twenty-Two; or
+    - forum-to-forum referral and sending for ruling under Chapter Sixteen; or
     - a [Standing Record](subcore_03.070_band_accountability.md#standing-record) or any standing effect —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Institution](subcore_03.075_band_continuity.md#institution); [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter); [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification).
@@ -972,7 +972,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification). It is the [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) for the institutional certification act. It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
   - **Out of scope:**
     - a [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), which stays the record of one System and is cited here and never absorbed;
-    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), which Chapters Fourteen and Nineteen own; or
+    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), which Chapter Ten owns; or
     - an Institution's own annual report, audit statement, or attestation offered in place of the Institutional Certification Record —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification); [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record).
@@ -1136,7 +1136,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **lead forum** is the Integrity Forum that leads a certification pass. It directs the opening of the one coordinated record, brings the component findings together, and states the outcome.*
 
 - **What it is**
-  - **In scope:** The Integrity Forum that leads each [Certification Pass](subcore_03.075_band_continuity.md#certification-pass), unless Chapter Twenty-Two assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
+  - **In scope:** The Integrity Forum that leads each [Certification Pass](subcore_03.075_band_continuity.md#certification-pass), unless Chapter Sixteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
   - **Out of scope:**
     - a component forum or authority, which gives a bounded component finding; or
     - the record seat holder, who keeps the System or Institutional Certification Record, since the lead forum directs the sequence and does not hold the [Record Seat](subcore_03.070_band_accountability.md#record-seat) on the same act —
@@ -3697,7 +3697,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*)).
+- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity.md#emergency-and-contingency-cluster).
 - Read with:
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency),
@@ -3723,7 +3723,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - documented;
       - subject to [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); and
       - reversible where feasible under [Reversibility](subcore_03.075_band_continuity.md#reversibility).
-  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality) — constitutive bounds under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*). Emergency deviation must:
+  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality) — constitutive bounds under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*). Emergency deviation must:
     - be necessary under Safety and Truth; and
     - satisfy ongoing necessity and proportionality discipline.
   - **Out of scope:** ordinary scheduling, capacity, or process expedience with no imminent or manifest grave-harm, systemic-failure, or comparable exigent predicate.
@@ -3786,7 +3786,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - is documented;
     - is independently reviewable;
     - is contestable on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden);
-    - is reversible or restorable where feasible under [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency) and **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*); and
+    - is reversible or restorable where feasible under [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*); and
     - routes permanent or durable changes through the ordinary constitutional authorization, adoption, amendment, or reauthorization pathway.
 <a id="constitutional-emergency-and-contingency-c"></a>
 - **What must hold**
@@ -3895,7 +3895,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - is documented;
     - is independently reviewable;
     - is reversible or restorable where feasible;
-    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
+    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
     - where the same facts touch the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer), also applies [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency).
 <a id="emergency-pre-deliberation-action-binding-collective-choice-c"></a>
 - **What must hold**
@@ -4613,7 +4613,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action), and
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification).
-- Distinguish: [Due Process](subcore_03.070_band_accountability.md#due-process) and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Twenty-Two is a routing act, not a Process in this sense.
+- Distinguish: [Due Process](subcore_03.070_band_accountability.md#due-process) and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Sixteen is a routing act, not a Process in this sense.
 
 </details>
 
@@ -4944,7 +4944,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*);
     - an organization chart, staff directory, or list of titles that places no seat;
     - the standards for qualifying a steward, which the map records the results of but does not set; and
-    - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight and Chapter Twenty-Two, so the map does not choose them.
+    - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight and Chapter Sixteen, so the map does not choose them.
 <a id="charter-role-map-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility for use of authority.

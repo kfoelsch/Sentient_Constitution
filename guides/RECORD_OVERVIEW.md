@@ -75,7 +75,7 @@ Its boundary is crucial. Filing a case, choosing a forum, making intake notes, i
 
 ### 4. Standing Records: A Bounded Account of What Happened
 
-Chapter Fourteen uses a [Standing Record](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) to establish a bounded and contestable account before rating or consequence: subject, event or pattern, time and place, verified and disputed facts, evidence and attribution, challenge path, and current review/correction/supersession status.
+Subcore 10-B uses a [Standing Record](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) to establish a bounded and contestable account before rating or consequence: subject, event or pattern, time and place, verified and disputed facts, evidence and attribution, challenge path, and current review/correction/supersession status.
 
 There are two distinct tracks:
 

@@ -210,7 +210,7 @@ Unless a more specific article supplies a different rule, recurring issues route
 - **Justice, restitution, and restriction boundaries** — **Article XXIV** (*Justice After Verified Violation*)
 - **Conflict resolution, rights collisions, and emergencies**
   - **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)
-  - **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*)
+  - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - **Key Practical Process Pipelines**
   - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*)
@@ -492,7 +492,7 @@ This Article sets out the floor that protects future generations:
   - [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity),
   - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility), and
   - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
-- Downstream: **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
+- Downstream: **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
 </details>
 
 <details>

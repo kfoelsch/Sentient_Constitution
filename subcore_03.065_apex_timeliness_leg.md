@@ -64,7 +64,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
     - [Flourishing](core_00.000_preamble.md#flourishing): a remedy that comes too late is no remedy;
     - [Continuity](core_00.000_preamble.md#continuity): acting in time stops small failures from becoming lasting ones;
 - Chapter Four Articles: [Article XXX](core_04.040_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
-- Chapter Twenty-Three: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Chapter Seventeen: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 ### Timeliness: Head Definition
 

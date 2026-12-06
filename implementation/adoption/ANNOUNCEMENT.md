@@ -240,7 +240,7 @@ Not in wave 1: new polities ([FIT §4.10](FIT_SITUATIONS.md#410-new-polities-or-
 *In plain terms: one or two existing venues per audience. Keep the contact list outside the corpus.*
 
 - Post into an existing list or forum for that audience, preferably with a personal introduction. Do not spray.
-- Keep a dated outreach log **outside** this corpus. A contact list is not a Chapter Fourteen Standing Record.
+- Keep a dated outreach log **outside** this corpus. A contact list is not a Chapter Ten Standing Record.
 - After a publication cut, refresh the edition pin and status lines. That is a second announcement, not this one.
 
 GitHub settings once the repository is public (none of these drop **pre-release**):

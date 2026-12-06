@@ -111,7 +111,7 @@ While it is in doubt whether a change is valid, [Chapter Twenty-Two](core_22.000
 
 ### 8. Work Chapter Twenty-Two Leaves to Other Chapters
 
-*In plain terms: Chapter Twenty-Two does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the Chapter Ten §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, and Chapter Fourteen only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
+*In plain terms: Chapter Twenty-Two does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, and Chapter Fourteen only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
 
 Under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation), Chapter Twenty-Eight and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
 - **Final offense classification:**
@@ -137,7 +137,7 @@ Future additions that touch offense-flavored, sanction-flavored, or classificati
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Chapter Twenty-Two layer routing index</span></strong></summary>
 
 > Canonical owner routing lives in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights). For editorial orientation, obligations outside the substantive change-validity owner layer include:
-> - **general contribution and violation measurement** (Contribution Axis / Violation Axis) — **Subcore 10-D** in [Subcore 10-D — subcore_10.040_standing_measurement.md](subcore_10.040_standing_measurement.md); **standing effects and integration** — **Chapter Sixteen** in [Subcore 10-F — subcore_10.060_standing_integration.md](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
+> - **general contribution and violation measurement** (Contribution Axis / Violation Axis) — **Subcore 10-D** in [Subcore 10-D — subcore_10.040_standing_measurement.md](subcore_10.040_standing_measurement.md); **standing effects and integration** — [Subcore 10-F — subcore_10.060_standing_integration.md](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
 > - **numeric Contribution and Violation Axis slots** — the **Subcore 10-D §8 unified scale**, with separate Standing Records and Violation slots controlled only by verified impact; and the corresponding **anti-constitutional-misconduct designation (ACMD)** for a qualifying Violation Axis slot 7, 8, or 9 — **Chapter Fourteen** in [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
 > - **forum-operational workflow and adjudicative procedure** — **Chapter Sixteen** and [corpus_forum.md](corpus_forum.md);
 > - **procedural and custody validity** for amendment, ratification, and adoption — **Chapter Twenty-Nine** in [`core_23.000_amendment_ratification.md`](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity); and

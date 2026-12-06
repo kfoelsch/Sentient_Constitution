@@ -47,7 +47,7 @@ The chapter leaves:
 
 - burden of proof, traceability, and verification to Subcore 3-C;
 - how a definition is structured to Subcore 3-A; and
-- Standing Records and their effects to the standing pipeline, [Subcore 10-B — Chapters Fourteen through Nineteen](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+- Standing Records and their effects to the standing pipeline, [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 
 ### 2. Why Definition Integrity Exists

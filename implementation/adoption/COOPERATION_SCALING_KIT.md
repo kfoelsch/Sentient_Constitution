@@ -47,7 +47,7 @@ This kit does **not**:
 - Create a constitutional status named proto-adoption, adoption-track, or scaled-cooperation
 - Let *n* markdown declarations, a mutual compact note, or “we follow it” practice claim constitutional protection while dodging matching obligations
 - Bind host products, operators, vendors, or other non-consenting parties ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
-- Create a Chapter Fourteen Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
+- Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
 - Staff forum families, invent a multi-party “forum” as ceremony, or treat standing scores as sentience status ([Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction))
 - Authorize [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) joining (the template in [§5](#5-joining-rule-template-for-103-not-live-rules) is **not** published existing-adopter joining rules)
 - Reuse CS-4.350 phase names (preparation, limited adoption, expanded adoption, steady state) as a metaphor for party-count or network growth

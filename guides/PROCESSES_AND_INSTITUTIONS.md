@@ -92,7 +92,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.1 Bringing and deciding a forum case
 
-- **Where:** [Chapters Twenty-Two](../core_16.000_forum.md), [Twenty-Three](../core_17.000_forum_families_escalation_timeliness_support.md), [Subcores 22-A](../subcore_16.010_forum_intake_default_venue.md), [22-B](../subcore_16.020_forum_case_seats_contest_routing.md).
+- **Where:** [Chapters Sixteen](../core_16.000_forum.md), [Seventeen](../core_17.000_forum_families_escalation_timeliness_support.md), [Subcores 22-A](../subcore_16.010_forum_intake_default_venue.md), [22-B](../subcore_16.020_forum_case_seats_contest_routing.md).
 - **What happens:** A matter is filed free of charge, routed by its primary stakes to one forum family, heard inside the window for its tier, and decided with published reasons.
 - **Principles that bear most:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity) (access paths must be usable in practice);

@@ -53,7 +53,7 @@ Full router: [corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md](.
 | Stable ID | Topic | Primary owner |
 |-----------|-------|---------------|
 | CJS-R01 | Delegated binding bodies and hybrid composition (non-forum institutions) | [**CI-8.210 §3**](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) |
-| CJS-R02 | Forum chambers, divisions, and designated panels (Chapter Twenty-Two families) | [**CF-16.405 §7**–**CF-16.405 §10**](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) |
+| CJS-R02 | Forum chambers, divisions, and designated panels (Chapter Sixteen families) | [**CF-16.405 §7**–**CF-16.405 §10**](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) |
 | CJS-R03 | Lawful panel formation, disclosure, recusal, substitution, inability-to-form | [**CF-16.410**](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) |
 | CJS-R04 | Routing, intake, transfer, questions for ruling, representative treatment | [**CF-16.415**](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) |
 | CJS-R05 | Appeal, secondary review, exhaustion | [**CF-16.420**](../../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md) |

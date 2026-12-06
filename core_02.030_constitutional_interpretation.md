@@ -458,7 +458,7 @@ This subsection explains what happens when **more than one incorporated implemen
   - **CJS** first (including that layer's domain-specific joint rules and topic ownership via its routing);
   - then **CS** (system classification and stewardship scale);
   - then **CI** (institutional governance and assurance);
-  - then **CF** (Chapter Twenty-Two forum-family doctrine);
+  - then **CF** (Chapter Sixteen forum-family doctrine);
 - within that order, read only what the topic routing for the facts requires;
 - editors and auditors use **[CJS-0.105 §1](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*)** for the authoritative row table;
 - combined satisfaction and the cross-file Fullest Protective Effect rule still apply as stated in this subsection and **§14.4.3** (*Incorporation Layer*).

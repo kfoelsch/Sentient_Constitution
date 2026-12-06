@@ -74,7 +74,7 @@ Same list as [FIT_SITUATIONS.md §5](implementation/adoption/FIT_SITUATIONS.md#5
 - Binding host products, vendors, or platforms the crew does not control.
 - An AI-only rulebook ([§16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)), or exempting humans from the costly cases ([§16.2](core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure)).
 - Treating a participation vote, token vote, or standing score as authorization, or as a finding about sentience ([Preamble §3.2](core_00.000_preamble.md#32-governance-layers); [Article XXIII-A](core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction)).
-- Staffing Chapter Twenty-Two review forums from the cooperating crew and calling that independent review ([FORUM_FOUNDATION_KIT.md](implementation/adoption/FORUM_FOUNDATION_KIT.md)).
+- Staffing Chapter Sixteen review forums from the cooperating crew and calling that independent review ([FORUM_FOUNDATION_KIT.md](implementation/adoption/FORUM_FOUNDATION_KIT.md)).
 
 If any "cannot bind" row in the first-adopter kit's [scope honesty](implementation/adoption/FIRST_ADOPTER_KIT.md#3-scope-honesty) block describes your situation, do not claim Chapter Twenty-Nine adoption.
 

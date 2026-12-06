@@ -38,7 +38,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
   - the definitions themselves. [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and Subcores 3-D to 3-O hold them in full, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
     - one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
     - one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O).
-- It hands those rules to Chapter Eight, where System Alignment Certification applies them, and to Chapter Fourteen, where Standing Records rest on verified facts.
+- It hands those rules to Chapter Eight, where System Alignment Certification applies them, and to Subcore 10-B, where Standing Records rest on verified facts.
 - A current certification is not a way around Subcores 3-A to 3-C (**section 7**).
 
 **Chapter scope:** The chapter covers:
@@ -54,7 +54,7 @@ The chapter leaves:
 
 - the certification process itself to [Subcore 8-B — Chapters Eight through Thirteen](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
 - the meaning of each definition to Chapter Three; and
-- Standing Records and their effects to [Subcore 10-B — Chapters Fourteen through Nineteen](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+- Standing Records and their effects to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 
 ### 2. Why the Burden of Proof Exists

@@ -47,7 +47,7 @@ Owner files win on conflict. Numeric workings here are reference estimates for t
 <a id="0-what-this-is-not"></a>
 ## 0. What this is not
 
-This page is **not** Chapter Fourteen, not a Standing Record, and not sentience-status adjudication.
+This page is **not** Subcore 10-B, not a Standing Record, and not sentience-status adjudication.
 
 This page does **not**:
 

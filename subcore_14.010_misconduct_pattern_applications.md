@@ -7,7 +7,7 @@
 > - **Constitutional owner (joint with Chapter Fourteen):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Subcore 14-A routes named patterns into Chapter Fourteen §§5–7; it does **not** add designation criteria or Chapter Ten lock types.
 > - **Anti-relocation rule:** Subcore 14-A does not restate Chapter Fourteen ACMD criteria, attachment rules, or due-process safeguards. Operational forum, systems, and institutional mechanics remain in their owner chapters.
 >
-> **Upstream:** [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation criteria and safeguards*); Chapter Sixteen Question 3 gated-pathway lock dual-layer mirror where noted.
+> **Upstream:** [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation criteria and safeguards*); Subcore 10-F Question 3 gated-pathway lock dual-layer mirror where noted.
 > **Downstream:** Chapter Ten standing-effect integration after final ACMD; Chapter Sixteen forum routing and certification.
 
 </details>
@@ -1183,7 +1183,7 @@ Evaluators assess these patterns as follows:
 
 [§6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) does **not**:
 - create a mandatory-prosecution rule; or
-- relocate prosecutorial, investigative, or forum-interface operations from Chapter Twenty-Two, **CF-16.435** (*Independent investigative service and prosecution interface*), or adopted implementation.
+- relocate prosecutorial, investigative, or forum-interface operations from Chapter Sixteen, **CF-16.435** (*Independent investigative service and prosecution interface*), or adopted implementation.
 
 It routes evaluation of the named pattern into the existing ACMD criteria and due-process safeguards of this chapter.
 
@@ -1282,7 +1282,7 @@ Evaluators assess these patterns as follows:
 
 [§6.3 Forum Recusal Failure and Biased Panel Participation](#63-forum-recusal-failure-and-biased-panel-participation) does **not**:
 - convert every recusal dispute into an Anti-Constitutional Misconduct Review matter; or
-- relocate panel-formation mechanics from **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **Chapter Twenty-Two**, or **Article XXIX-C** (*Constitutional Forum Independence and External Review*).
+- relocate panel-formation mechanics from **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **Chapter Sixteen**, or **Article XXIX-C** (*Constitutional Forum Independence and External Review*).
 
 It routes evaluation of the named pattern into the existing ACMD criteria, due-process safeguards, and **Integrity**-first routing of this chapter and **Chapter Sixteen**.
 

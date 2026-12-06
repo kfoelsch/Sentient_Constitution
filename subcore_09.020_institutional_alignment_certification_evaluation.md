@@ -24,7 +24,7 @@
 > - **Constitutional owner (joint with Chapters Eight and Nine):** forum-supervised alignment certification and related System Certification Records and Institutional Certification Records. Chapter Nine adds the institutional subject. It adds no new forum family, no new seat, and no new outcome word.
 > - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics for a System, the Chapter Five System Charter and Institutional Charter fields, the Chapter Six Four-Seat Requirement, the institutional duties in [corpus_institutions](corpus_institutions.md), Chapter Ten standing measurement, or Chapter Ten standing effects.
 >
-> **Upstream:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Charters; [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) continue it); Chapter Twenty-Two forum supervision.
+> **Upstream:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Charters; [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) continue it); Chapter Sixteen forum supervision.
 > **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten standing effects.
 
 </details>
@@ -41,8 +41,8 @@
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions).
 - Downstream:
   - [§1](#1-purpose-role-and-scope) through [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
-  - Chapter Fourteen ([Subcore 10-B — 11.000](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000).
+  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
 - Read with:
   - [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) and
   - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) (*Chapter Three meanings*);

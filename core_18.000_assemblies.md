@@ -7,7 +7,7 @@
 >
 > - **Attached subcore file:** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
 >
-> **Upstream:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md) (Chapter Twenty-Three)
+> **Upstream:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md) (Chapter Seventeen)
 > **Next:** [core_19.000_enforcement.md](core_19.000_enforcement.md)
 
 </details>

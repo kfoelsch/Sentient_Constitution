@@ -4,7 +4,7 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Seventeen**: its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution and anti-delay discipline (§5), and forum support before, during, and after review, including forensic support (§6). [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
-> **Upstream:** [core_16.000_forum.md](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (Chapter Twenty-Two)
+> **Upstream:** [core_16.000_forum.md](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (Chapter Sixteen)
 > **Next:** [core_18.000_assemblies.md](core_18.000_assemblies.md)<br>
 > **Reading arc:** §1 purpose, role, and scope → §3 forum family definitions → §4 escalation and questions for ruling → §5 timely resolution → **§6 forum support** (chapter close).
 
@@ -57,7 +57,7 @@
 
 <br>
 
-Chapter Seventeen is the constitutional owner of **forum family definitions, escalation and questions for ruling, timely resolution, and forum support** for disputes under the standing pipeline and Rights Floor. Chapter Twenty-Two owns forum supervision and standards, default venue and jurisdiction, forum cases, and transfer and anti-self-judging.
+Chapter Seventeen is the constitutional owner of **forum family definitions, escalation and questions for ruling, timely resolution, and forum support** for disputes under the standing pipeline and Rights Floor. Chapter Sixteen owns forum supervision and standards, default venue and jurisdiction, forum cases, and transfer and anti-self-judging.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -143,7 +143,7 @@ Different disputes need different expertise, and some questions are too large fo
 
 *In plain terms: adopters keep six genuinely different forum tracks — sentient, technical, institutional, environment, integrity, and constitutional — in the same order as the default-venue table in **Chapter Sixteen section 4**. **Integrity** forums map interlocking process and system failure through **alignment** rulings and **coordinate** referred component issues on **one** lead record (**section 3.5**). Each family's **first-touch desk** (**intake triage body**) and mixed-stakes safeguards are in **Chapter Sixteen section 4** — those desks are **not** a separate top-level forum for final merits. Expert panels and other **internal chambers** sit **inside** these families — not as a dodge around primary-stakes routing. Shared standards, anti-displacement, and provisional operational-law issuance live in this section (**§3.2** (*Technical Forum Domains*) and **§3.7** (*Provisional Implementation Operational Law*)); Constitutional disposition is in **§3.6** (*Constitutional Forums*); certification when stakes merge is in **section 4**.*
 
-Local titles may vary, but they do not change **Chapter Twenty-Two section 4**’s default venue table.
+Local titles may vary, but they do not change **Chapter Sixteen section 4**’s default venue table.
 
 <a id="62-chambers"></a>
 
@@ -151,7 +151,7 @@ Each family is an **Independent Body** under [Chapter Seven §3 What Makes a Bod
 
 Each family may use **internal chambers**, divisions, or designated panels; **family** boundaries still govern **appeal**, **questions for ruling**, and **primary-stakes** routing under **Chapter Sixteen section 4** and **section 4** of this chapter.
 
-The **subsections** **below** **follow** **section** **4**’s **default** **venue** **table** **order**. Local **titles** **may** **differ** under **CF-16.405** (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*); **function** must not. When the **primary** stake leaves a family's allocation, **Chapter Twenty-Two sections 4 and 6** and **section 4** of this chapter govern routing, transfer, consolidation, certification, and backup — family definitions do not restate that matrix, except that **section 3.5** carries the Integrity family's own sequencing and lead-coordination role.
+The **subsections** **below** **follow** **section** **4**’s **default** **venue** **table** **order**. Local **titles** **may** **differ** under **CF-16.405** (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*); **function** must not. When the **primary** stake leaves a family's allocation, **Chapter Sixteen sections 4 and 6** and **section 4** of this chapter govern routing, transfer, consolidation, certification, and backup — family definitions do not restate that matrix, except that **section 3.5** carries the Integrity family's own sequencing and lead-coordination role.
 
 <a id="31-sentient-forums"></a>
 
@@ -248,7 +248,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 **Provisional operational law.** The **provisional implementation operational law** framework in **section 3.7** applies to **Institutional Forums** within their lawful scope.
 
-**Internal process boundary.** This subsection applies [**Dispute sequencing**](core_16.000_forum.md#dispute-sequencing) under **Chapter Twenty-Two section 4** to **Institutional** forums. A lawful institutional internal integrity process may precede **Integrity** forums under **section 3.5** (*Family sequencing*) where independence and contest safeguards hold.
+**Internal process boundary.** This subsection applies [**Dispute sequencing**](core_16.000_forum.md#dispute-sequencing) under **Chapter Sixteen section 4** to **Institutional** forums. A lawful institutional internal integrity process may precede **Integrity** forums under **section 3.5** (*Family sequencing*) where independence and contest safeguards hold.
 - Internal process labels do **not** displace **Institutional** forum merits on mandate, supervised scope, classification, or duty-compliance stakes.
 - They do **not** displace **Integrity** forums for final integrity determinations, cross-institution deadlock, pattern claims, or capture-sensitive review.
 
@@ -331,7 +331,7 @@ Implementation: [Routing Operations, Transfer, Questions for Ruling, and Represe
 - diagnose interlocking **misalignment** among processes, systems, institutions, or contest pathways — including dependencies, choke-points, concealment or capture risk, and remedial sequencing;
 - state binding integrity findings on those points on the Forum Case Record before that forum.
 
-**Constitutional alignment certification and validation.** **Integrity Forums** are the default official forum for certifying whether a new materially impactful system is constitutionally aligned enough to operate within its claimed scope, and for periodically validating whether existing systems remain aligned as their behavior, scale, dependency, incentives, or risk profile changes. They hold the same role for an Institution under [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), where the forum body itself is an Institution and the anti-self-judging rules of **Chapter Twenty-Two section 6** apply to it ([Subcore 9-D §3.3 Forums, Certifiers, and Record Offices as Institutions](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#33-forums-certifiers-and-record-offices-as-institutions)).
+**Constitutional alignment certification and validation.** **Integrity Forums** are the default official forum for certifying whether a new materially impactful system is constitutionally aligned enough to operate within its claimed scope, and for periodically validating whether existing systems remain aligned as their behavior, scale, dependency, incentives, or risk profile changes. They hold the same role for an Institution under [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), where the forum body itself is an Institution and the anti-self-judging rules of **Chapter Sixteen section 6** apply to it ([Subcore 9-D §3.3 Forums, Certifiers, and Record Offices as Institutions](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#33-forums-certifiers-and-record-offices-as-institutions)).
 - They apply technical-forum specifications, methods, and expert evidence where material, but their judgment also includes constitutional, institutional, ecological, rights, anti-capture, and remediation considerations.
 - The **Integrity** forum remains the official lead forum for the System or Institutional Certification Record unless primary-stakes routing, anti-self-judging protection, or certification assigns a component question elsewhere.
 - Where the system has material ecological exposure, environmental-precondition dependency, lifecycle burden, restoration duty, or reasonably foreseeable ecological risk, the **Environment** forum family's environmental-alignment component determination (sign-off or objection) is required before final certification, validation, recertification, or material release from environmental conditions. Lead **Integrity** coordination must not finalize certification, validation, recertification, or material release from environmental conditions while a timely Environment Forum objection, remediation condition, or environmental question for ruling remains unresolved.
@@ -445,7 +445,7 @@ A matter can leave its default lead forum in five ways. In this section, "escala
 
 | Move | What happens | When | Rules in |
 |------|--------------|------|----------|
-| **Transfer or consolidation** | A matter, or related matters, go to one lead forum. The case keeps its Forum Case Record. | The default venue under [Subcore 16-A — §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table) no longer fits, or related matters need one lead. | **Chapter Twenty-Two section 6**, and [CF-16.415 §12 Transfer Procedure](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-12-transfer-procedure) (*Transfer Procedure*). |
+| **Transfer or consolidation** | A matter, or related matters, go to one lead forum. The case keeps its Forum Case Record. | The default venue under [Subcore 16-A — §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table) no longer fits, or related matters need one lead. | **Chapter Sixteen section 6**, and [CF-16.415 §12 Transfer Procedure](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-12-transfer-procedure) (*Transfer Procedure*). |
 | **Referral** | One component issue goes to the family that must decide it. It stays with that family for primary-stakes merits, and the lead keeps its own part of the case. | A component question belongs primarily to another family. | **Chapter Sixteen section 6** (*Integrity-led alignment coordination*), and [Referral Distinguished from Expansion](#referral-distinguished-from-expansion). |
 | **Question for ruling** | The lead family sends a question of constitutional meaning, validity, or structural effect to **Constitutional** forums. | The matter cannot be resolved without that question. | [Sending Questions to Constitutional Forums for Ruling](#sending-questions-to-constitutional-forums-for-ruling). |
 | **Family-to-family escalation** | The case moves to a different forum family. | The receiving family has become the better merits forum under primary-stakes routing, anti-self-judging protection, or a constitutional question sent for ruling. | [Family-to-Family Escalation](#family-to-family-escalation). |
@@ -702,7 +702,7 @@ This subsection distinguishes referral from scope expansion:
 
 This subsection sets out how Chapter Ten designation relates to independent review:
 
-- The numeric **Violation Axis** slot still comes only from verified impact on the **Chapter Ten §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale. **Chapter Ten** may attach the matching anti-constitutional-misconduct label to a final slot **7**, **8**, or **9** record — it does **not** pick or change that number. Forum families must give independent review and due process under **Chapter Ten**, **Chapter Sixteen section 6**, and **Article XXIV** (*Justice After Verified Violation*).
+- The numeric **Violation Axis** slot still comes only from verified impact on the **Subcore 10-D §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale. **Chapter Ten** may attach the matching anti-constitutional-misconduct label to a final slot **7**, **8**, or **9** record — it does **not** pick or change that number. Forum families must give independent review and due process under **Chapter Ten**, **Chapter Sixteen section 6**, and **Article XXIV** (*Justice After Verified Violation*).
 - When a **Chapter Ten** designation is the main fight, **Chapter Sixteen section 3** names the default lead family. **Chapter Sixteen sections 4 and 6** and **section 4** of this chapter still control transfer, consolidation, certification, backup routing, and anti-self-judging activation. None of that lets Chapter Ten or a forum assign or move the numeric slot.
 
 <a id="5-timely-resolution-materiality-tiers-and-anti-delay-discipline"></a>
@@ -818,7 +818,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   1. forum access and intake;
   2. evidence preservation;
   3. **Question 1** standing finding and **Standing Record** opening under **Chapter Ten sections 4–5**;
-  4. **Question 2** measurement under **Chapter Ten §3** (*Question 2 — How Good or Bad Was It?*);
+  4. **Question 2** measurement under **Subcore 10-D §3** (*Question 2 — How Good or Bad Was It?*);
   5. **Question 3** integration under **Chapter Ten**;
   6. remedy commencement under **Article XXIV-B** (*Restriction Floors*) and applicable redress rules.
 - **Overrun review:** If a matter blows past its tier window without a written, tier-appropriate extension, escalation, or interim relief, that overrun must be reviewed. It is non-compliant when the delay foreseeably lets ongoing harm continue or makes redress useless. Where the overrun has no independent extension, interim protection continues without a new order, and the claimant may move the matter to the backup forum under [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule).

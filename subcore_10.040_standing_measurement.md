@@ -66,7 +66,7 @@ Subcore 10-D is the constitutional owner of **Question 2**, which measures the f
 The chapter leaves:
 
 - what happened, the three-question frame, and the Standing Record to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-- what follows from a measurement to [Subcore 10-F — Chapters Sixteen through Nineteen](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
+- what follows from a measurement to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
 - the anti-constitutional-misconduct designation to Chapter Fourteen.
 
 
@@ -117,7 +117,7 @@ Without a shared scale, the same harm could be called minor in one place and gra
   - [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (17.000 §3.2) (*contribution Question 3 — safe delegation*);
   - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2) (*prevention locks*);
   - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (18.000 §4) (*lock design and enforcement*).
-- Read with: [Subcore 10-B §6.1](subcore_10.020_standing_assessment.md#61-minimum-record-contents) (*verified Standing Record fields; no standing effects in Chapter Fourteen*).
+- Read with: [Subcore 10-B §6.1](subcore_10.020_standing_assessment.md#61-minimum-record-contents) (*verified Standing Record fields; no standing effects in Subcore 10-B*).
 
 </details>
 
