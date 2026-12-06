@@ -2551,4 +2551,6 @@ Committed on branch `work`.
 - **Flagged, not changed:** (1) Article XV's *Who is covered* lists appointing authorities and adopting institutions with the deciding bodies, while every sub-Article names them separately from "covered bodies"; the definition follows the sub-Articles. (2) Article XV's Scope says "Stakeholder System Participation bodies under this Article", where Article XIV is the Stakeholder System Participation Article; the definition does not cite either.
 - Committed on `work`.
 
+**One thousand three hundred and thirty-fourth move (Article XV Scope: "Stakeholder System Participation bodies under this Article" now cites Article XIV; 2026-12-06; citation repair, no change in meaning).** Decision (custodian, in session, "2 Yes." on the question flagged in move 1333). **Effect on a rule:** none. Article XV's *Who is covered* list said "Stakeholder System Participation bodies under this Article", inside Article XV; the bodies are set up under Article XIV (*Stakeholder System Participation, Representation, and Due Process*), which the line now links. A sweep of the English corpus found no other copy of the stale phrase. Committed on `work`.
+
 **Next file:** [README.md](README.md)

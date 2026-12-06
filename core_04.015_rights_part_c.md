@@ -1320,7 +1320,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Scope:**
   - **Who is covered:** The safeguards below apply to every body that exercises decision, adjudicative, or interpretive authority over others:
     - every **forum** family under **Chapter Sixteen**;
-    - **Stakeholder System Participation** bodies under this Article; and
+    - **Stakeholder System Participation** bodies under [Article XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*); and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
   - **Outside influence:** [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) protects the same bodies from outside pressure.
   - **Oaths of office and stewardship:** [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve, and the stewards it names, in private institutions and systems too.
