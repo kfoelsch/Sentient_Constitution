@@ -590,29 +590,3 @@ Bagian suatu definisi harus tetap konsisten lintas:
 **Berkas berikutnya (bahasa ini):** [core_03_definition_integrity.md](core_03_definition_integrity.md)
 
 **Sumber mengikat:** [core_02_definition_structure.md](../../core_02.000_definition_structure.md)
-
-<!-- STAGING ADDITION — source: subcore_03.010_definition_structure.md#2-why-definitions-need-a-fixed-structure; SHA-256 6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0. AI-assisted draft; unreviewed. The remaining legacy material is unreconciled. -->
-
-## TAMBAHAN DRAF — BAGIAN SUMBER TERKINI §2 (PENATAAN AKHIR MENUNGGU)
-
-### 2. Mengapa Definisi Memerlukan Struktur yang Tetap
-
-*Dalam istilah sederhana: kata yang dapat berarti apa pun yang nyaman tidak melindungi siapa pun. Berkas ini memastikan setiap istilah dalam Konstitusi dapat diperiksa berdasarkan apa yang benar-benar terjadi.*
-
-Suatu aturan hanya sekuat kata-kata yang digunakannya. Jika istilah seperti *keselamatan* atau *perlakuan yang adil* menyebut suatu tujuan tetapi tidak mengatakan cara mengukurnya atau apa yang harus benar dalam praktik, siapa pun dapat mengaku telah memenuhinya. Berkas ini memberi setiap definisi empat bagian yang sama (apa arti istilah itu, cara mengukurnya, cara menilainya, dan apa yang harus berlaku) serta mewajibkan keempatnya terpenuhi sebagaimana sistem benar-benar beroperasi. Dengan demikian, seorang sentien dapat meminta pertanggungjawaban sistem berdasarkan kata-kata yang telah disanggupinya.
-
-**Berlandaskan pada:**
-
-- Preambule:
-  - [Tetrad Konstitusional](../../../core_00.000_preamble.md#constitutional-tetrad): unsur-unsur yang dijalankan berkas ini:
-    - [Akuntabilitas](../../../subcore_03.040_apex_accountability_leg.md#accountability): suatu keputusan dapat dimintai pertanggungjawaban atas setiap bagian dari ketentuan yang digunakannya;
-    - [Pengawasan](../../../subcore_03.055_apex_oversight_leg.md#oversight): setiap istilah dapat diperiksa berdasarkan apa yang benar-benar terjadi;
-  - [Dua Tujuan Konstitusional](../../../core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
-    - [Keberkembangan](../../../core_00.000_preamble.md#flourishing): istilah yang tidak dapat diubah artinya sesuka hati melindungi para sentien;
-    - [Kesinambungan](../../../core_00.000_preamble.md#continuity): struktur tetap menjaga definisi tetap kokoh seiring berkembangnya teks;
-- Prinsip-prinsip Bab Dua:
-  - [§5 Kebenaran (Kendala Integritas Epistemik)](../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
-  - [§14.1 Prinsip Konstitusional Tanpa Jalan Pintas](../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
-- Pasal-pasal Bab Empat:
-  - [Pasal XIX](../../../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*);
-  - [Pasal XXVI-A](../../../core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Hak atas Keterpahaman yang Proporsional*).

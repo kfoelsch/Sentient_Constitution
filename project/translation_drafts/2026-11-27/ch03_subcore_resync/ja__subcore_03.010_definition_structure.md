@@ -591,29 +591,3 @@ Chapter Three の末端定義は、この節で示す遵守構成要素の形式
 **次のファイル（本言語）：** [core_03_definition_integrity.md](core_03_definition_integrity.md)
 
 **拘束力ある原文：** [core_02_definition_structure.md](../../core_02.000_definition_structure.md)
-
-<!-- STAGING ADDITION — source: subcore_03.010_definition_structure.md#2-why-definitions-need-a-fixed-structure; SHA-256 6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0. AI-assisted draft; unreviewed. The remaining legacy material is unreconciled. -->
-
-## 草案への追加 — 現行原文§2（最終的な配置は未確定）
-
-### 2. 定義に固定された構造が必要な理由
-
-*平易に言えば、都合に合わせて何にでも意味を変えられる言葉は、誰も守らない。このファイルは、憲法のすべての用語を実際に起きていることに照らして確認できるようにする。*
-
-規則の強さは、それが用いる言葉の強さに限られる。*安全*や*公正な扱い*のような用語が目標を示していても、測定方法や実際に何が満たされなければならないかを示していなければ、誰でも要件を満たしたと主張できてしまう。このファイルは、すべての定義に同じ四つの部分（用語が何を指すか、どう測定するか、どう評価するか、何が成り立たなければならないか）を設け、システムの実際の運用において四つすべてが満たされることを求める。これにより、感知者はシステムが引き受けた言葉どおりに運用するよう求められる。
-
-**根拠：**
-
-- 前文：
-  - [憲法上のテトラッド](../../../core_00.000_preamble.md#constitutional-tetrad)：このファイルが担う要素：
-    - [説明責任](../../../subcore_03.040_apex_accountability_leg.md#accountability)：決定は、それが用いる条件のあらゆる部分について説明責任を問われ得ること。
-    - [監督](../../../subcore_03.055_apex_oversight_leg.md#oversight)：すべての用語を実際に起きていることに照らして確認できること。
-  - [二つの憲法上の目的](../../../core_00.000_preamble.md#two-constitutional-aims)：このファイルが支える二つの目的：
-    - [繁栄](../../../core_00.000_preamble.md#flourishing)：都合に合わせて意味を変えられない用語は、感知者を保護する。
-    - [継続性](../../../core_00.000_preamble.md#continuity)：固定された構造は、本文が拡張しても定義の健全性を保つ。
-- 第二章の原則：
-  - [§5 真実（認識論的完全性の制約）](../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
-  - [§14.1 憲法上の迂回禁止原則](../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
-- 第四章の条文：
-  - [第XIX条](../../../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification)（*監査、透明性、独立検証*）；
-  - [第XXVI-A条](../../../core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right)（*比例的な理解可能性への権利*）。

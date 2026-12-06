@@ -597,29 +597,3 @@ Subcore 3-A부터 3-C까지 어디서든 “합리적으로 예견 가능한”�
 **다음 파일(이 언어):** [core_03_definition_integrity.md](core_03_definition_integrity.md)
 
 **구속력 있는 원문:** [core_02_definition_structure.md](../../core_02.000_definition_structure.md)
-
-<!-- STAGING ADDITION — source: subcore_03.010_definition_structure.md#2-why-definitions-need-a-fixed-structure; SHA-256 6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0. AI-assisted draft; unreviewed. The remaining legacy material is unreconciled. -->
-
-## 초안 추가 — 현행 원문 §2 (최종 배치는 미확정)
-
-### 2. 정의에 고정된 구조가 필요한 이유
-
-*쉽게 말해, 편의에 따라 무엇이든 뜻할 수 있는 말은 누구도 보호하지 못한다. 이 파일은 헌법의 모든 용어를 실제로 일어나는 일에 비추어 점검할 수 있게 한다.*
-
-규칙의 강도는 그 규칙이 사용하는 말의 강도만큼이다. *안전*이나 *공정한 대우* 같은 용어가 목표를 가리키면서도 그것을 어떻게 측정할지, 실제로 무엇이 충족되어야 하는지를 말하지 않는다면 누구나 요건을 충족했다고 주장할 수 있다. 이 파일은 모든 정의에 동일한 네 부분(용어가 무엇을 뜻하는지, 어떻게 측정하는지, 어떻게 평가하는지, 무엇이 충족되어야 하는지)을 두고, 시스템이 실제로 작동하는 방식에서 네 부분 모두 충족되도록 요구한다. 그래야 감지자가 시스템이 약속한 문언에 따라 이행하도록 요구할 수 있다.
-
-**근거:**
-
-- 전문:
-  - [헌법상 테트라드](../../../core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소:
-    - [책임성](../../../subcore_03.040_apex_accountability_leg.md#accountability): 결정은 자신이 사용하는 조건의 모든 부분에 대해 책임을 물을 수 있다.
-    - [감독](../../../subcore_03.055_apex_oversight_leg.md#oversight): 모든 용어는 실제로 일어나는 일에 비추어 점검할 수 있다.
-  - [두 가지 헌법상 목적](../../../core_00.000_preamble.md#two-constitutional-aims): 이 파일이 뒷받침하는 두 목적:
-    - [번영](../../../core_00.000_preamble.md#flourishing): 편의에 따라 뜻이 바뀌지 않는 용어는 감지자를 보호한다.
-    - [연속성](../../../core_00.000_preamble.md#continuity): 고정된 구조는 본문이 확장되어도 정의의 건전성을 지킨다.
-- 제2장 원칙:
-  - [§5 진실(인식론적 무결성 제약)](../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
-  - [§14.1 헌법상 우회 금지 원칙](../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
-- 제4장 조항:
-  - [제XIX조](../../../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*감사, 투명성, 독립 검증*);
-  - [제XXVI-A조](../../../core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*비례적 이해 가능성에 대한 권리*).

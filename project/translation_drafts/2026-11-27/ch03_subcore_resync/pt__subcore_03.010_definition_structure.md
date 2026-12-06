@@ -591,29 +591,3 @@ As partes de uma definição devem permanecer consistentes ao longo de:
 **Próximo arquivo (este idioma):** [core_03_definition_integrity.md](core_03_definition_integrity.md)
 
 **Original vinculante:** [core_02_definition_structure.md](../../core_02.000_definition_structure.md)
-
-<!-- STAGING ADDITION — source: subcore_03.010_definition_structure.md#2-why-definitions-need-a-fixed-structure; SHA-256 6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0. AI-assisted draft; unreviewed. The remaining legacy material is unreconciled. -->
-
-## ACRÉSCIMO AO RASCUNHO — §2 DA FONTE ATUAL (POSICIONAMENTO FINAL PENDENTE)
-
-### 2. Por que as definições precisam de uma estrutura fixa
-
-*Em termos simples: uma palavra que pode significar o que for conveniente não protege ninguém. Este arquivo existe para que cada termo da Constituição possa ser verificado à luz do que realmente acontece.*
-
-Uma regra só é tão forte quanto as palavras que usa. Se um termo como *segurança* ou *tratamento justo* nomeia um objetivo, mas não diz como medi-lo nem o que deve ser verdadeiro na prática, qualquer pessoa pode afirmar que o cumpriu. Este arquivo dá a cada definição as mesmas quatro partes (o que o termo é, como é medido, como é avaliado e o que deve ser verdadeiro) e exige que as quatro sejam satisfeitas conforme o sistema realmente funciona. Isso permite que um senciente cobre de um sistema o cumprimento das palavras às quais ele se comprometeu.
-
-**Fundamentado em:**
-
-- Preâmbulo:
-  - [Tétrade Constitucional](../../../core_00.000_preamble.md#constitutional-tetrad): os eixos que este arquivo sustenta:
-    - [Responsabilização](../../../subcore_03.040_apex_accountability_leg.md#accountability): uma decisão pode ser cobrada por cada parte dos termos que utiliza;
-    - [Supervisão](../../../subcore_03.055_apex_oversight_leg.md#oversight): cada termo pode ser verificado à luz do que realmente acontece;
-  - [Dois Objetivos Constitucionais](../../../core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos atendidos por este arquivo:
-    - [Florescimento](../../../core_00.000_preamble.md#flourishing): termos que não podem significar o que for conveniente protegem os sencientes;
-    - [Continuidade](../../../core_00.000_preamble.md#continuity): uma estrutura fixa mantém as definições sólidas à medida que o texto cresce;
-- Princípios do Capítulo Dois:
-  - [§5 Verdade (Restrição de Integridade Epistêmica)](../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
-  - [§14.1 Princípio Constitucional de Não Contorno](../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
-- Artigos do Capítulo Quatro:
-  - [Artigo XIX](../../../core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Auditoria, Transparência e Verificação Independente*);
-  - [Artigo XXVI-A](../../../core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Direito à Compreensibilidade Proporcional*).
