@@ -320,6 +320,13 @@
       "status": "blocking"
     },
     {
+      "id": "CHAPTER-TOPIC-01",
+      "legacy_ref": "Stale chapter number beside its topic",
+      "summary": "A chapter is not cited by a number that no longer owns the topic beside it: 'Chapter Twenty' next to misconduct, ACMD, or designation wording is flagged (designation is Chapter Fourteen; Chapter Twenty is Special Enforcement) unless the line links the Chapter Twenty file. New stale-number pairs are added as rows of TOPICS in tools/chapter_topic_cite_audit.py.",
+      "make_target": "chapter-topic-cite-audit",
+      "status": "blocking"
+    },
+    {
       "id": "SUBARTICLE-FRAMING-01",
       "legacy_ref": "Sub-Article Aims/Tetrad framing",
       "summary": "The Two Constitutional Aims and Constitutional Tetrad framing is stated once in a Chapter Four Article intro; a sub-Article body does not repeat it (an 'under the Two Constitutional Aims' intro, 'Legitimate pursuit runs through the Constitutional Tetrad', or Flourishing/Continuity/Participation/Oversight/Accountability/Timeliness items outside widgets). The sub-Article's own points go in its Trace widget.",

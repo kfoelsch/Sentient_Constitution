@@ -154,7 +154,7 @@ Every Standing Record must include, at minimum:
   - LEQU impact;
   - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
   - process / response character where applicable; and
-  - any Chapter Twenty designation status;
+  - any Chapter Fourteen designation status;
 - where several actors share or divide responsibility for a violation, the verified reasons for any adverse standing recorded against one particular actor, including:
   - causal role;
   - duty;

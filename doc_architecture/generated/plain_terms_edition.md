@@ -2024,7 +2024,7 @@ this is how gated pathways close. Only a **verified violation finding** — neve
 
 ##### Article XXIII-E: Voting and Special Locks
 
-some locks carry extra rules on top of [Article XXIII-D](../../core_04.030_rights_part_e.md#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Twenty** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
+some locks carry extra rules on top of [Article XXIII-D](../../core_04.030_rights_part_e.md#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
 
 [Source](../../core_04.030_rights_part_e.md#article-xxiii-e-voting-and-special-locks)
 
@@ -2202,7 +2202,7 @@ after the emergency, look back honestly and publish what you find — with only 
 
 ##### Article XXX-B: Rights-Collision Procedure and Restorative Alignment
 
-rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Eighteen** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Twenty** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.
+rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Twelve** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Fourteen** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.
 
 [Source](../../core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment)
 

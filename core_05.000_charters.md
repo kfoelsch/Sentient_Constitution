@@ -1032,7 +1032,7 @@ If a failure is still not resolved when the resolution window ends:
   - as a last step, dissolution.
 - **The forum decides:** Only the forum with jurisdiction decides which step to take, if any. No step follows automatically from a missed window or a failed finding. Whichever step is taken, the continuity safeguards keep services, records, and challenge rights in place.
 - **Dissolution:** A dissolution carries a Dissolution Reformation Lock, so the dissolved Chartered Party and its successor entities may not be re-formed, and the lock is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits)).
-- **Not a substitute:** Dissolution never replaces ACMD under Chapter Twenty or the accountability of the responsible sentients.
+- **Not a substitute:** Dissolution never replaces ACMD under Chapter Fourteen or the accountability of the responsible sentients.
 
 <a id="88-fairness-to-the-holder"></a>
 #### 8.8 Fairness to the Holder

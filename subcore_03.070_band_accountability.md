@@ -3632,7 +3632,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (23.000 §3.5); read with Chapter Twenty designation due-process cross-references in Chapter Twenty-Three §4.
+- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (23.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Twenty-Three §4.
 
 </details>
 
@@ -3650,7 +3650,7 @@ See **Anti-Segmentation Principle**.
     - a pattern of system-wide integrity failure across institutions.
   - It applies where any of the following depends on that decision:
     - Subcore 10-D impact measurement;
-    - a corresponding Chapter Twenty anti-constitutional-misconduct designation; or
+    - a corresponding Chapter Fourteen anti-constitutional-misconduct designation; or
     - Rights-Floor enforcement.
   - It includes the alignment rulings and coordinated records described in Chapter Twenty-Three §3.5 (*Integrity Forums*).
   - **Out of scope:**
@@ -3699,7 +3699,7 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
     **Primary assessment:**
-    - Preserve **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)-class review safeguards and Chapter Twenty due-process hooks when a lower family certifies or escalates a matter.
+    - Preserve **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)-class review safeguards and Chapter Fourteen due-process hooks when a lower family certifies or escalates a matter.
     - Distinguish constitutional questions for ruling from provisional implementation rulings on operational law under Chapter Twenty-Three §3.6 (*Constitutional Forums*), §6.7 (*Provisional Implementation Operational Law*), and §7 (*Escalation and Questions for Ruling*).
 <a id="forum-family-constitutional-c"></a>
 - **What must hold**
@@ -3759,7 +3759,7 @@ See **Anti-Segmentation Principle**.
     - findings; and
     - contest paths.
 
-    Even in a mixed-stakes lead record, Contribution Axis and Violation Axis measurements, any Chapter Twenty designation, and Chapter Sixteen standing effects must remain separately auditable. Keep dispute-phase material separate from Chapter Fourteen verified inputs for standing.
+    Even in a mixed-stakes lead record, Contribution Axis and Violation Axis measurements, any Chapter Fourteen designation, and Chapter Sixteen standing effects must remain separately auditable. Keep dispute-phase material separate from Chapter Fourteen verified inputs for standing.
 <a id="forum-case-record-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -4032,7 +4032,7 @@ Where admission scope is met, this cluster is the shared home for the Chapter Th
 - Standing Records and standing effects;
 - standing locks;
 - gated pathways, the roles, privileges, and kinds of access that standing effects open, limit, or close; and
-- Chapter Twenty designation-review vocabulary.
+- Chapter Fourteen designation-review vocabulary.
 
 **Cluster members.** This cluster comprises:
 
@@ -4053,7 +4053,7 @@ Where admission scope is met, this cluster is the shared home for the Chapter Th
 - [Single Catastrophic Incident](subcore_03.070_band_accountability.md#single-catastrophic-incident);
 - [Sustained High-Gravity Pattern](subcore_03.070_band_accountability.md#sustained-high-gravity-pattern).
 
-**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Twenty designation review, or non-substitution discipline required by Chapters Fourteen through Twenty-One. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
+**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Twenty-One. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 See **Anti-Segmentation Principle**.
 
@@ -4313,7 +4313,7 @@ See **Anti-Segmentation Principle**.
     - Classify **standing** only from findings that satisfy Subcores **3-A to 3-C** and the [Subcore 10-B — **verified inputs for standing**](subcore_10.020_standing_assessment.md#45-verified-input-gate) rule.
     - Identify the finding authority or record basis, affected subject and scope, applicable violation-nature classification, evidence, contest path, and whether the violation finding is final, under review, superseded, resolved, or remediated for standing.
     - Record the verified finding basis and violation-nature classification together.
-    - Include verified impact and resulting slot, applicable character descriptors or supplements, scope, review status, and any Chapter Twenty designation.
+    - Include verified impact and resulting slot, applicable character descriptors or supplements, scope, review status, and any Chapter Fourteen designation.
     - Conduct-character descriptors do not move the numeric slot; the rule is in [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
     - Apply Chapter Fourteen's no-offset rule and keep Violation Axis inputs separate from [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature).
     - For adverse standing effect, a violation finding without an applicable violation-nature classification is incomplete, and so is a violation-nature label without verified violation findings.
@@ -4859,11 +4859,11 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: Anti-Constitutional Misconduct Review asks whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 receives the matching Chapter Twenty anti-constitutional-misconduct designation. Chapter Twenty does not assign or move the numeric slot.*
+*In plain terms: Anti-Constitutional Misconduct Review asks whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 receives the matching Chapter Fourteen anti-constitutional-misconduct designation. Chapter Fourteen does not assign or move the numeric slot.*
 
 - **What it is**
   - **In scope:**
-    - The Chapter Twenty process that decides whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 impact slot receives the matching anti-constitutional-misconduct designation (ACMD).
+    - The Chapter Fourteen process that decides whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 impact slot receives the matching anti-constitutional-misconduct designation (ACMD).
     - The process identifies the unified incident, applies the criteria, tests the ACMD conditions, and confirms due-process safeguards.
     - It does not assign or move the numeric slot.
   - **Out of scope:**
@@ -4877,14 +4877,14 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
     **Primary assessment:**
-    - Before adding the ACMD, require a bounded Standing Record with a Subcore 10-D impact slot, verified input basis, unified-incident analysis, Chapter Twenty criteria assessment, independent review, contestable notice, and reasoned publication.
+    - Before adding the ACMD, require a bounded Standing Record with a Subcore 10-D impact slot, verified input basis, unified-incident analysis, Chapter Fourteen criteria assessment, independent review, contestable notice, and reasoned publication.
     - Keep change-path validity, forum operations, rights remedies, and governance consequences in their own chapters.
 <a id="top-slot-review-c"></a>
 <a id="anti-constitutional-misconduct-review-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use Chapter Twenty criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Sixteen standing lock to assign or move the numeric Violation Axis slot; or
-    - add the ACMD without Chapter Twenty criteria and safeguards.
+    - use Chapter Fourteen criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Sixteen standing lock to assign or move the numeric Violation Axis slot; or
+    - add the ACMD without Chapter Fourteen criteria and safeguards.
 
 ---
 
@@ -4913,7 +4913,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A whole episode, sustained campaign, or connected pattern assessed together for Chapter Twenty designation review.
+    - A whole episode, sustained campaign, or connected pattern assessed together for Chapter Fourteen designation review.
     - The conduct must share material actors, objectives, continuity over time, causal links, or a unified design.
     - Treating it as one incident prevents artificial splitting that would understate satisfied criteria, verified impact, or accountability.
   - **Out of scope:**
@@ -4929,7 +4929,7 @@ See **Anti-Segmentation Principle**.
 <a id="unified-incident-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - split one materially connected scheme into separate incidents to avoid Chapter Twenty criteria, gravity, review, publication, or remedy consequences; or
+    - split one materially connected scheme into separate incidents to avoid Chapter Fourteen criteria, gravity, review, publication, or remedy consequences; or
     - merge unrelated events solely to intensify classification without a material connection.
 
 ---
@@ -4960,7 +4960,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The combined evidence and reasoning used to assess a unified incident under Chapter Twenty's designation criteria and due-process safeguards after Subcore 10-D assigns the impact slot.
+    - The combined evidence and reasoning used to assess a unified incident under Chapter Fourteen's designation criteria and due-process safeguards after Subcore 10-D assigns the impact slot.
     - It keeps overlapping facts, actors, effects, criteria, and review status together while preserving separate proof for each criterion or pattern.
   - **Out of scope:**
     - ordinary separate case files for truly unrelated incidents; and
@@ -4972,14 +4972,14 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - State the incident boundary, material facts, evidence source, implicated criteria, independently proven elements, review status, contest path, and overlap among named patterns.
-    - Count a conduct element toward more than one Chapter Twenty criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives — not when one undifferentiated course of conduct is given several labels.
+    - Count a conduct element toward more than one Chapter Fourteen criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives — not when one undifferentiated course of conduct is given several labels.
 <a id="unified-record-c"></a>
 <a id="unified-incident-record-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - fragment records to hide pattern gravity;
     - merge records in a way that obscures distinct subjects or review rights;
-    - count one undifferentiated course of conduct toward several Chapter Twenty criteria or named patterns without separate actions taken toward differing objectives;
+    - count one undifferentiated course of conduct toward several Chapter Fourteen criteria or named patterns without separate actions taken toward differing objectives;
     - use character descriptors to assign or move the Subcore 10-D impact slot, including:
       - intent;
       - duty;
@@ -4989,7 +4989,7 @@ See **Anti-Segmentation Principle**.
       - obstruction;
       - coercion; or
       - process/response character.
-    - issue a final Chapter Twenty designation without a reasoned, auditable unified incident record.
+    - issue a final Chapter Fourteen designation without a reasoned, auditable unified incident record.
 
 ---
 
@@ -5017,7 +5017,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Twenty may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
+    - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Fourteen may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
     - This includes loss or suspension of operative constitutional authority; material, population-scale loss of contestability or Rights-Floor continuity; or comparable harm relevant to survival or system continuity.
   - **Out of scope:**
     - serious but non-catastrophic violations; and
@@ -5028,7 +5028,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - Measure the verified impact as a whole under Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*).
-    - If the resulting slot is 7, 8, or 9, then apply Chapter Twenty's designation criteria and due-process safeguards.
+    - If the resulting slot is 7, 8, or 9, then apply Chapter Fourteen's designation criteria and due-process safeguards.
     - Verified impact — not intent, another character descriptor, or the number of isolated acts — sets the numeric slot.
 <a id="single-catastrophic-incident-c"></a>
 - **What must hold**
@@ -5050,7 +5050,7 @@ See **Anti-Segmentation Principle**.
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation),
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review),
   - [Unified Incident](subcore_03.070_band_accountability.md#unified-incident),
-  - [Unified Incident Record](subcore_03.070_band_accountability.md#unified-incident-record), Chapter Twenty criterion 3 (*Material rollback effect*),
+  - [Unified Incident Record](subcore_03.070_band_accountability.md#unified-incident-record), Chapter Fourteen criterion 3 (*Material rollback effect*),
   - [System Capture](subcore_03.075_band_continuity.md#system-capture),
   - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty), and
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
@@ -5064,7 +5064,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - A unified incident made up of continuing, repeated, or systematically reinforced conduct whose combined verified impact reaches Subcore 10-D slot 7, 8, or 9.
-    - It may then undergo Chapter Twenty designation review.
+    - It may then undergo Chapter Fourteen designation review.
     - Material rollback, blocked or chilled challenge rights, Rights-Floor degradation, correction delayed beyond practical remedy, an equivalent structural workaround, institutional scale, capture, and durability may describe the pattern and support designation analysis.
   - **Out of scope:**
     - ordinary repeated defects without combined constitutional harm reaching Subcore 10-D slot 7, 8, or 9; and
@@ -5081,12 +5081,12 @@ See **Anti-Segmentation Principle**.
       - capture;
       - durability; and
       - practical limits on remediation.
-    - A pattern may reach Chapter Twenty gravity without a single catastrophic moment.
+    - A pattern may reach Chapter Fourteen gravity without a single catastrophic moment.
 <a id="sustained-high-gravity-pattern-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - treat repeated high-gravity conduct as isolated minor events to avoid review; or
-    - escalate ordinary repeated defects to Chapter Twenty gravity without proof of combined constitutional harm.
+    - escalate ordinary repeated defects to Chapter Fourteen gravity without proof of combined constitutional harm.
 
 ---
 
@@ -5480,7 +5480,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), regardless of its procedural form? Detect:
 
     - re-introduction framings that route the prohibited measure through:
-      - Subcore 10-D impact slots or Chapter Twenty designation ("final slot 8 / slot 9" predicates);
+      - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
       - **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) emergency measures;
       - **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
       - adopter-document custody; or
@@ -5507,7 +5507,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** A state, operator, or comparable actor imposes irreversible deprivation of life as a justice measure — non-compliant without exception under revised **Article XXIV-B** (*Restriction Floors*).
   - **Secondary failure:**
-    - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Twenty designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
+    - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Fourteen designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
     - using lasting but reversible containment under **Article XXIV-B** (*Restriction Floors*) as a stepping-stone or justification for the prohibited measure; or
     - re-labeling an involuntarily-imposed outcome as "voluntary discontinuation" to route into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
   - **Tertiary failure:** Substrate-class narrowings on taxonomy grounds alone ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).

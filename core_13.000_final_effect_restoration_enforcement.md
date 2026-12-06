@@ -288,7 +288,7 @@ Contribution has a currentness half-life under [§3.1 Recency and Currentness](c
 
 - slot **1**, **2**, or **3** findings are archived on completed restoration;
 - slot **4**, **5**, or **6** findings are archived after a published period that may not exceed the [§3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness) contribution half-life;
-- slot **7**, **8**, or **9** findings remain active indefinitely, subject to [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) restoration rules and Chapter Twenty.
+- slot **7**, **8**, or **9** findings remain active indefinitely, subject to [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) restoration rules and Chapter Fourteen.
 
 A public notice under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings) comes down when its violation Standing Record is archived.
 

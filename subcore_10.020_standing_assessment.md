@@ -512,7 +512,7 @@ A contribution Standing Record also states its Question 2 contribution measureme
 
 ##### 6.1.5 Additional Fields for Violation Standing Records
 
-A violation Standing Record also states its Question 2 violation measurement, including any Chapter Twenty designation status; where several actors share responsibility, the verified reasons for any adverse standing recorded against one of them; and, for a forum disclosure omission or recusal-process failure, the verified basis and its effect on the panel and on contestability. Any later Chapter Sixteen standing effect must rest on the measurement recorded there. The fields in full are in [Subcore 10-A §4.3 Additional Fields for Violation Standing Records](subcore_10.010_standing_record_event_types_fields_custody.md#43-additional-fields-for-violation-standing-records).
+A violation Standing Record also states its Question 2 violation measurement, including any Chapter Fourteen designation status; where several actors share responsibility, the verified reasons for any adverse standing recorded against one of them; and, for a forum disclosure omission or recusal-process failure, the verified basis and its effect on the panel and on contestability. Any later Chapter Sixteen standing effect must rest on the measurement recorded there. The fields in full are in [Subcore 10-A §4.3 Additional Fields for Violation Standing Records](subcore_10.010_standing_record_event_types_fields_custody.md#43-additional-fields-for-violation-standing-records).
 
 <a id="62-related-standing-record-cross-references"></a>
 

@@ -289,6 +289,12 @@
       "writes": false,
       "note": "ARTICLE-LIST-ORDER-01; in make regression; --fix reorders in place"
     },
+    "chapter-topic-cite-audit": {
+      "category": "links",
+      "run": "auto",
+      "writes": false,
+      "note": "CHAPTER-TOPIC-01; in make regression; a chapter cited by a number that no longer owns the topic beside it"
+    },
     "subarticle-framing-audit": {
       "category": "layout",
       "run": "auto",
@@ -830,6 +836,11 @@
       "writes": false
     },
     "article-list-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "chapter-topic-cite-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

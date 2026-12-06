@@ -582,6 +582,9 @@
   "list-label-echo-audit": {
    "scope": "corpus"
   },
+  "chapter-topic-cite-audit": {
+   "scope": "corpus"
+  },
   "subarticle-framing-audit": {
    "scope": "corpus"
   },

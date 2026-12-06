@@ -2664,7 +2664,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Must not exclude based on [Substrate Class](subcore_03.090_band_participation.md#substrate-class), consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) and [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community). Where status is materially disputed or contested, apply [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) and the **Article VI-B** (*Sentience-Status Adjudication Floor*) Rights-Floor adjudication right. Test that the rule is not narrowed through:
     - adopter-jurisdiction framing;
     - Subcore 10-D impact measurement;
-    - Chapter Twenty designation; or
+    - Chapter Fourteen designation; or
     - comparable mechanism.
 <a id="sentience-non-exclusion-c"></a>
 - **What must hold**

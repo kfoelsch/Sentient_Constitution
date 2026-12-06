@@ -2,7 +2,7 @@
 
 **Status:** Adopted implementation (non-core). **Authoritative** meaning remains in [Subcore 10-B](../subcore_10.020_standing_assessment.md) and [Subcore 10-F](../subcore_10.060_standing_integration.md). Separate contribution and violation Standing Records use the same [Subcore 10-D §8 unified proportional LEQU scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes): nine impact slots, a **5x** progression, and **s = 7 = 1 LEQU**. The axes remain separate and may not offset.
 
-**Slot groups and display roles (both axes).** The Contribution Axis retains its four constitutional bands. The Violation Axis uses neutral impact labels on the same LEQU bands. Conduct character and any Chapter Twenty anti-constitutional designation are separate fields, not slot inputs. Older tranche and violation-character keys remain legacy shorthand only.
+**Slot groups and display roles (both axes).** The Contribution Axis retains its four constitutional bands. The Violation Axis uses neutral impact labels on the same LEQU bands. Conduct character and any Chapter Fourteen anti-constitutional designation are separate fields, not slot inputs. Older tranche and violation-character keys remain legacy shorthand only.
 
 **Sub-tier** keys and display. The stable interchange key remains **`minor`** | **`mid`** | **`major`** for compatibility. Violation display labels are **Minor**, **Small**, **Substantial**, **Significant**, **Serious**, **Major**, **Severe**, **Grave**, and **Catastrophic Constitutional Impact**.
 
@@ -60,11 +60,11 @@ Assign the highest `s` for which `x ≥ T(s)`. Equivalently, each slot below `s 
 | 8 | `5 ≤ x < 25` |
 | 9 | `x ≥ 25` |
 
-**No character multiplier.** Negligence, concealment, coercion, violence, recurrence, and intent remain separately recorded. They may affect safeguards, attribution, remedy, or Chapter Twenty designation, but they do not multiply `x`.
+**No character multiplier.** Negligence, concealment, coercion, violence, recurrence, and intent remain separately recorded. They may affect safeguards, attribution, remedy, or Chapter Fourteen designation, but they do not multiply `x`.
 
 Legacy **V-FN**, **V-RSN**, **V-CSN**, **V-DHN**, **V-AN**, **V-CPP**, **V-CGN**, and **V-CN** values describe former character-based mappings only. They must not derive a slot in new records. New records store the numeric violation slot and neutral impact label directly.
 
-Chapter Twenty may attach a corresponding anti-constitutional-misconduct designation to an existing `s` = 7–9 violation; it does not assign or alter that slot.
+Chapter Fourteen may attach a corresponding anti-constitutional-misconduct designation to an existing `s` = 7–9 violation; it does not assign or alter that slot.
 
 ---
 
@@ -124,5 +124,5 @@ Implementations may record the two numbers for one event or pattern, `C_measure`
 - [ch06_nine_slot_constants.json](ch06_nine_slot_constants.json) — one JSON object per slot with shared LEQU lower bounds, neutral displays, and legacy-compatible helper fields.
 - [schemas/ch06_assessment.schema.json](schemas/ch06_assessment.schema.json) — optional **`nine_slot`** on **assessment** snapshots; **unchanged** **Contribution Axis** / **Violation Axis** **enum** **fields** **remain** **required** **where** **already** **required** **for** **portability**.
   - **Two snapshots, not one.** A contribution snapshot (`snapshot_kind` = `contribution`) carries only the Contribution Axis fields and `contribution_slot`. A violation snapshot (`snapshot_kind` = `violation`) carries only the Violation Axis fields, `violation_slot`, and `violation_lequ_loss`. An optional `linked_assessment_id` points to the companion snapshot as a cross-reference; it carries no slot, measure, or severity from the other snapshot. An axis with no verified Standing Record has no snapshot, and absence is not read as a zero.
-  - **No combined fields.** The `joint` block (it only repeated the violation severity) and the subject-level running totals `c_star_cumulative` and `v_star_sum`, with the alias `highest_finding_slot`, are not part of a snapshot. A new record must not carry them, and an implementation must not compute, update, display, or use them. The pre-split single-object shape stays valid in the schema as a deprecated, read-only form so existing records can be read; it is not to be created, and its retired fields never derive a slot. Sections 3 and 4 above still describe how a legacy `C*` value in an old record is read. A violation snapshot's optional Chapter Twenty designation is stored as `misconduct_designation`; the old name `chapter_twelve` is valid only in the legacy shape.
+  - **No combined fields.** The `joint` block (it only repeated the violation severity) and the subject-level running totals `c_star_cumulative` and `v_star_sum`, with the alias `highest_finding_slot`, are not part of a snapshot. A new record must not carry them, and an implementation must not compute, update, display, or use them. The pre-split single-object shape stays valid in the schema as a deprecated, read-only form so existing records can be read; it is not to be created, and its retired fields never derive a slot. Sections 3 and 4 above still describe how a legacy `C*` value in an old record is read. A violation snapshot's optional Chapter Fourteen designation is stored as `misconduct_designation`; the old name `chapter_twelve` is valid only in the legacy shape.
 - [LEQU_CALIBRATION_REFERENCE.md](LEQU_CALIBRATION_REFERENCE.md) — reference method and worked slot assignments for estimating `x` (biological and non-biological). Process support; cannot narrow core or assign a live record.

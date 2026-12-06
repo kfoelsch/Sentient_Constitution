@@ -151,7 +151,7 @@ This Article states **constitutional floors** for standing and participation sta
 - **Continuity:** standing discipline stays revisable across time. [Standing locks](subcore_03.070_band_accountability.md#standing-lock) and other standing restrictions:
   - remain proportionate;
   - remain restorable where corrected; and
-  - must not harden into permanent exclusion from foundational constitutional voice, except where **Chapter Twenty** **anti-constitutional misconduct** classification and [**Chapter twenty-one §6.1**](core_21.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*) expressly withhold durable political voice pending **full restitution**.
+  - must not harden into permanent exclusion from foundational constitutional voice, except where **Chapter Fourteen** **anti-constitutional misconduct** classification and [**Chapter twenty-one §6.1**](core_21.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*) expressly withhold durable political voice pending **full restitution**.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
@@ -408,7 +408,7 @@ This Article sets out how violations are recorded and how standing locks attach:
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Special Locks*); [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)(*Entitlement and Eligibility*).
-- Read with: [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Twenty** (*Anti-Constitutional Misconduct*).
+- Read with: [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*).
 </details>
 
 <details>
@@ -423,7 +423,7 @@ This Article sets out how violations are recorded and how standing locks attach:
 
 <br>
 
-*In plain terms: some locks carry extra rules on top of [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Twenty** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.*
+*In plain terms: some locks carry extra rules on top of [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.*
 
 This Article sets out the limits on voting locks and special locks:
 
@@ -451,7 +451,7 @@ This Article sets out the limits on voting locks and special locks:
   - **Risk Authority Standing Lock:** A verified failure in handling a material risk to others, where others were materially harmed or put in material danger, creates this lock, on a sentient or an Operating Party. It closes every position that influences how material risks at scale are managed, bars expanding them, and reduces what the subject runs to a safe scale by default, which a forum may reverse on evidence of diligent behavior. It lasts in proportion to the risk mismanaged, and longer where the failure continued after notice. It does not reach ordinary work, speech, protected reporting, survival-critical access, or honest error.
   - **Perjury Standing Lock:** A verified, knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, given to a forum, a verifying authority, a certifier, or a record custodian, creates this lock. It closes the attestation and verifying pathways and puts the subject's own statements to independent corroboration. It does not restrict testimony, petition, defense, or protected reporting. Ordinary apology, a bare retraction, prior contribution, or reputation cannot lift that lock by itself.
   - **Dissolution Reformation Lock:** A final dissolution order under **CI-12.210 §4** (*Dissolution*) creates this lock. It sits on the dissolved Chartered Party and its successor entities and not on a sentient, and it bars their return under any name or form while it stands. It is the one lock here that can be permanent, and only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm: time, a resolved cause, or a change of holders cannot lift it then, and it ends only if the order is set aside or its violation finding is shown wrong. Otherwise it lifts on an independent restoration finding. It bars no sentient from forming a different Operating Party.
-  - **Anti-Constitutional Trust Lock:** Final **Chapter Twenty** anti-constitutional misconduct creates this lock. While active, it bars roles or material influence over **Class A**, **Class B**, or **Class C** systems, constitutional forums, constitutional alignment recognition, critical-system stewardship, and anti-constitutional accountability pathways until strict independent restoration is verified.
+  - **Anti-Constitutional Trust Lock:** Final **Chapter Fourteen** anti-constitutional misconduct creates this lock. While active, it bars roles or material influence over **Class A**, **Class B**, or **Class C** systems, constitutional forums, constitutional alignment recognition, critical-system stewardship, and anti-constitutional accountability pathways until strict independent restoration is verified.
 
 ### Article XXIV: Justice After Verified Violation
 
