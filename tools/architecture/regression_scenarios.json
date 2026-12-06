@@ -1235,6 +1235,16 @@
       "RS-CH2-RISK-027",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-028",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-029",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2719,6 +2729,18 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "When a regional adopter incorporates, one sentient sits on its assembly and on the panel of the forum that reviews that assembly's acts; a second chairs a district forum and is also paid staff at a public library; a third, a retired auditor, is drawn by lot to audit the Public Audit Office while serving on the board of the water utility whose figures that office verifies. During a flood emergency, a former panelist on the emergency reserve roster is called back to a forum while still holding an assembly seat. **Expect:** under [Chapter Two §17.8](../core_02.050_governance_incentive_application.md#178-one-public-primary-role) (*One Public Primary Role*), the first must choose one Primary Role within the seat choice period, and the assembly and its reviewing forum are a checking pair that no exception allows; the library job is ordinary employment and not limited, and the forum chair discloses it under §17.7; the third keeps the utility board seat only if it is not a public Primary Role, and is in any case left out of a draw touching a body whose figures the office verifies where they hold a stake (Subcore 7-G §10). The recalled panelist may serve for as long as the emergency lasts, and no longer, unless the forum reviews the assembly's acts.",
       "read_with": "Chapter Two §§15.8, 17.7, 17.8; Chapter Three Primary Role; Subcore 7-G §10."
+    },
+    {
+      "id": "RS-CH2-RISK-028",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A venture investor holds board seats in seven startups and chairs one of them as its chief executive. Five of the startups are below Class C. Two have grown to Class C: a payments firm and a rival payments firm, whose combined share of their market reaches the adopter's market concentration threshold. The investor's fund also owns shares in a third Class C firm without a board seat, and a partner of the fund sits on that firm's board on the investor's instructions. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the five smaller boards and the shareholding without a seat are not limited, but stay disclosed under §17.7; the two rival boards are barred together, so the investor chooses one within the seat choice period, counted from when the second firm's Class C rating is published; the partner's seat counts as the investor's own, as a seat held by proxy. The shared seats also count as coordination between the rivals in §11.2 and §11.3 review, even after one is given up, for the period they were held. The cap of four Class C seats, one executive, is not reached.",
+      "read_with": "Chapter Two §§11.1–11.3, 17.7, 17.9; Chapter Three Primary Role and Material Control Line; CI-21.205 §9."
+    },
+    {
+      "id": "RS-CH2-RISK-029",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A director sits on the board of a Class B energy firm and on the board of the audit firm that audits it. A second director chairs the audit committee of a Class C hospital network and also sits on the board of the network's only supplier of a dialysis system, which would take a year to replace. A third sits on a regional assembly and on the board of a Class C water utility whose rate request is before that assembly; the assembly has also passed a general water-quality law that binds all utilities. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the first and second are checking pairs and must give up one seat each, and recusal does not cure them, because the conflict runs through everything the seats decide; the third may not hold the utility seat while the utility's own rate request is before the assembly, but the general law alone would not have barred it. If any seat is still held after the seat choice period, it is vacated only once a forum finds the violation; the later-taken seat goes, and decisions already taken stay valid.",
+      "read_with": "Chapter Two §§17.7–17.9; Article XV-E; CI-21.205 §9."
     }
   ]
 }

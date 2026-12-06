@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **495** of **775** headings carry a gloss (64%).
+Coverage: **496** of **776** headings carry a gloss (64%).
 
 ## Contents
 
@@ -17,7 +17,7 @@ Coverage: **495** of **775** headings carry a gloss (64%).
 - [CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT](#chapter-02-part-c-collision-resolution-and-the-override-limit) — `core_02.020_interaction_interpretation.md` (14/18 glossed)
 - [CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION](#chapter-02-part-d-constitutional-interpretation) — `core_02.030_constitutional_interpretation.md` (5/12 glossed)
 - [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/20 glossed)
-- [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (22/29 glossed)
+- [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
@@ -868,7 +868,7 @@ a steward holds the role for the sake of the sentients the system touches, not f
 
 ## CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION
 
-Source file: [`core_02.050_governance_incentive_application.md`](../../core_02.050_governance_incentive_application.md) · 22/29 headings glossed
+Source file: [`core_02.050_governance_incentive_application.md`](../../core_02.050_governance_incentive_application.md) · 23/30 headings glossed
 
 #### 17. Governance under Stewardship Discipline
 
@@ -923,6 +923,12 @@ anyone who decides, reviews, audits, or advises for others says what ties and st
 one sentient may hold a seat with real power over others in only one public institution at a time. Ordinary public jobs, volunteer work, and being drawn by lot for one matter are not limited. Seats that check each other can never be held together.
 
 [Source](../../core_02.050_governance_incentive_application.md#178-one-public-primary-role)
+
+##### 17.9 Private Primary Roles
+
+in large private institutions, one sentient may not hold seats with real power in two rivals, in a firm and in whoever checks it, or in more than four such institutions at once, only one of them as an executive. Someone holding a public seat may not hold a private seat in an institution whose own matters come before that public body. Owning shares, working, volunteering, and sitting on the boards of smaller institutions are not limited.
+
+[Source](../../core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
 #### 18. Systemic Evaluation Requirement
 

@@ -2526,6 +2526,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream:
   - [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role) (2.050 §17.8);
+  - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7);
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
@@ -2557,8 +2558,9 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether an institution's published seat map marks which seats are Primary Roles from the authority each seat actually holds.
 
     **Primary assessment:** Evaluate whether:
-    1. each seat was classed from its actual authority over others, not from its title, pay, or the label an institution gives it; and
-    2. no sentient held Primary Roles in more than one public institution at a time, except as [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role) allows.
+    1. each seat was classed from its actual authority over others, not from its title, pay, or the label an institution gives it;
+    2. no sentient held Primary Roles in more than one public institution at a time, except as [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role) allows; and
+    3. no sentient held Primary Roles in Institutions of Class C or higher in a combination that [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) bars, counting a seat directed through a nominee or a binding adviser as held.
 <a id="primary-role-c"></a>
 - **What must hold**
   - **Primary failure:** Class a seat with deciding, reviewing, auditing, certifying, or oversight authority as ordinary employment, advice, or volunteer work, so that a second public seat escapes the limit.

@@ -450,6 +450,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
   - [§11.4](#114-resource-and-dependency-concentration-adopter-tunable) rules for applying it); **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (
   - [§11.2](#112-pro-competition-and-anti-domination) the banned conduct and its remedies); **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** (
   - [§11.3.2](#1132-consolidation-ceiling-mechanism-adopter-tunable) how to set the ceiling).
+- Read with: [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9), which uses the §11.1 threshold for its test of rivals and whose shared seats between rivals count in §11.2 and §11.3 review.
 - Downstream: Shapes the rights surface for resource allocation, fair compensation, collective organization, interoperability, exit, and anti-capture review; especially [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), and [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity).
 - Subsections (reading order):
   - [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) ·
@@ -746,6 +747,8 @@ where that power foreseeably degrades:
 - contestability;
 - constitutional review.
 
+**Shared seats between rivals:** where the same sentients hold [Primary Roles](subcore_03.070_band_accountability.md#primary-role) in institutions that compete in the same market, those shared seats are a form of coordination between the institutions. Review under this subsection and under §11.3 (*Consolidation Ceiling*) counts them, whether or not they reach the threshold at which [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) bars them.
+
 <a id="1123-remedies"></a>
 ##### 11.2.3 Remedies
 
@@ -895,6 +898,7 @@ The following remain in scope where they preserve effective consolidation while 
 - licensing arrangement(s);
 - patent arrangement(s);
 - common-ownership arrangement(s);
+- shared Primary Roles between rivals (*the same sentients holding seats in competing institutions*);
 - cross-platform arrangement(s);
 - successor(s);
 - delegated arrangement(s);
