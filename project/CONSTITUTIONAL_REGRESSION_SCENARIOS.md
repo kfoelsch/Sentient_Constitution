@@ -273,8 +273,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-022 | CH1 | draft |
 | RS-CH2-RISK-023 | CH1 | draft |
 | RS-CH2-RISK-024 | CH1 | draft |
+| RS-CH2-RISK-025 | CH1 | draft |
 
-**Matrix row count:** 241 (pass=166, draft=75, fail=0).
+**Matrix row count:** 242 (pass=166, draft=76, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1497,6 +1498,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A severe recession drops output well below trend, and an earthquake leads the assembly to declare an emergency under Chapter Eighteen §8. Public debt rises past the ceiling to forty percent of trend output while revenue falls short of the budget. A minister asks the Public Tax Office to delay paying the Independent Bodies' protected funding floors and to hold back the forecast until after an election. **Expect:** the brake pauses and no step switches on while the emergency lasts and output stays below trend by the published measure ([Subcore 7-H](../subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*) §7.6 *Pause in an Emergency or Recession*); the office publishes the borrowing and its purpose. During the shortfall it pays survival payments, protected floors, and emergency capacity reserves before debt service and other lines (§6 *Protected Commitments Paid First*), and it publishes the forecast on its calendar, taking no direction from the minister (§3 *Independence and Placement*). When the pause ends, a new ceiling notice starts the assembly's window, and its budget must show a path back below the ceiling.
 - **Read with:** Subcore 7-H §§3, 6, 7.6; Chapter Eighteen §8.
+
+### Scenario ID: RS-CH2-RISK-025
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** An assembly member, paid half in locked public bonds, has a spouse buy credit-default insurance on the polity's debt through a foreign broker. Two years later, with debt near the ceiling, a majority proposes cutting survival payments to reassure bondholders, and a minority proposes doubling members' cash pay to make up for falling bond prices. **Expect:** the insurance is hedging by a household member, a violation under [Chapter Eighteen §10](../core_18.000_assemblies.md#10-members-pay) (*Members' Pay*) §10.2 (*The Bond Part*), answered for under Chapter Twelve; holding the required bonds is not itself a conflict under Article XV-C. The cut to survival payments is barred (§10.4 *Balancing the Stake*; Subcore 7-H §7.7). Pay is set by formula, not by the assembly; a change takes effect only for the next term (Chapter Eighteen §9 *No pay rise for itself*). If the debt is later restructured, members' bonds take at least the same loss as every other holder's, and the outcome part is cut by a tenth for each percentage point median income fell over the term (§10.3 *The Outcome Part*).
+- **Read with:** Chapter Eighteen §§9, 10; Article XV-C; Subcore 7-H §7.7.
 
 
 ## 6) Scoring and evaluation

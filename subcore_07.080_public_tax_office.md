@@ -226,7 +226,7 @@ The office works with the other bodies as follows:
 - **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
 - **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) on obligations to the future.
 - **The Public Policy Office:** the office's costings are available to [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) evaluations of tax rules.
-- **Assemblies and governing authorities:** the office answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
+- **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
 <a id="10-public-trail-audit-and-challenge"></a>
 ### 10. Public Trail, Audit, and Challenge
