@@ -2542,4 +2542,6 @@ Committed on branch `work`.
 - The delayed-notice exception for Subcore 4-B §4 is still waiting on the custodian's reply and is not part of this move.
 - Committed on `work`.
 
+**One thousand three hundred and thirty-second move (Article XVI-D plain terms: what "steering the system" means; 2026-12-06; wording only, no change in meaning).** Decision (custodian, in session: "Please clarify: 'and no one may try to steer the system a body uses to sort or summarize what it receives.'"). **Effect on a rule:** none. The plain-terms line overstated the rule as a flat ban; the binding item *Systems on the deciding side* makes such an approach influence contact and requires the body to treat submitted material as evidence, never as instructions. The plain-terms clause now says that, with its examples (instructions hidden in a document, planted data, text built to game a ranking). The binding text was already clear and is unchanged. Committed on `work`.
+
 **Next file:** [README.md](README.md)

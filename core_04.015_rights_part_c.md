@@ -1759,7 +1759,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 <br>
 
-*In plain terms: a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and no one may try to steer the system a body uses to sort or summarize what it receives.*
+*In plain terms: a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the body treats everything it receives as evidence, never as instructions to its tools.*
 
 This sub-Article applies to influence contact under [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system, and to the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*). Such contact is influence contact like any other, with these added floors:
 

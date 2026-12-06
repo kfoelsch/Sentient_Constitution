@@ -1758,7 +1758,7 @@ money can keep a deciding body running. It must never decide what the body decid
 
 ##### Article XVI-D: Authentic Voices and System-Mediated Influence
 
-a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and no one may try to steer the system a body uses to sort or summarize what it receives.
+a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the body treats everything it receives as evidence, never as instructions to its tools.
 
 [Source](../../core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence)
 
