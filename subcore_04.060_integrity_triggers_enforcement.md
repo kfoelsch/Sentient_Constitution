@@ -113,6 +113,7 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 **Process floors:**
 
 - **Notice and answer:** The sentient or body concerned is told the facts alleged and the evidence relied on, and may answer, before any finding.
+- **Delayed notice to protect evidence:** The investigating seat may delay notice and the chance to answer only where giving notice would risk the destruction of, or tampering with, evidence. The seat sets a short delay, states its reasons, and the Integrity Forum can review it. The delay ends before any finding: notice and a chance to answer always come before a finding.
 - **Evidence:** A violation finding rests on evidence verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) that meets the verification standards of **Subcores 3-A to 3-C**. An allegation, a report, or volume of complaint is not a finding.
 - **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
 - **Contest and review:** A finding can be contested under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).

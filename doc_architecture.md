@@ -2571,4 +2571,6 @@ Committed on branch `work`.
 
 Committed on `work`.
 
+**One thousand three hundred and thirty-seventh move (Subcore 4-B §4: delayed notice to protect evidence; 2026-12-06).** Decision (custodian, "please add", relayed by the coordinating session after it explained the exception; earlier the custodian chose "Add the exception" on its decision card). **Effect on a rule:** a narrow exception to the notice-and-answer floor of Subcore 4-B §4, which had none (move 1329, choice 2): the investigating seat may delay notice and the chance to answer only where notice would risk the destruction of, or tampering with, evidence; the delay is short, set with stated reasons, reviewable by the Integrity Forum, and ends before any finding, so notice and a chance to answer still always come before a finding. New item *Delayed notice to protect evidence* after *Notice and answer*. Committed on `work`.
+
 **Next file:** [README.md](README.md)
