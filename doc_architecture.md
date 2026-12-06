@@ -2395,4 +2395,11 @@ Committed on branch `work`.
 - **Choices made in drafting, for the custodian to confirm:** the stricter rule bars paid seats only, and allows unpaid Class C+ seats with disclosure and recusal (barring every Class C+ Primary Role is the simpler, stricter option); the cooling-off period likewise covers paid seats only; an adopter may move the ten percent default either way under §11.1.
 - Committed on `work`.
 
+**One thousand three hundred and seventeenth move (Private Primary Roles: no Class C+ Primary Role at all during a public term, and the cooling-off period covers every such role; 2026-12-06; CHANGE IN MEANING).** Decision (custodian, in session: "Please.", answering the coordinator's proposal of "no Class C and up Primary Role at all during a public term, and the 5-year wait covering every such role", the stricter option the sixteenth move left open). **Effect on a rule:** a wider must: the public-and-private rule and the private seat cooling-off period now reach unpaid Primary Roles too. What changed:
+
+- **[Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles):** a public Primary Role holder holds no Primary Role, paid or unpaid, in any Institution of Class C or higher (it was: no paid one, and an unpaid one only with disclosure and recusal and never with a matter of its own before the body). The definition of a paid role is removed, since nothing else used it. The private seat cooling-off period of five years now covers every Class C+ Primary Role, paid or unpaid. Plain-terms summary updated.
+- **Article XV-E** *Public to private seats* item and the **CI-21.205 §9** seat register (the paid field is dropped) follow.
+- **Regression scenarios:** RS-CH2-RISK-029 (the assembly member gives up the unpaid utility seat as well as the paid one) and RS-CH2-RISK-030 (the former auditor is offered the binding advisory seat three years after leaving, and waits) updated.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)
