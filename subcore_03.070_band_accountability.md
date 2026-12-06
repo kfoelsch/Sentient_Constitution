@@ -1978,6 +1978,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - [Covered Body](subcore_03.070_band_accountability.md#covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
 - [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
 - [Major Influencer](subcore_03.070_band_accountability.md#major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
+- [Public Figure](subcore_03.070_band_accountability.md#public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
 - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
 - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
 - [Record Seat](subcore_03.070_band_accountability.md#record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
@@ -2298,6 +2299,47 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - **What must hold**
   - **Primary failure:** Leave a party above a threshold undocumented, including by splitting its effort among parties acting together, or raise a threshold above the default.
   - **Secondary failure:** Hold a major-influencer record only in one place or under the control of the party it concerns.
+
+---
+
+<a id="public-figure"></a>
+
+#### Public Figure
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: [Subcore 7-I §8 Privacy and What It Keeps](subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) (S7-I §8), where a public figure is named in the influence register even when speaking only for their own stake.
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Major Influencer](subcore_03.070_band_accountability.md#major-influencer), and
+  - [Primary Role](subcore_03.070_band_accountability.md#primary-role).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: a public figure is someone whose name alone carries weight with those who decide: anyone who holds or has held public office, and anyone widely known to the public, such as a celebrity. When they approach a body that decides for others, the public may see it, even when they speak only for themselves.*
+
+- **What it is**
+  - **In scope:** A sentient who:
+    - holds or has held a public office, a [Primary Role](subcore_03.070_band_accountability.md#primary-role), or a seat in a [covered body](subcore_03.070_band_accountability.md#covered-body), or is a candidate for one; or
+    - is widely known to the public, such as a celebrity, so that their name gives their contact weight beyond their own stake.
+  - **Out of scope:** A sentient known only within their own community, workplace, or field, or known to the public only because of the matter at hand.
+  - **Depends on:** [Primary Role](subcore_03.070_band_accountability.md#primary-role); [Covered Body](subcore_03.070_band_accountability.md#covered-body).
+<a id="public-figure-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether the influence of those whose names carry weight was made visible.
+
+    **Primary assessment:** Evaluate whether:
+    1. each sentient who holds or has held public office, a Primary Role, or a seat in a covered body was treated as a public figure; and
+    2. their influence contact was named in the influence register without publishing their private contact details.
+<a id="public-figure-c"></a>
+- **What must hold**
+  - **Primary failure:** Leave a former officeholder or a widely known sentient unnamed in the influence register because they spoke only for their own stake.
+  - **Secondary failure:** Treat a sentient as a public figure only because of the matter at hand, or publish a public figure's private contact details.
 
 ---
 

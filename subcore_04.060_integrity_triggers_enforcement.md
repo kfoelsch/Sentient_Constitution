@@ -190,7 +190,7 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 **Funding-change log:** Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. The log must let a reader see whether a change followed a decision adverse to the funder.
 
-**Filed with the Public Disclosure Office:** Each gift-register entry and funding-change-log entry is also filed with the Public Disclosure Office within its disclosure filing window, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects).
+**Filed with the Public Disclosure Office:** Each gift-register entry and funding-change-log entry is also filed with the Public Disclosure Office within the gift-register entry window, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects).
 
 **Routing:** A violation of these rules:
 

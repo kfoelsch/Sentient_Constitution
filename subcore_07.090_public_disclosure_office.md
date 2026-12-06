@@ -84,9 +84,9 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 <a id="4-what-it-collects"></a>
 ### 4. What It Collects
 
-*In plain terms: the bodies send in what they recorded, and the parties who lobby for pay or for an organization say what they did. A sentient speaking for their own stake never has to file anything.*
+*In plain terms: the bodies send in what they recorded, and the parties who lobby for pay, for someone else, or for a large organization say what they did. A sentient speaking for their own stake never has to file anything, and neither does a small organization speaking for itself.*
 
-Each filing is made within the 30-day **disclosure filing window**, counted from the event it records, unless the rule it comes from sets a shorter time.
+Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
 
 **Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability.md#covered-body) files with the office:
 
@@ -99,13 +99,21 @@ Each filing is made within the 30-day **disclosure filing window**, counted from
 
 **Declared by interested parties:** An interested party declares each material influence contact it makes, the matter and body it concerns, and, for each gift-aggregation period, what it spent and how many sentients and systems it used to influence covered bodies. This duty applies where the interested party:
 
-- is an institution;
-- pays anyone, or is paid, to make influence contact; or
-- acts for another interested party, including through a system it operates.
+- pays anyone, or is paid, to make influence contact;
+- acts for another interested party, including through a system it operates; or
+- is an institution that crosses any declaration threshold below, even where it speaks only for its own stake through its own members and staff.
 
 Those acting together or through intermediaries declare together, and each names the others.
 
-**Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under **Article XVI** (*Influence and Anti-Corruption Safeguards*)-D (*Assistive use*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
+**Declaration thresholds for institutions:** An institution crosses a declaration threshold when, counting together the institutions under common control with it, its:
+
+- **assets** exceed 100 times the median local yearly wage;
+- **net wealth** (assets less debts) exceeds 50 times the median local yearly wage; or
+- **yearly income** exceeds 50 times the median local yearly wage.
+
+An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+
+**Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under the *Assistive use* item of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
 
 **Scaling:** what a filing must contain scales with material stake. Implementation text may ask for more. It may not exempt a covered body, an Electoral Office entry, or an interested party that this section requires to file.
 
@@ -119,7 +127,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 - **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
 - **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
 - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-- **In time to answer:** an entry is published within the 7-day **register publication window**, counted from filing, and before the matter it concerns is decided where it was filed in time, so that other participants can respond on the open Forum Case Record.
+- **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, and before the matter it concerns is decided where it was filed in time, so that other participants can respond on the open Forum Case Record.
 - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>
@@ -131,7 +139,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 - a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed;
 - a declaration or filing that differs from the other in who, when, what was asked or offered, or how much; and
-- a filing or declaration not made within the disclosure filing window.
+- a filing or declaration not made within the gift-register entry window.
 
 **Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
 
@@ -157,7 +165,7 @@ An interested party is a [**major influencer**](subcore_03.070_band_accountabili
 - spends more than the **major-influencer spending threshold** to influence covered bodies; or
 - uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact.
 
-**Default spending threshold:** 250 times the median local daily wage, counted the same way as the gift threshold of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
+**Default spending threshold:** the median local yearly wage, published in the adopter's own currency.
 
 **Adopters may only lower:** an adopter may set lower thresholds, including lower ones for bodies or matters of higher material stake. It may never raise a threshold above the default.
 
@@ -180,13 +188,14 @@ For each major influencer the office keeps a **major-influencer record**, which 
 <a id="8-privacy-and-what-it-keeps"></a>
 ### 8. Privacy and What It Keeps
 
-*In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves.*
+*In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves, unless they are public figures, such as anyone who holds or has held public office.*
 
 The office keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*), and in addition:
 
 - **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
 - **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
 - **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
+- **Public figures are named:** a [public figure](subcore_03.070_band_accountability.md#public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
 - **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
 
 <a id="9-limits-on-its-power"></a>
@@ -204,7 +213,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 - **No sanction:** it does not order, fine, bar, sanction, or punish anyone, and a listing is not a penalty. Consequences follow only under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
 - **No cases:** it does not decide whether a violation or misconduct took place.
 - **No rules:** it does not set the rules for influence contact, gifts, funding, or selection funding.
-- **No chill on open advocacy:** it may not use filings or flags to deter open advocacy, petition, or public comment on the Forum Case Record, or the access of affected sentients to any body that must hear them, under **Article XVI** (*Influence and Anti-Corruption Safeguards*)-A (*Open advocacy*).
+- **No chill on open advocacy:** it may not use filings or flags to deter open advocacy, petition, or public comment on the Forum Case Record, or the access of affected sentients to any body that must hear them, under the *Open advocacy* item of **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 **How it must work:**
 

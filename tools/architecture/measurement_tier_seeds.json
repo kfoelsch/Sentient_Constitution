@@ -1627,6 +1627,11 @@
       "tier_depth": "primary_only",
       "status": "approved",
       "ch00_category": "3.6 Accountability"
+    },
+    "Public Figure": {
+      "tier_depth": "primary_only",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
     }
   }
 }
