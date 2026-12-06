@@ -1470,7 +1470,11 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
-- Downstream: [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out); [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests); [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles); [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Downstream:
+  - [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out) (19.000 §4);
+  - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7);
+  - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
+  - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
   - [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), whose *No oaths of belief* provision makes these oaths the only permitted constitutional oaths, apart from an oath or affirmation to tell the truth when giving facts; and
   - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).

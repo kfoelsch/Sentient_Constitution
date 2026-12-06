@@ -2439,6 +2439,7 @@ Committed on branch `work`.
 - **Article XI-D** (*No oaths of belief*) now names the oath of office and the stewardship oath as the only permitted constitutional oaths; the XV-D Trace, Article XV's scope, sub-Article list, and plain-terms summary follow.
 - **Pointers:** Chapter Two §16.7 adds an *Oath* item; §17.9 adds an *Oath* rule for Class C+ Primary Roles; Subcore 21-E §3 adds the stewardship oath to role criteria; Chapter Nineteen §4's gloss follows the new title.
 - **Regression scenarios:** RS-CH2-RISK-031 (a cooperative's resident representative, a hospital board member, a sentient AI steward, and a steward seated without the oath); the two existing oath scenarios use the new title.
+- **Follow-up commit (layout only):** the XV-D Trace *Downstream* line is split into tagged sub-items, which the chapter-number audit asks for (its findings drop from 20 to 19, one older finding cleared with it).
 - **Choice made in drafting, for the custodian to confirm:** the third group, stewards with consequential authority over Class A to C systems, follows the evaluation; the custodian's answer named representatives and "class C and above" without saying whether systems as well as institutions were meant.
 - Committed on `work`.
 
