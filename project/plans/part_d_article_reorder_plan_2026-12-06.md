@@ -1,6 +1,6 @@
 # Plan: Reorder the Articles of Chapter Four Part D (2026-12-06)
 
-**Status:** plan only. Nothing is migrated yet. Requested by the custodian in session: "I like your first suggestion better. Please make a detailed plan for migration, using our previous tools, but don't migrate anything yet."
+**Status:** final, approved by the custodian on 2026-12-06 ("Yes to 1 through 3. Please finalize"). Nothing is migrated yet; the timing of the migration (§10, item 4) is still open. Requested by the custodian in session: "I like your first suggestion better. Please make a detailed plan for migration, using our previous tools, but don't migrate anything yet."
 
 **Change in meaning:** none. This is a structural renumbering: every duty keeps its text, and only Article numbers, their anchors, their order in `core_04.020_rights_part_d.md`, and Part D's reader-facing intro change.
 
@@ -153,7 +153,11 @@ The cycle is: XVIII→XXI, XIX→XX, XX→XVIII, XXI→XIX.
 - **Part D's `### Part D:` heading and the ownership line** become: "Trustworthy Systems, Audit and Verification, Lifecycle, Information Integrity, Security and Force Limits, and Sandboxed Innovation". The same order goes into the Chapter Four Part A part list, the README Chapter Four row (if it names the topics), and the conceptual overview.
 - **Part scope list:** reordered to XVII, XVIII Audit, XIX Lifecycle, XX Info-Sphere, XXI Security, XXII Innovation, with each new title gloss.
 - **Plain terms (move 1342 wording), reordered:** "The systems sentients depend on must work as promised and be open to independent checking. Systems can be changed, retired, or rolled back safely. The shared information environment is protected from manipulation. Security and force have firm limits. New ideas and creative work can be tried within bounds that protect others."
-- **Purpose:** keep the move 1341 text, which already reads in this order ("from a system's design and checking to its retirement"). Add one clause on why the domains follow: "… and then holds the information sphere and the use of force, the two domains where failure harms the most sentients, to those rules and to their own." The custodian should see this wording first. It must still pass PURPOSE-ECHO-01.
+- **Purpose (approved):** the move 1341 text gains one clause on why the domains follow. The exact wording:
+
+  > **Purpose:** Part D states the Rights Floors that keep systems, force, and information trustworthy, from a system's design and checking to its retirement, and then holds the information sphere and the use of force, the two domains where failure harms the most sentients, to those rules and to their own, while leaving room to try new things safely.
+
+  It must still pass PURPOSE-ECHO-01.
 - **Part D reader map (Mermaid):** rebuilt by hand in the new order, with rows XVII–XVIII, XIX–XX, and XXI–XXII, and each sub-Article node relabeled (VIS-CHART-SYNC-03).
 - **Conceptual overview Part D chart and summary:** the same.
 - **Each moved Article's own intro:** read its Article neighbors widget and Trace. Its cites have been renumbered, but a neighbor list in number order may need reordering, which `article-list-order-audit --fix` does. No relative wording ("next", "previous", "above", "below") exists in Part D today; the step checks that none appeared.
@@ -190,10 +194,11 @@ The cycle is: XVIII→XXI, XIX→XX, XX→XVIII, XXI→XIX.
 - **Links:** local-markdown-fragment, anchor-heading-drift, section-label-anchor, and fossil-anchor all resolve every link.
 - **Charts:** chart-section-number, VIS-CHART-SYNC-03 by hand, and subarticle-gloss.
 - **Others:** front-door, reference-density, corpus-markdown, and the generated-file `-check` targets.
+- **PART-D-TOPIC-01** (`make article-topic-cite-audit`): the new standing audit of §7.2.
 - **Counter invariant:** an exact permutation of the before-and-after counts (§5.3).
 - **Spot check:** 25 random changed cites, each read beside the heading it now names. The check deliberately includes bare cites with no gloss.
 
-### 7.2 New temporary audit: an Article number beside another Article's topic
+### 7.2 New standing audit: an Article number beside another Article's topic (PART-D-TOPIC-01)
 
 This works like CHAPTER-TOPIC-01, which catches a stale chapter number beside a topic it no longer owns.
 
@@ -210,7 +215,7 @@ This works like CHAPTER-TOPIC-01, which catches a stale chapter number beside a 
 - Run on today's text with the new-number table, it should fire widely, because every current cite reads as "wrong". That proves it detects.
 - After the migration it should report zero, or only lines reviewed as legitimate. Legitimate cases, such as a sentence that rightly cites two Articles, are recorded in a legit-words pattern, as CHAPTER-TOPIC-01 does.
 
-**Where it lives:** `tools/one_off/part_d_topic_cite_check.py`, run by hand during the move. It stays out of the gate, and the move log records its result. It can later be promoted to a row family of CHAPTER-TOPIC-01 if the custodian wants a standing check.
+**Where it lives (approved as a standing audit):** `tools/article_topic_cite_audit.py`, rule **PART-D-TOPIC-01**, make target `make article-topic-cite-audit`, with tests in `tools/test_article_topic_cite_audit.py` (`make article-topic-cite-audit-test`). Both targets join `make regression`, and they are registered in `tools/architecture/audit_registry.json` (category `links`), `tools/architecture/audit_scope_registry.json` (scope `corpus`), and `tools/architecture/rule_registry.json` (blocking). It runs over the whole binding corpus (AUDIT-SCOPE-01), with no file list and no baseline: after the migration it must report zero. The TOPICS table holds the four moved Articles and can take rows for other Articles later. It is built in Move A, run first with `--advisory` on the pre-migration text (expected to fire widely), and then gated after the renumbering.
 
 ## 8. Risks and rollback
 
@@ -246,9 +251,11 @@ The 1319 renumbering touched about 700 files, so this move is much smaller.
 
 **Estimated effort:** one sitting of about one to two hours, most of it verification.
 
-## 10. Decisions for the custodian before migrating
+## 10. Decisions
 
-1. **Order:** confirm the order in §1 (innovation stays last, as XXII).
-2. **Purpose clause:** confirm the added clause in §5.5, or keep the Purpose as it is.
-3. **Topic check:** keep the topic check of §7.2 as a one-off, or promote it into CHAPTER-TOPIC-01 as a standing audit.
-4. **Timing:** migrate before the announcement, in the current pre-release window.
+Recorded 2026-12-06 (custodian: "Yes to 1 through 3. Please finalize"):
+
+1. **Order:** confirmed as in §1; Innovation stays last, as XXII.
+2. **Purpose clause:** approved, with the exact wording in §5.5.
+3. **Topic check:** approved as a standing audit, PART-D-TOPIC-01, as §7.2 describes.
+4. **Timing:** open. The custodian has not yet said when to migrate. Nothing is migrated until they do.
