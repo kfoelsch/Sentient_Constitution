@@ -276,7 +276,7 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no pay by results;
   - payments that keep sentients at the survival floor, the protected funding floors, and the emergency capacity reserves are paid before other spending;
   - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
-  - if debt passes the ceiling and the assembly misses its window, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor; and
+  - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
   - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
 
 ---

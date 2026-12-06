@@ -16,7 +16,7 @@
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling and the assembly does not act, the office switches on taxes the assembly chose in advance, on those most able to pay, until the books are back in surplus. It never sets a tax itself.*
+*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling, the office at once switches on taxes the assembly chose in advance, on those most able to pay, until the books are back in surplus or the assembly puts its own measures in their place. It never sets a tax itself.*
 
 **Purpose:** The Public Tax Office makes sure that public revenue is collected fairly and forecast honestly, that the commitments this Constitution protects are paid first, and that public debt stays low enough to leave room to borrow in a crisis.
 
@@ -43,7 +43,7 @@
 <a id="2-why-the-public-tax-office-exists"></a>
 ### 2. Why the Public Tax Office Exists
 
-*In plain terms: debt that runs high in good times leaves nothing for bad times. Once a crisis starts, high debt can spiral quickly. An assembly that knows the brake will switch on has every reason to act first.*
+*In plain terms: debt that runs high in good times leaves nothing for bad times. Once a crisis starts, high debt can spiral quickly. An assembly that knows the brake switches on the moment debt passes the ceiling has every reason to act early.*
 
 An assembly decides taxes and spending, and that does not change. Without an independent revenue office and a brake on debt:
 
@@ -59,9 +59,9 @@ An assembly decides taxes and spending, and that does not change. Without an ind
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling and misses its window answers for it;
+    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling sees taxes it chose in advance switch on, in public;
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): the brake switches on when the assembly misses its window, not after a crisis has begun;
+    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the polity keeps room to borrow in a crisis, and [Flourishing](core_00.000_preamble.md#flourishing), because protected commitments are paid and no one below the survival floor pays more;
 - Chapter Two principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
@@ -127,7 +127,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 <a id="7-the-debt-ceiling-and-the-fiscal-brake"></a>
 ### 7. The Debt Ceiling and the Fiscal Brake
 
-*In plain terms: public debt has a ceiling. If debt passes it, the assembly must adopt a budget that brings in more than it spends. If it does not, taxes it chose in advance switch on, step by step, until it does.*
+*In plain terms: public debt has a ceiling. Well before debt reaches it, the office warns everyone, taxpayers included, which taxes will switch on. The moment debt passes it, taxes the assembly chose in advance switch on, step by step, until the books are back in surplus. The assembly can replace them at any time with measures of its own that do at least as much.*
 
 <a id="71-the-ceiling"></a>
 #### 7.1 The Ceiling
@@ -147,14 +147,19 @@ The office certifies these figures at the close of each fiscal year, on a method
 - **Trend output:** the output the economy produces in a normal year, so that a recession alone does not push debt over the ceiling, and a boom alone does not hide it.
 - **Cyclically adjusted balance:** revenue minus spending, after removing the effect of the economy running above or below trend.
 
-<a id="73-the-assemblys-window"></a>
-#### 7.3 The Assembly's Window
+<a id="73-early-warning"></a>
+#### 7.3 Early Warning
 
-When certified public debt passes the ceiling, the office publishes a **ceiling notice**. Then:
+The office publishes an **early warning** when both of these hold:
 
-- **The assembly acts:** the next budget the assembly adopts after the notice must show a cyclically adjusted surplus in the office's forecast, and keep one each year until certified debt is back below the ceiling.
-- **Its choice:** the assembly chooses how, by spending, by taxes it enacts under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), or both.
-- **A missed window:** if no budget is adopted by the start of the fiscal year that follows the notice, or the budget adopted does not show a surplus in the office's forecast, the assembly has missed its window. The miss is escalated and answered for under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and the standby tax schedule switches on.
+- **Close to the ceiling:** certified public debt has reached four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and
+- **Heading over it:** its debt path under §5 (*Forecasts and Certified Figures*) shows debt passing the ceiling under the rules and budget in force.
+
+The warning names the year in which debt is forecast to pass the ceiling, the standby steps that would switch on, and how large a measure would avoid them. With it:
+
+- **Notice to taxpayers:** the office serves on taxpayers, in public and widely, the tax notice of Subcore 18-A §8 (*Notice before effect*) for those steps. The notice names each step, who it would fall on, and the forecast date, and states that the steps take effect when debt passes the ceiling unless the assembly acts first.
+- **Kept current:** the office renews the notice at each forecast update, and withdraws it once the forecast no longer shows debt passing the ceiling.
+- **The assembly answers:** each assembly that borrows answers the warning in public before it adopts its next budget.
 
 <a id="74-the-standby-tax-schedule"></a>
 #### 7.4 The Standby Tax Schedule
@@ -172,10 +177,10 @@ Every assembly that sets taxes keeps a **standby tax schedule** enacted at all t
 
 The office applies the schedule as written, without discretion:
 
-- **On:** after a missed window under §7.3 (*The Assembly's Window*), the office publishes the steps needed to bring the forecast balance into surplus, lowest-numbered first. They take effect at the start of the first tax period that begins after the tax notice period of Subcore 18-A §8 (*Notice before effect*), counted from the office's notice.
-- **More if needed:** at each later certification, if the forecast balance is still in deficit, the office switches on the next step.
-- **Off:** once certified debt is below the ceiling, the steps switch off in reverse order, one at each certification, so that no cliff follows.
-- **The assembly can end it:** an adopted budget that shows a cyclically adjusted surplus in the office's forecast replaces the switched-on steps from the start of its fiscal year.
+- **On at once:** when certified public debt passes the ceiling, the office publishes a **ceiling notice** and, with it, switches on the steps needed to bring the forecast cyclically adjusted balance into surplus, lowest-numbered first. No window for the assembly comes first. Where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice. Otherwise they take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends, counted from the first notice of them.
+- **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
+- **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), or both. Where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
+- **Off:** once certified debt is below the ceiling, the steps still on switch off in reverse order, one at each certification, so that no cliff follows.
 
 <a id="76-pause-in-an-emergency-or-recession"></a>
 #### 7.6 Pause in an Emergency or Recession
@@ -188,7 +193,7 @@ The brake pauses, and no step switches on, while either of these holds:
 During a pause:
 
 - **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
-- **Path back:** when the pause ends, the assembly's window under §7.3 (*The Assembly's Window*) starts again from the office's next ceiling notice, and the budget it adopts must show a path back below the ceiling.
+- **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
 
 <a id="77-what-the-brake-never-does"></a>
@@ -233,13 +238,13 @@ The office works with the other bodies as follows:
 
 *In plain terms: the office shows its methods, is audited by others, and can be challenged by anyone its work affects.*
 
-**Published:** the office publishes its forecasting and certification methods before it uses them, each forecast and certified figure, each ceiling notice, each step switched on or off, each shortfall and the lines reduced, and each pause, subject to Subcore 18-A §9 (*To privacy*).
+**Published:** the office publishes its forecasting and certification methods before it uses them, each forecast and certified figure, each early warning, each ceiling notice, each step switched on or off, each shortfall and the lines reduced, and each pause, subject to Subcore 18-A §9 (*To privacy*).
 
 **Yearly report:** it reports each year on revenue collected, the cost of collection and of complying, the accuracy of its past forecasts, and the state of the brake.
 
 **Audit:** its methods and figures are audited under Chapter Seven §3 (*Audit and challenge*), and its certified figures are verified by the Public Audit Office.
 
-**Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, a ceiling notice, or a step switched on may challenge it under Chapter Seven §3 (*Audit and challenge*) before a forum that is not the office. A step stays in effect during the challenge unless the forum orders otherwise.
+**Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it under Chapter Seven §3 (*Audit and challenge*) before a forum that is not the office. A step stays in effect during the challenge unless the forum orders otherwise.
 
 **Scaling:** a small adopter may share a Public Tax Office with other adopters under Chapter Seven §3 (*Scaling*), keeping each adopter's ceiling, schedule, and taxpayer rights separate.
 
