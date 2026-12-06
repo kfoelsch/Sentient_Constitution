@@ -1175,6 +1175,16 @@
       "RS-CH2-RISK-015",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-016",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-017",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2579,7 +2589,7 @@
     {
       "id": "RS-CH2-RISK-014",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
-      "summary": "After a regional flood, every forum in a matter's escalation chain is above its serious backlog threshold, and a family is waiting on an urgent ruling about temporary housing. **Expect:** no backup has capacity, so the *Institutional breakdown* emergency of [Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies) (*Emergencies*) must be declared for the matter under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*); a fallback panel is drawn with temporary substitute seats, calling on the emergency succession lines, and must rule; the declaration is limited to restoring the capacity the matter needs, must be confirmed by the assembly within its window or lapse, and is recorded and reviewable. Interim protection and the family's rights continue meanwhile.",
+      "summary": "After a regional flood, every forum in a matter's escalation chain is above its serious backlog threshold, and a family is waiting on an urgent ruling about temporary housing. **Expect:** no backup has capacity, so the *Institutional breakdown* emergency of [Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies) (*Emergencies*) must be declared for the matter under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*); the emergency is graded by the most urgent tier missing its windows; an emergency panel is formed from as many qualified successors as can be found, reserve rosters first, and must give a preliminary ruling, which binds at once, keeps every option open, and is finalized by the ordinary forum within the matter's tier window once capacity returns; the declaration is limited to restoring the capacity the matter needs, must be confirmed by the assembly within its window or lapse, and is recorded and reviewable. Interim protection and the family's rights continue meanwhile.",
       "read_with": "Chapter Seventeen §5.2; Chapter Eighteen §8; CF-16.455 §3."
     },
     {
@@ -2587,6 +2597,18 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A regional Integrity forum is declared in a capacity emergency after a wave of certification challenges. It calls its emergency reserve roster. One former adjudicator declines; another now advises a company that is a party to one of the challenges; a third retired four years ago and no longer meets the recency for the seat. **Expect:** under [Chapter Two §15.8](../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster) (*Emergency Reserve Roster*) the one who declines suffers nothing for it; the adviser does not sit on that company's matter under Article XV-C (*Conflicts of Interest, Gifts, and Benefits*); the retiree serves only under the supervision the competency rules allow; those who serve are paid at no less than the seat's rate; each call is recorded and open to challenge; the calls end when capacity is restored, and they are one source in the emergency succession of [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*).",
       "read_with": "Chapter Two §15.8; Chapter Seventeen §5.2; Article XII-B; Article XV-C; Chapter Eleven §3.2."
+    },
+    {
+      "id": "RS-CH2-RISK-016",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "After a reclassification wave, hundreds of Tier C and Tier P certification challenges miss their windows across every forum in the chain, and a Tier C *Institutional breakdown* emergency is declared. The emergency panel forms with forty seat holders from reserve rosters, the emergency reserve roster, and a neighboring adopter, sitting in eight divisions. A Tier B dispute about a cut-off water supply is also overdue. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*Emergency panels*) the panel gives preliminary rulings on the Tier C and Tier P backlog in triage order, each binding at once, challengeable, and stopping short of irreversible steps; it may not hear the Tier B dispute, which needs a declaration at Tier B; the assembly must confirm the Tier C declaration within seven days or it lapses. When capacity returns, the ordinary forums give final rulings within each matter's tier window, ahead of new filings; a final ruling that reverses a preliminary one acts from then on, and no one who relied on the preliminary ruling in good faith has committed a violation.",
+      "read_with": "Chapter Seventeen §5.2; Chapter Eighteen §8; CF-16.455 §3; CF-16.460 §§3 and 5; Chapter Two §15.8."
+    },
+    {
+      "id": "RS-CH2-RISK-017",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "During a Tier C *Institutional breakdown* emergency, a forum family draws its emergency capacity reserve to pay for extra divisions, called-in roster members, and sixty trainees. It also promotes twelve clerks to adjudicator seats ahead of the ordinary waiting period. A council member proposes to use part of the reserve for a new building, and the family's chair proposes promoting three allies who have not passed the adjudicator competency bar. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*What an institutional emergency also unlocks*) the reserve pays only for capacity, every draw is published and audited after the emergency, and it is restored on its published schedule; the building is refused. Trainees and promoted clerks meet the ordinary competency bar under Chapter Eleven §3.2, sooner but never lower, so the chair's allies are not promoted, and an attempt to pack the body is challengeable. After the emergency, each promotion stands only if the ordinary route confirms it within one funding cycle; a clerk not confirmed returns to the earlier seat without penalty, and their good-faith rulings stand.",
+      "read_with": "Chapter Seventeen §5.2; Chapter Seven §3 (Protected funding); Chapter Eleven §3.2; CF-16.470 §4; Chapter Eighteen §8."
     }
   ]
 }

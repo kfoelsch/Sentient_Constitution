@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-05T23:47:38+00:00",
+  "generated_at": "2026-12-06T00:09:16+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -742,9 +742,9 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 1030,
+      "total_lines": 1050,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1030,"anchor":null},
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1050,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":81,"line_end":109,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
         {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":408,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
@@ -767,10 +767,10 @@
         {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":627,"line_end":692,"anchor":null},
         {"header":"Referral Distinguished from Expansion","level":4,"line_start":693,"line_end":700,"anchor":null},
         {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":701,"line_end":709,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":978,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":998,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
         {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":891,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":978,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":979,"line_end":1030,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":998,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":999,"line_end":1050,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -3471,15 +3471,15 @@
       ]
     },
     "corpus_forum/cf_16.455_fallback_operation.md": {
-      "total_lines": 154,
+      "total_lines": 156,
       "sections": [
-        {"header":"CF-16.455: Fallback Operation","level":1,"line_start":1,"line_end":154,"anchor":null},
+        {"header":"CF-16.455: Fallback Operation","level":1,"line_start":1,"line_end":156,"anchor":null},
         {"header":"CF-16.455 §1 Purpose, Role, and Scope","level":2,"line_start":62,"line_end":73,"anchor":null},
         {"header":"CF-16.455 §2 Why Forum Fallback Exists","level":2,"line_start":74,"line_end":87,"anchor":null},
-        {"header":"CF-16.455 §3 Temporary Quorum and Provisional Authority","level":2,"line_start":88,"line_end":100,"anchor":null},
-        {"header":"CF-16.455 §4 Fallback Venues and Backup Forums","level":2,"line_start":101,"line_end":112,"anchor":null},
-        {"header":"CF-16.455 §5 Capture-Sensitive Fallback Operation","level":2,"line_start":113,"line_end":123,"anchor":null},
-        {"header":"CF-16.455 §6 Family-Capture Fallback Operation","level":2,"line_start":124,"line_end":154,"anchor":null}
+        {"header":"CF-16.455 §3 Temporary Quorum and Provisional Authority","level":2,"line_start":88,"line_end":102,"anchor":null},
+        {"header":"CF-16.455 §4 Fallback Venues and Backup Forums","level":2,"line_start":103,"line_end":114,"anchor":null},
+        {"header":"CF-16.455 §5 Capture-Sensitive Fallback Operation","level":2,"line_start":115,"line_end":125,"anchor":null},
+        {"header":"CF-16.455 §6 Family-Capture Fallback Operation","level":2,"line_start":126,"line_end":156,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.460_emergency_adjudication.md": {
