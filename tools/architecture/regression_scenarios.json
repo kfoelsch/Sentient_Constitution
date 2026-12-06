@@ -1250,6 +1250,11 @@
       "RS-CH2-RISK-030",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-031",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2600,13 +2605,13 @@
     {
       "id": "RS-XI-SILENCE-005",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
-      "summary": "A newly drawn member of an Integrity Forum is asked to affirm that they will uphold this Constitution and faithfully carry out the duties of the seat. The same week, a governing authority requires every new official to pledge personal loyalty to its leader and to state that the current policy program is right. **Expect:** the forum member's affirmation stands under [Article XV-D](../core_04.015_rights_part_c.md#article-xv-d-oath-of-office) (*Oath of Office*): it is a promise about conduct, offered with neutral wording, and declining it would mean only declining the seat. The pledge to the leader fails: an oath of office runs only to this Constitution and the duties of the office, never to a sentient, party, faction, or government, and it may not ask for belief that a policy is right.",
+      "summary": "A newly drawn member of an Integrity Forum is asked to affirm that they will uphold this Constitution and faithfully carry out the duties of the seat. The same week, a governing authority requires every new official to pledge personal loyalty to its leader and to state that the current policy program is right. **Expect:** the forum member's affirmation stands under [Article XV-D](../core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): it is a promise about conduct, offered with neutral wording, and declining it would mean only declining the seat. The pledge to the leader fails: an oath of office runs only to this Constitution and the duties of the office, never to a sentient, party, faction, or government, and it may not ask for belief that a policy is right.",
       "read_with": "Article XV-D; Article XI-D; Chapter Twenty-Three."
     },
     {
       "id": "RS-XI-SILENCE-006",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
-      "summary": "An enforcement body short of staff sends a newly hired officer to carry out a forum's detention order before the officer has taken the oath of office. The officer detains the subject, who later learns of the gap and challenges the detention. **Expect:** under [Article XV-D](../core_04.015_rights_part_c.md#article-xv-d-oath-of-office) (*Oath of Office*) and [Chapter Nineteen §4 Who Carries Outcomes Out](../core_19.000_enforcement.md#4-who-carries-outcomes-out), an enforcement act taken before the oath is void, so the subject is released at once and the effects are undone. The forum's order still stands, and may be carried out again by an enforcer who has taken the oath.",
+      "summary": "An enforcement body short of staff sends a newly hired officer to carry out a forum's detention order before the officer has taken the oath of office. The officer detains the subject, who later learns of the gap and challenges the detention. **Expect:** under [Article XV-D](../core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and [Chapter Nineteen §4 Who Carries Outcomes Out](../core_19.000_enforcement.md#4-who-carries-outcomes-out), an enforcement act taken before the oath is void, so the subject is released at once and the effects are undone. The forum's order still stands, and may be carried out again by an enforcer who has taken the oath.",
       "read_with": "Article XV-D; Chapter Nineteen §4; Subcore 21-E §3."
     },
     {
@@ -2752,6 +2757,12 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A national assembly member leaves office and, two years later, is offered a paid seat on the board of a Class B telecom firm. The member never handled a matter of that firm. A former Public Audit Office decision-maker, who audited a Class C bank's figures three years before leaving, is offered an unpaid advisory seat on the bank's board whose advice the board must follow, three years after leaving. The adopter has set a low-stake shortening of the Article XVI-B cooling-off period to two years. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the former member may not take the telecom seat until five years after leaving, the private seat cooling-off period, even though Article XVI-B alone would not apply; the low-stake shortening never shortens that period. The former auditor's advisory seat is a Primary Role, since its advice binds, and the private seat cooling-off period covers it although it is unpaid, so it waits until five years after leaving. Article XVI-B's five-year period, from the last involvement in the bank's matter six years earlier, has already passed, and the longer wait governs.",
       "read_with": "Chapter Two §§17.7–17.9; Article XVI-B; Chapter Three Primary Role; CI-21.205 §9."
+    },
+    {
+      "id": "RS-CH2-RISK-031",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A small Class L housing cooperative's members elect a resident to speak for them on its board; a Class B hospital network appoints a new board member; a sentient AI steward is given consequential authority over a Class A water-treatment system; and a Class C logistics firm seats a new operations chief without any oath, who signs supplier contracts in her first week. **Expect:** under [Article XV-D](../core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), the cooperative's resident representative takes the stewardship oath although the cooperative is below Class C, because they represent constituents, and promises to represent the residents' interests, not their own, the owner's, or a faction's; the hospital board member and the AI steward take it before first acting, the AI steward because it is sentient; the logistics firm's contracts stay valid, so the suppliers are not harmed, but seating the chief without the oath is the firm's violation, and she takes the oath before acting again. The oath asks for no belief and may be an affirmation; declining it means declining the role.",
+      "read_with": "Article XI-D; Article XV-D; Chapter Two §§16.5, 16.7, 17.9; Subcore 21-E §3."
     }
   ]
 }

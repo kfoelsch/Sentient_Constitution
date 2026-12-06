@@ -387,7 +387,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 - **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Ordinary Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
   - **Facts are not covered:** a lawful duty to give facts under [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
-  - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the one permitted constitutional oath is the oath of office under [**Article XV-D**](#article-xv-d-oath-of-office) (*Oath of Office*), which asks for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+  - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the only permitted constitutional oaths are the oath of office and the stewardship oath under [**Article XV-D**](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), which ask for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
 **Silence carries no penalty:**
 
@@ -1299,7 +1299,7 @@ This Article sets out the floors for internal roles and due process:
 
 <br>
 
-*In plain terms: **Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder and enforcer swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).*
+*In plain terms: **Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder, enforcer, and steward who answers to others swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).*
 
 This Article sets out the safeguards that keep deciding bodies independent, under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -1319,7 +1319,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
     - **Stakeholder System Participation** bodies under this Article; and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
   - **Outside influence:** [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) protects the same bodies from outside pressure.
-  - **Oath of office:** [Article XV-D](#article-xv-d-oath-of-office) (*Oath of Office*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve.
+  - **Oaths of office and stewardship:** [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve, and the stewards it names, in private institutions and systems too.
   - **How requirements scale:** Requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency.
   - **Floors that apply to every such body:** disclosure, recusal, procedural gaming, and pretextual removal.
   - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXIX-C**](core_04.030_rights_part_e.md#article-xxix-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXIX-D**](core_04.030_rights_part_e.md#article-xxix-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
@@ -1329,7 +1329,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - [Article XV-A](#article-xv-a-non-capture-structure) (*Non-Capture Structure*): structure, separated duties, composition, disclosure, and recusal.
 - [Article XV-B](#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*): no gaming of vacancies, rotation, or recusal, and independent external review.
 - [Article XV-C](#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*): anti-pretext, removal for cause, interim holds, and periodic revalidation.
-- [Article XV-D](#article-xv-d-oath-of-office) (*Oath of Office*): the oath every public officeholder and enforcer takes, owed only to this Constitution and the duties of the office.
+- [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the oath every public officeholder and enforcer takes, and the stewardship oath of representatives and of stewards in large institutions and systems, owed only to this Constitution and the duties of the office or role.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
@@ -1464,15 +1464,15 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 - **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
 - **Periodic revalidation:** The institutional design of covered bodies — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
-#### Article XV-D: Oath of Office
+#### Article XV-D: Oath of Office and Stewardship
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
-- Downstream: [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out); [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Downstream: [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out); [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests); [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles); [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
-  - [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), whose *No oaths of belief* provision makes this oath the one permitted constitutional oath, apart from an oath or affirmation to tell the truth when giving facts; and
+  - [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), whose *No oaths of belief* provision makes these oaths the only permitted constitutional oaths, apart from an oath or affirmation to tell the truth when giving facts; and
   - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 </details>
 
@@ -1485,34 +1485,47 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 <br>
 
-*In plain terms: everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. A system cannot take the oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void.*
+*In plain terms: everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. Stewards who speak for constituents, sentients who hold a seat with real power in a large institution, and stewards with real authority over a large system take a stewardship oath: to uphold this Constitution and serve those the role is for, not themselves, the owner, or a faction. A system that is not sentient cannot take an oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void. A steward's act taken before the oath still counts, but whoever seated them without it is in violation.*
 
-This sub-Article sets the oath that ties every public office to this Constitution rather than to whoever holds power, so that no officeholder or enforcer is bound to a sentient, party, faction, or government.
+This sub-Article sets the oaths that tie every public office, and every steward role that answers to others, to this Constitution rather than to whoever holds power or ownership, so that no officeholder, enforcer, or steward is bound to a sentient, owner, party, faction, or government.
 
 **Who takes it, and when:**
 
 - **Public office:** every sentient who takes a public office, including a seat in a forum or an Independent Body, swears or affirms before acting in it that they will uphold this Constitution and faithfully carry out the duties of the office.
 - **Enforcers:** a sentient who holds enforcement power, such as carrying out outcomes, investigating, applying a lock, detaining, holding custody, or using force, including under delegated authority, takes the oath before first using that power.
+- **Stewards:** before first acting in the role, these sentients take the stewardship oath:
+  - **Representatives:** every steward who represents constituents, that is, a steward chosen by, or seated to speak for, a group of stakeholders, such as workers, members, users, or a community, in an institution or system of any class;
+  - **Primary Roles in large institutions:** every sentient who holds a [Primary Role](subcore_03.070_band_accountability.md#primary-role) in an Institution of Class C or higher; and
+  - **Large systems:** every steward with consequential authority over a System of Class A, B, or C under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
+- **Both oaths:** a sentient who must take both oaths takes them together.
 
-**What the oath is:**
+**What the oath is:** these rules apply to the oath of office and the stewardship oath alike:
 
 - **Conduct, not belief:** it is a promise about conduct in office, not a statement of belief, opinion, or identity.
 - **Wording:** the sentient may choose an affirmation free of any religious or belief content, and their own words for any added ceremony.
-- **To whom:** it pledges loyalty to this Constitution and the duties of the office only, never to a sentient, party, faction, or government.
+- **To whom:** it pledges loyalty to this Constitution and the duties of the office or role only, never to a sentient, owner, party, faction, or government.
 - **No belief required:** it asks for no belief that this Constitution, or any policy, is right, and never bars criticizing this Constitution, dissenting, or proposing an amendment under [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity).
-- **Declining:** a sentient who declines the oath declines the office, with no other penalty.
-- **Breaking it:** whether an officeholder kept it is judged by their conduct, under the rules for that office, never by inquiry into their beliefs.
+- **Declining:** a sentient who declines the oath declines the office or role, with no other penalty.
+- **Breaking it:** whether an officeholder or steward kept it is judged by their conduct, under the rules for that office or role, never by inquiry into their beliefs.
+
+**What the stewardship oath promises:**
+
+- **Promises:** the steward promises to uphold this Constitution, to carry out the role for the stakeholders it serves under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests), not for their own advantage or an operator's or owner's alone, and to use the open routes this Constitution provides, and the duty to resist under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist), when the rules harm those stakeholders.
+- **Representatives:** a steward who represents constituents also promises to represent their interests, not the steward's own, the owner's, or a faction's.
 
 **What enforcers add:**
 
 - **Added promises:** an enforcer's oath also promises to respect the rights of every sentient they act on, including the right of silence under [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), and to use the least force and restriction that will do the job, under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- **Systems used in enforcement:** a system cannot take an oath. The sentient who directs a system in an enforcement act, and the [Operating Party](subcore_03.085_band_oversight.md#operating-party) that deploys it, have each taken the oath and answer for what the system does.
+- **Systems used in enforcement:** a system that is not sentient cannot take an oath. The sentient who directs a system in an enforcement act, and the [Operating Party](subcore_03.085_band_oversight.md#operating-party) that deploys it, have each taken the oath and answer for what the system does.
+
+**AI stewards and systems:** a sentient AI steward takes the stewardship oath like any other steward. A system that is not sentient takes no oath; the sentient who directs it and the Operating Party that deploys it answer for what it does in a steward's place.
 
 **Acts before the oath:**
 
 - **Binding effect:** an act taken in a public office before the oath binds no one.
-- **Enforcement acts:** an enforcement act taken before the oath is void, and its effects are undone at once.
+- **Enforcement acts:** an enforcement act taken before the oath is void, and its effects are undone at once, in any office or role.
 - **Other acts:** any other act may be taken again by a holder who has taken the oath.
+- **Stewards:** any other act a steward takes before the stewardship oath stays valid, so that those who relied on it are not harmed. Seating or keeping a steward without the oath is a violation by the institution or operator that seated them, and the steward takes the oath before acting again.
 
 ### Article XVI: Influence and Anti-Corruption Safeguards
 

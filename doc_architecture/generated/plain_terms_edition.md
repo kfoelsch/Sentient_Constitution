@@ -1704,7 +1704,7 @@ roles must carry real responsibility, not just titles — and anyone facing a ma
 
 #### Article XV: Non-Capture and Integrity of Office
 
-**Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder and enforcer swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+**Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder, enforcer, and steward who answers to others swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
 
 [Source](../../core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)
 
@@ -1726,11 +1726,11 @@ members can be removed for real cause, through fair process, but never as punish
 
 [Source](../../core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)
 
-##### Article XV-D: Oath of Office
+##### Article XV-D: Oath of Office and Stewardship
 
-everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. A system cannot take the oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void.
+everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. Stewards who speak for constituents, sentients who hold a seat with real power in a large institution, and stewards with real authority over a large system take a stewardship oath: to uphold this Constitution and serve those the role is for, not themselves, the owner, or a faction. A system that is not sentient cannot take an oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void. A steward's act taken before the oath still counts, but whoever seated them without it is in violation.
 
-[Source](../../core_04.015_rights_part_c.md#article-xv-d-oath-of-office)
+[Source](../../core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship)
 
 #### Article XVI: Influence and Anti-Corruption Safeguards
 
