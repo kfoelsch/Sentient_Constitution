@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T04:25:47+00:00",
+  "generated_at": "2026-12-06T04:50:13+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1690,19 +1690,19 @@
       ]
     },
     "subcore_07.070_public_audit_office.md": {
-      "total_lines": 190,
+      "total_lines": 191,
       "sections": [
-        {"header":"SUBCORE 7-G: PUBLIC AUDIT OFFICE","level":1,"line_start":2,"line_end":190,"anchor":"#subcore-7-g-public-audit-office"},
+        {"header":"SUBCORE 7-G: PUBLIC AUDIT OFFICE","level":1,"line_start":2,"line_end":191,"anchor":"#subcore-7-g-public-audit-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":41,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Audit Office Exists","level":3,"line_start":42,"line_end":69,"anchor":"#2-why-the-public-audit-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":70,"line_end":83,"anchor":"#3-independence-and-placement"},
         {"header":"4. What It Verifies","level":3,"line_start":84,"line_end":106,"anchor":"#4-what-it-verifies"},
-        {"header":"5. Audit of Last Resort","level":3,"line_start":107,"line_end":117,"anchor":"#5-audit-of-last-resort"},
-        {"header":"6. Figures It Cannot Verify","level":3,"line_start":118,"line_end":128,"anchor":"#6-figures-it-cannot-verify"},
-        {"header":"7. Publication and Referral","level":3,"line_start":129,"line_end":139,"anchor":"#7-publication-and-referral"},
-        {"header":"8. Limits on Its Power","level":3,"line_start":140,"line_end":155,"anchor":"#8-limits-on-its-power"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":156,"line_end":166,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit of the Auditor, and Challenge","level":3,"line_start":167,"line_end":190,"anchor":"#10-records-audit-of-the-auditor-and-challenge"}
+        {"header":"5. Audit of Last Resort","level":3,"line_start":107,"line_end":118,"anchor":"#5-audit-of-last-resort"},
+        {"header":"6. Figures It Cannot Verify","level":3,"line_start":119,"line_end":129,"anchor":"#6-figures-it-cannot-verify"},
+        {"header":"7. Publication and Referral","level":3,"line_start":130,"line_end":140,"anchor":"#7-publication-and-referral"},
+        {"header":"8. Limits on Its Power","level":3,"line_start":141,"line_end":156,"anchor":"#8-limits-on-its-power"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":157,"line_end":167,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit of the Auditor, and Challenge","level":3,"line_start":168,"line_end":191,"anchor":"#10-records-audit-of-the-auditor-and-challenge"}
       ]
     },
     "subcore_07.080_public_tax_office.md": {

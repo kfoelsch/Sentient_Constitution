@@ -28,7 +28,7 @@
 
 **Chapter scope:** The office:
 
-- verifies the figures listed in §4 (*What It Verifies*), and audits the disclosures of members and panelists;
+- verifies the figures listed in §4 (*What It Verifies*), and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort;
 - audits as auditor of last resort (§5 *Audit of Last Resort*);
 - deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
 - publishes what it finds and refers matters to forums (§7 *Publication and Referral*);
@@ -112,6 +112,7 @@ Where this Constitution or adopted implementation requires an independent audit 
 
 - **On request:** any forum, Independent Body, or affected sentient may ask it to, and it answers in public.
 - **Same standard:** it audits to the standard the governing rule sets, under [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- **Disclosures:** this includes the disclosure audits that [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) requires for any role, where the institution has no independent auditor or its usual auditor is conflicted.
 - **Not a monopoly:** once another qualified and independent auditor is available, the audit may pass to it.
 
 <a id="6-figures-it-cannot-verify"></a>
