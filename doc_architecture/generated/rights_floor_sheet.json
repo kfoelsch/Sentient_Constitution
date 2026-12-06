@@ -3,7 +3,7 @@
   "effective_date": "2026-11-25",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
-  "article_count": 154,
+  "article_count": 156,
   "articles": [
     {
       "title": "Article I: Environmental Survival",
@@ -593,15 +593,31 @@
       "title": "Article XV-A: Non-Capture Structure",
       "file": "core_04.015_rights_part_c.md",
       "anchor": "article-xv-a-non-capture-structure",
-      "line": 1340,
-      "plain_terms": "every body that makes decisions for others must be built so no single group can quietly take it over. Members disclose conflicts and step aside when compromised; nobody rigs vacancies or rotations; outsiders check the body regularly; and members can be removed for real cause but never as punishment for disagreeing. Keeping key duties in separate hands is one of the main defenses.",
+      "line": 1342,
+      "plain_terms": "every body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No body is the only judge of whether its own member should have stepped aside.",
       "href": "../../core_04.015_rights_part_c.md#article-xv-a-non-capture-structure"
+    },
+    {
+      "title": "Article XV-B: Procedural Integrity and External Review",
+      "file": "core_04.015_rights_part_c.md",
+      "anchor": "article-xv-b-procedural-integrity-and-external-review",
+      "line": 1409,
+      "plain_terms": "nobody may rig vacancies, rotations, or recusals to stall a body or control it quietly, and outsiders check every covered body regularly.",
+      "href": "../../core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review"
+    },
+    {
+      "title": "Article XV-C: Removal for Cause and Revalidation",
+      "file": "core_04.015_rights_part_c.md",
+      "anchor": "article-xv-c-removal-for-cause-and-revalidation",
+      "line": 1441,
+      "plain_terms": "members can be removed for real cause, through fair process, but never as punishment for disagreeing or to stop a review. The design of every covered body is checked again from time to time.",
+      "href": "../../core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation"
     },
     {
       "title": "Article XV-D: Influence-Contact and Lobbying Boundaries",
       "file": "core_04.015_rights_part_c.md",
       "anchor": "article-xv-d-influence-contact-and-lobbying-boundaries",
-      "line": 1456,
+      "line": 1472,
       "plain_terms": "**Article XV-D** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XV-G** (*Authentic Voices and System-Mediated Influence*).",
       "href": "../../core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries"
     },
@@ -609,7 +625,7 @@
       "title": "Article XV-E: Conflicts of Interest, Gifts, and Benefits",
       "file": "core_04.015_rights_part_c.md",
       "anchor": "article-xv-e-conflicts-of-interest-gifts-and-benefits",
-      "line": 1536,
+      "line": 1552,
       "plain_terms": "members step aside when a fair-minded observer would doubt them, even without proof of bias, they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.",
       "href": "../../core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits"
     },
@@ -617,7 +633,7 @@
       "title": "Article XV-F: Funding Integrity",
       "file": "core_04.015_rights_part_c.md",
       "anchor": "article-xv-f-funding-integrity",
-      "line": 1566,
+      "line": 1582,
       "plain_terms": "money can keep a deciding body running. It must never decide what the body decides.",
       "href": "../../core_04.015_rights_part_c.md#article-xv-f-funding-integrity"
     },
@@ -625,7 +641,7 @@
       "title": "Article XV-G: Authentic Voices and System-Mediated Influence",
       "file": "core_04.015_rights_part_c.md",
       "anchor": "article-xv-g-authentic-voices-and-system-mediated-influence",
-      "line": 1589,
+      "line": 1605,
       "plain_terms": "a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and no one may try to steer the system a body uses to sort or summarize what it receives.",
       "href": "../../core_04.015_rights_part_c.md#article-xv-g-authentic-voices-and-system-mediated-influence"
     },
@@ -633,7 +649,7 @@
       "title": "Article XV-H: Oath of Office",
       "file": "core_04.015_rights_part_c.md",
       "anchor": "article-xv-h-oath-of-office",
-      "line": 1628,
+      "line": 1644,
       "plain_terms": "everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. A system cannot take the oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void.",
       "href": "../../core_04.015_rights_part_c.md#article-xv-h-oath-of-office"
     },
@@ -1130,7 +1146,7 @@
       "file": "core_04.030_rights_part_e.md",
       "anchor": "article-xxviii-c-constitutional-forum-independence-and-external-review",
       "line": 1593,
-      "plain_terms": "the general rules against capture in [**Article XV-A** (*Non-Capture Structure*)](../../core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.",
+      "plain_terms": "the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.",
       "href": "../../core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review"
     },
     {
@@ -1138,7 +1154,7 @@
       "file": "core_04.030_rights_part_e.md",
       "anchor": "article-xxviii-d-removal-for-cause-and-non-entrenchment",
       "line": 1630,
-      "plain_terms": "**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-A** (*Non-Capture Structure*)](../../core_04.015_rights_part_c.md#article-xv-a-non-capture-structure). For the bodies that interpret the Constitution, the ban on using \"removal,\" \"restructuring,\" or \"redesign\" as a weapon against independence or dissent is applied with special force.",
+      "plain_terms": "**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](../../core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using \"removal,\" \"restructuring,\" or \"redesign\" as a weapon against independence or dissent is applied with special force.",
       "href": "../../core_04.030_rights_part_e.md#article-xxviii-d-removal-for-cause-and-non-entrenchment"
     },
     {
