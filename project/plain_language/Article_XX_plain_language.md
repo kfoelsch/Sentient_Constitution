@@ -1,78 +1,209 @@
-# Article XX: Justice After Verified Violation
-*Plain-language version of Article XX (Justice After Verified Violation), including XX-A and XX-B in `core_06.020_rights_part_c.md`. Disputes and timely review are in Article XXVI, and emergency rules are in Chapter Twenty-Five §2.1. The official text remains the binding version.*
+# Article XX, in Plain Language
 
-## The big idea
-When someone has been shown to have caused serious harm, the answer is never revenge, endless delay, or cruelty for its own sake. The answer is a fair process that does three things: **stop the harm, repair the damage, and make it less likely to happen again.** Any action taken should be as small as it can be while still working, last no longer than needed, and be open to challenge and review.
+## Standing and Participation Status
 
-This article covers what justice may and may not do after a violation is verified. Ordinary disputes and rights collisions go to Article XXVI. Emergency measures go to Chapter Twenty-Five §2.1.
+*Who qualifies for which roles, and how that can be fairly challenged, limited, and restored.*
 
-## A. What justice is for
-- Stop harm that is still happening.
-- Make things right: pay back, repair, and change the behavior or system that caused the problem.
-- Prevent repeats through support, rehabilitation, and safeguards.
-- Put responsibility on the people who are actually responsible, backed by evidence on the record.
-- **Justice is never allowed to be cruelty for its own sake.**
+> **This is an everyday-reader version, not the official text.** If anything here seems to differ from the official [Article XX](../../core_04.030_rights_part_e.md#article-xx-standing-and-participation-status), the official text is what counts.
+>
+> A note on "you" and "people": this constitution protects every sentient being it covers, not only humans. Here, "people" means all of them.
 
-## B. Restriction Floors
-This section sets the floors for serious restrictions, the minimum protections nobody can go below. The operating detail lives in other chapters (see the end).
+---
 
-### Serious restrictions
-A "serious restriction" means limiting someone's freedom, access, role, movement, or resources, or leaving a lasting mark on their standing. It is allowed only if **all** of these are true at once. Meeting some of them isn't enough:
-1. It is truly needed to keep people safe.
-2. Repair or restitution is proportionate.
-3. It includes rehabilitation or a way to reduce repeat harm, where possible.
-4. It targets the right person, backed by evidence anyone can audit.
+### The big idea
 
-Also:
-- It must target the specific person or role involved, not a whole group or a stereotype.
-- A harsh label or public condemnation doesn't replace proof.
-- **Locks:** A "lock" is a safeguard that closes off specific paths a person could use to cause the same harm again, such as certain roles, powers, or access. Locks count as serious restrictions, so they need the same four conditions above, plus a time limit, regular reviews, and a way to be lifted once the risk is gone. They can't stand in for repairing the harm done to victims.
-- **Violence and danger to others:** People who commit violence, remain a continuing threat, or knowingly or recklessly put others in danger are held back by the lightest measure that protects others: locks and supervision first, then house arrest, and prison only as a last resort, for a clear and present danger or repeated violations that put others at risk. None of these is a standing lock, but each is recorded with the same kind of fields.
-- **Anti-constitutional misconduct** (for example, trying to take over or block the constitution's protections) follows the "prevention locks" in Chapter Twenty-One §6.2, including imprisonment when it is truly needed to stop further harm. This is under the same fairness rules, and a final, reviewed finding must come first.
-- **Killing is never a legal penalty or safety measure.** No emergency, category, or Adoption Transition changes that. (This does not cover a person's own freely made choice under Article VII-D. If anyone pressures or repackages that choice into something imposed on them, the ban applies.)
+**"Standing" is whether you qualify for a particular role.** Roles like managing shared money, overseeing a system, judging a dispute, or voting on certain decisions. It's decided from checked records and fair, published rules.
 
-### Lightest measure, with a clock
-Every restriction must come with:
-- a **time limit**,
-- **regular reviews**, and
-- **conditions for getting back to normal.**
+Standing is **not**:
 
-Not allowed:
-- open-ended severe restrictions,
-- permanent measures when a reversible fix would work,
-- restrictions with no scheduled re-check.
+- how popular you are, your brand, or a social score;
+- your worth as a being;
+- your basic rights;
+- whether you get a say because a decision actually affects you.
 
-Basic equality (Article VI) and dignity apply the whole way through: when a restriction is imposed, reviewed, and carried out. People affected must be able to appeal, with more layers of review when a lot is at stake. They get **timely notice, the reasons, and real access to the record** so they can actually use their appeal. Only narrow, justified limits from Chapter One can restrict this.
+Your standing can be lowered or paused if you did something wrong and it was actually proven. When that happens, you get clear reasons, a real way to push back, limits that fit what you did, and a real path back. And no matter what, low standing can never cut you off from the things you need to survive, or from your ability to challenge a decision and get harm fixed.
 
-## C. Emergency measures (Chapter Twenty-Five §2.1)
-The emergency rules now live in Chapter Twenty-Five §2.1, not in Article XX-B. Any restriction an emergency measure imposes must also meet the floors in B above. An emergency can justify temporary action to stop imminent harm, but only if the measure is:
-- time-limited, documented, and consistent with other rights,
-- given an **expiry date**, a **set schedule of independent review**, and clear **rollback conditions**.
+### Why this article exists
 
-**No fake emergencies.** An emergency can't be declared for convenience, for urgency someone created themselves, to dodge normal scrutiny, or by claiming "existential risk" to get around truth-telling, audits, challenges, or time limits. The single exception is the narrow action strictly necessary to prevent imminent, irreversible harm, and even that must be traceable to a decision-maker, justified, and quickly reviewed.
+The article has five parts:
 
-**Keeping it going.** Going past the expiry date is not allowed unless someone documents that: it's still necessary, it's proportionate, and no gentler option will work.
+- **Part A:** what standing is, and what it must never be confused with.
+- **Part B:** the fair-process rules for every standing decision.
+- **Part C:** how doors open: help, qualification bars, and eligibility.
+- **Part D:** how doors close: proven harm and locks.
+- **Part E:** extra rules for locks that touch your vote, and for the most serious cases.
 
-**Contain now, explain and hear challenges soon.** "As soon as feasible" is not a deadline. People affected must get notice and a chance to challenge within these outer limits:
+It has two goals:
 
-| Stakes | Latest deadline |
-|---|---|
-| Tier A | 1 week |
-| Tier B | 3 weeks |
-| Tier C | 2 months |
-| Tier L | 4 months |
-| Tier P | 6 months |
+- **Let people thrive.** Everyone gets fair, checkable routes into roles, based on what they can actually show, not on who they know or how famous they are.
+- **Keep things safe over time.** Restrictions stay fair, temporary where possible, and fixable, so nobody is shut out forever over something that's been dealt with.
 
-- The clock starts when the emergency measure begins, or when notice was put off, whichever came first.
-- If an emergency delayed notice, treat it as Tier A (one week) unless a lower-urgency reason is documented.
-- Restoring rights earlier is always fine. Going later is not, unless the "keeping it going" test above is met.
-- A full independent review must start inside the same window.
-- These numbers come from Chapter Twenty-Five §2 and Article XXVI-C. Other timing tables can't slow them down.
+---
 
-**Emergencies don't become the new normal.** Making an emergency measure permanent needs a Chapter One justification (necessity and proportionality), documented independent reauthorization, and, if it would change the constitution itself, the Chapter Thirty-One process.
+### Part A: Standing is not your worth
 
-## Where the detail lives
-- **How locks are built and attached** (what path is blocked, what risk it reduces, how it's reviewed and lifted): Chapter Nineteen §2, Lock design and enforcement.
-- **Restraint to protect others (house arrest before prison):** the floor is in Article XX-B; the conditions are in Chapter Nineteen §2.4. Imprisonment for anti-constitutional misconduct is in Chapter Twenty-One §6.2.
-- **How emergency measures run** (clocks, the burden to keep one going, no fake emergencies): Chapter Twenty-Five §2.1, Emergency measures and continuation burden, using the tier deadlines in Chapter Twenty-Five §2.
+Standing only decides which roles and privileges you can use. Nothing more.
 
+#### Having no record is normal
+
+Most people will never have a standing record at all, and that's fine.
+
+- Having no record can't be held against you.
+- Nobody can demand a record, or a "clean record" certificate, before letting you get survival essentials, buy and sell normally, or be heard when a decision affects you.
+- Standing results can't be combined into a profile, ranking, or public scoreboard.
+
+#### Standing never decides who counts
+
+A standing score, a certification badge, a benefit score, or a product label can **never** be used to decide whether someone is a sentient being with rights. That question has its own separate process ([Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)).
+
+---|---|
+| **Governance vote** | The big, foundational questions: who governs and under what rules. Everyone's voice counts equally. |
+| **Stakeholder voice** | Having a weighted say *inside* a particular system, because that system affects you. |
+
+A lock on one doesn't automatically take away the other. And a lock on your stakeholder voice doesn't erase the fact that the system affects you.
+
+---
+
+### Part B: You can always challenge it, and limits must fit
+
+These rules apply to every standing decision, whether it opens a door or closes one.
+
+#### Only proven facts count
+
+Anything that affects your standing must be based on verified records, not rumors, open cases, or early labels.
+
+Every standing record must tell you:
+
+- how to challenge it;
+- who reviews it;
+- how it can be corrected, restored, expire, or come up for scheduled review.
+
+Records of help and records of harm are kept separate. They can't be blended into one score.
+
+#### No single gatekeeper
+
+No single authority, database, reputation service, or hidden algorithm gets to decide your standing in a way you can't meaningfully challenge.
+
+> **Example:** A platform's secret "trust score" can't, on its own, be what keeps you out of a role.
+
+#### Review bodies can fix records
+
+Independent review bodies (called *forums* in the constitution) hear challenges. Once facts are verified, they can open, update, or correct a record, or **throw out a bad one**. Simply filing a case doesn't change anyone's standing.
+
+#### When your standing is limited
+
+The limit must be the least restrictive one that works, and you must get:
+
+- a **clear explanation** of why;
+- a **time limit**, wherever that's possible;
+- a **working way** to challenge it, get it reviewed, fix the problem, and ask for another look.
+
+While your challenge is pending, any temporary limits can only be as broad, and as hard to undo, as safety or fairness truly require.
+
+#### What standing can never take away
+
+Standing, qualification bars, and locks only control **roles and privileges**. They can never:
+
+- reduce your basic rights;
+- cut you off from what you need to survive;
+- block you from challenging decisions, requesting audits, or getting harm fixed.
+
+> **Example:** A lock that keeps someone from being a community treasurer can't stop them from buying food, getting medical care, or filing a complaint.
+
+---
+
+### Part C: How doors open
+
+#### Present evidence, not past reputation
+
+Eligibility for roles and votes must be based on **current, observable evidence** that can be challenged, not reputation, how big or famous you are, or what you did long ago.
+
+Ordinary participation, including the governance vote, stays open as long as you meet the published rules and no lock applies. Eligibility rules are **checked continuously** and **updated** when the facts change.
+
+#### Qualification bars
+
+Some roles need trust or skill. Each one must have a **published** qualification standard that anyone can see and challenge. If your checked experience and track record meet that standard, you're **cleared** for that role.
+
+A qualification bar or clearance isn't a rank, a reputation, an insider's favor, or a permanent entitlement.
+
+> **Example:** Someone who has spent ten years running a volunteer repair shop can qualify for a role just as well as someone with a formal job title, as long as the experience can be shown to the same standard. **Informal, community, teaching, repair, and mutual-aid experience counts.**
+
+#### Help is recorded on its own track
+
+Verified help is kept in its own records. It can help you qualify for a role, but it never cancels a verified finding of harm, and being cleared for a role doesn't override a lock on it.
+
+---
+
+### Part D: How doors close
+
+A **lock** keeps you out of a specific role or privilege because of a verified finding of harm that hasn't been fixed yet.
+
+#### Rules for locks
+
+- **Accusations aren't findings.** A complaint, a pending case, or an early label can't lower your standing. Only a verified finding can.
+- **Every lock must say:** exactly which role or privilege is blocked, who it protects, what you have to fix, where you can appeal, and when it will be looked at again.
+- **A lock isn't a punishment for everything.** It isn't a lower rank as a being, a cut to your basic rights, or automatic payback.
+- **Help doesn't erase harm.** A strong record of help can't cancel an unresolved finding of harm. And being cleared for a role doesn't override a lock on it.
+
+**Going along with wrongdoing counts too.** If you had a real duty and a real ability to refuse an unlawful or unconstitutional order, and you went along with it anyway, that can be taken into account.
+
+#### Limits must fit what you did
+
+- The lock must match what was actually proven and what it protects.
+- A **minor** finding doesn't justify a long exclusion, unless there's a pattern, you dodged responsibility, or it's tied to real harm.
+- Stricter limits for repeat or hidden wrongdoing must still be necessary, fair in size, reviewable, and based on verified findings.
+
+#### A real way back
+
+- **No permanent exclusion based only on the past.** Any ongoing restriction needs a current, checkable reason.
+- **Fixing things opens a real review.** If you correct the problem, pay back what's owed, accept monitoring, or add safeguards, you get a genuine chance to be reassessed.
+- **Not fixing things keeps the finding active.**
+
+---
+
+### Part E: Extra rules for votes and serious cases
+
+Some locks carry extra protections, or extra weight, on top of the rules in Part D.
+
+#### A lock on one kind of vote doesn't touch the other
+
+The constitution separates two kinds of say:
+
+| Kind of vote | What it covers |
+|
+
+#### Special protection for your vote
+
+Taking away someone's right to vote on who governs is serious. Any lock on it needs:
+
+- a finding about **you specifically**, made through a fair process;
+- a real **need** for it, and a size that **fits**;
+- a **narrow** link to the specific kind of wrongdoing;
+- a **real** path back, not just one on paper.
+
+These are never allowed:
+
+- sweeping whole broad categories of misconduct into voting bans;
+- lock patterns that end up targeting people by race, sex, disability, or other protected traits, or by stand-ins for them.
+
+**The one exception:** after a **final** finding of the most serious kind of attack on the constitution itself, a person loses their foundational vote **until they've fully made things right**. Even then, the vote can't be withheld just because of poverty, disability, exile, loss of the body or hardware they run on, or uncertainty about how much is owed, if they're making good-faith, ongoing repayment. (Details are in [Chapter Twenty-One §5.1](../../core_21.000_governance.md#51-entitlement-and-eligibility).)
+
+#### Three special locks for serious cases
+
+1. **Judges who should have stepped aside.** If someone judging a dispute had a conflict, was required to step aside, didn't, and it really compromised fairness, they're locked out of judging roles. Getting back in takes a strict independent review. An apology, past service, being hard to replace, or a staffing shortage isn't enough by itself.
+2. **Rigging stakeholder votes.** If someone faked or inflated their stake, bought votes, coerced others, or hid conflicts to take over a system, they lose their weighted say *in that system*. They keep their governance vote and their standing as someone affected.
+3. **The most serious attacks on the constitution itself.** After a final finding of this kind of misconduct, the person is barred from any role or real influence over the most important systems, over courts and review bodies, and over constitutional oversight, until a strict independent review shows they've truly made things right.
+
+---
+
+### Where did the movement and refuge rules go?
+
+The rule that standing can never be used as a border used to be its own part of this article. It now lives in [Article XXIII-D](../../core_04.030_rights_part_e.md#article-xxiii-d-limitation-custody-and-emergency-discipline), alongside the other rules on moving, finding refuge, and never being left without a country.
+
+In short: lower standing, or a lock, can never by itself stop you from moving, deny you refuge, trap you in a system, or leave you without any authority that protects your basic rights. Real dangers are handled only through a full, fair justice process.
+
+---
+
+### The whole article in one breath
+
+Your standing decides which roles you qualify for, never your worth or your rights. It must rest on today's proven facts, be open to challenge, fit what you actually did, and come with a real way back. It can never cut off survival, your right to seek a remedy, or your freedom to move and find refuge.

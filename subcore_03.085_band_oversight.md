@@ -45,8 +45,8 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - [Flourishing](core_00.000_preamble.md#flourishing): agreed terms let oversight find harm to sentients;
     - [Continuity](core_00.000_preamble.md#continuity): consistent terms keep oversight effective over time;
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XIX-A](core_04.020_rights_part_d.md#article-xix-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*);
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX-A](core_04.020_rights_part_d.md#article-xx-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*);
 - Subcore 3-G: [Oversight (Tetrad Leg)](subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg).
 
 ---
@@ -188,7 +188,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Rights-Floor: **[Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
+- Downstream: Rights-Floor: **[Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
 - Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open. Implementation detail lives in **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*).
 - Read with:
   - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria),
@@ -203,7 +203,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: a gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
 
 - **What it is**
-  - **In scope:** The checkpoint between two phases of an Adoption Transition plan under **Article XXXI-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption, at which the plan either meets its [Gate Criteria](#gate-criteria) and advances, or does not meet them and holds.
+  - **In scope:** The checkpoint between two phases of an Adoption Transition plan under **Article XXXII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption, at which the plan either meets its [Gate Criteria](#gate-criteria) and advances, or does not meet them and holds.
   - **Out of scope:**
     - ordinary project milestones that do not open or widen constitutional operation; and
     - approval steps decided by discretion alone, with no published criteria to meet.
@@ -229,7 +229,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Rights-Floor: **[Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXI-B](core_04.040_rights_part_f.md#article-xxxi-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
+- Downstream: Rights-Floor: **[Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXII-B](core_04.040_rights_part_f.md#article-xxxii-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
 - Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan under **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*), and may not narrow this definition.
 - Read with:
   - [Gate](subcore_03.085_band_oversight.md#gate),
@@ -254,7 +254,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - continuity of critical services and survival-supporting access;
     - readiness of oversight, audit, and contestability pathways;
     - rollback and fallback feasibility; and
-    - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXI-A** (*Phased Adoption and Rights-Floor Continuity*).
+    - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXII-A** (*Phased Adoption and Rights-Floor Continuity*).
   - **Out of scope:**
     - goals or aspirations that cannot be measured;
     - the contents of a particular plan's criteria, which stay with that plan; and
@@ -295,7 +295,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Downstream:
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
   - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
-  - [Article XVII-C](core_04.020_rights_part_d.md#article-xvii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
+  - [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*);
   - [Chapter Twenty-Three §4](core_23.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
 
@@ -372,7 +372,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; or
     - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;
@@ -608,15 +608,15 @@ Implication can exist without misalignment. Misalignment always implies material
     - <a id="domain-specific-materiality-custody"></a>**Custody.** *Does the Operating Party hold things that matter to others, who depend on it to keep them safe?*
       - Material when: the Operating Party holds funds, assets, credentials, keys, or records and data about other sentients, beyond what its members put in for the Operating Party's own work, and others depend on it to keep them safe, accurate, or available; or it holds [Standing Records](subcore_03.070_band_accountability.md#standing-record) or serves as a forum, certifier, or record office. Personal or sensitive data about non-members counts.
       - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
-      - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XIX** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+      - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XX** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
     - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
       - Material when: the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
       - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
-      - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVI-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XVIII** (*Info-Sphere Integrity*).
+      - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XIX** (*Info-Sphere Integrity*).
     - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
       - Material when: others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
       - Not material: reliance that others can drop without material loss.
-      - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
+      - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
     - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
       - Material when: the activity impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity). Any one of these tests is enough:
         - the ecosystem would not return to its prior function unaided within the period set for that kind of ecosystem;
@@ -632,7 +632,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
       - Material when: the Operating Party's activity, alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, or lock in a state that cannot practically be reversed; or it creates a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
       - Not material: effects that stay local, bounded, and reversible.
-      - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+      - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XXI** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Out of scope:**
     - The scaling of duties to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality).
     - The duties themselves, which stay with their owners above.
@@ -1145,7 +1145,7 @@ Outside that cluster's scope, individual entries may still apply on their own wi
 
 Where admission scope is met, this cluster is the joint home for disclosure, audit, verification (including external detectability), and assurance depth when Subcores 3-A to 3-C require traceable, challengeable evidence of what a system does and whether compliance claims hold.
 
-**Oversight frame.** Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** leg, oversight requires auditing — being able to reconstruct what happened, verify it independently, and get audit access — owned here and at **Article XIX** (*Audit, Transparency, and Independent Verification*). [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process among others (forum-supervised alignment review with certification outcomes under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)); it does not swallow this cluster or replace sibling audit modes.
+**Oversight frame.** Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** leg, oversight requires auditing — being able to reconstruct what happened, verify it independently, and get audit access — owned here and at **Article XX** (*Audit, Transparency, and Independent Verification*). [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process among others (forum-supervised alignment review with certification outcomes under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)); it does not swallow this cluster or replace sibling audit modes.
 
 **System class and proportionality.** Transparency, auditability, and verification duties scale with system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and with material impact, dependency, and risk. Higher-class systems (**Class A**, **B**, **C**) need more than lower-class systems (**Class L**, **P**), including:
 - deeper assurance;
@@ -1413,8 +1413,8 @@ See **Anti-Segmentation Principle**.
   - [Verifiability](subcore_03.085_band_oversight.md#verifiability),
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and
   - [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint).
-- Read with: **Article XIX** (*Audit, Transparency, and Independent Verification*); [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) Subcores 3-A to 3-C.
-- Steward door (non-operative): Next-step card: [Audit](implementation/STEWARD_ENTRY_DOORS.md#audit). This definition is the property layer of the audit stack; three-layer picture: [Article XIX](core_04.020_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*).
+- Read with: **Article XX** (*Audit, Transparency, and Independent Verification*); [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) Subcores 3-A to 3-C.
+- Steward door (non-operative): Next-step card: [Audit](implementation/STEWARD_ENTRY_DOORS.md#audit). This definition is the property layer of the audit stack; three-layer picture: [Article XX](core_04.020_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*).
 
 </details>
 
@@ -1629,7 +1629,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Owner floor: [Article XIX-C](core_04.020_rights_part_d.md#article-xix-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
+- Owner floor: [Article XX-C](core_04.020_rights_part_d.md#article-xx-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
 - Read with:
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Transparency](subcore_03.085_band_oversight.md#transparency),
@@ -1648,7 +1648,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [Auditability](subcore_03.085_band_oversight.md#auditability). Constitutive conditions:
     - external detectability before independent validation counts;
-    - practical access ([Article XIX-C](core_04.020_rights_part_d.md#article-xix-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
+    - practical access ([Article XX-C](core_04.020_rights_part_d.md#article-xx-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
     - independence from operator self-assertion;
     - proportionate burden under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - reliability under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
@@ -1673,7 +1673,7 @@ See **Anti-Segmentation Principle**.
   - **Secondary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether observed behavior can be independently validated by reproducible methods in practice.
 
     **Secondary assessment:** Confirm independent validation by methods that:
-    - affected and appropriately authorized parties can actually perform ([Article XIX-C](core_04.020_rights_part_d.md#article-xix-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([Article XX-C](core_04.020_rights_part_d.md#article-xx-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
     - rest on externally detectable evidence — not internal claims or inferred intent;
     - are sized to system impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - remain reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
@@ -1794,7 +1794,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
     from good-faith observation and bounded interpretation, under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **What must hold**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-Two **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVI** (*Right to Reliable and Trustworthy Systems*), and **XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-Two **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), and **XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
   - **Primary failure:** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;

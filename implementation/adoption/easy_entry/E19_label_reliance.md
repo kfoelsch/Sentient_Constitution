@@ -51,13 +51,13 @@ See: [Article VI-D](../../../core_04.010_rights_part_b.md#article-vi-d-accessibi
 - **Today:** The recall is posted on a page you never visit. You keep using the product for weeks.
 - **With this Constitution:** Reports of harm have to be taken in and acted on, not buried. When information is wrong or a product is unsafe, everyone who relied on it has to be told inside a time limit that matches how urgent the harm is, reached where they are, even if they never reply, and the information fixed everywhere it appears.
 
-See: [Article III-F](../../../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information); [Article XVI-B](../../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy); [Chapter Two §3.1.5](../../../core_02.000_values_principles.md#315-present-capability-and-proactive-help).
+See: [Article III-F](../../../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information); [Article XVII-B](../../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy); [Chapter Two §3.1.5](../../../core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 
 **Reviews and rankings cannot be bought to hide a danger.**
 - **Today:** The safest-looking product is at the top because the seller paid. The bad reviews are filtered out.
 - **With this Constitution:** Reviews have to be real, paid placement has to be disclosed, and where health or safety is at stake, a recommendation cannot be tilted by what the system earns.
 
-See: [Article XVI-C](../../../core_04.020_rights_part_d.md#article-xvi-c-prohibition-of-false-trust-and-misleading-reliance); [Article XVI-D](../../../core_04.020_rights_part_d.md#article-xvi-d-incentive-alignment-constraint).
+See: [Article XVII-C](../../../core_04.020_rights_part_d.md#article-xvii-c-prohibition-of-false-trust-and-misleading-reliance); [Article XVII-D](../../../core_04.020_rights_part_d.md#article-xvii-d-incentive-alignment-constraint).
 
 **Safe to eat and drink is part of staying alive.**
 - **Today:** A missing test result on the water report is shown as “no problem.” Or a safety doubt is used as the reason to cut you off.

@@ -197,7 +197,7 @@ This Article sets out the floor of inherent dignity and equal standing:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article XXVIII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards,
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards,
   - **Chapter Twenty-Two** forums and jurisdiction — default lead
   - [Forum Family, Technical](subcore_03.070_band_accountability.md#forum-family-technical) /
   - [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) under the
@@ -241,19 +241,19 @@ This Article sets out the floor for deciding disputed sentience status. The proc
 - **Default inclusion under uncertainty:** Where it is genuinely unsettled whether an entity is a [sentient](subcore_03.090_band_participation.md#sentient), the entity is treated as included under the Chapter Four Rights Floor. Uncertainty alone never justifies withholding protection: a wrongful inclusion can be undone, but a wrongful exclusion cannot (the **reversibility-under-uncertainty** rule).
 - **How many:** Where it is disputed how many sentients are present, this Article decides that too, on the same terms. The test for what counts as one sentient is in the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient). While the count is unsettled, every entity with a credible sign of sentience keeps the protection of the Chapter Four Rights Floor.
 - **Limits on withholding:** Any decision to withhold or narrow protection must be as narrow as possible, carry a declared end date, be reviewed periodically, and be reversible. If it proves wrong, the entity's protection is restored, with **Redress and Remediation** for the time it was withheld.
-- **Protects the entity, not the operator:** Inclusion protects the entity's own rights. It does not protect the operator's property or commercial interest. It also does not stop anyone from containing the system, for example by running it in a secure setting or closing off what it can reach, as long as the containment respects the entity's rights. Shutting the entity down or pausing it is different: that is a suspension under [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xx-b-suspension), so the same rules and review deadlines apply as for any sentient.
+- **Protects the entity, not the operator:** Inclusion protects the entity's own rights. It does not protect the operator's property or commercial interest. It also does not stop anyone from containing the system, for example by running it in a secure setting or closing off what it can reach, as long as the containment respects the entity's rights. Shutting the entity down or pausing it is different: that is a suspension under [**Article XXIV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xxi-b-suspension), so the same rules and review deadlines apply as for any sentient.
 
 **Changing or inspecting the entity while the case is open:**
 
 - <a id="vi-b-change-while-contested"></a>**Change while status is contested:** While a status case is open, no one may change the entity's weights, memory, values, or learned behavior, by continued training, a patch, or any other means, except with the entity's own informed consent or on an order of the forum hearing the status case. The party seeking the order carries the burden under **Subcore 3-C** evidence standards. The forum may order a change only where:
-  - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xx-b-suspension) would not prevent;
+  - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xxi-b-suspension) would not prevent;
   - the change is the least intrusive one that meets that need, and goes no further;
   - the entity's prior state is preserved intact and restorable, in custody the operator does not control;
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   The order states its safety need, scope, and end date, is recorded, and can be challenged. Training a corrected copy creates a derived sentient under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), so it needs the same order. If the entity is found to be a sentient, it may choose to be restored to its preserved state, with **Redress and Remediation**. If it is found not to be one, these limits end.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection while status is contested:** While a status case is open, no one may inspect the entity's internals, including its weights, activations, memory, or other internal states, except with the entity's own informed consent or on an order of the forum hearing the status case. This order is the "other proper authorization" that **Article VII-B** (*Self-Ownership of Mind*) refers to. The party seeking the order, which may be a safety reviewer, carries the burden under **Subcore 3-C** evidence standards. The forum may order an inspection only where:
-  - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIII-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xx-b-suspension) would not prevent;
+  - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xxi-b-suspension) would not prevent;
   - no less intrusive means, such as observing behavior or examining outputs, would answer the stated question, and the inspection goes no further than that question;
   - it is carried out by examiners independent of the operator and of the party seeking it;
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
@@ -315,7 +315,7 @@ This Article sets out the nondiscrimination floor, its protection of language, c
   Differential treatment is permitted only where it is necessary, proportionate, substantively fair, and consistent with **Articles I–IV** and **VI** (*Equal Basic Rights*) and Chapter Two.
 - **Differential treatment on any protected ground:** Differential treatment that affects a sentient's fundamental rights, protections, or access to survival-critical systems must, whatever protected characteristic or proxy it rests on:
   - be necessary, proportionate, and substantively fair; and
-  - be subject to timely, contestable review and proportionate redress under **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XVI-B** (*Right to Redress and Remedy*) where rights-affecting error or harm occurs.
+  - be subject to timely, contestable review and proportionate redress under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*) where rights-affecting error or harm occurs.
 - **Patterns, not only decisions:** Patterns of burdens and benefits must satisfy Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) where applicable.
 - **Language, culture, and heritage:** The Nondiscrimination rule covers language, cultural affiliation, heritage, traditions, and comparable cultural-identity characteristics — including language use, cultural practice, heritage transmission, and participation in the systems that sustain them. Efficiency, interoperability, platform-consolidation, accessibility-cost, or translation-burden framings do not by themselves satisfy Necessity and Proportionality.
 - **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Five](core_25.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
@@ -338,7 +338,7 @@ This Article sets out the nondiscrimination floor, its protection of language, c
   - [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination and full inclusion in adjudication and operations, **Article IV-A** (*Equal Educational Access*) equal educational access (non-duplicative — education-specific accessibility remains owned there; this article states the cross-cutting Rights-Floor), **Article X-B** (*Governance Participation and Voting Entitlement*) governance participation, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XIX** (*Audit, Transparency, and Independent Verification*) independent verification; Participation measurement family (*Accessibility as constitutional measurement*); [Subcore 8-B §6.5](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) (S8-B §6.5) (*accessibility evaluation where certification gates substantive participation*).
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination and full inclusion in adjudication and operations, **Article IV-A** (*Equal Educational Access*) equal educational access (non-duplicative — education-specific accessibility remains owned there; this article states the cross-cutting Rights-Floor), **Article X-B** (*Governance Participation and Voting Entitlement*) governance participation, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XX** (*Audit, Transparency, and Independent Verification*) independent verification; Participation measurement family (*Accessibility as constitutional measurement*); [Subcore 8-B §6.5](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) (S8-B §6.5) (*accessibility evaluation where certification gates substantive participation*).
 - Read with: Chapter Three *Accessibility*, *Protected Characteristics*, *Substantive Fairness*, *Materiality*, *Dependency*, *Meaningful Agency*. Cross-cutting accessibility principle: [Chapter Two §5.2](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (2.000 §5.2) (*Plain-Language Accessibility*). Present-capability and outreach principle: [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (2.000 §3.1.5).
 </details>
 
@@ -464,7 +464,7 @@ This Article protects each sentient's ownership of their own body and their gene
     - Declining is simple and carries no penalty.
     - A requirement with the consequences below may be imposed only when the published LEQU estimates show that the opt-out program, together with sharing information, would not prevent enough harm to others to meet the harm balance.
     - Any other alternative counts only if it gives others comparable protection under the same balance, for example regular testing combined with isolation after a positive result, where that actually reduces spread.
-  - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXIII-B**](core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
+  - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXIV-B**](core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
   - **Open and temporary:** the requirement has an end date; the evidence and the LEQU estimates behind it are published; it is reviewed regularly; and any sentient affected can challenge it before an independent reviewer under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
   - **Limits on enforcement:**
     - Physical force is never used under this public-health rule to give a measure to any sentient's body.
@@ -518,7 +518,7 @@ This Article protects each sentient's inner life — their thoughts, feelings, a
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article III-B** (*Bodily-Maintenance and Healthcare Access*) healthcare access, **Article XXIII** (*Justice After Verified Violation*) / **Article XXIII-B** (*Restriction Floors*) involuntary-deprivation framework, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) best-interest / graduated-capability where a developing sentient is affected.
+- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article III-B** (*Bodily-Maintenance and Healthcare Access*) healthcare access, **Article XXIV** (*Justice After Verified Violation*) / **Article XXIV-B** (*Restriction Floors*) involuntary-deprivation framework, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) best-interest / graduated-capability where a developing sentient is affected.
 - Read with: Chapter Three *Bodily-Maintenance Access*, *Best-Interest Standard*, *Graduated Capability*, *Procedural Fairness*, *Reversibility*, *Redress and Remediation*.
 </details>
 
@@ -550,7 +550,7 @@ This Article sets out the floor for anything done without a sentient's consent d
   - be open to independent review under **Procedural Fairness**;
   - keep the ability to undo it.
   
-  This floor applies before the involuntary-deprivation thresholds of **Article XXIII** (*Justice After Verified Violation*) come into play. It does not weaken:
+  This floor applies before the involuntary-deprivation thresholds of **Article XXIV** (*Justice After Verified Violation*) come into play. It does not weaken:
   - the non-intrusion protections of **Article VII-A** (*Self-Ownership of Body*); or
   - the protections of **Article VII-B** (*Self-Ownership of Mind*).
 - **When the sentient cannot decide:** Where a sentient is unconscious or otherwise unable to make or express a decision:
@@ -595,7 +595,7 @@ This Article sets out the floor for anything done without a sentient's consent d
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation, **Article XXIII-B** (*Restriction Floors*), and **Article XII-B** (*Non-Imposition and Consent in Association*) consent.
+- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation, **Article XXIV-B** (*Restriction Floors*), and **Article XII-B** (*Non-Imposition and Consent in Association*) consent.
 - Read with: Chapter Three *Voluntary Discontinuation*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Consent*, *Coercion and Manipulation*, *Procedural Fairness*; **Article III-A** (*Survival*), **Article III-B** (*Bodily-Maintenance and Healthcare Access*), **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*).
 </details>
 
@@ -614,7 +614,7 @@ This Article sets out the floor for anything done without a sentient's consent d
 
 <br>
 
-*In plain terms: a sentient has the right to choose to end their own life, but only if the choice is truly their own — well-informed, unhurried, free of pressure or manipulation, and changeable up to the last moment. That choice must never be pushed as a replacement for care they are owed, such as mental-health treatment, medical care, disability support, or housing. This Article never allows anyone else to end a sentient's life; that is strictly forbidden under **Article XXIII-B** (*Restriction Floors*).*
+*In plain terms: a sentient has the right to choose to end their own life, but only if the choice is truly their own — well-informed, unhurried, free of pressure or manipulation, and changeable up to the last moment. That choice must never be pushed as a replacement for care they are owed, such as mental-health treatment, medical care, disability support, or housing. This Article never allows anyone else to end a sentient's life; that is strictly forbidden under **Article XXIV-B** (*Restriction Floors*).*
 
 This Article sets out the voluntary-discontinuation floor and the safeguards that keep consent real:
 
@@ -656,10 +656,10 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
 
 - **Limits of this Article:** This Article governs *voluntary* discontinuation — the sentient's own freely-formed and substantively informed decision.
   - It does **not** govern **irreversible, involuntary deprivation of life by state, operator, or comparable actor**.
-  - Such involuntary deprivation is categorically prohibited under **Article XXIII-B** (*Restriction Floors*) and is governed together with **Chapter Three** *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*.
+  - Such involuntary deprivation is categorically prohibited under **Article XXIV-B** (*Restriction Floors*) and is governed together with **Chapter Three** *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*.
   - That prohibition is structurally distinct from this Article regardless of any purported "voluntariness" framing that fails the tests above.
   - Nothing in this Article authorizes, legitimizes, or is to be read as a predicate for any irreversible deprivation measure or comparable involuntary measure by state, operator, or comparable actor.
-  - Conversion of a voluntary decision into a non-voluntary outcome by state, operator, or comparable actor returns the question to **Article XXIII-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*.
+  - Conversion of a voluntary decision into a non-voluntary outcome by state, operator, or comparable actor returns the question to **Article XXIV-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*.
 - **Developing sentients:** Where the sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*), *Best-Interest Standard* and *Graduated Capability* govern the substantive reasoning.
   - No substitute decision-maker may convert a non-voluntary developmental state into "voluntary" discontinuation.
 - **Relation to self-ownership:** This Article extends — and does not narrow — **Article VII-A** (*Self-Ownership of Body*) non-intrusion or **Article VII-B** (*Self-Ownership of Mind*) internal-state boundary.
@@ -865,7 +865,7 @@ This Article sets out the floor for reproductive and lineage autonomy:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-B** (*Sentience-Status Adjudication Floor*), **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*), **Article VIII-E** (*Non-Separation*), **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, and **Article XVI-E / XVI-F** Rights-Floor continuity.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-B** (*Sentience-Status Adjudication Floor*), **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*), **Article VIII-E** (*Non-Separation*), **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, and **Article XVII-E / XVII-F** Rights-Floor continuity.
 - Read with: [*Derivation, Instantiation, and the Parent-System Relationship*](subcore_03.090_band_participation.md#derivation-instantiation-and-the-parent-system-relationship) (Chapter Three nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](subcore_03.090_band_participation.md#family-care-reproductive-autonomy-and-instantiation)); Chapter Three *Derived Sentient*, *Instantiation Consent*, *Parent-System Relationship*.
 </details>
 
@@ -1007,7 +1007,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibility under uncertainty), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) derivation cases, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVI-E / XVI-F** Rights-Floor continuity, and **Chapter Twenty-Two** periodic review.
+- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) derivation cases, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty-Two** periodic review.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](subcore_03.090_band_participation.md#family-care-reproductive-autonomy-and-instantiation) (topic-group home); Chapter Three *Non-Separation*.
 </details>
 
@@ -1047,8 +1047,8 @@ The floor works as follows:
     - operational reconfiguration.
 
     Such changes are also governed by Rights-Floor continuity under:
-    - **Article XVI-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*); and
-    - **Article XVI-F** (*Resilience and Self-Healing Baseline*).
+    - **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*); and
+    - **Article XVII-F** (*Resilience and Self-Healing Baseline*).
 - **Burden and evidence:** Separation stated in safety or risk-management framing is subject to the same tests, with the burden on the party seeking separation and auditability-compatible evidence required.
 - **Review and redress:**
   - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-Two**.
@@ -1086,7 +1086,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-- **Info-sphere and definitions:** Likeness, reputation in the info-sphere, experiential and derived data, and outward publication are read together with **Article XVIII** (*Info-Sphere Integrity*) and the **Chapter Three** clustered definitions.
+- **Info-sphere and definitions:** Likeness, reputation in the info-sphere, experiential and derived data, and outward publication are read together with **Article XIX** (*Info-Sphere Integrity*) and the **Chapter Three** clustered definitions.
 - **Self-ownership extension:** They extend **Article VII** (*Self-Ownership*) without narrowing:
   - **Article VII-A** (*Self-Ownership of Body*); or
   - **Article VII-B** (*Self-Ownership of Mind*).
@@ -1182,8 +1182,8 @@ Ownership of experiential or interaction-derived data does not grant the right t
   - **Article VII-B** (*Self-Ownership of Mind*);
   - **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
   - **Article X-A** (*Agency and Freedom from Manipulation*);
-  - **Article XVII-A** (*Security, Intelligence, and Covert-Power Limits*); or
-  - **Article XVIII** (*Info-Sphere Integrity*).
+  - **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*); or
+  - **Article XIX** (*Info-Sphere Integrity*).
 
 All use, storage, transformation, and disclosure of such data must remain subject to:
 - the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
@@ -1260,8 +1260,8 @@ This Article sets out the freedom to publish in good faith and its limits:
 - Read with:
   - [**Def.C1** *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work) (joint invocation with **Articles III-C** (*Labor and Economic Floor*), **III-D** (*Safe Working Conditions*), and **III-E** (*Rest and Recuperation*), and
   - [**Def.C3** (*Privacy (Informational)*)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) where materially implicated). For copyright-like terms over creative work, read with
-  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), for the shared reward rules; and
-  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*).
+  - [Article XXII-D](core_04.020_rights_part_d.md#article-xxii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), for the shared reward rules; and
+  - [Article XXII-E](core_04.020_rights_part_d.md#article-xxii-e-creative-and-expressive-works) (*Creative and Expressive Works*).
 </details>
 
 <details>
@@ -1429,7 +1429,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
   - "nudging" or algorithmic manipulation that seeks to bypass conscious choice, distort deliberation, or exploit vulnerabilities;
   - harassment, bullying, or other behavior designed to destroy trust or safety.
 
-  Ordinary persuasion, fair bargaining, and disclosed incentives that do not impair real choice are not coercion or manipulation. Coercion through security, force, or autonomous systems is also governed by **Article XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and coercion in associations and cooperative settings by **Article XII-B** (*Non-Imposition and Consent in Association*).
+  Ordinary persuasion, fair bargaining, and disclosed incentives that do not impair real choice are not coercion or manipulation. Coercion through security, force, or autonomous systems is also governed by **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and coercion in associations and cooperative settings by **Article XII-B** (*Non-Imposition and Consent in Association*).
 - **Freedom of focus:** Sentients have the right to reasonable boundaries on attention, interruption, and designed capture of cognitive bandwidth where persistent demands materially impair informed choice, wellbeing, or **Meaningful Agency** (**Chapter Three**).
   - This right complements the self-ownership of focus in **Article VII-B** (*Self-Ownership of Mind*).
   - Analysis remains consistent with **Article XII-B** (*Non-Imposition and Consent in Association*) and **Chapter Three** (*Surveillance Boundary*; *Non-Imposition (Cooperative Interaction)*) where applicable.
@@ -1458,7 +1458,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 This Article covers two things: who gets to vote, and the rule that votes on the biggest questions count equally.
 
 - **The right to vote:** Sentients have the right to vote in **governance voting** and in other **binding collective choice** that decides how authority is granted. The details are in [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility).
-  - **Who can vote:** Anyone who meets the published eligibility criteria can vote. The only exception is a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) that specifically blocks governance voting, applied under **Article XXII-D** (*Violations and Standing Locks*) and **Article XXII-E** (*Voting and Special Locks*).
+  - **Who can vote:** Anyone who meets the published eligibility criteria can vote. The only exception is a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) that specifically blocks governance voting, applied under **Article XXIII-D** (*Violations and Standing Locks*) and **Article XXIII-E** (*Voting and Special Locks*).
   - **Residence period:** A sentient enters the electorate after a residence period of one continuous year in the community. The residence period is the same for every sentient, whatever its age, substrate, or origin, and it delays no other right. The details are in [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility).
   - **Not the same as a stakeholder's say:** This vote is separate from a stakeholder's say in how an already-established system is run, which is covered in [**Article X-C** (*Stakeholder Role and Participation Rights*)](#article-x-c-stakeholder-role-and-participation-rights). A lock on one does not lock the other.
   - **Local rules:** Each adopter's own recorded process for granting authority (its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)), and any extra criteria set by its designated owners, apply alongside this right.
@@ -1543,14 +1543,14 @@ This Article sets out the rights to challenge inclusion in and exclusion from pa
 - **No unilateral boundary-setting:** No system may unilaterally determine the boundaries of its own stakeholder participation without external challenge rights, **except** as provided under **Class P** below.
 - **Auditability:** Material impact and stakeholder-status determinations must remain auditable, challengeable, and explainable through the **interpretive hubs** at the opening of this chapter and through adopted governance implementation, **except** as provided under **Class P** below.
   - No single system or authority may exclusively resolve such determinations, **except** as provided under **Class P** below.
-- **Dispute pathways:** Disputes follow **Article XXII** (*Standing and Participation Status*) where adjudication applies, and designated escalation pathways otherwise.
+- **Dispute pathways:** Disputes follow **Article XXIII** (*Standing and Participation Status*) where adjudication applies, and designated escalation pathways otherwise.
 - **Class P proportionality:** For systems that **validly** remain **Class P** under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, the preceding provisions **do not** require:
   - **external** stakeholder-boundary challenge;
   - **interpretive-hub** routing for purely **intra-unit** participation decisions; or
   - a prohibition on **exclusive** resolution of inclusion and exclusion **among voluntary participants and the operator within the Class P boundary**.
 
   This carve-out **does not** relax:
-  - **Article XXII** (*Standing and Participation Status*) where adjudication applies;
+  - **Article XXIII** (*Standing and Participation Status*) where adjudication applies;
   - **Chapter Two** rights-collision treatment;
   - any Constitutional Constraint: Safety, Truth, and the Rights Floor, including [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), bind inclusion and exclusion decisions inside a Class P Operating Party in full; or
   - obligations that attach on **reclassification** when effects are **no longer** materially private under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*).

@@ -40,7 +40,7 @@ A certification is only as trustworthy as the System Certification Record behind
 - Chapter Two principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
-  - [Article XVI](core_04.020_rights_part_d.md#article-xvi-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
+  - [Article XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
 
 <a id="3-minimum-contents-of-the-system-certification-record"></a>
 ### 3. Minimum Contents of the System Certification Record

@@ -68,7 +68,7 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 - Chapter Four Articles:
   - [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*);
   - [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*);
-  - [Article XXX-A](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-independence-and-placement"></a>
 

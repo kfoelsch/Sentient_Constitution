@@ -43,10 +43,10 @@ class GlossLineTests(unittest.TestCase):
 
     def test_repeated_title_with_double_closing_emphasis(self) -> None:
         t = "Justice Objective and Scope"
-        line = f"**Article XXIII-A** (*{t}*)** (*{t}*)** (justice objective)"
+        line = f"**Article XXIV-A** (*{t}*)** (*{t}*)** (justice objective)"
         self.assertEqual(
             gloss_line(line, TITLES),
-            f"**Article XXIII-A** (*{t}*)** (justice objective)",
+            f"**Article XXIV-A** (*{t}*)** (justice objective)",
         )
 
     def test_gloss_inside_link_text_repeated_after_link(self) -> None:
@@ -126,8 +126,8 @@ class WrongTitleTests(unittest.TestCase):
 
     def test_link_cite_with_another_articles_title(self) -> None:
         self.assertEqual(
-            gloss_line("[Article XVI](x.md#a) (*Resilience and Self-Healing Baseline*) here", TITLES),
-            "[Article XVI](x.md#a) (*Right to Reliable and Trustworthy Systems*) here",
+            gloss_line("[Article XVII](x.md#a) (*Resilience and Self-Healing Baseline*) here", TITLES),
+            "[Article XVII](x.md#a) (*Right to Reliable and Trustworthy Systems*) here",
         )
 
     def test_descriptive_parenthetical_is_left_alone(self) -> None:

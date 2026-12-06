@@ -17,7 +17,7 @@
   - [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Downstream:
-  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) (*implements timeliness leg for resolution pathways*); **Article XXIX-C** (*Timely Resolution and Anti-Delay Floor*);
+  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) (*implements timeliness leg for resolution pathways*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*);
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together);
   - [Tetrad Leg Decomposition](#tetrad-leg-decomposition); Timeliness-implementing leaf definitions in
   - [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md).
@@ -63,7 +63,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a remedy that comes too late is no remedy;
     - [Continuity](core_00.000_preamble.md#continuity): acting in time stops small failures from becoming lasting ones;
-- Chapter Four Articles: [Article XXIX](core_04.040_rights_part_f.md#article-xxix-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
+- Chapter Four Articles: [Article XXX](core_04.040_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
 - Chapter Twenty-Three: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 ### Timeliness: Head Definition

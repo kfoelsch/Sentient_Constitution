@@ -31,7 +31,7 @@
   - [§5](#5-supremacy-relative-to-other-binding-norms)–
   - [§6](#6-disputes-involving-external-legal-orders);
   - [§7](#7-relation-to-applicable-external-law).
-- Downstream: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000)adoption and supremacy continuity during amendment; [Article XXIII-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) review pathways preserved against external process gaps; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A) where external-order interfaces implicate waiver or pseudo-contract devices.
+- Downstream: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000)adoption and supremacy continuity during amendment; [Article XXIV-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) review pathways preserved against external process gaps; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A) where external-order interfaces implicate waiver or pseudo-contract devices.
 - Read with:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Justice safeguards, restitution, and rehabilitation*) where this chapter's rules cite them for carrying out decisions across jurisdictions;
   - [Chapter Thirteen §5 — *Enforcement realism*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)where cited in Chapter Sixteen §4.3;
@@ -97,7 +97,7 @@ New rights and stronger safeguards need an easy way in, so the text can improve 
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
 - Chapter Four Articles:
   - [Article VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) (*Equal Basic Rights*);
-  - [Article XXX-A](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 ### 3. Additive Expansion Permitted
 <details>
@@ -197,7 +197,7 @@ Cross-jurisdiction coordination and anti-evasion execution follow **[CS-4.320](c
 
 - Upstream: [§5.3](#53-conflict-disclosure-and-mitigation) documented conflict handling.
 - Subsections: [§6.1](#61-good-faith-cooperation); [§6.2](#62-preserved-internal-review-pathways).
-- Downstream: [§7](#7-relation-to-applicable-external-law) non-displacement and alignment; [Article XXIII-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) constitutional interpretation and review where external process is insufficient.
+- Downstream: [§7](#7-relation-to-applicable-external-law) non-displacement and alignment; [Article XXIV-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) constitutional interpretation and review where external process is insufficient.
 - Read with: [Chapter Twenty-Three §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_23.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (23.000 §10.1) non-suspension of challenge rights during amendment.
 </details>
 
@@ -227,14 +227,14 @@ Adopters must cooperate in good faith with competent external tribunals and regu
 
 - Upstream: [§6.1](#61-good-faith-cooperation) cooperation duty.
 - Downstream: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000)procedural validity for waivers tied to adoption documents.
-- Read with: [Article XXIII-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) review and appeal safeguards referenced in operative text; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A).
+- Read with: [Article XXIV-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) review and appeal safeguards referenced in operative text; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A).
 </details>
 
 <br>
 
 *In plain terms: if an outside process cannot deliver timely, real protection, the constitution's own review and appeal routes stay open — boilerplate waivers demanded just to use a product or service do not erase those rights where the chapter applies.*
 
-Constitutional interpretation, appeal, and review pathways under **Article XXIII-A** (*Justice Objective and Scope*) remain available where external processes do not provide substitute protection within reasonable time and scope. Waivers of challenge rights, standing, or audit rights demanded as a condition of ordinary commercial convenience alone are **anti-constitutional misconduct** within the scope of [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), and are **never binding** where applicable. The same **non-binding** discipline applies to agreement terms that purport to waive Rights-Floor protections or to override binding constitutional obligations, as stated in that section.
+Constitutional interpretation, appeal, and review pathways under **Article XXIV-A** (*Justice Objective and Scope*) remain available where external processes do not provide substitute protection within reasonable time and scope. Waivers of challenge rights, standing, or audit rights demanded as a condition of ordinary commercial convenience alone are **anti-constitutional misconduct** within the scope of [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), and are **never binding** where applicable. The same **non-binding** discipline applies to agreement terms that purport to waive Rights-Floor protections or to override binding constitutional obligations, as stated in that section.
 
 ### 7. Relation to Applicable External Law
 <details>

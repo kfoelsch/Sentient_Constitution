@@ -106,7 +106,7 @@ An adopter may offset the loss of institutional money with matching funds, vouch
 
 *In plain terms: the adopter checks regularly whether the rules actually keep money from deciding selections, and fixes them if not.*
 
-At each periodic revalidation under [**Article XXX-A**](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed.
+At each periodic revalidation under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed.
 
 - It must publish the share of selection funds by source type, the share supplied by the largest donors, the third-party share of spending, the time from gift to register entry, and enforcement outcomes.
 - It must look for leaks. A rise in funding through a channel the rules do not cover, or decisions that repeatedly favor funders with a material stake, is evidence that the rules need changing.

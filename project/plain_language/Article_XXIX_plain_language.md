@@ -1,5 +1,5 @@
-# Article XXVIII: Adoption Transition Governance, Continuity, and Re-Baselining
-*Plain-language version of Article XXVIII (Adoption Transition Governance, Continuity, and Re-Baselining), including XXVIII-A through XXVIII-D in `core_06.040_rights_part_e.md`. The detailed "how it runs" rules are in CI-6.275 (Adoption Transition governance) and CI-8.215 (oversight and evidence). The official text remains the binding version.*
+# Article XXIX: Adoption Transition Governance, Continuity, and Re-Baselining
+*Plain-language version of Article XXIX (Adoption Transition Governance, Continuity, and Re-Baselining), including XXIX-A through XXIX-D in `core_06.040_rights_part_e.md`. The detailed "how it runs" rules are in CI-6.275 (Adoption Transition governance) and CI-8.215 (oversight and evidence). The official text remains the binding version.*
 
 ## The big idea
 Think of this Article as the **moving-day rules**. A community is switching from its old systems to running under this Constitution. That switch can't happen in one night, so it happens in steps. During the move:
@@ -19,7 +19,7 @@ These apply at every stage. The more people affected, and the higher the risk, t
 - **Someone answers for it.** People running the Adoption Transition are accountable if they use it as cover: creating their own delays, taking shortcuts, enforcing selectively or as a pretext, leaving a governance gap, locking things in after a failed milestone, or quietly letting protections slip.
 - **Temporary means temporary.** Temporary powers have real end dates. The longer they run and the more rights they touch, the harder it is to extend them.
 
-## A. Moving forward in steps, with your rights intact (XXVIII-A)
+## A. Moving forward in steps, with your rights intact (XXIX-A)
 
 **Stages are earned, not scheduled.** A plan must move in phases. Think of each phase as ending at a **gate**, like a checkpoint. The **gate criteria** are the specific, measurable tests the plan must publish in advance, such as "critical services have kept running," "the appeals forum can handle its expected caseload," "we can roll back if something fails," or "the published rights scorecard shows this phase's targets met." For each test the plan says what is measured, how high the bar is, who is responsible, and who independently checks it. You get to see and comment on the tests before they are adopted, you can see the evidence afterward, and you can challenge the decision to open the gate. A phase can only be advanced when those tests are actually met and the proof is on file. It can't advance just because:
 - enough time went by,
@@ -85,7 +85,7 @@ Storage costs, licensing trouble, or "product cycles" are not good enough reason
 
 If there is verified anti-constitutional conduct, concealment, operating outside scope, missed milestones, or a certification record showing real misalignment, the break does not apply.
 
-## B. Temporary powers have limits (XXVIII-B)
+## B. Temporary powers have limits (XXIX-B)
 
 Any temporary authority must be:
 - **clearly scoped** (what it covers is written down),
@@ -104,7 +104,7 @@ Every extension request must come with the current scorecard numbers and data on
 
 **The longer it runs and the more it affects people's rights, the stronger the justification must be.**
 
-## C. When an Adoption Transition stalls or fails (XXVIII-C)
+## C. When an Adoption Transition stalls or fails (XXIX-C)
 
 **There must be a way out.** Plans must avoid a governance vacuum (nobody in charge) and avoid getting locked in when a milestone fails. Fallback paths, partial rollbacks, and reset procedures are planned in advance. A broken or degraded state **does not become the new normal just because it lasted a while.**
 
@@ -123,7 +123,7 @@ If that's the situation, repairing those checks comes first. A polished new plan
 
 **Keep the record open.** Major Adoption Transition decisions (delays, reversals, resets) must be auditable, with the reasons and risks explained. Some details can be kept confidential for narrow, justified reasons, but enough must be public for people to judge whether the delay, rollback, or continuation is justified.
 
-## D. Taking or shutting down non-compliant property and systems (XXVIII-D)
+## D. Taking or shutting down non-compliant property and systems (XXIX-D)
 
 During the Adoption Transition, systems or property that are seriously non-compliant can be dealt with, but only through narrow, documented, reviewable steps. It can't become a tool for retaliation, political targeting, or pretext.
 
@@ -136,7 +136,7 @@ During the Adoption Transition, systems or property that are seriously non-compl
 - Prompt notice, stated reasons, and a workable way to contest it.
 - Protection against discriminatory, pretextual, or selective enforcement.
 
-**If the effect goes beyond fixing the problem** (beyond remediation, repayment, preservation, or protecting others going forward), the stricter Article XX-B restriction rules kick in.
+**If the effect goes beyond fixing the problem** (beyond remediation, repayment, preservation, or protecting others going forward), the stricter Article XXI-B restriction rules kick in.
 
 **Holding is easier than destroying.** Adoption Transition can quarantine or hold property to stop harm. Permanently taking it, destroying it, or wiping out a sentient's economic stake is a much higher bar. It requires:
 - stronger documented reasons;
@@ -149,11 +149,11 @@ And if the property is a system with a credible sentience indicator or an open s
 
 **Voluntary turnover rewards are allowed, carefully.** Time-limited, published incentives for good-faith turnover or verified reporting may be part of a plan only if:
 - coerced or bad-faith claims are excluded;
-- continuing them requires reauthorization under XXVIII-B;
+- continuing them requires reauthorization under XXIX-B;
 - they fit with reliability and protected-reporting safeguards; and
 - where practical, the people deciding who gets rewarded are separate from the people carrying out seizures, so payouts don't drive who gets targeted.
 
-**The fine print can't shrink the floor.** Operating details (triggers, valuation, appeals, chain of custody, funds, reviews) live in CI-6.275 §1 to CI-6.275 §3 and in adopting documents. None of them can weaken this Article, Subcore 10-D, or Article XX-B.
+**The fine print can't shrink the floor.** Operating details (triggers, valuation, appeals, chain of custody, funds, reviews) live in CI-6.275 §1 to CI-6.275 §3 and in adopting documents. None of them can weaken this Article, Subcore 10-D, or Article XXI-B.
 
 ## Where the detail lives
 - **Phase gates, goals, owners, and proof of completion:** CI-6.275, Adoption Transition governance and institutional evolution.

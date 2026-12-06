@@ -1,171 +1,78 @@
-# Article XXI, in Plain Language
+# Article XXI: Justice After Verified Violation
+*Plain-language version of Article XXI (Justice After Verified Violation), including XXI-A and XXI-B in `core_06.020_rights_part_c.md`. Disputes and timely review are in Article XXVII, and emergency rules are in Chapter Twenty-Five §2.1. The official text remains the binding version.*
 
-## Interoperability, Portability, and Exit Integrity
+## The big idea
+When someone has been shown to have caused serious harm, the answer is never revenge, endless delay, or cruelty for its own sake. The answer is a fair process that does three things: **stop the harm, repair the damage, and make it less likely to happen again.** Any action taken should be as small as it can be while still working, last no longer than needed, and be open to challenge and review.
 
-*Your right to leave a system, switch, and take your things with you.*
+This article covers what justice may and may not do after a violation is verified. Ordinary disputes and rights collisions go to Article XXVII. Emergency measures go to Chapter Twenty-Five §2.1.
 
-> **This is an everyday-reader version, not the official text.** If anything here seems to differ from the official [Article XXI](../../core_04.030_rights_part_e.md#article-xxi-interoperability-portability-and-exit-integrity), the official text is what counts.
->
-> A note on "you" and "people": this constitution protects every sentient being it covers, not only humans. Here, "people" means all of them.
+## A. What justice is for
+- Stop harm that is still happening.
+- Make things right: pay back, repair, and change the behavior or system that caused the problem.
+- Prevent repeats through support, rehabilitation, and safeguards.
+- Put responsibility on the people who are actually responsible, backed by evidence on the record.
+- **Justice is never allowed to be cruelty for its own sake.**
 
----
+## B. Restriction Floors
+This section sets the floors for serious restrictions, the minimum protections nobody can go below. The operating detail lives in other chapters (see the end).
 
-### The short version
+### Serious restrictions
+A "serious restriction" means limiting someone's freedom, access, role, movement, or resources, or leaving a lasting mark on their standing. It is allowed only if **all** of these are true at once. Meeting some of them isn't enough:
+1. It is truly needed to keep people safe.
+2. Repair or restitution is proportionate.
+3. It includes rehabilitation or a way to reduce repeat harm, where possible.
+4. It targets the right person, backed by evidence anyone can audit.
 
-**You can always leave.** If an app, platform, service, or any other system stops working for you, you can walk away. You can take your things with you. And you can move to something else.
+Also:
+- It must target the specific person or role involved, not a whole group or a stereotype.
+- A harsh label or public condemnation doesn't replace proof.
+- **Locks:** A "lock" is a safeguard that closes off specific paths a person could use to cause the same harm again, such as certain roles, powers, or access. Locks count as serious restrictions, so they need the same four conditions above, plus a time limit, regular reviews, and a way to be lifted once the risk is gone. They can't stand in for repairing the harm done to victims.
+- **Violence and danger to others:** People who commit violence, remain a continuing threat, or knowingly or recklessly put others in danger are held back by the lightest measure that protects others: locks and supervision first, then house arrest, and prison only as a last resort, for a clear and present danger or repeated violations that put others at risk. None of these is a standing lock, but each is recorded with the same kind of fields.
+- **Anti-constitutional misconduct** (for example, trying to take over or block the constitution's protections) follows the "prevention locks" in Chapter Twenty-One §6.2, including imprisonment when it is truly needed to stop further harm. This is under the same fairness rules, and a final, reviewed finding must come first.
+- **Killing is never a legal penalty or safety measure.** No emergency, category, or Adoption Transition changes that. (This does not cover a person's own freely made choice under Article VII-D. If anyone pressures or repackages that choice into something imposed on them, the ban applies.)
 
-That right has to work **in real life**, not just on paper. A "Leave" button that doesn't really work doesn't count.
+### Lightest measure, with a clock
+Every restriction must come with:
+- a **time limit**,
+- **regular reviews**, and
+- **conditions for getting back to normal.**
 
-### Three words, explained
+Not allowed:
+- open-ended severe restrictions,
+- permanent measures when a reversible fix would work,
+- restrictions with no scheduled re-check.
 
-The title uses three big words. Here's what they mean:
+Basic equality (Article VI) and dignity apply the whole way through: when a restriction is imposed, reviewed, and carried out. People affected must be able to appeal, with more layers of review when a lot is at stake. They get **timely notice, the reasons, and real access to the record** so they can actually use their appeal. Only narrow, justified limits from Chapter One can restrict this.
 
-| Word | What it means |
+## C. Emergency measures (Chapter Twenty-Five §2.1)
+The emergency rules now live in Chapter Twenty-Five §2.1, not in Article XXI-B. Any restriction an emergency measure imposes must also meet the floors in B above. An emergency can justify temporary action to stop imminent harm, but only if the measure is:
+- time-limited, documented, and consistent with other rights,
+- given an **expiry date**, a **set schedule of independent review**, and clear **rollback conditions**.
+
+**No fake emergencies.** An emergency can't be declared for convenience, for urgency someone created themselves, to dodge normal scrutiny, or by claiming "existential risk" to get around truth-telling, audits, challenges, or time limits. The single exception is the narrow action strictly necessary to prevent imminent, irreversible harm, and even that must be traceable to a decision-maker, justified, and quickly reviewed.
+
+**Keeping it going.** Going past the expiry date is not allowed unless someone documents that: it's still necessary, it's proportionate, and no gentler option will work.
+
+**Contain now, explain and hear challenges soon.** "As soon as feasible" is not a deadline. People affected must get notice and a chance to challenge within these outer limits:
+
+| Stakes | Latest deadline |
 |---|---|
-| **Portability** | You can pack up your stuff and carry it somewhere else. |
-| **Interoperability** | Systems that connect to each other do it on fair, open terms. |
-| **Exit integrity** | Leaving actually works. No tricks, traps, or dead ends. |
+| Tier A | 1 week |
+| Tier B | 3 weeks |
+| Tier C | 2 months |
+| Tier L | 4 months |
+| Tier P | 6 months |
 
-### Who this protects
+- The clock starts when the emergency measure begins, or when notice was put off, whichever came first.
+- If an emergency delayed notice, treat it as Tier A (one week) unless a lower-urgency reason is documented.
+- Restoring rights earlier is always fine. Going later is not, unless the "keeping it going" test above is met.
+- A full independent review must start inside the same window.
+- These numbers come from Chapter Twenty-Five §2 and Article XXVII-C. Other timing tables can't slow them down.
 
-- **People**, like you, who use a system.
-- **Other systems** that depend on it, like a small business built on top of a big platform.
+**Emergencies don't become the new normal.** Making an emergency measure permanent needs a Chapter One justification (necessity and proportionality), documented independent reauthorization, and, if it would change the constitution itself, the Chapter Thirty-One process.
 
-It matters most when a lot is at stake: when being stuck would really hurt you, or when many people or businesses depend on the same system.
+## Where the detail lives
+- **How locks are built and attached** (what path is blocked, what risk it reduces, how it's reviewed and lifted): Chapter Nineteen §2, Lock design and enforcement.
+- **Restraint to protect others (house arrest before prison):** the floor is in Article XXI-B; the conditions are in Chapter Nineteen §2.4. Imprisonment for anti-constitutional misconduct is in Chapter Twenty-One §6.2.
+- **How emergency measures run** (clocks, the burden to keep one going, no fake emergencies): Chapter Twenty-Five §2.1, Emergency measures and continuation burden, using the tier deadlines in Chapter Twenty-Five §2.
 
----
-
-### Part A: Take your stuff with you
-
-If a system holds your stuff, you get to take it with you **in a form you can actually use** somewhere else.
-
-"Your stuff" means:
-
-- **Your data.** Files, photos, messages, records, contacts.
-- **Your identity.** Your accounts, usernames, and credentials.
-- **Your working state.** Your settings and history. For digital beings, this also means what they need to keep running as themselves.
-
-The system has to:
-
-- **Tell you how.** Explain clearly how to move your stuff.
-- **Be quick about it.** Hand it over soon enough that you can really leave or switch.
-
-It **can't** stop you with:
-
-- a file format nobody else can open;
-- a copy that's been made worse on purpose;
-- penalties for leaving.
-
-#### Different kinds of data, different rules
-
-The constitution sorts data into kinds, and each kind has its own rules. Here's what that means when you leave:
-
-| Kind of data | What happens |
-|---|---|
-| **Things you made**: writing, photos, videos, code, designs, whether private, shared, or public | You can take it, at full quality. Even after you make something public, it's still yours, and you can have it taken down or deleted. |
-| **Things you made and licensed or sold**: a book you let a publisher sell, a song whose rights you sold | You can take your own copy and the record of the deal. The company keeps only what the deal gives it, and you always keep the credit. |
-| **Things you bought**: a copy of someone else's book, song, or program | You can take your copy with you. |
-| **Your activity**: your history, and conclusions the system drew about you that affect your rights or chances | You can take it. |
-| **Things others shared with you** | You can take your copy, within what they shared it for. |
-| **Your identity**: accounts, usernames, and your own keys and passwords | You can take it, and you can still cancel, replace, or fix it afterward. |
-| **Your inner life**: data about your thoughts or feelings, including the system's guesses about them | It moves only when you clearly say so. Guesses must stay marked as guesses. |
-| **Other people's parts**: their private information inside your records | Those parts stay behind, get blacked out, or move only with their OK or another good reason. Things you made together follow the shared-work rules below. |
-| **Security secrets**: things like break-in weaknesses or an active investigation | These can be held back, but only temporarily and with review. Where it's safe, the system has to tell you that something is being held back. |
-| **The system's own internal records** | These aren't part of your export. They're checked through audits and public reports instead. |
-
-If data fits more than one kind, the more protective rules apply.
-
-Any limit has to fit the real risk. "Security" can't be an excuse to keep you trapped.
-
-#### Things you made with other people
-
-Group chats, co-written documents, songs recorded together, open-source projects: these are made of many people's pieces. The basic rule is simple. **A shared work doesn't have a new owner. Everyone keeps control of their own part.**
-
-- **If the pieces can be separated**, like messages in a group chat, you control your own. If you delete one, it disappears and leaves a note that it was removed. Everyone else's stays.
-- **If the pieces are blended together**, like a document written line by line, everyone who helped can keep a full copy. It can't be shared more widely unless everyone agrees, and no one person can destroy it.
-- **When you publish a blended work together**, you all choose up front: can any one of you take it down later, or only all of you together?
-- **Some projects ask for permanent contributions**, like open-source code. You can agree to that, but only if you're told clearly first, it isn't a default, and it isn't a condition for something unrelated. You can always take your name off.
-- **If you delete a message you sent**, it disappears from the conversation. Anyone who already saved a copy can keep it privately, but they can't share it. "Delete for everyone" can reach saved copies only if everyone agreed to that beforehand, or in serious situations after an independent review. It can never be used to destroy evidence of abuse.
-
-#### It has to arrive in working order
-
-Whatever you take has to **still make sense** when it arrives. Photos keep their dates. Messages stay in their conversations. Spreadsheets keep their columns. The format has to be explained, and your new service has to be able to use it.
-
-It also **keeps its protections**. Your data carries a label saying what kind it is, so the new service has to protect it just as carefully. Moving it can't be used to strip those protections away.
-
-And the way out has to be explained **before you sign up**, not made up after you ask to leave.
-
-> **Example:** You switch photo services. You're owed every photo, at full quality, in a standard format, with its dates and albums, in time to make the switch. Not a blurry, scrambled download that shows up months later.
-
----
-
-### Part B: Systems that connect must play fair
-
-Some systems connect to other systems, and others come to rely on that connection. When that happens, the system has to:
-
-- **Publish the rules.** Explain how others can connect to it. The terms have to be fair both ways. The more others depend on it, the clearer and fairer the terms must be.
-- **Warn before cutting back.** If it plans to limit access or change how others connect, it has to say so **early enough** that they can adjust, move, or push back.
-- **Have a good reason.** It can only cut back when there's a real reason that someone can check.
-
-> **Example:** Thousands of small shops use a platform's tool to manage their orders. The platform can't switch that tool off with two days' notice. It has to announce the change in time for the shops to adapt or move, and it has to be able to explain why.
-
----
-
-### Part C: No traps
-
-Some "features" exist mostly to keep you from leaving. Those break this article, no matter what they're called. That includes:
-
-- file formats nobody else can read;
-- making things incompatible on purpose, with no good reason;
-- harsh fees, penalties, or pressure for switching;
-- hiding information you need to make the move.
-
-**What's still fine:** normal, reasonable costs of switching. Moving from one service to another may take some time and effort. That's okay. Barriers **built to trap you** are not.
-
-> **Example:** An app makes signing up easy but hides the "export" button, charges a big fee to leave, and deletes your history if you try. The app might call these features. This article calls them violations.
-
----
-
-### Part D: Open formats first
-
-An **open format** is a way of storing or sending information that anyone can read and build on. The full recipe is public, no one has to ask permission or pay a fee to use it, and no single company controls it. Think plain text, standard photo formats, or the protocols that make email work between different providers.
-
-Systems should use open formats and standards whenever one does the job:
-
-- **The way out always comes first.** When you leave, the system has to give you your things in at least one open format, whenever an open format can hold them without losing anything important. This applies right away.
-- **Connections should be open.** When other systems plug into a system, the connection should use open standards by default.
-- **Public information should be open.** Anything published for everyone should come in open formats.
-- **Inside the system, open is preferred.** The more people depend on a system, the stronger its reason has to be for using a closed format.
-
-A closed or proprietary format is allowed only when **no open format meets a real need**, like quality, speed, safety, or a special feature. Even then, the system has to write down why, still give you an open copy (and tell you what that copy loses), explain its closed format well enough that someone could move away from it, and check back as open options improve. "It's cheaper for us" or "we've always done it this way" isn't a good enough reason.
-
-Systems already running get **one year** to switch, by default. Places that adopt this constitution can set a different deadline, and a system can get more time in unusual circumstances if someone independent reviews it. The way-out rule doesn't wait. It applies from day one.
-
-Two things this doesn't mean:
-
-- **It doesn't tell you what formats to use.** You can save your own work however you like. This rule is about systems, and they can't force you into a closed format when an open one would work.
-- **Open format doesn't mean open content.** Your private things stay private. The rule is about the container, not who gets to look inside.
-
-> **Example:** A note-taking app stores your notes in its own special format. That can be fine if it needs features no open format has. But when you leave, it has to hand you your notes in an open format, like plain text or standard web pages, with your folders and dates intact, and tell you if anything, like a drawing tool's layers, couldn't come along.
-
----
-
-### Promises that last
-
-- **Your right to leave doesn't fade.** It stays real even as you come to depend on a system more. It stays real if the company changes owners.
-- **Delay can't be used as a weapon.** Endless paperwork, slow replies, or confusing steps can't be used to wear you down until leaving becomes impossible.
-- **Systems have to answer for traps.** If a system locks people in, it can be held responsible.
-- **Your "standing" can't trap you.** [Standing](Article_XIX_plain_language.md) is whether you qualify for certain roles. It can't, by itself, stop you from taking your data or leaving a system. And a standing label can never replace a fair look at your own case.
-
----
-
-### What this article doesn't cover
-
-- **Moving to another place**, seeking refuge, or never being left without anyone responsible for protecting you. That's [Article XXII](Article_XXII_plain_language.md). If something touches both, both apply.
-- **The step-by-step how-to.** Detailed procedures come from other parts of the constitution. They can add detail. They can never make these rights smaller.
-
----
-
-### In one breath
-
-You can take your things and leave, in a format anyone can open. Systems you depend on must play fair, use open standards when they can, and warn you before changing the rules. Traps built to keep you from leaving are violations, not features.

@@ -71,7 +71,7 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
@@ -90,7 +90,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 **Apart from those it records:**
 
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose incidents the office is recording.
-- **After leaving:** the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
 - **Not paid by those it records:** no part of the office's funding comes from fees, charges, or gifts from a body whose incidents it records.
 
 **Seats and removal:**

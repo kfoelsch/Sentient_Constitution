@@ -40,7 +40,7 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
   - [Article XIII-A](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
-  - [Article XXIII](core_04.030_rights_part_e.md#article-xxiii-justice-after-verified-violation) (*Justice After Verified Violation*).
+  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation) (*Justice After Verified Violation*).
 
 <a id="3-the-eight-special-locks"></a>
 <a id="3-the-nine-special-locks"></a>
