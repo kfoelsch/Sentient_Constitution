@@ -23,7 +23,7 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustwo
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: the systems sentients depend on must work as promised and be open to independent checking. Security and force have firm limits, the shared information environment is protected from manipulation, systems can be changed, retired, or rolled back safely, and new ideas and creative work can be tried within bounds that protect others.*
+*In plain terms: the systems sentients depend on must work as promised and be open to independent checking. Security and force have firm limits. The shared information environment is protected from manipulation. Systems can be changed, retired, or rolled back safely. New ideas and creative work can be tried within bounds that protect others.*
 
 **Purpose:** Part D states the Rights Floors that keep systems, force, and information trustworthy, from a system's design and checking to its retirement, while leaving room to try new things safely.
 

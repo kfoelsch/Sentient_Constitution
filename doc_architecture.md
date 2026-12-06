@@ -2614,4 +2614,7 @@ Committed on `work`.
 - **Audit:** `tools/purpose_echo_audit.py` (PURPOSE-ECHO-01, `make purpose-echo-audit`, in `make regression`) flags a **Purpose:** line where at least 60% of its content words (eight or more) appear in the *In plain terms* line within six lines above it; three tests; registered in the audit, scope, and rule registries. It found the eight lines above before the fix and none after.
 - Committed on `work`.
 
+**One thousand three hundred and forty-second move (Chapter Four Parts B to F: plain-terms lines split into short sentences; 2026-12-06; wording only, no change in meaning).** Decision (custodian, in session, on Part D's plain-terms line from move 1341: "Content good. Run on sentence bad. Fix please"). Part D's line is split into short sentences. Parts B, C, E, and F had the same long, chained sentences from move 1341 and are split the same way, each ending "These are Articles … ." No duty, authority, threshold, clock, or scope changes.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

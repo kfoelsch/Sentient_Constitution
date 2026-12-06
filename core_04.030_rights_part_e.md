@@ -23,7 +23,7 @@ Chapter Four, Part E, is the constitutional owner of **Rights Floors for standin
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: a sentient's standing is set fairly, wrongs are put right after a verified violation, sentients can take their data and leave a system, move and seek refuge without being left stateless, understand the rules that bind them, and see failures traced to their causes; and the Constitution itself is interpreted and reviewed in a way no one can capture — Articles XXIII through XXIX.*
+*In plain terms: a sentient's standing is set fairly, and wrongs are put right after a verified violation. Sentients can take their data and leave a system. They can move and seek refuge, and are never left stateless. The rules that bind them must be understandable, and failures are traced to their causes. The Constitution itself is interpreted and reviewed in a way no one can capture. These are Articles XXIII through XXIX.*
 
 **Purpose:** Part E keeps a sentient's status, remedies, and ways out from depending on the goodwill of those who hold power over them, and keeps the meaning of the Constitution open to fair review.
 
