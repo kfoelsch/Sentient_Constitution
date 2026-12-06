@@ -259,6 +259,427 @@ Draft provenance
 #### 2.2 स्वतंत्र व्याख्या परस्परक्रिया आणि पूर्ण संदर्भ
 व्याख्येला स्वतंत्र किंवा अर्ध-स्वतंत्र म्हणणे तिला समूह-सदस्यत्व वगळू देत नाही. आश्रित समूह अजूनही खऱ्या जगातील पूर्ण प्रणाली संदर्भात एकत्र पूर्ण व्हायला हवेत. कोणताही तुकडा असे सोलता, पुनर्वर्गीकृत करता, किंवा एकटा लागू करता येत नाही की अनुपालन निकाल बदलेल.
 
+
+### स्टेजिंग जोड — §6 दिशादर्शक आणि व्याख्या नकाशा
+
+<!-- Staging translation of pinned source §6, including both full A-Z directories. Source anchor: #6-compass-and-definition-map; base commit: da1576d8d; SHA-256: c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. -->
+
+<details>
+<summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
+
+- वरचा संदर्भ:
+  - [संवैधानिक चतुष्क](../../../../core_00.000_preamble.md#constitutional-tetrad);
+  - [दोन संवैधानिक उद्दिष्टे](../../../../core_00.000_preamble.md#two-constitutional-aims);
+  - [भौतिक दाव](../../../../core_00.000_preamble.md#material-stake);
+  - [प्रस्तावना §2 मापनाचा आढावा](../../../../core_00.000_preamble.md#2-measurements-overview).
+- पुढील संदर्भ: अध्याय तीनमधील सर्व पट्टा-व्याख्या आणि **Def.** अवलंबित समूहांसाठी घटनात्मक दिशा.
+- यांसह वाचा:
+  - [Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions),
+  - [§3.1 Invocation, Satisfaction, and Compliance](../../../../core_03.000_definitions_home.md#31-invocation-satisfaction-and-compliance),
+  - [§4.1 Joint Invocation and Satisfaction](../../../../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction), and
+  - [§4.2 Standalone Definitions Interaction and Full Context](../../../../core_03.000_definitions_home.md#42-standalone-definitions-interaction-and-full-context) meta rules before applying any dependent cluster.
+</details>
+
+<br>
+
+*सोप्या शब्दांत: अध्याय तीनचे वर्गीकरण दोन उद्दिष्टे आणि चतुष्टयाच्या चार पायांनुसार केले आहे. पहिल्या तक्त्यात प्रत्येक उद्दिष्ट व पायासाठी शीर्ष फाइल्स आहेत; दुसऱ्यात व्याख्या ज्या पट्टा फाइल्समध्ये आहेत त्या आहेत; आणि अक्षरानुक्रमित सूची प्रत्येक व्याख्या नावानुसार दाखवते.*
+
+अध्याय तीनच्या व्याख्यांचे वर्गीकरण पुढील आधारे केले आहे:  [दोन संवैधानिक उद्दिष्टे](../../../../core_00.000_preamble.md#two-constitutional-aims) and the [संवैधानिक चतुष्क](../../../../core_00.000_preamble.md#constitutional-tetrad).
+
+**शीर्ष फाइल्स.** प्रत्येक शीर्ष फाइलमध्ये एका उद्दिष्टाची किंवा पायाची मुख्य व्याख्या, ती पट्टा-व्याख्यांमध्ये कशी विभागली आहे याचा नकाशा, आणि तिचे मापन कुटुंब असते.
+
+| उद्दिष्ट किंवा पाय | प्रकार | उपकोर | फाइल |
+|---|---|---|---|
+| **Accountability** | Tetrad leg | [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) | [subcore_03.040_apex_accountability_leg.md](../../../../subcore_03.040_apex_accountability_leg.md) |
+| **Continuity** | Constitutional aim | [3-E](../../../../subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) | [subcore_03.045_apex_continuity_aim.md](../../../../subcore_03.045_apex_continuity_aim.md) |
+| **Flourishing** | Constitutional aim | [3-F](../../../../subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim) | [subcore_03.050_apex_flourishing_aim.md](../../../../subcore_03.050_apex_flourishing_aim.md) |
+| **Oversight** | Tetrad leg | [3-G](../../../../subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg) | [subcore_03.055_apex_oversight_leg.md](../../../../subcore_03.055_apex_oversight_leg.md) |
+| **Participation** | Tetrad leg | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
+| **Timeliness** | Tetrad leg | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
+
+**पट्टा फाइल्स.** प्रत्येक पट्टा फाइलमध्ये स्वतंत्र संज्ञा, अर्ध-स्वतंत्र संज्ञा आणि अवलंबित समूह अशा पूर्ण व्याख्या असतात.
+
+| पट्टा | उपकोर | फाइल | **Def.** समूह-व्याप्ती |
+|---|---|---|---|
+| **Accountability** | [3-J](../../../../subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) | [subcore_03.070_band_accountability.md](../../../../subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
+| **Continuity** | [3-K](../../../../subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions) | [subcore_03.075_band_continuity.md](../../../../subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
+| **Integrative** (cross-leg) | [3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions) | [subcore_03.080_band_integrative.md](../../../../subcore_03.080_band_integrative.md) | **Def.I1** |
+| **Oversight** | [3-M](../../../../subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions) | [subcore_03.085_band_oversight.md](../../../../subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
+| **Participation** | [3-N](../../../../subcore_03.090_band_participation.md#subcore-3-n-participation-definitions) | [subcore_03.090_band_participation.md](../../../../subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
+| **Constitutional Performance** | [3-O](../../../../subcore_03.095_band_performance.md#subcore-3-o-constitutional-performance-definitions) | [subcore_03.095_band_performance.md](../../../../subcore_03.095_band_performance.md) | none; holds only the measurement family, and its terms are in the Continuity band |
+
+या सर्व बारा फाइल्स या अध्यायाला जोडलेल्या उपकोर फाइल्स असून त्याचाच अधिकार त्यांना आहे. दोन उद्दिष्टे आणि समयोचिततेच्या पायाची स्वतंत्र पट्टा फाइल नाही. त्यांच्या संज्ञा वरील पट्टा फाइल्समध्ये आहेत आणि प्रत्येकाची शीर्ष फाइल त्यांचे स्थान दाखवते.
+
+---
+
+खालील अक्षरानुक्रमित सूचीमध्ये प्रत्येक व्याख्या आणि समूहाचे नाव शोधता येते. ती केवळ निर्देश करते; नावांचा अर्थ बदलत नाही.
+
+<details>
+<summary><strong><span style="color: #2563eb;">अक्षरानुक्रमित सूची: व्याख्या आणि समूह</span></strong></summary>
+
+> ही सूची **केवळ वाचकांसाठी मार्गदर्शन** आहे. ती या अध्यायातील बंधनकारक कर्तव्ये वाढवत, कमी करत, पुनर्क्रमित करत किंवा मर्यादित करत नाही. कार्यकारी अर्थ खालील व्याख्या नोंदींमध्येच राहतो.
+
+ही सूची **व्याख्या A-Z** आणि **समूह A-Z** वेगवेगळे दाखवते. अध्याय तीनमधील प्रत्येक दिसणारे व्याख्या-लेबल एकदाच, आणि क्रमांकित प्रत्येक समूह शीर्षक एकदाच येते. दुवे फक्त नेव्हिगेशनसाठी स्थिर अँकर वापरतात; ते मार्गनियम, निर्देशक नोंदी, पर्यायी मूळ ठिकाणे किंवा अपूर्ण व्याख्या निर्माण करत नाहीत. अवलंबित समूहांसाठी एकत्र पूर्ततेचे नियम वर [§4 — अवलंबित-समूह नियम](#4-dependent-cluster-rules) अंतर्गत दिले आहेत.
+
+<a id="independent-definitions-a-z"></a>
+<a id="semi-independent-definitions-a-z"></a>
+<a id="dependent-clusters-a-z"></a>
+<a id="definitions-a-z-unified"></a>
+<a id="all-definitions-and-clusters-a-z"></a>
+<a id="definitions-a-z"></a>
+
+#### व्याख्या A-Z
+
+- [अमूर्त कडकपणा](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
+- [सुलभता](../../../../subcore_03.090_band_participation.md#accessibility)
+- [उत्तरदायित्व](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+- [न्यायनिर्णय आणि विवाद निराकरण](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
+- [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
+- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [विरोधक, प्रमाणित आणि शोषित अटी](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
+- [प्राण्यांवरील क्रूरता](../../../../subcore_03.070_band_accountability.md#animal-cruelty)
+- [प्राणी जीवन](../../../../subcore_03.090_band_participation.md#animal-life)
+- [ताबा-निरोध](../../../../subcore_03.075_band_continuity.md#anti-capture)
+- [संविधान-विरोधी दुराचरण समीक्षा](../../../../subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review)
+- [विस्थापन-निरोध तळ](../../../../subcore_03.075_band_continuity.md#anti-displacement-floor)
+- [सभा](../../../../subcore_03.090_band_participation.md#assembly)
+- [आरोपयोग्य कृती](../../../../subcore_03.070_band_accountability.md#attributable-action)
+- [आरोपण सचोटी](../../../../subcore_03.070_band_accountability.md#attribution-integrity)
+- [लेखापरीक्षण-योग्यता](../../../../subcore_03.085_band_oversight.md#auditability)
+- [प्राधिकरण स्टॅक आणि अंतर्गत पदानुक्रम](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
+- [स्वायत्त बळजबरी साधन](../../../../subcore_03.070_band_accountability.md#autonomous-coercion-tool)
+- [स्वायत्त घातक प्रणाली](../../../../subcore_03.070_band_accountability.md#autonomous-lethal-system)
+- [टाळता येणारा भार](../../../../subcore_03.075_band_continuity.md#avoidable-burden)
+- [सर्वोत्तम-हित मानक](../../../../subcore_03.090_band_participation.md#best-interest-standard)
+- [बंधनकारक भागधारक निवड — निर्णय-रिझोल्यूशन आवश्यकता](../../../../subcore_03.090_band_participation.md#binding-stakeholder-choice--decision-resolution-requirements)
+- [शारीरिक-देखभाल पोहोच](../../../../subcore_03.075_band_continuity.md#bodily-maintenance-access)
+- [भार-कमी कर्तव्य](../../../../subcore_03.075_band_continuity.md#burden-reduction-duty)
+- [व्यवसाय निर्माण](../../../../subcore_03.090_band_participation.md#business-creation)
+- [क्षमता अपेक्षा](../../../../subcore_03.085_band_oversight.md#capability-requirement)
+- [शृंखलाबद्ध विफलता](../../../../subcore_03.075_band_continuity.md#cascading-failure)
+- [Cause Finding](../../../../subcore_03.075_band_continuity.md#cause-finding)
+- [Certification Condition](../../../../subcore_03.075_band_continuity.md#certification-condition)
+- [Certification Denial](../../../../subcore_03.075_band_continuity.md#certification-denial)
+- [Certification Pass](../../../../subcore_03.075_band_continuity.md#certification-pass)
+- [Certification Revocation](../../../../subcore_03.075_band_continuity.md#certification-revocation)
+- [Challenge Path](../../../../subcore_03.075_band_continuity.md#challenge-path)
+- [Charter Pointer](../../../../subcore_03.075_band_continuity.md#charter-pointer)
+- [Charter Role Map](../../../../subcore_03.075_band_continuity.md#charter-role-map)
+- [Chartered Party](../../../../subcore_03.075_band_continuity.md#chartered-party)
+- [Cited System](../../../../subcore_03.075_band_continuity.md#cited-system)
+- [Class Repair Window](../../../../subcore_03.070_band_accountability.md#class-repair-window)
+- [वर्गीकरण-प्रमाणित शासन](../../../../subcore_03.085_band_oversight.md#classification-scaled-governance)
+- [Clean Recertification](../../../../subcore_03.075_band_continuity.md#clean-recertification)
+- [बळजबरी आणि हाताळणी](../../../../subcore_03.090_band_participation.md#coercion-and-manipulation)
+- [सामूहिक उत्तरदायित्व अपयश](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
+- [सामूहिक हानी सीमा](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
+- [सामूहिक संगठन](../../../../subcore_03.090_band_participation.md#collective-organization)
+- [लढाऊ / लढाऊ नसलेला भेद](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
+- [क्षमता पट्टी](../../../../subcore_03.070_band_accountability.md#competency-bar)
+- [क्षमता मंजुरी](../../../../subcore_03.070_band_accountability.md#competency-clearance)
+- [संमती](../../../../subcore_03.090_band_participation.md#consent)
+- [संमती, लैंगिक](../../../../subcore_03.090_band_participation.md#consent-sexual)
+- [Constitutional Archive](../../../../subcore_03.070_band_accountability.md#constitutional-archive)
+- [Constitutional Charter](../../../../subcore_03.075_band_continuity.md#constitutional-charter)
+- [घटनात्मक टक्कर](../../../../subcore_03.080_band_integrative.md#constitutional-collision)
+- [घटनात्मक टक्कर रेकॉर्ड](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record)
+- [संवैधानिक समुदाय](../../../../subcore_03.090_band_participation.md#constitutional-community)
+- [संवैधानिक बंधन](../../../../subcore_03.080_band_integrative.md#constitutional-constraint)
+- [संवैधानिक करार स्तर](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer)
+- [संवैधानिक कार्यक्षमता](../../../../subcore_03.075_band_continuity.md#constitutional-efficiency)
+- [संवैधानिक आणीबाणी आणि आकस्मिकता](../../../../subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency)
+- [Constitutional Library](../../../../subcore_03.070_band_accountability.md#constitutional-library)
+- [स्पर्धा आसन](../../../../subcore_03.070_band_accountability.md#contest-seat)
+- [आव्हानयोग्यता](../../../../subcore_03.070_band_accountability.md#contestability)
+- [विवादित-संज्ञ जीवन](../../../../subcore_03.090_band_participation.md#contested-sentient-life)
+- [आकस्मिक दावा](../../../../subcore_03.070_band_accountability.md#contingent-claim)
+- [Continuity (Constitutional Aim)](../../../../subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
+- [योगदान स्वरूप](../../../../subcore_03.070_band_accountability.md#contribution-nature)
+- [संग्रह](../../../../subcore_03.080_band_integrative.md#corpus)
+- [सर्जनशील कार्याचे आरोपण](../../../../subcore_03.075_band_continuity.md#creative-work-attribution)
+- [क्रॉस-सिस्टम एक्सट्रॅक्शन](../../../../subcore_03.075_band_continuity.md#cross-system-extraction)
+- [क्रूरता](../../../../subcore_03.070_band_accountability.md#cruelty)
+- [विकेंद्रीकरण](../../../../subcore_03.070_band_accountability.md#decentralization)
+- [अवलंबित्व](../../../../subcore_03.075_band_continuity.md#dependency)
+- [व्युत्पन्न माहिती](../../../../subcore_03.080_band_integrative.md#derived-information)
+- [व्युत्पन्न संज्ञ](../../../../subcore_03.090_band_participation.md#derived-sentient)
+- [विकसनशील संज्ञ](../../../../subcore_03.090_band_participation.md#developing-sentient)
+- [प्रतिष्ठा आणि समान नैतिक सम्मान](../../../../subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
+- [Direct Case](../../../../subcore_03.070_band_accountability.md#direct-case)
+- [वितरित समज](../../../../subcore_03.075_band_continuity.md#distributed-understanding)
+- [दस्तऐवजीकरण वैधता यंत्रणा](../../../../subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)
+- [Domain-Specific Materiality](../../../../subcore_03.085_band_oversight.md#domain-specific-materiality)
+- [योग्य प्रक्रिया](../../../../subcore_03.070_band_accountability.md#due-process)
+- [प्रतिकार करणे कर्तव्य](../../../../subcore_03.070_band_accountability.md#duty-to-resist)
+- [पारिस्थितिक पदचिन्ह](../../../../subcore_03.075_band_continuity.md#ecological-footprint)
+- [पारिस्थितिक अखंडता](../../../../subcore_03.075_band_continuity.md#ecological-integrity)
+- [पारिस्थितिक पुनर्प्राप्ती क्षमता](../../../../subcore_03.075_band_continuity.md#ecological-recovery-capacity)
+- [शैक्षणिक कर्तृत्व](../../../../subcore_03.090_band_participation.md#educational-agency)
+- [उन्नत संवादात्मक जीवन](../../../../subcore_03.090_band_participation.md#elevated-communicative-life)
+- [Emergency and Contingency](../../../../subcore_03.075_band_continuity.md#emergency-and-contingency)
+- [आणीबाणी पूर्व-विमर्श कृती (बंधनकारक सामूहिक निवड)](../../../../subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice)
+- [Enforcement Record](../../../../subcore_03.070_band_accountability.md#enforcement-record)
+- [पर्यावरणीय पूर्वअटी](../../../../subcore_03.075_band_continuity.md#environmental-preconditions)
+- [ज्ञानविषयक अखंडता](../../../../subcore_03.085_band_oversight.md#epistemic-integrity)
+- [Essential Record](../../../../subcore_03.070_band_accountability.md#essential-record)
+- [आवश्यक-पर्यावरण वस्तुकरण-निषेध](../../../../subcore_03.075_band_continuity.md#essential-environment-non-commodification)
+- [मूल्यमापन पूर्णता बंधन](../../../../subcore_03.085_band_oversight.md#evaluation-completeness-constraint)
+- [घटना-करार बाजार](../../../../subcore_03.070_band_accountability.md#event-contract-market)
+- [पुरावा संरक्षण](../../../../subcore_03.085_band_oversight.md#evidence-preservation)
+- [अस्तित्वगत धोका](../../../../subcore_03.075_band_continuity.md#existential-risk)
+- [अभिव्यक्ती](../../../../subcore_03.090_band_participation.md#expression)
+- [न्याय्य मोबदला](../../../../subcore_03.075_band_continuity.md#fair-compensation)
+- [कुटुंब आणि काळजी संबंध](../../../../subcore_03.090_band_participation.md#family-and-care-relationships)
+- [व्यवहार्यता](../../../../subcore_03.070_band_accountability.md#feasibility)
+- [समुन्नती](../../../../subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional)
+- [फोर्स मॅज्यर](../../../../subcore_03.070_band_accountability.md#force-majeure)
+- [दूरदृष्टी](../../../../subcore_03.085_band_oversight.md#foreseeability)
+- [Formation Check](../../../../subcore_03.070_band_accountability.md#formation-check)
+- [मंच प्रकरण अभिलेख](../../../../subcore_03.070_band_accountability.md#forum-case-record)
+- [मंच-कुटुंब, संवैधानिक](../../../../subcore_03.070_band_accountability.md#forum-family-constitutional)
+- [मंच-कुटुंब, पर्यावरण](../../../../subcore_03.070_band_accountability.md#forum-family-environment)
+- [मंच-कुटुंब, संस्थात्मक](../../../../subcore_03.070_band_accountability.md#forum-family-institutional)
+- [मंच-कुटुंब, सचोटी](../../../../subcore_03.070_band_accountability.md#forum-family-integrity)
+- [मंच-कुटुंब, संज्ञ](../../../../subcore_03.070_band_accountability.md#forum-family-sentient)
+- [मंच-कुटुंब, तांत्रिक](../../../../subcore_03.070_band_accountability.md#forum-family-technical)
+- [पायाभूत संवैधानिक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice)
+- [स्वातंत्र्य (सीमाबद्ध कर्तृत्व)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
+- [Fresh Review](../../../../subcore_03.075_band_continuity.md#fresh-review)
+- [Full Certification](../../../../subcore_03.075_band_continuity.md#full-certification)
+- [संपूर्ण संरक्षणात्मक प्रभाव](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
+- [संयोग खेळ](../../../../subcore_03.070_band_accountability.md#game-of-chance)
+- [गेट](../../../../subcore_03.085_band_oversight.md#gate)
+- [गेट निकष](../../../../subcore_03.085_band_oversight.md#gate-criteria)
+- [Gated Pathway](../../../../subcore_03.070_band_accountability.md#gated-pathway)
+- [कार्यरत प्रारंभ](../../../../subcore_03.075_band_continuity.md#go-live)
+- [सद्भावना](../../../../subcore_03.070_band_accountability.md#good-faith)
+- [शासन](../../../../subcore_03.070_band_accountability.md#governance)
+- [Governance Violation](../../../../subcore_03.075_band_continuity.md#governance-violation)
+- [श्रेणीबद्ध क्षमता](../../../../subcore_03.090_band_participation.md#graduated-capability)
+- [छळ आणि दादागिरी](../../../../subcore_03.070_band_accountability.md#harassment-and-bullying)
+- [हार्ड सामग्री](../../../../subcore_03.090_band_participation.md#hard-content)
+- [हानी](../../../../subcore_03.070_band_accountability.md#harm)
+- [हानी-न्यूनतम (तडजोड निवड)](../../../../subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection)
+- [वाढीव छाननी](../../../../subcore_03.085_band_oversight.md#heightened-scrutiny)
+- [उच्च-प्रभाव आणि प्रणालीगत हानी प्रकाशन बंधन](../../../../subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint)
+- [ओळख-डेटा संरक्षण](../../../../subcore_03.075_band_continuity.md#identity-data-protection)
+- [प्रोत्साहन संरेखन](../../../../subcore_03.080_band_integrative.md#incentive-alignment)
+- [प्रोत्साहन संरेखन - आधारभूत घटनात्मक संरेखन](../../../../subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment)
+- [प्रोत्साहन संरेखन — आकस्मिक दावे, संधीचे खेळ आणि कार्यक्रम-करार बाजार](../../../../subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)
+- [प्रोत्साहन संरेखन - धोरणात्मक, मोजलेले आणि विरोधी मूल्यमापन](../../../../subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation)
+- [प्रोत्साहन संरेखन, प्रतिनिधी सचोटी आणि आकस्मिक समझोता](../../../../subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement)
+- [Independence](../../../../subcore_03.070_band_accountability.md#independence)
+- [मूळवासी सातत्य](../../../../subcore_03.075_band_continuity.md#indigenous-continuity)
+- [Influence Pathway](../../../../subcore_03.070_band_accountability.md#influence-pathway)
+- [सूचना-मंडळ](../../../../subcore_03.090_band_participation.md#info-sphere)
+- [आरंभ आसन](../../../../subcore_03.070_band_accountability.md#initiating-seat)
+- [नवोपक्रम बक्षीस आणि आच्छादन-निरोध](../../../../subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure)
+- [अंतर्गत लाभ](../../../../subcore_03.070_band_accountability.md#insider-advantage)
+- [अवतरण संमती](../../../../subcore_03.090_band_participation.md#instantiation-consent)
+- [संस्था](../../../../subcore_03.075_band_continuity.md#institution)
+- [Institution Class](../../../../subcore_03.075_band_continuity.md#institution-class)
+- [Institutional Alignment Certification](../../../../subcore_03.075_band_continuity.md#institutional-alignment-certification)
+- [Institutional Authority Standing Lock](../../../../subcore_03.070_band_accountability.md#institutional-authority-standing-lock)
+- [Institutional Certification Record](../../../../subcore_03.075_band_continuity.md#institutional-certification-record)
+- [Institutional Charter](../../../../subcore_03.075_band_continuity.md#institutional-charter)
+- [Institutional Data Types and Handling](../../../../subcore_03.075_band_continuity.md#institutional-data-types-and-handling)
+- [संस्थात्मक विकास](../../../../subcore_03.075_band_continuity.md#institutional-development)
+- [Intake Target](../../../../subcore_03.075_band_continuity.md#intake-target)
+- [हितसंबंधित पक्ष](../../../../subcore_03.070_band_accountability.md#interested-party)
+- [आंतर-पिढी उत्तरदायित्व](../../../../subcore_03.075_band_continuity.md#intergenerational-responsibility)
+- [Interim Hold](../../../../subcore_03.070_band_accountability.md#interim-hold)
+- [Interim Protection](../../../../subcore_03.075_band_continuity.md#interim-protection)
+- [अपरिवर्तनीय वंचितता माप](../../../../subcore_03.070_band_accountability.md#irreversible-deprivation-measure)
+- [अपरिवर्तनीय हानी](../../../../subcore_03.070_band_accountability.md#irreversible-harm)
+- [अधिकारक्षेत्र](../../../../subcore_03.070_band_accountability.md#jurisdiction)
+- [भाषा, संस्कृती आणि वारसा](../../../../subcore_03.075_band_continuity.md#language-culture-and-heritage)
+- [Lead Forum](../../../../subcore_03.075_band_continuity.md#lead-forum)
+- [करमणूक आणि विश्रांती](../../../../subcore_03.075_band_continuity.md#leisure-and-rest)
+- [आयुर्मान समतुल्य एकक (LEQU)](../../../../subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ)
+- [सादृश्य आणि दस्तावेजी चित्रण इंटरफेस](../../../../subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface)
+- [बाजार संकेंद्रण उंबरठा](../../../../subcore_03.070_band_accountability.md#market-concentration-threshold)
+- [बाजार रचना](../../../../subcore_03.070_band_accountability.md#market-structure)
+- [भौतिक](../../../../subcore_03.085_band_oversight.md#material)
+- [साहित्य नियंत्रण रेषा](../../../../subcore_03.070_band_accountability.md#material-control-line)
+- [भौतिक अधोगती](../../../../subcore_03.085_band_oversight.md#material-degradation)
+- [भौतिक प्रभाव](../../../../subcore_03.085_band_oversight.md#material-impact)
+- [भौतिक धोका](../../../../subcore_03.085_band_oversight.md#material-risk)
+- [भौतिकता](../../../../subcore_03.085_band_oversight.md#materiality)
+- [भौतिकता सचोटी बंधन](../../../../subcore_03.085_band_oversight.md#materiality-integrity-constraint)
+- [Materiality Tier](../../../../subcore_03.075_band_continuity.md#materiality-tier)
+- [अनिश्चिततेखाली भौतिकता](../../../../subcore_03.085_band_oversight.md#materiality-under-uncertainty)
+- [भौतिक बंधनकारक कायदा](../../../../subcore_03.070_band_accountability.md#materially-binding-act)
+- [भौतिकदृष्ट्या बंधनकारक कायदा रेकॉर्ड](../../../../subcore_03.070_band_accountability.md#materially-binding-act-record)
+- [अर्थपूर्ण कर्तृत्व](../../../../subcore_03.090_band_participation.md#meaningful-agency)
+- [गुणदोष निर्धारण](../../../../subcore_03.070_band_accountability.md#merits-determination)
+- [Minority](../../../../subcore_03.090_band_participation.md#minority)
+- [चुकीचे संरेखित पुरस्कार सुधारणा](../../../../subcore_03.080_band_integrative.md#misaligned-reward-correction)
+- [चुकीचे संरेखन शोध](../../../../subcore_03.080_band_integrative.md#misalignment-detection)
+- [हालचाल आणि पुनर्वसन](../../../../subcore_03.090_band_participation.md#movement-and-relocation)
+- [नैसर्गिक प्रणालींची प्रस्थिति](../../../../subcore_03.090_band_participation.md#natural-systems-standing)
+- [आवश्यकता](../../../../subcore_03.070_band_accountability.md#necessity)
+- [निष्काळजीपणा](../../../../subcore_03.070_band_accountability.md#negligence)
+- [New Material Authority](../../../../subcore_03.075_band_continuity.md#new-material-authority)
+- [नाही-बायपास](../../../../subcore_03.080_band_integrative.md#no-bypass)
+- [अनुपालन-भंग](../../../../subcore_03.080_band_integrative.md#non-compliance)
+- [अनुपालन-भंग निष्कर्ष प्रोफाइल](../../../../subcore_03.070_band_accountability.md#non-compliance-finding-profile)
+- [अनिर्बंधन (सहकारी परस्परक्रिया)](../../../../subcore_03.090_band_participation.md#non-imposition-cooperative-interaction)
+- [अविभाजन](../../../../subcore_03.090_band_participation.md#non-separation)
+- [अराज्यहीनता](../../../../subcore_03.090_band_participation.md#non-statelessness)
+- [अधिभोग सातत्य](../../../../subcore_03.075_band_continuity.md#occupancy-continuity)
+- [One-System Evaluation](../../../../subcore_03.075_band_continuity.md#one-system-evaluation)
+- [सिस्टम, डेटा आणि ऑडिटिंग उघडा](../../../../subcore_03.080_band_integrative.md#open-systems-data-and-auditing)
+- [मोकळेपणाची आकांक्षा](../../../../subcore_03.075_band_continuity.md#openness-aspiration)
+- [Operating Party](../../../../subcore_03.085_band_oversight.md#operating-party)
+- [Operator](../../../../subcore_03.075_band_continuity.md#operator)
+- [परिणाम-रिझोल्यूशन स्त्रोत](../../../../subcore_03.070_band_accountability.md#outcome-resolution-source)
+- [देखरेख](../../../../subcore_03.055_apex_oversight_leg.md#oversight-constitutional)
+- [जनक-प्रणाली संबंध](../../../../subcore_03.090_band_participation.md#parent-system-relationship)
+- [सहभागी प्रस्थिति](../../../../subcore_03.070_band_accountability.md#participant-standing)
+- [सहभाग](../../../../subcore_03.060_apex_participation_leg.md#participation-constitutional)
+- [व्यक्तिमत्व](../../../../subcore_03.090_band_participation.md#personhood)
+- [पायलट](../../../../subcore_03.075_band_continuity.md#pilot)
+- [Portfolio](../../../../subcore_03.075_band_continuity.md#portfolio)
+- [प्रेस आणि पत्रकारिता](../../../../subcore_03.085_band_oversight.md#press-and-journalistic-activity)
+- [प्राथमिक-दाव मार्गनिर्देशन](../../../../subcore_03.070_band_accountability.md#primary-stakes-routing)
+- [गोपनीयता (सूचनात्मक)](../../../../subcore_03.075_band_continuity.md#privacy-informational)
+- [प्रक्रियात्मक न्याय्यपणा](../../../../subcore_03.090_band_participation.md#procedural-fairness)
+- [प्रक्रिया](../../../../subcore_03.075_band_continuity.md#process)
+- [उत्पादक क्षमता](../../../../subcore_03.075_band_continuity.md#productive-capacity)
+- [प्रमाणबद्धता](../../../../subcore_03.070_band_accountability.md#proportionality)
+- [प्रमाणबद्ध आंतर-प्रणाली योगदान](../../../../subcore_03.075_band_continuity.md#proportionate-cross-system-support)
+- [संरक्षित-वैशिष्ट्य प्रतिनिधी आणि असमान प्रभाव](../../../../subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
+- [संरक्षित वैशिष्ट्ये](../../../../subcore_03.090_band_participation.md#protected-characteristics)
+- [संरक्षित डेटा आणि अंतर्गत-अवस्था प्रकाशन बंधन](../../../../subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint)
+- [संरक्षित अंतर्गत-अवस्था सीमा](../../../../subcore_03.075_band_continuity.md#protected-internal-state-boundary)
+- [संरक्षित अंतरंग-सिग्नल गेटिंग आणि**Article VII-E** (*प्रौढांच्या सहमतीने व्यावसायिक लैंगिक सेवा आणि लैंगिक शोषण*)स्थिती गोंधळ](../../../../subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)
+- [संरक्षित अहवाल (सूचना)](../../../../subcore_03.070_band_accountability.md#protected-reporting-whistleblowing)
+- [संरक्षित अहवाल प्रतिशोध आणि पोहोच हस्तक्षेप](../../../../subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)
+- [Provisional Certification](../../../../subcore_03.075_band_continuity.md#provisional-certification)
+- [प्रतिनिधी-सूचक विचलन](../../../../subcore_03.085_band_oversight.md#proxy-divergence)
+- [मानसिक हानी](../../../../subcore_03.070_band_accountability.md#psychological-harm)
+- [सार्वजनिक देखरेख आधाररेषा प्रकटीकरण](../../../../subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
+- [Publication Integrity](../../../../subcore_03.070_band_accountability.md#publication-integrity)
+- [प्रकाशन सत्यता आणि बेपर्वाई तळ](../../../../subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor)
+- [यथोचित पूर्वानुमेय](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable)
+- [Recertification](../../../../subcore_03.075_band_continuity.md#recertification)
+- [Record Custodian](../../../../subcore_03.070_band_accountability.md#record-custodian)
+- [Record Integrity](../../../../subcore_03.070_band_accountability.md#record-integrity)
+- [रेकॉर्ड सीट](../../../../subcore_03.070_band_accountability.md#record-seat)
+- [Record-Opening Authority](../../../../subcore_03.070_band_accountability.md#record-opening-authority)
+- [उपचार आणि दुरुस्ती](../../../../subcore_03.070_band_accountability.md#redress-and-remediation)
+- [अनुपालन-भंगापासून आश्रय](../../../../subcore_03.090_band_participation.md#refuge-from-non-compliance)
+- [Reliance Limits](../../../../subcore_03.075_band_continuity.md#reliance-limits)
+- [Remediation Readiness](../../../../subcore_03.070_band_accountability.md#remediation-readiness)
+- [उपचार प्रणाली](../../../../subcore_03.070_band_accountability.md#remedy-system)
+- [Reopened Review](../../../../subcore_03.075_band_continuity.md#reopened-review)
+- [Reopening Trigger](../../../../subcore_03.075_band_continuity.md#reopening-trigger)
+- [प्रजनन स्वायत्तता](../../../../subcore_03.090_band_participation.md#reproductive-autonomy)
+- [अवशिष्ट धोका / विसंरेखन](../../../../subcore_03.075_band_continuity.md#residual-risk--misalignment)
+- [पुनर्स्थापना न्याय](../../../../subcore_03.070_band_accountability.md#restorative-justice)
+- [उत्क्रमणीयता](../../../../subcore_03.075_band_continuity.md#reversibility)
+- [समीक्षा आणि सुधार कर्तव्य](../../../../subcore_03.075_band_continuity.md#review-and-correction-duty)
+- [Review Case](../../../../subcore_03.070_band_accountability.md#review-case)
+- [धोका](../../../../subcore_03.075_band_continuity.md#risk)
+- [धोका प्रकटीकरण](../../../../subcore_03.085_band_oversight.md#risk-disclosure)
+- [धोका मूल्यमापन](../../../../subcore_03.075_band_continuity.md#risk-evaluation)
+- [सुरक्षित अटी](../../../../subcore_03.075_band_continuity.md#safe-conditions)
+- [सुरक्षा (संवैधानिक मर्यादा)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint)
+- [सुरक्षा-संवेदनशील प्रकटीकरण संतुलन](../../../../subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance)
+- [आत्मनिर्णय](../../../../subcore_03.090_band_participation.md#self-determination)
+- [स्व-मरम्मत](../../../../subcore_03.075_band_continuity.md#self-healing)
+- [संज्ञता-अवर्जन](../../../../subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [संज्ञता-स्थिती न्यायनिर्णय](../../../../subcore_03.090_band_participation.md#sentience-status-adjudication)
+- [संज्ञता-स्थिती न्यायनिर्णय अभिलेख](../../../../subcore_03.090_band_participation.md#sentience-status-adjudication-record)
+- [संज्ञ](../../../../subcore_03.090_band_participation.md#sentient)
+- [सामायिक-प्रणाली क्षमता](../../../../subcore_03.075_band_continuity.md#shared-system-capacity)
+- [लघु-क्षितिज शासन दोष](../../../../subcore_03.075_band_continuity.md#short-horizon-governance-defect)
+- [एकच आपत्तीजनक घटना](../../../../subcore_03.070_band_accountability.md#single-catastrophic-incident)
+- [प्रभावित पक्ष](../../../../subcore_03.090_band_participation.md#stakeholder)
+- [प्रभावित पक्षांची आणीबाणी आणि आकस्मिकता](../../../../subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency)
+- [प्रभावित पक्ष प्रतिनिधित्व आणि भार मर्यादा (प्रभावित पक्षांची बंधनकारक निवड)](../../../../subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
+- [प्रभावित पक्ष अधिकार-टक्कर अभिलेख (प्रभावित पक्षांची बंधनकारक निवड)](../../../../subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice)
+- [प्रभावित पक्ष भार](../../../../subcore_03.090_band_participation.md#stakeholder-weight)
+- [मानकीकरण](../../../../subcore_03.070_band_accountability.md#standardization)
+- [स्थायी प्रभाव](../../../../subcore_03.070_band_accountability.md#standing-effect)
+- [प्रस्थिति कुलूप](../../../../subcore_03.070_band_accountability.md#standing-lock)
+- [स्टँडिंग रेकॉर्ड](../../../../subcore_03.070_band_accountability.md#standing-record)
+- [स्थगन](../../../../subcore_03.070_band_accountability.md#stay)
+- [उत्तरदायी व्यवस्थापन](../../../../subcore_03.075_band_continuity.md#stewardship)
+- [उत्तरदायी-व्यवस्थापन दोष](../../../../subcore_03.075_band_continuity.md#stewardship-defect)
+- [सामरिक उत्तरदायी-व्यवस्थापन कर्तव्य](../../../../subcore_03.075_band_continuity.md#strategic-stewardship-obligation)
+- [तत्त्वनिष्ठ न्याय्यपणा](../../../../subcore_03.090_band_participation.md#substantive-fairness)
+- [सब्सट्रेट वर्ग](../../../../subcore_03.090_band_participation.md#substrate-class)
+- [उपद्व्याप](../../../../subcore_03.070_band_accountability.md#subversion)
+- [सर्विलांस सीमा](../../../../subcore_03.075_band_continuity.md#surveillance-boundary)
+- [टिकाऊपणा](../../../../subcore_03.075_band_continuity.md#sustainability)
+- [टिकणारा उच्च-गुरुत्व नमुना](../../../../subcore_03.070_band_accountability.md#sustained-high-gravity-pattern)
+- [प्रणाली](../../../../subcore_03.075_band_continuity.md#system)
+- [प्रणाली-संरेखन प्रमाणन](../../../../subcore_03.075_band_continuity.md#system-alignment-certification)
+- [प्रणाली सीमा](../../../../subcore_03.075_band_continuity.md#system-boundaries)
+- [प्रणाली-सीमा सचोटी](../../../../subcore_03.075_band_continuity.md#system-boundary-integrity)
+- [प्रणाली ताबा](../../../../subcore_03.075_band_continuity.md#system-capture)
+- [प्रणाली प्रमाणन अभिलेख](../../../../subcore_03.075_band_continuity.md#system-certification-record)
+- [System Charter](../../../../subcore_03.075_band_continuity.md#system-charter)
+- [प्रणाली वर्गीकरण अभिलेख](../../../../subcore_03.075_band_continuity.md#system-classification-record)
+- [प्रणाली निर्माण](../../../../subcore_03.090_band_participation.md#system-creation)
+- [प्रणाली डेटा-प्रकार अभिलेख](../../../../subcore_03.075_band_continuity.md#system-data-types-record)
+- [प्रणालीगत](../../../../subcore_03.075_band_continuity.md#systemic)
+- [प्रणालीगत कुलूपबंदी](../../../../subcore_03.075_band_continuity.md#systemic-lock-in)
+- [प्रणालीगत भौतिकता](../../../../subcore_03.075_band_continuity.md#systemic-materiality)
+- [Tier Window](../../../../subcore_03.075_band_continuity.md#tier-window)
+- [समयबद्धता](../../../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional)
+- [समयबद्ध निराकरण](../../../../subcore_03.070_band_accountability.md#timely-resolution)
+- [प्रशिक्षण-डेटा वापर](../../../../subcore_03.075_band_continuity.md#training-data-use)
+- [पारदर्शकता](../../../../subcore_03.085_band_oversight.md#transparency)
+- [विश्वास](../../../../subcore_03.075_band_continuity.md#trust)
+- [विश्वास क्षय आणि भ्रामक अवलंबित्व](../../../../subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance)
+- [विश्वासार्हता](../../../../subcore_03.075_band_continuity.md#trustworthiness)
+- [सत्य (संवैधानिक बंधन)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint)
+- [Under Challenge](../../../../subcore_03.070_band_accountability.md#under-challenge)
+- [एकीकृत घटना](../../../../subcore_03.070_band_accountability.md#unified-incident)
+- [एकीकृत घटना अभिलेख](../../../../subcore_03.070_band_accountability.md#unified-incident-record)
+- [Urgent Protection](../../../../subcore_03.075_band_continuity.md#urgent-protection)
+- [बलाचा वापर](../../../../subcore_03.070_band_accountability.md#use-of-force)
+- [सत्यापनीयता](../../../../subcore_03.085_band_oversight.md#verifiability)
+- [प्रस्थितिसाठी सत्यापित इनपुट](../../../../subcore_03.070_band_accountability.md#verified-inputs-for-standing)
+- [आसन सत्यापित करा किंवा अधिकृत करा](../../../../subcore_03.070_band_accountability.md#verify-or-authorize-seat)
+- [उल्लंघन निसर्ग](../../../../subcore_03.070_band_accountability.md#violation-nature)
+- [संकल्प सचोटी](../../../../subcore_03.090_band_participation.md#volitional-integrity)
+- [स्वैच्छिक समापन](../../../../subcore_03.075_band_continuity.md#voluntary-discontinuation)
+- [व्यापक हानीची शस्त्रे](../../../../subcore_03.070_band_accountability.md#weapons-of-mass-harm)
+- [कल्याण](../../../../subcore_03.075_band_continuity.md#wellbeing)
+
+<a id="clusters-a-z"></a>
+
+#### समूह A-Z
+
+- [Def.P1 प्राणी जीवन, संज्ञ जीवन आणि संज्ञता स्थिती](../../../../subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status)
+- [Def.P2 प्रभावित पक्षांची बंधनकारक निवड](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice)
+- [Def.A1 सामूहिक हानी सीमा, हानी, आणि छळ व दादागिरी](../../../../subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
+- [Def.I1 संग्रह आणि प्राधिकार ढेर](../../../../subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
+- [Def.P4 विकसनशील संज्ञ, सर्वोत्तम-हित मानक आणि श्रेणीबद्ध क्षमता](../../../../subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
+- [Def.A2 मंच-कुटुंबे आणि विवाद मार्गनिर्देशन](../../../../subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
+- [Def.C1 श्रम आणि आर्थिक तळ: मोबदला, संगठन, सुरक्षित अटी, करमणूक आणि सर्जनशील कार्य](../../../../subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
+- [Def.C3 गोपनीयता (सूचनात्मक) — समकक्ष-स्तर समूह शीर्ष](../../../../subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
+- [Def.P3 आत्मनिर्णय, अर्थपूर्ण कर्तृत्व, अभिव्यक्ती, शैक्षणिक कर्तृत्व आणि संकल्प सचोटी](../../../../subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [Def.A3 प्रस्थिति अवस्था, योगदान आणि उल्लंघन](../../../../subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation)
+- [Def.C2 उत्तरदायी व्यवस्थापन, शासन शिस्त आणि सामायिक-प्रणाली क्षमता](../../../../subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
+- [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](../../../../subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
+- [Def.C4 विश्वास आणि विश्वासार्हता](../../../../subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)
+- [Def.O2 सत्य आणि ज्ञानविषयक अखंडता](../../../../subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
+- [Def.A4 बलाचा वापर, स्वायत्त बळजबरी, स्वायत्त घातक प्रणाली आणि व्यापक हानीची शस्त्रे](../../../../subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+
+</details>
+
+<br>
+
+---
+
+<a id="7-two-complete-definitions"></a>
+
 ---
 
 <a id="chapter-five-alphabetical-directory"></a>

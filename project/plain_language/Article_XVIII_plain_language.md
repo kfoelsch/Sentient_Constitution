@@ -256,7 +256,7 @@ Sometimes something that started small becomes a system everyone runs through, l
 
 ### Where did the science rules go?
 
-Rules on publishing, reviewing, repeating, and correcting scientific work used to be part of this article. They now live in [Article XV-D](../../core_04.020_rights_part_d.md#article-xv-d-scientific-publication-review-and-replication-integrity), under Info-Sphere Integrity, alongside the other rules on keeping shared information honest.
+Rules on publishing, reviewing, repeating, and correcting scientific work used to be part of this article. They now live in [Article XV-F](../../core_04.020_rights_part_d.md#article-xv-d-scientific-publication-review-and-replication-integrity), under Info-Sphere Integrity, alongside the other rules on keeping shared information honest.
 
 ---
 

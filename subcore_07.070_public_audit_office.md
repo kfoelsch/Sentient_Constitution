@@ -75,7 +75,7 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
 
 - **Separate decision-makers:** no one may at the same time hold a decision seat in this office and in another Independent Body whose figures it verifies.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose figures the office is verifying.
-- **After leaving:** the cooling-off period of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
+- **After leaving:** the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
 - **Not paid by those it checks:** no part of the office's funding comes from fees, charges, or gifts from a body whose figures it verifies.
 - **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
 - **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A finding that a body dislikes is never a cause.
@@ -175,7 +175,7 @@ The office works with the other bodies as follows:
 **Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors, and the findings and its response are published. These sentients are left out of the draw:
 
 - anyone with a conflict of interest in the office or its findings;
-- the office's decision-makers and staff, during their term and the cooling-off period of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
+- the office's decision-makers and staff, during their term and the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
 - anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
 
 **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it under Chapter Seven §3 (*Audit and challenge*), before a forum that is not the office and has no stake in the figure. A successful challenge leads to a published correction, and the original stays visible beside it.

@@ -600,7 +600,7 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
     - **Moving the authority:** while the hold lasts, the sentient may not move the held authority into a new institution or enterprise.
     - **The Operating Party goes on:** it goes on under another lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward and does not stop it.
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for a holder of a covered office at any time; and
-  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XV-A** (*Non-Capture Safeguards*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards), for a forum, certifier, record, or verify-or-authorize seat.
+  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), for a forum, certifier, record, or verify-or-authorize seat.
 
   Other interim relief under this chapter stays available for what it already covers. Relief directed at a named sentient's exercise of a gated pathway on less than a verified finding follows this subsection.
 

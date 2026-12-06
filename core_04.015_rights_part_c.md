@@ -78,7 +78,7 @@ flowchart TB
     C3["Article XIII · Institutional Formation, Authority, and Practice<br/><br/>• Locks and holds on institutional authority<br/>• Institutional formation and business creation<br/>• Recertification for new material authority<br/>• Practice licenses and clearances"]
     C4["Article XIV · Stakeholder System Participation, Representation, and Due Process<br/><br/>• Participation and representation<br/>• Weighted participation constraints<br/>• Legitimacy and anti-token safeguards<br/>• Internal roles and due process"]
     CH3["Article XV"]
-    C5["Article XV · Non-Capture, Influence, and Anti-Corruption Safeguards<br/><br/>• Non-capture safeguards<br/>• Influence contact and lobbying<br/>• Conflicts, gifts, and benefits<br/>• Funding integrity<br/>• Authentic voices and system-mediated influence<br/>• Oath of office"]
+    C5["Article XV · Non-Capture, Influence, and Anti-Corruption Safeguards<br/><br/>• Non-capture structure<br/>• Procedural integrity and external review<br/>• Removal for cause and revalidation<br/>• Influence contact and lobbying<br/>• Conflicts, gifts, and benefits<br/>• Funding integrity<br/>• Authentic voices and system-mediated influence<br/>• Oath of office"]
     C0 ~~~ CH1
     CH1 ~~~ C1 & C2
     C1 & C2 ~~~~ CH2
@@ -256,7 +256,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
   - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking. They include:
     - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
-    - the gift and funding floors of [Article XV-C](#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-D](#article-xv-d-funding-integrity) (*Funding Integrity*).
+    - the gift and funding floors of [Article XV-E](#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-F](#article-xv-f-funding-integrity) (*Funding Integrity*).
   - **Guardrails:** Such a limit must be viewpoint-neutral, must apply the same way to every candidate, cause, and party, and must not be used to silence opposition or dissent. Disclosure duties and caps may not be set so low that a sentient of ordinary means cannot take part.
 - **Expression is not a shield for conduct:** Expression is protected as expression. But when speech, a publication, a design, or a policy is the way any of these is carried out, it is judged on what it states, calls for, or does:
   - harm;
@@ -384,7 +384,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 - **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Ordinary Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
   - **Facts are not covered:** a lawful duty to give facts under [**Article XIX-D**](core_04.020_rights_part_d.md#article-xix-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
-  - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the one permitted constitutional oath is the oath of office under [**Article XV-F**](#article-xv-f-oath-of-office) (*Oath of Office*), which asks for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+  - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the one permitted constitutional oath is the oath of office under [**Article XV-H**](#article-xv-h-oath-of-office) (*Oath of Office*), which asks for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
 **Silence carries no penalty:**
 
@@ -1271,7 +1271,7 @@ This Article sets out the floors for internal roles and due process:
   - meaningful opportunity to be heard;
   - decision timing proportionate to harm risk;
   - impartial decision-making structures where adjudication applies;
-  - contest or secondary review, read with [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*).
+  - contest or secondary review, read with [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
   
   Outcomes must remain traceable to stated reasons and to evidence sufficient to support review under **Subcores 3-A to 3-C**.
 - **Institutional routing:** The operating detail for this Article is set out in the institutions corpus:
@@ -1313,48 +1313,49 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - **Scope:**
   - **Who is covered:** The safeguards below apply to every body that exercises decision, adjudicative, or interpretive authority over others:
-    - every **forum** family under **Chapter Twenty-Two**;
+    - every **forum** family under **Chapter Sixteen**;
     - **Stakeholder System Participation** bodies under this Article; and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
-  - **Oath of office:** [Article XV-F](#article-xv-f-oath-of-office) (*Oath of Office*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve.
+  - **Oath of office:** [Article XV-H](#article-xv-h-oath-of-office) (*Oath of Office*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve.
   - **How requirements scale:** Requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency.
   - **Floors that apply to every such body:** disclosure, recusal, procedural gaming, and pretextual removal.
   - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXVIII-C**](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXVIII-D**](core_04.030_rights_part_e.md#article-xxviii-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
 
 *Sub-Articles:*
 
-- [Article XV-A](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*): structure, disclosure and recusal, external review, removal, and enforcement.
-- [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*): how interested parties may approach covered bodies, and how contact is recorded and disclosed.
-- [Article XV-C](#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*): apparent conflicts, gifts, benefits, and later roles.
-- [Article XV-D](#article-xv-d-funding-integrity) (*Funding Integrity*): no steering of covered bodies by money.
-- [Article XV-E](#article-xv-e-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*): contact made by systems or in bulk, and fabricated voices.
-- [Article XV-F](#article-xv-f-oath-of-office) (*Oath of Office*): the oath every public officeholder and enforcer takes, owed only to this Constitution and the duties of the office.
+- [Article XV-A](#article-xv-a-non-capture-structure) (*Non-Capture Structure*): structure, separated duties, composition, disclosure, and recusal.
+- [Article XV-B](#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*): no gaming of vacancies, rotation, or recusal, and independent external review.
+- [Article XV-C](#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*): removal for cause, interim holds, anti-pretext, and periodic revalidation.
+- [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*): how interested parties may approach covered bodies, and how contact is recorded and disclosed.
+- [Article XV-E](#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*): apparent conflicts, gifts, benefits, and later roles.
+- [Article XV-F](#article-xv-f-funding-integrity) (*Funding Integrity*): no steering of covered bodies by money.
+- [Article XV-G](#article-xv-g-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*): contact made by systems or in bulk, and fabricated voices.
+- [Article XV-H](#article-xv-h-oath-of-office) (*Oath of Office*): the oath every public officeholder and enforcer takes, owed only to this Constitution and the duties of the office.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-[**Article XIV**](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) sets the participation floors that these safeguards protect from capture; [**Chapter twenty-one §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection.
+[**Article XIV**](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) sets the participation floors that these safeguards protect from capture; [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection.
 
 </details>
 
-#### Article XV-A: Non-Capture Safeguards
+#### Article XV-A: Non-Capture Structure
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Read with:
   - [System Capture](subcore_03.075_band_continuity.md#system-capture);
   - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture);
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and
-  - [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*integrity-first routing and anti-self-judging*);
-  - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
-  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*heightened application to **Constitutional** forums*);
   - [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
-  - [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
+  - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XVII (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and XVIII (*Info-Sphere Integrity*), which concentrated influence implicates;
+  - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
+  - [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing);
+  - [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+  - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), and, for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), which govern appointment pathways, rotation controls, and conflict and recusal procedures.
 </details>
 
 <details>
@@ -1370,10 +1371,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 <br>
 
-*In plain terms: every body that makes decisions for others must be built so no single group can quietly take it over. Members disclose conflicts and step aside when compromised; nobody rigs vacancies or rotations; outsiders check the body regularly; and members can be removed for real cause but never as punishment for disagreeing. Keeping key duties in separate hands is one of the main defenses.*
+*In plain terms: every body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No body is the only judge of whether its own member should have stepped aside.*
 
-This sub-Article sets out the structural safeguards for the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*), grouped by what they protect:
-
+This sub-Article sets out the structural safeguards for the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*):
 
 **Structure:**
 
@@ -1382,11 +1382,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
   - collusion;
   - structural capture.
 
-  Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates:
-  - **Article XI** (*Conscience, Expression, Silence, and Press*);
-  - **Article XII** (*Assembly, Association, and Cooperative Interaction*);
-  - **Article XVII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
-  - **Article XVIII** (*Info-Sphere Integrity*).
+  Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates the Articles that protect conscience, association, security, and the info-sphere (listed in the Trace above).
 - **Separated duties:** [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*) sets the floor for keeping duties apart on every materially binding act:
   - distinct seats to start, approve, record, and challenge the act ([§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
   - independence from whoever controls the actor ([§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)).
@@ -1405,28 +1401,58 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 **Disclosure and recusal:**
 
 - **Ongoing disclosure and recusal:** Members and panelists must disclose material affiliations, dependencies, and conflicts on an ongoing basis. **Recusal** must be available where impartiality is materially compromised.
-- **Apparent conflicts, gifts, and approach:** Apparent conflicts and gifts are governed by [Article XV-C](#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); approach by interested parties and post-service conflicts by [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+- **Apparent conflicts, gifts, and approach:** Apparent conflicts and gifts are governed by [Article XV-E](#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); approach by interested parties and post-service conflicts by [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+- **No self-judging:** No body may be the only final forum deciding whether its own member should have stepped aside.
+- **Recusal failures:** A verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct**, and is routed to **Integrity** forums first, under [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing).
 
-**Procedural integrity and external review:**
+#### Article XV-B: Procedural Integrity and External Review
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
+- Read with:
+  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
+  - [Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
+  - [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing).
+</details>
+
+<br>
+
+*In plain terms: nobody may rig vacancies, rotations, or recusals to stall a body or control it quietly, and outsiders check every covered body regularly.*
+
+This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*):
 
 - **No procedural gaming:** Covered bodies and the bodies that govern vacancy, rotation, and recusal continuity must not use those levers to create:
   - selective paralysis;
   - covert control.
 - **Independent external review:**
   - **Requirement:** At defined intervals, independent external review of covered bodies is mandatory, with depth and frequency scaled to material stake and dependency.
-  - **Default reviewer:** By default, **Integrity** forums conduct it under:
-    - **[Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)** (*Default Venue and Primary Stakes*); and
-    - the **cross-forum anti-self-judging rule** in **[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
+  - **Default reviewer:** By default, **Integrity** forums conduct it under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*) and the cross-forum anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
   - **Reviewer independence:** The reviewer:
     - must be structurally separate from the body under review; and
     - must not include overlapping decision-makers from its recent panels.
-  - **Backup routing:** Where **Integrity** forum integrity itself is materially at issue, backup routing under **Chapter Twenty-Two §6** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) applies without narrowing this obligation.
+  - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) provides, without narrowing this obligation.
   - **The review must assess:**
     - capture indicators;
     - decision quality;
     - Rights-Floor integrity.
 
-**Removal, holds, and revalidation:**
+#### Article XV-C: Removal for Cause and Revalidation
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
+- Read with:
+  - [Article XXVIII-D](core_04.030_rights_part_e.md#article-xxviii-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
+  - [Article XXX-A](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
+  - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+</details>
+
+<br>
+
+*In plain terms: members can be removed for real cause, through fair process, but never as punishment for disagreeing or to stop a review. The design of every covered body is checked again from time to time.*
+
+This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*):
 
 - **Removal for cause:** Members and panelists are removable by their **appointing authorities** through transparent due-process procedures for:
   - material violation;
@@ -1442,18 +1468,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
   - narrow challenge rights.
 - **Periodic revalidation:** The institutional design of covered bodies — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXX-A**](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
-**Enforcement and routing:**
-
-- **Enforcement and routing:**
-  - **Misconduct path:** A verified **failure to recuse** while **impartiality was materially compromised** may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
-  - **Integrity-first routing:** If the dispute is mainly about that recusal failure — or about a final serious misconduct finding that comes from it — it goes to **Integrity** forums first under **Chapter Twenty-Two §4** (*Default Venue and Primary Stakes*), using the anti-self-judging rule in **Chapter Twenty-Two §6** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
-  - **No self-judging:** No body may be the only final forum deciding whether its own member should have stepped aside.
-- **Institutional routing:** Detailed appointment pathways, rotation controls, and conflict/recusal procedures are governed by:
-  - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*);
-  - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
-  - for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*).
-
-#### Article XV-B: Influence-Contact and Lobbying Boundaries
+#### Article XV-D: Influence-Contact and Lobbying Boundaries
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1463,7 +1478,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
   - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
-  - [Article XV-A](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XV-A](#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
   - [Article XVI-E](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*),
@@ -1487,7 +1502,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 
 <br>
 
-*In plain terms: **Article XV-B** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XV-C** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XV-E** (*Authentic Voices and System-Mediated Influence*).*
+*In plain terms: **Article XV-D** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XV-G** (*Authentic Voices and System-Mediated Influence*).*
 
 This sub-Article sets out how **interested parties** may approach the sentients and systems that decide, review, audit, procure, or support a decision. It applies to the covered bodies named in [**Article XV**](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*), their **appointing authorities**, and **adopting institutions**, under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -1504,10 +1519,10 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-- **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XV-C**](#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XV-E**](#article-xv-e-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
-- **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XV-E**](#article-xv-e-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
+- **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XV-E**](#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XV-G**](#article-xv-g-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
+- **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XV-G**](#article-xv-g-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
 - **Systems and information:** See [**Article XVI-E**](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XVIII**](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
-- **Selection funding:** [**Chapter twenty-one §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
+- **Selection funding:** [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
 
 </details>
 
@@ -1521,25 +1536,25 @@ This sub-Article sets out the following floors:
   - keep evidence and argument on the open Forum Case Record: private contact may not supply evidence or argument that a decision relies on;
   - treat any offer of a gift, benefit, or future role, and any threat, as a conflict to be disclosed, refused, and routed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), not as ordinary contact; and
   - protect open advocacy, petition, and public comment made on the Forum Case Record, and the access of affected sentients to any body that must hear them. These rules must not be used to limit what affected sentients may say about their own stake.
-- **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XV-C**](#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
-- **Automated, generated, and bulk approach:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XV-E**](#article-xv-e-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+- **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XV-E**](#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
+- **Automated, generated, and bulk approach:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XV-G**](#article-xv-g-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 - **Sortition bodies:** Selected members of a sortition body get the strictest level of these floors. Private contact with them about the matter is barred except through the open briefing record, as [Chapter Twenty-One §3.1.2 Sortition Integrity and Anti-Capture Use](core_21.000_governance.md#312-sortition-integrity-and-anti-capture-use) requires. In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**; a member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)).
 - **Enforcement and routing:**
   - **Integrity triggers:** Concealed influence contact, offers of benefit, and fabricated voices route as integrity triggers under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and **CJS-3.110 §6** (*integrity assurance and resilience operations*).
   - **Misconduct path:** Purposeful or reckless flooding with inauthentic voices, and bribery or improper benefit exchange, may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
-  - **Integrity-first routing and no self-judging:** The routing and anti-self-judging rules in [**Article XV-A**](#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*) apply. No body may be the only final forum deciding whether its own members or staff were improperly approached.
+  - **Integrity-first routing and no self-judging:** The routing and anti-self-judging rules of [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) apply. No body may be the only final forum deciding whether its own members or staff were improperly approached.
 - **Institutional routing:** Detailed rules are governed by:
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
   - **CJS-3.110 §6** (*integrity assurance and resilience operations*), *Influence-contact and lobbying boundaries*;
   - for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 
-#### Article XV-C: Conflicts of Interest, Gifts, and Benefits
+#### Article XV-E: Conflicts of Interest, Gifts, and Benefits
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*).
-- Read with: [Subcore 4-B §4 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_gifts_funding.md#4-gifts-apparent-conflicts-and-funding-integrity); [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for offers made during influence contact and for post-service roles.
+- Read with: [Subcore 4-B §4 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_gifts_funding.md#4-gifts-apparent-conflicts-and-funding-integrity); [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for offers made during influence contact and for post-service roles.
 </details>
 
 <br>
@@ -1563,7 +1578,7 @@ This sub-Article applies to the covered bodies, **appointing authorities**, and 
   - **Mechanics:** [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) sets the post-service rules and clearance steps.
 - **Bonds paid to assembly members:** the public bonds an assembly member must hold as pay under [Chapter Eighteen §10.2 The Bond Part](core_18.000_assemblies.md#102-the-bond-part) are not a conflict of interest on matters of public finance. Any other holding of the polity's debt by a member is governed by this sub-Article.
 
-#### Article XV-D: Funding Integrity
+#### Article XV-F: Funding Integrity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1586,7 +1601,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
   A funding change that follows a decision adverse to the funder is evidence of steering, and the funder must show a lawful, published reason unrelated to that decision.
 - **Records and routing:** Funding changes are logged under [Subcore 4-B §4 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_gifts_funding.md#4-gifts-apparent-conflicts-and-funding-integrity), and steering is an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories).
 
-#### Article XV-E: Authentic Voices and System-Mediated Influence
+#### Article XV-G: Authentic Voices and System-Mediated Influence
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1595,7 +1610,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 - Read with:
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
-  - [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+  - [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVI-E](core_04.020_rights_part_d.md#article-xvi-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity) (*Info-Sphere Integrity*); and
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*) and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*).
@@ -1605,7 +1620,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 *In plain terms: a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and no one may try to steer the system a body uses to sort or summarize what it receives.*
 
-This sub-Article applies to influence contact under [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system, and to the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*). Such contact is influence contact like any other, with these added floors:
+This sub-Article applies to influence contact under [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system, and to the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*). Such contact is influence contact like any other, with these added floors:
 
 **Who is speaking:**
 
@@ -1623,9 +1638,9 @@ This sub-Article applies to influence contact under [Article XV-B](#article-xv-b
 **Responsibility, and how it is enforced:**
 
 - **Responsibility:** The interested party and the operator who deploys the system both answer for the contact. Not knowing is no defense where they disregarded an obvious risk.
-- **Enforcement:** Fabricated voices and flooding route under the enforcement rules of [Article XV-B](#article-xv-b-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+- **Enforcement:** Fabricated voices and flooding route under the enforcement rules of [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
-#### Article XV-F: Oath of Office
+#### Article XV-H: Oath of Office
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

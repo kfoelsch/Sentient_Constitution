@@ -4399,7 +4399,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19) (especially
   - [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) and
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection));
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
   - [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - Cluster component: [Systemic Effects and Capture](subcore_03.075_band_continuity.md#systemic-effects-and-capture).
 - Read with:

@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §4 was its section 4.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*), [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-funding-integrity) (*Funding Integrity*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*).
 > **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
 
 </details>
@@ -16,9 +16,15 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 4-B is the constitutional owner of the **integrity trigger categories** every institution uses, and of the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-funding-integrity) (*Funding Integrity*). Each institution's control map, named owners, and escalation routes stay in the institutions corpus.
+*In plain terms: this file names the kinds of corruption and capture every institution must watch for, sets the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures and outside reviews go. These are the same for every adopter.*
 
-*In plain terms: this file names the kinds of corruption and capture every institution must watch for, and sets the gift register and funding-change log that make the gift and funding rules checkable. These are the same for every adopter.*
+Subcore 4-B is the constitutional owner of:
+
+- the **integrity trigger categories** every institution uses;
+- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*); and
+- the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+
+Each institution's control map, named owners, and escalation routes stay in the institutions corpus.
 
 ### 2. Why Integrity Rules Are the Same Everywhere
 
@@ -38,9 +44,9 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 - Chapter Two principles:
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-safeguards) (*Non-Capture Safeguards*);
-  - [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-funding-integrity) (*Funding Integrity*).
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+  - [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*).
 
 <a id="3-integrity-trigger-categories"></a>
 
@@ -78,7 +84,7 @@ Standing Records remain under [Subcore 10-B](subcore_10.020_standing_assessment.
 
 ### 4. Gifts, Apparent Conflicts, and Funding Integrity
 
-*In plain terms: **Article XV-C** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XV-D** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This subsection says how an institution keeps the registers and logs that make those rules checkable.*
+*In plain terms: **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XV-F** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This subsection says how an institution keeps the registers and logs that make those rules checkable.*
 
 **Gift register:** Each covered body, **appointing authority**, and **adopting institution** keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
 
@@ -92,21 +98,33 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 **Gift threshold:** The adopting institution publishes a gift threshold in its own currency and reviews it at least once in each three-year **gift-threshold review period**.
 
 - **Default:** until a threshold is published, it is the median local daily wage.
-- **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)-D (*Non-Capture Safeguards*).
+- **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)-D (*Non-Capture Structure*).
 - **Nominal value:** the adopting institution also publishes a nominal value below which no register entry is needed. It must be well below the gift threshold.
 
-**What is not a gift:** The following are not gifts for **Article XV-C** (*Conflicts of Interest, Gifts, and Benefits*), though each is still recorded where this subsection or another rule requires it:
+**What is not a gift:** The following are not gifts for **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*), though each is still recorded where this subsection or another rule requires it:
 
 - ordinary pay, expenses, and benefits from the body itself;
 - gifts from family or close personal friends, given for personal reasons and not connected to any matter; such gifts are still barred where the giver is an interested party with a pending matter;
 - refreshments and materials offered on equal terms to every participant in a meeting or event; and
 - public awards made openly by a body with no matter before the recipient.
 
-**Apparent-conflict clearance:** A member or panelist who discloses an apparent conflict under **Article XV-C** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter. The clearance decision is published, names the facts disclosed, and gives reasons. A cleared member may be challenged by any party, and the challenge is decided by a seat other than the one that cleared the member.
+**Apparent-conflict clearance:** A member or panelist who discloses an apparent conflict under **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter. The clearance decision is published, names the facts disclosed, and gives reasons. A cleared member may be challenged by any party, and the challenge is decided by a seat other than the one that cleared the member.
 
 **Funding-change log:** Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. The log must let a reader see whether a change followed a decision adverse to the funder.
 
 **Routing:** A violation of these rules is an integrity trigger under [§3 Integrity Trigger Categories](#3-integrity-trigger-categories). Offering, accepting, or routing a benefit tied to a matter may also be alleged as bribery or improper benefit exchange under [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*).
+
+<a id="5-recusal-failures-and-review-routing"></a>
+### 5. Recusal Failures and Review Routing
+
+*In plain terms: when a member should have stepped aside and did not, the case goes first to an Integrity Forum, never only to the member's own body. When an Integrity Forum's own integrity is in question, its outside review goes elsewhere.*
+
+These rules carry [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*):
+
+- **Misconduct path:** A verified **failure to recuse** while **impartiality was materially compromised** may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
+- **Integrity-first routing:** If the dispute is mainly about that recusal failure, or about a final serious misconduct finding that comes from it, it goes to **Integrity** forums first under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), using the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
+- **No self-judging:** No body may be the only final forum deciding whether its own member should have stepped aside.
+- **Backup routing for external review:** Where the integrity of an **Integrity** forum is itself materially at issue, its required external review follows the backup routing of Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*), without narrowing the duty to review.
 
 ---
 

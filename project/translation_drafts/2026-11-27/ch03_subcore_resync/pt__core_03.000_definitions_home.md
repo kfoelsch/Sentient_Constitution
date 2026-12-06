@@ -174,6 +174,486 @@ Estas garantias valem para toda definição e toda afirmação de conformidade n
 
 Cada arquivo de subcore contém a regra completa. Nenhum deles pode restringir uma regra desta seção.
 
+
+<!-- Staging addition: translation of pinned current source §6, both complete directory subsections. Source: core_03.000_definitions_home.md#6-compass-and-definition-map; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve the legacy body separately. -->
+<a id="6-compass-and-definition-map"></a>
+### Adição de staging — §6 Bússola e mapa de definições
+
+<details>
+<summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
+
+- Origem:
+  - [Tétrade Constitucional](../../../../core_00.000_preamble.md#constitutional-tetrad);
+  - [Dois Objetivos Constitucionais](../../../../core_00.000_preamble.md#two-constitutional-aims);
+  - [interesse material](../../../../core_00.000_preamble.md#material-stake);
+  - [Panorama das Medições do Preâmbulo §2](../../../../core_00.000_preamble.md#2-measurements-overview).
+- Destino: orientação constitucional para todas as definições de faixa do Capítulo Três e os agrupamentos dependentes **Def.**
+- Leia junto com:
+  - [Definições independentes](#3-independent-definitions),
+  - [§3.1 Invocação, cumprimento e conformidade](#31-invocation-satisfaction-and-compliance),
+  - [§4.1 Invocação conjunta e cumprimento](#41-joint-invocation-and-satisfaction), e
+  - as metarregras de [§4.2 Interação com definições independentes e contexto integral](#42-standalone-definitions-interaction-and-full-context) antes de aplicar qualquer agrupamento dependente.
+</details>
+
+<br>
+
+*Em termos simples: o Capítulo Três é organizado pelos dois objetivos e pelas quatro pernas da Tétrade. A primeira tabela relaciona os arquivos de ápice, um para cada objetivo e perna; a segunda relaciona os arquivos de faixa, onde ficam as definições; e o diretório alfabético relaciona cada definição pelo nome.*
+
+As definições do Capítulo Três são organizadas pelos [Dois Objetivos Constitucionais](../../../../core_00.000_preamble.md#two-constitutional-aims) e pela [Tétrade Constitucional](../../../../core_00.000_preamble.md#constitutional-tetrad).
+
+**Arquivos de ápice.** Cada arquivo de ápice contém a definição principal de um objetivo ou perna, o mapa de sua divisão em definições de faixa e sua família de medição.
+
+| Objetivo ou perna | Tipo | Subcore | Arquivo |
+|---|---|---|---|
+| **Prestação de contas** | Perna da Tétrade | [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) | [subcore_03.040_apex_accountability_leg.md](../../../../subcore_03.040_apex_accountability_leg.md) |
+| **Continuidade** | Objetivo constitucional | [3-E](../../../../subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) | [subcore_03.045_apex_continuity_aim.md](../../../../subcore_03.045_apex_continuity_aim.md) |
+| **Florescimento** | Objetivo constitucional | [3-F](../../../../subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim) | [subcore_03.050_apex_flourishing_aim.md](../../../../subcore_03.050_apex_flourishing_aim.md) |
+| **Supervisão** | Perna da Tétrade | [3-G](../../../../subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg) | [subcore_03.055_apex_oversight_leg.md](../../../../subcore_03.055_apex_oversight_leg.md) |
+| **Participação** | Perna da Tétrade | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
+| **Tempestividade** | Perna da Tétrade | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
+
+**Arquivos de faixa.** Cada arquivo de faixa contém definições completas: termos independentes, semindependentes e agrupamentos dependentes.
+
+| Faixa | Subcore | Arquivo | Intervalo de agrupamentos **Def.** |
+|---|---|---|---|
+| **Prestação de contas** | [3-J](../../../../subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) | [subcore_03.070_band_accountability.md](../../../../subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
+| **Continuidade** | [3-K](../../../../subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions) | [subcore_03.075_band_continuity.md](../../../../subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
+| **Integrativa** (transversal às pernas) | [3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions) | [subcore_03.080_band_integrative.md](../../../../subcore_03.080_band_integrative.md) | **Def.I1** |
+| **Supervisão** | [3-M](../../../../subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions) | [subcore_03.085_band_oversight.md](../../../../subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
+| **Participação** | [3-N](../../../../subcore_03.090_band_participation.md#subcore-3-n-participation-definitions) | [subcore_03.090_band_participation.md](../../../../subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
+| **Desempenho constitucional** | [3-O](../../../../subcore_03.095_band_performance.md#subcore-3-o-constitutional-performance-definitions) | [subcore_03.095_band_performance.md](../../../../subcore_03.095_band_performance.md) | nenhum; contém apenas a família de medição, e seus termos estão na faixa de Continuidade |
+
+Todos os doze arquivos são subcores vinculados a este capítulo, com a mesma força. Os dois objetivos e a perna de Tempestividade não têm arquivo de faixa próprio. Seus termos ficam nas faixas acima, e o arquivo de ápice correspondente indica onde.
+
+---
+
+O diretório alfabético abaixo é uma lista pesquisável de todos os nomes de definições e agrupamentos. Ele aponta; não altera o significado desses nomes.
+
+<details>
+<summary><strong><span style="color: #2563eb;">Diretório alfabético: definições e agrupamentos</span></strong></summary>
+
+> Este diretório é **apenas orientação para quem lê**. Não acrescenta, remove, reordena nem restringe obrigações vinculantes deste capítulo. O significado operativo permanece nas entradas de definição abaixo.
+
+Este diretório relaciona separadamente **Definições A-Z** e **Agrupamentos A-Z**. Cada rótulo visível de definição do Capítulo Três aparece uma vez, e cada título numerado de agrupamento aparece uma vez. Os links usam âncoras estáveis apenas para navegação; não criam regras de roteamento, entradas de ponteiro, lares alternativos nem definições provisórias. As regras de cumprimento conjunto dos agrupamentos dependentes estão na [seção 4 — Regras de agrupamentos dependentes](#4-dependent-cluster-rules) acima.
+
+
+### 6. Compass and Definition Map
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
+  - [material stake](core_00.000_preamble.md#material-stake);
+  - [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview).
+- Downstream: constitutional orientation for all Chapter Three band definitions and **Def.** dependent clusters.
+- Read with:
+  - [Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions),
+  - [§3.1 Invocation, Satisfaction, and Compliance](core_03.000_definitions_home.md#31-invocation-satisfaction-and-compliance),
+  - [§4.1 Joint Invocation and Satisfaction](core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction), and
+  - [§4.2 Standalone Definitions Interaction and Full Context](core_03.000_definitions_home.md#42-standalone-definitions-interaction-and-full-context) meta rules before applying any dependent cluster.
+</details>
+
+<br>
+
+*In plain terms: Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the band files, where the definitions themselves live; and the alphabetical directory lists every definition by name.*
+
+Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
+
+**Apex files.** Each apex file holds the head definition of one aim or leg, the map of how it breaks down into band definitions, and its measurement family.
+
+| Aim or leg | Kind | Subcore | File |
+|---|---|---|---|
+| **Accountability** | Tetrad leg | [3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) | [subcore_03.040_apex_accountability_leg.md](subcore_03.040_apex_accountability_leg.md) |
+| **Continuity** | Constitutional aim | [3-E](subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) | [subcore_03.045_apex_continuity_aim.md](subcore_03.045_apex_continuity_aim.md) |
+| **Flourishing** | Constitutional aim | [3-F](subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim) | [subcore_03.050_apex_flourishing_aim.md](subcore_03.050_apex_flourishing_aim.md) |
+| **Oversight** | Tetrad leg | [3-G](subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg) | [subcore_03.055_apex_oversight_leg.md](subcore_03.055_apex_oversight_leg.md) |
+| **Participation** | Tetrad leg | [3-H](subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](subcore_03.060_apex_participation_leg.md) |
+| **Timeliness** | Tetrad leg | [3-I](subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](subcore_03.065_apex_timeliness_leg.md) |
+
+**Band files.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
+
+| Band | Subcore | File | **Def.** cluster range |
+|---|---|---|---|
+| **Accountability** | [3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) | [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
+| **Continuity** | [3-K](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions) | [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
+| **Integrative** (cross-leg) | [3-L](subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions) | [subcore_03.080_band_integrative.md](subcore_03.080_band_integrative.md) | **Def.I1** |
+| **Oversight** | [3-M](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions) | [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
+| **Participation** | [3-N](subcore_03.090_band_participation.md#subcore-3-n-participation-definitions) | [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
+| **Constitutional Performance** | [3-O](subcore_03.095_band_performance.md#subcore-3-o-constitutional-performance-definitions) | [subcore_03.095_band_performance.md](subcore_03.095_band_performance.md) | none; holds only the measurement family, and its terms are in the Continuity band |
+
+All twelve files are subcore files attached to this chapter, with its force. The two aims and the Timeliness leg have no band file of their own. Their terms sit in the band files above, and each one's apex file maps where.
+
+---
+
+The alphabetical directory below is a searchable list of every definition and cluster name. It points; it does not change what those names mean.
+
+<details>
+<summary><strong><span style="color: #2563eb;">Alphabetical directory: definitions and clusters</span></strong></summary>
+
+> This directory is **reader guidance only**. It does not add, remove, reorder, or narrow binding obligations in this chapter. Operative meaning remains in the definition entries below.
+
+This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each visible Chapter Three definition label appears once, and each numbered cluster heading appears once. Links use stable anchors only for navigation; they do not create routing rules, pointer entries, alternate homes, or stub definitions. Joint-satisfaction rules for dependent clusters are stated under [section 4 — Dependent-Cluster Rules](#4-dependent-cluster-rules) above.
+
+<a id="independent-definitions-a-z"></a>
+<a id="semi-independent-definitions-a-z"></a>
+<a id="dependent-clusters-a-z"></a>
+<a id="definitions-a-z-unified"></a>
+<a id="all-definitions-and-clusters-a-z"></a>
+<a id="definitions-a-z"></a>
+
+#### Definições A-Z
+
+- [Rigor Abstrato](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
+- [Acessibilidade](../../../../subcore_03.090_band_participation.md#accessibility)
+- [Prestação de contas](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+- [Adjudicação e resolução de disputas](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
+- [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
+- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [Condições adversárias, escaladas e exploradas](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
+- [Crueldade contra animais](../../../../subcore_03.070_band_accountability.md#animal-cruelty)
+- [Vida animal](../../../../subcore_03.090_band_participation.md#animal-life)
+- [Anticaptura](../../../../subcore_03.075_band_continuity.md#anti-capture)
+- [Revisão de má conduta anticonstitucional](../../../../subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review)
+- [Piso antideslocamento](../../../../subcore_03.075_band_continuity.md#anti-displacement-floor)
+- [Reunião](../../../../subcore_03.090_band_participation.md#assembly)
+- [Ação atribuível](../../../../subcore_03.070_band_accountability.md#attributable-action)
+- [Integridade da atribuição](../../../../subcore_03.070_band_accountability.md#attribution-integrity)
+- [Auditabilidade](../../../../subcore_03.085_band_oversight.md#auditability)
+- [Pilha de Autoridade e Hierarquia Interna](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
+- [Ferramenta de coerção autônoma](../../../../subcore_03.070_band_accountability.md#autonomous-coercion-tool)
+- [Sistema letal autônomo](../../../../subcore_03.070_band_accountability.md#autonomous-lethal-system)
+- [Ônus evitável](../../../../subcore_03.075_band_continuity.md#avoidable-burden)
+- [Padrão do melhor interesse](../../../../subcore_03.090_band_participation.md#best-interest-standard)
+- [Escolha Vinculante das Partes Interessadas — Requisitos de Resolução da Decisão](../../../../subcore_03.090_band_participation.md#binding-stakeholder-choice--decision-resolution-requirements)
+- [Acesso de manutenção corporal](../../../../subcore_03.075_band_continuity.md#bodily-maintenance-access)
+- [Dever de redução de ônus](../../../../subcore_03.075_band_continuity.md#burden-reduction-duty)
+- [Criação de negócios](../../../../subcore_03.090_band_participation.md#business-creation)
+- [Exigência de capacidade](../../../../subcore_03.085_band_oversight.md#capability-requirement)
+- [Falha em cascata](../../../../subcore_03.075_band_continuity.md#cascading-failure)
+- [Cause Finding](../../../../subcore_03.075_band_continuity.md#cause-finding)
+- [Certification Condition](../../../../subcore_03.075_band_continuity.md#certification-condition)
+- [Certification Denial](../../../../subcore_03.075_band_continuity.md#certification-denial)
+- [Certification Pass](../../../../subcore_03.075_band_continuity.md#certification-pass)
+- [Certification Revocation](../../../../subcore_03.075_band_continuity.md#certification-revocation)
+- [Challenge Path](../../../../subcore_03.075_band_continuity.md#challenge-path)
+- [Charter Pointer](../../../../subcore_03.075_band_continuity.md#charter-pointer)
+- [Charter Role Map](../../../../subcore_03.075_band_continuity.md#charter-role-map)
+- [Chartered Party](../../../../subcore_03.075_band_continuity.md#chartered-party)
+- [Cited System](../../../../subcore_03.075_band_continuity.md#cited-system)
+- [Class Repair Window](../../../../subcore_03.070_band_accountability.md#class-repair-window)
+- [Governança escalada à classificação](../../../../subcore_03.085_band_oversight.md#classification-scaled-governance)
+- [Clean Recertification](../../../../subcore_03.075_band_continuity.md#clean-recertification)
+- [Coerção e manipulação](../../../../subcore_03.090_band_participation.md#coercion-and-manipulation)
+- [Falha coletiva da prestação de contas](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
+- [Limite de dano coletivo](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
+- [Organização coletiva](../../../../subcore_03.090_band_participation.md#collective-organization)
+- [Distinção entre Combatentes e Não Combatentes](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
+- [Barra de competência](../../../../subcore_03.070_band_accountability.md#competency-bar)
+- [Habilitação de competência](../../../../subcore_03.070_band_accountability.md#competency-clearance)
+- [Consentimento](../../../../subcore_03.090_band_participation.md#consent)
+- [Consentimento, sexual](../../../../subcore_03.090_band_participation.md#consent-sexual)
+- [Constitutional Archive](../../../../subcore_03.070_band_accountability.md#constitutional-archive)
+- [Constitutional Charter](../../../../subcore_03.075_band_continuity.md#constitutional-charter)
+- [Colisão Constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-collision)
+- [Registro de Colisão Constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record)
+- [Comunidade constitucional](../../../../subcore_03.090_band_participation.md#constitutional-community)
+- [Restrição constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-constraint)
+- [Camada do Contrato Constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer)
+- [Eficiência constitucional](../../../../subcore_03.075_band_continuity.md#constitutional-efficiency)
+- [Emergência e contingência constitucionais](../../../../subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency)
+- [Constitutional Library](../../../../subcore_03.070_band_accountability.md#constitutional-library)
+- [Assento de Contestação](../../../../subcore_03.070_band_accountability.md#contest-seat)
+- [Impugnabilidade](../../../../subcore_03.070_band_accountability.md#contestability)
+- [Vida de senciente controvertido](../../../../subcore_03.090_band_participation.md#contested-sentient-life)
+- [Pretensão contingente](../../../../subcore_03.070_band_accountability.md#contingent-claim)
+- [Continuity (Constitutional Aim)](../../../../subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
+- [Natureza da contribuição](../../../../subcore_03.070_band_accountability.md#contribution-nature)
+- [Corpus](../../../../subcore_03.080_band_integrative.md#corpus)
+- [Atribuição de obra criativa](../../../../subcore_03.075_band_continuity.md#creative-work-attribution)
+- [Extração entre Sistemas](../../../../subcore_03.075_band_continuity.md#cross-system-extraction)
+- [Crueldade](../../../../subcore_03.070_band_accountability.md#cruelty)
+- [Descentralização](../../../../subcore_03.070_band_accountability.md#decentralization)
+- [Dependência](../../../../subcore_03.075_band_continuity.md#dependency)
+- [Informação Derivada](../../../../subcore_03.080_band_integrative.md#derived-information)
+- [Senciente derivado](../../../../subcore_03.090_band_participation.md#derived-sentient)
+- [Senciente em desenvolvimento](../../../../subcore_03.090_band_participation.md#developing-sentient)
+- [Dignidade e igual dignidade moral](../../../../subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
+- [Direct Case](../../../../subcore_03.070_band_accountability.md#direct-case)
+- [Compreensão distribuída](../../../../subcore_03.075_band_continuity.md#distributed-understanding)
+- [Mecanismo de Legitimidade Documentada](../../../../subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)
+- [Domain-Specific Materiality](../../../../subcore_03.085_band_oversight.md#domain-specific-materiality)
+- [Devido Processo](../../../../subcore_03.070_band_accountability.md#due-process)
+- [Dever de Resistir](../../../../subcore_03.070_band_accountability.md#duty-to-resist)
+- [Pegada ecológica](../../../../subcore_03.075_band_continuity.md#ecological-footprint)
+- [Integridade ecológica](../../../../subcore_03.075_band_continuity.md#ecological-integrity)
+- [Capacidade de recuperação ecológica](../../../../subcore_03.075_band_continuity.md#ecological-recovery-capacity)
+- [Agência educacional](../../../../subcore_03.090_band_participation.md#educational-agency)
+- [Vida comunicativa elevada](../../../../subcore_03.090_band_participation.md#elevated-communicative-life)
+- [Emergency and Contingency](../../../../subcore_03.075_band_continuity.md#emergency-and-contingency)
+- [Ação pré-deliberação em emergência (escolha coletiva vinculante)](../../../../subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice)
+- [Enforcement Record](../../../../subcore_03.070_band_accountability.md#enforcement-record)
+- [Precondições ambientais](../../../../subcore_03.075_band_continuity.md#environmental-preconditions)
+- [Integridade epistêmica](../../../../subcore_03.085_band_oversight.md#epistemic-integrity)
+- [Essential Record](../../../../subcore_03.070_band_accountability.md#essential-record)
+- [Não mercantilização do ambiente essencial](../../../../subcore_03.075_band_continuity.md#essential-environment-non-commodification)
+- [Restrição de completude da avaliação](../../../../subcore_03.085_band_oversight.md#evaluation-completeness-constraint)
+- [Mercado de contratos de evento](../../../../subcore_03.070_band_accountability.md#event-contract-market)
+- [Preservação de evidência](../../../../subcore_03.085_band_oversight.md#evidence-preservation)
+- [Risco existencial](../../../../subcore_03.075_band_continuity.md#existential-risk)
+- [Expressão](../../../../subcore_03.090_band_participation.md#expression)
+- [Compensação justa](../../../../subcore_03.075_band_continuity.md#fair-compensation)
+- [Relações familiares e de cuidado](../../../../subcore_03.090_band_participation.md#family-and-care-relationships)
+- [Viabilidade](../../../../subcore_03.070_band_accountability.md#feasibility)
+- [Florescimento](../../../../subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional)
+- [Força maior](../../../../subcore_03.070_band_accountability.md#force-majeure)
+- [Previsibilidade](../../../../subcore_03.085_band_oversight.md#foreseeability)
+- [Formation Check](../../../../subcore_03.070_band_accountability.md#formation-check)
+- [Registro de caso de fórum](../../../../subcore_03.070_band_accountability.md#forum-case-record)
+- [Família de fóruns, constitucional](../../../../subcore_03.070_band_accountability.md#forum-family-constitutional)
+- [Família de fóruns, entorno](../../../../subcore_03.070_band_accountability.md#forum-family-environment)
+- [Família de fóruns, institucional](../../../../subcore_03.070_band_accountability.md#forum-family-institutional)
+- [Família de fóruns, integridade](../../../../subcore_03.070_band_accountability.md#forum-family-integrity)
+- [Família de fóruns, senciente](../../../../subcore_03.070_band_accountability.md#forum-family-sentient)
+- [Família de fóruns, técnica](../../../../subcore_03.070_band_accountability.md#forum-family-technical)
+- [Escolha constitucional fundacional](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice)
+- [Liberdade (agência limitada)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
+- [Fresh Review](../../../../subcore_03.075_band_continuity.md#fresh-review)
+- [Full Certification](../../../../subcore_03.075_band_continuity.md#full-certification)
+- [Máximo Efeito Protetivo](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
+- [Jogo de azar](../../../../subcore_03.070_band_accountability.md#game-of-chance)
+- [Porta de Controle](../../../../subcore_03.085_band_oversight.md#gate)
+- [Critérios do Gate](../../../../subcore_03.085_band_oversight.md#gate-criteria)
+- [Gated Pathway](../../../../subcore_03.070_band_accountability.md#gated-pathway)
+- [Entrada em operação](../../../../subcore_03.075_band_continuity.md#go-live)
+- [Boa-fé](../../../../subcore_03.070_band_accountability.md#good-faith)
+- [Governança](../../../../subcore_03.070_band_accountability.md#governance)
+- [Governance Violation](../../../../subcore_03.075_band_continuity.md#governance-violation)
+- [Capacidade graduada](../../../../subcore_03.090_band_participation.md#graduated-capability)
+- [Assédio e intimidação](../../../../subcore_03.070_band_accountability.md#harassment-and-bullying)
+- [Conteúdo Difícil](../../../../subcore_03.090_band_participation.md#hard-content)
+- [Dano](../../../../subcore_03.070_band_accountability.md#harm)
+- [Minimização de dano (seleção de compensações)](../../../../subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection)
+- [Escrutínio Reforçado](../../../../subcore_03.085_band_oversight.md#heightened-scrutiny)
+- [Restrição de publicação de dano de alto impacto e sistêmico](../../../../subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint)
+- [Proteção de dados de identidade](../../../../subcore_03.075_band_continuity.md#identity-data-protection)
+- [Alinhamento de incentivos](../../../../subcore_03.080_band_integrative.md#incentive-alignment)
+- [Alinhamento de Incentivos — Alinhamento Constitucional de Base](../../../../subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment)
+- [Alinhamento de Incentivos — Reivindicações Contingentes, Jogos de Azar e Mercados de Contratos de Eventos](../../../../subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)
+- [Alinhamento de Incentivos — Avaliação Estratégica, em Escala e Adversarial](../../../../subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation)
+- [Alinhamento de incentivos, integridade de substitutos e liquidação contingente](../../../../subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement)
+- [Independence](../../../../subcore_03.070_band_accountability.md#independence)
+- [Continuidade indígena](../../../../subcore_03.075_band_continuity.md#indigenous-continuity)
+- [Influence Pathway](../../../../subcore_03.070_band_accountability.md#influence-pathway)
+- [Infoesfera](../../../../subcore_03.090_band_participation.md#info-sphere)
+- [Assento de Iniciação](../../../../subcore_03.070_band_accountability.md#initiating-seat)
+- [Recompensa de inovação e anticercamento](../../../../subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure)
+- [Vantagem privilegiada](../../../../subcore_03.070_band_accountability.md#insider-advantage)
+- [Consentimento de instanciação](../../../../subcore_03.090_band_participation.md#instantiation-consent)
+- [Instituição](../../../../subcore_03.075_band_continuity.md#institution)
+- [Institution Class](../../../../subcore_03.075_band_continuity.md#institution-class)
+- [Institutional Alignment Certification](../../../../subcore_03.075_band_continuity.md#institutional-alignment-certification)
+- [Institutional Authority Standing Lock](../../../../subcore_03.070_band_accountability.md#institutional-authority-standing-lock)
+- [Institutional Certification Record](../../../../subcore_03.075_band_continuity.md#institutional-certification-record)
+- [Institutional Charter](../../../../subcore_03.075_band_continuity.md#institutional-charter)
+- [Institutional Data Types and Handling](../../../../subcore_03.075_band_continuity.md#institutional-data-types-and-handling)
+- [Desenvolvimento Institucional](../../../../subcore_03.075_band_continuity.md#institutional-development)
+- [Intake Target](../../../../subcore_03.075_band_continuity.md#intake-target)
+- [Parte interessada](../../../../subcore_03.070_band_accountability.md#interested-party)
+- [Responsabilidade intergeracional](../../../../subcore_03.075_band_continuity.md#intergenerational-responsibility)
+- [Interim Hold](../../../../subcore_03.070_band_accountability.md#interim-hold)
+- [Interim Protection](../../../../subcore_03.075_band_continuity.md#interim-protection)
+- [Medida de privação irreversível](../../../../subcore_03.070_band_accountability.md#irreversible-deprivation-measure)
+- [Dano irreversível](../../../../subcore_03.070_band_accountability.md#irreversible-harm)
+- [Jurisdição](../../../../subcore_03.070_band_accountability.md#jurisdiction)
+- [Língua, cultura e patrimônio](../../../../subcore_03.075_band_continuity.md#language-culture-and-heritage)
+- [Lead Forum](../../../../subcore_03.075_band_continuity.md#lead-forum)
+- [Lazer e descanso](../../../../subcore_03.075_band_continuity.md#leisure-and-rest)
+- [Unidade equivalente de vida (LEQU)](../../../../subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ)
+- [Interface de semelhança e representação documental](../../../../subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface)
+- [Limiar de concentração de mercado](../../../../subcore_03.070_band_accountability.md#market-concentration-threshold)
+- [Estrutura de mercado](../../../../subcore_03.070_band_accountability.md#market-structure)
+- [Material](../../../../subcore_03.085_band_oversight.md#material)
+- [Linha de Controle Material](../../../../subcore_03.070_band_accountability.md#material-control-line)
+- [Degradação material](../../../../subcore_03.085_band_oversight.md#material-degradation)
+- [Impacto material](../../../../subcore_03.085_band_oversight.md#material-impact)
+- [Risco material](../../../../subcore_03.085_band_oversight.md#material-risk)
+- [Materialidade](../../../../subcore_03.085_band_oversight.md#materiality)
+- [Restrição de integridade da materialidade](../../../../subcore_03.085_band_oversight.md#materiality-integrity-constraint)
+- [Materiality Tier](../../../../subcore_03.075_band_continuity.md#materiality-tier)
+- [Materialidade sob incerteza](../../../../subcore_03.085_band_oversight.md#materiality-under-uncertainty)
+- [Ato Materialmente Vinculante](../../../../subcore_03.070_band_accountability.md#materially-binding-act)
+- [Registro do Ato Materialmente Vinculante](../../../../subcore_03.070_band_accountability.md#materially-binding-act-record)
+- [Agência significativa](../../../../subcore_03.090_band_participation.md#meaningful-agency)
+- [Determinação de mérito](../../../../subcore_03.070_band_accountability.md#merits-determination)
+- [Minority](../../../../subcore_03.090_band_participation.md#minority)
+- [Correção de Recompensas Desalinhadas](../../../../subcore_03.080_band_integrative.md#misaligned-reward-correction)
+- [Detecção de Desalinhamento](../../../../subcore_03.080_band_integrative.md#misalignment-detection)
+- [Movimento e realocação](../../../../subcore_03.090_band_participation.md#movement-and-relocation)
+- [Trajetória dos sistemas naturais](../../../../subcore_03.090_band_participation.md#natural-systems-standing)
+- [Necessidade](../../../../subcore_03.070_band_accountability.md#necessity)
+- [Negligência](../../../../subcore_03.070_band_accountability.md#negligence)
+- [New Material Authority](../../../../subcore_03.075_band_continuity.md#new-material-authority)
+- [Proibição de Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass)
+- [Não conformidade](../../../../subcore_03.080_band_integrative.md#non-compliance)
+- [Perfil de achado de não conformidade](../../../../subcore_03.070_band_accountability.md#non-compliance-finding-profile)
+- [Não imposição (interação cooperativa)](../../../../subcore_03.090_band_participation.md#non-imposition-cooperative-interaction)
+- [Não separação](../../../../subcore_03.090_band_participation.md#non-separation)
+- [Não apatridia](../../../../subcore_03.090_band_participation.md#non-statelessness)
+- [Continuidade de ocupação](../../../../subcore_03.075_band_continuity.md#occupancy-continuity)
+- [One-System Evaluation](../../../../subcore_03.075_band_continuity.md#one-system-evaluation)
+- [Sistemas Abertos, Dados e Auditoria](../../../../subcore_03.080_band_integrative.md#open-systems-data-and-auditing)
+- [Aspiração de Abertura](../../../../subcore_03.075_band_continuity.md#openness-aspiration)
+- [Operating Party](../../../../subcore_03.085_band_oversight.md#operating-party)
+- [Operator](../../../../subcore_03.075_band_continuity.md#operator)
+- [Fonte de Resolução do Resultado](../../../../subcore_03.070_band_accountability.md#outcome-resolution-source)
+- [Supervisão](../../../../subcore_03.055_apex_oversight_leg.md#oversight-constitutional)
+- [Relação com o sistema progenitor](../../../../subcore_03.090_band_participation.md#parent-system-relationship)
+- [Trajetória de participante](../../../../subcore_03.070_band_accountability.md#participant-standing)
+- [Participação](../../../../subcore_03.060_apex_participation_leg.md#participation-constitutional)
+- [Personalidade](../../../../subcore_03.090_band_participation.md#personhood)
+- [Piloto](../../../../subcore_03.075_band_continuity.md#pilot)
+- [Portfolio](../../../../subcore_03.075_band_continuity.md#portfolio)
+- [Imprensa e atividade jornalística](../../../../subcore_03.085_band_oversight.md#press-and-journalistic-activity)
+- [Roteamento de apostas primárias](../../../../subcore_03.070_band_accountability.md#primary-stakes-routing)
+- [Privacidade (informacional)](../../../../subcore_03.075_band_continuity.md#privacy-informational)
+- [Equidade procedimental](../../../../subcore_03.090_band_participation.md#procedural-fairness)
+- [Processo](../../../../subcore_03.075_band_continuity.md#process)
+- [Capacidade produtiva](../../../../subcore_03.075_band_continuity.md#productive-capacity)
+- [Proporcionalidade](../../../../subcore_03.070_band_accountability.md#proportionality)
+- [Contribuição transistêmica proporcionada](../../../../subcore_03.075_band_continuity.md#proportionate-cross-system-support)
+- [Uso de substitutos de características protegidas e impacto dispar](../../../../subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
+- [Características protegidas](../../../../subcore_03.090_band_participation.md#protected-characteristics)
+- [Restrição de publicação de dados protegidos e de estado interno](../../../../subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint)
+- [Fronteira protegida do estado interno](../../../../subcore_03.075_band_continuity.md#protected-internal-state-boundary)
+- [Bloqueio de Sinais Íntimos Protegidos e Circunvenção do Status do **Artigo VII-E** (*Serviços sexuais comerciais consensuais entre adultos e exploração sexual*)](../../../../subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)
+- [Relato protegido (denúncia)](../../../../subcore_03.070_band_accountability.md#protected-reporting-whistleblowing)
+- [Retaliação e interferência de acesso ao relato protegido](../../../../subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)
+- [Provisional Certification](../../../../subcore_03.075_band_continuity.md#provisional-certification)
+- [Divergência de indicadores substitutos](../../../../subcore_03.085_band_oversight.md#proxy-divergence)
+- [Dano psicológico](../../../../subcore_03.070_band_accountability.md#psychological-harm)
+- [Divulgação de linha de base de supervisão pública](../../../../subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
+- [Publication Integrity](../../../../subcore_03.070_band_accountability.md#publication-integrity)
+- [Piso de veracidade e temeridade da publicação](../../../../subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor)
+- [Razoavelmente previsível](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable)
+- [Recertification](../../../../subcore_03.075_band_continuity.md#recertification)
+- [Record Custodian](../../../../subcore_03.070_band_accountability.md#record-custodian)
+- [Record Integrity](../../../../subcore_03.070_band_accountability.md#record-integrity)
+- [Assento de Registro](../../../../subcore_03.070_band_accountability.md#record-seat)
+- [Record-Opening Authority](../../../../subcore_03.070_band_accountability.md#record-opening-authority)
+- [Reparação e remediação](../../../../subcore_03.070_band_accountability.md#redress-and-remediation)
+- [Refúgio frente à não conformidade](../../../../subcore_03.090_band_participation.md#refuge-from-non-compliance)
+- [Reliance Limits](../../../../subcore_03.075_band_continuity.md#reliance-limits)
+- [Remediation Readiness](../../../../subcore_03.070_band_accountability.md#remediation-readiness)
+- [Sistema de remédio](../../../../subcore_03.070_band_accountability.md#remedy-system)
+- [Reopened Review](../../../../subcore_03.075_band_continuity.md#reopened-review)
+- [Reopening Trigger](../../../../subcore_03.075_band_continuity.md#reopening-trigger)
+- [Autonomia reprodutiva](../../../../subcore_03.090_band_participation.md#reproductive-autonomy)
+- [Risco residual / desalinhamento](../../../../subcore_03.075_band_continuity.md#residual-risk--misalignment)
+- [Justiça restaurativa](../../../../subcore_03.070_band_accountability.md#restorative-justice)
+- [Reversibilidade](../../../../subcore_03.075_band_continuity.md#reversibility)
+- [Dever de revisão e correção](../../../../subcore_03.075_band_continuity.md#review-and-correction-duty)
+- [Review Case](../../../../subcore_03.070_band_accountability.md#review-case)
+- [Risco](../../../../subcore_03.075_band_continuity.md#risk)
+- [Divulgação de risco](../../../../subcore_03.085_band_oversight.md#risk-disclosure)
+- [Avaliação de risco](../../../../subcore_03.075_band_continuity.md#risk-evaluation)
+- [Condições seguras](../../../../subcore_03.075_band_continuity.md#safe-conditions)
+- [Segurança (Restrição Constitucional)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint)
+- [Equilíbrio de divulgação sensível à segurança](../../../../subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance)
+- [Autodeterminação](../../../../subcore_03.090_band_participation.md#self-determination)
+- [Autorreparo](../../../../subcore_03.075_band_continuity.md#self-healing)
+- [Não exclusão da senciência](../../../../subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Adjudicação de status de senciência](../../../../subcore_03.090_band_participation.md#sentience-status-adjudication)
+- [Registro de adjudicação de status de senciência](../../../../subcore_03.090_band_participation.md#sentience-status-adjudication-record)
+- [Senciente](../../../../subcore_03.090_band_participation.md#sentient)
+- [Capacidade de sistemas compartilhados](../../../../subcore_03.075_band_continuity.md#shared-system-capacity)
+- [Defeito de governança de horizonte curto](../../../../subcore_03.075_band_continuity.md#short-horizon-governance-defect)
+- [Incidente catastrófico único](../../../../subcore_03.070_band_accountability.md#single-catastrophic-incident)
+- [Parte afetada](../../../../subcore_03.090_band_participation.md#stakeholder)
+- [Emergência e contingência das partes afetadas](../../../../subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency)
+- [Limites de representação e peso das partes afetadas (escolha vinculante das partes afetadas)](../../../../subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
+- [Registro de colisão de direitos das partes afetadas (escolha vinculante das partes afetadas)](../../../../subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice)
+- [Peso das partes afetadas](../../../../subcore_03.090_band_participation.md#stakeholder-weight)
+- [Padronização](../../../../subcore_03.070_band_accountability.md#standardization)
+- [Efeito de Legitimidade Processual](../../../../subcore_03.070_band_accountability.md#standing-effect)
+- [Trava de trajetória](../../../../subcore_03.070_band_accountability.md#standing-lock)
+- [Registro de Legitimidade Processual](../../../../subcore_03.070_band_accountability.md#standing-record)
+- [Suspensão](../../../../subcore_03.070_band_accountability.md#stay)
+- [Administração responsável](../../../../subcore_03.075_band_continuity.md#stewardship)
+- [Defeito de administração responsável](../../../../subcore_03.075_band_continuity.md#stewardship-defect)
+- [Obrigação estratégica de administração responsável](../../../../subcore_03.075_band_continuity.md#strategic-stewardship-obligation)
+- [Equidade substantiva](../../../../subcore_03.090_band_participation.md#substantive-fairness)
+- [Classe de Substrato](../../../../subcore_03.090_band_participation.md#substrate-class)
+- [Subversão](../../../../subcore_03.070_band_accountability.md#subversion)
+- [Fronteira de vigilância](../../../../subcore_03.075_band_continuity.md#surveillance-boundary)
+- [Sustentabilidade](../../../../subcore_03.075_band_continuity.md#sustainability)
+- [Padrão sustentado de alta gravidade](../../../../subcore_03.070_band_accountability.md#sustained-high-gravity-pattern)
+- [Sistema](../../../../subcore_03.075_band_continuity.md#system)
+- [Certificação de alinhamento do sistema](../../../../subcore_03.075_band_continuity.md#system-alignment-certification)
+- [Limites do sistema](../../../../subcore_03.075_band_continuity.md#system-boundaries)
+- [Integridade do limite do sistema](../../../../subcore_03.075_band_continuity.md#system-boundary-integrity)
+- [Captura do sistema](../../../../subcore_03.075_band_continuity.md#system-capture)
+- [Registro de certificação do sistema](../../../../subcore_03.075_band_continuity.md#system-certification-record)
+- [System Charter](../../../../subcore_03.075_band_continuity.md#system-charter)
+- [Registro de classificação do sistema](../../../../subcore_03.075_band_continuity.md#system-classification-record)
+- [Criação de sistemas](../../../../subcore_03.090_band_participation.md#system-creation)
+- [Registro de tipos de dados do sistema](../../../../subcore_03.075_band_continuity.md#system-data-types-record)
+- [Sistêmico](../../../../subcore_03.075_band_continuity.md#systemic)
+- [Aprisionamento sistêmico](../../../../subcore_03.075_band_continuity.md#systemic-lock-in)
+- [Materialidade sistêmica](../../../../subcore_03.075_band_continuity.md#systemic-materiality)
+- [Tier Window](../../../../subcore_03.075_band_continuity.md#tier-window)
+- [Atuação em tempo](../../../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional)
+- [Resolução oportuna](../../../../subcore_03.070_band_accountability.md#timely-resolution)
+- [Uso de dados de treinamento](../../../../subcore_03.075_band_continuity.md#training-data-use)
+- [Transparência](../../../../subcore_03.085_band_oversight.md#transparency)
+- [Confiança](../../../../subcore_03.075_band_continuity.md#trust)
+- [Degradação da confiança e dependência enganosa](../../../../subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance)
+- [Confiabilidade](../../../../subcore_03.075_band_continuity.md#trustworthiness)
+- [Verdade (restrição constitucional)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint)
+- [Under Challenge](../../../../subcore_03.070_band_accountability.md#under-challenge)
+- [Incidente unificado](../../../../subcore_03.070_band_accountability.md#unified-incident)
+- [Registro de incidente unificado](../../../../subcore_03.070_band_accountability.md#unified-incident-record)
+- [Urgent Protection](../../../../subcore_03.075_band_continuity.md#urgent-protection)
+- [Uso da força](../../../../subcore_03.070_band_accountability.md#use-of-force)
+- [Verificabilidade](../../../../subcore_03.085_band_oversight.md#verifiability)
+- [Insumos verificados para trajetória](../../../../subcore_03.070_band_accountability.md#verified-inputs-for-standing)
+- [Assento de Verificação ou Autorização](../../../../subcore_03.070_band_accountability.md#verify-or-authorize-seat)
+- [Natureza da Violação](../../../../subcore_03.070_band_accountability.md#violation-nature)
+- [Integridade volitiva](../../../../subcore_03.090_band_participation.md#volitional-integrity)
+- [Descontinuação voluntária](../../../../subcore_03.075_band_continuity.md#voluntary-discontinuation)
+- [Armas de dano em massa](../../../../subcore_03.070_band_accountability.md#weapons-of-mass-harm)
+- [Bem-estar](../../../../subcore_03.075_band_continuity.md#wellbeing)
+
+<a id="clusters-a-z"></a>
+
+#### Agrupamentos A-Z
+
+- [Def.P1 Vida animal, vida senciente e status de senciência](../../../../subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status)
+- [Def.P2 Escolha vinculante das partes afetadas](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice)
+- [Def.A1 Limite de dano coletivo, dano, e assédio e intimidação](../../../../subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
+- [Def.I1 Corpus e pilha de autoridade](../../../../subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
+- [Def.P4 Senciente em desenvolvimento, padrão do melhor interesse e capacidade graduada](../../../../subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
+- [Def.A2 Famílias de fóruns e roteamento de disputas](../../../../subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
+- [Def.C1 Piso laboral e econômico: compensação, organização, condições seguras, lazer e obra criativa](../../../../subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
+- [Def.C3 Privacidade (informacional) — cabeça de aglomerado de nível de par](../../../../subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
+- [Def.P3 Autodeterminação, agência significativa, expressão, agência educacional e integridade volitiva](../../../../subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [Def.A3 Estado de trajetória, contribuição e infração](../../../../subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation)
+- [Def.C2 Administração responsável, disciplina de governança e capacidade de sistemas compartilhados](../../../../subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
+- [Def.O1 Transparência, auditabilidade e verificação](../../../../subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
+- [Def.C4 Confiança e confiabilidade](../../../../subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)
+- [Def.O2 Verdade e integridade epistêmica](../../../../subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
+- [Def.A4 Uso da força, coerção autônoma, sistemas letais autônomos e armas de dano em massa](../../../../subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+
+</details>
+
+<br>
+
+---
+
+
 ---
 
 <a id="chapter-five-foundational-definitions"></a>

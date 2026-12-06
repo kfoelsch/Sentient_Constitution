@@ -259,16 +259,16 @@
       "snippet": "- Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](subcore_03.090_band_participation.md#substantive"
     },
     {
+      "key": "core_21.000_governance.md::7990f33559fa",
+      "snippet": "- Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**"
+    },
+    {
       "key": "core_21.000_governance.md::9c25d84f490f",
       "snippet": "- **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet [**Substantive Fairness**](subc"
     },
     {
       "key": "core_21.000_governance.md::d1f4f073755e",
       "snippet": "- Every forum family is an **Independent Body** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-ind"
-    },
-    {
-      "key": "core_21.000_governance.md::e1e9009f3c3d",
-      "snippet": "- Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**"
     },
     {
       "key": "core_21.000_governance.md::e79edb8327c3",
@@ -671,7 +671,7 @@
       "snippet": "- who publishes each disclosure category, who keeps the resolution-window file, and where sanctions cases escalate (**CI-4.215** (*Resource stewardship and ince"
     },
     {
-      "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::6bcc50c63d77",
+      "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::4d53349cef06",
       "snippet": "- **CI-6.210 §4** — moved to [Subcore 4-B §4 Gifts, Apparent Conflicts, and Funding Integrity](../subcore_04.060_integrity_triggers_gifts_funding.md#4-gifts-app"
     },
     {
@@ -1591,10 +1591,6 @@
       "snippet": "- **Subject to:** [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and [Subc"
     },
     {
-      "key": "subcore_03.085_band_oversight.md::05c91262b149",
-      "snippet": "- Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Safeguards*), **Article XX** (*System L"
-    },
-    {
       "key": "subcore_03.085_band_oversight.md::0ca3d2e756e0",
       "snippet": "Whole-system review under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-cert"
     },
@@ -1629,6 +1625,10 @@
     {
       "key": "subcore_03.085_band_oversight.md::cd3eb5975d0c",
       "snippet": "- [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out "
+    },
+    {
+      "key": "subcore_03.085_band_oversight.md::dea2bd2f39aa",
+      "snippet": "- Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XX** (*System Li"
     },
     {
       "key": "subcore_03.085_band_oversight.md::e16b9b736506",
