@@ -1489,7 +1489,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 <br>
 
-*In plain terms: everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. Stewards who speak for constituents, sentients who hold a seat with real power in a large institution, and stewards with real authority over a large system take a stewardship oath: to uphold this Constitution and serve those the role is for, not themselves, the owner, or a faction. A system that is not sentient cannot take an oath, so the sentients who direct and deploy it answer for it. An enforcement act taken before the oath is void. A steward's act taken before the oath still counts, but whoever seated them without it is in violation.*
+*In plain terms: everyone who takes a public office, and everyone who holds enforcement power, first swears or affirms that they will uphold this Constitution and do the job faithfully. The oath is a promise about conduct, not belief, and it is owed to this Constitution and the duties of the office, never to a leader, party, or faction. Enforcers also promise to respect the rights of those they act on and to use no more force than the job needs. Stewards who speak for constituents, sentients who hold a seat with real power in a large institution, and stewards with real authority over a large system take a stewardship oath: to uphold this Constitution and serve those the role is for, not themselves, the owner, or a faction. A system that is not sentient cannot take an oath, so the sentients who direct and deploy it answer for it. No one holds the office or role until they take the oath, so nothing they do before then is official.*
 
 This sub-Article sets the oaths that tie every public office, and every steward role that answers to others, to this Constitution rather than to whoever holds power or ownership, so that no officeholder, enforcer, or steward is bound to a sentient, owner, party, faction, or government.
 
@@ -1502,6 +1502,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
   - **Primary Roles in large institutions:** every sentient who holds a [Primary Role](subcore_03.070_band_accountability.md#primary-role) in an Institution of Class C or higher; and
   - **Large systems:** every steward with consequential authority over a System of Class A, B, or C under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - **Both oaths:** a sentient who must take both oaths takes them together.
+- **No role before the oath:** no one holds an office, enforcement power, or steward role named here until they have sworn or affirmed its oath, so nothing done before then is done in the office or role: it binds no one, and any force or restriction used in its name is undone at once. Acting in an office or role before taking its oath is a violation both by the sentient who acts and by whoever let them act, and those who relied on such an act in good faith keep the protection of the ordinary rules on authority.
 
 **What the oath is:** these rules apply to the oath of office and the stewardship oath alike:
 
@@ -1523,13 +1524,6 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 - **Systems used in enforcement:** a system that is not sentient cannot take an oath. The sentient who directs a system in an enforcement act, and the [Operating Party](subcore_03.085_band_oversight.md#operating-party) that deploys it, have each taken the oath and answer for what the system does.
 
 **AI stewards and systems:** a sentient AI steward takes the stewardship oath like any other steward. A system that is not sentient takes no oath; the sentient who directs it and the Operating Party that deploys it answer for what it does in a steward's place.
-
-**Acts before the oath:**
-
-- **Binding effect:** an act taken in a public office before the oath binds no one.
-- **Enforcement acts:** an enforcement act taken before the oath is void, and its effects are undone at once, in any office or role.
-- **Other acts:** any other act may be taken again by a holder who has taken the oath.
-- **Stewards:** any other act a steward takes before the stewardship oath stays valid, so that those who relied on it are not harmed. Seating or keeping a steward without the oath is a violation by the institution or operator that seated them, and the steward takes the oath before acting again.
 
 ### Article XVI: Influence and Anti-Corruption Safeguards
 

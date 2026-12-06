@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T07:41:54+00:00",
+  "generated_at": "2026-12-06T07:51:34+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -318,9 +318,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1767,
+      "total_lines": 1761,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1767,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1761,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":103,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":104,"line_end":452,"anchor":null},
@@ -342,16 +342,16 @@
         {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1143,"line_end":1196,"anchor":null},
         {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1197,"line_end":1241,"anchor":null},
         {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1242,"line_end":1283,"anchor":null},
-        {"header":"Article XV: Non-Capture and Integrity of Office","level":3,"line_start":1284,"line_end":1533,"anchor":null},
+        {"header":"Article XV: Non-Capture and Integrity of Office","level":3,"line_start":1284,"line_end":1527,"anchor":null},
         {"header":"Article XV-A: Non-Capture Structure","level":4,"line_start":1341,"line_end":1403,"anchor":null},
         {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1404,"line_end":1435,"anchor":null},
         {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1436,"line_end":1466,"anchor":null},
-        {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1467,"line_end":1533,"anchor":null},
-        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1534,"line_end":1767,"anchor":null},
-        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1590,"line_end":1669,"anchor":null},
-        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1670,"line_end":1700,"anchor":null},
-        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1701,"line_end":1723,"anchor":null},
-        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1724,"line_end":1767,"anchor":null}
+        {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1467,"line_end":1527,"anchor":null},
+        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1528,"line_end":1761,"anchor":null},
+        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1584,"line_end":1663,"anchor":null},
+        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1664,"line_end":1694,"anchor":null},
+        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1695,"line_end":1717,"anchor":null},
+        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1718,"line_end":1761,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
