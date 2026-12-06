@@ -650,6 +650,34 @@
       "ordinal_name": "S7-F"
     },
     {
+      "old_id": "Subcore 7-G (new)",
+      "original_file": "subcore_07.070_public_audit_office.md",
+      "machine_id": "SUB-07070",
+      "display_id": "S7-G",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "S7-G",
+      "destination_file": "subcore_07.070_public_audit_office.md",
+      "status": "active",
+      "machine_number": "07070",
+      "layer_digit": "0",
+      "ordinal_name": "S7-G"
+    },
+    {
+      "old_id": "Subcore 7-H (new)",
+      "original_file": "subcore_07.080_public_tax_office.md",
+      "machine_id": "SUB-07080",
+      "display_id": "S7-H",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "S7-H",
+      "destination_file": "subcore_07.080_public_tax_office.md",
+      "status": "active",
+      "machine_number": "07080",
+      "layer_digit": "0",
+      "ordinal_name": "S7-H"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",

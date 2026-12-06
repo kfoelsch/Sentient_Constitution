@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **487** of **763** headings carry a gloss (64%).
+Coverage: **491** of **771** headings carry a gloss (64%).
 
 ## Contents
 
@@ -16,7 +16,7 @@ Coverage: **487** of **763** headings carry a gloss (64%).
 - [CHAPTER 02, PART B: THE CONTINUITY AIM](#chapter-02-part-b-the-continuity-aim) — `core_02.010_values_principles_continuity_aim.md` (17/18 glossed)
 - [CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT](#chapter-02-part-c-collision-resolution-and-the-override-limit) — `core_02.020_interaction_interpretation.md` (14/18 glossed)
 - [CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION](#chapter-02-part-d-constitutional-interpretation) — `core_02.030_constitutional_interpretation.md` (5/12 glossed)
-- [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (17/18 glossed)
+- [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/20 glossed)
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (20/27 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
@@ -36,8 +36,8 @@ Coverage: **487** of **763** headings carry a gloss (64%).
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
-- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (7/26 glossed)
-- [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (9/10 glossed)
+- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/27 glossed)
+- [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (10/15 glossed)
 - [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (8/9 glossed)
 - [CHAPTER TWENTY: SPECIAL ENFORCEMENT](#chapter-twenty-special-enforcement) — `core_20.000_special_enforcement.md` (6/10 glossed)
 - [CHAPTER TWENTY-ONE: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_21.000_governance.md` (15/32 glossed)
@@ -750,7 +750,7 @@ when one situation touches more than one incorporated how-to file — or when yo
 
 ## CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE
 
-Source file: [`core_02.040_stewardship_capacity_principles.md`](../../core_02.040_stewardship_capacity_principles.md) · 17/18 headings glossed
+Source file: [`core_02.040_stewardship_capacity_principles.md`](../../core_02.040_stewardship_capacity_principles.md) · 19/20 headings glossed
 
 #### 15. Stewardship in Depth
 
@@ -805,6 +805,18 @@ build processes so that independent steps can run side by side, instead of locki
 every step this Constitution asks anyone to take has a clock. If the rule that asks for the step names no time, a default window applies, so no required step can be left open-ended.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#156-default-window)
+
+##### 15.7 Missed Windows Escalate
+
+a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)
+
+##### 15.8 Emergency Reserve Roster
+
+when an institution is overwhelmed, the quickest help is often those who used to do the work. So institutions keep a list of former members in good standing who have agreed to be called in an emergency. Joining the list and answering a call are always voluntary, and those who come back are paid fairly and must still be fit for the work.
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster)
 
 #### 16. Consequential Stewardship: The Steward Role
 
@@ -3626,7 +3638,7 @@ when many **affected** **parties** share the same underlying harm pattern, forum
 
 ## CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT
 
-Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 7/26 headings glossed
+Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 8/27 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3772,6 +3784,12 @@ emergencies can justify temporary measures, but they must have a real clock, rea
 
 [Source](../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)
 
+##### 5.2 Escalation Chain, Capacity, and Emergency Succession
+
+when a body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared, and an emergency panel gives preliminary rulings until ordinary capacity returns and the matter is finally decided. The emergency is graded by the most urgent tier whose windows were missed, and the panel can act only up to that tier. The emergency also releases reserve funds, trains new reserve seat holders, and allows faster promotion of those who show the competence. Every deciding seat has a named line of successors, so someone can always rule.
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession)
+
 #### 6. Forum Support Before, during, and After Review — Oversight Architecture
 
 forums need help before a case exists, while deciding, and after — inspectors and forensics build an explainable record; they do not become a second merits forum.
@@ -3780,7 +3798,7 @@ forums need help before a case exists, while deciding, and after — inspectors 
 
 ## CHAPTER EIGHTEEN: ASSEMBLIES
 
-Source file: [`core_18.000_assemblies.md`](../../core_18.000_assemblies.md) · 9/10 headings glossed
+Source file: [`core_18.000_assemblies.md`](../../core_18.000_assemblies.md) · 10/15 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3835,6 +3853,36 @@ an emergency must be one of the named types. Each type unlocks only its own powe
 no assembly can vote away rights, keep itself in power, or pay itself more this term.
 
 [Source](../../core_18.000_assemblies.md#9-limits-on-every-assembly)
+
+#### 10. Members' Pay
+
+assembly members are paid well, so that a bribe is less tempting. Half of their pay comes in public bonds they must hold for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.
+
+[Source](../../core_18.000_assemblies.md#10-members-pay)
+
+##### 10.1 The Three Parts
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#101-the-three-parts)
+
+##### 10.2 The Bond Part
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#102-the-bond-part)
+
+##### 10.3 The Outcome Part
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#103-the-outcome-part)
+
+##### 10.4 Balancing the Stake
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#104-balancing-the-stake)
 
 ## CHAPTER NINETEEN: ENFORCEMENT
 

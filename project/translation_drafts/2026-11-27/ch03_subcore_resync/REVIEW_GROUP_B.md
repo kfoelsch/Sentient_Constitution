@@ -75,3 +75,53 @@ Added separate staging translations of pinned source §§1–2 to the six Group-
 ### Additive translation of pinned Subcore 3-C §§1–2 — Group B
 
 Added separate staging translations of pinned source §§1–2 to the six Group-B Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each block records source commit `da1576d8d`, SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`, and source anchors `purpose-role-and-scope` and `why-the-burden-of-proof-exists`. Additions precede the legacy §1 marker; all legacy text remains unchanged. The remainder of each draft is unreconciled, and all new text remains AI-assisted, unreviewed, and draft-only. Preflight passed after the `id`, `ja`, `ko`, `mr`, and `pt` locale edits. The individual `ru`-specific preflight was interrupted because it was unusually slow; the final preflight over the complete set passed (92/92).
+
+
+### Additive translation of pinned Subcore 3-C §3 — Group B
+
+Added a staging translation of pinned source §3, “Exclusive Enforcement and Burden Allocation,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#3-exclusive-enforcement-and-burden-allocation`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The new passage preserves the five-step burden/evidence pipeline and remains a separately labeled staging block; existing legacy text, headings, and links are unchanged. The additions are AI-assisted, unreviewed, and not synchronization-ready. Forward references to current-source §§4–7 and full-file reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §4 — Group B
+
+Added a staging translation of pinned source §4, “Definition Traceability Requirement,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#4-definition-traceability-requirement`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The new text covers the source traceability rule and its O/M/A/C path while preserving the existing legacy body and links. These are separate staging blocks, not integrated replacements; they remain AI-assisted, unreviewed, and not synchronization-ready. Current §§5–8 and destination-aware link reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §5 — Group B
+
+Added a staging translation of pinned source §5, “Observability of Traceability Requirement,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each block records the source anchor `#5-observability-of-traceability-requirement`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The additions cover observability and access requirements and preserve the existing legacy text. They are unintegrated staging blocks, AI-assisted, unreviewed, and not synchronization-ready. Current §§6–8 and destination-aware link reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §6 — Group B
+
+Added a staging translation of pinned source §6, “Security-Constrained Observability and Verification Rule,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records the source anchor `#6-security-constrained-observability-and-verification-rule`, base commit `da1576d8d`, and source SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The additions preserve the legacy body and source link destinations; they remain separately labeled staging blocks, AI-assisted, unreviewed, and not synchronization-ready. Current §§7–8 and destination-aware link reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §7 — Group B
+
+Added a staging translation of pinned source §7, “Compliance Evidence Standard,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#7-compliance-evidence-standard`, base commit `da1576d8d`, and SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The additions retain the source evidence rules and links while leaving legacy content untouched. They remain unintegrated staging text, AI-assisted, unreviewed, and not synchronization-ready. Current §8 and destination-aware link reconciliation remain outstanding.
+
+
+### Additive translation of pinned Subcore 3-C §8 — Group B
+
+Added a staging translation of pinned source §8, “Relationship to System Alignment Certification,” to the six Subcore 3-C drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#8-relationship-to-system-alignment-certification`, base commit `da1576d8d`, and SHA-256 `32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a`. The additions preserve legacy content and are separately labeled as AI-assisted, unintegrated, unreviewed staging text, not ready for synchronization. This completes additive draft coverage of current source §§1–8 for this six-locale pair only; it does not reconcile the legacy body, headings, links, or directory, and it is not a fidelity or fluent review.
+
+
+### Additive translation of pinned Chapter Three definitions-home §1 — Group B
+
+Added a staging translation of pinned `core_03.000_definitions_home.md` §1, “Purpose, Role, and Scope,” to the six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records source anchor `#1-purpose-role-and-scope`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. The additions precede the existing §2 staging block and preserve the legacy body. They remain AI-assisted, unreviewed, partial staging text, not ready for synchronization; current §§3–7, the legacy body, headings, links, and destination-aware reconciliation remain outstanding.
+
+
+### Additive translation of pinned Chapter Three definitions-home §3 — Group B
+
+A staging translation of pinned `core_03.000_definitions_home.md` §3, “Independent Definitions,” including §3.1 and its children, is now present in all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records anchor `#3-independent-definitions`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. Legacy content remains unchanged. The source passage's “six parts” wording is retained as written although it lists five bullets. These additions are partial staging text, AI-assisted, unreviewed, and not ready for synchronization; current §§4–7 and whole-file reconciliation remain outstanding.
+
+
+### Additive translation of pinned Chapter Three definitions-home §4 — Group B
+
+Added a staging translation of pinned `core_03.000_definitions_home.md` §4, “Dependent-Cluster Rules,” to all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records anchor `#4-dependent-cluster-rules`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`; the §4.1 and §4.2 child anchors are included. Legacy text remains untouched. These are partial, AI-assisted, unreviewed staging blocks and not synchronization-ready; current §§5–7, the legacy body, headings, and links remain unreconciled.
+
+
+### Additive translation of pinned Chapter Three definitions-home §5 — Group B
+
+Added a staging translation of pinned `core_03.000_definitions_home.md` §5, “How Definitions and Proof Work,” to all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records anchor `#5-how-definitions-and-proof-work`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. Legacy text remains untouched. These are partial, AI-assisted, unreviewed staging blocks, not ready for synchronization; current §§6–7, the legacy body, headings, and links remain unreconciled.

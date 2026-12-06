@@ -247,7 +247,7 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 No assembly, executive, or revenue office may:
 
 - **Acting without authority:**
-  - **Tax without a general rule:** levy a tax, or set or change a rate, base, or tax break, other than by the assembly's general rule. An executive may not be given power to set rates.
+  - **Tax without a general rule:** levy a tax, or set or change a rate, base, or tax break, other than by the assembly's general rule. An executive may not be given power to set rates. A standby tax schedule under [Subcore 7-H §7.4 The Standby Tax Schedule](subcore_07.080_public_tax_office.md#74-the-standby-tax-schedule) is a general rule, and the office that switches it on sets no rate. Its notice may be served in advance, as [Subcore 7-H §7.3 Early Warning](subcore_07.080_public_tax_office.md#73-early-warning) provides.
   - **Tax outside its tier:** tax a matter outside the tier's published matters under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers).
   - **Tax in an emergency without a rule:** an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) does not unlock any power to tax.
   - **Tax backward:** impose a new tax, a higher rate, or a narrower tax break on income, transactions, or holdings from before the rule was enacted. A change that only lowers tax may apply backward.
@@ -369,7 +369,7 @@ Collection is limited by these rules:
 The work of taxation is split under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):
 
 - the assembly sets the rules;
-- the revenue office assesses and collects;
+- the revenue office, which is the [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), assesses and collects;
 - a **taxpayer advocate**, independent of the revenue office, helps taxpayers with problems the office has not resolved and reports each year to the assembly on the most serious ones; and
 - appeals go to a forum under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), never to the official who made the assessment.
 

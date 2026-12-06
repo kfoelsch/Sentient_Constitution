@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of pinned current source §1. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="1-purpose-role-and-scope"></a>
+### Adição de staging — §1 Finalidade, papel e escopo
+
+*Em termos simples: este capítulo é o dicionário. Cada termo definido tem um único lugar oficial; os capítulos seguintes aplicam esses termos, não os redefinem às escondidas.*
+
+**Finalidade:** O Capítulo Três responde o que significa cada termo fundamental — inclusive a Pilha de Autoridade e Hierarquia Interna e o Corpus — e onde fica seu único lugar oficial (**seção 2**).
+
+**Papel:** O capítulo é a camada de nomenclatura da pilha de definições e contém os termos sobre os quais as demais camadas trabalham:
+
+- O subcore do capítulo fornece a mecânica, que este capítulo toma como fixa:
+  - [Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) diz como cada definição é estruturada;
+  - [Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) diz o que significa não cumprir uma definição aplicável; e
+  - [Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) diz quem deve provar a conformidade e como.
+- Os Subcores 3-D a 3-O contêm integralmente todas as definições: um arquivo de ápice para cada objetivo e perna (3-D a 3-I), e um arquivo de faixa para cada faixa (3-J a 3-O), relacionados na [bússola](../../core_03.000_definitions_home.md#6-compass-and-definition-map). Este capítulo é a visão geral.
+- Os capítulos posteriores e os textos de implementação aplicam os termos do Capítulo Três conforme a regra da **seção 2**.
+- O [Capítulo Quatro](../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) contém o Piso de Direitos. Leia-o para conhecer os direitos e depois volte a este capítulo para a precisão dos termos na interpretação, auditoria e adjudicação.
+
+Duas regras determinam como outro capítulo satisfaz uma definição do Capítulo Três depois de invocá-la:
+
+- uma definição independente, uma vez invocada, é satisfeita por inteiro em suas partes Ontológica, de Mensuração, de Avaliação e de Conformidade (**seção 3**); e
+- os membros de um agrupamento dependente são satisfeitos em conjunto, e nenhum membro serve de atalho para os demais (**seção 4**).
+
+**Escopo do capítulo:** O capítulo abrange:
+
+- o lugar canônico e a regra contra duplicação (**seção 2**);
+- as regras para definições independentes (**seção 3**) e para agrupamentos dependentes (**seção 4**);
+- como definições e prova se articulam, resumido em uma linha para cada garantia, com as regras completas nos arquivos de subcore do capítulo (**seção 5**);
+- a bússola e o mapa de definições, com seu diretório alfabético que indica onde cada definição se encontra (**seção 6**); e
+- duas definições completas — uma independente e um agrupamento dependente — apresentadas como exemplos integrais da estrutura de cada definição (**seção 7**, que encerra o capítulo).
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### Adição de staging — §2 Por que as definições têm um único lugar oficial
@@ -32,6 +65,116 @@ Três regras mantêm cada termo definido em um só lugar:
 - O texto de implementação incorporado só pode aplicar um termo canônico apontando de volta para esse lugar e declarando critérios, procedimentos, classificações, controles ou condições próprios da camada dentro do escopo que lhe foi atribuído.
   - Se esse texto usar um rótulo local ou uma abreviação, deve dizê-lo claramente. Essa formulação local não é uma nova definição. Só se torna oficial quando o lugar canônico do termo é emendado para incluí-la.
 - Se uma formulação fora do lugar canônico parecer ampliar, estreitar, substituir ou concorrer com a definição canônica, prevalece a definição canônica. Quando possível, leia a formulação externa como detalhe de implementação. Se isso não for possível, a formulação concorrente não se aplica na medida do conflito.
+
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### Adição de staging — §3 Definições independentes
+
+*Em termos simples: as definições independentes são blocos reutilizáveis. Elas se sustentam por si, a menos que um agrupamento exija que sejam cumpridas em conjunto.*
+
+As Definições independentes são blocos semânticos reutilizáveis que podem ser invocados em várias definições. Elas definem construtos compartilhados de ontologia, medição, avaliação e conformidade. Aplique-as sempre que forem materialmente relevantes para a conduta do sistema, os resultados, o escopo da avaliação ou a determinação de conformidade.
+
+Definições independentes e semindependentes não exigem cumprimento conjunto com outras definições, a menos que uma definição de agrupamento dependente o exija explicitamente ([seção 4 — Regras de agrupamentos dependentes](#4-dependent-cluster-rules)). [§3.1 Invocação, cumprimento e conformidade](#31-invocation-satisfaction-and-compliance) aplica-se sempre que uma Definição independente for invocada.
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 Invocação, cumprimento e conformidade
+
+*Em termos simples: quando uma definição independente se aplica, ela deve ser invocada, rastreada e cumprida por inteiro — sem escolher apenas as partes convenientes.*
+
+Esta subseção tem seis partes:
+
+- [§3.1.1 Invocação obrigatória](#311-required-invocation);
+- [§3.1.2 Rastreabilidade das definições invocadas](#312-traceability-of-invoked-definitions);
+- [§3.1.3 Cumprimento integral](#313-full-satisfaction);
+- [§3.1.4 Consistência com outras definições](#314-consistency-with-other-definitions); e
+- [§3.1.5 Invocação seletiva e fragmentação são evasão](#315-selective-invocation-and-fragmentation-are-evasion).
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 Invocação obrigatória
+
+*Em termos simples: se uma definição for relevante para o caso, ela precisa ser usada.*
+
+Quando uma Definição independente tiver relevância material para uma decisão de conformidade, essa decisão deve usar a definição e aplicá-la corretamente. Uma decisão de conformidade que deixe de fora tal definição, ou a aplique incorretamente, não é válida.
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 Rastreabilidade das definições invocadas
+
+*Em termos simples: cada definição usada em uma avaliação deve ser rastreável, parte por parte, ao que o sistema realmente faz.*
+
+Todas as Definições independentes invocadas na avaliação do sistema devem aparecer explicitamente nos mapeamentos de Rastreabilidade de Definições ([Subcore 3-C §4 — Requisito de rastreabilidade de definições](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)). Esses mapeamentos devem incluir cada componente da definição:
+
+- Ontológico (O);
+- Medição (M);
+- Avaliação (A); e
+- Conformidade (C).
+
+Para cada Definição independente invocada, o mapeamento de rastreabilidade deve mostrar como ela se conecta ao que se pode observar o sistema fazer e à conformidade do sistema. Deve fazê-lo para o sistema como ele realmente opera, com todas as suas funções, e não para uma versão reduzida ou apenas de teste.
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 Cumprimento integral
+
+*Em termos simples: cumprir parte de uma definição não significa cumpri-la.*
+
+Uma vez invocada uma Definição independente, o sistema deve cumprir todas as quatro partes: o que o termo é (O), como é medido (M), como é avaliado (A) e o que deve ser verdadeiro na prática (C). As partes são cumpridas em conjunto, conforme exige [Subcore 3-A §3 — Componentes da definição e satisfação conjunta](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction). Cumprir apenas algumas partes, ou aplicar apenas as que convêm, é não conformidade.
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 Consistência com outras definições
+
+*Em termos simples: uma definição é lida em conjunto com as demais que se aplicam ao mesmo sistema, ao mesmo tempo e nas mesmas condições.*
+
+Uma Definição independente se sustenta por si, mas não é aplicada isoladamente. Ela deve ser consistente com todas as outras definições aplicáveis ao mesmo sistema, avaliadas sobre as mesmas funções, nas mesmas condições de avaliação e no mesmo momento. [Subcore 3-B §3 — Integridade das definições e restrições contra evasão](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) e [§4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) exigem isso.
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 Invocação seletiva e fragmentação são evasão
+
+*Em termos simples: escolher quais definições usar para obter uma resposta mais favorável é evasão. Dividir um sistema em partes para que cada uma passe enquanto o todo falha também é evasão.*
+
+A invocação seletiva, a omissão de definições materialmente relevantes e a aplicação que altere, enfraqueça ou contorne a determinação de conformidade constituem evasão. Também constitui evasão usar Definições independentes para fragmentar, isolar ou redistribuir a conformidade de modo a impedir a avaliação do sistema completo nas condições de avaliação exigidas. [Subcore 3-B §3 — Integridade das definições e restrições contra evasão](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) e [§4 — Não conformidade decorrente do comportamento observável do sistema](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) regem essa conduta.
+
+---
+
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### Adição de staging — §4 Regras para agrupamentos dependentes
+
+*Em termos simples: os membros de um agrupamento devem ser lidos e cumpridos em conjunto — nenhum deles é um atalho individual para evitar requisitos conjuntos.*
+
+Um **agrupamento dependente** é um grupo de definições que devem ser cumpridas em conjunto, dentro do escopo declarado por cada agrupamento. [§4.1 Invocação e cumprimento conjuntos](#41-joint-invocation-and-satisfaction) e [§4.2 Interação com definições independentes e contexto integral](#42-standalone-definitions-interaction-and-full-context) aplicam-se a todos os agrupamentos. Os agrupamentos dependentes **Def.O1–Def.I1** ficam nos arquivos das faixas constitucionais — consulte [Agrupamentos A–Z](#clusters-a-z) e a [bússola](#6-compass-and-definition-map).
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+#### 4.1 Invocação e cumprimento conjuntos
+
+Se uma definição — ou qualquer parte dela — pertencer a um agrupamento dependente, não poderá ser aplicada, cumprida ou avaliada isoladamente. Quando os membros do agrupamento forem partes de um único requisito, todos deverão ser cumpridos. Cumprir apenas alguns deles não é conformidade.
+
+Esta é a versão para agrupamentos do [Princípio Antissegmentação](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle): um requisito não pode ser dividido em partes para que apenas as partes convenientes sejam cumpridas.
+
+Cada agrupamento mostra como isso se aplica a ele em uma nota breve chamada **Anticontorno**. Essa nota:
+- identifica as partes do agrupamento, chamadas de *compartimentos*;
+- identifica os deveres que essas partes protegem; e
+- termina com um link para o Princípio Antissegmentação.
+
+A nota não repete esta regra, pois ela já se aplica a todos os agrupamentos.
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+#### 4.2 Interação com definições independentes e contexto integral
+
+Uma definição que pertença a um agrupamento dependente continua vinculada a ele, mesmo que seja rotulada como Independente ou Semindependente. Quando o agrupamento se aplicar, todos os seus membros deverão ser cumpridos em conjunto, no contexto integral do mundo real do sistema. Nenhum membro poderá ser separado, rotulado de novo ou aplicado isoladamente de modo a alterar a conformidade do sistema.
+
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### Adição de staging — §5 Como as definições e a prova funcionam
+
+*Em termos simples: uma palavra nesta Constituição deve ter um significado que possa ser verificado; ninguém pode vencer mantendo a palavra e frustrando seu propósito; e quem afirma estar em conformidade deve prová-la. As regras completas estão nos três arquivos de subcore deste capítulo.*
+
+Estas garantias valem para toda definição e toda afirmação de conformidade nos termos desta Constituição:
+
+- **Toda definição pode ser verificada:** cada definição diz o que o termo significa, como é medido, como é avaliado e o que deve ocorrer na prática; os quatro componentes devem ser cumpridos no funcionamento real do sistema ([Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), *Estrutura das Definições*).
+- **Não se vence por evasão:** conservar as palavras de uma definição enquanto se frustra seu propósito — restringindo onde ela se aplica, dividindo um dano em partes pequenas demais para contar ou testando apenas onde o problema não existe — é descumpri-la ([Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), *Integridade das Definições*).
+- **Quem afirma conformidade deve prová-la:** o ônus da prova recai sobre quem afirma estar em conformidade, não sobre o sentiente afetado; a prova deve ser rastreável, aberta à inspeção e verificável por outras pessoas, mesmo quando a segurança limita como ou quando ela é mostrada ([Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification), *Ônus da Prova, Rastreabilidade e Verificação*).
+
+Cada arquivo de subcore contém a regra completa. Nenhum deles pode restringir uma regra desta seção.
+
+---
 
 <a id="chapter-five-foundational-definitions"></a>
 # CAPÍTULO CINCO: DEFINIÇÕES FUNDACIONAIS

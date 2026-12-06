@@ -1,0 +1,255 @@
+<a id="subcore-7-h-public-tax-office"></a>
+# SUBCORE 7-H: PUBLIC TAX OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-H**. It was added on 2026-12-06.
+>
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Tax Office*); [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
+> **Read with:** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+> **Downstream:** adopted implementation text that sets the fiscal year, the published measure of trend output and of a recession, the first standby tax schedule, and the division of the debt ceiling among tiers.
+
+</details>
+
+<br>
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling, the office at once switches on taxes the assembly chose in advance, on those most able to pay, until the books are back in surplus or the assembly puts its own measures in their place. It never sets a tax itself.*
+
+**Purpose:** The Public Tax Office makes sure that public revenue is collected fairly and forecast honestly, that the commitments this Constitution protects are paid first, and that public debt stays low enough to leave room to borrow in a crisis.
+
+**Role:** Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal forecasts**, and the **fiscal brake**. Where it sits:
+
+- **The revenue office:** it is the revenue office of [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), and assesses and collects the taxes the assembly enacts. It works under:
+  - the separate seats of Subcore 18-A §7.5 (*Separate Seats*); and
+  - the taxpayer rights of Subcore 18-A §9 (*Taxpayer Rights*).
+- **Not the taxing power:** only an assembly sets taxes, by general rule under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide). The office applies rules; it chooses no rate, base, or taxpayer.
+- **Certifies, does not verify itself:** the office certifies fiscal figures, and the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies those that carry a consequence.
+
+**Chapter scope:** The office:
+
+- assesses and collects tax (§4 *Revenue Administration*);
+- publishes independent revenue and debt forecasts and certifies fiscal figures (§5 *Forecasts and Certified Figures*);
+- pays protected commitments first when revenue falls short (§6 *Protected Commitments Paid First*);
+- runs the fiscal brake (§7 *The Debt Ceiling and the Fiscal Brake*);
+- works within firm limits on its power (§8 *Limits on Its Power*);
+- works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
+- keeps its methods public and can be challenged (§10 *Public Trail, Audit, and Challenge*).
+
+**Out of scope:** The office does not set rates, bases, tax breaks, or who pays; it does not adopt budgets, borrow, or choose spending; and it does not decide tax appeals, which go to a forum under Subcore 18-A §7.5 (*Separate Seats*).
+
+<a id="2-why-the-public-tax-office-exists"></a>
+### 2. Why the Public Tax Office Exists
+
+*In plain terms: debt that runs high in good times leaves nothing for bad times. Once a crisis starts, high debt can spiral quickly. An assembly that knows the brake switches on the moment debt passes the ceiling has every reason to act early.*
+
+An assembly decides taxes and spending, and that does not change. Without an independent revenue office and a brake on debt:
+
+- **Collection bends to politics:** a revenue office under the executive can favor friends and pursue opponents;
+- **Forecasts flatter:** a governing authority that forecasts its own revenue has a reason to expect too much;
+- **Protected commitments go unpaid:** when revenue falls short, the safeguards this Constitution funds, such as the floors of Independent Bodies and the emergency capacity reserves, are the easiest lines to delay;
+- **Debt leaves no room for a crisis:** debt that grows in ordinary times leaves too little room to borrow when a crisis comes, and high debt can spiral out of control once one starts; and
+- **The bill passes to those not yet here:** debt left unchecked is carried by later generations, who had no say in it.
+
+**Why a low ceiling:** the ceiling is not set where debt becomes dangerous. It is set far below that point, so that the room between the ceiling and real danger is there to borrow in an emergency.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling sees taxes it chose in advance switch on, in public;
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
+    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the polity keeps room to borrow in a crisis, and [Flourishing](core_00.000_preamble.md#flourishing), because protected commitments are paid and no one below the survival floor pays more;
+- Chapter Two principles:
+  - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
+  - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness);
+- Chapter Four Articles:
+  - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+*In plain terms: the office meets every test for an Independent Body. No one in it may be paid by results, and it answers to no executive.*
+
+The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+
+- **Not under the executive:** no executive or minister directs the office's assessments, collection, forecasts, or certified figures.
+- **No pay by results:** Subcore 18-A §5.1 (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.
+- **No stake:** no decision-maker or senior staff member may advise taxpayers on tax, or hold a [material stake](core_00.000_preamble.md#material-stake) in a firm that does, during their term and the cooling-off period of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- **Competency gate:** the gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
+- **No removal for a forecast:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A forecast or a certified figure that an assembly or executive dislikes is never a cause.
+
+<a id="4-revenue-administration"></a>
+### 4. Revenue Administration
+
+*In plain terms: the office collects the taxes the law sets, the same way for everyone, and keeps taxpayers' rights.*
+
+The office assesses and collects every tax an assembly enacts, under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*):
+
+- **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 18-A §5.1 (*Make secret deals*).
+- **Even enforcement:** it enforces under Subcore 18-A §7 (*Enforcement*), including the graduated response and the limits on collection.
+- **Taxpayer rights:** it publishes and keeps the rights of Subcore 18-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
+- **Ease of use:** it meets the duties of Subcore 18-A §6 (*Ease of Use*).
+- **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 18-A §8 (*Coordinated tiers*), and passes each tier its share.
+
+<a id="5-forecasts-and-certified-figures"></a>
+### 5. Forecasts and Certified Figures
+
+*In plain terms: before each budget, the office says how much revenue to expect and where debt is heading, and certifies the figures the brake turns on.*
+
+The office publishes these, each with its method and how sure it is:
+
+- **Revenue forecast:** before each budget is adopted, a forecast of revenue under the rules in force and under the draft budget.
+- **Debt path:** the forecast path of public debt against output, and of the cyclically adjusted balance, over at least the next budget and the medium term.
+- **Costing:** on request of any member of the assembly, the expected revenue of a draft tax rule under Subcore 18-A §8 (*Statements with the draft*).
+- **Certified figures:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
+
+**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. A figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
+
+<a id="6-protected-commitments-paid-first"></a>
+### 6. Protected Commitments Paid First
+
+*In plain terms: when there is not enough money for everything, the commitments this Constitution protects are paid before anything else.*
+
+The office pays revenue into the governing authority's accounts under the enacted budget. Where revenue falls short of what the budget commits, it pays in this order:
+
+1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
+2. **Protected floors:** the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*), and the funding of forums.
+3. **Emergency capacity reserves:** the reserves of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*).
+4. **Debt service:** interest and repayment due on public debt.
+5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
+
+**Shortfall reported:** the office publishes each shortfall, the lines reduced, and by how much. The governing authority must cover a shortfall in the first three lines within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and a failure is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
+
+<a id="7-the-debt-ceiling-and-the-fiscal-brake"></a>
+### 7. The Debt Ceiling and the Fiscal Brake
+
+*In plain terms: public debt has a ceiling. Well before debt reaches it, the office warns everyone, taxpayers included, which taxes will switch on. The moment debt passes it, taxes the assembly chose in advance switch on, step by step, until debt is back below four fifths of the ceiling with the books in surplus. The assembly can replace them at any time with measures of its own that do at least as much.*
+
+<a id="71-the-ceiling"></a>
+#### 7.1 The Ceiling
+
+The **debt ceiling** is **twenty-five percent** of trend output: an adopter's public debt may not pass one quarter of the output its economy produces in a normal year.
+
+- **Lower, never higher:** an adopter may set a lower ceiling in its implementation text. No adopter, assembly, or office may set a higher one.
+- **All tiers together:** the ceiling applies to the public debt of all tiers of an adopter together. Implementation text divides it among the tiers that borrow, and a tier that passes its share has passed the ceiling for its own budget.
+- **The purpose:** the room between the ceiling and the debt at which a crisis becomes dangerous is kept for borrowing in an emergency, not for ordinary spending.
+
+<a id="72-how-debt-is-measured"></a>
+#### 7.2 How Debt Is Measured
+
+The office certifies these figures at the close of each fiscal year, on a method it publishes in advance:
+
+- **Public debt:** the gross debt of the governing authorities of every tier, including debt held through bodies they control and commitments that work like debt.
+- **Trend output:** the output the economy produces in a normal year, so that a recession alone does not push debt over the ceiling, and a boom alone does not hide it.
+- **Cyclically adjusted balance:** revenue minus spending, after removing the effect of the economy running above or below trend.
+
+<a id="73-early-warning"></a>
+#### 7.3 Early Warning
+
+The office publishes an **early warning** when both of these hold:
+
+- **Close to the ceiling:** certified public debt has reached four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and
+- **Heading over it:** its debt path under §5 (*Forecasts and Certified Figures*) shows debt passing the ceiling under the rules and budget in force.
+
+The warning names the year in which debt is forecast to pass the ceiling, the standby steps that would switch on, and how large a measure would avoid them. With it:
+
+- **Notice to taxpayers:** the office serves on taxpayers, in public and widely, the tax notice of Subcore 18-A §8 (*Notice before effect*) for those steps. The notice names each step, who it would fall on, and the forecast date, and states that the steps take effect when debt passes the ceiling unless the assembly acts first.
+- **Kept current:** the office renews the notice at each forecast update, and withdraws it once the forecast no longer shows debt passing the ceiling.
+- **The assembly answers:** each assembly that borrows answers the warning in public before it adopts its next budget.
+
+<a id="74-the-standby-tax-schedule"></a>
+#### 7.4 The Standby Tax Schedule
+
+Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 18-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section provides. It must meet these terms:
+
+- **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 18-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable. An increase in the fourth group falls only on income or spending above a published threshold, set so that sentients with lower incomes pay no more. No step uses a source in the last group.
+- **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 18-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
+- **Every test met:** each step passes the tests of Subcore 18-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 18-A §5 (*Barred Tax Policies*).
+- **Enough steps:** the schedule as a whole must be able to bring the cyclically adjusted balance into surplus from any deficit the office has forecast in the last five fiscal years.
+- **Never none:** an adopter's implementation text includes a first standby schedule from incorporation. An assembly may replace its schedule, but never leave itself without one.
+
+<a id="75-switching-on-and-off"></a>
+#### 7.5 Switching On and Off
+
+The office applies the schedule as written, without discretion:
+
+- **On at once:** when certified public debt passes the ceiling, the office publishes a **ceiling notice** and, with it, switches on the steps needed to bring the forecast cyclically adjusted balance into surplus, lowest-numbered first. No window for the assembly comes first. Where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice. Otherwise they take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends, counted from the first notice of them.
+- **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
+- **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), or both. Where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
+- **Off:** the steps still on switch off only once both of these are certified: public debt is back below four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and the office's forecast shows a cyclically adjusted surplus continuing over its debt path without any of the standby steps still on, so that the surplus does not depend on them. They then switch off in reverse order, one at each certification, so that no cliff follows. If either condition fails again before all are off, the rest stay on.
+
+<a id="76-pause-in-an-emergency-or-recession"></a>
+#### 7.6 Pause in an Emergency or Recession
+
+The brake pauses, and no step switches on, while either of these holds:
+
+- **Declared emergency:** an emergency declared under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
+- **Recession:** output below trend by more than the published measure, certified by the office and verified by the Public Audit Office.
+
+During a pause:
+
+- **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
+- **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
+- **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
+
+<a id="77-what-the-brake-never-does"></a>
+#### 7.7 What the Brake Never Does
+
+To meet the ceiling or the surplus, no assembly, executive, or office may:
+
+- reduce the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor of [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
+- reduce the protected funding floors or reserves of Independent Bodies or forums, or the emergency capacity reserves; or
+- default on public debt without a general rule of the assembly.
+
+<a id="8-limits-on-its-power"></a>
+### 8. Limits on Its Power
+
+*In plain terms: the office collects, forecasts, and pays in order. It does not decide what is taxed or spent.*
+
+**What it cannot do:**
+
+- **No taxing power:** it sets no rate, base, tax break, threshold, or taxpayer. It switches on only steps the assembly enacted, in the order enacted.
+- **No spending power:** it does not adopt or amend a budget, choose spending, or borrow.
+- **No cases:** it does not decide tax appeals or whether a violation took place.
+
+**How it must work:**
+
+- **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 18-A §9 (*To privacy*) and Chapter Seven §3 (*Information handling and privacy*).
+- **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
+
+<a id="9-working-with-the-other-offices"></a>
+### 9. Working with the Other Offices
+
+*In plain terms: the Public Audit Office checks this office's figures, and the Public Stewardship Office watches what debt leaves for the future. None is under another.*
+
+The office works with the other bodies as follows:
+
+- **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+- **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) on obligations to the future.
+- **The Public Policy Office:** the office's costings are available to [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) evaluations of tax rules.
+- **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
+
+<a id="10-public-trail-audit-and-challenge"></a>
+### 10. Public Trail, Audit, and Challenge
+
+*In plain terms: the office shows its methods, is audited by others, and can be challenged by anyone its work affects.*
+
+**Published:** the office publishes its forecasting and certification methods before it uses them, each forecast and certified figure, each early warning, each ceiling notice, each step switched on or off, each shortfall and the lines reduced, and each pause, subject to Subcore 18-A §9 (*To privacy*).
+
+**Yearly report:** it reports each year on revenue collected, the cost of collection and of complying, the accuracy of its past forecasts, and the state of the brake.
+
+**Audit:** its methods and figures are audited under Chapter Seven §3 (*Audit and challenge*), and its certified figures are verified by the Public Audit Office.
+
+**Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it under Chapter Seven §3 (*Audit and challenge*) before a forum that is not the office. A step stays in effect during the challenge unless the forum orders otherwise.
+
+**Scaling:** a small adopter may share a Public Tax Office with other adopters under Chapter Seven §3 (*Scaling*), keeping each adopter's ceiling, schedule, and taxpayer rights separate.
+
+---
+
+**Previous file:** [subcore_07.070_public_audit_office.md](subcore_07.070_public_audit_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)

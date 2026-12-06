@@ -73,7 +73,8 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
   - [§15.4 Document at action](#154-document-at-action) (*the act makes its own Act Record*) ·
   - [§15.5 Automation](#155-automation) (*routine determinate steps done by the system; independent steps run in parallel where no one is unduly burdened*) ·
   - [§15.6 Default window](#156-default-window) (*a required step with no window of its own is still timed*) ·
-  - [§15.7 Missed windows escalate](#157-missed-windows-escalate) (*a missed window never ends a protection or grants an approval; it escalates, and those responsible answer for it*).
+  - [§15.7 Missed windows escalate](#157-missed-windows-escalate) (*a missed window never ends a protection or grants an approval; it escalates, and those responsible answer for it*) ·
+  - [§15.8 Emergency reserve roster](#158-emergency-reserve-roster) (*former members in good standing who agree to be called in an emergency*).
 - Read with:
   - [§16 Consequential Stewardship](#16-consequential-stewardship-the-steward-role) (*the steward role itself — promoted to its own section; carries Pillar 1's hands-on operation, maintenance, oversight, and improvement duties, plus
   - [§16.1](#161-shared-stewardship-standard),
@@ -691,21 +692,24 @@ This principle does not:
 
 <br>
 
-*In plain terms: a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing.*
+*In plain terms: a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.*
 
 **Missed windows escalate** is the rule that a body's failure to act on time is a failure to be corrected, never a decision. It binds every body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
 
 **What a missed window never does:**
 
 - **Ends no protection:** missing the window for a review, finding, or renewal never ends a requirement, protection, or duty that exists to protect sentients from harm, and never lowers it.
-- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves.
+- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves. The one exception is a second miss on a go-ahead that a sentient is waiting for, as *When a sentient waits for a go-ahead* below provides.
 
 **What follows instead:**
 
 - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the review, finding, or decision is made, unless the backup below decides otherwise.
-- **Escalated at once:** the matter goes to the backup that the governing rule names. Where it names none, it goes to the backup forum under [Chapter Seventeen §5 Backup Routing under the Anti-Self-Judging Rule](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup begins within the Tier A intake target and finishes within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), unless the governing rule sets a window for it. The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
+- **Escalated at once:** the matter goes to the backup that the governing rule names. Where it names none, it goes to the backup forum under [Chapter Seventeen §5 Backup Routing under the Anti-Self-Judging Rule](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
+- **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goes on to the next backup in the published chain of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), and so on until a final ruling is made. Each backup begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets a window for it.
+- **Only to a backup that can take it:** a backup that is over capacity by its published measure is skipped, and the matter goes to the next backup in the chain that has capacity, never to a lower or less independent one. No party chooses. Where no backup has capacity, an emergency is declared automatically to restore it, under the same chain. Its emergency panel gives only preliminary rulings, only on matters as urgent as the emergency's tier or less, and the ordinary body gives the final ruling when capacity returns.
+- **Someone can always rule:** every body that decides matters publishes, in advance, a line of successors for each deciding seat, for use in an emergency, under the same chain.
 - **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any body that oversees the late one, may send the matter to the backup.
-- **Published:** each missed window is logged as a defect of the body that missed it, with its reasons, and published.
+- **Published:** each missed window is logged as a defect of the body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies them.
 - **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the body and for the role holders responsible for the miss:
   - the violation is assessed on their standing under [Chapter Ten](core_10.000_standing_assessment.md#chapter-ten-standing-assessment) (*Standing Assessment*), with neglect treated as a real duty failure under [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect);
   - a lock may follow under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks);
@@ -714,16 +718,79 @@ This principle does not:
 - **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
 - **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
 
+**When a sentient waits for a go-ahead:** where a sentient may not act until a body gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
+
+- **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahead until the backup has decided or its window has ended.
+- **Second miss, the sentient may go ahead:** if the backup also misses its window, the go-ahead is given by default, with the interim protection and reliance limits the governing rule provides.
+- **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the matter goes first to the emergency panel of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), and the sentient waits for its preliminary ruling. The go-ahead is given by default only if the panel also misses its window. A matter credibly shown to risk Irreversible Harm or catastrophic harm always waits for a ruling.
+- **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
+- **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body and by the backup, each of which must show it took reasonable care. Where neglect or other misconduct is found, it weighs more heavily on the standing of the bodies and role holders responsible than a first miss does, and may support a lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), including on the role holder's authority to decide such matters.
+- **Grave risk never clears by default:** where the matter is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm, a second miss does not give the go-ahead. It escalates again, to the Integrity Forum, and the sentient waits for its decision.
+
 **Windows that protect a sentient:** some windows exist so that delay cannot be used against a sentient. These keep their effect when a body misses them, and the miss is still escalated, published, and answered for as above:
 
 - **Measures against a named sentient:** an Interim Hold, an emergency measure, or another restriction placed on a named sentient before a decision about them ends when its window ends, as its governing rule provides.
-- **Extraordinary powers:** an emergency declaration, an emergency substitution, or another power that lapses unless confirmed or renewed lapses on time, because silence never approves.
-- **Delay is not a ban:** where a rule lets a sentient go ahead when a body misses its window, so that delay cannot become a refusal, the sentient may go ahead. Silence still does not clear what is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm.
+- **Extraordinary powers:** an emergency declaration, an emergency substitution, or another power that lapses unless confirmed or renewed lapses on time, because silence never approves. A capacity emergency is the exception: it is declared automatically, needs no confirmation, and ends when capacity is restored.
 
 This principle does not:
 
 - **Freeze a restriction for good:** a requirement that stays in force after a missed review is still bound by [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). The escalated review decides it, and any sentient bound by it may challenge it meanwhile.
 - **Lengthen a window:** it adds no time to any window, and a body that misses one gains nothing by it.
+
+<a id="158-emergency-reserve-roster"></a>
+#### 15.8 Emergency Reserve Roster
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§15.2 Institutional Development](#152-institutional-development) (*keeping competence from walking out the door*); [§15.7 Missed Windows Escalate](#157-missed-windows-escalate) (*someone can always rule*).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **timeliness** leg (capacity exists when it is needed);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (competence stays within reach);
+  - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- Downstream: [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*emergency succession*); [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Stewardship](subcore_03.075_band_continuity.md#stewardship) · [O](subcore_03.075_band_continuity.md#stewardship) · [M](subcore_03.075_band_continuity.md#stewardship-constitutional-a) · [A](subcore_03.075_band_continuity.md#stewardship-constitutional-a) · [C](subcore_03.075_band_continuity.md#stewardship-constitutional-c)
+- [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) · [O](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) · [M](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: when an institution is overwhelmed, the quickest help is often those who used to do the work. So institutions keep a list of former members in good standing who have agreed to be called in an emergency. Joining the list and answering a call are always voluntary, and those who come back are paid fairly and must still be fit for the work.*
+
+**Emergency reserve roster** is the stewardship duty to keep the competence of former members within reach for emergencies. An institution keeps a roster of former members in good standing who have agreed to be called in to restore its capacity in an emergency, including the capacity emergency of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+
+**Who keeps one:** public bodies, forums, Independent Bodies, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause.
+
+**Who may be listed:**
+
+- **Former members:** sentients who held a role in the institution and left it.
+- **Good standing:** no open violation finding, and no standing lock, bears on the role they would fill.
+- **Consent:** a sentient is listed only with consent and may leave the roster at any time. Under [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), declining a call, or leaving the roster, carries no penalty and is never held against anyone.
+
+**When a member is called in:**
+
+- **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capacity emergency under the escalation chain, or a breakdown that the institution's class repair window covers. It ends when the capacity is restored.
+- **Fit for the role:** a called-in member meets the current competency and recency the role requires under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), or works under the supervision those rules allow.
+- **Conflicts still apply:** conflict-of-interest and cooling-off rules under [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) apply to each call. A member who has since worked for, or holds a stake in, a party to the matter does not serve on it.
+- **Fair pay:** a called-in member is paid fairly for the work, at no less than the rate of the role.
+- **Recorded:** each call, and each seat a called-in member fills, is recorded with the emergency it serves, and is open to challenge like any other seat.
+
+**Keeping the roster:**
+
+- **Only what is needed:** the roster holds only the contact details, past roles, and competency information a call needs. It is protected, used for nothing else, and deleted when a member leaves it.
+- **Kept current:** the institution checks the roster on a published schedule, so that it can call enough members to cover its emergency succession when needed.
+
+This principle does not:
+
+- **Compel service:** no sentient is required to join the roster or answer a call.
+- **Replace hiring:** a roster is for emergencies. An institution that relies on it to cover ordinary work is understaffed, and that is a capacity failure.
 
 <a id="16-consequential-stewardship-the-steward-role"></a>
 ### 16. Consequential Stewardship: The Steward Role

@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; pinned commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed; unintegrated; partial; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### 스테이징 추가 — §1 목적, 역할 및 범위
+
+*쉽게 말해: 이 장은 사전이다. 정의된 모든 용어에는 하나의 공식 본거지가 있으며, 뒤의 장들은 그 용어를 적용하되 조용히 다시 정의하지 않는다.*
+
+**목적:** 제3장은 권한 스택과 내부 위계, 코퍼스를 포함한 각 기초 용어의 의미와 공식 본거지가 어디인지 답한다 (**§2**).
+
+**역할:** 이 장은 정의 스택의 명명 계층으로서 다른 계층이 다루는 용어들을 보유한다.
+
+- 이 장의 하위 코어는 정의가 어떻게 구성되는지에 관한 메커니즘을 제공하며, 이 장은 그 메커니즘을 고정된 것으로 받아들인다.
+  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 모든 정의가 어떻게 구성되는지 말한다.
+  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)는 적용되는 정의를 충족하지 못한다는 것이 무엇인지 말한다.
+  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)는 누가 준수를 입증해야 하는지와 그 방법을 말한다.
+- Subcore 3-D부터 3-O까지는 모든 정의의 전체 내용을 담는다. 각 목적과 테트라드 다리마다 하나의 정점 파일(3-D부터 3-I까지), 각 밴드마다 하나의 밴드 파일(3-J부터 3-O까지)이 있으며, [나침반](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)에 나열되어 있다. 이 장은 그 개요다.
+- 뒤의 장들과 이행 문서는 **§2**의 규칙에 따라 제3장의 용어를 적용한다.
+- [제4장](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)은 권리의 바닥선을 둔다. 권리 자체는 그 장에서 읽고, 해석·감사·심의에서 용어를 정확히 이해하려면 이 장으로 돌아온다.
+
+다른 장이 제3장의 정의를 호출한 뒤 충족하는 방식은 두 규칙이 정한다.
+
+- 독립 정의는 한 번 호출되면 존재론, 측정, 평가, 준수의 모든 부분을 완전히 충족해야 한다 (**§3**).
+- 종속 클러스터의 구성원은 함께 충족해야 하며, 어느 구성원도 나머지를 건너뛰는 지름길이 될 수 없다 (**§4**).
+
+**장 범위:** 이 장은 다음을 다룬다.
+
+- 정식 본거지와 중복 금지 규칙 (**§2**)
+- 독립 정의 규칙 (**§3**)과 종속 클러스터 규칙 (**§4**)
+- 각 보장을 한 줄로 제시하는 정의와 증명의 작동 방식. 전체 규칙은 이 장의 하위 코어 파일에 있다 (**§5**)
+- 각 정의가 어디에 있는지 알려 주는 알파벳순 목록을 포함한 나침반과 정의 지도 (**§6**)
+- 모든 정의가 갖추는 구조의 예로, 독립 정의 하나와 종속 클러스터 하나를 전체 내용으로 보여 주는 두 가지 정의 (**§7**, 장의 마지막 절)
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### 스테이징 추가 — §2 정의마다 하나의 공식 본거지가 필요한 이유
@@ -33,7 +66,114 @@ Draft provenance
   - 그런 문서가 현지 표지나 약칭을 사용하면 이를 분명히 밝혀야 한다. 그 현지 표현은 새로운 정의가 아니다. 해당 용어의 정식 본거지를 개정해 그 표현을 포함할 때에만 공식 표현이 된다.
 - 정식 본거지 밖의 문구가 정식 정의를 넓히거나 좁히거나 대체하거나 경쟁하는 것처럼 보이면 정식 정의가 우선한다. 가능하면 그 밖의 문구를 이행 세부사항으로 읽는다. 그렇게 할 수 없다면 충돌하는 문구는 충돌하는 범위에서 적용되지 않는다.
 
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### 스테이징 추가 — §3 독립 정의
+
+*쉽게 말해: 독립 정의는 여러 번 사용할 수 있는 구성 요소다. 클러스터가 함께 충족하라고 요구하지 않는 한 자체적으로 성립한다.*
+
+독립 정의는 여러 정의에서 호출할 수 있는 재사용 가능한 의미 구성 요소다. 이는 공유된 존재론, 측정, 평가 및 준수 구성 개념을 정한다. 시스템의 행태, 결과, 평가 범위 또는 준수 판정과 실질적으로 관련되는 모든 곳에 적용한다.
+
+독립 정의와 준독립 정의는 종속 클러스터 정의가 명시적으로 요구하지 않는 한 다른 정의와 공동 충족을 요구하지 않는다 ([§4 — 종속 클러스터 규칙](#4-dependent-cluster-rules)). [§3.1 호출, 충족 및 준수](#31-invocation-satisfaction-and-compliance)는 독립 정의가 호출될 때마다 적용된다.
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 호출, 충족 및 준수
+*쉽게 말해: 독립 정의가 적용되면 호출하고, 추적 가능하게 하며, 전부 충족해야 한다. 편리한 부분만 골라서는 안 된다.*
+
+이 하위 절은 여섯 부분으로 구성된다:
+
+- [§3.1.1 필수 호출](#311-required-invocation);
+- [§3.1.2 호출된 정의의 추적 가능성](#312-traceability-of-invoked-definitions);
+- [§3.1.3 완전한 충족](#313-full-satisfaction);
+- [§3.1.4 다른 정의와의 일관성](#314-consistency-with-other-definitions); 및
+- [§3.1.5 선택적 호출과 파편화는 회피다](#315-selective-invocation-and-fragmentation-are-evasion).
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 필수 호출
+*쉽게 말해: 어떤 정의가 사안에 중요하다면 사용해야 한다.*
+
+독립 정의가 준수 결정에 실질적으로 영향을 미치는 경우, 그 결정은 해당 정의를 사용하고 올바르게 적용해야 한다. 그러한 정의를 누락하거나 잘못 적용한 준수 결정은 유효하지 않다.
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 호출된 정의의 추적 가능성
+*쉽게 말해: 평가에서 사용하는 모든 정의는 시스템의 실제 행위와 각 부분별로 연결되어 추적 가능해야 한다.*
+
+시스템 평가에서 호출된 모든 독립 정의는 [정의 추적성 매핑](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)에 명시적으로 포함되어야 한다. 이 매핑에는 각 정의의 다음 구성요소가 포함되어야 한다:
+
+- 존재론적 (O) 구성요소;
+- 측정 (M) 구성요소;
+- 평가 (A) 구성요소; 및
+- 준수 (C) 구성요소.
+
+호출된 각 독립 정의에 대해, 추적성 매핑은 해당 정의가 시스템에서 관찰할 수 있는 행위 및 시스템의 준수 여부와 어떻게 연결되는지 보여야 한다. 시스템의 기능을 축소하거나 시험 전용 버전으로 바꾸지 말고, 실제로 작동하는 시스템 전체에 대해 이를 보여야 한다.
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 완전한 충족
+*쉽게 말해: 정의의 일부를 충족하는 것은 정의를 충족하는 것이 아니다.*
+
+독립 정의가 호출되면 시스템은 네 부분 모두를 충족해야 한다: 용어가 무엇인지 (O), 어떻게 측정되는지 (M), 어떻게 평가되는지 (A), 그리고 실제로 무엇이 성립해야 하는지 (C). [Subcore 3-A §3 정의 구성요소와 공동 충족](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)이 요구하듯 네 부분은 함께 충족된다. 일부만 충족하거나 자신에게 맞는 부분만 적용하는 것은 불준수다.
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 다른 정의와의 일관성
+*쉽게 말해: 하나의 정의는 같은 시스템, 같은 시점, 같은 조건에 적용되는 다른 정의들과 함께 읽는다.*
+
+독립 정의는 자체적으로 성립하지만 고립되어 적용되지는 않는다. 동일한 평가 조건과 동일한 시점에서 동일한 기능을 기준으로 판단할 때, 같은 시스템에 적용되는 다른 모든 정의와 일치해야 한다. [Subcore 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) 및 [§4 관찰 가능한 시스템 행태로부터의 불준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)가 이를 요구한다.
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 선택적 호출과 파편화는 회피다
+*쉽게 말해: 더 나은 답을 얻으려고 사용할 정의를 고르는 것은 회피다. 전체는 실패하는데 각 조각은 통과하도록 시스템을 나누는 것도 회피다.*
+
+선택적 호출, 실질적으로 관련된 정의의 누락, 준수 판정을 바꾸거나 약화하거나 우회하는 적용은 회피다. 독립 정의를 이용해 필요한 평가 조건에서 전체 시스템을 평가하지 못하도록 준수 여부를 파편화하거나, 고립시키거나, 재분배하는 것도 회피다. 그러한 행위에는 [Subcore 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) 및 [§4 관찰 가능한 시스템 행태로부터의 불준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)가 적용된다.
+
+---
+
 <a id="chapter-five-foundational-definitions"></a>
+
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### 스테이징 추가 — §4 종속 클러스터 규칙
+
+*쉽게 말해: 클러스터의 구성원들은 함께 읽고 함께 충족해야 한다. 어떤 구성원도 공동 요건을 우회하는 단독 지름길이 될 수 없다.*
+
+**종속 클러스터**란 각 클러스터가 정한 범위 안에서 함께 충족해야 하는 정의들의 집합이다. [§4.1 공동 호출과 충족](#41-joint-invocation-and-satisfaction) 및 [§4.2 독립 정의와의 상호작용 및 전체 맥락](#42-standalone-definitions-interaction-and-full-context)은 모든 클러스터에 적용된다. 종속 클러스터 **Def.O1–Def.I1**은 헌법상 띠 파일에 있다. [클러스터 A–Z](#clusters-a-z)와 [나침반](#6-compass-and-definition-map)을 참조한다.
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+#### 4.1 공동 호출과 충족
+
+정의 또는 그 일부가 종속 클러스터에 속하면, 그것을 단독으로 적용하거나 충족하거나 판단해서는 안 된다. 클러스터 구성원들이 하나의 요건을 이루는 부분들이라면 모두 충족되어야 한다. 일부만 충족하는 것은 준수가 아니다.
+
+이는 [분할 금지 원칙](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)의 클러스터 적용이다. 요건을 나누어 편리한 부분만 충족할 수는 없다.
+
+각 클러스터는 **우회 방지**라는 짧은 주석에서 이 규칙이 해당 클러스터에 어떻게 적용되는지 보여 준다. 그 주석은:
+- 클러스터의 구성 부분을 *구획*이라 부르며 그 부분들을 밝히고;
+- 그 부분들이 보호하는 의무를 밝히며; 그리고
+- 분할 금지 원칙으로 돌아가는 링크로 끝난다.
+
+이 주석은 이미 모든 클러스터에 적용되는 이 규칙을 되풀이하지 않는다.
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+#### 4.2 독립 정의와의 상호작용 및 전체 맥락
+
+종속 클러스터에 속하는 정의는 독립 또는 준독립으로 표시되어도 해당 클러스터의 구속을 계속 받는다. 클러스터가 적용될 때에는 시스템의 현실 세계 전체 맥락에서 모든 구성원을 함께 충족해야 한다. 시스템의 준수 여부를 바꾸는 방식으로 어떤 구성원도 떼어 내거나, 다시 표시하거나, 단독 적용해서는 안 된다.
+
+---
+
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### 스테이징 추가 — §5 정의와 증명은 어떻게 작동하는가
+
+*쉽게 말해: 이 헌법의 단어는 확인할 수 있는 의미를 가져야 하고, 누구도 그 단어를 유지하면서 그 취지를 피할 수 없으며, 준수한다고 말하는 자는 이를 입증해야 한다. 전체 규칙은 이 장의 세 하위 코어 파일에 있다.*
+
+이 헌법에 따른 모든 정의와 준수 주장에는 다음 보장이 적용된다.
+
+- **모든 정의는 확인할 수 있다:** 각 정의는 용어가 무엇인지, 어떻게 측정되는지, 어떻게 평가되는지, 실제로 무엇이 성립해야 하는지를 말하며, 실제 운영되는 시스템에서 네 부분 모두 충족되어야 한다 ([Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), *정의 구조*).
+- **회피로 이길 수 없다:** 정의의 문구는 유지하면서 그 취지를 무력화하는 것—적용 범위를 좁히거나, 피해를 너무 작은 조각으로 나누거나, 문제가 없는 곳에서만 시험하는 것—은 그 정의를 충족하지 못하는 것이다 ([Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), *정의 무결성*).
+- **준수를 주장하는 자가 입증한다:** 입증 책임은 준수한다고 주장하는 자에게 있고 영향을 받는 감지자에게 있지 않다. 보안이 공개 방식이나 시점을 제한하더라도, 증거는 추적 가능하고, 실제로 검사할 수 있도록 공개되며, 다른 이들이 확인할 수 있어야 한다 ([Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification), *입증 책임, 추적 가능성 및 검증*).
+
+각 하위 코어 파일은 전체 규칙을 제시한다. 어느 파일도 이 절의 기준을 좁혀서는 안 된다.
+
+---
+
 # 제5장: 기초 정의
 
 <details>

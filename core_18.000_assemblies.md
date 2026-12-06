@@ -50,8 +50,9 @@ Chapter Eighteen is the constitutional owner of **what an assembly of a polity d
 - how assemblies decide (**section 5**);
 - executives (**section 6**);
 - community referendums (**section 7**);
-- emergencies (**section 8**); and
-- the limits on every assembly (**section 9**).
+- emergencies (**section 8**);
+- the limits on every assembly (**section 9**); and
+- members' pay (**section 10**).
 
 <a id="2-why-assemblies-exist"></a>
 ### 2. Why Assemblies Exist
@@ -86,7 +87,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 
 - **Makes general rules:** enacts binding general rules that implement, and never narrow, this Constitution.
 - **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, and with what exemptions and credits, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). No tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4. Every tax meets [Subcore 18-A — Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
-- **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget.
+- **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
 - **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-Three §12 Ratification and Adoption](core_23.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
 - **Declares, confirms, and revokes emergencies:** under section 8.
@@ -181,12 +182,13 @@ This section adds typed emergencies to the discipline every emergency already ca
 | Ecological or slow-onset crisis | Drought, crop failure, toxic release, ecosystem collapse | Tier matching the affected area | Equitable rationing of water or food; limits on extraction or emissions; relocation support | Tier 2 |
 | Economic or supply collapse | Payment-system failure, hyperinflation, shortage of essential goods | Tier matching the affected market | Rationing of essentials; temporary price limits; continuity of payments and benefits | Tier 2 |
 | Mass displacement | Large arrival or flight of sentients after disaster, war, or invasion | Tier receiving or losing the population | Emergency reception and shelter; requisition housing with compensation; coordination across tiers | Tier 2 |
-| Institutional breakdown | An assembly or forum cannot meet or reach quorum | Next tier up, or the forum fallback route | Fallback operation of the stalled body; temporary substitute seats by draw | Tier 2, ending as soon as the body can meet |
+| Institutional breakdown | An assembly or forum cannot meet or reach quorum; or no backup in a matter's escalation chain has the capacity to rule on it in time ([Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession)) | Next tier up, or the forum fallback route | Fallback operation of the stalled body; temporary substitute seats by draw; an emergency panel giving preliminary rulings on backlogged matters of the emergency's urgency tier or a less urgent one; the body's emergency capacity reserve, reserve training, and rapid promotions; all limited to restoring and growing capacity | Tier 2, ending as soon as the body can meet; a capacity emergency is automatic and needs no confirmation (see *Capacity emergencies* below) |
 
 **Rules for every type:**
 
 - **Declared, then confirmed:** the declaration names the type, the area, the facts, and the powers used. The assembly of the declaring tier must confirm it within the tier's window, or it lapses.
 - **Revocable by the assembly:** that assembly may revoke the whole declaration, or any single power used under it, at any time by a majority of members. Revocation takes effect at once.
+- **Capacity emergencies:** an *Institutional breakdown* emergency that begins because no backup in a matter's escalation chain has capacity is the one exception to the two rules above. It is declared automatically when its published trigger is met, needs no confirmation, cannot be revoked by the assembly while the trigger holds, and ends automatically when capacity is restored, under *Automatic capacity emergency* in [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 - **Only the type's powers:** a declaration unlocks only the powers listed for its type. Using a power of another type needs a new declaration.
 - **Never allowed under any type:**
   - suspending the Rights Floor of Chapter Four;
@@ -212,8 +214,58 @@ Every assembly is bound by these limits:
 
 - **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*).
 - **No self-extension:** an assembly may not extend its own term or the terms of its members.
-- **No pay rise for itself:** a change to members' pay takes effect only for the next term of the seats it covers.
+- **No pay rise for itself:** members' pay follows section 10. A change to it takes effect only for the next term of the seats it covers.
 - **Reviewable:** any assembly act may be challenged in a forum for inconsistency with this Constitution.
+
+<a id="10-members-pay"></a>
+### 10. Members' Pay
+
+*In plain terms: assembly members are paid well, so that a bribe is less tempting. Half of their pay comes in public bonds they must hold for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.*
+
+Every member of an assembly, elected or drawn by lot, is paid by formula, not by the assembly's choice. The formula serves three ends:
+
+- **Resisting corruption:** a member paid well above the typical wage has less reason to sell a vote.
+- **A stake in solvency:** a member who must hold the polity's debt for years after leaving loses if debt or inflation runs away.
+- **A stake in ordinary lives:** a member whose pay rises or falls with median income cannot serve creditors alone.
+
+<a id="101-the-three-parts"></a>
+#### 10.1 The Three Parts
+
+A member's pay has three parts:
+
+- **Cash part:** at least the wage earned at the sixty-sixth percentile of wage earners in the area the assembly serves, as published by the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*). This floor applies to the cash part alone, before the bond part is counted.
+- **Bond part:** public bonds of the tier the assembly serves, with a face value equal to the cash part.
+- **Outcome part:** an amount equal to one quarter of the cash part, held back and paid after the member leaves office under §10.3 (*The Outcome Part*).
+
+The Public Information Office's figures are verified by the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), and the pay is paid by the [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+
+<a id="102-the-bond-part"></a>
+#### 10.2 The Bond Part
+
+The bonds a member receives as pay are held on these terms:
+
+- **Ordinary bonds:** they pay a fixed amount and are not protected against inflation, at the interest rate of comparable public bonds when issued.
+- **Locked:** they cannot be sold, transferred, or pledged as security until the **bond lock period** has passed, which is ten years from the day the member leaves office. On a member's death they pass to the heirs on the same terms.
+- **No hedging:** neither the member nor anyone in the member's household may sell short, insure, or otherwise offset the value of the polity's debt. Doing so is a violation, answered for under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
+- **No better treatment:** if the polity's debt is restructured or not paid in full, members' bonds bear at least the same loss as every other holder's, never less.
+- **A permitted stake:** holding these bonds is not a conflict of interest under [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Any other holding of the polity's debt by a member is governed by that sub-Article as usual.
+
+<a id="103-the-outcome-part"></a>
+#### 10.3 The Outcome Part
+
+The outcome part is paid when the member leaves office, according to real median income in the area the assembly serves over the member's term, as published by the Public Information Office:
+
+- **In full:** if real median income at the end of the term is at least as high as at its start.
+- **Reduced:** for each percentage point by which it fell, the outcome part falls by one tenth, down to nothing.
+
+<a id="104-balancing-the-stake"></a>
+#### 10.4 Balancing the Stake
+
+A member who holds the polity's debt could favor creditors over everyone else: high interest, low spending, or resisting borrowing in a real emergency. These rules hold that stake in balance:
+
+- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.7 (*What the Brake Never Does*).
+- **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
+- **Ordinary lives:** the outcome part rewards members only when median income holds up.
 
 ---
 

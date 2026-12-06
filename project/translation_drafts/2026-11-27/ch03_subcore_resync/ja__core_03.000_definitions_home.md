@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### ステージング追加 — §1 目的、役割、範囲
+
+*平易に言えば、この章は辞書です。定義された用語にはそれぞれ公式の本拠が一つあります。後の章はその用語を適用しますが、ひそかに再定義しません。*
+
+**目的：** 第三章は、基礎となる各用語の意味を明らかにします。これには権限スタックと内部階層、そしてコーパスが含まれます。また、それぞれに一つだけある公式の本拠がどこかを示します（**第2節**）。
+
+**役割：** この章は定義スタックの命名層であり、他の層が扱う用語を収めます。
+
+- この章のサブコアが仕組みを定め、この章はそれを確定したものとして扱います。
+  - [Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) は、各定義がどのように構成されるかを示します。
+  - [Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) は、適用される定義に従わないとはどういうことかを示します。
+  - [Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) は、誰がどのように遵守を証明しなければならないかを示します。
+- Subcore 3-D から 3-O は各定義の全文を収めます。各目的とテトラッドの脚には一つの頂点ファイル（3-D から 3-I）があり、各帯には一つの帯ファイル（3-J から 3-O）があります。これらは[羅針盤](#6-compass-and-definition-map)に列挙されています。この章はその概要です。
+- 後の章と実施文書は、第2節の規則に従って第三章の用語を適用します。
+- [第四章](../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)は権利の最低基準を定めます。権利そのものを読むために同章を読み、その後、解釈、監査、裁定における用語の正確な意味を確認するためにここへ戻ります。
+
+別の章が第三章の定義を呼び出したときに、どのように満たすかを定める規則は二つあります。
+
+- 独立定義は、いったん呼び出されたら、存在論、測定、評価、遵守の各部分をすべて満たさなければなりません（**第3節**）。
+- 依存クラスターの構成員は全て一緒に満たさなければならず、どの構成員も他を省く近道にはなりません（**第4節**）。
+
+**章の範囲：** この章は次を扱います。
+
+- 正規の本拠と重複を認めない規則（**第2節**）。
+- 独立定義（**第3節**）と依存クラスター（**第4節**）の規則。
+- 定義と証明の働きについて、各保証を一行で示します。詳細な規則はこの章のサブコアファイルにあります（**第5節**）。
+- 定義の所在を示すアルファベット順ディレクトリを含む羅針盤と定義マップ（**第6節**）。
+- 定義の構造の例として、独立定義一つと依存クラスター一つを全文で示します（**第7節**。この節で章を閉じます）。
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### ステージング追加 — §2 定義に唯一の本拠が必要な理由
@@ -32,6 +65,117 @@ Draft provenance
 - 編入された実施文書が正規の用語を適用できるのは、その本拠を参照し、割り当てられた範囲内で層ごとの基準、手続、分類、統制、または条件を述べる場合に限られます。
   - その文書がローカルなラベルや略称を使うなら、その旨を明確にしなければなりません。その表現は新たな定義ではありません。用語の正規の本拠がそれを含むよう改正された場合に限り、公式となります。
 - 正規の本拠の外にある文言が、正規の定義を拡張、縮小、置換、または競合しているように見える場合は、正規の定義が支配します。可能なら、その外部文言は実施の詳細として読みます。そうできない場合、競合する文言は抵触する範囲で適用されません。
+
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### ステージング追加 — §3 独立定義
+
+*平易に言えば、独立定義は再利用できる意味上の組み立てブロックです。クラスターが一緒に満たすことを求めない限り、それ自体で成立します。*
+
+**独立定義**は、複数の定義にわたって呼び出せる再利用可能な意味上の組み立てブロックです。共有される存在論、測定、評価、遵守の構成要素を定めます。システムの振る舞い、成果、評価範囲、または遵守判定に実質的に関係するところで適用します。
+
+独立定義および半独立定義は、依存クラスター定義が明示的に求める場合を除き、他の定義との共同充足を必要としません（[第4節 — 依存クラスターの規則](#4-dependent-cluster-rules)）。[§3.1 呼び出し、充足、遵守](#31-invocation-satisfaction-and-compliance)は、独立定義が呼び出されるたびに適用されます。
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 呼び出し、充足、遵守
+
+*平易に言えば、独立定義が適用されるときは、呼び出し、追跡、完全な充足が必要です — 都合のよい部分だけを選んではなりません。*
+
+この小節には六つの項目があります。
+
+- [§3.1.1 必須の呼び出し](#311-required-invocation);
+- [§3.1.2 呼び出された定義の追跡可能性](#312-traceability-of-invoked-definitions);
+- [§3.1.3 完全な充足](#313-full-satisfaction);
+- [§3.1.4 他の定義との一貫性](#314-consistency-with-other-definitions);および
+- [§3.1.5 選択的な呼び出しと断片化は回避である](#315-selective-invocation-and-fragmentation-are-evasion)。
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 必須の呼び出し
+
+*平易に言えば、ある定義がその事案に関係するなら、それを使わなければなりません。*
+
+独立定義が遵守判定に実質的に関係する場合、その判定ではその定義を使用し、正しく適用しなければなりません。そのような定義を取り上げない、または誤って適用する遵守判定は有効ではありません。
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 呼び出された定義の追跡可能性
+
+*平易に言えば、評価で使われた定義は一部ずつ、システムが実際に行うことまで追跡可能でなければなりません。*
+
+システム評価で呼び出されるすべての独立定義は、定義の追跡可能性マッピングに明示的に記載しなければなりません（[Subcore 3-C §4 定義の追跡可能性要件](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)）。マッピングには各定義の次の構成要素を含めます。
+
+- 存在論（O）構成要素；
+- 測定（M）構成要素；
+- 評価（A）構成要素；および
+- 遵守（C）構成要素。
+
+呼び出された各独立定義について、追跡可能性マッピングは、その定義がシステムの観察可能な振る舞いおよびシステムが遵守しているかどうかと、どのようにつながるかを示さなければなりません。対象は、機能をすべて備えた実際の稼働システムであり、範囲を狭めた版または試験専用の版ではありません。
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 完全な充足
+
+*平易に言えば、定義の一部を満たすだけでは、定義を満たしたことになりません。*
+
+独立定義が呼び出されたら、システムはその四つの構成要素すべてを満たさなければなりません。すなわち、用語が何を指すか（O）、どのように測定するか（M）、どのように評価するか（A）、そして実務で何が成り立たなければならないか（C）です。[Subcore 3-A §3 定義構成要素と共同充足](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)が求めるとおり、各構成要素は一緒に満たされます。一部だけを満たすこと、または都合のよい部分だけを適用することは不遵守です。
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 他の定義との一貫性
+
+*平易に言えば、同じシステム、同じ時点、同じ条件に適用される他の定義と合わせて、一つの定義を読みます。*
+
+独立定義はそれ自体で成立しますが、孤立して適用するものではありません。同じシステムに適用される他のすべての定義と整合しなければならず、同じ機能、同じ評価条件、同じ時点で判定します。[Subcore 3-B §3 定義の誠実性と回避防止の制約](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints)および[§4 観察可能なシステムの振る舞いによる不遵守](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)がこれを求めます。
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 選択的な呼び出しと断片化は回避である
+
+*平易に言えば、有利な答えを得るために使う定義を選ぶのは回避です。システムを分割して各部分を合格させ、全体の不合格を隠すことも回避です。*
+
+選択的な呼び出し、実質的に関係する定義の省略、または遵守判定を変え、弱め、迂回する適用は回避です。また、求められる評価条件のもとでシステム全体を評価できなくするために、独立定義を使って遵守を断片化、孤立化、または再配分することも回避です。[Subcore 3-B §3 定義の誠実性と回避防止の制約](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints)および[§4 観察可能なシステムの振る舞いによる不遵守](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)がこれを規律します。
+
+---
+
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### ステージング追加 — §4 依存クラスターの規則
+
+*平易に言えば、クラスターの構成員は一体として読み、充足されなければなりません。共同要件を回避する近道として、どの構成員も単独で使うことはできません。*
+
+**依存クラスター**とは、各クラスターが定める範囲内で、共同して満たさなければならない定義の集まりです。[§4.1 共同の呼び出しと充足](#41-joint-invocation-and-satisfaction)および[§4.2 独立定義との関係と全体的な文脈](#42-standalone-definitions-interaction-and-full-context)は、すべてのクラスターに適用されます。依存クラスター **Def.O1–Def.I1** は憲法上の帯ファイルに置かれています。[クラスター A–Z](#clusters-a-z)と[羅針盤](#6-compass-and-definition-map)を参照してください。
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+
+#### 4.1 共同の呼び出しと充足
+
+ある定義、またはその一部が依存クラスターに属する場合、それを単独で適用、充足、または判定してはなりません。クラスターの構成員が一つの要件を形作る部分なら、そのすべてを満たさなければなりません。一部だけを満たしても、遵守にはなりません。
+
+これは[反分割原則](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)をクラスターに適用したものです。要件を都合のよい部分だけ満たせるように分割してはなりません。
+
+各クラスターは、**Anti-bypass（迂回防止）**と表示された短い注記で、この原則がそのクラスターにどう適用されるかを示します。その注記は次のことをします。
+- クラスターの部分を**構成区分**として特定する。
+- それらの部分が保護する義務を特定する。
+- 最後に反分割原則へのリンクを置く。
+
+この注記はこの規則を繰り返しません。この規則はすでにすべてのクラスターに適用されるためです。
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+
+#### 4.2 独立定義との関係と全体的な文脈
+
+依存クラスターに属する定義は、独立または半独立と表示されていても、そのクラスターに拘束されたままです。クラスターが適用されるときは、システムの現実世界での全体的な文脈の中で、その構成員すべてを一緒に満たさなければなりません。遵守の有無が変わるような方法で、構成員を切り離したり、ラベルを付け替えたり、単独で適用したりしてはなりません。
+
+
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### ステージング追加 — §5 定義と立証の働き
+
+*平易に言えば：この憲法の言葉には、点検できる意味がなければならない。言葉を残したままその目的をかわして勝つ者がいてはならない。そして、遵守を主張する者はそれを立証しなければならない。詳細な規則は本章の三つのサブコア・ファイルにある。*
+
+この保障は、この憲法のすべての定義とすべての遵守主張に適用される：
+
+- **すべての定義は点検可能である：** 各定義は、その用語が何か、どう測定されるか、どう評価されるか、実務で何が成り立たなければならないかを示す。実際に稼働するシステムについて、この四つすべてが満たされなければならない（[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)、*定義構造*）。
+- **回避して勝つことはできない：** 定義の言葉を保ちながら目的を損なうこと — 適用範囲を狭める、害を数えられないほど小さな断片に分ける、または問題がない場所だけで検査すること — は、その定義を満たさないことである（[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)、*定義の誠実性*）。
+- **遵守を主張する者が立証する：** 立証責任は、影響を受ける感知者ではなく、遵守を主張する者にある。証明は追跡可能で、実務上点検でき、他者も検証できなければならない。セキュリティが開示の方法または時期を制限する場合も同じである（[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)、*立証責任、追跡可能性、検証*）。
+
+各サブコア・ファイルが完全な規則を定める。いずれも本節の要件を狭めてはならない。
 
 <a id="chapter-five-foundational-definitions"></a>
 # 第五章：基礎定義

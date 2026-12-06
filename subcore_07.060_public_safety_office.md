@@ -202,4 +202,4 @@ The office works with each of the other bodies as follows:
 
 **Previous file:** [subcore_07.050_public_risk_office.md](subcore_07.050_public_risk_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.070_public_audit_office.md](subcore_07.070_public_audit_office.md)

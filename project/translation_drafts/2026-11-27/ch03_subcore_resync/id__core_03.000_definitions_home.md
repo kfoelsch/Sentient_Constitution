@@ -17,6 +17,39 @@ Draft provenance
 
 > **Chapter 3 resync draft (2026-11-27):** Chapter Three definitions home. This is a carried-forward legacy translation awaiting current-source section/heading/body/link reconciliation. Keep in `project/translation_drafts/`; not ready for synchronization.
 
+<!-- Staging addition: translation of current source §1 only. Source: core_03.000_definitions_home.md#1-purpose-role-and-scope; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="1-purpose-role-and-scope"></a>
+### Tambahan staging — §1 Tujuan, Peran, dan Cakupan
+
+*Dalam bahasa sederhana: bab ini adalah kamus. Setiap istilah yang didefinisikan memiliki satu tempat resmi; bab-bab berikutnya menerapkan istilah itu, bukan diam-diam mendefinisikannya ulang.*
+
+**Tujuan:** Bab Tiga menjawab apa arti setiap istilah dasar, termasuk Tumpukan Wewenang dan Hierarki Internal serta Korpus, dan di mana satu tempat resminya (**bagian 2**).
+
+**Peran:** Bab ini adalah lapisan penamaan dalam tumpukan definisi dan memuat istilah yang digunakan lapisan lainnya:
+
+- Subcore bab ini menyediakan mekanismenya, yang dianggap tetap oleh bab ini:
+  - [Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) menjelaskan bagaimana setiap definisi dibangun;
+  - [Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) menjelaskan arti kegagalan memenuhi definisi yang berlaku; dan
+  - [Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) menjelaskan siapa yang harus membuktikan kepatuhan, dan bagaimana.
+- Subcore 3-D sampai 3-O memuat setiap definisi secara lengkap: satu berkas tujuan untuk setiap tujuan dan kaki (3-D sampai 3-I) serta satu berkas pita untuk setiap pita (3-J sampai 3-O), yang tercantum dalam [kompas](../../core_03.000_definitions_home.md#6-compass-and-definition-map). Bab ini adalah ikhtisarnya.
+- Bab-bab berikutnya dan teks implementasi menerapkan istilah Bab Tiga menurut aturan di **bagian 2**.
+- [Bab Empat](../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) memuat Lantai Hak. Bacalah untuk hak-haknya, lalu kembali ke sini untuk ketepatan istilah dalam penafsiran, audit, dan ajudikasi.
+
+Dua aturan mengatur cara bab lain memenuhi suatu definisi Bab Tiga setelah memanggilnya:
+
+- definisi mandiri, setelah dipanggil, dipenuhi sepenuhnya pada bagian Ontologis, Pengukuran, Penilaian, dan Kepatuhannya (**bagian 3**); dan
+- anggota suatu klaster dependen dipenuhi bersama-sama, dan tidak ada anggota yang menjadi jalan pintas untuk menghindari yang lain (**bagian 4**).
+
+**Cakupan bab:** Bab ini mencakup:
+
+- tempat kanonik dan aturan tanpa duplikasi (**bagian 2**);
+- aturan untuk definisi mandiri (**bagian 3**) dan klaster dependen (**bagian 4**);
+- cara kerja definisi dan pembuktian, dinyatakan sebagai satu baris untuk tiap jaminan, dengan aturan lengkap dalam berkas subcore bab ini (**bagian 5**);
+- kompas dan peta definisi, beserta direktori alfabetis yang menunjukkan tempat tiap definisi (**bagian 6**); dan
+- dua definisi lengkap—satu definisi mandiri dan satu klaster dependen—ditampilkan sebagai contoh lengkap struktur setiap definisi (**bagian 7**, yang menutup bab ini).
+
+---
+
 <!-- Staging addition: translation of current source §2 only. Source: core_03.000_definitions_home.md#2-why-definitions-have-one-home; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; unreviewed. Other sections remain unreconciled; retain this addition separately from the legacy body. -->
 <a id="2-why-definitions-have-one-home"></a>
 ### Tambahan staging — §2 Mengapa Definisi Memiliki Satu Rumah
@@ -32,6 +65,117 @@ Tiga aturan menjaga setiap istilah terdefinisi tetap di satu tempat:
 - Teks implementasi terinkorporasi hanya boleh menerapkan istilah kanonik dengan menunjuk kembali ke rumah itu, lalu menyatakan kriteria, prosedur, klasifikasi, kontrol, atau kondisi khusus lapisan dalam cakupan yang ditetapkan.
   - Jika teks itu memakai label lokal atau singkatan, teks tersebut harus menyatakannya dengan jelas. Rumusan lokal itu bukan definisi baru. Rumusan tersebut menjadi resmi hanya jika rumah kanonik istilah itu diamendemen untuk memasukkannya.
 - Jika rumusan di luar rumah kanonik tampak memperluas, mempersempit, mengganti, atau bersaing dengan definisi kanonik, definisi kanonik yang berlaku. Jika memungkinkan, baca rumusan luar itu sebagai rincian implementasi. Jika tidak, rumusan yang bersaing tidak berlaku sejauh terdapat konflik.
+
+<!-- Staging addition: translation of pinned current source §3. Source: core_03.000_definitions_home.md#3-independent-definitions; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="3-independent-definitions"></a>
+### Tambahan staging — §3 Definisi Mandiri
+
+*Dalam bahasa sederhana: definisi mandiri adalah blok bangunan yang dapat digunakan kembali. Definisi ini berdiri sendiri, kecuali suatu klaster mewajibkan definisi-definisi itu dipenuhi bersama.*
+
+**Definisi Mandiri** adalah blok bangunan semantik yang dapat digunakan dalam berbagai definisi. Definisi ini menetapkan konstruksi ontologis, pengukuran, penilaian, dan kepatuhan yang dipakai bersama. Terapkan definisi tersebut di mana pun definisi itu relevan secara material bagi perilaku sistem, hasil, cakupan evaluasi, atau penentuan kepatuhan.
+
+Definisi Mandiri dan Semi-Mandiri tidak mensyaratkan pemenuhan bersama dengan definisi lain, kecuali definisi Klaster Dependen secara tegas mewajibkannya ([bagian 4 — Aturan Klaster Dependen](#4-dependent-cluster-rules)). [§3.1 Pemanggilan, Pemenuhan, dan Kepatuhan](#31-invocation-satisfaction-and-compliance) berlaku setiap kali suatu Definisi Mandiri dipanggil.
+
+<a id="31-invocation-satisfaction-and-compliance"></a>
+#### 3.1 Pemanggilan, Pemenuhan, dan Kepatuhan
+
+*Dalam bahasa sederhana: ketika suatu definisi mandiri berlaku, definisi itu harus dipanggil, ditelusuri, dan dipenuhi sepenuhnya — tidak boleh memilih bagian yang nyaman saja.*
+
+Subbagian ini memiliki enam bagian:
+
+- [§3.1.1 Pemanggilan yang Diwajibkan](#311-required-invocation);
+- [§3.1.2 Ketertelusuran Definisi yang Dipanggil](#312-traceability-of-invoked-definitions);
+- [§3.1.3 Pemenuhan Penuh](#313-full-satisfaction);
+- [§3.1.4 Konsistensi dengan Definisi Lain](#314-consistency-with-other-definitions); dan
+- [§3.1.5 Pemanggilan Selektif dan Fragmentasi adalah Pengelakan](#315-selective-invocation-and-fragmentation-are-evasion).
+
+<a id="311-required-invocation"></a>
+##### 3.1.1 Pemanggilan yang Diwajibkan
+
+*Dalam bahasa sederhana: jika suatu definisi penting bagi perkara, definisi itu harus digunakan.*
+
+Jika suatu Definisi Mandiri secara material berpengaruh pada keputusan kepatuhan, keputusan itu harus menggunakan definisi tersebut dan menerapkannya dengan benar. Keputusan kepatuhan yang mengabaikan definisi yang demikian atau menerapkannya secara keliru tidak sah.
+
+<a id="312-traceability-of-invoked-definitions"></a>
+##### 3.1.2 Ketertelusuran Definisi yang Dipanggil
+
+*Dalam bahasa sederhana: setiap definisi yang digunakan dalam evaluasi harus dapat ditelusuri, bagian demi bagian, hingga apa yang benar-benar dilakukan sistem.*
+
+Semua Definisi Mandiri yang dipanggil dalam evaluasi sistem harus dicantumkan secara tegas dalam pemetaan Ketertelusuran Definisi ([Subcore 3-C §4 Persyaratan Ketertelusuran Definisi](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)). Pemetaan tersebut harus mencakup setiap komponen definisi:
+
+- Ontologis (O);
+- Pengukuran (M);
+- Penilaian (A); dan
+- Kepatuhan (C).
+
+Untuk setiap Definisi Mandiri yang dipanggil, pemetaan ketertelusuran harus menunjukkan hubungan definisi itu dengan hal-hal yang dapat diamati dilakukan sistem dan dengan penentuan apakah sistem mematuhi aturan. Pemetaan tersebut harus menggambarkan sistem sebagaimana benar-benar dijalankan, dengan seluruh fungsinya, bukan versi yang dipersempit atau hanya untuk pengujian.
+
+<a id="313-full-satisfaction"></a>
+##### 3.1.3 Pemenuhan Penuh
+
+*Dalam bahasa sederhana: memenuhi sebagian dari suatu definisi bukan berarti memenuhinya.*
+
+Setelah suatu Definisi Mandiri dipanggil, sistem harus memenuhi keempat komponennya: apa arti istilah itu (O), bagaimana istilah itu diukur (M), bagaimana istilah itu dinilai (A), dan apa yang harus benar dalam praktik (C). Keempat komponen itu dipenuhi bersama, sebagaimana diwajibkan [Subcore 3-A §3 Komponen Definisi dan Pemenuhan Bersama](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction). Memenuhi hanya sebagian komponen, atau hanya menerapkan bagian yang menguntungkan, merupakan ketidakpatuhan.
+
+<a id="314-consistency-with-other-definitions"></a>
+##### 3.1.4 Konsistensi dengan Definisi Lain
+
+*Dalam bahasa sederhana: suatu definisi dibaca bersama definisi lain yang berlaku bagi sistem yang sama, pada waktu yang sama, dan dalam kondisi yang sama.*
+
+Definisi Mandiri berdiri sendiri, tetapi tidak diterapkan secara terpisah. Definisi tersebut harus selaras dengan setiap definisi lain yang berlaku bagi sistem yang sama, dinilai atas fungsi yang sama, dalam kondisi evaluasi yang sama, dan pada titik waktu yang sama. [Subcore 3-B §3 Batasan Integritas Definisi dan Anti-Pengelakan](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) dan [§4 Ketidakpatuhan dari Perilaku Sistem yang Dapat Diamati](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) mewajibkan hal ini.
+
+<a id="315-selective-invocation-and-fragmentation-are-evasion"></a>
+##### 3.1.5 Pemanggilan Selektif dan Fragmentasi adalah Pengelakan
+
+*Dalam bahasa sederhana: memilih definisi yang akan digunakan demi memperoleh jawaban yang lebih menguntungkan adalah pengelakan. Begitu pula memecah sistem menjadi bagian-bagian agar tiap bagian lolos sementara keseluruhannya gagal.*
+
+Pemanggilan selektif, penghilangan definisi yang relevan secara material, dan penerapan yang mengubah, melemahkan, atau menghindari penentuan kepatuhan merupakan pengelakan. Demikian pula penggunaan Definisi Mandiri untuk memecah, mengisolasi, atau mendistribusikan ulang kepatuhan sehingga menghalangi evaluasi sistem secara menyeluruh dalam kondisi penilaian yang diwajibkan. [Subcore 3-B §3 Batasan Integritas Definisi dan Anti-Pengelakan](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) dan [§4 Ketidakpatuhan dari Perilaku Sistem yang Dapat Diamati](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) mengatur tindakan tersebut.
+
+---
+
+<!-- Staging addition: translation of pinned current source §4. Source: core_03.000_definitions_home.md#4-dependent-cluster-rules; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="4-dependent-cluster-rules"></a>
+### Tambahan staging — §4 Aturan Klaster Dependen
+
+*Dalam bahasa sederhana: anggota klaster harus dibaca dan dipenuhi bersama — tak satu pun boleh menjadi jalan pintas untuk menghindari persyaratan bersama.*
+
+**Klaster Dependen** adalah kelompok definisi yang harus dipenuhi bersama, dalam cakupan yang ditetapkan oleh tiap klaster. [§4.1 Pemanggilan Bersama dan Pemenuhan](#41-joint-invocation-and-satisfaction) dan [§4.2 Interaksi Definisi Mandiri dan Konteks Penuh](#42-standalone-definitions-interaction-and-full-context) berlaku bagi setiap klaster. Klaster dependen **Def.O1–Def.I1** berada dalam berkas pita konstitusional — lihat [Klaster A-Z](#clusters-a-z) dan [kompas](#6-compass-and-definition-map).
+
+<a id="41-joint-invocation-and-satisfaction"></a>
+
+#### 4.1 Pemanggilan Bersama dan Pemenuhan
+
+Jika suatu definisi — atau bagian mana pun darinya — termasuk dalam klaster dependen, definisi atau bagian itu tidak boleh diterapkan, dipenuhi, atau dinilai secara tersendiri. Jika anggota klaster merupakan bagian dari satu persyaratan, semuanya harus dipenuhi. Memenuhi hanya sebagian bukanlah kepatuhan.
+
+Ini adalah versi klaster dari [Prinsip Anti-Segmentasi](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle): suatu persyaratan tidak boleh dipecah menjadi bagian-bagian agar hanya bagian yang mudah yang dipenuhi.
+
+Setiap klaster menunjukkan penerapan aturan ini dalam catatan singkat berlabel **Anti-bypass**. Catatan itu:
+- menyebut bagian-bagian klaster, yang disebut *kompartemen*;
+- menyebut kewajiban yang dilindungi oleh bagian-bagian tersebut; dan
+- diakhiri dengan tautan kembali ke Prinsip Anti-Segmentasi.
+
+Catatan itu tidak mengulangi aturan ini, karena aturan ini sudah berlaku bagi setiap klaster.
+
+<a id="42-standalone-definitions-interaction-and-full-context"></a>
+
+#### 4.2 Interaksi Definisi Mandiri dan Konteks Penuh
+
+Definisi yang termasuk dalam klaster dependen tetap terikat oleh klaster itu, sekalipun diberi label Mandiri atau Semi-Mandiri. Ketika klaster berlaku, semua anggotanya harus dipenuhi bersama dalam seluruh konteks dunia nyata sistem. Tidak satu pun anggota boleh dipisahkan, diberi label ulang, atau diterapkan sendiri dengan cara yang mengubah apakah sistem mematuhi aturan.
+
+
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### Tambahan staging — §5 Cara Kerja Definisi dan Pembuktian
+
+*Dalam bahasa sederhana: suatu kata dalam Konstitusi ini harus memiliki arti yang dapat diperiksa; tidak seorang pun boleh menang dengan mempertahankan kata itu sambil menghindari tujuannya; dan siapa pun yang menyatakan patuh harus membuktikannya. Aturan lengkapnya terdapat dalam tiga berkas subcore bab ini.*
+
+Jaminan ini berlaku bagi setiap definisi dan setiap klaim kepatuhan menurut Konstitusi ini:
+
+- **Setiap definisi dapat diperiksa:** setiap definisi menyatakan apa istilah itu, bagaimana ia diukur, bagaimana ia dinilai, dan apa yang harus benar dalam praktik; keempat bagian itu harus dipenuhi dalam sistem sebagaimana benar-benar berjalan ([Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), *Struktur Definisi*).
+- **Tidak boleh menang dengan mengelak:** mempertahankan kata-kata definisi sambil menggagalkan tujuannya — dengan mempersempit penerapannya, memecah suatu bahaya menjadi bagian-bagian terlalu kecil untuk dihitung, atau menguji hanya di tempat masalah tidak ada — berarti gagal memenuhi definisi itu ([Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), *Integritas Definisi*).
+- **Pihak yang mengklaim kepatuhan membuktikannya:** beban pembuktian berada pada pihak yang mengklaim patuh, bukan pada sentien yang terdampak; buktinya harus dapat ditelusuri, terbuka untuk diperiksa, dan dapat diuji pihak lain, sekalipun keamanan membatasi bagaimana atau kapan bukti ditampilkan ([Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification), *Beban Pembuktian, Ketertelusuran, dan Verifikasi*).
+
+Setiap berkas subcore memuat aturan lengkapnya. Tidak satu pun boleh mempersempit ketentuan pada bagian ini.
 
 <a id="chapter-five-foundational-definitions"></a>
 # BAB LIMA: DEFINISI FONDASIONAL
