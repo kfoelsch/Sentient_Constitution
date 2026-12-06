@@ -128,6 +128,7 @@ The office keeps the disclosure register of [Subcore 21-B §3 Disclosure Registe
 - **Timely entries:** each gift is entered within the **register entry period**, which is seven days, or twenty-four hours for a gift received within the fourteen days before a vote.
 - **Protected-identity panel:** the "independent seat" of Subcore 21-B §3 *Disclosure Register and Protected-Identity Route* is a panel of the office drawn separately from its other seats. Its members see the donor's identity and the risk, never a campaign's plans, and do not sit on decisions about that campaign's other filings.
 - **Apparent violations:** the office publishes each apparent violation of a cap or limit and refers it to the forum that hears it. It does not itself impose a sanction.
+- **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](subcore_03.070_band_accountability.md#interested-party) with the Public Disclosure Office, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), keeping the protected-identity route.
 
 <a id="7-public-draws"></a>
 

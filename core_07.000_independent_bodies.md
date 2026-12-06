@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files and the subcore, read as one text. It contains **Chapter Seven**, *Independent Bodies*: its purpose (§1), why it exists (§2), what makes a body independent (§3), and the bodies this Constitution creates (§4). Until 2026-11-20, §3 was Chapter Six §11.
 >
 > **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six)
-> **Attached subcore files:** [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), and [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), and [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*) hold the operating rules of the offices listed in §4.
+> **Attached subcore files:** [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), and [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*) hold the operating rules of the offices listed in §4.
 > **Next:** [subcore_07.010_electoral_office.md](subcore_07.010_electoral_office.md) (Subcore 7-A)
 
 </details>
@@ -29,7 +29,8 @@
   - [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
   - [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*);
   - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*);
-  - [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+  - [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*);
+  - [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
 </details>
 
 <br>
@@ -279,6 +280,12 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
   - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
   - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
+- **Public Disclosure Office:** keeps one public register of who is trying to influence the bodies that decide for others, which bodies and matters they approach, and how much money, staff, and volume they use; checks what interested parties declare against what covered bodies record; and documents major influencers. Its operating rules are in [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*). It guarantees every sentient that:
+  - every influence contact, campaign, gift, funding change, selection-funding entry, and later role that covered bodies record about an interested party can be seen in one place, keyed by that party;
+  - what a party declares is checked against what the bodies recorded, and a mismatch or a pattern of hidden or coordinated influence goes to the integrity process as an integrity trigger;
+  - a sentient who speaks only for their own stake never has to file anything, and no one's private contact details are published;
+  - the record of every major influencer is an Essential Record, with physical backups in several regions that no one disaster, seizure, or capture can reach; and
+  - the office collects, publishes, and refers only: it decides no case and sanctions no one.
 
 ---
 

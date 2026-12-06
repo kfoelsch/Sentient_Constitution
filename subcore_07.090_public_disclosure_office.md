@@ -1,0 +1,254 @@
+<a id="subcore-7-i-public-disclosure-office"></a>
+# SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-I**. It was added on 2026-12-06.
+>
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](core_04.015_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+> **Read with:** [Subcore 4-B](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*), [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+> **Downstream:** adopted implementation text that sets the filing forms, the register's published format, and the adopter's major-influencer thresholds.
+
+</details>
+
+<br>
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+*In plain terms: each body that decides for others already records who approaches it. Those influence records sit in many places, so no one can see that the same party is working several bodies at once, or how much it is spending to do it. This office gathers every influence record into one public register, organized by who is trying to influence whom, checks what the parties say against what the bodies recorded, and sends anything that does not match to the integrity process. It decides nothing and punishes no one.*
+
+**Purpose:** The Public Disclosure Office makes sure that every sentient can see who is trying to influence the bodies that decide for others, which bodies and matters they approach, and how much effort they spend, so that influence cannot hide by being spread thin.
+
+**Role:** Subcore 7-I is the constitutional owner of **the influence register**, **the reconciliation of influence filings**, and **the major-influencer records**. Where it sits:
+
+- **The independent seat for influence records:** it is the seat independent of the member, panelist, or staff member contacted that [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) requires for the influence-contact record. Each covered body keeps its own copy.
+- **Collects, does not judge:** it collects, publishes, reconciles, and flags. Whether an integrity trigger is proven is decided under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), never by this office.
+- **Influence from outside, not members' own ties:** the disclosures that members and panelists make of their own ties under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) stay with their bodies and the disclosure audits of the Public Audit Office. This office covers the approach to covered bodies from outside, under **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+
+**Chapter scope:** The office:
+
+- collects filings from covered bodies and declarations from interested parties (§4 *What It Collects*);
+- keeps the public influence register (§5 *The Influence Register*);
+- reconciles filings and flags patterns (§6 *Reconciliation and Pattern Flags*);
+- documents major influencers in Essential Records (§7 *Major Influencers*);
+- keeps only what it needs (§8 *Privacy and What It Keeps*);
+- works within firm limits on its power (§9 *Limits on Its Power*);
+- works with the other offices without being under any of them (§10 *Working with the Other Offices*); and
+- is itself audited and can be challenged (§11 *Records, Audit, and Challenge*).
+
+**Out of scope:** The office does not decide whether a violation or misconduct took place, and it does not order, fine, sanction, bar, or punish anyone. It does not set the rules for influence contact, gifts, funding, or selection funding, which stay with their owners. It does not audit members' and panelists' own disclosures.
+
+<a id="2-why-the-public-disclosure-office-exists"></a>
+### 2. Why the Public Disclosure Office Exists
+
+*In plain terms: a party that approaches ten bodies a little at a time looks small to each of them. Only someone who sees all ten records at once can tell how hard it is pushing.*
+
+[Article XVI](core_04.015_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) has every covered body record influence contact, campaigns, gifts, and funding changes. Without one office that brings those influence records together:
+
+- **Effort hides in pieces:** a party can approach many bodies, matters, and tiers at once, and no one body sees the whole effort;
+- **Concealment goes unseen:** a contact that one side records and the other does not can be caught only where the two sides' influence records are compared;
+- **Coordinated campaigns pass as many voices:** parties acting together or through intermediaries can stay under every body's own threshold;
+- **The seat can be captured:** if each body chooses its own independent seat for its influence records, the choice is one more thing that can be captured; and
+- **The influence record can be lost:** the records of the largest influencers are those most worth erasing, and records spread across many bodies are easier to lose.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): anyone can see who is trying to influence whom, and how hard;
+    - [Participation](subcore_03.060_apex_participation_leg.md#participation): affected sentients can see the pressure on a matter and answer it on the open Forum Case Record;
+    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): what a party declares is checked against what bodies recorded;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because capture through quiet influence is seen early, and [Flourishing](core_00.000_preamble.md#flourishing), because a voice without money or staff is not drowned out unseen;
+- Chapter Two principles:
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
+- Chapter Four Articles:
+  - [Article XVI](core_04.015_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+*In plain terms: the office meets every test for an Independent Body. It is held to the same anti-influence rules as the bodies whose influence records it keeps, and no one who works for an influencer may work in it.*
+
+The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+
+- **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](subcore_03.070_band_accountability.md#covered-body) is, and its members and staff are bound as a covered body's members and staff.
+- **No stake:** no decision-maker or senior staff member may be, work for, or hold a [material stake](core_00.000_preamble.md#material-stake) in an interested party that files with the office, or make influence contact for pay.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every interested party whose filings a decision-maker handled during their term.
+- **Not paid by filers:** no part of the office's funding comes from fees, charges, or gifts from those who must file with it.
+- **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
+- **Competency gate:** the gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+- **No removal for a listing:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A flag or a listing that a party dislikes is never a cause.
+
+<a id="4-what-it-collects"></a>
+### 4. What It Collects
+
+*In plain terms: the bodies send in what they recorded, and the parties who lobby for pay, for someone else, or for a large organization say what they did. A sentient speaking for their own stake never has to file anything, and neither does a small organization speaking for itself.*
+
+Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
+
+**Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability.md#covered-body) files with the office:
+
+- each influence-contact record of [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+- each campaign record of [Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*), with its sponsor, funding, method, volume, and number of distinct sentients verified;
+- each gift-register entry and funding-change-log entry of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
+- each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party within the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and each clearance given for one.
+
+**Filed by the Electoral Office:** the entries of the [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register) that concern an [interested party](subcore_03.070_band_accountability.md#interested-party), under the protected-identity route that register keeps.
+
+**Declared by interested parties:** An interested party declares each material influence contact it makes, the matter and body it concerns, and, for each gift-aggregation period, what it spent and how many sentients and systems it used to influence covered bodies. This duty applies where the interested party:
+
+- pays anyone, or is paid, to make influence contact;
+- acts for another interested party, including through a system it operates; or
+- is an institution that crosses any declaration threshold below, even where it speaks only for its own stake through its own members and staff.
+
+Those acting together or through intermediaries declare together, and each names the others.
+
+**Declaration thresholds for institutions:** An institution crosses a declaration threshold when, counting together the institutions under common control with it, its:
+
+- **assets** exceed 100 times the median local yearly wage;
+- **net wealth** (assets less debts) exceeds 50 times the median local yearly wage; or
+- **yearly income** exceeds 50 times the median local yearly wage.
+
+An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+
+**Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under the *Assistive use* item of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
+
+**Scaling:** what a filing must contain scales with material stake. Implementation text may ask for more. It may not exempt a covered body, an Electoral Office entry, or an interested party that this section requires to file.
+
+<a id="5-the-influence-register"></a>
+### 5. The Influence Register
+
+*In plain terms: one public, searchable register shows, for each party, every body and matter it approached, and how much money, staff, and volume it used.*
+
+The office keeps the **influence register** and publishes it, open to everyone, searchable, and free of charge:
+
+- **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
+- **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
+- **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
+- **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, and before the matter it concerns is decided where it was filed in time, so that other participants can respond on the open Forum Case Record.
+- **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
+
+<a id="6-reconciliation-and-pattern-flags"></a>
+### 6. Reconciliation and Pattern Flags
+
+*In plain terms: the office compares what each party said with what each body recorded. When they do not match, or when the influence records show a pattern of hidden or coordinated influence, the office sends it to the integrity process, which decides what it means.*
+
+**Reconciliation:** The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
+
+- a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed;
+- a declaration or filing that differs from the other in who, when, what was asked or offered, or how much; and
+- a filing or declaration not made within the gift-register entry window.
+
+**Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
+
+- **Concealment:** contacts, gifts, or later roles that appear in only one side's records, more than once;
+- **Coordinated campaigns:** similar approaches to several bodies by parties acting together or through intermediaries, or a campaign split up to stay below the "in volume" default of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*) or the thresholds of §7 (*Major Influencers*);
+- **Revolving door:** later roles going to former members, panelists, officers, or staff who handled the party's matters; and
+- **Money after a decision:** gifts, funding changes, or selection funding that follow decisions favorable or adverse to the party.
+
+**Referral:** Each mismatch and each pattern flag is an [integrity trigger](subcore_03.070_band_accountability.md#integrity-trigger). The office refers it to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+
+**Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-B §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
+
+<a id="7-major-influencers"></a>
+### 7. Major Influencers
+
+*In plain terms: a party that spends heavily or keeps a team working to influence the bodies that decide for others is a major influencer. Its full record is kept as an Essential Record, with backups in several regions, so that no one can make it disappear.*
+
+<a id="71-who-is-a-major-influencer"></a>
+#### 7.1 Who Is a Major Influencer
+
+An interested party is a [**major influencer**](subcore_03.070_band_accountability.md#major-influencer) for as long as, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, it:
+
+- spends more than the **major-influencer spending threshold** to influence covered bodies; or
+- uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact.
+
+**Default spending threshold:** the median local yearly wage, published in the adopter's own currency.
+
+**Adopters may only lower:** an adopter may set lower thresholds, including lower ones for bodies or matters of higher material stake. It may never raise a threshold above the default.
+
+<a id="72-the-major-influencer-record"></a>
+#### 7.2 The Major-Influencer Record
+
+For each major influencer the office keeps a **major-influencer record**, which states:
+
+- who the party is, and every party acting with it or through which it acts;
+- who funds its influence work, and how much;
+- what it spent, and the sentients and systems it used, in each gift-aggregation period;
+- the covered bodies and matters it approached, the campaigns it ran, and the gifts it offered;
+- the selection funding and later roles that the register links to it; and
+- every mismatch and flag about it, with its answer and the outcome.
+
+**An Essential Record:** each major-influencer record is an [Essential Record](subcore_03.070_band_accountability.md#essential-record). Its physical backup is held as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+
+**Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §11 (*Records, Audit, and Challenge*).
+
+<a id="8-privacy-and-what-it-keeps"></a>
+### 8. Privacy and What It Keeps
+
+*In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves, unless they are public figures, such as anyone who holds or has held public office.*
+
+The office keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*), and in addition:
+
+- **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
+- **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
+- **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
+- **Public figures are named:** a [public figure](subcore_03.070_band_accountability.md#public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
+- **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
+
+<a id="9-limits-on-its-power"></a>
+### 9. Limits on Its Power
+
+*In plain terms: the office can require filings and send matters on. Only the integrity process and the forums can act on what it finds.*
+
+**What it can do:**
+
+- **Require a filing:** it may require a covered body or interested party to file what §4 (*What It Collects*) requires, by a published deadline, and obtain the documents its reconciliation needs under Chapter Seven §3 (*Access to information*).
+- **Refer:** it refers mismatches, pattern flags, and missed filings under §6 (*Reconciliation and Pattern Flags*).
+
+**What it cannot do:**
+
+- **No sanction:** it does not order, fine, bar, sanction, or punish anyone, and a listing is not a penalty. Consequences follow only under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
+- **No cases:** it does not decide whether a violation or misconduct took place.
+- **No rules:** it does not set the rules for influence contact, gifts, funding, or selection funding.
+- **No chill on open advocacy:** it may not use filings or flags to deter open advocacy, petition, or public comment on the Forum Case Record, or the access of affected sentients to any body that must hear them, under the *Open advocacy* item of **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+
+**How it must work:**
+
+- **No reward from flags:** no decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
+
+<a id="10-working-with-the-other-offices"></a>
+### 10. Working with the Other Offices
+
+*In plain terms: the other offices keep their own registers. This office brings together the parts that show influence, and sends the checking to the auditor.*
+
+The office works with the other bodies as follows:
+
+- **The Electoral Office:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
+- **The Public Audit Office:** it audits reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §11 (*Records, Audit, and Challenge*) provides.
+- **The Public Information Office:** it may use the register's published figures in its measures of constitutional results. It does not direct the register.
+- **Covered bodies and their integrity seats:** they keep their own copies of their influence records, and investigate the triggers this office refers, under Subcore 4-B §4 (*What a Trigger Sets Off*).
+
+<a id="11-records-audit-and-challenge"></a>
+### 11. Records, Audit, and Challenge
+
+*In plain terms: the office shows its methods, corrects its mistakes in public, is audited by someone it does not choose, and can be challenged by anyone its work names.*
+
+**Records:**
+
+- **Public trail:** the office keeps its methods, filing calendar, reconciliations, flags, referrals, and corrections open to the public, subject to §8 (*Privacy and What It Keeps*).
+- **Yearly report:** it reports each year on the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
+
+**Audit:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the Public Audit Office audits the office's methods, reconciliations, and listings, and the disclosures of its decision-makers and staff, and publishes what it finds. The office does not choose its auditors.
+
+**Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it under Chapter Seven §3 (*Audit and challenge*), before an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum that is not the office. A successful challenge leads to a published correction, and the original stays visible beside it, except for private details that §8 (*Privacy and What It Keeps*) forbids publishing.
+
+**Scaling:** a small adopter may share or use a Public Disclosure Office under Chapter Seven §3 (*Scaling*), without reducing its independence from those who file with it, the reach of the register across every covered body, or a sentient's route to challenge.
+
+---
+
+**Previous file:** [subcore_07.080_public_tax_office.md](subcore_07.080_public_tax_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)

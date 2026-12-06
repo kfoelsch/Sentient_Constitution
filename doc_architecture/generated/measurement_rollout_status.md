@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-06T20:36:41+00:00
+Generated: 2026-12-06T21:35:25+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **323/323** terms pass tier audit.
+Approved progress: **325/325** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -304,6 +304,7 @@ Approved progress: **323/323** terms pass tier audit.
 | Interested Party | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Interim Hold | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Jurisdiction | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Major Influencer | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Market Concentration Threshold | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Market Structure | approved | full | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Material Control Line | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
@@ -323,6 +324,7 @@ Approved progress: **323/323** terms pass tier audit.
 | Proportionality | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Protected Reporting (Whistleblowing) | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Protected Reporting Retaliation and Access Interference | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Public Figure | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Publication Integrity | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Record Custodian | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Record Integrity | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |

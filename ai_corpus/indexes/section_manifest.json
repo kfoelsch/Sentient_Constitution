@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T20:34:55+00:00",
+  "generated_at": "2026-12-06T21:13:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -212,9 +212,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 929,
+      "total_lines": 931,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":929,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":931,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -228,17 +228,17 @@
         {"header":"4.1 Joint Invocation and Satisfaction","level":4,"line_start":159,"line_end":172,"anchor":"#41-joint-invocation-and-satisfaction"},
         {"header":"4.2 Standalone Definitions Interaction and Full Context","level":4,"line_start":173,"line_end":176,"anchor":"#42-standalone-definitions-interaction-and-full-context"},
         {"header":"5. How Definitions and Proof Work","level":3,"line_start":177,"line_end":191,"anchor":"#5-how-definitions-and-proof-work"},
-        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":612,"anchor":"#6-compass-and-definition-map"},
-        {"header":"Definitions A-Z","level":4,"line_start":258,"line_end":587,"anchor":"#definitions-a-z"},
-        {"header":"Clusters A-Z","level":4,"line_start":588,"line_end":612,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":613,"line_end":929,"anchor":"#7-two-complete-definitions"},
-        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":632,"line_end":700,"anchor":"#71-an-independent-definition-no-bypass"},
-        {"header":"No-Bypass","level":5,"line_start":640,"line_end":700,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":701,"line_end":929,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":709,"line_end":929,"anchor":null},
-        {"header":"Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":798,"line_end":849,"anchor":null},
-        {"header":"Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":850,"line_end":883,"anchor":null},
-        {"header":"Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":884,"line_end":929,"anchor":null}
+        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":614,"anchor":"#6-compass-and-definition-map"},
+        {"header":"Definitions A-Z","level":4,"line_start":258,"line_end":589,"anchor":"#definitions-a-z"},
+        {"header":"Clusters A-Z","level":4,"line_start":590,"line_end":614,"anchor":"#clusters-a-z"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":615,"line_end":931,"anchor":"#7-two-complete-definitions"},
+        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":634,"line_end":702,"anchor":"#71-an-independent-definition-no-bypass"},
+        {"header":"No-Bypass","level":5,"line_start":642,"line_end":702,"anchor":null},
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":703,"line_end":931,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":711,"line_end":931,"anchor":null},
+        {"header":"Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":800,"line_end":851,"anchor":null},
+        {"header":"Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":852,"line_end":885,"anchor":null},
+        {"header":"Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":886,"line_end":931,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -318,9 +318,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1795,
+      "total_lines": 1796,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1795,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1796,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":103,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":104,"line_end":452,"anchor":null},
@@ -347,11 +347,11 @@
         {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1409,"line_end":1441,"anchor":null},
         {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1442,"line_end":1474,"anchor":null},
         {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1475,"line_end":1535,"anchor":null},
-        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1536,"line_end":1795,"anchor":null},
-        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1592,"line_end":1680,"anchor":null},
-        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1681,"line_end":1722,"anchor":null},
-        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1723,"line_end":1745,"anchor":null},
-        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1746,"line_end":1795,"anchor":null}
+        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1536,"line_end":1796,"anchor":null},
+        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1592,"line_end":1681,"anchor":null},
+        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1682,"line_end":1723,"anchor":null},
+        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1724,"line_end":1746,"anchor":null},
+        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1747,"line_end":1796,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
@@ -551,13 +551,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 287,
+      "total_lines": 294,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":287,"anchor":"#chapter-seven-independent-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":54,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":55,"line_end":82,"anchor":"#2-why-independent-bodies-exist"},
-        {"header":"3. What Makes a Body Independent","level":3,"line_start":83,"line_end":207,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":208,"line_end":287,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":294,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":41,"line_end":55,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":56,"line_end":83,"anchor":"#2-why-independent-bodies-exist"},
+        {"header":"3. What Makes a Body Independent","level":3,"line_start":84,"line_end":208,"anchor":"#3-what-makes-a-body-independent"},
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":209,"line_end":294,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -1077,9 +1077,9 @@
       ]
     },
     "subcore_03.070_band_accountability.md": {
-      "total_lines": 5687,
+      "total_lines": 5773,
       "sections": [
-        {"header":"SUBCORE 3-J: ACCOUNTABILITY DEFINITIONS","level":1,"line_start":2,"line_end":5687,"anchor":"#subcore-3-j-accountability-definitions"},
+        {"header":"SUBCORE 3-J: ACCOUNTABILITY DEFINITIONS","level":1,"line_start":2,"line_end":5773,"anchor":"#subcore-3-j-accountability-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":26,"line_end":35,"anchor":null},
         {"header":"2. Why These Accountability Terms Are Defined","level":3,"line_start":36,"line_end":55,"anchor":null},
         {"header":"Accountability: Independent Terms","level":3,"line_start":56,"line_end":315,"anchor":"#accountability-independent-terms"},
@@ -1090,7 +1090,7 @@
         {"header":"Harm Minimization (Tradeoff Selection)","level":4,"line_start":206,"line_end":236,"anchor":"#harm-minimization-tradeoff-selection"},
         {"header":"Necessity","level":4,"line_start":237,"line_end":280,"anchor":"#necessity"},
         {"header":"Proportionality","level":4,"line_start":281,"line_end":315,"anchor":"#proportionality"},
-        {"header":"Accountability: Semi-Independent Terms","level":3,"line_start":316,"line_end":3022,"anchor":"#proportionality-c"},
+        {"header":"Accountability: Semi-Independent Terms","level":3,"line_start":316,"line_end":3107,"anchor":"#proportionality-c"},
         {"header":"Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage","level":4,"line_start":321,"line_end":340,"anchor":"#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent"},
         {"header":"Contingent Claim","level":4,"line_start":341,"line_end":379,"anchor":"#contingent-claim"},
         {"header":"Event-Contract Market","level":4,"line_start":380,"line_end":427,"anchor":"#event-contract-market"},
@@ -1124,76 +1124,78 @@
         {"header":"Protected Reporting (Whistleblowing)","level":4,"line_start":1819,"line_end":1860,"anchor":"#protected-reporting-whistleblowing"},
         {"header":"Protected Reporting Retaliation and Access Interference","level":4,"line_start":1861,"line_end":1909,"anchor":"#protected-reporting-retaliation-and-access-interference"},
         {"header":"Subversion","level":4,"line_start":1910,"line_end":1964,"anchor":"#subversion"},
-        {"header":"Governance Architecture, Decentralization, and Concentration","level":4,"line_start":1965,"line_end":1997,"anchor":"#governance-architecture-oversight-decentralization-and-concentration-cluster"},
-        {"header":"Governance","level":4,"line_start":1998,"line_end":2058,"anchor":"#governance"},
-        {"header":"Material Control Line","level":4,"line_start":2059,"line_end":2116,"anchor":"#material-control-line"},
-        {"header":"Interested Party","level":4,"line_start":2117,"line_end":2174,"anchor":"#interested-party"},
-        {"header":"Covered Body","level":4,"line_start":2175,"line_end":2216,"anchor":"#covered-body"},
-        {"header":"Integrity Trigger","level":4,"line_start":2217,"line_end":2263,"anchor":"#integrity-trigger"},
-        {"header":"Independence","level":4,"line_start":2264,"line_end":2323,"anchor":"#independent"},
-        {"header":"Initiating Seat","level":4,"line_start":2324,"line_end":2370,"anchor":"#initiating-seat"},
-        {"header":"Verify-or-Authorize Seat","level":4,"line_start":2371,"line_end":2417,"anchor":"#verify-or-authorize-seat"},
-        {"header":"Record-Opening Authority","level":4,"line_start":2418,"line_end":2470,"anchor":"#record-opening-authority"},
-        {"header":"Record Seat","level":4,"line_start":2471,"line_end":2516,"anchor":"#record-seat"},
-        {"header":"Record Custodian","level":4,"line_start":2517,"line_end":2563,"anchor":"#record-custodian"},
-        {"header":"Contest Seat","level":4,"line_start":2564,"line_end":2611,"anchor":"#contest-seat"},
-        {"header":"Primary Role","level":4,"line_start":2612,"line_end":2662,"anchor":"#primary-role"},
-        {"header":"Materially Binding Act","level":4,"line_start":2663,"line_end":2716,"anchor":"#materially-binding-act"},
-        {"header":"Materially Binding Act Record","level":4,"line_start":2717,"line_end":2771,"anchor":"#materially-binding-act-record"},
-        {"header":"Decentralization","level":4,"line_start":2772,"line_end":2821,"anchor":"#decentralization"},
-        {"header":"Standardization","level":4,"line_start":2822,"line_end":2873,"anchor":"#standardization"},
-        {"header":"Market Structure","level":4,"line_start":2874,"line_end":2943,"anchor":"#market-structure-constitutional"},
-        {"header":"Market Concentration Threshold","level":4,"line_start":2944,"line_end":3022,"anchor":"#market-concentration-threshold-constitutional"},
-        {"header":"Accountability: Dependent Clusters","level":3,"line_start":3023,"line_end":5687,"anchor":"#stakeholder-identification-participation-semi-independent"},
-        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":4,"line_start":3028,"line_end":3455,"anchor":"#collective-harm-boundary-and-harm-cluster"},
-        {"header":"Harm","level":5,"line_start":3101,"line_end":3149,"anchor":"#harm"},
-        {"header":"Psychological Harm","level":5,"line_start":3150,"line_end":3177,"anchor":"#psychological-harm"},
-        {"header":"Irreversible Harm","level":5,"line_start":3178,"line_end":3216,"anchor":"#irreversible-harm"},
-        {"header":"Cruelty","level":5,"line_start":3217,"line_end":3280,"anchor":"#cruelty"},
-        {"header":"Animal Cruelty","level":5,"line_start":3281,"line_end":3348,"anchor":"#animal-cruelty"},
-        {"header":"Harassment and Bullying","level":5,"line_start":3349,"line_end":3420,"anchor":"#harassment-and-bullying"},
-        {"header":"Collective Harm Boundary","level":5,"line_start":3421,"line_end":3455,"anchor":"#collective-harm-boundary"},
-        {"header":"Def.A2 Forum Families and Dispute Routing","level":4,"line_start":3456,"line_end":4050,"anchor":"#forum-families-and-dispute-routing-cluster"},
-        {"header":"Jurisdiction","level":5,"line_start":3517,"line_end":3563,"anchor":"#jurisdiction"},
-        {"header":"Primary-Stakes Routing","level":5,"line_start":3564,"line_end":3597,"anchor":"#primary-stakes-routing"},
-        {"header":"Forum Family, Sentient","level":5,"line_start":3598,"line_end":3626,"anchor":"#forum-family-sentient"},
-        {"header":"Forum Family, Technical","level":5,"line_start":3627,"line_end":3661,"anchor":"#forum-family-technical"},
-        {"header":"Forum Family, Institutional","level":5,"line_start":3662,"line_end":3690,"anchor":"#forum-family-institutional"},
-        {"header":"Forum Family, Environment","level":5,"line_start":3691,"line_end":3719,"anchor":"#forum-family-environment"},
-        {"header":"Forum Family, Integrity","level":5,"line_start":3720,"line_end":3763,"anchor":"#forum-family-integrity"},
-        {"header":"Forum Family, Constitutional","level":5,"line_start":3764,"line_end":3801,"anchor":"#forum-family-constitutional"},
-        {"header":"Forum Case Record","level":5,"line_start":3802,"line_end":3869,"anchor":"#forum-case-record"},
-        {"header":"Direct Case","level":5,"line_start":3870,"line_end":3905,"anchor":"#direct-case"},
-        {"header":"Review Case","level":5,"line_start":3906,"line_end":3942,"anchor":"#review-case"},
-        {"header":"Constitutional Library","level":5,"line_start":3943,"line_end":3977,"anchor":"#constitutional-library"},
-        {"header":"Constitutional Archive","level":5,"line_start":3978,"line_end":4012,"anchor":"#constitutional-archive"},
-        {"header":"Essential Record","level":5,"line_start":4013,"line_end":4050,"anchor":"#essential-record"},
-        {"header":"Non-Compliance Finding Profile","level":4,"line_start":4051,"line_end":4084,"anchor":"#non-compliance-finding-profile"},
-        {"header":"Def.A3 Standing State, Contribution, and Violation","level":4,"line_start":4085,"line_end":5191,"anchor":"#standing-state-contribution-and-violation-cluster"},
-        {"header":"Participant Standing","level":5,"line_start":4156,"line_end":4231,"anchor":"#participant-standing-constitutional"},
-        {"header":"Verified Inputs for Standing","level":5,"line_start":4232,"line_end":4291,"anchor":"#verified-inputs-for-standing"},
-        {"header":"Contribution Nature","level":5,"line_start":4292,"line_end":4356,"anchor":"#contribution-nature"},
-        {"header":"Violation Nature","level":5,"line_start":4357,"line_end":4430,"anchor":"#violation-nature-chapter-six"},
-        {"header":"Standing Effect","level":5,"line_start":4431,"line_end":4501,"anchor":"#standing-effect-chapter-six"},
-        {"header":"Standing Record","level":5,"line_start":4502,"line_end":4611,"anchor":"#standing-record-chapter-six"},
-        {"header":"Gated Pathway","level":5,"line_start":4612,"line_end":4662,"anchor":"#gated-pathway"},
-        {"header":"Influence Pathway","level":5,"line_start":4663,"line_end":4716,"anchor":"#influence-pathway"},
-        {"header":"Competency Bar","level":5,"line_start":4717,"line_end":4772,"anchor":"#competency-bar"},
-        {"header":"Competency Clearance","level":5,"line_start":4773,"line_end":4830,"anchor":"#competency-clearance"},
-        {"header":"Standing Lock","level":5,"line_start":4831,"line_end":4900,"anchor":"#standing-lock"},
-        {"header":"Institutional Authority Standing Lock","level":5,"line_start":4901,"line_end":4930,"anchor":"#institutional-authority-standing-lock"},
-        {"header":"Anti-Constitutional Misconduct Review","level":5,"line_start":4931,"line_end":4988,"anchor":"#anti-constitutional-misconduct-review"},
-        {"header":"Unified Incident","level":5,"line_start":4989,"line_end":5035,"anchor":"#unified-incident"},
-        {"header":"Unified Incident Record","level":5,"line_start":5036,"line_end":5093,"anchor":"#unified-incident-record"},
-        {"header":"Single Catastrophic Incident","level":5,"line_start":5094,"line_end":5138,"anchor":"#single-catastrophic-incident"},
-        {"header":"Sustained High-Gravity Pattern","level":5,"line_start":5139,"line_end":5191,"anchor":"#sustained-high-gravity-pattern"},
-        {"header":"Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm","level":4,"line_start":5192,"line_end":5687,"anchor":"#use-of-force-autonomous-coercion-and-mass-harm-cluster"},
-        {"header":"Use of Force","level":5,"line_start":5246,"line_end":5320,"anchor":"#use-of-force-constitutional"},
-        {"header":"Autonomous Lethal System","level":5,"line_start":5321,"line_end":5383,"anchor":"#autonomous-lethal-system-constitutional"},
-        {"header":"Weapons of Mass Harm","level":5,"line_start":5384,"line_end":5455,"anchor":"#weapons-of-mass-harm-constitutional"},
-        {"header":"Combatant / Non-Combatant Distinction","level":5,"line_start":5456,"line_end":5530,"anchor":"#combatant-non-combatant-distinction-constitutional"},
-        {"header":"Irreversible Deprivation Measure","level":5,"line_start":5531,"line_end":5614,"anchor":"#irreversible-deprivation-measure-constitutional"},
-        {"header":"Autonomous Coercion Tool","level":5,"line_start":5615,"line_end":5687,"anchor":"#autonomous-coercion-tool-constitutional"}
+        {"header":"Governance Architecture, Decentralization, and Concentration","level":4,"line_start":1965,"line_end":1999,"anchor":"#governance-architecture-oversight-decentralization-and-concentration-cluster"},
+        {"header":"Governance","level":4,"line_start":2000,"line_end":2060,"anchor":"#governance"},
+        {"header":"Material Control Line","level":4,"line_start":2061,"line_end":2118,"anchor":"#material-control-line"},
+        {"header":"Interested Party","level":4,"line_start":2119,"line_end":2176,"anchor":"#interested-party"},
+        {"header":"Covered Body","level":4,"line_start":2177,"line_end":2218,"anchor":"#covered-body"},
+        {"header":"Integrity Trigger","level":4,"line_start":2219,"line_end":2264,"anchor":"#integrity-trigger"},
+        {"header":"Major Influencer","level":4,"line_start":2265,"line_end":2306,"anchor":"#major-influencer"},
+        {"header":"Public Figure","level":4,"line_start":2307,"line_end":2348,"anchor":"#public-figure"},
+        {"header":"Independence","level":4,"line_start":2349,"line_end":2408,"anchor":"#independent"},
+        {"header":"Initiating Seat","level":4,"line_start":2409,"line_end":2455,"anchor":"#initiating-seat"},
+        {"header":"Verify-or-Authorize Seat","level":4,"line_start":2456,"line_end":2502,"anchor":"#verify-or-authorize-seat"},
+        {"header":"Record-Opening Authority","level":4,"line_start":2503,"line_end":2555,"anchor":"#record-opening-authority"},
+        {"header":"Record Seat","level":4,"line_start":2556,"line_end":2601,"anchor":"#record-seat"},
+        {"header":"Record Custodian","level":4,"line_start":2602,"line_end":2648,"anchor":"#record-custodian"},
+        {"header":"Contest Seat","level":4,"line_start":2649,"line_end":2696,"anchor":"#contest-seat"},
+        {"header":"Primary Role","level":4,"line_start":2697,"line_end":2747,"anchor":"#primary-role"},
+        {"header":"Materially Binding Act","level":4,"line_start":2748,"line_end":2801,"anchor":"#materially-binding-act"},
+        {"header":"Materially Binding Act Record","level":4,"line_start":2802,"line_end":2856,"anchor":"#materially-binding-act-record"},
+        {"header":"Decentralization","level":4,"line_start":2857,"line_end":2906,"anchor":"#decentralization"},
+        {"header":"Standardization","level":4,"line_start":2907,"line_end":2958,"anchor":"#standardization"},
+        {"header":"Market Structure","level":4,"line_start":2959,"line_end":3028,"anchor":"#market-structure-constitutional"},
+        {"header":"Market Concentration Threshold","level":4,"line_start":3029,"line_end":3107,"anchor":"#market-concentration-threshold-constitutional"},
+        {"header":"Accountability: Dependent Clusters","level":3,"line_start":3108,"line_end":5773,"anchor":"#stakeholder-identification-participation-semi-independent"},
+        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":4,"line_start":3113,"line_end":3540,"anchor":"#collective-harm-boundary-and-harm-cluster"},
+        {"header":"Harm","level":5,"line_start":3186,"line_end":3234,"anchor":"#harm"},
+        {"header":"Psychological Harm","level":5,"line_start":3235,"line_end":3262,"anchor":"#psychological-harm"},
+        {"header":"Irreversible Harm","level":5,"line_start":3263,"line_end":3301,"anchor":"#irreversible-harm"},
+        {"header":"Cruelty","level":5,"line_start":3302,"line_end":3365,"anchor":"#cruelty"},
+        {"header":"Animal Cruelty","level":5,"line_start":3366,"line_end":3433,"anchor":"#animal-cruelty"},
+        {"header":"Harassment and Bullying","level":5,"line_start":3434,"line_end":3505,"anchor":"#harassment-and-bullying"},
+        {"header":"Collective Harm Boundary","level":5,"line_start":3506,"line_end":3540,"anchor":"#collective-harm-boundary"},
+        {"header":"Def.A2 Forum Families and Dispute Routing","level":4,"line_start":3541,"line_end":4136,"anchor":"#forum-families-and-dispute-routing-cluster"},
+        {"header":"Jurisdiction","level":5,"line_start":3602,"line_end":3648,"anchor":"#jurisdiction"},
+        {"header":"Primary-Stakes Routing","level":5,"line_start":3649,"line_end":3682,"anchor":"#primary-stakes-routing"},
+        {"header":"Forum Family, Sentient","level":5,"line_start":3683,"line_end":3711,"anchor":"#forum-family-sentient"},
+        {"header":"Forum Family, Technical","level":5,"line_start":3712,"line_end":3746,"anchor":"#forum-family-technical"},
+        {"header":"Forum Family, Institutional","level":5,"line_start":3747,"line_end":3775,"anchor":"#forum-family-institutional"},
+        {"header":"Forum Family, Environment","level":5,"line_start":3776,"line_end":3804,"anchor":"#forum-family-environment"},
+        {"header":"Forum Family, Integrity","level":5,"line_start":3805,"line_end":3848,"anchor":"#forum-family-integrity"},
+        {"header":"Forum Family, Constitutional","level":5,"line_start":3849,"line_end":3886,"anchor":"#forum-family-constitutional"},
+        {"header":"Forum Case Record","level":5,"line_start":3887,"line_end":3954,"anchor":"#forum-case-record"},
+        {"header":"Direct Case","level":5,"line_start":3955,"line_end":3990,"anchor":"#direct-case"},
+        {"header":"Review Case","level":5,"line_start":3991,"line_end":4027,"anchor":"#review-case"},
+        {"header":"Constitutional Library","level":5,"line_start":4028,"line_end":4062,"anchor":"#constitutional-library"},
+        {"header":"Constitutional Archive","level":5,"line_start":4063,"line_end":4097,"anchor":"#constitutional-archive"},
+        {"header":"Essential Record","level":5,"line_start":4098,"line_end":4136,"anchor":"#essential-record"},
+        {"header":"Non-Compliance Finding Profile","level":4,"line_start":4137,"line_end":4170,"anchor":"#non-compliance-finding-profile"},
+        {"header":"Def.A3 Standing State, Contribution, and Violation","level":4,"line_start":4171,"line_end":5277,"anchor":"#standing-state-contribution-and-violation-cluster"},
+        {"header":"Participant Standing","level":5,"line_start":4242,"line_end":4317,"anchor":"#participant-standing-constitutional"},
+        {"header":"Verified Inputs for Standing","level":5,"line_start":4318,"line_end":4377,"anchor":"#verified-inputs-for-standing"},
+        {"header":"Contribution Nature","level":5,"line_start":4378,"line_end":4442,"anchor":"#contribution-nature"},
+        {"header":"Violation Nature","level":5,"line_start":4443,"line_end":4516,"anchor":"#violation-nature-chapter-six"},
+        {"header":"Standing Effect","level":5,"line_start":4517,"line_end":4587,"anchor":"#standing-effect-chapter-six"},
+        {"header":"Standing Record","level":5,"line_start":4588,"line_end":4697,"anchor":"#standing-record-chapter-six"},
+        {"header":"Gated Pathway","level":5,"line_start":4698,"line_end":4748,"anchor":"#gated-pathway"},
+        {"header":"Influence Pathway","level":5,"line_start":4749,"line_end":4802,"anchor":"#influence-pathway"},
+        {"header":"Competency Bar","level":5,"line_start":4803,"line_end":4858,"anchor":"#competency-bar"},
+        {"header":"Competency Clearance","level":5,"line_start":4859,"line_end":4916,"anchor":"#competency-clearance"},
+        {"header":"Standing Lock","level":5,"line_start":4917,"line_end":4986,"anchor":"#standing-lock"},
+        {"header":"Institutional Authority Standing Lock","level":5,"line_start":4987,"line_end":5016,"anchor":"#institutional-authority-standing-lock"},
+        {"header":"Anti-Constitutional Misconduct Review","level":5,"line_start":5017,"line_end":5074,"anchor":"#anti-constitutional-misconduct-review"},
+        {"header":"Unified Incident","level":5,"line_start":5075,"line_end":5121,"anchor":"#unified-incident"},
+        {"header":"Unified Incident Record","level":5,"line_start":5122,"line_end":5179,"anchor":"#unified-incident-record"},
+        {"header":"Single Catastrophic Incident","level":5,"line_start":5180,"line_end":5224,"anchor":"#single-catastrophic-incident"},
+        {"header":"Sustained High-Gravity Pattern","level":5,"line_start":5225,"line_end":5277,"anchor":"#sustained-high-gravity-pattern"},
+        {"header":"Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm","level":4,"line_start":5278,"line_end":5773,"anchor":"#use-of-force-autonomous-coercion-and-mass-harm-cluster"},
+        {"header":"Use of Force","level":5,"line_start":5332,"line_end":5406,"anchor":"#use-of-force-constitutional"},
+        {"header":"Autonomous Lethal System","level":5,"line_start":5407,"line_end":5469,"anchor":"#autonomous-lethal-system-constitutional"},
+        {"header":"Weapons of Mass Harm","level":5,"line_start":5470,"line_end":5541,"anchor":"#weapons-of-mass-harm-constitutional"},
+        {"header":"Combatant / Non-Combatant Distinction","level":5,"line_start":5542,"line_end":5616,"anchor":"#combatant-non-combatant-distinction-constitutional"},
+        {"header":"Irreversible Deprivation Measure","level":5,"line_start":5617,"line_end":5700,"anchor":"#irreversible-deprivation-measure-constitutional"},
+        {"header":"Autonomous Coercion Tool","level":5,"line_start":5701,"line_end":5773,"anchor":"#autonomous-coercion-tool-constitutional"}
       ]
     },
     "subcore_03.075_band_continuity.md": {
@@ -1551,17 +1553,17 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 233,
+      "total_lines": 237,
       "sections": [
-        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":3,"line_end":233,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
+        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":3,"line_end":237,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":18,"line_end":32,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":33,"line_end":58,"anchor":null},
-        {"header":"3. Integrity Trigger Categories","level":3,"line_start":59,"line_end":86,"anchor":"#3-integrity-trigger-categories"},
-        {"header":"4. What a Trigger Sets Off","level":3,"line_start":87,"line_end":131,"anchor":"#4-what-a-trigger-sets-off"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":132,"line_end":161,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":162,"line_end":198,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":199,"line_end":216,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":217,"line_end":233,"anchor":"#8-disclosure-audits"}
+        {"header":"3. Integrity Trigger Categories","level":3,"line_start":59,"line_end":87,"anchor":"#3-integrity-trigger-categories"},
+        {"header":"4. What a Trigger Sets Off","level":3,"line_start":88,"line_end":132,"anchor":"#4-what-a-trigger-sets-off"},
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":133,"line_end":162,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":163,"line_end":201,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":202,"line_end":219,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":220,"line_end":237,"anchor":"#8-disclosure-audits"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
@@ -1578,18 +1580,18 @@
       ]
     },
     "subcore_07.010_electoral_office.md": {
-      "total_lines": 169,
+      "total_lines": 170,
       "sections": [
-        {"header":"SUBCORE 7-A: ELECTORAL OFFICE","level":1,"line_start":2,"line_end":169,"anchor":"#subcore-7-a-electoral-office"},
+        {"header":"SUBCORE 7-A: ELECTORAL OFFICE","level":1,"line_start":2,"line_end":170,"anchor":"#subcore-7-a-electoral-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Electoral Office Exists","level":3,"line_start":44,"line_end":66,"anchor":"#2-why-the-electoral-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":67,"line_end":80,"anchor":"#3-independence-and-placement"},
         {"header":"4. The Electorate Roll","level":3,"line_start":81,"line_end":102,"anchor":"#4-the-electorate-roll"},
         {"header":"5. Running and Counting Votes","level":3,"line_start":103,"line_end":121,"anchor":"#5-running-and-counting-votes"},
-        {"header":"6. Selection-Funding Register","level":3,"line_start":122,"line_end":133,"anchor":"#6-selection-funding-register"},
-        {"header":"7. Public Draws","level":3,"line_start":134,"line_end":146,"anchor":"#7-public-draws"},
-        {"header":"8. Records, Accuracy, and Challenge","level":3,"line_start":147,"line_end":158,"anchor":"#8-records-accuracy-and-challenge"},
-        {"header":"9. Proportional Scaling","level":3,"line_start":159,"line_end":169,"anchor":"#9-proportional-scaling"}
+        {"header":"6. Selection-Funding Register","level":3,"line_start":122,"line_end":134,"anchor":"#6-selection-funding-register"},
+        {"header":"7. Public Draws","level":3,"line_start":135,"line_end":147,"anchor":"#7-public-draws"},
+        {"header":"8. Records, Accuracy, and Challenge","level":3,"line_start":148,"line_end":159,"anchor":"#8-records-accuracy-and-challenge"},
+        {"header":"9. Proportional Scaling","level":3,"line_start":160,"line_end":170,"anchor":"#9-proportional-scaling"}
       ]
     },
     "subcore_07.020_public_policy_office.md": {
@@ -1698,9 +1700,9 @@
       ]
     },
     "subcore_07.070_public_audit_office.md": {
-      "total_lines": 191,
+      "total_lines": 192,
       "sections": [
-        {"header":"SUBCORE 7-G: PUBLIC AUDIT OFFICE","level":1,"line_start":2,"line_end":191,"anchor":"#subcore-7-g-public-audit-office"},
+        {"header":"SUBCORE 7-G: PUBLIC AUDIT OFFICE","level":1,"line_start":2,"line_end":192,"anchor":"#subcore-7-g-public-audit-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":41,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Audit Office Exists","level":3,"line_start":42,"line_end":69,"anchor":"#2-why-the-public-audit-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":70,"line_end":83,"anchor":"#3-independence-and-placement"},
@@ -1709,8 +1711,8 @@
         {"header":"6. Figures It Cannot Verify","level":3,"line_start":119,"line_end":129,"anchor":"#6-figures-it-cannot-verify"},
         {"header":"7. Publication and Referral","level":3,"line_start":130,"line_end":140,"anchor":"#7-publication-and-referral"},
         {"header":"8. Limits on Its Power","level":3,"line_start":141,"line_end":156,"anchor":"#8-limits-on-its-power"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":157,"line_end":167,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit of the Auditor, and Challenge","level":3,"line_start":168,"line_end":191,"anchor":"#10-records-audit-of-the-auditor-and-challenge"}
+        {"header":"9. Working with the Other Offices","level":3,"line_start":157,"line_end":168,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit of the Auditor, and Challenge","level":3,"line_start":169,"line_end":192,"anchor":"#10-records-audit-of-the-auditor-and-challenge"}
       ]
     },
     "subcore_07.080_public_tax_office.md": {
@@ -1734,6 +1736,25 @@
         {"header":"8. Limits on Its Power","level":3,"line_start":209,"line_end":224,"anchor":"#8-limits-on-its-power"},
         {"header":"9. Working with the Other Offices","level":3,"line_start":225,"line_end":236,"anchor":"#9-working-with-the-other-offices"},
         {"header":"10. Public Trail, Audit, and Challenge","level":3,"line_start":237,"line_end":255,"anchor":"#10-public-trail-audit-and-challenge"}
+      ]
+    },
+    "subcore_07.090_public_disclosure_office.md": {
+      "total_lines": 254,
+      "sections": [
+        {"header":"SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE","level":1,"line_start":2,"line_end":254,"anchor":"#subcore-7-i-public-disclosure-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Disclosure Office Exists","level":3,"line_start":43,"line_end":69,"anchor":"#2-why-the-public-disclosure-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":70,"line_end":84,"anchor":"#3-independence-and-placement"},
+        {"header":"4. What It Collects","level":3,"line_start":85,"line_end":120,"anchor":"#4-what-it-collects"},
+        {"header":"5. The Influence Register","level":3,"line_start":121,"line_end":133,"anchor":"#5-the-influence-register"},
+        {"header":"6. Reconciliation and Pattern Flags","level":3,"line_start":134,"line_end":155,"anchor":"#6-reconciliation-and-pattern-flags"},
+        {"header":"7. Major Influencers","level":3,"line_start":156,"line_end":188,"anchor":"#7-major-influencers"},
+        {"header":"7.1 Who Is a Major Influencer","level":4,"line_start":161,"line_end":172,"anchor":"#71-who-is-a-major-influencer"},
+        {"header":"7.2 The Major-Influencer Record","level":4,"line_start":173,"line_end":188,"anchor":"#72-the-major-influencer-record"},
+        {"header":"8. Privacy and What It Keeps","level":3,"line_start":189,"line_end":201,"anchor":"#8-privacy-and-what-it-keeps"},
+        {"header":"9. Limits on Its Power","level":3,"line_start":202,"line_end":222,"anchor":"#9-limits-on-its-power"},
+        {"header":"10. Working with the Other Offices","level":3,"line_start":223,"line_end":234,"anchor":"#10-working-with-the-other-offices"},
+        {"header":"11. Records, Audit, and Challenge","level":3,"line_start":235,"line_end":254,"anchor":"#11-records-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {
@@ -3554,19 +3575,19 @@
       ]
     },
     "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md": {
-      "total_lines": 266,
+      "total_lines": 267,
       "sections": [
-        {"header":"CF-16.465: Standard Records, Forms, and Evidence Artifacts","level":1,"line_start":1,"line_end":266,"anchor":null},
+        {"header":"CF-16.465: Standard Records, Forms, and Evidence Artifacts","level":1,"line_start":1,"line_end":267,"anchor":null},
         {"header":"CF-16.465 §1 Purpose, Role, and Scope","level":2,"line_start":66,"line_end":73,"anchor":null},
         {"header":"CF-16.465 §2 Why Standard Forum Records Exist","level":2,"line_start":74,"line_end":87,"anchor":null},
         {"header":"CF-16.465 §3 Minimum Record Set","level":2,"line_start":88,"line_end":132,"anchor":null},
         {"header":"CF-16.465 §4 Required Fields","level":2,"line_start":133,"line_end":149,"anchor":null},
         {"header":"CF-16.465 §5 Access Classes","level":2,"line_start":150,"line_end":164,"anchor":null},
         {"header":"CF-16.465 §6 Evidence Artifact Handling","level":2,"line_start":165,"line_end":172,"anchor":null},
-        {"header":"CF-16.465 §7 Publication, Retention, and Reconciliation","level":2,"line_start":173,"line_end":245,"anchor":null},
-        {"header":"CF-16.465 §7.1 Retention Classes and Physical Backup","level":3,"line_start":195,"line_end":234,"anchor":null},
-        {"header":"CF-16.465 §7.2 Constitutional Library and Constitutional Archive","level":3,"line_start":235,"line_end":245,"anchor":null},
-        {"header":"CF-16.465 §8 Non-Compliant Record Patterns","level":2,"line_start":246,"line_end":266,"anchor":null}
+        {"header":"CF-16.465 §7 Publication, Retention, and Reconciliation","level":2,"line_start":173,"line_end":246,"anchor":null},
+        {"header":"CF-16.465 §7.1 Retention Classes and Physical Backup","level":3,"line_start":195,"line_end":235,"anchor":null},
+        {"header":"CF-16.465 §7.2 Constitutional Library and Constitutional Archive","level":3,"line_start":236,"line_end":246,"anchor":null},
+        {"header":"CF-16.465 §8 Non-Compliant Record Patterns","level":2,"line_start":247,"line_end":267,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md": {

@@ -1977,6 +1977,8 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - [Interested Party](subcore_03.070_band_accountability.md#interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
 - [Covered Body](subcore_03.070_band_accountability.md#covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
 - [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
+- [Major Influencer](subcore_03.070_band_accountability.md#major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
+- [Public Figure](subcore_03.070_band_accountability.md#public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
 - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
 - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
 - [Record Seat](subcore_03.070_band_accountability.md#record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
@@ -2255,6 +2257,89 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - **What must hold**
   - **Primary failure:** Treat a trigger as a finding, or impose consequences on a trigger alone; or leave a trigger with the body or member it concerns as the only one to decide it.
   - **Secondary failure:** Ignore, reclassify, or delay a trigger to protect the body or member it concerns, or open one without a stated basis or to retaliate.
+
+---
+
+<a id="major-influencer"></a>
+
+#### Major Influencer
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 7-I §7.1 Who Is a Major Influencer](subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), which sets the thresholds.
+- Downstream:
+  - [Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); and
+  - **CF-16.465 §7.1** (*Retention Classes and Physical Backup*), which lists the major-influencer record among the Essential Records.
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Covered Body](subcore_03.070_band_accountability.md#covered-body), and
+  - [Essential Record](subcore_03.070_band_accountability.md#essential-record).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: a major influencer is a party that spends heavily, or keeps a team at work, to influence the bodies that decide for others. Its full record is kept as an Essential Record, so that no one can make it disappear.*
+
+- **What it is**
+  - **In scope:** An [interested party](subcore_03.070_band_accountability.md#interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, spends more than the major-influencer spending threshold to influence [covered bodies](subcore_03.070_band_accountability.md#covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact. The thresholds and their defaults are in Subcore 7-I §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
+  - **Out of scope:** A sentient who speaks only for their own stake, unpaid and for no one else. A party below every threshold for a full gift-aggregation period is no longer current, though its major-influencer record is kept.
+  - **Depends on:** [Interested Party](subcore_03.070_band_accountability.md#interested-party); [Material stake](core_00.000_preamble.md#material-stake), by which an adopter may set lower thresholds.
+<a id="major-influencer-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether every party above a threshold was identified and documented.
+
+    **Primary assessment:** Evaluate whether:
+    1. spending and effort were counted across every covered body, together with the parties acting with it or through intermediaries; and
+    2. each major influencer's record was kept as an Essential Record, with physical backups in separate regions held by different custodians.
+<a id="major-influencer-c"></a>
+- **What must hold**
+  - **Primary failure:** Leave a party above a threshold undocumented, including by splitting its effort among parties acting together, or raise a threshold above the default.
+  - **Secondary failure:** Hold a major-influencer record only in one place or under the control of the party it concerns.
+
+---
+
+<a id="public-figure"></a>
+
+#### Public Figure
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: [Subcore 7-I §8 Privacy and What It Keeps](subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) (S7-I §8), where a public figure is named in the influence register even when speaking only for their own stake.
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Major Influencer](subcore_03.070_band_accountability.md#major-influencer), and
+  - [Primary Role](subcore_03.070_band_accountability.md#primary-role).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: a public figure is someone whose name alone carries weight with those who decide: anyone who holds or has held public office, and anyone widely known to the public, such as a celebrity. When they approach a body that decides for others, the public may see it, even when they speak only for themselves.*
+
+- **What it is**
+  - **In scope:** A sentient who:
+    - holds or has held a public office, a [Primary Role](subcore_03.070_band_accountability.md#primary-role), or a seat in a [covered body](subcore_03.070_band_accountability.md#covered-body), or is a candidate for one; or
+    - is widely known to the public, such as a celebrity, so that their name gives their contact weight beyond their own stake.
+  - **Out of scope:** A sentient known only within their own community, workplace, or field, or known to the public only because of the matter at hand.
+  - **Depends on:** [Primary Role](subcore_03.070_band_accountability.md#primary-role); [Covered Body](subcore_03.070_band_accountability.md#covered-body).
+<a id="public-figure-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether the influence of those whose names carry weight was made visible.
+
+    **Primary assessment:** Evaluate whether:
+    1. each sentient who holds or has held public office, a Primary Role, or a seat in a covered body was treated as a public figure; and
+    2. their influence contact was named in the influence register without publishing their private contact details.
+<a id="public-figure-c"></a>
+- **What must hold**
+  - **Primary failure:** Leave a former officeholder or a widely known sentient unnamed in the influence register because they spoke only for their own stake.
+  - **Secondary failure:** Treat a sentient as a public figure only because of the matter at hand, or publish a public figure's private contact details.
 
 ---
 
@@ -4033,6 +4118,7 @@ See **Anti-Segmentation Principle**.
     - Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record.
     - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Five §3.2 Custody Chain](core_25.000_incorporation.md#32-custody-chain) are also Essential Records.
     - A [Standing Record](subcore_03.070_band_accountability.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
+    - The record of each [Major Influencer](subcore_03.070_band_accountability.md#major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
   - **Out of scope:** routine entries; ordinary non-routine entries, which keep one physical backup; and the working custody of a [Standing Record](subcore_03.070_band_accountability.md#standing-record), which stays with its record custodian under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 <a id="essential-record-a"></a>
 - **How to measure and assess**

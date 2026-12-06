@@ -80,6 +80,8 @@ EXPECTED_TOPIC_GROUPS: dict[str, list[str]] = {
         "Interested Party",
         "Covered Body",
         "Integrity Trigger",
+        "Major Influencer",
+        "Public Figure",
         "Independence",
         "Initiating Seat",
         "Verify-or-Authorize Seat",

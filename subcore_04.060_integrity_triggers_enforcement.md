@@ -78,7 +78,8 @@ An [integrity trigger](subcore_03.070_band_accountability.md#integrity-trigger) 
 - **Hidden influence:**
   - **Conflict concealment:** failing to disclose a conflict, or failing to recuse ([Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
   - **Influence-contact concealment:** influence contact left unrecorded or undisclosed ([Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
-  - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)).
+  - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*));
+  - **Disclosure mismatch or pattern:** a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
 
 A violation of the gift and funding rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity) is an integrity trigger in the category it fits.
 
@@ -189,6 +190,8 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 **Funding-change log:** Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. The log must let a reader see whether a change followed a decision adverse to the funder.
 
+**Filed with the Public Disclosure Office:** Each gift-register entry and funding-change-log entry is also filed with the Public Disclosure Office within the gift-register entry window, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects).
+
 **Routing:** A violation of these rules:
 
 - is an integrity trigger under [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
@@ -216,13 +219,14 @@ The rules are as follows:
 <a id="8-disclosure-audits"></a>
 ### 8. Disclosure Audits
 
-*In plain terms: members and panelists say what ties and stakes they have. The Public Audit Office checks some of them at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
+*In plain terms: members and panelists say what ties and stakes they have, and bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
 
 The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members. The audits work as follows:
 
 - **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
 - **Pinpointed audits:** only on a published trigger, such as one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories), a pattern in the gift register or the funding-change log, a report from any sentient that states its basis, or a referral from a forum. A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger when it publishes the result.
 - **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*).
+- **Reconciliation audits:** the office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts. It audits a sample drawn by lot each year, at a published rate that rises with material stake, and audits pinpointed on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags). It checks the Public Disclosure Office's reconciliations in the same audits.
 - **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
 - **Outcome:** the office publishes each result and refers an undisclosed conflict to an **Integrity** forum under [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing). The forum decides recusal and its consequences. The office decides nothing and sanctions no one.
 
