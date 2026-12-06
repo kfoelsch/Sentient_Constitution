@@ -1400,6 +1400,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
     - appointing authority;
     - institution; or
     - stakeholder bloc.
+  - **Appointing authorities and adopting institutions:** for them, this floor protects the bodies they seat: no single appointing authority, institution, or stakeholder bloc, themselves included, may hold durable control of those bodies.
 
 **Disclosure and recusal:**
 
@@ -1427,6 +1428,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - covert control.
 - **Independent external review:**
   - **Requirement:** At defined intervals, independent external review of covered bodies is mandatory, with depth and frequency scaled to material stake and dependency.
+  - **Appointing authorities and adopting institutions:** their review covers how they design, seat, rotate, and remove the members of the bodies they seat, not their other functions.
   - **Default reviewer:** By default, **Integrity** forums conduct it under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*) and the cross-forum anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
   - **Reviewer independence:** The reviewer:
     - must be structurally separate from the body under review; and
@@ -1465,6 +1467,8 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - corruption;
   - capture participation;
   - persistent procedural unfairness.
+
+  The members of an appointing authority are removable for the same causes and through the same due process by whoever seats them.
 - **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
 - **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
@@ -1731,7 +1735,7 @@ The rules below apply that floor where impartiality is most often doubted:
 
 *In plain terms: money can keep a deciding body running. It must never decide what the body decides.*
 
-This sub-Article applies to whoever funds, budgets for, or pays a covered body named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*):
+This sub-Article applies to whoever funds, budgets for, or pays a covered body named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*). For an appointing authority or adopting institution, it applies to the funding of its work designing, seating, rotating, and removing members, and to the funding of the bodies it seats:
 
 - **Funding integrity:** No one who funds, budgets for, or pays a covered body may use that power to steer it. They must not:
   - tie funding to the outcome of a matter, a class of outcomes, a finding, or a published figure;

@@ -2561,4 +2561,14 @@ Committed on branch `work`.
 - **Duties that now fit appointing authorities and adopting institutions awkwardly, left unchanged and listed for the custodian:** Article XV-A's structural floor against "durable control by any single appointing authority" applied to an appointing authority itself; Article XV-B's interval external review by **Integrity** forums applied to a whole adopting institution; Article XV-C's removal of members "by their appointing authorities" where the covered body is itself the appointing authority; Article XVI-C's funding-integrity floor applied to the funders of a whole adopting institution; and Subcore 4-B §8's random disclosure audits across all officers of an adopting institution.
 - Committed on `work`.
 
+**One thousand three hundred and thirty-sixth move (the five awkward fits of move 1335 fixed for appointing authorities and adopting institutions; 2026-12-06).** Decision (custodian, in session: "Fix all please."). **Effect on a rule:** each fix narrows how a duty applies to appointing authorities and adopting institutions now that they are covered bodies (move 1335), so the duty reaches their seating and removal functions instead of everything they do; one fills a gap. What changed:
+
+1. **Article XV-A, *Rules and safeguards*:** new sub-item: for appointing authorities and adopting institutions the anti-control floor protects the bodies they seat, and no single appointing authority, institution, or stakeholder bloc, themselves included, may hold durable control of those bodies.
+2. **Article XV-B, *Independent external review*:** new sub-item: their review covers how they design, seat, rotate, and remove the members of the bodies they seat, not their other functions.
+3. **Article XV-C, *Removal for cause*:** new sentence (the gap): the members of an appointing authority are removable for the same causes and through the same due process by whoever seats them.
+4. **Article XVI-C:** the opening sentence adds that, for an appointing authority or adopting institution, the funding-integrity floor applies to the funding of its seating and removal work and of the bodies it seats.
+5. **Subcore 4-B §8:** for an appointing authority or adopting institution, disclosure audits reach only the members and officers who take part in seating, rotating, or removing members.
+
+Committed on `work`.
+
 **Next file:** [README.md](README.md)
