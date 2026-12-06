@@ -270,6 +270,7 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - no body can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure the office has not verified or has flagged;
   - a figure that cannot be verified is read in the way that better protects those whose matters depend on it;
   - a required audit happens even where every other qualified auditor is conflicted or captured;
+  - the disclosures of members and panelists are audited at random and on a stated basis, and an Integrity Forum decides what follows;
   - the office is itself audited by an auditor it does not choose; and
   - the office cannot order, sanction, or decide anything, and it is paid by none of the bodies whose figures it checks.
 - **Public Tax Office:** is the revenue office that assesses and collects the taxes assemblies enact, publishes independent revenue and debt forecasts, pays the commitments this Constitution protects first when revenue falls short, and runs the fiscal brake on public debt. Its operating rules are in [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*). It guarantees every sentient that:

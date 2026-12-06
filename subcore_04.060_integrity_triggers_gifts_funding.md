@@ -21,7 +21,8 @@
 Subcore 4-B is the constitutional owner of:
 
 - the **integrity trigger categories** every institution uses;
-- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*); and
+- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*);
+- the **disclosure audits** that verify [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures; and
 - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
 
 Each institution's control map, named owners, and escalation routes stay in the institutions corpus.
@@ -125,6 +126,19 @@ These rules carry [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-c
 - **Integrity-first routing:** If the dispute is mainly about that recusal failure, or about a final serious misconduct finding that comes from it, it goes to **Integrity** forums first under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), using the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
 - **No self-judging:** No body may be the only final forum deciding whether its own member should have stepped aside.
 - **Backup routing for external review:** Where the integrity of an **Integrity** forum is itself materially at issue, its required external review follows the backup routing of Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*), without narrowing the duty to review.
+
+<a id="6-disclosure-audits"></a>
+### 6. Disclosure Audits
+
+*In plain terms: members and panelists say what ties and stakes they have. The Public Audit Office checks some of them at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
+
+The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies):
+
+- **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+- **Pinpointed audits:** only on a published trigger, such as one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories), a pattern in the gift register or the funding-change log, a report from any sentient that states its basis, or a referral from a forum. A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger when it publishes the result.
+- **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*).
+- **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
+- **Outcome:** the office publishes each result and refers an undisclosed conflict to an **Integrity** forum under [§5 Recusal Failures and Review Routing](#5-recusal-failures-and-review-routing). The forum decides recusal and its consequences. The office decides nothing and sanctions no one.
 
 ---
 

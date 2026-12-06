@@ -2343,4 +2343,14 @@ Committed on branch `work`.
 - **Translations not edited:** 119 citations of Article XV-A to XV-F in 60 files under `translations/`, and 95 in 38 files under `project/translation_drafts/`, now carry the old letters or anchors. They are left for the translation work, which must map old B–F to D–H and split old A into A to C, with the routing paragraph now in Subcore 4-B §5.
 - Committed on `work`.
 
+**One thousand three hundred and eleventh move (disclosures are checked by random and pinpointed audit by the Public Audit Office, and an **Integrity** forum decides what follows; 2026-12-06; CHANGE IN MEANING).** Decision (custodian, in session, on Article XV-A *Ongoing disclosure and recusal*: "I think this should also be checked by random and pinpointed audit. Do you think that's a job for the PAO or does it fit better elsewhere?"; answered that the Public Audit Office audits and **Integrity** forums decide, keeping fact-gathering apart from judgment). **Effect on a rule:** a new audit duty for the Public Audit Office; new grounds on which disclosures are checked; no new power to sanction. What changed:
+
+- **Article XV-A:** new *Disclosures audited* item: disclosures are checked by random audit and by pinpointed audit on a published trigger, by the Public Audit Office; an **Integrity** forum decides recusal and consequences.
+- **New Subcore 4-B §6 (*Disclosure Audits*):** a yearly random draw at a published rate that rises with material stake, every covered body audited at least once between its external reviews under Article XV-B; pinpointed audits only on a published trigger (an integrity trigger category, a pattern in the gift register or funding-change log, a report from any sentient that states its basis, or a forum referral), never without a stated basis and never to retaliate (Article XV-C anti-pretext), with the trigger published with the result; checks only what the disclosure needs; fieldwork may go to auditors drawn by lot from clearance holders; results published and undisclosed conflicts referred to an **Integrity** forum under §5. Subcore 4-B §1 lists it.
+- **Subcore 7-G:** §1 scope and §4 (*Disclosures*) add the audits; §10 has the lot-drawn panel that audits the office also audit its own decision-makers' and staff's disclosures.
+- **Chapter Seven §4:** a new Public Audit Office guarantee.
+- **Regression scenario:** RS-CH2-RISK-026 (a random audit finds a spouse's stake; a documented report opens a pinpointed audit; a request with no basis does not; the forum orders recusal).
+- **Choice made in drafting, for the custodian to confirm:** a report from any sentient opens a pinpointed audit only if it states its basis.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

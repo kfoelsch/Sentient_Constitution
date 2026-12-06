@@ -274,8 +274,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-023 | CH1 | draft |
 | RS-CH2-RISK-024 | CH1 | draft |
 | RS-CH2-RISK-025 | CH1 | draft |
+| RS-CH2-RISK-026 | CH1 | draft |
 
-**Matrix row count:** 242 (pass=166, draft=76, fail=0).
+**Matrix row count:** 243 (pass=166, draft=77, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1503,6 +1504,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** An assembly member, paid half in locked public bonds, has a spouse buy credit-default insurance on the polity's debt through a foreign broker. Two years later, with debt near the ceiling, a majority proposes cutting survival payments to reassure bondholders, and a minority proposes doubling members' cash pay to make up for falling bond prices. **Expect:** the insurance is hedging by a household member, a violation under [Chapter Eighteen §10](../core_18.000_assemblies.md#10-members-pay) (*Members' Pay*) §10.2 (*The Bond Part*), answered for under Chapter Twelve; holding the required bonds is not itself a conflict under Article XV-E. The cut to survival payments is barred (§10.4 *Balancing the Stake*; Subcore 7-H §7.7). Pay is set by formula, not by the assembly; a change takes effect only for the next term (Chapter Eighteen §9 *No pay rise for itself*). If the debt is later restructured, members' bonds take at least the same loss as every other holder's, and the outcome part is cut by a tenth for each percentage point median income fell over the term (§10.3 *The Outcome Part*).
 - **Read with:** Chapter Eighteen §§9, 10; Article XV-E; Subcore 7-H §7.7.
+
+### Scenario ID: RS-CH2-RISK-026
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A regional Institutional forum panelist's disclosure lists no business ties. The Public Audit Office's yearly random draw selects it, and the auditors find the panelist's spouse holds a material stake in a firm with a matter pending before the panel. Separately, a journalist reports, with documents, that another panelist took paid consulting from a party appearing before them; a rival member then asks for an audit of a third panelist without giving any basis. **Expect:** under [Subcore 4-B §6](../subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits) (*Disclosure Audits*) the random audit and the documented report both proceed; the request with no stated basis does not open a pinpointed audit, and the anti-pretext floor of Article XV-C applies. The office publishes each result with its trigger and refers the undisclosed stakes to an **Integrity** forum (Subcore 4-B §5), which orders recusal from the pending matters and decides whether the concealment is misconduct; the office itself orders nothing (Subcore 7-G §8). The panel's own forum is not the only final forum on the question (Article XV-A *No self-judging*).
+- **Read with:** Article XV-A; Subcore 4-B §§5, 6; Subcore 7-G §§4, 8.
 
 
 ## 6) Scoring and evaluation

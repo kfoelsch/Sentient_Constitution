@@ -28,7 +28,7 @@
 
 **Chapter scope:** The office:
 
-- verifies the figures listed in §4 (*What It Verifies*);
+- verifies the figures listed in §4 (*What It Verifies*), and audits the disclosures of members and panelists;
 - audits as auditor of last resort (§5 *Audit of Last Resort*);
 - deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
 - publishes what it finds and refers matters to forums (§7 *Publication and Referral*);
@@ -91,8 +91,9 @@ The office verifies these figures:
 - **Emergency capacity reserves:** their balances, draws, and restoration;
 - **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
 - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
-- **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them; and
-- **Certification and readiness figures,** where a forum or an affected sentient challenges them.
+- **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
+- **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
+- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §6 Disclosure Audits](subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.
 
@@ -172,7 +173,7 @@ The office works with the other bodies as follows:
 - **Public trail:** the office keeps its methods, verification calendar, findings, flags, corrections, and referrals open to the public, subject to Chapter Seven §3 (*Information handling and privacy*).
 - **Yearly report:** it reports each year on the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
 
-**Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors, and the findings and its response are published. These sentients are left out of the draw:
+**Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The same panel audits the disclosures of the office's own decision-makers and staff. The office does not choose its auditors, and the findings and its response are published. These sentients are left out of the draw:
 
 - anyone with a conflict of interest in the office or its findings;
 - the office's decision-makers and staff, during their term and the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
