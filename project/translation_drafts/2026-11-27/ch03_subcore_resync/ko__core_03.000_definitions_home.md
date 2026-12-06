@@ -259,6 +259,427 @@ Draft provenance
 #### 2.2 단독 정의의 상호작용과 온전한 맥락
 정의를 독립 또는 준독립이라 부른다고 무리 소속을 건너뛰게 하지 않는다. 의존 무리는 여전히 온전한 실세계 체계 맥락에서 함께 충족되어야 한다. 어떤 조각도 벗겨 내고, 재분류하고, 홀로 적용해 준수 결과를 바꾸면 안 된다.
 
+
+### 스테이징 추가 — §6 나침반과 정의 지도
+
+<!-- Staging translation of pinned source §6, including both full A-Z directories. Source anchor: #6-compass-and-definition-map; base commit: da1576d8d; SHA-256: c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. -->
+
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상류:
+  - [헌법 사원(四元)](../../../../core_00.000_preamble.md#constitutional-tetrad);
+  - [두 헌법 목적](../../../../core_00.000_preamble.md#two-constitutional-aims);
+  - [실질 이해관계](../../../../core_00.000_preamble.md#material-stake);
+  - [전문 §2 측정 개관](../../../../core_00.000_preamble.md#2-measurements-overview).
+- 하류: 제3장의 모든 밴드 정의와 **Def.** 종속 클러스터를 위한 헌법적 방향 설정.
+- 함께 읽기:
+  - [Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions),
+  - [§3.1 Invocation, Satisfaction, and Compliance](../../../../core_03.000_definitions_home.md#31-invocation-satisfaction-and-compliance),
+  - [§4.1 Joint Invocation and Satisfaction](../../../../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction), and
+  - [§4.2 Standalone Definitions Interaction and Full Context](../../../../core_03.000_definitions_home.md#42-standalone-definitions-interaction-and-full-context) meta rules before applying any dependent cluster.
+</details>
+
+<br>
+
+*쉽게 말해: 제3장은 두 목적과 사원(四元)의 네 다리로 분류됩니다. 첫 번째 표는 각 목적과 다리의 정점 파일을, 두 번째 표는 정의 본문이 있는 밴드 파일을 보여 주며, 알파벳순 색인은 모든 정의를 이름별로 열거합니다.*
+
+제3장의 정의는 다음에 따라 분류됩니다:  [두 헌법 목적](../../../../core_00.000_preamble.md#two-constitutional-aims) and the [헌법 사원(四元)](../../../../core_00.000_preamble.md#constitutional-tetrad).
+
+**정점 파일.** 각 정점 파일에는 하나의 목적 또는 다리의 핵심 정의, 그것이 밴드 정의로 나뉘는 방식의 지도, 그리고 측정 계열이 들어 있습니다.
+
+| 목적 또는 다리 | 종류 | 하위 코어 | 파일 |
+|---|---|---|---|
+| **Accountability** | Tetrad leg | [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) | [subcore_03.040_apex_accountability_leg.md](../../../../subcore_03.040_apex_accountability_leg.md) |
+| **Continuity** | Constitutional aim | [3-E](../../../../subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) | [subcore_03.045_apex_continuity_aim.md](../../../../subcore_03.045_apex_continuity_aim.md) |
+| **Flourishing** | Constitutional aim | [3-F](../../../../subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim) | [subcore_03.050_apex_flourishing_aim.md](../../../../subcore_03.050_apex_flourishing_aim.md) |
+| **Oversight** | Tetrad leg | [3-G](../../../../subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg) | [subcore_03.055_apex_oversight_leg.md](../../../../subcore_03.055_apex_oversight_leg.md) |
+| **Participation** | Tetrad leg | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
+| **Timeliness** | Tetrad leg | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
+
+**밴드 파일.** 각 밴드 파일에는 독립 용어, 준독립 용어, 종속 클러스터 등 정의 전체가 들어 있습니다.
+
+| 밴드 | 하위 코어 | 파일 | **Def.** 클러스터 범위 |
+|---|---|---|---|
+| **Accountability** | [3-J](../../../../subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) | [subcore_03.070_band_accountability.md](../../../../subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
+| **Continuity** | [3-K](../../../../subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions) | [subcore_03.075_band_continuity.md](../../../../subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
+| **Integrative** (cross-leg) | [3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions) | [subcore_03.080_band_integrative.md](../../../../subcore_03.080_band_integrative.md) | **Def.I1** |
+| **Oversight** | [3-M](../../../../subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions) | [subcore_03.085_band_oversight.md](../../../../subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
+| **Participation** | [3-N](../../../../subcore_03.090_band_participation.md#subcore-3-n-participation-definitions) | [subcore_03.090_band_participation.md](../../../../subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
+| **Constitutional Performance** | [3-O](../../../../subcore_03.095_band_performance.md#subcore-3-o-constitutional-performance-definitions) | [subcore_03.095_band_performance.md](../../../../subcore_03.095_band_performance.md) | none; holds only the measurement family, and its terms are in the Continuity band |
+
+열두 파일 모두 이 장에 효력을 갖고 연결된 하위 코어 파일입니다. 두 목적과 적시성 다리에는 자체 밴드 파일이 없습니다. 해당 용어는 위 밴드 파일에 있으며, 각각의 정점 파일이 그 위치를 안내합니다.
+
+---
+
+아래 알파벳순 색인은 모든 정의와 클러스터 이름을 검색할 수 있는 목록입니다. 위치를 안내할 뿐, 이름의 의미를 바꾸지 않습니다.
+
+<details>
+<summary><strong><span style="color: #2563eb;">알파벳순 색인: 정의와 클러스터</span></strong></summary>
+
+> 이 색인은 **독자 안내일 뿐**입니다. 이 장의 구속력 있는 의무를 더하거나, 빼거나, 재배열하거나, 좁히지 않습니다. 운영상 의미는 아래 정의 항목에 있습니다.
+
+이 색인은 **정의 A-Z**와 **클러스터 A-Z**를 별도로 열거합니다. 제3장에 보이는 각 정의 표지는 한 번씩, 번호가 있는 각 클러스터 제목도 한 번씩 나타납니다. 링크는 탐색을 위한 안정 앵커만 사용하며 라우팅 규칙, 포인터 항목, 대체 본거지 또는 스텁 정의를 만들지 않습니다. 종속 클러스터의 공동 충족 규칙은 위의 [§4 — 종속 클러스터 규칙](#4-dependent-cluster-rules)에 명시되어 있습니다.
+
+<a id="independent-definitions-a-z"></a>
+<a id="semi-independent-definitions-a-z"></a>
+<a id="dependent-clusters-a-z"></a>
+<a id="definitions-a-z-unified"></a>
+<a id="all-definitions-and-clusters-a-z"></a>
+<a id="definitions-a-z"></a>
+
+#### 정의 A-Z
+
+- [추상적 엄격성](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
+- [접근성](../../../../subcore_03.090_band_participation.md#accessibility)
+- [책무](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+- [재결과 분쟁 해결](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
+- [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
+- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [적대적·규모화된·착취된 조건](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
+- [동물 학대](../../../../subcore_03.070_band_accountability.md#animal-cruelty)
+- [동물 생명](../../../../subcore_03.090_band_participation.md#animal-life)
+- [포획 금지](../../../../subcore_03.075_band_continuity.md#anti-capture)
+- [반헌법 부당행위 검토](../../../../subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review)
+- [축출 금지 바닥](../../../../subcore_03.075_band_continuity.md#anti-displacement-floor)
+- [집회](../../../../subcore_03.090_band_participation.md#assembly)
+- [귀속 가능 행위](../../../../subcore_03.070_band_accountability.md#attributable-action)
+- [귀속 완전성](../../../../subcore_03.070_band_accountability.md#attribution-integrity)
+- [감사 가능성](../../../../subcore_03.085_band_oversight.md#auditability)
+- [권한 체계와 내부 위계](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
+- [자율 강제 도구](../../../../subcore_03.070_band_accountability.md#autonomous-coercion-tool)
+- [자율 살상 체계](../../../../subcore_03.070_band_accountability.md#autonomous-lethal-system)
+- [피할 수 있는 부담](../../../../subcore_03.075_band_continuity.md#avoidable-burden)
+- [최선의 이익 표준](../../../../subcore_03.090_band_participation.md#best-interest-standard)
+- [이해관계자의 구속력 있는 선택 — 결정 해결 요건](../../../../subcore_03.090_band_participation.md#binding-stakeholder-choice--decision-resolution-requirements)
+- [생존 바닥 접근](../../../../subcore_03.075_band_continuity.md#bodily-maintenance-access)
+- [부담 감축 의무](../../../../subcore_03.075_band_continuity.md#burden-reduction-duty)
+- [사업 창설](../../../../subcore_03.090_band_participation.md#business-creation)
+- [능력 요건](../../../../subcore_03.085_band_oversight.md#capability-requirement)
+- [연쇄 실패](../../../../subcore_03.075_band_continuity.md#cascading-failure)
+- [Cause Finding](../../../../subcore_03.075_band_continuity.md#cause-finding)
+- [Certification Condition](../../../../subcore_03.075_band_continuity.md#certification-condition)
+- [Certification Denial](../../../../subcore_03.075_band_continuity.md#certification-denial)
+- [Certification Pass](../../../../subcore_03.075_band_continuity.md#certification-pass)
+- [Certification Revocation](../../../../subcore_03.075_band_continuity.md#certification-revocation)
+- [Challenge Path](../../../../subcore_03.075_band_continuity.md#challenge-path)
+- [Charter Pointer](../../../../subcore_03.075_band_continuity.md#charter-pointer)
+- [Charter Role Map](../../../../subcore_03.075_band_continuity.md#charter-role-map)
+- [Chartered Party](../../../../subcore_03.075_band_continuity.md#chartered-party)
+- [Cited System](../../../../subcore_03.075_band_continuity.md#cited-system)
+- [Class Repair Window](../../../../subcore_03.070_band_accountability.md#class-repair-window)
+- [분류에 맞춰 세기 조절된 거버넌스](../../../../subcore_03.085_band_oversight.md#classification-scaled-governance)
+- [Clean Recertification](../../../../subcore_03.075_band_continuity.md#clean-recertification)
+- [강제와 조작](../../../../subcore_03.090_band_participation.md#coercion-and-manipulation)
+- [집단 책무 실패](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
+- [집단 해 경계](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
+- [집단 조직](../../../../subcore_03.090_band_participation.md#collective-organization)
+- [전투원 / 비전투원 구분](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
+- [역량 문턱](../../../../subcore_03.070_band_accountability.md#competency-bar)
+- [역량 허가](../../../../subcore_03.070_band_accountability.md#competency-clearance)
+- [동의](../../../../subcore_03.090_band_participation.md#consent)
+- [동의, 성적](../../../../subcore_03.090_band_participation.md#consent-sexual)
+- [Constitutional Archive](../../../../subcore_03.070_band_accountability.md#constitutional-archive)
+- [Constitutional Charter](../../../../subcore_03.075_band_continuity.md#constitutional-charter)
+- [헌법적 충돌](../../../../subcore_03.080_band_integrative.md#constitutional-collision)
+- [헌법적 충돌 기록](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record)
+- [헌법 공동체](../../../../subcore_03.090_band_participation.md#constitutional-community)
+- [헌법 제약](../../../../subcore_03.080_band_integrative.md#constitutional-constraint)
+- [헌법 계약 층](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer)
+- [헌법 효율](../../../../subcore_03.075_band_continuity.md#constitutional-efficiency)
+- [헌법 비상과 비상대비](../../../../subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency)
+- [Constitutional Library](../../../../subcore_03.070_band_accountability.md#constitutional-library)
+- [이의제기 담당석](../../../../subcore_03.070_band_accountability.md#contest-seat)
+- [다툴 수 있음](../../../../subcore_03.070_band_accountability.md#contestability)
+- [다툼 있는 감지자 생명](../../../../subcore_03.090_band_participation.md#contested-sentient-life)
+- [조건 청구](../../../../subcore_03.070_band_accountability.md#contingent-claim)
+- [Continuity (Constitutional Aim)](../../../../subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
+- [기여의 성격](../../../../subcore_03.070_band_accountability.md#contribution-nature)
+- [코퍼스](../../../../subcore_03.080_band_integrative.md#corpus)
+- [창작물 귀속](../../../../subcore_03.075_band_continuity.md#creative-work-attribution)
+- [시스템 간 추출](../../../../subcore_03.075_band_continuity.md#cross-system-extraction)
+- [잔인](../../../../subcore_03.070_band_accountability.md#cruelty)
+- [분권](../../../../subcore_03.070_band_accountability.md#decentralization)
+- [의존](../../../../subcore_03.075_band_continuity.md#dependency)
+- [파생 정보](../../../../subcore_03.080_band_integrative.md#derived-information)
+- [파생 감지자](../../../../subcore_03.090_band_participation.md#derived-sentient)
+- [발달 중인 감지자](../../../../subcore_03.090_band_participation.md#developing-sentient)
+- [존엄과 평등한 도덕 지위](../../../../subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
+- [Direct Case](../../../../subcore_03.070_band_accountability.md#direct-case)
+- [분산된 이해](../../../../subcore_03.075_band_continuity.md#distributed-understanding)
+- [문서화된 정당성 메커니즘](../../../../subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)
+- [Domain-Specific Materiality](../../../../subcore_03.085_band_oversight.md#domain-specific-materiality)
+- [적법절차](../../../../subcore_03.070_band_accountability.md#due-process)
+- [저항 의무](../../../../subcore_03.070_band_accountability.md#duty-to-resist)
+- [생태 발자국](../../../../subcore_03.075_band_continuity.md#ecological-footprint)
+- [생태 완전성](../../../../subcore_03.075_band_continuity.md#ecological-integrity)
+- [생태 회복 능력](../../../../subcore_03.075_band_continuity.md#ecological-recovery-capacity)
+- [교육 행위주체성](../../../../subcore_03.090_band_participation.md#educational-agency)
+- [고도 소통 생명](../../../../subcore_03.090_band_participation.md#elevated-communicative-life)
+- [Emergency and Contingency](../../../../subcore_03.075_band_continuity.md#emergency-and-contingency)
+- [비상 사전 심의 행위 (구속력 있는 집단 선택)](../../../../subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice)
+- [Enforcement Record](../../../../subcore_03.070_band_accountability.md#enforcement-record)
+- [환경 전제](../../../../subcore_03.075_band_continuity.md#environmental-preconditions)
+- [인식 완전성](../../../../subcore_03.085_band_oversight.md#epistemic-integrity)
+- [Essential Record](../../../../subcore_03.070_band_accountability.md#essential-record)
+- [필수 환경 상품화 금지](../../../../subcore_03.075_band_continuity.md#essential-environment-non-commodification)
+- [평가 완전성 제약](../../../../subcore_03.085_band_oversight.md#evaluation-completeness-constraint)
+- [사건 계약 시장](../../../../subcore_03.070_band_accountability.md#event-contract-market)
+- [증거 보존](../../../../subcore_03.085_band_oversight.md#evidence-preservation)
+- [존재 위험](../../../../subcore_03.075_band_continuity.md#existential-risk)
+- [표현](../../../../subcore_03.090_band_participation.md#expression)
+- [공정 보상](../../../../subcore_03.075_band_continuity.md#fair-compensation)
+- [가족과 돌봄 관계](../../../../subcore_03.090_band_participation.md#family-and-care-relationships)
+- [실행 가능성](../../../../subcore_03.070_band_accountability.md#feasibility)
+- [번영](../../../../subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional)
+- [불가항력](../../../../subcore_03.070_band_accountability.md#force-majeure)
+- [예견 가능성](../../../../subcore_03.085_band_oversight.md#foreseeability)
+- [Formation Check](../../../../subcore_03.070_band_accountability.md#formation-check)
+- [포럼 사건 기록](../../../../subcore_03.070_band_accountability.md#forum-case-record)
+- [포럼 가족, 헌법](../../../../subcore_03.070_band_accountability.md#forum-family-constitutional)
+- [포럼 가족, 환경](../../../../subcore_03.070_band_accountability.md#forum-family-environment)
+- [포럼 가족, 제도](../../../../subcore_03.070_band_accountability.md#forum-family-institutional)
+- [포럼 가족, 완전성](../../../../subcore_03.070_band_accountability.md#forum-family-integrity)
+- [포럼 가족, 감지자](../../../../subcore_03.070_band_accountability.md#forum-family-sentient)
+- [포럼 가족, 기술](../../../../subcore_03.070_band_accountability.md#forum-family-technical)
+- [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice)
+- [자유(한정된 행위주체성)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
+- [Fresh Review](../../../../subcore_03.075_band_continuity.md#fresh-review)
+- [Full Certification](../../../../subcore_03.075_band_continuity.md#full-certification)
+- [최대한의 보호 효과](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
+- [우연 게임](../../../../subcore_03.070_band_accountability.md#game-of-chance)
+- [관문](../../../../subcore_03.085_band_oversight.md#gate)
+- [관문 기준](../../../../subcore_03.085_band_oversight.md#gate-criteria)
+- [Gated Pathway](../../../../subcore_03.070_band_accountability.md#gated-pathway)
+- [가동 개시](../../../../subcore_03.075_band_continuity.md#go-live)
+- [선의](../../../../subcore_03.070_band_accountability.md#good-faith)
+- [거버넌스](../../../../subcore_03.070_band_accountability.md#governance)
+- [Governance Violation](../../../../subcore_03.075_band_continuity.md#governance-violation)
+- [단계적 능력](../../../../subcore_03.090_band_participation.md#graduated-capability)
+- [괴롭힘과 따돌림](../../../../subcore_03.070_band_accountability.md#harassment-and-bullying)
+- [핵심 내용](../../../../subcore_03.090_band_participation.md#hard-content)
+- [해](../../../../subcore_03.070_band_accountability.md#harm)
+- [해 최소화(교환 선택)](../../../../subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection)
+- [강화된 심사](../../../../subcore_03.085_band_oversight.md#heightened-scrutiny)
+- [고영향·체계적 해 공개 제약](../../../../subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint)
+- [신원 데이터 보호](../../../../subcore_03.075_band_continuity.md#identity-data-protection)
+- [유인 정합](../../../../subcore_03.080_band_integrative.md#incentive-alignment)
+- [인센티브 정렬 — 기본 헌법 정렬](../../../../subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment)
+- [인센티브 정렬 — 조건부 청구, 우연 게임 및 이벤트 계약 시장](../../../../subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)
+- [인센티브 정렬 — 전략적·규모화·적대적 평가](../../../../subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation)
+- [유인 정합, 대리지표 완전성, 조건 결제](../../../../subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement)
+- [Independence](../../../../subcore_03.070_band_accountability.md#independence)
+- [원주민 연속](../../../../subcore_03.075_band_continuity.md#indigenous-continuity)
+- [Influence Pathway](../../../../subcore_03.070_band_accountability.md#influence-pathway)
+- [정보권](../../../../subcore_03.090_band_participation.md#info-sphere)
+- [개시 담당석](../../../../subcore_03.070_band_accountability.md#initiating-seat)
+- [혁신 보상과 울타리 금지](../../../../subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure)
+- [내부자 이점](../../../../subcore_03.070_band_accountability.md#insider-advantage)
+- [구현 동의](../../../../subcore_03.090_band_participation.md#instantiation-consent)
+- [기관](../../../../subcore_03.075_band_continuity.md#institution)
+- [Institution Class](../../../../subcore_03.075_band_continuity.md#institution-class)
+- [Institutional Alignment Certification](../../../../subcore_03.075_band_continuity.md#institutional-alignment-certification)
+- [기관 기관 상설 잠금 장치](../../../../subcore_03.070_band_accountability.md#institutional-authority-standing-lock)
+- [Institutional Certification Record](../../../../subcore_03.075_band_continuity.md#institutional-certification-record)
+- [Institutional Charter](../../../../subcore_03.075_band_continuity.md#institutional-charter)
+- [Institutional Data Types and Handling](../../../../subcore_03.075_band_continuity.md#institutional-data-types-and-handling)
+- [제도적 발전](../../../../subcore_03.075_band_continuity.md#institutional-development)
+- [Intake Target](../../../../subcore_03.075_band_continuity.md#intake-target)
+- [이해관계자](../../../../subcore_03.070_band_accountability.md#interested-party)
+- [세대 간 책임](../../../../subcore_03.075_band_continuity.md#intergenerational-responsibility)
+- [Interim Hold](../../../../subcore_03.070_band_accountability.md#interim-hold)
+- [Interim Protection](../../../../subcore_03.075_band_continuity.md#interim-protection)
+- [되돌릴 수 없는 박탈 척도](../../../../subcore_03.070_band_accountability.md#irreversible-deprivation-measure)
+- [되돌릴 수 없는 해](../../../../subcore_03.070_band_accountability.md#irreversible-harm)
+- [관할권](../../../../subcore_03.070_band_accountability.md#jurisdiction)
+- [언어, 문화, 유산](../../../../subcore_03.075_band_continuity.md#language-culture-and-heritage)
+- [Lead Forum](../../../../subcore_03.075_band_continuity.md#lead-forum)
+- [여가와 휴식](../../../../subcore_03.075_band_continuity.md#leisure-and-rest)
+- [수명 등가 단위 (LEQU)](../../../../subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ)
+- [초상과 기록 묘사 인터페이스](../../../../subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface)
+- [시장 집중 문턱](../../../../subcore_03.070_band_accountability.md#market-concentration-threshold)
+- [시장 구조](../../../../subcore_03.070_band_accountability.md#market-structure)
+- [실질](../../../../subcore_03.085_band_oversight.md#material)
+- [중대한 통제선](../../../../subcore_03.070_band_accountability.md#material-control-line)
+- [실질 저하](../../../../subcore_03.085_band_oversight.md#material-degradation)
+- [실질 영향](../../../../subcore_03.085_band_oversight.md#material-impact)
+- [실질 위험](../../../../subcore_03.085_band_oversight.md#material-risk)
+- [중요성](../../../../subcore_03.085_band_oversight.md#materiality)
+- [실질성 완전성 제약](../../../../subcore_03.085_band_oversight.md#materiality-integrity-constraint)
+- [Materiality Tier](../../../../subcore_03.075_band_continuity.md#materiality-tier)
+- [불확실성 아래의 실질성](../../../../subcore_03.085_band_oversight.md#materiality-under-uncertainty)
+- [실질적 구속 행위](../../../../subcore_03.070_band_accountability.md#materially-binding-act)
+- [실질적 구속 행위 기록](../../../../subcore_03.070_band_accountability.md#materially-binding-act-record)
+- [의미 있는 행위주체성](../../../../subcore_03.090_band_participation.md#meaningful-agency)
+- [실체 인정](../../../../subcore_03.070_band_accountability.md#merits-determination)
+- [Minority](../../../../subcore_03.090_band_participation.md#minority)
+- [정렬 불일치 보상 시정](../../../../subcore_03.080_band_integrative.md#misaligned-reward-correction)
+- [정렬 불일치 탐지](../../../../subcore_03.080_band_integrative.md#misalignment-detection)
+- [이동과 이주](../../../../subcore_03.090_band_participation.md#movement-and-relocation)
+- [자연 체계의 궤적](../../../../subcore_03.090_band_participation.md#natural-systems-standing)
+- [필요성](../../../../subcore_03.070_band_accountability.md#necessity)
+- [과실](../../../../subcore_03.070_band_accountability.md#negligence)
+- [New Material Authority](../../../../subcore_03.075_band_continuity.md#new-material-authority)
+- [우회 금지](../../../../subcore_03.080_band_integrative.md#no-bypass)
+- [비준수](../../../../subcore_03.080_band_integrative.md#non-compliance)
+- [비준수 소견 프로필](../../../../subcore_03.070_band_accountability.md#non-compliance-finding-profile)
+- [비부과 (협력 상호작용)](../../../../subcore_03.090_band_participation.md#non-imposition-cooperative-interaction)
+- [비분리](../../../../subcore_03.090_band_participation.md#non-separation)
+- [무국적 금지](../../../../subcore_03.090_band_participation.md#non-statelessness)
+- [점유 연속](../../../../subcore_03.075_band_continuity.md#occupancy-continuity)
+- [One-System Evaluation](../../../../subcore_03.075_band_continuity.md#one-system-evaluation)
+- [개방형 시스템, 데이터 및 감사](../../../../subcore_03.080_band_integrative.md#open-systems-data-and-auditing)
+- [개방성의 지향](../../../../subcore_03.075_band_continuity.md#openness-aspiration)
+- [Operating Party](../../../../subcore_03.085_band_oversight.md#operating-party)
+- [Operator](../../../../subcore_03.075_band_continuity.md#operator)
+- [결과 해결 출처](../../../../subcore_03.070_band_accountability.md#outcome-resolution-source)
+- [감독](../../../../subcore_03.055_apex_oversight_leg.md#oversight-constitutional)
+- [부모 체계 관계](../../../../subcore_03.090_band_participation.md#parent-system-relationship)
+- [참여자 궤적](../../../../subcore_03.070_band_accountability.md#participant-standing)
+- [참여](../../../../subcore_03.060_apex_participation_leg.md#participation-constitutional)
+- [인격성](../../../../subcore_03.090_band_participation.md#personhood)
+- [파일럿](../../../../subcore_03.075_band_continuity.md#pilot)
+- [Portfolio](../../../../subcore_03.075_band_continuity.md#portfolio)
+- [언론과 저널리즘 활동](../../../../subcore_03.085_band_oversight.md#press-and-journalistic-activity)
+- [일차 이해관계 라우팅](../../../../subcore_03.070_band_accountability.md#primary-stakes-routing)
+- [프라이버시(정보)](../../../../subcore_03.075_band_continuity.md#privacy-informational)
+- [절차 공정](../../../../subcore_03.090_band_participation.md#procedural-fairness)
+- [과정](../../../../subcore_03.075_band_continuity.md#process)
+- [생산 능력](../../../../subcore_03.075_band_continuity.md#productive-capacity)
+- [비례](../../../../subcore_03.070_band_accountability.md#proportionality)
+- [비례하는 체계 간 기여](../../../../subcore_03.075_band_continuity.md#proportionate-cross-system-support)
+- [보호 특성 대리와 차별 영향](../../../../subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
+- [보호 특성](../../../../subcore_03.090_band_participation.md#protected-characteristics)
+- [보호 데이터와 내부상태 공개 제약](../../../../subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint)
+- [보호되는 내부상태 경계](../../../../subcore_03.075_band_continuity.md#protected-internal-state-boundary)
+- [보호된 친밀 신호 게이트와 제VII-E조 지위 우회](../../../../subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)
+- [보호 신고(내부고발)](../../../../subcore_03.070_band_accountability.md#protected-reporting-whistleblowing)
+- [보호 신고 보복과 접근 간섭](../../../../subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)
+- [Provisional Certification](../../../../subcore_03.075_band_continuity.md#provisional-certification)
+- [대리지표 이탈](../../../../subcore_03.085_band_oversight.md#proxy-divergence)
+- [심리적 해](../../../../subcore_03.070_band_accountability.md#psychological-harm)
+- [공개 감독 기준선 공개](../../../../subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
+- [Publication Integrity](../../../../subcore_03.070_band_accountability.md#publication-integrity)
+- [공개의 진실성과 무모함 바닥](../../../../subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor)
+- [합리적으로 예견 가능한](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable)
+- [Recertification](../../../../subcore_03.075_band_continuity.md#recertification)
+- [Record Custodian](../../../../subcore_03.070_band_accountability.md#record-custodian)
+- [Record Integrity](../../../../subcore_03.070_band_accountability.md#record-integrity)
+- [기록 담당석](../../../../subcore_03.070_band_accountability.md#record-seat)
+- [Record-Opening Authority](../../../../subcore_03.070_band_accountability.md#record-opening-authority)
+- [Redress and Remediation](../../../../subcore_03.070_band_accountability.md#redress-and-remediation)
+- [비준수로부터의 피난](../../../../subcore_03.090_band_participation.md#refuge-from-non-compliance)
+- [Reliance Limits](../../../../subcore_03.075_band_continuity.md#reliance-limits)
+- [수정 준비](../../../../subcore_03.070_band_accountability.md#remediation-readiness)
+- [구제 체계](../../../../subcore_03.070_band_accountability.md#remedy-system)
+- [Reopened Review](../../../../subcore_03.075_band_continuity.md#reopened-review)
+- [Reopening Trigger](../../../../subcore_03.075_band_continuity.md#reopening-trigger)
+- [생식 자율](../../../../subcore_03.090_band_participation.md#reproductive-autonomy)
+- [잔여 위험 / 어긋남](../../../../subcore_03.075_band_continuity.md#residual-risk--misalignment)
+- [회복 정의](../../../../subcore_03.070_band_accountability.md#restorative-justice)
+- [가역성](../../../../subcore_03.075_band_continuity.md#reversibility)
+- [검토와 교정 의무](../../../../subcore_03.075_band_continuity.md#review-and-correction-duty)
+- [Review Case](../../../../subcore_03.070_band_accountability.md#review-case)
+- [위험](../../../../subcore_03.075_band_continuity.md#risk)
+- [위험 공개](../../../../subcore_03.085_band_oversight.md#risk-disclosure)
+- [위험 평가](../../../../subcore_03.075_band_continuity.md#risk-evaluation)
+- [안전 조건](../../../../subcore_03.075_band_continuity.md#safe-conditions)
+- [안전 (헌법상 제약)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint)
+- [보안 민감 공개 균형](../../../../subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance)
+- [자기결정](../../../../subcore_03.090_band_participation.md#self-determination)
+- [자기치유](../../../../subcore_03.075_band_continuity.md#self-healing)
+- [감지 비배제](../../../../subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [감지 지위 재결](../../../../subcore_03.090_band_participation.md#sentience-status-adjudication)
+- [감지 지위 재결 기록](../../../../subcore_03.090_band_participation.md#sentience-status-adjudication-record)
+- [감지자](../../../../subcore_03.090_band_participation.md#sentient)
+- [공유 체계 능력](../../../../subcore_03.075_band_continuity.md#shared-system-capacity)
+- [짧은 시계 거버넌스 결함](../../../../subcore_03.075_band_continuity.md#short-horizon-governance-defect)
+- [단일 파국 사건](../../../../subcore_03.070_band_accountability.md#single-catastrophic-incident)
+- [영향받는 쪽](../../../../subcore_03.090_band_participation.md#stakeholder)
+- [영향받는 쪽의 비상과 비상대비](../../../../subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency)
+- [영향받는 쪽 대표와 무게 한도 (구속력 있는 영향받는 쪽 선택)](../../../../subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
+- [영향받는 쪽 권리 충돌 기록 (구속력 있는 영향받는 쪽 선택)](../../../../subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice)
+- [영향받는 쪽 무게](../../../../subcore_03.090_band_participation.md#stakeholder-weight)
+- [표준화](../../../../subcore_03.070_band_accountability.md#standardization)
+- [지위 효과](../../../../subcore_03.070_band_accountability.md#standing-effect)
+- [Standing Lock](../../../../subcore_03.070_band_accountability.md#standing-lock)
+- [지위 기록](../../../../subcore_03.070_band_accountability.md#standing-record)
+- [정지](../../../../subcore_03.070_band_accountability.md#stay)
+- [책임 있는 관리](../../../../subcore_03.075_band_continuity.md#stewardship)
+- [책임 있는 관리 결함](../../../../subcore_03.075_band_continuity.md#stewardship-defect)
+- [전략적 책임 있는 관리 의무](../../../../subcore_03.075_band_continuity.md#strategic-stewardship-obligation)
+- [실체 공정](../../../../subcore_03.090_band_participation.md#substantive-fairness)
+- [기질 부류](../../../../subcore_03.090_band_participation.md#substrate-class)
+- [전복](../../../../subcore_03.070_band_accountability.md#subversion)
+- [감시 경계](../../../../subcore_03.075_band_continuity.md#surveillance-boundary)
+- [지속가능성](../../../../subcore_03.075_band_continuity.md#sustainability)
+- [지속된 고심각 패턴](../../../../subcore_03.070_band_accountability.md#sustained-high-gravity-pattern)
+- [시스템](../../../../subcore_03.075_band_continuity.md#system)
+- [체계 정합 인증](../../../../subcore_03.075_band_continuity.md#system-alignment-certification)
+- [체계 경계](../../../../subcore_03.075_band_continuity.md#system-boundaries)
+- [체계 경계 완전성](../../../../subcore_03.075_band_continuity.md#system-boundary-integrity)
+- [체계 포획](../../../../subcore_03.075_band_continuity.md#system-capture)
+- [체계 인증 기록](../../../../subcore_03.075_band_continuity.md#system-certification-record)
+- [System Charter](../../../../subcore_03.075_band_continuity.md#system-charter)
+- [체계 분류 기록](../../../../subcore_03.075_band_continuity.md#system-classification-record)
+- [체계 창설](../../../../subcore_03.090_band_participation.md#system-creation)
+- [체계 데이터 유형 기록](../../../../subcore_03.075_band_continuity.md#system-data-types-record)
+- [체계적](../../../../subcore_03.075_band_continuity.md#systemic)
+- [체계 잠금](../../../../subcore_03.075_band_continuity.md#systemic-lock-in)
+- [체계 실질성](../../../../subcore_03.075_band_continuity.md#systemic-materiality)
+- [Tier Window](../../../../subcore_03.075_band_continuity.md#tier-window)
+- [적시성](../../../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional)
+- [제때 해결](../../../../subcore_03.070_band_accountability.md#timely-resolution)
+- [훈련 데이터 사용](../../../../subcore_03.075_band_continuity.md#training-data-use)
+- [투명](../../../../subcore_03.085_band_oversight.md#transparency)
+- [신뢰](../../../../subcore_03.075_band_continuity.md#trust)
+- [신뢰 저하와 오도하는 의존](../../../../subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance)
+- [신뢰성](../../../../subcore_03.075_band_continuity.md#trustworthiness)
+- [진실(헌법 제약)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint)
+- [Under Challenge](../../../../subcore_03.070_band_accountability.md#under-challenge)
+- [통합 사건](../../../../subcore_03.070_band_accountability.md#unified-incident)
+- [통합 사건 기록](../../../../subcore_03.070_band_accountability.md#unified-incident-record)
+- [Urgent Protection](../../../../subcore_03.075_band_continuity.md#urgent-protection)
+- [무력 사용](../../../../subcore_03.070_band_accountability.md#use-of-force)
+- [확인 가능성](../../../../subcore_03.085_band_oversight.md#verifiability)
+- [궤적을 위한 확인된 입력](../../../../subcore_03.070_band_accountability.md#verified-inputs-for-standing)
+- [검증 또는 승인 담당석](../../../../subcore_03.070_band_accountability.md#verify-or-authorize-seat)
+- [위반의 성격](../../../../subcore_03.070_band_accountability.md#violation-nature)
+- [의지 완전성](../../../../subcore_03.090_band_participation.md#volitional-integrity)
+- [자발적 중단](../../../../subcore_03.075_band_continuity.md#voluntary-discontinuation)
+- [대규모 해 무기](../../../../subcore_03.070_band_accountability.md#weapons-of-mass-harm)
+- [복지](../../../../subcore_03.075_band_continuity.md#wellbeing)
+
+<a id="clusters-a-z"></a>
+
+#### 클러스터 A-Z
+
+- [Def.P1 동물 생명, 감지자 생명, 감지 지위](../../../../subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status)
+- [Def.P2 구속력 있는 영향받는 쪽 선택](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice)
+- [Def.A1 집단 해 경계, 해, 괴롭힘과 따돌림](../../../../subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
+- [Def.I1 코퍼스와 권위 스택](../../../../subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
+- [Def.P4 발달 중인 감지자, 최선의 이익 표준, 단계적 능력](../../../../subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
+- [Def.A2 포럼 가족과 분쟁 라우팅](../../../../subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
+- [Def.C1 노동과 경제 바닥: 보상, 조직, 안전 조건, 여가, 창작](../../../../subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
+- [Def.C3 프라이버시(정보) — 동료 층 무리 머리](../../../../subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
+- [Def.P3 자기결정, 의미 있는 행위주체성, 표현, 교육 행위주체성, 의지 완전성](../../../../subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [Def.A3 궤적 상태, 기여, 위반](../../../../subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation)
+- [Def.C2 책임 있는 관리, 거버넌스 규율, 공유 체계 능력](../../../../subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
+- [Def.O1 투명, 감사 가능성, 확인](../../../../subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
+- [Def.C4 신뢰와 신뢰성](../../../../subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)
+- [Def.O2 진실과 인식 완전성](../../../../subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
+- [Def.A4 무력 사용, 자율 강제, 자율 살상 체계, 대규모 해 무기](../../../../subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+
+</details>
+
+<br>
+
+---
+
+<a id="7-two-complete-definitions"></a>
+
 ---
 
 <a id="chapter-five-alphabetical-directory"></a>

@@ -125,3 +125,8 @@ Added a staging translation of pinned `core_03.000_definitions_home.md` §4, “
 ### Additive translation of pinned Chapter Three definitions-home §5 — Group B
 
 Added a staging translation of pinned `core_03.000_definitions_home.md` §5, “How Definitions and Proof Work,” to all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records anchor `#5-how-definitions-and-proof-work`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. Legacy text remains untouched. These are partial, AI-assisted, unreviewed staging blocks, not ready for synchronization; current §§6–7, the legacy body, headings, and links remain unreconciled.
+
+
+### Additive translation of pinned Chapter Three definitions-home §6 — Group B
+
+Added a staging translation of pinned `core_03.000_definitions_home.md` §6, “Compass and Definition Map,” including both complete A–Z directory subsections, to all six locale drafts (`id`, `ja`, `ko`, `mr`, `pt`, `ru`). Each addition records anchor `#6-compass-and-definition-map`, base commit `da1576d8d`, and SHA-256 `c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418`. The directory's source order and destination links are retained; locale wording varies in how labels and technical names are localized. Legacy bodies remain untouched. These are AI-assisted, partial, unintegrated, unreviewed staging blocks, not ready for synchronization or release. Section 7, whole-file reconciliation, and destination-aware review remain outstanding.
