@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 322,
+  "term_count": 324,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -601,6 +601,13 @@
       "anchor": "#corpus",
       "plain_terms": null,
       "href": "../../subcore_03.080_band_integrative.md#corpus"
+    },
+    {
+      "term": "Covered Body",
+      "file": "subcore_03.070_band_accountability.md",
+      "anchor": "#covered-body",
+      "plain_terms": null,
+      "href": "../../subcore_03.070_band_accountability.md#covered-body"
     },
     {
       "term": "Creative Work Attribution",
@@ -1224,6 +1231,13 @@
       "anchor": "#intake-target",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity.md#intake-target"
+    },
+    {
+      "term": "Integrity Trigger",
+      "file": "subcore_03.070_band_accountability.md",
+      "anchor": "#integrity-trigger",
+      "plain_terms": null,
+      "href": "../../subcore_03.070_band_accountability.md#integrity-trigger"
     },
     {
       "term": "Interested Party",
