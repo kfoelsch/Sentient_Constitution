@@ -1975,6 +1975,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - [Governance](subcore_03.070_band_accountability.md#governance) — structures, rules, and processes by which systems are directed and held accountable.
 - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
 - [Interested Party](subcore_03.070_band_accountability.md#interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
+- [Covered Body](subcore_03.070_band_accountability.md#covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum and every Stakeholder System Participation body.
 - [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
 - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
 - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
@@ -2166,6 +2167,48 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - **What must hold**
   - **Primary failure:** Treat a party with a material stake as not interested because of its title, legal entity, intermediary, nominal arm's length, or because it did not appear in the matter. Indirect interest through an affiliate, funder, contractor, proxy, or automated system does not resolve the failure.
   - **Secondary failure:** Use interested-party status as a reason to keep an affected sentient from being heard, or assert the status from a general public interest, advice, or shared infrastructure alone without showing a material stake in the particular matter.
+
+---
+
+<a id="covered-body"></a>
+
+#### Covered Body
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), whose Scope names the bodies covered.
+- Downstream:
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
+  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
+  - [Subcore 4-B](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Independence](subcore_03.070_band_accountability.md#independence), and
+  - [Primary Role](subcore_03.070_band_accountability.md#primary-role).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: a covered body is any body that decides, judges, or interprets for others: every forum, and every body through which stakeholders take part in governing a system. **Article XV** (*Non-Capture and Integrity of Office*) protects these bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
+
+- **What it is**
+  - **In scope:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Sixteen**, and every **Stakeholder System Participation** body. Its members, panelists, and staff are bound as that body's members, panelists, and staff.
+  - **Out of scope:** The **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove a covered body's members are bound alongside it wherever an Article names them, but are not themselves covered bodies. A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two, not by this term.
+  - **Depends on:** [Material stake](core_00.000_preamble.md#material-stake), by which requirements on a covered body scale.
+<a id="covered-body-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether every body exercising decision, adjudicative, or interpretive authority over others was identified and held to the non-capture and anti-influence floors that apply to covered bodies.
+
+    **Primary assessment:** Evaluate whether:
+    1. each body that decides, judges, or interprets for others was identified as covered, whatever its name or legal form; and
+    2. its members, panelists, and staff were held to the non-capture and anti-influence floors, scaled to material stake.
+<a id="covered-body-c"></a>
+- **What must hold**
+  - **Primary failure:** Treat a body that decides, judges, or interprets for others as outside the non-capture and anti-influence floors because of its name, legal form, size, or the label on its authority.
 
 ---
 

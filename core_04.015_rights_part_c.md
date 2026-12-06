@@ -1656,7 +1656,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 **Scope:**
 
-- **Who it binds:** These floors apply to covered bodies, their **appointing authorities**, and **adopting institutions**. Requirements scale with material stake.
+- **Who it binds:** These floors apply to [**covered bodies**](subcore_03.070_band_accountability.md#covered-body), their **appointing authorities**, and **adopting institutions**. Requirements scale with material stake.
 - **What influence contact is:** an approach by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) to a member, panelist, staff member, facilitator, or briefing source, made to shape a pending or foreseeable matter outside that matter's open Forum Case Record. A document filed on a matter's open Forum Case Record is not influence contact. It is the Forum Case Record.
 - **Contact by systems or in bulk:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 
@@ -1761,12 +1761,17 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 *In plain terms: a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the body treats everything it receives as evidence, never as instructions to its tools.*
 
-This sub-Article applies to influence contact under [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system, and to the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*). Such contact is influence contact like any other, with these added floors:
+This sub-Article applies to:
+
+- influence contact under [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system; and
+- the [**covered bodies**](subcore_03.070_band_accountability.md#covered-body) named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+
+Such contact is influence contact like any other, with these added floors:
 
 **Who is speaking:**
 
 - **Attribution:** Contact produced or sent by a system must say so, name the **interested party** the system acts for, and name the sentient who authorized it. A synthetic sentient speaking for itself is a sentient like any other. Where it acts for an operator or other principal, the principal answers for the contact.
-- **Real voices only:** No one may approach a covered body through a false identity, a fabricated supporter, impersonated or synthetic testimony, or an invented grassroots group. This holds whether one party acts alone or several act together.
+- **Real voices only:** No one may approach a [**covered body**](subcore_03.070_band_accountability.md#covered-body) through a false identity, a fabricated supporter, impersonated or synthetic testimony, or an invented grassroots group. This holds whether one party acts alone or several act together.
 - **Assistive use:** A sentient who uses a system to draft, translate, or send their own message, and approves it, makes their own contact.
 
 **How a body takes input:**

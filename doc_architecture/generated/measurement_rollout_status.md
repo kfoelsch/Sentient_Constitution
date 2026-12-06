@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-06T19:27:01+00:00
+Generated: 2026-12-06T19:31:16+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **322/322** terms pass tier audit.
+Approved progress: **323/323** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -263,6 +263,7 @@ Approved progress: **322/322** terms pass tier audit.
 | Contestability | approved | full | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Contingent Claim | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Contribution Nature | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Covered Body | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Decentralization | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Direct Case | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Documented Legitimacy Mechanism | approved | primary_only | cluster_member | `subcore_03.080_band_integrative.md` | yes | pass |

@@ -326,6 +326,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Continuity (Constitutional Aim)](subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
 - [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature)
 - [Corpus](subcore_03.080_band_integrative.md#corpus)
+- [Covered Body](subcore_03.070_band_accountability.md#covered-body)
 - [Creative Work Attribution](subcore_03.075_band_continuity.md#creative-work-attribution)
 - [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction)
 - [Cruelty](subcore_03.070_band_accountability.md#cruelty)

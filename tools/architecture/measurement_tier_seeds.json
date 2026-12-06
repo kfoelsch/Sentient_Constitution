@@ -613,6 +613,11 @@
       "tier_depth": "primary_only",
       "status": "approved"
     },
+    "Covered Body": {
+      "tier_depth": "primary_only",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
     "Creative Work Attribution": {
       "ch00_category": "3.2 Flourishing",
       "tier_depth": "primary_only",
