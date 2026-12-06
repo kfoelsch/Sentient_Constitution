@@ -649,7 +649,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [§17 Governance under Stewardship Discipline](#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with: **[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)** — the factors used to evaluate a whole system for certification. Certification is one especially large audit under the **oversight** leg of the Tetrad, not the only place audits happen.
-- Read with: **Article XX** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) — auditing floors that Chapter Eight must satisfy and that sibling audit modes also implement.
+- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) — auditing floors that Chapter Eight must satisfy and that sibling audit modes also implement.
 - Read with: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) — class-scaled application, record form, reclassification triggers, and handling profiles.
 - Upstream: [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [§17 Governance under Stewardship Discipline](#17-governance-under-stewardship-discipline); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 - Downstream: [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) — verifies pursuit of the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaling under the system's incentive and control structure, not only its stated rationale.
@@ -679,7 +679,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 <br>
 
-*In plain terms: this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XX** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability)).*
+*In plain terms: this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability)).*
 
 **How these sections connect:**
 
@@ -709,7 +709,7 @@ The detailed evaluation factors and System Certification Records are owned by:
 That Chapter Eight process:
 - is principle-layer auditing under [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional);
 - is one especially large audit process among sibling modes;
-- does not relocate or replace **Article XX** (*Audit, Transparency, and Independent Verification*).
+- does not relocate or replace **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 
 <a id="19-incentive-alignment-and-system-capture"></a>
@@ -737,7 +737,7 @@ That Chapter Eight process:
   - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
   - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process),
   - [Article XVII-D: Incentive-Alignment Constraint](core_04.020_rights_part_d.md#article-xvii-d-incentive-alignment-constraint),
-  - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
+  - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
   - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status), and
   - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards).
 - Steward door (non-operative): Next-step card: [Incentive alignment](implementation/STEWARD_ENTRY_DOORS.md#incentive-alignment).

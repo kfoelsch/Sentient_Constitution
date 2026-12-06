@@ -63,7 +63,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*).
+- Owner floor: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Downstream:
   - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
@@ -79,11 +79,11 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: testimony or answers a sentient is made to give, rather than chooses to give. It is about facts, not beliefs, so it is not compelled speech. It may be required only where the duties to give facts allow it, and only with the protections of the right of silence.*
 
 - **What it is**
-  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
   - **Out of scope:**
     - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
-    - disclosures and responses this Constitution requires, which follow their own rules under **Article XX-D** (*Duties to Give Facts*); and
+    - disclosures and responses this Constitution requires, which follow their own rules under **Article XVIII-D** (*Duties to Give Facts*); and
     - statements a sentient chooses to give, including under a valid waiver of the right of silence.
 <a id="compelled-testimony-a"></a>
 - **How to measure and assess**
@@ -3087,7 +3087,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - **Heightened standards:** Apply the relevant article's higher standards regardless of the ordinary threshold when concentration materially implicates:
       - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
       - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*); or
-      - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+      - [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 <a id="market-concentration-threshold-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Under the anti-nullification rule in [CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable), it is non-compliant to:
@@ -3522,7 +3522,7 @@ The following limits also apply:
 *In plain terms: freedom of action stops where conduct creates verifiable material harm to another sentient's protected interests or to shared constitutional conditions. Mere offense or preference does not cross this boundary.*
 
 - **What it is**
-  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XIX** (*Info-Sphere Integrity*). **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XX** (*Info-Sphere Integrity*). **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](subcore_03.085_band_oversight.md#material-impact) pathway, is not collective harm.
 <a id="collective-harm-boundary-a"></a>
 - **How to measure and assess**
@@ -5308,7 +5308,7 @@ See **Anti-Segmentation Principle**.
 
 Outside that admission scope, individual definitions may operate as supporting Independent Definitions without importing the whole cluster.
 
-Where admission scope is met, this cluster is the joint-invocation home for overt force, weapons of mass harm, autonomous lethal and coercion systems, and combatant / non-combatant discipline under **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), including adjacent existential-risk, reversibility, and redress interfaces where those are materially interdependent.
+Where admission scope is met, this cluster is the joint-invocation home for overt force, weapons of mass harm, autonomous lethal and coercion systems, and combatant / non-combatant discipline under **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), including adjacent existential-risk, reversibility, and redress interfaces where those are materially interdependent.
 
 **Cluster members.** This cluster comprises:
 
@@ -5334,8 +5334,8 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**, **Proportionality**, heightened scrutiny); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / escalation read-with **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)).
-- Owner floor: [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Overt-power counterpart to the covert-power limits of [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*). Non-conflation: this entry does not authorize, extend, or predicate involuntary deprivation of life under **Article XXIV-B** (*Categorical prohibition of irreversible deprivation of life as a justice measure*, as revised); read with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure).
+- Downstream: Principles: [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**, **Proportionality**, heightened scrutiny); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / escalation read-with **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)).
+- Owner floor: [Article XXI-B](core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Overt-power counterpart to the covert-power limits of [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*). Non-conflation: this entry does not authorize, extend, or predicate involuntary deprivation of life under **Article XXIV-B** (*Categorical prohibition of irreversible deprivation of life as a justice measure*, as revised); read with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm),
@@ -5356,7 +5356,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** Overt application of physical, coercive, or kinetic force by institutions, stewards, operators, or comparable actors, including:
-    - security, policing, conflict, and military-power deployment under the registers that [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) covers; and
+    - security, policing, conflict, and military-power deployment under the registers that [Article XXI-B](core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) covers; and
     - application to both force-users and force-affected sentients.
 
     Use of Force is constitutionally exceptional.
@@ -5367,7 +5367,7 @@ See **Anti-Segmentation Principle**.
     - the use remains necessity-compatible, proportionality-compatible, narrowly tailored, time-bounded, and independently reviewable.
   - **Out of scope:**
     - ordinary non-coercive conduct; and
-    - force used outside the registers **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) covers.
+    - force used outside the registers **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) covers.
 <a id="use-of-force-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](subcore_03.050_apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -5386,7 +5386,7 @@ See **Anti-Segmentation Principle**.
     An emergency label fails this test if indefinite extension or routine reauthorization makes force normal in practice.
 <a id="use-of-force-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Using force without any of the following under [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*):
+  - **Primary failure:** Using force without any of the following under [Article XXI-B](core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*):
     - lawful published authority;
     - a legitimate and materially serious objective;
     - proof that less-harmful means are insufficient; or
@@ -5410,7 +5410,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (irreversible harm and existential-risk index).
-- Owner floor: [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Systems-layer implementation: [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*).
+- Owner floor: [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Systems-layer implementation: [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool),
@@ -5436,7 +5436,7 @@ See **Anti-Segmentation Principle**.
     - swarms;
     - software-mediated targeting pipelines; and
     - hybrid arrangements.
-  - **Depends on:** [Use of Force](subcore_03.070_band_accountability.md#use-of-force) and [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) — constitutive bounds under [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Deployment and each targeting decision must satisfy:
+  - **Depends on:** [Use of Force](subcore_03.070_band_accountability.md#use-of-force) and [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) — constitutive bounds under [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Deployment and each targeting decision must satisfy:
     - Use of Force validity; and
     - Combatant / Non-Combatant Distinction discipline.
   - **Out of scope:**
@@ -5455,7 +5455,7 @@ See **Anti-Segmentation Principle**.
     - outcome discipline under [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for each application.
 <a id="autonomous-lethal-system-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
+  - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
     - a human's substantive judgment does not materially shape each targeting or engagement decision; or
     - operator-intent framing is used to mask the absence of that judgment.
   - **Secondary failure:** Deploying or using a system without independently proving that it satisfies [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) under:
@@ -5473,7 +5473,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (**Existential Risk**, **Irreversible Harm**, cross-system harm scale).
-- Owner floor: [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Environmental-preconditions interaction: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+- Owner floor: [Article XXI-B](core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Environmental-preconditions interaction: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Use of Force](subcore_03.070_band_accountability.md#use-of-force),
@@ -5532,7 +5532,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:** Possessing, transferring, deploying, or using Weapons of Mass Harm without meeting each of the following where materially implicated:
     - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) environmental-preconditions rules;
     - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny; and
-    - [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules.
+    - [Article XXI-B](core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules.
   - **Secondary failure:** Claiming that **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) does not apply based only on weapon taxonomy when the foreseeable harm scale reaches its thresholds.
 
 ---
@@ -5545,7 +5545,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality); [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (combatant-status doubt and non-combatant protection).
-- Owner floor: [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*); interacts with [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) on autonomous-targeting compliance.
+- Owner floor: [Article XXI-B](core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*); interacts with [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) on autonomous-targeting compliance.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Use of Force](subcore_03.070_band_accountability.md#use-of-force),
@@ -5595,7 +5595,7 @@ See **Anti-Segmentation Principle**.
     - whether the classification uses [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or material proxies under [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact); and
     - whether doubt resolves toward non-combatant status, consistent with [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
-    For autonomous systems, evaluate under [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*):
+    For autonomous systems, evaluate under [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*):
     - classification accuracy; and
     - failure modes under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 <a id="combatant-non-combatant-distinction-constitutional-c"></a>
@@ -5606,7 +5606,7 @@ See **Anti-Segmentation Principle**.
     - targeting based on protected characteristics or material proxies;
     - convenient reclassifications that sweep protected populations into combatant status; or
     - demographic-group, protected-characteristic, or formal class assignment used as combatant status without individual conduct at the time of the force decision.
-  - **Secondary failure:** Autonomous-system classification whose accuracy or failure behavior does not independently satisfy this distinction under [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when tested under:
+  - **Secondary failure:** Autonomous-system classification whose accuracy or failure behavior does not independently satisfy this distinction under [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when tested under:
     - adversarial conditions; and
     - scaled conditions.
 
@@ -5653,7 +5653,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:**
     - durable but reversible containment under [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors) (*Restriction Floors*), subject to its duration-limit, review-cadence, and restoration discipline;
     - [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation) (the sentient's own freely-formed decision under [Article VII-D](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*)); and
-    - overt [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm), and [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system) / [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool) operation governed by **Articles XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) / **XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
+    - overt [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm), and [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system) / [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool) operation governed by **Articles XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) / **XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
 <a id="irreversible-deprivation-measure-measurements"></a>
 <a id="irreversible-deprivation-measure-constitutional-a"></a>
 - **How to measure and assess**
@@ -5704,7 +5704,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (scaled / adversarial deployment scrutiny).
-- Owner floor: [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Systems-layer implementation: [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) classification.
+- Owner floor: [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Systems-layer implementation: [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) classification.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system),
@@ -5734,7 +5734,7 @@ See **Anti-Segmentation Principle**.
     - infliction of psychological trauma, acute stress, or chronic psychological destabilization.
 
     Substrate-agnostic, covering both non-lethal and lethal coercive effects.
-  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) — constitutive bounds under [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
+  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) — constitutive bounds under [Article XXI-C](core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
     - substrate-agnostic protection;
     - agency floors; or
     - justified-reliance and non-arbitrary conduct under [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness).
@@ -5756,7 +5756,7 @@ See **Anti-Segmentation Principle**.
 <a id="autonomous-coercion-tool-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Deploying or using an Autonomous Coercion Tool when:
-    - it fails **Article XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*)'s heightened-scrutiny floor (*Autonomous Lethal Systems and Autonomous Coercion Tools*); or
+    - it fails **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*)'s heightened-scrutiny floor (*Autonomous Lethal Systems and Autonomous Coercion Tools*); or
     - a rubber-stamp "human-in-the-loop" is treated as sufficient judgment.
   - **Secondary failure:** Defending coercion by saying it is:
     - "non-lethal";

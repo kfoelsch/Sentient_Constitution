@@ -168,11 +168,11 @@ Lookup locators are not duties. [AI navigation guide](../ai_corpus/AI_NAVIGATION
 
 **When:** Someone wants to ship, hide, or delay by dropping reconstructable records. Stakeholders depend on the system.
 
-Three-layer picture (floor / property / process): [Article XX](../core_04.020_rights_part_d.md#audit-three-layers). Binding text: [Article XX](../core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification).
+Three-layer picture (floor / property / process): [Article XVIII](../core_04.020_rights_part_d.md#audit-three-layers). Binding text: [Article XVIII](../core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 | Field | Pointer |
 |---|---|
-| **Owner text** | [Article XX](../core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) |
+| **Owner text** | [Article XVIII](../core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) |
 | **Next step** | Preserve or restore reconstructable records first. Then ship, if you still can. Missing the deadline is the failed-test cost, not a clock that authorizes dropping audit. |
 | **Next-step class** | `preserve_or_restore_auditability_before_ship` |
 

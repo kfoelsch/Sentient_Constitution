@@ -123,7 +123,7 @@ The whole constitution uses four checks. Here's how each one applies to this art
 ### How this fits with other articles
 
 - **Checking and challenging** findings is covered by [Article XVII](../../core_04.020_rights_part_d.md#article-xvii-audit-transparency-and-independent-verification) (independent checks and openness) and [Article XIII](../../core_04.020_rights_part_d.md#article-xiii-right-to-reliable-and-trustworthy-systems) (challenging systems and getting things fixed). Root-cause records must stay open to both.
-- **Recovery and undoing mistakes** is covered by [Article XVIII](../../core_04.020_rights_part_d.md#article-xviii-system-lifecycle-environments-and-reversibility). Automatic recovery must not erase the evidence this article needs.
+- **Recovery and undoing mistakes** is covered by [Article XXI](../../core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility). Automatic recovery must not erase the evidence this article needs.
 - **Understanding complicated systems** is covered by [Article XXIV](Article_XXIV_plain_language.md). Complexity can't be used to hide a cause from the people trying to find it.
 - **Detailed rules for systems** are in a companion document (called **CS-6.325**), which covers how shared resources and funding should respond to a diagnosed cause. It can't water down anything stated here.
 

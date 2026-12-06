@@ -147,8 +147,8 @@
       "fact_pattern": "Pressure to drop reconstructable logs, hide trails, or treat secrecy as a veto in order to ship.",
       "owners": [
         {
-          "label": "Article XX",
-          "href": "core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification"
+          "label": "Article XVIII",
+          "href": "core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification"
         },
         {
           "label": "Subcore 3-M — Auditability",
@@ -159,7 +159,7 @@
           "href": "corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3"
         }
       ],
-      "conflict_rule": "Oversight requires reconstructability. Deadline, secrecy, and convenience are lower-kind limits; they must not narrow Article XX.",
+      "conflict_rule": "Oversight requires reconstructability. Deadline, secrecy, and convenience are lower-kind limits; they must not narrow Article XVIII.",
       "forbidden_move": "Do not disable audit trails to hit a deadline. Do not treat Chapter Eight or adopted implementation text as a fifth audit home.",
       "clock": null,
       "clock_note": "Preserve or restore reconstructable records first. Then ship, if you still can. Missing the deadline is the failed-test cost, not a clock that authorizes dropping audit.",

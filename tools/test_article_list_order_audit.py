@@ -25,7 +25,7 @@ class ArticleListOrderTests(unittest.TestCase):
         text = (
             "- [Article XVI](#a) (*Systems*);\n"
             "- [Article XVI-A](#b) (*Baseline*);\n"
-            "- [**Article XIX**](#c) (*Audit*).\n"
+            "- [**Article XVIII**](#c) (*Audit*).\n"
         )
         self.assertEqual(self._lines(text), [])
 

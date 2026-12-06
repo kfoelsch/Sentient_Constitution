@@ -64,7 +64,7 @@
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXII](core_04.020_rights_part_d.md#article-xxii-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
 
 <a id="3-independence-and-placement"></a>

@@ -300,8 +300,8 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
     - [Trust](subcore_03.075_band_continuity.md#trust);
     - survival-relevant coordination;
-    - **Article XIX** (*Info-Sphere Integrity*) info-sphere protections; and
-    - **Article XX-A** (*Auditability and Observable Evidence*) auditability protections.
+    - **Article XVIII-A** (*Auditability and Observable Evidence*) auditability protections; and
+    - **Article XX** (*Info-Sphere Integrity*) info-sphere protections.
   - **Out of scope:** a private inbox, personal notes, or an isolated device that is not the shared information environment others depend on.
 <a id="info-sphere-a"></a>
 - **How to measure and assess**
@@ -614,7 +614,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for collective voice).
-- Owner floor: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+- Owner floor: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
   - [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation),
@@ -657,7 +657,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 
     **Primary assessment:** Reach substantive effect. Look for:
     - classification re-routing that reclassifies workers into categories designed to defeat collective-organization pathways, regardless of formal label;
-    - retaliation, surveillance, or targeting of collective-organization activity, consistent with [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) and [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*);
+    - retaliation, surveillance, or targeting of collective-organization activity, consistent with [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) and [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*);
     - platform-design or compute-access gating that materially chills collective-organization activity without satisfying [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) limitations tests; and
     - retaliation and targeting logic that fails [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
 <a id="collective-organization-constitutional-c"></a>
@@ -689,7 +689,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
   - Also read with:
     - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), for cooperative interaction; and
-    - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), for covert-power limits.
+    - [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), for covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Assembly](subcore_03.090_band_participation.md#assembly),
@@ -766,7 +766,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), read with
   - [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights). Read with
   - [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
-  - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+  - [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [System Creation](subcore_03.090_band_participation.md#system-creation),
@@ -841,7 +841,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Owner floor:
   - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
   - [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) for practice license and practice clearance;
-  - [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance.
+  - [Article XVIII-D](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression),
@@ -1542,7 +1542,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floors: [Article VII-E](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*adult consensual commercial sexual services and sexual exploitation*); **[CI-4.240](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)** (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) anti-circumvention routing where cited.
 - Upstream: Principles: [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — especially [Chapter Two §3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
-- Downstream: Principles: [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) where intimate inference implicates bodily integrity; [Article XX-A: Auditability and Observable Evidence](core_04.020_rights_part_d.md#article-xx-a-auditability-and-observable-evidence) for evidentiary and observability pathways tied to intimate-signal workflows.
+- Downstream: Principles: [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) where intimate inference implicates bodily integrity; [Article XVIII-A: Auditability and Observable Evidence](core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) for evidentiary and observability pathways tied to intimate-signal workflows.
 - Cluster component: [the dependent cluster *Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
@@ -1595,7 +1595,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 
     **Primary assessment:** Treat workflows that scrape, index, infer from, or score intimate media or sexual-history signals — including for employment, standing, reputation systems, or comparable gating — as high-salience discrimination and informational-risk uses. Narrow justification under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) is required. Such workflows must remain consistent with:
     - **Article VII-A** (*Self-Ownership of Body*);
-    - **Article XX-A** (*Auditability and Observable Evidence*);
+    - **Article XVIII-A** (*Auditability and Observable Evidence*);
     - [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*);
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
     - [Contestability](subcore_03.070_band_accountability.md#contestability);

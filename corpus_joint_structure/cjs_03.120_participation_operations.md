@@ -524,7 +524,7 @@ Summary integrity
 - Read with:
   - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
   - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: **Article XX-A** (*Auditability and Observable Evidence*)
+- Read with: **Article XVIII-A** (*Auditability and Observable Evidence*)
 - Read with: **Chapter Four** incentive-alignment constraints
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -729,7 +729,7 @@ User agency and control
 
 - Read with: **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*) where dependencies matter.
 - Read with: [Article III-F Safe Products and Health Information](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) for product and service health and safety information.
-- Read with: **Article XX-A** (*Auditability and Observable Evidence*)
+- Read with: **Article XVIII-A** (*Auditability and Observable Evidence*)
 - Read with: **Article VII-B** (*Self-Ownership of Mind*)
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).

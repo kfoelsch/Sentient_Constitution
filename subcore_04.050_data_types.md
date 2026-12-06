@@ -20,7 +20,7 @@ Subcore 4-A is the constitutional owner of **data types**: how data is typed, th
 
 *In plain terms: this is where the Constitution says what kinds of data there are and how each kind must be handled, so that the Chapter Four Rights Floors rest on trustworthy data. Every material dataset gets a type, and the type sets who may see it and how it must be protected. This Subcore also sets rules for access, integrity, identity self-ownership, and Class A/B/C continuity. Systems must stay able to publish the truth, with safeguards that grow stronger as impact grows.*
 
-**Sentient Constitution Chapter Four** (Articles **I**–**XXXII**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XIX** (*Info-Sphere Integrity*), **XX** (*Audit, Transparency, and Independent Verification*), and **XXVII** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
+**Sentient Constitution Chapter Four** (Articles **I**–**XXXII**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XX** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XXVII** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
 
 **Truthful publication:** Systems must preserve the practical ability to publish truthful information while maintaining safeguards for harm prevention, privacy, trust, and system integrity. Within its boundaries, a system must impose proportionate safeguards on publication where necessary to preserve trust, safety, and constitutional compliance, scaled to its class and potential impact.
 
@@ -90,8 +90,8 @@ Data about sentients can protect them or be used against them, and the differenc
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
   - [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity) (*Info-Sphere Integrity*);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*).
 
 ### 3. Determination of Classification
 
@@ -114,8 +114,8 @@ If pieces of data can be rebuilt, transformed, or combined into something more s
 - **open to challenge** (**CJS-3.125 §13** (*procedural integrity and adjudication terms*))
 
 **Wrong typing is a violation.** Mislabeling data, arranging it to dodge the rules, or achieving the same harmful access through a different structure violates:
-- **informational integrity** (**Article XIX** (*Info-Sphere Integrity*))
-- auditability where evidence is implicated (**Article XX-A** (*Auditability and Observable Evidence*))
+- **informational integrity** (**Article XX** (*Info-Sphere Integrity*))
+- auditability where evidence is implicated (**Article XVIII-A** (*Auditability and Observable Evidence*))
 - applicable rights under **Chapter Four, Articles VI through X**
 
 ### 4. Temporal, Systemic, and Dependency Scope of Rights
@@ -215,11 +215,11 @@ Systems must **not**:
 - **model role**, where models are used
 - **authorization basis**
 - **protected-activity safeguards**
-- any **minimization, isolation, challenge, or deletion** controls required by **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
+- any **minimization, isolation, challenge, or deletion** controls required by **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
 
 **Type H and Type I anti-capture limits.** In addition to the restricted-by-default band rules, systems managing **Type H** or **Type I** data must **not**:
 - **centralize** that data in a manner that creates systemic control or dependency
-- create, through security, intelligence, screening, or covert-investigation systems, any of the following absent a specifically justified and independently reviewable basis consistent with **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) and the stricter applicable protections in this section:
+- create, through security, intelligence, screening, or covert-investigation systems, any of the following absent a specifically justified and independently reviewable basis consistent with **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and the stricter applicable protections in this section:
   - generalized **watchlisting**
   - persistent **cross-context tracking**
   - hidden **political, associational, or belief-linked profiling**
@@ -327,7 +327,7 @@ This subsection owns **retype mechanics**. [§8 System Data Types Record Governa
 
 *In plain terms: sentients need enough visibility to understand risk; auditors need deeper access when needed; and hiding system behavior behind access controls is not allowed.*
 
-Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XX** (*Audit, Transparency, and Independent Verification*).
+Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Five](core_25.000_incorporation.md). Where applicable based on system impact (**CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)), systems must support:
 
@@ -874,7 +874,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record);
   - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
-  - [Transparency](subcore_03.085_band_oversight.md#transparency); **Article XX** (*Audit, Transparency, and Independent Verification*).
+  - [Transparency](subcore_03.085_band_oversight.md#transparency); **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 </details>
 
@@ -968,7 +968,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - use **Type H** to create **hidden or coercive behavioral profiling** (including opaque social scoring, predictive manipulation, or differential treatment that is not transparent, challengeable, and aligned with this Constitution)
 - **retain** fine-grained behavioral histories longer than justified by purpose, safety, audit, or stakeholder need
 - create **asymmetric informational advantages** that materially impair affected sentients’ ability to understand, challenge, or respond to decisions affecting them
-- use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
+- use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
 - sell, license, trade, or exchange **core personal data**, buy or collect it to resell or compile it for others, or pass it on after receiving it to serve the sentient, under the onward-transfer rule in [§6.0 Onward transfer of Type H and Type I data](#onward-transfer-of-type-h-and-type-i-data)
 
 
@@ -1020,7 +1020,7 @@ The onward-transfer rule in [§6.0 Onward transfer of Type H and Type I data](#o
 
 - Topic routing (mandatory read-with): [§9.1](#91-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
 - Topic routing (mandatory read-with): [§6.0](#60-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H and Type I anti-capture limits).
-- Read with: [§10.6 Type N](#106-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*).
+- Read with: [§10.6 Type N](#106-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 </details>
 
@@ -1108,7 +1108,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
 **Accessibility posture:** Restricted by default (strong presumption); **time-bound** and **review-bound** ([§6.0 Access-posture bands](#60-access-posture-bands); [§10 Data Classifications](#10-data-classifications)).
 
 **Privacy homes:**
-- [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
+- [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — security monitoring and investigation that reaches sentients
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — protected-party, witness, and at-risk data held under this type
 

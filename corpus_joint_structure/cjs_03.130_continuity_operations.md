@@ -58,7 +58,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
   - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
   - **CI-4.215** (*Resource stewardship and incentive integrity*).
 - Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XX-A](../core_04.020_rights_part_d.md#article-xx-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+- Read with: [Article XVIII-A](../core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
 - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -271,7 +271,7 @@ Substitutability, exit constraints, and mitigation duties
 - Read with: [Article XXV](../core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
 - Read with: [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)
 - Read with: [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*)
-- Read with: [Article XX-A](../core_04.020_rights_part_d.md#article-xx-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+- Read with: [Article XVIII-A](../core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
 - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -1078,7 +1078,7 @@ Signaling integrity and anti-silent-failure controls
   - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
   - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 - Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XXI](../core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XVII-F](../core_04.020_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
+- Read with: [Article XIX](../core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XVII-F](../core_04.020_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
 - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).

@@ -1826,7 +1826,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** wherever certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions is at issue; wherever a material-impact [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) is required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and wherever a material-impact [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) is required under Subcore 4-A (*Data Types*).
-- **Scope:** where joint invocation is met, the Continuity home for the Chapter Eight gate that checks whether a [System](subcore_03.075_band_continuity.md#system) is constitutionally aligned before sentients rely on it at scale, including the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) and the Subcore 4-A (*Data Types*) [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) that certification must incorporate when SAC runs. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XX** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) remain).
+- **Scope:** where joint invocation is met, the Continuity home for the Chapter Eight gate that checks whether a [System](subcore_03.075_band_continuity.md#system) is constitutionally aligned before sentients rely on it at scale, including the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) and the Subcore 4-A (*Data Types*) [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) that certification must incorporate when SAC runs. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) remain).
 - **Canonical owner:** process, record contents, supervisory sequence, contestability chain, and the Standing-Record bridge are stated in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); System Classification Record dual-axis contents, disclosure, challenge, and reclassification live in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; System Data Types Record contents, disclosure, challenge, and retyping live in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; these entries provide the Chapter Three meanings only.
 - **Cluster boundary:** [Dependency and Cross-System Support](subcore_03.075_band_continuity.md#dependency-and-cross-system-support) remains outside this group — certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
@@ -1878,7 +1878,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <br>
 
-*In plain terms: **system alignment certification** (non-operative shorthand: **SAC**) is the forum-supervised check that a system is actually aligned with constitutional outcomes before sentients rely on it at scale — including checks that critical Rights Floors such as food, water, and shelter are not quietly defeated by how the system is built, classified, or operated. Under the **oversight** Tetrad leg, oversight requires auditing; SAC is one especially large, high-stakes audit process among others — forum-supervised, multi-domain, and status-granting — not the sole home of auditing (**Article XX** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability), and sibling audit modes remain).*
+*In plain terms: **system alignment certification** (non-operative shorthand: **SAC**) is the forum-supervised check that a system is actually aligned with constitutional outcomes before sentients rely on it at scale — including checks that critical Rights Floors such as food, water, and shelter are not quietly defeated by how the system is built, classified, or operated. Under the **oversight** Tetrad leg, oversight requires auditing; SAC is one especially large, high-stakes audit process among others — forum-supervised, multi-domain, and status-granting — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability), and sibling audit modes remain).*
 
 - **What it is**
   - **In scope:** The forum-supervised process — and the bounded [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) it produces — by which a [System](subcore_03.075_band_continuity.md#system), within stated scope, class, record span, and review cadence, demonstrates constitutional alignment sufficient for:
@@ -1889,7 +1889,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - continued reliance;
     - deployment; or
     - material fulfillment of or release from certification conditions.
-  - As an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XX** (*Audit, Transparency, and Independent Verification*). It does not absorb or replace sibling audit modes, including:
+  - As an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*). It does not absorb or replace sibling audit modes, including:
     - System Data Types Record audits;
     - System Classification Record audits;
     - steward assurance reviews;
@@ -3433,7 +3433,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency / cumulative effects);
   - [Subcore 8-B §6.1](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) (S8-B §6.1) (*system alignment certification footprint evaluation*).
-- Owner floors: [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) and [Article XX-C](core_04.020_rights_part_d.md#article-xx-c-verification-accessibility) (*Verification Accessibility*).
+- Owner floors: [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) and [Article XVIII-C](core_04.020_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*).
 - Read with: the
   - [Ecological Integrity, Footprint, and Sustainability cluster](subcore_03.075_band_continuity.md#ecological-footprint-semi-independent),
   - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity),
@@ -3455,7 +3455,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - emissions;
     - land use; and
     - related environmental burdens of comparable kind.
-  - **In scope — uses:** Supports, under **Article I-B** (*Ecological Footprint and Transparency*), **Article XX-C** (*Verification Accessibility*) verification-accessibility provisions, and related implementation file rules:
+  - **In scope — uses:** Supports, under **Article I-B** (*Ecological Footprint and Transparency*), **Article XVIII-C** (*Verification Accessibility*) verification-accessibility provisions, and related implementation file rules:
     - disclosure;
     - comparison; and
     - reduction.
@@ -3480,13 +3480,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Secondary assessment:** When evaluating the primary trace, apply:
     - **Article I-B** (*Ecological Footprint and Transparency*); and
-    - **Article XX-C** (*Verification Accessibility*) verification-accessibility obligations —
+    - **Article XVIII-C** (*Verification Accessibility*) verification-accessibility obligations —
 
     without treating either as a substitute for systemic footprint evaluation.
 <a id="ecological-footprint-c"></a>
 - **What must hold**
   - **Primary failure:** obscuring or misrepresenting material footprint information where disclosure is required under:
-    - **Article XX-C** (*Verification Accessibility*); or
+    - **Article XVIII-C** (*Verification Accessibility*); or
     - applicable transparency obligations —
     including footprint branding or single-metric reporting that obscures whole-system environmental burden; or local or nominal compliance offered as sufficient while externalized, aggregated, or lifecycle burdens remain material.
   - **Secondary failure:** local or nominal compliance offered as sufficient where burdens remain material that are:
@@ -6214,7 +6214,7 @@ See **Anti-Segmentation Principle**.
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Dependency](#dependency),
   - [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (2.040 §16), and
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) and
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) and
   - [Article XXVII](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
 </details>
@@ -6246,7 +6246,7 @@ See **Anti-Segmentation Principle**.
   - **In scope — online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](subcore_03.085_band_oversight.md#transparency) and [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
   - **In scope — what the access supports:**
     - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability); and
-    - the **oversight** leg — auditing under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XX** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large process among sibling audit modes.
+    - the **oversight** leg — auditing under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large process among sibling audit modes.
   - **Out of scope:**
     - every sentient mastering every subsystem — understanding scales with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Dependency](subcore_03.075_band_continuity.md#dependency) instead;
     - [Transparency](subcore_03.085_band_oversight.md#transparency) disclosure alone when workable learning is not the claim; or
@@ -6689,7 +6689,7 @@ See **Anti-Segmentation Principle**.
   - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*self-ownership of mind*);
   - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*likeness, experiential data, and publication rights*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*agency and freedom from manipulation*);
-  - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
+  - [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
 - Read with: Apply
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
@@ -6729,7 +6729,7 @@ See **Anti-Segmentation Principle**.
 - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
 - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
 - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
-- [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+- [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 
 *Measurements (family routing):* Measured under the Participation measurement family (*Privacy and data stewardship*). Find the concrete measures on the member definitions below.
 

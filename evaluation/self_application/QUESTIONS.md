@@ -65,7 +65,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Can independent parties verify claims, logs, and records, rather than taking the steward’s word?
 
-**Named homes (start here):** [Oversight measurement family](../../subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family); [Auditability](../../subcore_03.085_band_oversight.md#auditability); [Article XX — Audit, Transparency, and Independent Verification](../../core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification).
+**Named homes (start here):** [Oversight measurement family](../../subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family); [Auditability](../../subcore_03.085_band_oversight.md#auditability); [Article XVIII — Audit, Transparency, and Independent Verification](../../core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
 

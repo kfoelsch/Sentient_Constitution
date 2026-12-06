@@ -517,7 +517,7 @@ def is_measurement_dependent(article: Article) -> bool:
     if any(term in text for terms in MEASUREMENT_FAMILIES.values() for term in terms):
         return True
     return article.article_id.split("-")[0] in {
-        "I", "III", "IV", "V", "VI", "XVII", "XX", "XXIII", "XXVII", "XXX"
+        "I", "III", "IV", "V", "VI", "XVII", "XVIII", "XXIII", "XXVII", "XXX"
     }
 
 

@@ -296,8 +296,8 @@ This Article sets out the contestability and proportionality limits on standing 
   - foreclose survival-critical access or **Article III-A** (*Survival*) resource-allocation and dependency floors where materially implicated; or
   - foreclose constitutionally required audit, challenge, or remedy pathways absent adequate justification under **Chapter Two**, **Chapter Three**, and applicable incorporated procedure, including those under:
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*);
-    - **Article XIX-B** (*Transparency, Auditability, and Contestability*); and
-    - **Article XX** (*Audit, Transparency, and Independent Verification*).
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
+    - **Article XX-B** (*Transparency, Auditability, and Contestability*).
 
 <a id="article-xxii-c-good-standing-responsibility-and-continuous-audit"></a>
 <a id="article-xxii-c-pathway-eligibility-responsibility-and-continuous-audit"></a>
@@ -612,7 +612,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - **Same floors:** each is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)). Each must satisfy every floor in this Article, including explicit duration limits, review cadence, and restoration conditions.
   - **Conditions:** are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Restraint to protect others*).
   - Imprisonment for verified anti-constitutional misconduct is governed by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — anti-constitutional locks*; imprisonment specialization).
-- **Conditions of custody and restriction:** <a id="xxi-b-conditions-of-custody"></a> While imprisonment, house arrest, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps:
+- **Conditions of custody and restriction:** <a id="xix-b-conditions-of-custody"></a> While imprisonment, house arrest, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps:
   - healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and the resources needed to keep operating without degradation;
   - access to counsel, an advocate, or an independent representative for any rights-affecting process;
   - speech, petition, testimony, defense, and whistleblowing, and access to **Redress and Remediation**, consistent with **Article XXVI-C** (*Non-Statelessness*);
@@ -629,7 +629,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
 
 **Suspension and deprivation of life:**
 
-- **Suspension:** <a id="xxi-b-suspension"></a> A suspension is any measure that stops a sentient's experience and decision-making without its consent. Sedation, an induced coma, and pausing or suspending a synthetic or hybrid sentient's operation are suspensions. This floor applies in the same way to every substrate, and it applies while sentience status is contested under **Article VI-B** (*Sentience-Status Adjudication Floor*). Sleep, rest, and time not running that the sentient chooses for itself are not suspensions.
+- **Suspension:** <a id="xix-b-suspension"></a> A suspension is any measure that stops a sentient's experience and decision-making without its consent. Sedation, an induced coma, and pausing or suspending a synthetic or hybrid sentient's operation are suspensions. This floor applies in the same way to every substrate, and it applies while sentience status is contested under **Article VI-B** (*Sentience-Status Adjudication Floor*). Sleep, rest, and time not running that the sentient chooses for itself are not suspensions.
   - **A liberty restriction, and a bridge only:** A suspension is itself a liberty restriction from the moment it starts. It is allowed only where closing pathways, or holding the sentient awake or running in a secure setting, would not prevent serious harm to others. A suspension imposed at once to prevent imminent serious harm is an emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
   - **Clock:** Elapsed time counts in full, even though the suspended sentient does not experience it. This floor adds no second clock table:
     - independent review, by a reviewer outside the control line of whoever holds the sentient, begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
@@ -640,7 +640,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
     - what is being done to make it safe.
 
     A holder's own failure to provide a secure setting does not support continuation. The number of continuations is not capped, and each stands on its own showing. A suspension continued on showings that each meet this floor is not an indefinite restriction under this Article.
-  - <a id="xxi-b-long-suspensions"></a>**Long suspensions:** Once a suspension reaches the **suspension escalation point**, 28 days in total, each further continuation must be decided by a reviewer in a different forum from the one that decided the earlier continuations, and outside the control line of whoever holds the sentient. The total counts the original suspension, every continuation, and repeated suspensions on the same facts. Each such continuation is recorded as a notice that the suspension continues, with its stated reasons, and the sentient's representative or anyone else with standing may challenge it. The notice names the sentient only if the sentient or its representative chooses. The suspension escalation point is not a time limit, and it adds no clock table.
+  - <a id="xix-b-long-suspensions"></a>**Long suspensions:** Once a suspension reaches the **suspension escalation point**, 28 days in total, each further continuation must be decided by a reviewer in a different forum from the one that decided the earlier continuations, and outside the control line of whoever holds the sentient. The total counts the original suspension, every continuation, and repeated suspensions on the same facts. Each such continuation is recorded as a notice that the suspension continues, with its stated reasons, and the sentient's representative or anyone else with standing may challenge it. The notice names the sentient only if the sentient or its representative chooses. The suspension escalation point is not a time limit, and it adds no clock table.
   - **When it ends:** The suspension ends as soon as the harm is resolved, or as soon as the sentient can be held safely while awake or running, whichever comes first.
   - **While suspended:** No decision is made against the sentient on the merits of its own case. Its representative may act for it, including to end the suspension. Deadlines that run against it stop. A suspension must not be used to run out a review clock or to keep the sentient from taking part in its own case.
   - **Counting:** Repeated suspensions on the same or substantially the same facts count as one suspension.
@@ -661,7 +661,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration), and
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-- Read with: [Article XXIII](#article-xxiii-standing-and-participation-status) (*Standing and Participation Status*); [Article XXVI](#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) where exit, substrate portability, or relocation crosses jurisdictions, federations, or adopter regimes; [Article XXI](core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where deployment or dependency outgrows sandbox or lifecycle assumptions.
+- Read with: [Article XXIII](#article-xxiii-standing-and-participation-status) (*Standing and Participation Status*); [Article XXVI](#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) where exit, substrate portability, or relocation crosses jurisdictions, federations, or adopter regimes; [Article XIX](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where deployment or dependency outgrows sandbox or lifecycle assumptions.
 </details>
 
 <details>
@@ -1107,7 +1107,7 @@ This Article sets out the limits on restricting movement, the conditions of cust
   - Such measures must satisfy:
     - **Article XXIV-B** (*Restriction Floors*);
     - **Article XXIV-B** (*Restriction Floors*);
-    - the conditions-of-custody floor in [Article XXIV-B](#xxi-b-conditions-of-custody) (*Restriction Floors*);
+    - the conditions-of-custody floor in [Article XXIV-B](#xix-b-conditions-of-custody) (*Restriction Floors*);
     - applicable criminal-process or equivalent protections triggered by [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Coercive or Liberty-Restricting Safeguards*).
   - They must remain consistent with **Non-Statelessness** under **Article XXVI-C** (*Non-Statelessness*): no sentient may be left without a regime that recognizes baseline Rights-Floor protection, adjudicates standing, and provides **Redress and Remediation** pathways, including while custody or comparable restriction is in force.
 - **Standing is not a border:** Participant standing, competency bars, competency clearances, and standing locks under **Article XXIII** (*Standing and Participation Status*) govern eligibility for gated pathways. Where a verified risk requires it, a lock may also separate a sentient from specific settings, networks, or sentients under the [separation limits](core_12.000_violation_consequences.md#415-separation-limits) in Chapter Twelve §4.1 (*Definition and Attachment*).
@@ -1354,17 +1354,17 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 Diagnostic rigor must remain auditable and challengeable. It must be consistent with:
 
 - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*); and
-- testing and verification environments under **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) and **Article XX-A** (*Auditability and Observable Evidence*).
+- testing and verification environments under **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*) and **Article XVIII-A** (*Auditability and Observable Evidence*).
 
-**Evidence and challenge:** Read with **Article XX** (*Audit, Transparency, and Independent Verification*) and **Article XVII-A** (*Reliability and Trustworthiness Baseline*), root-cause records must remain open to audit and contest without narrowing those floors.
+**Evidence and challenge:** Read with **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVII-A** (*Reliability and Trustworthiness Baseline*), root-cause records must remain open to audit and contest without narrowing those floors.
 
-**Lifecycle and recovery:** Read with **Article XXI** (*System Lifecycle, Environments, and Reversibility*), automatic recovery must not suppress evidence needed for root-cause analysis, consistent with this Article's preference for reversibility.
+**Lifecycle and recovery:** Read with **Article XIX** (*System Lifecycle, Environments, and Reversibility*), automatic recovery must not suppress evidence needed for root-cause analysis, consistent with this Article's preference for reversibility.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-- **Evidence and challenge:** Read with **Article XX** (*Audit, Transparency, and Independent Verification*) and **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
-- **Lifecycle and recovery:** Read with **Article XXI** (*System Lifecycle, Environments, and Reversibility*).
+- **Evidence and challenge:** Read with **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
+- **Lifecycle and recovery:** Read with **Article XIX** (*System Lifecycle, Environments, and Reversibility*).
 - **Implementation routing:** adopted implementation text carries out adaptive response without substituting for the Rights Floors stated here.
 
 </details>
@@ -1395,7 +1395,7 @@ Diagnostic rigor must remain auditable and challengeable. It must be consistent 
 
 This Article sets out the documentation and challenge floors for root-cause findings:
 
-- **Documentation and audit:** The following must be documented and auditable (**Article XX-A** (*Auditability and Observable Evidence*); **Article XXVIII** (*Root Cause Analysis and Adaptive Response*)):
+- **Documentation and audit:** The following must be documented and auditable (**Article XVIII-A** (*Auditability and Observable Evidence*); **Article XXVIII** (*Root Cause Analysis and Adaptive Response*)):
   - root-cause conclusions;
   - confidence levels;
   - material uncertainties;
@@ -1405,8 +1405,8 @@ This Article sets out the documentation and challenge floors for root-cause find
   - challenge, independent verification, and correction under:
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*);
     - **Article XVII-B** (*Right to Redress and Remedy*); and
-    - **Article XX** (*Audit, Transparency, and Independent Verification*);
-  - contestability obligations in **Article XIX** (*Info-Sphere Integrity*) where epistemic integrity is implicated.
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*);
+  - contestability obligations in **Article XX** (*Info-Sphere Integrity*) where epistemic integrity is implicated.
 #### Article XXVIII-B: Auditability, Challenge, and Reversibility Preference
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

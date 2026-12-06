@@ -55,9 +55,9 @@ This family holds clusters that require simultaneous satisfaction across Tetrad 
   - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
 - Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) — Distributed and Proportional Authority
 - Read with: **CJS-3.125 §13 — Procedural Integrity and Adjudication**
-- Read with: [Article XVIII-A](../core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
+- Read with: [Article XXI-A](../core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
 - Read with: [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)
-- Read with: [Article XX](../core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) — secrecy remains auditable and challengeable
+- Read with: [Article XVIII](../core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) — secrecy remains auditable and challengeable
 - Constitutional frame: **Integrative** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: **Oversight** and **Accountability** — secrecy limits must remain auditable and challengeable.
 - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -202,7 +202,7 @@ No permanent secrecy and anti-normalization discipline
   - **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*).
 - Read with: **[Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)**
 - Read with: [CF-16.450](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*) through [CF-16.460](../corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication) (*Emergency adjudication*) — Forum continuity, fallback operation, and emergency adjudication.
-- Read with: Constitutional hooks in **Articles X** (*Self-Determination, Agency, and Participation*), **XVII** (*Right to Reliable and Trustworthy Systems*), and **XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*)
+- Read with: Constitutional hooks in **Articles X** (*Self-Determination, Agency, and Participation*), **XVII** (*Right to Reliable and Trustworthy Systems*), and **XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*)
 - Constitutional frame: **Integrative** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: **Accountability** and **Continuity** — technical complement to **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) governance authorization.
 - Continuity disambiguation: Distinguish technical intervention integrity from constitutional **Continuity** aim language.

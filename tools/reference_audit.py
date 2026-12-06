@@ -40,7 +40,7 @@ SEMANTIC_RULES: list[tuple[re.Pattern[str], str, str]] = [
     (re.compile(r"\bcomprehensibility\b", re.IGNORECASE), "XXVII", "comprehensibility"),
     (re.compile(r"\broot cause\b", re.IGNORECASE), "XXVIII", "root cause analysis"),
     (re.compile(r"\bresource allocation\b", re.IGNORECASE), "V", "resource allocation"),
-    (re.compile(r"\blifecycle\b", re.IGNORECASE), "XXI", "lifecycle and reversibility"),
+    (re.compile(r"\blifecycle\b", re.IGNORECASE), "XIX", "lifecycle and reversibility"),
 ]
 
 

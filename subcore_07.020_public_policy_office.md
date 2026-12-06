@@ -68,7 +68,7 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
   - [§5.1 Stewardship Direction](core_21.000_governance.md#51-stewardship-direction), which requires direction to be outcome-oriented and contestable;
   - [§5.2 Ecosystem Value Orientation](core_21.000_governance.md#52-ecosystem-value-orientation), which lets proxy indicators inform decisions only while they stay traceable to real outcomes;
 - Chapter Four Articles:
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-independence-and-placement"></a>

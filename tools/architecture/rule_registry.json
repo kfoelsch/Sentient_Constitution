@@ -327,6 +327,13 @@
       "status": "blocking"
     },
     {
+      "id": "PART-D-TOPIC-01",
+      "legacy_ref": "Part D Article number beside another Article's topic",
+      "summary": "A cite to Article XVIII, XIX, XX, or XXI does not sit beside topic words owned by another of those Articles unless the line also names the cited Article's own topic. Topic rows live in tools/article_topic_cite_audit.py; the audit runs across the whole binding corpus with no baseline.",
+      "make_target": "article-topic-cite-audit",
+      "status": "blocking"
+    },
+    {
       "id": "PURPOSE-ECHO-01",
       "legacy_ref": "Purpose repeating its plain-terms line",
       "summary": "A **Purpose:** line does not repeat the *In plain terms* line just above it: the plain-terms line says in plain words what the text does, and the Purpose says what it is for. Flagged where at least 60% of the Purpose's content words (eight or more) appear in the plain-terms line within six lines above it.",

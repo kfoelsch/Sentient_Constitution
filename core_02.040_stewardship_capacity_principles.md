@@ -60,7 +60,7 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
     - [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education),
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process),
-    - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
     - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status),
     - [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity),
     - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship), and
@@ -164,7 +164,7 @@ flowchart TB
 - Shared systems that materially affect sentients require sentient hands-on operation, maintenance, oversight, and improvement — [**Strategic Stewardship Obligation**](subcore_03.075_band_continuity.md#strategic-stewardship-obligation), [**Meaningful Agency**](subcore_03.090_band_participation.md#meaningful-agency)
 - Records and review pathways others can verify and challenge — [**Auditability**](subcore_03.085_band_oversight.md#auditability), [**Contestability**](subcore_03.070_band_accountability.md#contestability); records made by the act itself ([§15.4 Document at Action](#154-document-at-action))
 - Routine, determinate stewardship steps done by the system, and independent steps run side by side where no one is unduly burdened — [**Constitutional Efficiency**](subcore_03.075_band_continuity.md#constitutional-efficiency), [**Avoidable Burden**](subcore_03.075_band_continuity.md#avoidable-burden) ([§15.5 Automation](#155-automation))
-- Under the **oversight** Tetrad leg, oversight requires auditing; [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XX** (*Audit, Transparency, and Independent Verification*))
+- Under the **oversight** Tetrad leg, oversight requires auditing; [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XVIII** (*Audit, Transparency, and Independent Verification*))
 
 <a id="15-pillar-2-proactive-stewardship"></a>
 **Pillar 2 — Proactive stewardship:**
@@ -226,7 +226,7 @@ Stewardship is the first line, not the only one. Three different questions have 
   - [Auditability](subcore_03.085_band_oversight.md#auditability));
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Steward door (non-operative): Next-step card: [Comprehensibility](implementation/STEWARD_ENTRY_DOORS.md#comprehensibility).
-- Downstream: [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints); rights surface especially [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification), [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
+- Downstream: [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints); rights surface especially [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
 </details>
 
 <details>
@@ -279,7 +279,7 @@ Distributed understanding is the community-facing facet of **Pillar 3** under **
 - **Online public baseline:** where lawful online infrastructure exists, the online [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — including the paywall prohibition and maximum-feasible public-substitute rule — is governed by [Transparency](subcore_03.085_band_oversight.md#transparency) and [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and is implemented as **Type O** data under **[Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*).
 - **What the access supports:**
   - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** leg (informed [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and contestability)
-  - the **oversight** leg, including auditing under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XX** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large process among sibling audit modes
+  - the **oversight** leg, including auditing under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large process among sibling audit modes
 
 Distributed understanding does **not** require every sentient to master every subsystem. It **does** require that understanding scales with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Dependency](subcore_03.075_band_continuity.md#dependency). Complexity and opacity must not be used to defeat [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) or contestability where **Chapter Three** and **Chapter Four** assign disclosure, education, or comprehensibility duties.
 
@@ -447,7 +447,7 @@ The openness aspiration links the two facets of **Pillar 3**. The full definitio
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (inspection and independent verification), **accountability** leg (
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action): answerability traced to the act), and **timeliness** leg (no avoidable delay);
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
-- Downstream: [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*default logging contract*); [CF-16.445 §5.2 Publication Timeliness](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-52-publication-timeliness) (*forum records and delayed-publication markers*); [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification).
+- Downstream: [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*default logging contract*); [CF-16.445 §5.2 Publication Timeliness](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-52-publication-timeliness) (*forum records and delayed-publication markers*); [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 </details>
 
 <details>
@@ -810,7 +810,7 @@ This principle does not:
   - [§15.1 Distributed Understanding](#151-distributed-understanding) and
   - [§15.2 Institutional Development](#152-institutional-development) (*Pillar 3 — competence at scale*);
   - [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*one especially large audit process under oversight — not the sole auditing home*);
-  - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*auditing Rights Floor*);
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*auditing Rights Floor*);
   - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*standing effect implements distributed competence and consequential stewardship*);
   - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status).
 </details>
@@ -1134,7 +1134,7 @@ The burden this duty places on a steward who carries consequential authority is 
   - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing);
   - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference);
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
-  - [Article XX — Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification).
+  - [Article XVIII — Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 - Authority boundary:
   - [Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);

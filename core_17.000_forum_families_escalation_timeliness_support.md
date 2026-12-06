@@ -645,7 +645,7 @@ This subsection sets out how sentience-status claims are routed:
   - The burden on the party seeking to withhold, narrow, or revoke protection must satisfy **Subcore 3-C** evidence and traceability standards and **Chapter Three** (**Necessity**, **Proportionality**, **Procedural Fairness**). A paper record, an unreviewable internal classification, or a taxonomy of convenience does not satisfy it.
   - While a filing to withhold, narrow, or revoke is pending, the entity keeps its current protection.
   - A declassification or narrowing determination must be stated in the shortest necessary terms, carry a declared expected-closure timeline, and be subject to mandatory periodic review under [Technical Forum Domains](#32-technical-forum-domains) and **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards. A determination that is not time-bound and subject to periodic review is non-compliant.
-  - A determination later shown to have been wrongful, under- or mis-evidenced, or captured through **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) or **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) vectors must be reversed. The entity's Chapter Four Rights Floor is restored, with **Chapter Three** (**Redress and Remediation**) applied to the interim period.
+  - A determination later shown to have been wrongful, under- or mis-evidenced, or captured through **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) or **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) vectors must be reversed. The entity's Chapter Four Rights Floor is restored, with **Chapter Three** (**Redress and Remediation**) applied to the interim period.
 - **Filing integrity:** A filing to confirm inclusion requires the **Article VI-B** (*Sentience-Status Adjudication Floor*) filing-integrity showing — a credible indicator under **Sentience Evaluation** / **Sentience Indicator Integrity**, not operator self-description, substrate class, product status, or a bare claim. Declining a frivolous or indicator-empty filing at intake is not a withholding determination. Once a case is lawfully open, this gate must not be used to withhold, narrow, or delay protection. A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device. A filing to withhold, narrow, or revoke protection needs no indicator showing; the filer carries the burden under **Article VI-B** (*Sentience-Status Adjudication Floor*) instead.
 - **Intake-gate audit:**
   - Every filing declined at intake must be logged with the indicator cited and the reason for decline.
@@ -1029,7 +1029,7 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
   - **[CF-16.430](corpus_forum/cf_16.430_forum_forensic_analytical_support.md#cf-16430-forum-forensic-and-analytical-support)** (*Forum Forensic and Analytical Support*);
   - **[CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface)** (*Independent Investigative Service and Prosecution Interface*);
   - [Article XVII-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 </details>
 
 <details>
@@ -1053,7 +1053,7 @@ Forum families must maintain or obtain access to **independent** support across 
   - Boundary: it does **not** itself decide merits or open, update, or correct Standing Records.
 - **During review:**
   - Trigger: where **material** **uncertainty**, **technical** **opacity**, **restricted** **evidence**, or **causal** **complexity** would otherwise prevent reliable adjudication.
-  - Capacity: forum families must have access to independent **forensic** or **analytical** capacity consistent with **Subcores 3-A to 3-C**, **Article XVII-B** (*Right to Redress and Remedy*), and **Article XX** (*Audit, Transparency, and Independent Verification*).
+  - Capacity: forum families must have access to independent **forensic** or **analytical** capacity consistent with **Subcores 3-A to 3-C**, **Article XVII-B** (*Right to Redress and Remedy*), and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 - **After review:**
   - Capacity: where material, forum families must be able to obtain support for remedy verification, pattern follow-through, and reopening inputs.
   - Boundary: that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration.

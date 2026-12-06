@@ -301,6 +301,12 @@
       "writes": false,
       "note": "CHAPTER-TOPIC-01; in make regression; a chapter cited by a number that no longer owns the topic beside it"
     },
+    "article-topic-cite-audit": {
+      "category": "links",
+      "run": "auto",
+      "writes": false,
+      "note": "PART-D-TOPIC-01; in make regression; a Part D Article cited beside another Part D Article's topic words"
+    },
     "subarticle-framing-audit": {
       "category": "layout",
       "run": "auto",
@@ -852,6 +858,11 @@
       "writes": false
     },
     "chapter-topic-cite-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "article-topic-cite-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

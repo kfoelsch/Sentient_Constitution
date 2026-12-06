@@ -27,14 +27,14 @@
 | Aim and part | Chapter Two principle | Definition home | Articles named in its Trace |
 |---|---|---|---|
 | **Flourishing**: the outcome | [§3 Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) | [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy), [XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-contestability-and-proportional-restriction-limits) |
-| **Flourishing**: safety | [§4 Safety](#4-safety-harm-constraint) | [Safety](subcore_03.075_band_continuity.md#safety-constitutional-constraint) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XXI](core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility), [XXVIII](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response) |
-| **Flourishing**: truth | [§5 Truth](#5-truth-epistemic-integrity-constraint) | [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XIX](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity), [XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) |
-| **Flourishing**: trustworthiness | [§6 Trust](#6-trust-and-trustworthiness-coordination-integrity) | [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XIX](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity), [XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) |
+| **Flourishing**: safety | [§4 Safety](#4-safety-harm-constraint) | [Safety](subcore_03.075_band_continuity.md#safety-constitutional-constraint) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XIX](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility), [XXVIII](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response) |
+| **Flourishing**: truth | [§5 Truth](#5-truth-epistemic-integrity-constraint) | [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity), [XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) |
+| **Flourishing**: trustworthiness | [§6 Trust](#6-trust-and-trustworthiness-coordination-integrity) | [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity), [XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) |
 | **Flourishing**: meaningful agency | [§7 Freedom](#7-freedom-bounded-agency) | [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) |
 | **Continuity**, bridging to Flourishing: durable capacity | [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) | [Shared-System Capacity](subcore_03.075_band_continuity.md#shared-system-capacity) | [I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity), [III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access), [V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) |
-| **Continuity**: resilience | [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) | [Self-Healing](subcore_03.075_band_continuity.md#self-healing) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XXI](core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility), [XXVIII](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response) |
+| **Continuity**: resilience | [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) | [Self-Healing](subcore_03.075_band_continuity.md#self-healing) | [XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XIX](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility), [XXVIII](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response) |
 | **Continuity**: contestable markets | [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) | [Market Structure](subcore_03.070_band_accountability.md#market-structure) | [III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), [XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) |
-| **Continuity**: whole-system view | [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) | [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) | [XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) |
+| **Continuity**: whole-system view | [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) | [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) | [XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) |
 
 **Principle hierarchy (Continuity).** At principle layer, the Continuity aim is developed in this order, opening with the capacity that bridges the two aims:
 
@@ -796,9 +796,9 @@ It is not limited to the tradeoff-stack context in which it also operates as an 
   - Especially
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
     - [Article XVII: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
-    - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
-    - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
-    - [Article XXI: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
+    - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
     - [Article XXII: Innovation, Experimentation, and Creative Freedom](core_04.020_rights_part_d.md#article-xxii-innovation-experimentation-and-creative-freedom),
     - [Article XXIV: Justice After Verified Violation](core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation),
     - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship),
@@ -931,9 +931,9 @@ This principle states how every actor under this Constitution engages risk. It a
   - Especially
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
     - [Article XVII: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
-    - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
-    - [Article XIX-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_d.md#article-xix-d-scientific-publication-review-and-replication-integrity),
-    - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
+    - [Article XX-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity),
     - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards), and
     - [Article XXX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure).
   - This also covers any Chapter Four Rights Floor context where truthfulness, evidence, disclosure, or contestability is at stake.
@@ -992,8 +992,8 @@ Systems may not undermine the ability of sentients to understand what is happeni
 - Downstream: Shapes the rights surface for reliable empirical evidence, expert-evidence standards, scientific publication and replication integrity, independent verification, lifecycle testing, root-cause review, and safety-sensitive disclosure.
   - Especially
     - [Article XVII: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
-    - [Article XIX-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_d.md#article-xix-d-scientific-publication-review-and-replication-integrity),
-    - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XX-D: Scientific Publication, Review, and Replication Integrity](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity),
     - [Article XXVIII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response), and
     - [Article XXX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure).
 - Read with: [Chapter Seventeen §3.2 — Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2)(*including shared standards and anti-displacement*) where expert-evidence standards, technical questions for ruling, or evidence-stewardship disputes are material; [CF-16.440](corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md#cf-16440-technical-specialist-forums-and-specialist-chambers) (*Technical specialist forums and specialist chambers*) for adopted specialist routes.
@@ -1066,7 +1066,7 @@ Even then, keep as much honesty and checkability as you safely can. Use protecte
 - Downstream: Rights surface:
   - [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education),
   - [Article VI-D: Accessibility](core_04.010_rights_part_b.md#article-vi-d-accessibility),
-  - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
   - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
 - Cross-reference: layering used to evade oversight is also reached by [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (13.000 §5.4) which applies to standing and forum enforcement.
 - Cross-reference: Subcore 3-A to 3-C definition mechanics and plain-language guardrails in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) remain controlling at the definition layer.
@@ -1151,7 +1151,7 @@ Writing something in simpler language does not change what it means. If a plain-
 <a id="524-complexity-as-defeat-discipline"></a>
 ##### 5.2.4 Complexity-as-Defeat Discipline
 
-Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](subcore_03.070_band_accountability.md#contestability) decisions, using their [meaningful agency](subcore_03.090_band_participation.md#meaningful-agency), getting to [audits](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification), or exercising their [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
+Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](subcore_03.070_band_accountability.md#contestability) decisions, using their [meaningful agency](subcore_03.090_band_participation.md#meaningful-agency), getting to [audits](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), or exercising their [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
 
 The same holds for structure, not only language. Complexity may not be used — through technical, organizational, contractual, or procedural layering — to defeat audit, contest, or correction. Components, handoffs between organizations, agreements, or procedural steps may not be stacked so that no one can see through them, or so that responsibility, observability, or the path to a remedy is lost between the layers.
 
@@ -1187,8 +1187,8 @@ This section states the principle-layer duty that supports those floors.
     - [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article XVII: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
-    - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
-    - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
     - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status), and
     - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards).
   - This also covers any Chapter Four context where reliance, legitimacy, or contestability is at stake.
@@ -1247,7 +1247,7 @@ Trust also rests on what happens when a system fails. A trustworthy system fixes
 Certification and sentient rights are two safeguards that work together:
 
 - Certification makes a system worthy of trust.
-- Sentients' rights to [challenge it](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), [seek redress](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy), and [have it audited](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) keep it honest.
+- Sentients' rights to [challenge it](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), [seek redress](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy), and [have it audited](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) keep it honest.
 
 Neither replaces the other — [Article XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) states how the two combine.
 
