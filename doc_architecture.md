@@ -2534,4 +2534,12 @@ Committed on branch `work`.
 - Every link to the file is updated: Chapters Two, Three, Four, Five (previous-file footer), and Seven, Subcore 4-A (next-file footer), Subcore 7-G, CI-6.210, CI-6.215, CJS-3.110, README (its chapter row now says "integrity triggers and enforcement"), this log and one archived log, `chapter_numbers.json`, `implementation_map.json`, the footer audit's file list, the regression scenarios, and the REF-DENSITY baseline. Generated indexes regenerated. Translations are not touched.
 - Committed on `work`.
 
+**One thousand three hundred and thirty-first move (Article XVI-B led by its apparent-conflict rule, with the rest grouped as applications of it; 2026-12-06; layout and wording, no change in meaning).** Decision (custodian, in session: the *Apparent conflicts* item "would seem to be the topic paragraph … I would frame the rest of the subarticle as serving these purposes"). **Effect on a rule:** none. What changed:
+
+- **Opening rule:** *Apparent conflicts* now stands as the sub-Article's lead paragraph, followed by "The rules below apply that floor where impartiality is most often doubted:".
+- **Groups:** *Benefits that could buy influence* (from an interested party, from anyone else, handling, register), *Later roles and the revolving door* (prospective-role conflict, post-service rules, default cooling-off period, variation, public to private seats), and *Not a conflict* (bonds paid to assembly members). The plain-terms line now leads with the observer test.
+- **Pointers out of the body:** the two *Mechanics* items moved to the Trace, now a list. The gift one said "CI-6.210 sets the register, the threshold, and the exceptions", which has been stale since move 837 put them in Subcore 4-B; it now points to Subcore 4-B §6, and the *Register* item names that register. The default threshold (median local daily wage) stays in the body, joined to *From anyone else*. Subcore 21-E §3 is the Read with for post-service rules.
+- The delayed-notice exception for Subcore 4-B §4 is still waiting on the custodian's reply and is not part of this move.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

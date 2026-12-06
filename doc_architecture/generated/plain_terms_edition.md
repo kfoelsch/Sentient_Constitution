@@ -1746,7 +1746,7 @@ everyone who takes a public office, and everyone who holds enforcement power, fi
 
 ##### Article XVI-B: Conflicts of Interest, Gifts, and Benefits
 
-members step aside when a fair-minded observer would doubt them, even without proof of bias, they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.
+members step aside when a fair-minded observer would doubt their impartiality, even without proof of bias, unless an independent seat clears them in a public decision. The rest follows from that: they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.
 
 [Source](../../core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)
 

@@ -1682,29 +1682,40 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for offers made during influence contact and for post-service roles.
+- Read with:
+  - [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
+  - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for post-service rules and clearance steps;
+  - [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); and
+  - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), for offers made during influence contact and for post-service roles.
 </details>
 
 <br>
 
-*In plain terms: members step aside when a fair-minded observer would doubt them, even without proof of bias, they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.*
+*In plain terms: members step aside when a fair-minded observer would doubt their impartiality, even without proof of bias, unless an independent seat clears them in a public decision. The rest follows from that: they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.*
 
-This sub-Article applies to the covered bodies, **appointing authorities**, and **adopting institutions** named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*):
+This sub-Article applies to the covered bodies, **appointing authorities**, and **adopting institutions** named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 
-- **Apparent conflicts:** A member or panelist must also disclose, and must recuse unless an independent seat clears the matter in a published decision, where a fair-minded and informed observer would reasonably doubt their impartiality, even if no actual bias is shown. An apparent conflict that is disclosed and handled this way is not by itself misconduct.
-- **Gifts and benefits:** Members, panelists, staff, and the officers of **appointing authorities** and **adopting institutions** must not accept gifts, hospitality, travel, loans on non-commercial terms, or other benefits that could reasonably be seen as given to influence them:
-  - **From an interested party:** nothing of value from an [**interested party**](subcore_03.070_band_accountability.md#interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
-  - **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**;
-  - **Handling:** a benefit that may not be accepted is declined, returned, or surrendered to the public, and the fact is recorded;
-  - **Register:** every accepted benefit above a nominal value is entered in a public gift register; and
-  - **Mechanics:** **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) sets the register, the threshold, and the exceptions. Until an adopter publishes its threshold, the default is the median local daily wage.
-- **Later roles and the revolving door:**
-  - **Prospective-role conflict:** Discussing a later role, employment, contract, or benefit with an [**interested party**](subcore_03.070_band_accountability.md#interested-party) while that party's matter is open before a member, panelist, or staff member is a conflict. It must be disclosed, and that member, panelist, or staff member must recuse until an independent seat clears it.
-  - **Post-service rules:** Covered bodies and **adopting institutions** must also publish post-service rules scaled to material stake. These rules bar accepting a role or benefit from an interested party in connection with a matter they handled until the cooling-off period has passed or an independent seat has cleared the offer in a published decision.
-  - **Default cooling-off period:** The default is **five years** from the end of the member's, panelist's, or staff member's last involvement in the matter.
-  - **Variation:** An adopting institution may set a longer period. It may set a shorter one only where material stake is low, and it must publish its reasons.
-  - **Public to private seats:** separately, a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** of five years from the day they left has passed, whether or not they handled a matter of that institution, under [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles). Where both periods apply, the longer governs, and the low-stake shortening above never shortens that one.
-  - **Mechanics:** [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) sets the post-service rules and clearance steps.
+**Apparent conflicts:** A member or panelist must also disclose, and must recuse unless an independent seat clears the matter in a published decision, where a fair-minded and informed observer would reasonably doubt their impartiality, even if no actual bias is shown. An apparent conflict that is disclosed and handled this way is not by itself misconduct.
+
+The rules below apply that floor where impartiality is most often doubted:
+
+**Benefits that could buy influence:** Members, panelists, staff, and the officers of **appointing authorities** and **adopting institutions** must not accept gifts, hospitality, travel, loans on non-commercial terms, or other benefits that could reasonably be seen as given to influence them:
+
+- **From an interested party:** nothing of value from an [**interested party**](subcore_03.070_band_accountability.md#interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
+- **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**. Until an adopter publishes its threshold, the default is the median local daily wage;
+- **Handling:** a benefit that may not be accepted is declined, returned, or surrendered to the public, and the fact is recorded; and
+- **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
+
+**Later roles and the revolving door:**
+
+- **Prospective-role conflict:** Discussing a later role, employment, contract, or benefit with an [**interested party**](subcore_03.070_band_accountability.md#interested-party) while that party's matter is open before a member, panelist, or staff member is a conflict. It must be disclosed, and that member, panelist, or staff member must recuse until an independent seat clears it.
+- **Post-service rules:** Covered bodies and **adopting institutions** must also publish post-service rules scaled to material stake. These rules bar accepting a role or benefit from an interested party in connection with a matter they handled until the cooling-off period has passed or an independent seat has cleared the offer in a published decision.
+- **Default cooling-off period:** The default is **five years** from the end of the member's, panelist's, or staff member's last involvement in the matter.
+- **Variation:** An adopting institution may set a longer period. It may set a shorter one only where material stake is low, and it must publish its reasons.
+- **Public to private seats:** separately, a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** of five years from the day they left has passed, whether or not they handled a matter of that institution, under [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles). Where both periods apply, the longer governs, and the low-stake shortening above never shortens that one.
+
+**Not a conflict:**
+
 - **Bonds paid to assembly members:** the public bonds an assembly member must hold as pay under [Chapter Eighteen §10.2 The Bond Part](core_18.000_assemblies.md#102-the-bond-part) are not a conflict of interest on matters of public finance. Any other holding of the polity's debt by a member is governed by this sub-Article.
 
 #### Article XVI-C: Funding Integrity
