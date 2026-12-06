@@ -46,7 +46,8 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
   - [§17.4 Ongoing Justification](#174-ongoing-justification) ·
   - [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) ·
   - [§17.6 Standardization](#176-standardization) ·
-  - [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal).
+  - [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal) ·
+  - [§17.8 One Public Primary Role](#178-one-public-primary-role).
 </details>
 
 <details>
@@ -514,6 +515,52 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 - **Recusal failures:** a verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct**, and is routed to **Integrity** forums first under Subcore 4-B §5 (*Recusal Failures and Review Routing*).
 
 **Scaling.** The depth of disclosure and audit scales with [material stake](core_00.000_preamble.md#material-stake). Lower-stake roles follow the principle as far as is proportionate.
+
+This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
+
+<a id="178-one-public-primary-role"></a>
+#### 17.8 One Public Primary Role
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§17.3 Separation of Duties](#173-separation-of-duties) (*no one checks their own work*); [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no one sits on both sides of an oversight relationship); **participation** leg (public power spread across more sentients);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (no quiet concentration of public power);
+  - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
+  - [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (17.000 §5.2).
+- Downstream:
+  - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*);
+  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), whose reviewer may not include decision-makers from the reviewed body's recent panels.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Primary Role](subcore_03.070_band_accountability.md#primary-role) · [O](subcore_03.070_band_accountability.md#primary-role) · [M](subcore_03.070_band_accountability.md#primary-role-a) · [A](subcore_03.070_band_accountability.md#primary-role-a) · [C](subcore_03.070_band_accountability.md#primary-role-c)
+
+</details>
+
+<br>
+
+*In plain terms: one sentient may hold a seat with real power over others in only one public institution at a time. Ordinary public jobs, volunteer work, and being drawn by lot for one matter are not limited. Seats that check each other can never be held together.*
+
+**One public Primary Role** is the governance discipline that keeps public power spread out and every form of oversight real. A sentient may hold a [Primary Role](subcore_03.070_band_accountability.md#primary-role) in only one public institution at a time: a public body, a forum, an Independent Body, or an assembly. Every Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
+
+**What is not limited:** ordinary employment, volunteer work, and one-off service drawn by lot for a single matter, such as a panel that audits the Public Audit Office or the fieldwork of a disclosure audit, are not Primary Roles. A sentient never serves by lot on a matter of a body in which they hold a Primary Role.
+
+**Never together:** no exception below lets one sentient hold, at the same time, roles in two institutions where one checks the other: auditor and audited, reviewer and reviewed, certifier and certified, funder and funded, or a forum and a party before it.
+
+**Exceptions:**
+
+- **Emergency service:** emergency succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
+- **Small adopters:** an adopter too small to fill every public Primary Role from different sentients may allow a second one by a published exception that gives its reasons, names the roles, and ends at a stated time. It is renewed only with fresh reasons.
+- **Joint roles this Constitution requires:** none at present. A seat that this Constitution or adopted implementation text assigns as part of another Primary Role is part of that role.
+
+**Taking a second role, and transition:**
+
+- **Taking a second role:** a sentient who takes a second public Primary Role leaves the first when the second begins.
+- **At adoption:** a sentient who holds Primary Roles in more than one public institution when this principle takes effect for an adopter chooses one within the **seat choice period**, which is ninety days. The others are vacated at its end and filled under each institution's rules.
 
 This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
 

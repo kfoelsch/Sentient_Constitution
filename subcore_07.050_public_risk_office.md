@@ -76,7 +76,7 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Apart from the Public Information Office:**
 
-- **Separate decision-makers:** no one may at the same time hold a decision seat in this office and in the Public Information Office. Each office has its own competency gate, pool, and draw.
+- **Separate decision-makers:** under Chapter Two §17.8 (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Information Office. Each office has its own competency gate, pool, and draw.
 - **Separate money:** each office has its own funding floor and reserve. Neither sets, reduces, or conditions the other's funding.
 - **No direction either way:** neither office directs the other's methods, findings, warnings, or release.
 - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under *Access to information* in Chapter Seven §3 (*What Makes a Body Independent*).

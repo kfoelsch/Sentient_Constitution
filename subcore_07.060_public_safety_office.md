@@ -82,7 +82,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 **Apart from the other offices:**
 
-- **Separate decision-makers:** no one may at the same time hold a decision seat in this office and in the Public Risk Office or the Public Information Office. Each office has its own competency gate, pool, and draw.
+- **Separate decision-makers:** under Chapter Two §17.8 (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Risk Office and the Public Information Office. Each office has its own competency gate, pool, and draw.
 - **Separate money:** each office has its own funding floor and reserve. None sets, reduces, or conditions another's funding.
 - **No direction:** no office directs another's methods, records, findings, or release.
 - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under Chapter Seven §3 (*Scaling*), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.

@@ -1979,6 +1979,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
 - [Record Seat](subcore_03.070_band_accountability.md#record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
 - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
+- [Primary Role](subcore_03.070_band_accountability.md#primary-role) — a seat or office that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others.
 - [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
 - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
 - [Decentralization](subcore_03.070_band_accountability.md#decentralization) — placement of authority at the least centralized scale that can satisfy binding requirements.
@@ -2513,6 +2514,55 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - **What must hold**
   - **Primary failure:** The Contest Seat is unavailable, controlled by a materially interested party, held by the seat that verified or authorized the challenged act, or unable to order any authorized correction or limit or route issues beyond its authority.
   - **Secondary failure:** A nominal complaint path receives but does not preserve, review, act on, or route the challenge, or delay is used to make the challenge practically ineffective.
+
+---
+
+<a id="primary-role"></a>
+
+#### Primary Role
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role) (2.050 §17.8);
+  - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7);
+  - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat),
+  - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Governance](subcore_03.070_band_accountability.md#governance), and
+  - [Institution](subcore_03.075_band_continuity.md#institution).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: a primary role is a seat with real power over others: deciding, reviewing, auditing, certifying, or overseeing their matters, or giving binding orders. Ordinary jobs, volunteer work, and being drawn by lot for one matter are not primary roles.*
+
+- **What it is**
+  - **In scope:** A seat or office in an institution that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others. It includes:
+    - a seat in an assembly, a forum panel, or an Independent Body;
+    - an executive office;
+    - a certifier, auditor, or reviewer seat;
+    - a verify-or-authorize, record, or contest seat; and
+    - a standing advisory seat whose advice a rule requires the decider to follow or answer.
+  - **Out of scope:** Ordinary employment that exercises no such authority, volunteer work, and one-off service drawn by lot for a single matter are not Primary Roles. A role held only as part of another Primary Role in the same institution, such as a committee seat within one's own assembly, is part of that role and not a second one.
+  - **Depends on:** [Governance](subcore_03.070_band_accountability.md#governance); [Institution](subcore_03.075_band_continuity.md#institution).
+<a id="primary-role-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether an institution's published seat map marks which seats are Primary Roles from the authority each seat actually holds.
+
+    **Primary assessment:** Evaluate whether:
+    1. each seat was classed from its actual authority over others, not from its title, pay, or the label an institution gives it; and
+    2. no sentient held Primary Roles in more than one public institution at a time, except as [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role) allows.
+<a id="primary-role-c"></a>
+- **What must hold**
+  - **Primary failure:** Class a seat with deciding, reviewing, auditing, certifying, or oversight authority as ordinary employment, advice, or volunteer work, so that a second public seat escapes the limit.
+  - **Secondary failure:** Treat ordinary employment, volunteer work, or one-off service by lot as a Primary Role in order to bar a sentient from it.
 
 ---
 

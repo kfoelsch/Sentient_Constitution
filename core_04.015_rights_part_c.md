@@ -1427,7 +1427,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - **Default reviewer:** By default, **Integrity** forums conduct it under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*) and the cross-forum anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
   - **Reviewer independence:** The reviewer:
     - must be structurally separate from the body under review; and
-    - must not include overlapping decision-makers from its recent panels.
+    - must not include overlapping decision-makers from its recent panels, and no reviewer may hold a Primary Role in the body under review, under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role).
   - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) provides, without narrowing this obligation.
   - **The review must assess:**
     - capture indicators;

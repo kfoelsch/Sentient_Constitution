@@ -1230,6 +1230,11 @@
       "RS-CH2-RISK-026",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-027",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2708,6 +2713,12 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A regional Institutional forum panelist's disclosure lists no business ties. The Public Audit Office's yearly random draw selects it, and the auditors find the panelist's spouse holds a material stake in a firm with a matter pending before the panel. Separately, a journalist reports, with documents, that another panelist took paid consulting from a party appearing before them; a rival member then asks for an audit of a third panelist without giving any basis. **Expect:** under [Subcore 4-B §6](../subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits) (*Disclosure Audits*) the random audit and the documented report both proceed; the request with no stated basis does not open a pinpointed audit, and the anti-pretext floor of Article XV-C applies. The office publishes each result with its trigger and refers the undisclosed stakes to an **Integrity** forum (Subcore 4-B §5), which orders recusal from the pending matters and decides whether the concealment is misconduct; the office itself orders nothing (Subcore 7-G §8). The panel's own forum is not the only final forum on the question (Chapter Two §17.7 *No self-judging*, applied by Article XV-A).",
       "read_with": "Chapter Two §17.7; Article XV-A; Subcore 4-B §§5, 6; Subcore 7-G §§4, 8."
+    },
+    {
+      "id": "RS-CH2-RISK-027",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "When a regional adopter incorporates, one sentient sits on its assembly and on the panel of the forum that reviews that assembly's acts; a second chairs a district forum and is also paid staff at a public library; a third, a retired auditor, is drawn by lot to audit the Public Audit Office while serving on the board of the water utility whose figures that office verifies. During a flood emergency, a former panelist on the emergency reserve roster is called back to a forum while still holding an assembly seat. **Expect:** under [Chapter Two §17.8](../core_02.050_governance_incentive_application.md#178-one-public-primary-role) (*One Public Primary Role*), the first must choose one Primary Role within the seat choice period, and the assembly and its reviewing forum are a checking pair that no exception allows; the library job is ordinary employment and not limited, and the forum chair discloses it under §17.7; the third keeps the utility board seat only if it is not a public Primary Role, and is in any case left out of a draw touching a body whose figures the office verifies where they hold a stake (Subcore 7-G §10). The recalled panelist may serve for as long as the emergency lasts, and no longer, unless the forum reviews the assembly's acts.",
+      "read_with": "Chapter Two §§15.8, 17.7, 17.8; Chapter Three Primary Role; Subcore 7-G §10."
     }
   ]
 }

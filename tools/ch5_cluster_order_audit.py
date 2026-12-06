@@ -85,6 +85,7 @@ EXPECTED_TOPIC_GROUPS: dict[str, list[str]] = {
         "Record Seat",
         "Record Custodian",
         "Contest Seat",
+        "Primary Role",
         "Materially Binding Act",
         "Materially Binding Act Record",
         "Decentralization",

@@ -471,6 +471,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Pilot](subcore_03.075_band_continuity.md#pilot)
 - [Portfolio](subcore_03.075_band_continuity.md#portfolio)
 - [Press and Journalistic Activity](subcore_03.085_band_oversight.md#press-and-journalistic-activity)
+- [Primary Role](subcore_03.070_band_accountability.md#primary-role)
 - [Primary-Stakes Routing](subcore_03.070_band_accountability.md#primary-stakes-routing)
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational)
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
