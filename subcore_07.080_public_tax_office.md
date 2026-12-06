@@ -127,7 +127,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 <a id="7-the-debt-ceiling-and-the-fiscal-brake"></a>
 ### 7. The Debt Ceiling and the Fiscal Brake
 
-*In plain terms: public debt has a ceiling. Well before debt reaches it, the office warns everyone, taxpayers included, which taxes will switch on. The moment debt passes it, taxes the assembly chose in advance switch on, step by step, until the books are back in surplus. The assembly can replace them at any time with measures of its own that do at least as much.*
+*In plain terms: public debt has a ceiling. Well before debt reaches it, the office warns everyone, taxpayers included, which taxes will switch on. The moment debt passes it, taxes the assembly chose in advance switch on, step by step, until debt is back below four fifths of the ceiling with the books in surplus. The assembly can replace them at any time with measures of its own that do at least as much.*
 
 <a id="71-the-ceiling"></a>
 #### 7.1 The Ceiling
@@ -180,7 +180,7 @@ The office applies the schedule as written, without discretion:
 - **On at once:** when certified public debt passes the ceiling, the office publishes a **ceiling notice** and, with it, switches on the steps needed to bring the forecast cyclically adjusted balance into surplus, lowest-numbered first. No window for the assembly comes first. Where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice. Otherwise they take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
 - **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), or both. Where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
-- **Off:** once certified debt is below the ceiling, the steps still on switch off in reverse order, one at each certification, so that no cliff follows.
+- **Off:** the steps still on switch off only once both of these are certified: public debt is back below four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and the office's forecast shows a cyclically adjusted surplus continuing over its debt path without any of the standby steps still on, so that the surplus does not depend on them. They then switch off in reverse order, one at each certification, so that no cliff follows. If either condition fails again before all are off, the rest stay on.
 
 <a id="76-pause-in-an-emergency-or-recession"></a>
 #### 7.6 Pause in an Emergency or Recession
