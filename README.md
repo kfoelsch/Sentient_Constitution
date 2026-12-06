@@ -209,7 +209,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - Burden of proof, traceability, verification: [Subcore 3-C](subcore_03.030_burden_traceability_verification.md)
 - System classes, dependency types, and steward levels: [Subcore 8-A](subcore_08.010_system_classification.md)
 - Data types and data-handling rules: [Subcore 4-A](subcore_04.050_data_types.md)
-- Gifts, conflicts of interest, funding changes, and the kinds of integrity failure: [Subcore 4-B](subcore_04.060_integrity_triggers_gifts_funding.md)
+- The kinds of integrity failure, how they are enforced, and gifts, conflicts of interest, and funding changes: [Subcore 4-B](subcore_04.060_integrity_triggers_gifts_funding.md)
 - Who keeps the voter roll, runs and audits votes, keeps the campaign-funding register, and runs public draws: [Subcore 7-A](subcore_07.010_electoral_office.md)
 - Who decides whether a change weakens a protection, and when a replacement or a correction is not a weakening: [Subcore 22-A](subcore_22.010_non_regression_determinations.md)
 - Who evaluates what a proposed policy will do, before and after it is decided: [Subcore 7-B](subcore_07.020_public_policy_office.md)

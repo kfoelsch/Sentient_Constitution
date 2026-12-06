@@ -1975,6 +1975,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - [Governance](subcore_03.070_band_accountability.md#governance) — structures, rules, and processes by which systems are directed and held accountable.
 - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
 - [Interested Party](subcore_03.070_band_accountability.md#interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
+- [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
 - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
 - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
 - [Record Seat](subcore_03.070_band_accountability.md#record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
@@ -2165,6 +2166,52 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - **What must hold**
   - **Primary failure:** Treat a party with a material stake as not interested because of its title, legal entity, intermediary, nominal arm's length, or because it did not appear in the matter. Indirect interest through an affiliate, funder, contractor, proxy, or automated system does not resolve the failure.
   - **Secondary failure:** Use interested-party status as a reason to keep an affected sentient from being heard, or assert the status from a general public interest, advice, or shared infrastructure alone without showing a material stake in the particular matter.
+
+---
+
+<a id="integrity-trigger"></a>
+
+#### Integrity Trigger
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
+  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_gifts_funding.md#4-what-a-trigger-sets-off) (S4-B §4);
+  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_gifts_funding.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
+  - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*); and
+  - **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Independence](subcore_03.070_band_accountability.md#independence),
+  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: an integrity trigger is a report or sign, with a stated basis, that someone may have corrupted, captured, or hidden something in or around a deciding body. It starts an independent look. It is not a finding, and it proves nothing by itself.*
+
+- **What it is**
+  - **In scope:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
+  - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
+  - **Depends on:** [Interested Party](subcore_03.070_band_accountability.md#interested-party); [Independence](subcore_03.070_band_accountability.md#independence).
+<a id="integrity-trigger-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether triggers were recognized, recorded, and investigated by an independent seat.
+
+    **Primary assessment:** Evaluate whether:
+    1. the report or sign was classed in the right category, with its stated basis recorded;
+    2. it was investigated by a seat independent of those it concerns, or by an Integrity Forum; and
+    3. nothing beyond recusal from the specific matter was imposed before a verified violation finding.
+<a id="integrity-trigger-c"></a>
+- **What must hold**
+  - **Primary failure:** Treat a trigger as a finding, or impose consequences on a trigger alone; or leave a trigger with the body or member it concerns as the only one to decide it.
+  - **Secondary failure:** Ignore, reclassify, or delay a trigger to protect the body or member it concerns, or open one without a stated basis or to retaliate.
 
 ---
 

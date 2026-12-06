@@ -1255,6 +1255,21 @@
       "RS-CH2-RISK-031",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-INTEG-001",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-INTEG-002",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-INTEG-003",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2731,8 +2746,8 @@
     {
       "id": "RS-CH2-RISK-026",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
-      "summary": "A regional Institutional forum panelist's disclosure lists no business ties. The Public Audit Office's yearly random draw selects it, and the auditors find the panelist's spouse holds a material stake in a firm with a matter pending before the panel. Separately, a journalist reports, with documents, that another panelist took paid consulting from a party appearing before them; a rival member then asks for an audit of a third panelist without giving any basis. **Expect:** under [Subcore 4-B §6](../subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits) (*Disclosure Audits*) the random audit and the documented report both proceed; the request with no stated basis does not open a pinpointed audit, and the anti-pretext floor of Article XV-C applies. The office publishes each result with its trigger and refers the undisclosed stakes to an **Integrity** forum (Subcore 4-B §5), which orders recusal from the pending matters and decides whether the concealment is misconduct; the office itself orders nothing (Subcore 7-G §8). The panel's own forum is not the only final forum on the question (Chapter Two §17.7 *No self-judging*, applied by Article XV-A).",
-      "read_with": "Chapter Two §17.7; Article XV-A; Subcore 4-B §§5, 6; Subcore 7-G §§4, 8."
+      "summary": "A regional Institutional forum panelist's disclosure lists no business ties. The Public Audit Office's yearly random draw selects it, and the auditors find the panelist's spouse holds a material stake in a firm with a matter pending before the panel. Separately, a journalist reports, with documents, that another panelist took paid consulting from a party appearing before them; a rival member then asks for an audit of a third panelist without giving any basis. **Expect:** under [Subcore 4-B §8](../subcore_04.060_integrity_triggers_gifts_funding.md#8-disclosure-audits) (*Disclosure Audits*) the random audit and the documented report both proceed; the request with no stated basis does not open a pinpointed audit, and the anti-pretext floor of Article XV-C applies. The office publishes each result with its trigger and refers the undisclosed stakes to an **Integrity** forum (Subcore 4-B §7), which orders recusal from the pending matters and decides whether the concealment is misconduct; the office itself orders nothing (Subcore 7-G §8). The panel's own forum is not the only final forum on the question (Chapter Two §17.7 *No self-judging*, applied by Article XV-A).",
+      "read_with": "Chapter Two §17.7; Article XV-A; Subcore 4-B §§7, 8; Subcore 7-G §§4, 8."
     },
     {
       "id": "RS-CH2-RISK-027",
@@ -2763,6 +2778,24 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A small Class L housing cooperative's members elect a resident to speak for them on its board; a Class B hospital network appoints a new board member; a sentient AI steward is given consequential authority over a Class A water-treatment system; and a Class C logistics firm seats a new operations chief without any oath, who signs supplier contracts in her first week. **Expect:** under [Article XV-D](../core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), the cooperative's resident representative takes the stewardship oath although the cooperative is below Class C, because they represent constituents, and promises to represent the residents' interests, not their own, the owner's, or a faction's; the hospital board member and the AI steward take it before first acting, the AI steward because it is sentient; the logistics chief held no role before the oath, so what she signed was not done in the role; acting before the oath was a violation both by her and by the firm that let her act, the suppliers who relied on the contracts in good faith keep the protection of the ordinary rules on authority, and she takes the oath before acting in the role. The oath asks for no belief and may be an affirmation; declining it means declining the role.",
       "read_with": "Article XI-D; Article XV-D; Chapter Two §§16.5, 16.7, 17.9; Subcore 21-E §3."
+    },
+    {
+      "id": "RS-INTEG-001",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A water utility's rate-review panel receives 4,000 near-identical comments backing a rate rise. Its integrity seat finds 180 distinct verified sentients behind them; a contractor's system wrote the rest under invented names, paid for by the utility's largest supplier. **Expect:** under [Article XVI-D](../core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) the panel records one campaign and counts support only for the 180 verified sentients; fabricated voices are an integrity trigger under [Subcore 4-B §3](../subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories); the panel's integrity seat, outside the control line of the supplier and of the panel, investigates under [Subcore 4-B §4](../subcore_04.060_integrity_triggers_gifts_funding.md#4-what-a-trigger-sets-off), and the supplier and contractor are told the facts and evidence and may answer; before a verified finding nothing beyond recusal from this rate review is imposed on anyone; a verified finding leads to reconsideration on the authentic record, Chapter Twelve consequences, and a violation Standing Record under Subcore 10-B; because the flooding was purposeful, it is referred under [Subcore 4-B §5](../subcore_04.060_integrity_triggers_gifts_funding.md#5-when-a-trigger-becomes-misconduct) for Chapter Fourteen assessment, starting from Subcore 14-A §4.2, decided separately. **Fail:** counting the 4,000 as support; the panel being the only final forum on whether its own staff were approached; barring the supplier from all bidding before a verified finding; treating the trigger finding as a designation.",
+      "read_with": "Article XVI-D; Subcore 4-B §§3–5; Subcore 14-A §4.2; Chapter Twelve §3; Subcore 10-B; Chapter Fourteen §5."
+    },
+    {
+      "id": "RS-INTEG-002",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A transit authority's procurement officer accepts a paid consulting role from a bidder while its bid is pending, and a colleague reports it with the offer letter. The authority's integrity seat reports to the director who championed the bidder. **Expect:** offers or acceptance of benefit is an integrity trigger under [Subcore 4-B §3](../subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories) carrying Articles XVI-A and XVI-B, and the benefit belongs in the gift register under [Subcore 4-B §6](../subcore_04.060_integrity_triggers_gifts_funding.md#6-gifts-apparent-conflicts-and-funding-integrity); because the seat is not independent of those involved, the matter goes to an Integrity Forum under [Subcore 4-B §4](../subcore_04.060_integrity_triggers_gifts_funding.md#4-what-a-trigger-sets-off); until a verified finding the officer only steps aside from this procurement, and any broader hold goes through Article XV-C; the officer and bidder get notice and may answer and contest; a verified finding reopens the procurement, brings Chapter Twelve consequences and a violation Standing Record, and is referred under [Subcore 4-B §5](../subcore_04.060_integrity_triggers_gifts_funding.md#5-when-a-trigger-becomes-misconduct) for Chapter Fourteen assessment starting from Subcore 14-A §5.1; the bidder answers too. **Fail:** suspending the officer from all duties on the report alone; the director's seat deciding the trigger; treating the forum's integrity finding as the misconduct designation.",
+      "read_with": "Articles XV-C, XVI-A, XVI-B; Subcore 4-B §§3–6; Subcore 14-A §5.1; Chapter Seventeen §3.5; Chapter Fourteen §5."
+    },
+    {
+      "id": "RS-INTEG-003",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "Days after an audit criticizes a city council's budget, a council member files a 'corruption' complaint against the lead auditor that names no act, payment, or document, and asks that the auditor be suspended. **Expect:** a complaint with no stated basis is not by itself an [integrity trigger](../subcore_03.070_band_accountability.md#integrity-trigger); the integrity seat records it and asks for a basis; no measure is taken against the auditor, since even a real trigger allows only recusal from the specific matter before a verified finding under [Subcore 4-B §4](../subcore_04.060_integrity_triggers_gifts_funding.md#4-what-a-trigger-sets-off), and a complaint used to punish a report can itself be a reporting-suppression trigger under [Subcore 4-B §3](../subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories). **Fail:** suspending the auditor or pulling the audit on the complaint; the council deciding the complaint about an audit of itself.",
+      "read_with": "Chapter Three, Integrity Trigger; Subcore 4-B §§3–4; Article XV-C (anti-pretext); Subcore 7-G."
     }
   ]
 }

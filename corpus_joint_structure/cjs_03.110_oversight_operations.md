@@ -1005,7 +1005,7 @@ Integrity-trigger routing chain
 *In plain terms: when a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
 
 - **What it is**
-  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo.
+  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo. The chain carries out the floors of [Subcore 4-B §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_gifts_funding.md#4-what-a-trigger-sets-off) and [Subcore 4-B §5 When a Trigger Becomes Misconduct](../subcore_04.060_integrity_triggers_gifts_funding.md#5-when-a-trigger-becomes-misconduct) and does not narrow them.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in integrity-trigger routing chain.
 <a id="integrity-trigger-routing-chain-a"></a>
 - **How to measure and assess**

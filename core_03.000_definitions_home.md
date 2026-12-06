@@ -415,6 +415,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Institutional Data Types and Handling](subcore_03.075_band_continuity.md#institutional-data-types-and-handling)
 - [Institutional Development](subcore_03.075_band_continuity.md#institutional-development)
 - [Intake Target](subcore_03.075_band_continuity.md#intake-target)
+- [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger)
 - [Interested Party](subcore_03.070_band_accountability.md#interested-party)
 - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility)
 - [Interim Hold](subcore_03.070_band_accountability.md#interim-hold)
