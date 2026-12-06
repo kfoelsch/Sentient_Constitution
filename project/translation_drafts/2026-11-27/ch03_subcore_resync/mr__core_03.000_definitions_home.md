@@ -1011,12 +1011,12 @@ See **Anti-Segmentation Principle**.
 
 ही निर्देशिका **व्याख्या A-Z** आणि **समूह A-Z** वेगळे सूचीबद्ध करते. अध्याय पाचची प्रत्येक दृश्य व्याख्या-लेबल एकदा येते, आणि प्रत्येक क्रमांकित समूह शीर्षक एकदा येते. दुवे फक्त नेविगेशनसाठी स्थिर अँकर वापरतात; ते मार्गनिर्देशन नियम, निर्देशक नोंदी, पर्यायी घर, किंवा स्टब व्याख्या रचत नाहीत. आश्रित समूहांसाठी संयुक्त-पूर्ती नियम वर [विभाग 2 — आश्रित-समूह मेटा नियम](#2-आशरत-समह-मट-नयम) खाली सांगितले आहेत.
 
-<a id="independent-definitions-a-z"></a>
-<a id="semi-independent-definitions-a-z"></a>
-<a id="dependent-clusters-a-z"></a>
-<a id="definitions-a-z-unified"></a>
-<a id="all-definitions-and-clusters-a-z"></a>
-<a id="definitions-a-z"></a>
+<a id="legacy-independent-definitions-a-z"></a>
+<a id="legacy-semi-independent-definitions-a-z"></a>
+<a id="legacy-dependent-clusters-a-z"></a>
+<a id="legacy-definitions-a-z-unified"></a>
+<a id="legacy-all-definitions-and-clusters-a-z"></a>
+<a id="legacy-definitions-a-z"></a>
 
 #### व्याख्या A-Z
 - [अमूर्त कडकपणा](../../core_05.045_band_integrative.md#abstract-strictness)
@@ -1280,7 +1280,7 @@ See **Anti-Segmentation Principle**.
 - [स्वैच्छिक समापन](../../core_05.040_band_continuity.md#voluntary-discontinuation)
 - [व्यापक हानीची शस्त्रे](../../core_05.035_band_accountability.md#weapons-of-mass-harm)
 - [कल्याण](../../core_05.040_band_continuity.md#wellbeing)
-<a id="clusters-a-z"></a>
+<a id="legacy-clusters-a-z"></a>
 
 #### समूह A-Z
 

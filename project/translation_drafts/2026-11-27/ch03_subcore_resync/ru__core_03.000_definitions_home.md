@@ -758,12 +758,12 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 Этот каталог перечисляет **Определения A-Z** и **Кластеры A-Z** отдельно. Каждая видимая метка определения Главы пятой появляется один раз, и каждый нумерованный заголовок кластера появляется один раз. Ссылки используют стабильные якоря только для навигации; они не создают правил маршрутизации, записей-указателей, альтернативных домов или заглушечных определений. Правила совместного удовлетворения для зависимых кластеров изложены под [разделом 2 — Метаправила зависимого кластера](#2-метаправила-зависимого-кластера) выше.
 
-<a id="independent-definitions-a-z"></a>
-<a id="semi-independent-definitions-a-z"></a>
-<a id="dependent-clusters-a-z"></a>
-<a id="definitions-a-z-unified"></a>
-<a id="all-definitions-and-clusters-a-z"></a>
-<a id="definitions-a-z"></a>
+<a id="legacy-independent-definitions-a-z"></a>
+<a id="legacy-semi-independent-definitions-a-z"></a>
+<a id="legacy-dependent-clusters-a-z"></a>
+<a id="legacy-definitions-a-z-unified"></a>
+<a id="legacy-all-definitions-and-clusters-a-z"></a>
+<a id="legacy-definitions-a-z"></a>
 
 #### Определения A-Z
 - [Абстрактная строгость](../../core_05.045_band_integrative.md#abstract-strictness)
@@ -1027,7 +1027,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Добровольное прекращение](../../core_05.040_band_continuity.md#voluntary-discontinuation)
 - [Оружие массового вреда](../../core_05.035_band_accountability.md#weapons-of-mass-harm)
 - [Благополучие](../../core_05.040_band_continuity.md#wellbeing)
-<a id="clusters-a-z"></a>
+<a id="legacy-clusters-a-z"></a>
 
 #### Кластеры A-Z
 

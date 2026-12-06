@@ -1024,12 +1024,12 @@ See **Anti-Segmentation Principle**.
 
 この目録は **定義 A-Z** と **クラスター A-Z** を別々に列挙する。第五章の見える各定義ラベルは一度現れ、番号付きの各クラスター見出しは一度現れる。リンクは航行のためだけに安定したアンカーを用いる。経路づけ規則、ポインタ項目、代替の本拠、またはスタブ定義は創らない。依存クラスターの共同充足規則は、上記の [第 2 節 — 依存クラスターのメタ規則](#2-依存クラスターのメタ規則) のもとで述べられる。
 
-<a id="independent-definitions-a-z"></a>
-<a id="semi-independent-definitions-a-z"></a>
-<a id="dependent-clusters-a-z"></a>
-<a id="definitions-a-z-unified"></a>
-<a id="all-definitions-and-clusters-a-z"></a>
-<a id="definitions-a-z"></a>
+<a id="legacy-independent-definitions-a-z"></a>
+<a id="legacy-semi-independent-definitions-a-z"></a>
+<a id="legacy-dependent-clusters-a-z"></a>
+<a id="legacy-definitions-a-z-unified"></a>
+<a id="legacy-all-definitions-and-clusters-a-z"></a>
+<a id="legacy-definitions-a-z"></a>
 
 #### 定義 A-Z
 - [抽象的な厳密さ](../../core_05.045_band_integrative.md#abstract-strictness)
@@ -1293,7 +1293,7 @@ See **Anti-Segmentation Principle**.
 - [自発的中止](../../core_05.040_band_continuity.md#voluntary-discontinuation)
 - [大量危害兵器](../../core_05.035_band_accountability.md#weapons-of-mass-harm)
 - [福祉](../../core_05.040_band_continuity.md#wellbeing)
-<a id="clusters-a-z"></a>
+<a id="legacy-clusters-a-z"></a>
 
 #### クラスター A-Z
 
