@@ -21,7 +21,7 @@ The folder is named `adoption` so operators can find it. Opening a file here is 
 | Two sentients, or a first qualifying body | [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md) |
 | More than two sentients (*n*-party sitting, handoff gates, labeled-not-live §10.3 template) | [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md) |
 | Founding an institution (ordinary cooperative / research body, or constitutional-function machinery after an adoption document) | [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) |
-| Naming independent review, or founding Chapter Twenty-Two forum families after an adoption document | [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md) |
+| Naming independent review, or founding Chapter Sixteen forum families after an adoption document | [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md) |
 | Fitness screen plus own-conduct declaration | [`SELF_APPLICATION_GATEWAY.md`](SELF_APPLICATION_GATEWAY.md); invite [`evaluation/self_application/`](../../evaluation/self_application) |
 | Day-to-day next steps | [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md) |
 | Phased migration **after** a recorded Chapter Twenty-Nine adoption document | [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) |

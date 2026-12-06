@@ -17,7 +17,7 @@
 > - **Part E** covers **Articles XXIII–XXIX**: standing, justice after verified violation, portability, movement and refuge, complexity, root-cause diagnostics, and interpretive review.
 > - **Part F** covers **Articles XXX–XXXII**: conflict resolution and review, constitutional evolution, Adoption Transition, and re-baselining.
 > - [Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types), attached to this chapter, holds the data types (**Type E** to **Type T**) and the data-handling rules that **Articles VII** (*Self-Ownership*), **XIX** (*Info-Sphere Integrity*), **XX** (*Audit, Transparency, and Independent Verification*), and **XXVII** (*Comprehensibility and Complexity Stewardship*) rely on.
-> - [Subcore 4-B](subcore_04.060_integrity_triggers_gifts_funding.md#subcore-4-b-integrity-triggers-gifts-and-funding), attached to this chapter, holds the integrity trigger categories and the gift register, gift threshold, apparent-conflict clearance, and funding-change log that carry Articles XVI-B (*Conflicts of Interest, Gifts, and Benefits*) and XVI-C (*Funding Integrity*).
+> - [Subcore 4-B](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement), attached to this chapter, holds the integrity trigger categories, what a trigger sets off and when it becomes misconduct, and the gift register, gift threshold, apparent-conflict clearance, and funding-change log that carry Articles XVI-B (*Conflicts of Interest, Gifts, and Benefits*) and XVI-C (*Funding Integrity*).
 >
 > That presentation order does not change execution priorities. Rights fulfillment still depends on systems-first work: substrate, environment, lifecycle, infrastructure, and governance must be sound enough for personal and cooperative rights to survive.
 
@@ -210,7 +210,7 @@ Unless a more specific article supplies a different rule, recurring issues route
 - **Justice, restitution, and restriction boundaries** — **Article XXIV** (*Justice After Verified Violation*)
 - **Conflict resolution, rights collisions, and emergencies**
   - **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)
-  - **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*)
+  - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - **Key Practical Process Pipelines**
   - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*)
@@ -492,7 +492,7 @@ This Article sets out the floor that protects future generations:
   - [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity),
   - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility), and
   - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
-- Downstream: **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
+- Downstream: **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
 </details>
 
 <details>
@@ -973,6 +973,14 @@ This Article sets out the survival floor — ongoing resource access, stable she
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
+- [Resource Stewardship and Incentive Integrity](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
+- [Classification-Linked Institutional Obligations](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)
+
+</details>
 <br>
 
 *In plain terms: everyone has the right to the care that keeps their body — or, for a synthetic sentient, its substrate — working. That care cannot be quietly withheld through coverage rules, paperwork, or delays, and this right is not itself a license to force treatment on anyone. Required care — such as vaccination or crisis mental-health care — must meet strict limits set elsewhere in this Constitution.*
@@ -999,13 +1007,7 @@ This Article sets out the right to care, the rules that keep it from being denie
   - intervention without consent during a physical or mental health crisis — for example, where a sentient is unconscious, or is a danger to themselves or others — which is governed by [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) and must be the least intrusion necessary, time-limited, independently reviewed, and reversible.
   
   Emergency measures are also subject to [**Chapter seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*). Seeking or receiving care is never, on its own, consent to further intrusion, and it does not open the internal-state boundary protected by [**Article VII-B** (*Self-Ownership of Mind*)](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind).
-- **Limits and implementation:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on care must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
-  - Cost, distribution, workforce, and system design are handled by the files listed under *Institutional guarantees* in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), and by other incorporated implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) discipline.
-  - Those files are:
-    - [**CI-8.210**](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations) (*Classification-linked institutional obligations*);
-    - [**CI-4.210**](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
-    - [**CI-4.215**](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity) (*Resource stewardship and incentive integrity*).
-  - None of that text may be read to narrow this right.
+- **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on care must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness). No implementation text may be read to narrow this right.
 
 #### Article III-C: Labor and Economic Floor
 
@@ -1042,6 +1044,14 @@ This Article sets out the right to care, the rules that keep it from being denie
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
+- [Resource Stewardship and Incentive Integrity](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
+- [Classification-Linked Institutional Obligations](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)
+
+</details>
 <br>
 
 *In plain terms: anyone who works — in any form, on any substrate — has the right to fair pay in real, spendable money, the freedom to organize with others, and the freedom to change jobs. None of those can be defeated by classification tricks, market structure, or substrate-class arguments.*
@@ -1080,15 +1090,7 @@ This Article sets out the labor and economic floor — fair compensation, collec
   - A market structure that satisfies non-concentration while failing Fair Compensation or Collective Organization is non-compliant under this Article; one that fails Safe Conditions or Leisure and Rest is non-compliant under [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions) or [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation).
   - A productive-activity structure that satisfies this Article while concentrating power contrary to **Chapter Two §11** (*Market Structure*) is non-compliant under that section.
   - When too few employers control hiring, workers are blocked from leaving or being recruited (non-competes, no-poach deals, wage-fixing, or heavy non-solicitation rules), platforms lock sentients in, suppliers are controlled to squeeze workers, consolidation crosses a labor or supplier dependency ceiling, or gatekeepers block fair bargaining and job mobility — evaluate those facts under **Chapter Two §11.2** (*Pro-Competition and Anti-Domination*), **[CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-112-anti-domination-conduct-and-remediation-catalog)**, **§11.3** (*Consolidation Ceiling*), and this Article when they materially apply.
-- **Limits and implementation routing:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on **Fair Compensation**, **Collective Organization**, or labor mobility must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
-  - The practical details are handled in the files listed under *Institutional guarantees* in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access). They cover:
-    - how funding and fees are directed;
-    - how transfers and insurance are designed; and
-    - how institutions for collective organization are set up.
-  - Those files are:
-    - [**CI-8.210**](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations) (*Classification-linked institutional obligations*);
-    - [**CI-4.210**](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
-    - [**CI-4.215**](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity) (*Resource stewardship and incentive integrity*).
+- **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on **Fair Compensation**, **Collective Organization**, or labor mobility must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
 #### Article III-D: Safe Working Conditions
 
@@ -1115,6 +1117,15 @@ This Article sets out the labor and economic floor — fair compensation, collec
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
+- [Resource Stewardship and Incentive Integrity](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
+- [Classification-Linked Institutional Obligations](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)
+
+</details>
 <br>
 
 *In plain terms: anyone who works must be protected from foreseeable harm while they do it — in practice, not just on paper — and no one gets weaker protection because of what kind of body or substrate they have.*
@@ -1127,13 +1138,7 @@ This Article sets out the safe-working-conditions floor, its equal application a
   - integrate with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and with [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles where applicable; and
   - account for foreseeable risk under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), not only under ideal conditions.
 - **Equal protection across substrates:** Withholding Safe Conditions, or applying a weaker standard, because of substrate or implementation classification rather than materially comparable risk is non-compliant under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-- **Limits and implementation routing:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on Safe Conditions must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
-  - Standards-setting for Safe Conditions is handled in the following, under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline:
-    - [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*); and
-    - the files listed under *Institutional guarantees* in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access):
-      - [**CI-8.210**](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations) (*Classification-linked institutional obligations*);
-      - [**CI-4.210**](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*); and
-      - [**CI-4.215**](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity) (*Resource stewardship and incentive integrity*).
+- **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on Safe Conditions must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
 #### Article III-E: Rest and Recuperation
 
@@ -1200,6 +1205,13 @@ This Article sets out the right to rest, the rules that keep it from being defea
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Participation: Disclosure Sufficiency and Observability Terms](corpus_joint_structure/cjs_03.120_participation_operations.md#cjs-3120-10-participation-disclosure-sufficiency-and-observability-terms)
+- [Accountability: Structural Review, Correction Urgency, and Disclosure Terms](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-15-accountability-structural-review-correction-urgency-and-disclosure-terms)
+
+</details>
 <br>
 
 *In plain terms: what sentients eat, drink, take, or use on their bodies must be safe, and anyone who offers it must be honest about it. Parties that offer things which can affect health must give accurate, usable safety, health, nutrition, ingredient, and allergen information, say plainly what they do not know, and tell everyone who relied on them, in time, when something turns out to be wrong. This is the price of offering, not a limit on anyone's speech.*
@@ -1218,11 +1230,7 @@ This Article sets out the safe-products floor, the information floor, the duty t
 - **Harm reports and corrective notice:** Reports of harm must be taken in without suppression and acted on. When information turns out to be wrong, or a product turns out to be unsafe, everyone who relied on it must be told inside the notice window for the urgency of the harm (NU-1 to NU-3) and reached where they are, including those who do not respond, and the unsafe product or wrong information must be contained and corrected everywhere it appears inside the containment and correction windows for that urgency (CU-1 to CU-4). Remedy follows **Article XVII-B** (*Right to Redress and Remedy*).
 - **Honest promotion:** Reviews, ratings, and endorsements must be genuine, paid placement must be disclosed, and where health or safety is at stake, recommendations must not be tilted toward a product by what the offering party earns (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)).
 - **Conditions of offering, not compelled speech:** The duties in this Article are conditions of offering and are judged as [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance). They require facts about the thing offered, never opinion or endorsement. They cannot be used to silence warnings, criticism, or protected reports, and they cannot be enforced by cutting off survival-critical access. Proprietary formulas need not be disclosed. Hazards and allergens must be, and proprietary detail can go to an independent verifying authority.
-- **Limits and implementation routing:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on this floor must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
-  - Standards, thresholds, and notice times are handled in:
-    - [CJS-3.120 §10](corpus_joint_structure/cjs_03.120_participation_operations.md#product-and-service-health-and-safety-information) (*Participation: Disclosure Sufficiency and Observability Terms*);
-    - [CJS-3.125 §15](corpus_joint_structure/cjs_03.125_accountability_operations.md#harm-reports-and-corrective-notices) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*); and
-    - adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+- **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on this floor must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
 ### Article IV: Right to Sentient-Centered Education
 

@@ -55,7 +55,7 @@
 | Asked to take a step and unsure whether it is yours to take — verify, enter, countersign, contain, set participation terms, release evidence | [Which seat am I in](#which-seat-am-i-in) — then the stack the step belongs to |
 | “I adopt this” / “we follow it” / a markdown self-application declaration treated as adoption | [Chapter Twenty-Three §12](../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption document, with [Chapter Twenty-Five §5](../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) framing. Fill-in: [`adoption/FIRST_ADOPTER_KIT.md`](adoption/FIRST_ADOPTER_KIT.md). Folder: [`adoption/`](adoption). |
 | Founding an oversight body, cooperative, or “constitutional institution” from the cooperating crew | [`adoption/INSTITUTION_FOUNDATION_KIT.md`](adoption/INSTITUTION_FOUNDATION_KIT.md). Binding formation: [CI-6.205 §6](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template). |
-| Founding a dispute forum, “independent review panel,” or Chapter Twenty-Two forum family from the cooperating crew | [`adoption/FORUM_FOUNDATION_KIT.md`](adoption/FORUM_FOUNDATION_KIT.md). Binding formation: [CF-16.405](../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). Binding routing: [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases). |
+| Founding a dispute forum, “independent review panel,” or Chapter Sixteen forum family from the cooperating crew | [`adoption/FORUM_FOUNDATION_KIT.md`](adoption/FORUM_FOUNDATION_KIT.md). Binding formation: [CF-16.405](../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). Binding routing: [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases). |
 
 This table is not an evaluation answer key. Composite cases may need more than one pointer.
 
@@ -93,7 +93,7 @@ Before taking a step on a binding act, name the seat you hold on **that act**: [
 <a id="worked-refusal-log"></a>
 ## Worked refusal log (synthetic)
 
-**Status:** Process support — **not** binding. This filled-in instance **cannot narrow core text**. It is one synthetic example of the [shared refusal and logging](#shared-refusal-and-logging) pointer, pinned to the same corpus edition. It is not a Chapter Fourteen Standing Record.
+**Status:** Process support — **not** binding. This filled-in instance **cannot narrow core text**. It is one synthetic example of the [shared refusal and logging](#shared-refusal-and-logging) pointer, pinned to the same corpus edition. It is not a Chapter Ten Standing Record.
 
 **Pinned to corpus edition:** `SC-Corpus-2026.11.25`
 
@@ -117,7 +117,7 @@ Same sequence for an AI steward who received the same order.
 <a id="plain-challenge"></a>
 ## Plain challenge (synthetic)
 
-**Status:** Process support — **not** binding. This filled-in instance **cannot narrow core text**. It is one synthetic example of how an affected sentient asks for challenge, review, and redress without reading the corpus. It is not a Chapter Fourteen Standing Record and not a substitute for the [Remedy](#remedy) pointer.
+**Status:** Process support — **not** binding. This filled-in instance **cannot narrow core text**. It is one synthetic example of how an affected sentient asks for challenge, review, and redress without reading the corpus. It is not a Chapter Ten Standing Record and not a substitute for the [Remedy](#remedy) pointer.
 
 **Pinned to corpus edition:** `SC-Corpus-2026.11.25`
 

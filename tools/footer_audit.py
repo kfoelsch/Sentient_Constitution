@@ -45,7 +45,7 @@ CORE_CHAIN = (
     "core_04.030_rights_part_e.md",
     "core_04.040_rights_part_f.md",
     "subcore_04.050_data_types.md",
-    "subcore_04.060_integrity_triggers_gifts_funding.md",
+    "subcore_04.060_integrity_triggers_enforcement.md",
     "core_05.000_charters.md",
     "core_06.000_functional_independence_separation_of_duties.md",
     "subcore_06.010_constitutional_lanes.md",

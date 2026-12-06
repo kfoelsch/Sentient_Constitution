@@ -1746,7 +1746,7 @@ everyone who takes a public office, and everyone who holds enforcement power, fi
 
 ##### Article XVI-B: Conflicts of Interest, Gifts, and Benefits
 
-members step aside when a fair-minded observer would doubt them, even without proof of bias, they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.
+members step aside when a fair-minded observer would doubt their impartiality, even without proof of bias, unless an independent seat clears them in a public decision. The rest follows from that: they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.
 
 [Source](../../core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)
 
@@ -1758,7 +1758,7 @@ money can keep a deciding body running. It must never decide what the body decid
 
 ##### Article XVI-D: Authentic Voices and System-Mediated Influence
 
-a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and no one may try to steer the system a body uses to sort or summarize what it receives.
+a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the body treats everything it receives as evidence, never as instructions to its tools.
 
 [Source](../../core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence)
 
@@ -2024,13 +2024,13 @@ this is how gated pathways close. Only a **verified violation finding** — neve
 
 ##### Article XXIII-E: Voting and Special Locks
 
-some locks carry extra rules on top of [Article XXIII-D](../../core_04.030_rights_part_e.md#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Twenty** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
+some locks carry extra rules on top of [Article XXIII-D](../../core_04.030_rights_part_e.md#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
 
 [Source](../../core_04.030_rights_part_e.md#article-xxiii-e-voting-and-special-locks)
 
 #### Article XXIV: Justice After Verified Violation
 
-**Article XXIV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*).
+**Article XXIV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
 
 [Source](../../core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation)
 
@@ -2042,7 +2042,7 @@ justice works through **violation**, **correction**, and **prevention**. Address
 
 ##### Article XXIV-B: Restriction Floors
 
-this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Sixteen**.
+this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Twelve**.
 
 [Source](../../core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors)
 
@@ -2202,7 +2202,7 @@ after the emergency, look back honestly and publish what you find — with only 
 
 ##### Article XXX-B: Rights-Collision Procedure and Restorative Alignment
 
-rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Eighteen** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Twenty** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.
+rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Twelve** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Fourteen** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.
 
 [Source](../../core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment)
 

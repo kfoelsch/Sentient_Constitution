@@ -198,7 +198,7 @@ This Article sets out the floor of inherent dignity and equal standing:
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
 - Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards,
-  - **Chapter Twenty-Two** forums and jurisdiction — default lead
+  - **Chapter Sixteen** forums and jurisdiction — default lead
   - [Forum Family, Technical](subcore_03.070_band_accountability.md#forum-family-technical) /
   - [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) under the
   - [Chapter Seventeen §4 Sentience-status adjudication hook](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
@@ -583,7 +583,7 @@ This Article sets out the floor for anything done without a sentient's consent d
     - **Article VIII-E** (*Non-Separation*).
 
     They may not use a crisis to override the sentient's own preferences where those can be ascertained.
-- **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Twenty-Two**).
+- **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Sixteen**).
   - Anyone subjected to a wrongful or poorly supported intervention is entitled to **Redress and Remediation**, including for effects during the intervention itself.
 - **Limits of this Article:** This Article sets a Rights Floor for involuntary intervention.
   - Clinical and operational procedure is left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).

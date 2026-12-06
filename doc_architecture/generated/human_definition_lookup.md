@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **322** registry terms carry a source gloss.
+Coverage: **0** of **324** registry terms carry a source gloss.
 
 ## Start here
 
@@ -102,6 +102,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Continuity | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#continuity) |
 | Contribution Nature | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#contribution-nature) |
 | Corpus | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#corpus) |
+| Covered Body | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#covered-body) |
 | Creative Work Attribution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#creative-work-attribution) |
 | Cross-System Extraction | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#cross-system-extraction) |
 | Cruelty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#cruelty) |
@@ -191,6 +192,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Institutional Data Types and Handling | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-data-types-and-handling) |
 | Institutional Development | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-development) |
 | Intake Target | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#intake-target) |
+| Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#integrity-trigger) |
 | Interested Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#interested-party) |
 | Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#intergenerational-responsibility) |
 | Interim Hold | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#interim-hold) |

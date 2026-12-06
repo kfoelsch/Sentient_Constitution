@@ -2299,7 +2299,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
   - **Secondary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Tertiary failure:**
     - durable restriction under generalized "border-security" or "capacity" framings that do not satisfy the ordinary limitations tests;
-    - emergency-measure framings that do not satisfy **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) discipline;
+    - emergency-measure framings that do not satisfy **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) discipline;
     - fabricating or mislabeling exclusion as anti-constitutional conduct, constitutional hostility, or contempt or repudiation when those reasons are not actually present; or
     - exclusion decisions that fail [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) or leave a sentient with zero recognizing regime in violation of [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness).
 
@@ -2664,7 +2664,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Must not exclude based on [Substrate Class](subcore_03.090_band_participation.md#substrate-class), consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) and [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community). Where status is materially disputed or contested, apply [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) and the **Article VI-B** (*Sentience-Status Adjudication Floor*) Rights-Floor adjudication right. Test that the rule is not narrowed through:
     - adopter-jurisdiction framing;
     - Subcore 10-D impact measurement;
-    - Chapter Twenty designation; or
+    - Chapter Fourteen designation; or
     - comparable mechanism.
 <a id="sentience-non-exclusion-c"></a>
 - **What must hold**
@@ -3152,7 +3152,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 <a id="sentience-status-adjudication-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** The process fails when it:
-    - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](subcore_03.070_band_accountability.md#forum-family-technical) determination — or routes away from that family without a Chapter Twenty-Two–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
+    - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](subcore_03.070_band_accountability.md#forum-family-technical) determination — or routes away from that family without a Chapter Sixteen–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
     - excludes candidates on [Substrate Class](subcore_03.090_band_participation.md#substrate-class) grounds contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion);
     - withholds, narrows, or revokes Chapter Four protection on unresolved uncertainty alone;
     - uses the filing-integrity opening gate to withhold, narrow, or delay protection after a status case is lawfully open, or requires certainty of sentience before opening;
@@ -3198,7 +3198,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - revoked;
       - restored; or
       - still contested;
-    - the lead forum family and any Chapter Twenty-Two–warranted special route;
+    - the lead forum family and any Chapter Sixteen–warranted special route;
     - the indicators and expert evidence relied on, with material uncertainty noted;
     - the subject count where it was in question, the basis for it, and any branches treated as part of a subject, with the facts relied on;
     - interim [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) treatment while status remains live;

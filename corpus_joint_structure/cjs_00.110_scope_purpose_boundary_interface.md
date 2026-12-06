@@ -83,7 +83,7 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 - Rights Floors — those remain in Chapter Four;
 - system-class and steward taxonomies — those belong to **CS**;
 - institutional formation, authorization, oversight, correction, and dissolution — those belong to **CI**;
-- forum-family operational doctrine under Chapter Twenty-Two — those belong to **CF**.
+- forum-family operational doctrine under Chapter Sixteen — those belong to **CF**.
 
 **Authority stack.** This file does not create a separate authority stack. Use the constitutional [Authority Stack and Internal Hierarchy](../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) in Chapter Three, read with [Chapter Twenty-Five](../core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) for incorporation, edition custody, and anti-drift rules. Domain owners: [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 

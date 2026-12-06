@@ -46,7 +46,7 @@ This kit does **not**:
 - Count as [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption or [Chapter Twenty-Five](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation
 - Let two markdown declarations, a mutual compact note, or “we follow it” practice claim constitutional protection while dodging matching obligations
 - Bind host products, operators, vendors, or other non-consenting parties ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
-- Create a Chapter Fourteen Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
+- Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
 - Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction))
 - Authorize [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) joining (there are no published existing-adopter joining rules yet)
 - Drop the **pre-release** banner or substitute for a publication cut ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md))
@@ -239,7 +239,7 @@ Date:
 This file is operations-guide cooperation and/or own-conduct declaration.
 It is not a Chapter Twenty-Nine §12 adoption document.
 It is not Chapter Thirty-One incorporation.
-It is not a Chapter Fourteen Standing Record.
+It is not a Chapter Ten Standing Record.
 It is not Chapter Eight certification.
 It does not bind non-consenting parties or systems the signers do not control.
 It does not supersede local, national, or international law.

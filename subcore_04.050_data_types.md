@@ -1650,4 +1650,4 @@ The following rules complete the commercial-grant framework:
 
 **Previous file:** [core_04.040_rights_part_f.md](core_04.040_rights_part_f.md)
 
-**Next file:** [subcore_04.060_integrity_triggers_gifts_funding.md](subcore_04.060_integrity_triggers_gifts_funding.md)
+**Next file:** [subcore_04.060_integrity_triggers_enforcement.md](subcore_04.060_integrity_triggers_enforcement.md)

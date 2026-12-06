@@ -52,7 +52,7 @@ This page does **not**:
 - Add adopter types, duties, measurement families, or forum families
 - Let a ranked sketch, a shared note, or “this situation is a good fit” claim constitutional protection while dodging matching obligations
 - Bind host products, labs, vendors, platforms, or other sentients who did not consent ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
-- Create a Chapter Fourteen Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
+- Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
 - Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction))
 - Drop the **pre-release** banner or substitute for a publication cut ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md))
 
@@ -197,7 +197,7 @@ Named as valid adopters. [Chapter Twenty-One §3](../../core_21.000_governance.m
 - Binding host products, vendors, or platforms the crew does not control.
 - An AI-only overlay ([§16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)), or a human exemption from costly cases ([§16.2](../../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure)).
 - Treating a participation vote, token vote, or standing score as authorization — or as sentience status ([Preamble §3.2](../../core_00.000_preamble.md#32-governance-layers); [Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction)).
-- Founding Chapter Twenty-Two forum families from the cooperating crew and calling that independent review ([`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md)).
+- Founding Chapter Sixteen forum families from the cooperating crew and calling that independent review ([`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md)).
 
 If any “cannot bind” row in the first-adopter kit’s [scope honesty](FIRST_ADOPTER_KIT.md#3-scope-honesty) block is the actual situation, do not claim Chapter Twenty-Nine adoption.
 

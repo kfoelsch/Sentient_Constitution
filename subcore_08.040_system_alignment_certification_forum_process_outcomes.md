@@ -6,10 +6,10 @@
 >
 > - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and related System Certification Records**. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XX** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
 > - **Evaluation inputs:** [Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) supply evaluation outputs that the forums review and that the outcome rests on.
-> - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Chapter Sixteen standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Chapter Nine also does not relocate auditing ownership from **Article XX** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
+> - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Subcore 10-F standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Chapter Nine also does not relocate auditing ownership from **Article XX** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
 >
-> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Twenty-Two forum supervision; Subcores 3-A to 3-C verification discipline.
-> **Downstream:** [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); Chapter Fourteen Standing Records and verified inputs; Chapter Sixteen standing effects.
+> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Sixteen forum supervision; Subcores 3-A to 3-C verification discipline.
+> **Downstream:** [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); Chapter Ten Standing Records and verified inputs; Subcore 10-F standing effects.
 
 </details>
 
@@ -122,7 +122,7 @@ Chapter Eight sets how a system is evaluated. An evaluation run or chosen by the
   - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (*verified-input gate*);
   - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (23.000 §4) (*family-to-family escalation and constitutional certification*).
 - Read with:
-  - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Twenty-Two §4;
+  - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4;
   - [Preamble §3.2](core_00.000_preamble.md#32-governance-layers);
   - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*),
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*), and
@@ -230,7 +230,7 @@ Where an institution is involved, Institutional Forums supply the component find
 
 ##### 3.1.7 Constitutional and Other Regular Forum Families
 
-Constitutional and other regular forum families keep the questions Chapter Twenty-Two gives them, including the validity and meaning of constitutional text and class-wide structural remedy. Until they answer a question sent to them for ruling, the lead forum cannot treat that point as finally resolved, and technical expertise and Integrity coordination must not take those questions over. Their role in full is in [Subcore 8-C §4.4 Constitutional and Other Regular Forum Families](subcore_08.030_certification_seats_forum_roles_sequence.md#44-constitutional-and-other-regular-forum-families).
+Constitutional and other regular forum families keep the questions Chapter Sixteen gives them, including the validity and meaning of constitutional text and class-wide structural remedy. Until they answer a question sent to them for ruling, the lead forum cannot treat that point as finally resolved, and technical expertise and Integrity coordination must not take those questions over. Their role in full is in [Subcore 8-C §4.4 Constitutional and Other Regular Forum Families](subcore_08.030_certification_seats_forum_roles_sequence.md#44-constitutional-and-other-regular-forum-families).
 
 <a id="32-supervisory-sequence"></a>
 
@@ -248,7 +248,7 @@ Before any forum signs off on a System Certification Record, the System Certific
 
 ##### 3.2.2 Default Sequence
 
-The **supervisory sequence** is the step-by-step order in which forums supervise a System Certification Record. Chapter Twenty-Two may require a different lawful order when primary stakes, anti-self-judging protection, or certification routing applies. Otherwise the default sequence applies; its six steps are set out in full in [Subcore 8-C §5 Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#5-default-sequence). Its guarantees are:
+The **supervisory sequence** is the step-by-step order in which forums supervise a System Certification Record. Chapter Sixteen may require a different lawful order when primary stakes, anti-self-judging protection, or certification routing applies. Otherwise the default sequence applies; its six steps are set out in full in [Subcore 8-C §5 Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#5-default-sequence). Its guarantees are:
 
 1. **Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in withdrawal or non-certification, unless Chapter Sixteen assigns a different lead for the primary stake, and one coordinated System Certification Record is opened for that pass.
 2. **Bounded component findings:** each assigned forum family gives its findings only within its lawful jurisdiction.
@@ -265,7 +265,7 @@ Urgent protection does not wait for the sequence. A stay, interim protection, or
 
 - [§4 Certification Outcomes](#4-certification-outcomes);
 - [§3.3 Contestability Chain](#33-contestability-chain);
-- Chapter Twenty-Two [Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection); and
+- Chapter Sixteen [Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection); and
 - [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
 
 The sequence still runs, and the measure is entered on the System Certification Record.
@@ -296,7 +296,7 @@ The **contestability chain** is how affected parties can challenge a System Cert
 
 - **Two directions:** It mirrors the supervisory sequence: oversight checks the System Certification Record from above, and challenges let affected parties push back from below.
 - **Right level:** A challenge goes to the level where the dispute actually lives.
-- **Ordinary first step:** [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*) explains the ordinary first step and when a forum (a formal body that hears disputes) takes over.
+- **Ordinary first step:** [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4 (*Default Venue and Primary Stakes*) explains the ordinary first step and when a forum (a formal body that hears disputes) takes over.
 - **Emergency exits:** The larger Chapter Sixteen tools remain available when needed: transfer, certification, backup routing, and escalation from one forum family to another. Don't start with these. Start with the ordinary first step above, and use these only when it can't resolve the dispute.
 
 There are four paths, which [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) names for the System Certification Record. The paths are:

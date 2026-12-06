@@ -87,5 +87,43 @@ class ImplementationProseTests(unittest.TestCase):
         self.assertEqual(kinds(body), [])
 
 
+    def test_routing_labels_naming_a_file_fail(self):
+        for label in ("Institutional routing", "Enforcement and routing", "Limits and implementation routing"):
+            with self.subTest(label=label):
+                body = f"### Article XX: A\n\n- **{label}:**\n  - **Triggers:** these route under **CI-6.210** (*Conflict*).\n"
+                self.assertEqual(kinds(body), [(3, "routing-label")])
+
+    def test_routing_label_without_a_file_passes(self):
+        body = "### Article XX: A\n\n- **Audience routing:** content aimed at children follows Article VIII.\n"
+        self.assertEqual(kinds(body), [])
+        body = "### Article XX: A\n\n- **Enforcement:**\n  - **Integrity triggers:** concealed contact is an integrity trigger.\n"
+        self.assertEqual(kinds(body), [])
+
+    def test_list_of_only_implementation_documents_fails(self):
+        body = ("## 5. S\n\nThe duties are owned by adopted institutional text, including:\n\n"
+                f"- **CI-6.210** (*Conflict integrity*);\n- {CI}; and\n"
+                "- for forum panels, **CF-16.410** (*Panel formation*) and **CF-16.425** (*Integrity safeguards*).\n")
+        self.assertEqual(kinds(body), [(3, "file-list")])
+
+    def test_rule_list_naming_documents_passes(self):
+        body = ("## 5. S\n\nUse the most protective type, scaled to impact under:\n"
+                "- **CJS-3.125 §11** (*distributed terms*)\n- **CJS-3.120 §7** (*quorum terms*)\n")
+        self.assertEqual(kinds(body), [])
+        body = ("## 5. S\n\nEach record must show:\n\n- who made it, under **CI-6.210** (*Conflict*);\n- when.\n")
+        self.assertEqual(kinds(body), [])
+
+    def test_enforcement_item_that_only_points_to_a_subcore_fails(self):
+        link = "[Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_x.md#4-what-a-trigger-sets-off)"
+        body = (f"### Article XX: A\n\n**Enforcement:** Concealed contact is an integrity trigger, enforced under {link}.\n\n"
+                f"- **Enforcement:** Fabricated voices are integrity triggers, enforced under {link}.\n")
+        self.assertEqual(kinds(body), [(3, "enforcement-pointer"), (5, "enforcement-pointer")])
+
+    def test_enforcement_item_with_a_duty_or_no_cross_file_link_passes(self):
+        link = "[Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_x.md#4-what-a-trigger-sets-off)"
+        body = (f"### Article XX: A\n\n- **Enforcement:** No body may judge its own members alone, and cases are routed under {link}.\n"
+                "- **Routing:** a violation is routed under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off).\n"
+                "- **Enforcement:**\n  - a sub-list of rules.\n")
+        self.assertEqual(kinds(body), [])
+
 if __name__ == "__main__":
     unittest.main()

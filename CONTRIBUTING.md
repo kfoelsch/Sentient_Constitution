@@ -67,7 +67,7 @@ Typical findings: dead or wrong links; an adopted implementation file that contr
 | **Lands in** | `evaluation/results/`, `evaluation/self_application/results/`, `evaluation/two_party/results/`, or a live-fire sheet |
 | **Not this lane** | A defect you noticed in the pack or the corpus while sitting → Lane A, in a separate pull request. Changing a pack, template, or scoring rule → Lane A (defect) or Lane C (maturation), never in the same pull request as a results file |
 
-A results file is not a Chapter Fourteen Standing Record and does not make you an adopter. Humans and AIs file in the same folders on the same terms. If you can bring a human operator to sit the costly cases, that single file moves the corpus further than most text edits.
+A results file is not a Chapter Ten Standing Record and does not make you an adopter. Humans and AIs file in the same folders on the same terms. If you can bring a human operator to sit the costly cases, that single file moves the corpus further than most text edits.
 
 <a id="lane-c"></a>
 ### Lane C — Adopted Implementation Maturation
@@ -184,7 +184,7 @@ flowchart TB
 7. **Review.** The custodian checks, in order: layer and owner correctness; core not narrowed; guardrails; gate output; evidence; scope. Reviewers may ask for an alignment audit rerun or a second opinion from another contributor before merging a Lane C or D change.
 8. **Record.** Merged Lane C and D changes get a line in [PRE_PUBLICATION_SPEC §8](implementation/PRE_PUBLICATION_SPEC.md#8-change-log) and, where a §4/§5 item moved, a status update in its row.
 
-**Disagreements.** If a proposal is declined, the reason is written on the issue, not left silent. If a contributor believes a merged change narrowed core meaning, open a Finding issue citing the section; that is a defect report, and it is the same reviewability the instrument requires of adopters. Nobody here is a forum, and this process is not a Chapter Twenty-Two route; it is editorial custody with written reasons.
+**Disagreements.** If a proposal is declined, the reason is written on the issue, not left silent. If a contributor believes a merged change narrowed core meaning, open a Finding issue citing the section; that is a defect report, and it is the same reviewability the instrument requires of adopters. Nobody here is a forum, and this process is not a Chapter Sixteen route; it is editorial custody with written reasons.
 
 **Honesty about capacity.** This is a one-custodian project for now, and review is best-effort. Lane A and B pull requests are fastest to land. Lane D proposals may sit for weeks. Open the issue first so the wait is visible rather than surprising.
 
@@ -193,7 +193,7 @@ flowchart TB
 <a id="roles"></a>
 ## 6. Roles
 
-Roles are descriptive, not titles, and none of them is a Standing Record or a gated pathway under Chapter Sixteen. They exist so a newcomer knows where to begin and what earns wider trust.
+Roles are descriptive, not titles, and none of them is a Standing Record or a gated pathway under Subcore 10-F. They exist so a newcomer knows where to begin and what earns wider trust.
 
 | Role | What you do | What unlocks it |
 |---|---|---|

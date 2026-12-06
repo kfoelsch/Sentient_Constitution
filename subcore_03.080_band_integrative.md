@@ -230,7 +230,7 @@ A constitution with many parts can be played off against itself: one rule cited 
   - **Primary failure:** re-routing foundational questions as high-impact weighted choices under [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules so as to defeat equal participation at the authorization layer.
   - **Secondary failure:** nesting impact-weighting inside legitimacy-mechanism design so the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
-    - use of loss-of-standing as a durable-political-voice disqualification vector that fails the Chapter Twenty-Seven §6.1 *Entitlement and eligibility* — *Durable political-voice floor* tests, except for final Chapter Twenty anti-constitutional misconduct withholding pending full restitution; or
+    - use of loss-of-standing as a durable-political-voice disqualification vector that fails the Chapter Twenty-Seven §6.1 *Entitlement and eligibility* — *Durable political-voice floor* tests, except for final Chapter Fourteen anti-constitutional misconduct withholding pending full restitution; or
     - substrate-class, calendar-age, or lineage participation-weight factors ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
 
 ---

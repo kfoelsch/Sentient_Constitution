@@ -93,7 +93,7 @@ The office verifies these figures:
 - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
 - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
 - **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
-- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §6 Disclosure Audits](subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
+- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.
 

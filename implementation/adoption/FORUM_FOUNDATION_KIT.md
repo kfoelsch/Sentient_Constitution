@@ -7,7 +7,7 @@
 >
 > **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../../README.md)). This corpus is **pre-release**. Pin the current edition; do not treat heading ids as frozen across later cuts.
 >
-> Start at [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md) for two parties or a first qualifying body, or [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md) for more than two. Founding an institution: [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). Use this page when cooperating sentients are ready to name independent review or found Chapter Twenty-Two forum families under that path. Day-to-day next steps: [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md). Binding forum-structure fields: [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). Binding family routing: [Chapter Sixteen](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+> Start at [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md) for two parties or a first qualifying body, or [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md) for more than two. Founding an institution: [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). Use this page when cooperating sentients are ready to name independent review or found Chapter Sixteen forum families under that path. Day-to-day next steps: [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md). Binding forum-structure fields: [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). Binding family routing: [Chapter Sixteen](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
 
 </details>
 
@@ -17,7 +17,7 @@
 - Upstream: [Chapter Sixteen](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*forum families, default venue, anti-self-judging*); [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) (*forum formation, forum-structure mapping, and chamber structure*); [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (*contestability and independent review*); [Article XVII-A](../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*challenge, review, and redress*); [Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (*aligned self-organization; no self-appointment*); [Chapter Twenty-One §3.1](../../core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism) (*documented legitimacy mechanism*); [Preamble §3.2](../../core_00.000_preamble.md#32-governance-layers) (*Constitutional Contract Layer* vs *Stakeholder System Participation*); [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption); [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
 - Downstream: [Purpose and role](#purpose-and-role); [§0](#0-what-this-is-not); [§1](#1-two-tracks-do-not-merge); [§4](#4-formation-cliffs-not-a-slope); [§5](#5-independent-review-naming-not-a-forum-family); [§6](#6-forum-structure-map-fill-in-not-a-live-map).
 - Read with: [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md); [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md); [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) (*institution foundation — not this kit*); [CF-0.410](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md); [CF-16.410](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md); [CF-16.415](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md); [CF-16.425](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md); [CF-16.470](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md); [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope).
-- Topic routing (primary owner): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Twenty-Two families)*) in **CJS-0.105 §1** (*Topic router*). Mandatory read-with: **CJS-25.110 §1**, **CJS-25.110 §5**, **CJS-3.125 §13**, **CI-8.210 §3**.
+- Topic routing (primary owner): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen families)*) in **CJS-0.105 §1** (*Topic router*). Mandatory read-with: **CJS-25.110 §1**, **CJS-25.110 §5**, **CJS-3.125 §13**, **CI-8.210 §3**.
 
 </details>
 
@@ -25,7 +25,7 @@
 
 This page is the process-support home for naming independent review and founding forum families while sentients cooperate under this Constitution.
 
-*In plain terms: cooperating sentients get a fill-in path to name a real independent-review path, and — after a recorded Chapter Twenty-Nine adoption document — to publish a real Chapter Twenty-Two forum structure. This page is not a markdown panel that calls itself a forum family, and not a substitute for CF-16.405 or Chapter Twenty-Two.*
+*In plain terms: cooperating sentients get a fill-in path to name a real independent-review path, and — after a recorded Chapter Twenty-Nine adoption document — to publish a real Chapter Sixteen forum structure. This page is not a markdown panel that calls itself a forum family, and not a substitute for CF-16.405 or Chapter Sixteen.*
 
 <a id="purpose-and-role"></a>
 ## Purpose and role
@@ -34,7 +34,7 @@ This page is the process-support home for naming independent review and founding
 
 This page gives cooperating sentients a fill-in path from operations-guide cooperation toward (1) a named independent-review path that is not the cooperating crew, and (2) a published [CF-16.405 §4](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-4-family-to-forum-structure-translation-map) forum-structure map after a qualifying adopter records a Chapter Twenty-Nine adoption document. Binding family inventory, non-collapse, and map fields stay in [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). Binding routing stays in [Chapter Sixteen](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
 
-This page, the naming block, the map fill-in, and the non-forum banner **cannot narrow core text**. A filled template that diverges from CF-16.405, Chapter Twenty-Two, Chapter Twenty-Nine §12, or Chapter Thirty-One §5 is not a compliance path.
+This page, the naming block, the map fill-in, and the non-forum banner **cannot narrow core text**. A filled template that diverges from CF-16.405, Chapter Sixteen, Chapter Twenty-Nine §12, or Chapter Thirty-One §5 is not a compliance path.
 
 ---
 
@@ -61,7 +61,7 @@ This kit also does **not**:
   - Starting useful dispute-handling work does not make the founding group the merits bench ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)).
 - **Bind people who did not agree, or mint official files**
   - Host products, labs, vendors, platforms, and other sentients who did not consent are not bound.
-  - This page does not create a Chapter Fourteen Standing Record, a Chapter Eight system-alignment certificate, a [forum case record](../../subcore_03.070_band_accountability.md#forum-case-record), or a [Merits Determination](../../subcore_03.070_band_accountability.md#merits-determination).
+  - This page does not create a Chapter Ten Standing Record, a Chapter Eight system-alignment certificate, a [forum case record](../../subcore_03.070_band_accountability.md#forum-case-record), or a [Merits Determination](../../subcore_03.070_band_accountability.md#merits-determination).
   - A filed case is not standing by itself ([Chapter Sixteen §5](../../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [Subcore 10-B §4.7](../../subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Stand in for an institution, collapse families, or invent a seventh family**
   - Do not staff a forum family from the cooperating crew and call that independent review.
@@ -77,12 +77,12 @@ This kit also does **not**:
 
 ## 1. Two tracks (do not merge)
 
-First adopters need independent review *before* they can record a valid adoption document. Live Chapter Twenty-Two forum families are what an **adopting entity** must then publish. Those are two jobs. Do not use a ceremony “forum” to skip either one.
+First adopters need independent review *before* they can record a valid adoption document. Live Chapter Sixteen forum families are what an **adopting entity** must then publish. Those are two jobs. Do not use a ceremony “forum” to skip either one.
 
 | Track | What you are naming or founding | What it still is not | When it can go live |
 |---|---|---|---|
-| **A. Independent-review path** | A published backup, external reviewer, or existing adjudicative body the cooperating crew does not solely staff, so [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) and [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) can be named honestly. | Not a Chapter Twenty-Two forum family. Not a CF-16.405 §4 map. Not independent review if the crew is the only merits path. | Named on a Chapter Twenty-Nine adoption document, or used as operations-guide backup while the parties stay at declarations. First-adopter dispute bootstrap: [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md#5-dispute-bootstrap). |
-| **B. Forum-family formation** | The six Chapter Twenty-Two families as a published [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) structure: **Sentient**, **Technical Forum Domains**, **Institutional**, **Environment**, **Integrity**, **Constitutional**, in that order. | Not headcount of cooperating parties. Not the institution kit. Not community governance as a seventh family. Not collapsing families by renaming. | A qualifying adopter already holds a recorded [§12.1–§12.2](../../core_23.000_amendment_ratification.md#121-deliberate-adoption) adoption document. Then the map / staffing / cliff path in this kit. Drafting Track B before an adoption document is scaffolding only. |
+| **A. Independent-review path** | A published backup, external reviewer, or existing adjudicative body the cooperating crew does not solely staff, so [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) and [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) can be named honestly. | Not a Chapter Sixteen forum family. Not a CF-16.405 §4 map. Not independent review if the crew is the only merits path. | Named on a Chapter Twenty-Nine adoption document, or used as operations-guide backup while the parties stay at declarations. First-adopter dispute bootstrap: [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md#5-dispute-bootstrap). |
+| **B. Forum-family formation** | The six Chapter Sixteen families as a published [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) structure: **Sentient**, **Technical Forum Domains**, **Institutional**, **Environment**, **Integrity**, **Constitutional**, in that order. | Not headcount of cooperating parties. Not the institution kit. Not community governance as a seventh family. Not collapsing families by renaming. | A qualifying adopter already holds a recorded [§12.1–§12.2](../../core_23.000_amendment_ratification.md#121-deliberate-adoption) adoption document. Then the map / staffing / cliff path in this kit. Drafting Track B before an adoption document is scaffolding only. |
 
 **Same duties for both kinds of steward.** [Chapter Two §16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard). Do not invent an AI-only overlay. Do not exempt humans.
 
@@ -128,7 +128,7 @@ Use this after the parties know which track they are on. Two parties start from 
 1. **Pin the edition.** Name `SC-Corpus-2026.11.25` unless a later publication cut exists. Do not mix editions.
 2. **Name the track.** Independent-review path (Track A) or forum-family formation (Track B). If Track B and there is no recorded adoption document, stop at scaffolding. Attach the [non-forum banner](#10-non-forum-banner).
 3. **If Track A**, fill [§5](#5-independent-review-naming-not-a-forum-family). Copy the completed block into the adoption document or the operations-guide file. Do not relabel it as a forum family.
-4. **If Track B**, name classification honestly. [CF-16.405 §8](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-8-chamber-authority-composition-and-service-mechanics) / [CI-8.210 §3](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-3-delegated-subunits-institutional-design-class-and-attachment-discipline): every Chapter Twenty-Two family, forum, chamber, division, or designated panel takes at least the **Class C** (*coordination dependency*) floor. Do not pick a lower class to dodge burden.
+4. **If Track B**, name classification honestly. [CF-16.405 §8](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-8-chamber-authority-composition-and-service-mechanics) / [CI-8.210 §3](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-3-delegated-subunits-institutional-design-class-and-attachment-discipline): every Chapter Sixteen family, forum, chamber, division, or designated panel takes at least the **Class C** (*coordination dependency*) floor. Do not pick a lower class to dodge burden.
 5. **Fill the forum-structure map** in [§6](#6-forum-structure-map-fill-in-not-a-live-map). Copy the completed block into the adopting entity’s custody. Leaving a filled copy in this repo is not publication.
 6. **Apply the [§4](#4-formation-cliffs-not-a-slope) cliffs** before claiming a live forum structure. Fail any cliff → scaffolding only.
 7. **Staff panels, intake, backup, and remedy** as [§7](#7-families-intake-panels-backup-remedy) requires. A paper map with the founding crew in every family is not formation.
@@ -147,10 +147,10 @@ Advancement from a draft to a live forum structure must **not** rest on elapsed 
 
 | Gate | Pass | Fail → scaffolding only |
 |---|---|---|
-| **Track honesty** | Track A as named independent review, or Track B with a recorded Chapter Twenty-Nine adoption document. | Track B claimed with no adoption document. A draft map labeled “we are the forum family now.” Track A relabeled as a Chapter Twenty-Two family. |
+| **Track honesty** | Track A as named independent review, or Track B with a recorded Chapter Twenty-Nine adoption document. | Track B claimed with no adoption document. A draft map labeled “we are the forum family now.” Track A relabeled as a Chapter Sixteen family. |
 | **Qualifying body (Track B)** | A body that can bind the named scope ([Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority)) already holds a recorded adoption document. That body holds the map in **its** custody. | Stewards listing themselves as the forum. *n* declarations stapled together. |
 | **Independent review (Track A, and Track B backup)** | A published backup, external reviewer, or existing adjudicative body the founding crew does not solely staff. [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture); [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity). Keep [Article XVII-A](../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) reachable. | The only merits path is the founding crew. A ceremony “forum” invented to check this box. |
-| **Chapter Twenty-Two inventory (Track B)** | All six families are named, distinct, and in Chapter Twenty-Two §4 table order. [CF-16.405 §3](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-3-core-structural-rule). If this kit and CF-16.405 disagree, CF-16.405 wins. | Five families plus a merged leftover. A seventh “community” or “intake” family. Local titles used to erase a family. |
+| **Chapter Sixteen inventory (Track B)** | All six families are named, distinct, and in Chapter Sixteen §4 table order. [CF-16.405 §3](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-3-core-structural-rule). If this kit and CF-16.405 disagree, CF-16.405 wins. | Five families plus a merged leftover. A seventh “community” or “intake” family. Local titles used to erase a family. |
 | **Non-collapse (Track B)** | Shared clerks, buildings, or software still leave separate intake, panels where applicable, and appeal or review paths per family. [CF-16.405 §5](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-5-family-distinction-and-non-collapse-rule). | One family treated as a chamber of another so independent routing, review, or remedy disappears. Emergency or caseload used as a standing merger. |
 | **Forum-structure map (Track B)** | Published fields matching [CF-16.405 §4](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-4-family-to-forum-structure-translation-map). | Mission slogan, org-chart names, or a filled template left in `implementation/adoption/`. |
 | **Intake desks are not families** | Each required family has an intake triage body (or functional equivalent) that sorts; it does not decide merits. [Chapter Sixteen §4](../../core_16.000_forum.md#4-default-venue-and-primary-stakes); [CF-16.415](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md). | First-touch desk used as a seventh family or as the merits bench. |
@@ -191,7 +191,7 @@ If any box is unchecked, stop. Scaffolding + non-forum banner only.
 
 ## 5. Independent-review naming (not a forum family)
 
-**This block names a Track A path. It does not found a Chapter Twenty-Two forum family.** Copy it onto the Chapter Twenty-Nine adoption document or the operations-guide file. If any field below disagrees with [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) or [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity), those owners win.
+**This block names a Track A path. It does not found a Chapter Sixteen forum family.** Copy it onto the Chapter Twenty-Nine adoption document or the operations-guide file. If any field below disagrees with [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) or [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity), those owners win.
 
 Use this when first adopters need a Procedural Test 4 path and no live CF-16.405 structure exists yet. Existing external reviewers, published backups, and adjudicative bodies the crew does not control belong here. Inventing a two-party “forum” does not.
 
@@ -202,7 +202,7 @@ The added fields below help test the proposed route; they do not grant authority
 ```text
 NOT-LIVE BANNER
 This block is a process-support template.
-It is not a Chapter Twenty-Two forum family.
+It is not a Chapter Sixteen forum family.
 It is not a CF-16.405 §4 forum-structure map.
 It is not a Chapter Twenty-Nine adoption document.
 It is not a Chapter Three Institutional Charter.
@@ -262,7 +262,7 @@ If this box cannot be completed honestly, stop: operations-guide plus declaratio
 NOT-LIVE BANNER
 This block is a process-support template.
 It is not a published CF-16.405 §4 forum-structure map.
-It is not a Chapter Twenty-Two forum family.
+It is not a Chapter Sixteen forum family.
 It is not a Chapter Twenty-Nine adoption document.
 It is not a Chapter Three Institutional Charter.
 It is not CS-4.350 phase entry.
@@ -433,12 +433,12 @@ Date:
 
 This file is formation scaffolding and/or operations-guide cooperation.
 It is not a published CF-16.405 §4 forum-structure map.
-It is not a Chapter Twenty-Two forum family.
+It is not a Chapter Sixteen forum family.
 It is not a Chapter Three Institutional Charter under CI-6.205 §6.
 It is not a Chapter Twenty-Nine §12 adoption document.
 It is not Chapter Thirty-One incorporation.
 It is not CS-4.350 phase entry.
-It is not a Chapter Fourteen Standing Record, a Chapter Eight certificate,
+It is not a Chapter Ten Standing Record, a Chapter Eight certificate,
 or a Merits Determination.
 It does not bind non-consenting parties or systems the signers do not control.
 It is not appointment to a merits bench (Chapter Two §15.5).
@@ -454,7 +454,7 @@ If the file is also not a Chapter Twenty-Nine adoption document, attach the firs
 
 ## 11. Honest statements (copy if they are true)
 
-1. **Scaffolding.** We are drafting a forum-structure map or naming an independent-review path. We will not treat this markdown as a Chapter Twenty-Two forum family, as a CF-16.405 §4 map, as a Institutional Charter, or as appointment to a merits bench.
+1. **Scaffolding.** We are drafting a forum-structure map or naming an independent-review path. We will not treat this markdown as a Chapter Sixteen forum family, as a CF-16.405 §4 map, as a Institutional Charter, or as appointment to a merits bench.
 2. **Track A.** We are naming a published backup, external reviewer, or existing adjudicative body we do not solely staff. We will not relabel it as a forum family, and we will not claim adoption if this path is only us.
 3. **Track B.** A qualifying adopter already holds a recorded Chapter Twenty-Nine adoption document. We are founding the six Chapter Twenty-Two families under that adoption document — not as a substitute for it, and not by collapsing families or inventing a seventh.
 4. **Stop.** We cannot name independent review outside the founding crew, or we cannot bind the named scope. Scaffolding plus banners only.
@@ -473,7 +473,7 @@ If the file is also not a Chapter Twenty-Nine adoption document, attach the firs
 | [`SELF_APPLICATION_GATEWAY.md`](SELF_APPLICATION_GATEWAY.md) | Fitness screen + declaration (substeps 1.1–1.2) |
 | [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md) | Next-step pointers. “We are the forum now” still routes here |
 | [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) | Binding formation, map fields, non-collapse, chamber rules. This kit cannot narrow them |
-| [CF-0.410](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Forum-layer boundary. Families stay in Chapter Twenty-Two |
+| [CF-0.410](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Forum-layer boundary. Families stay in Chapter Sixteen |
 | [CF-16.410](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Lawful panels. A named crew is not a panel |
 | [CF-16.415](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Intake, transfer, certification after a live map |
 | [CF-16.425](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Integrity operations while a matter is live |
@@ -492,5 +492,5 @@ If the file is also not a Chapter Twenty-Nine adoption document, attach the firs
 
 | Date | Version | Note |
 |---|---|---|
-| 2026-08-31 | v0.1 | Initial process-support kit: two tracks (independent-review path vs forum-family formation), formation cliffs, labeled-not-live independent-review naming and CF-16.405 §4 map fill-in, non-forum banner. Not CF-16.405. Not Chapter Twenty-Two. Not CI-6.205 §6. Not CS-4.350. Not Chapter Twenty-Nine adoption. |
+| 2026-08-31 | v0.1 | Initial process-support kit: two tracks (independent-review path vs forum-family formation), formation cliffs, labeled-not-live independent-review naming and CF-16.405 §4 map fill-in, non-forum banner. Not CF-16.405. Not Chapter Sixteen. Not CI-6.205 §6. Not CS-4.350. Not Chapter Twenty-Nine adoption. |
 | 2026-09-09 | v0.2 | Pointer to [`MINIMUM_VIABLE_ADOPTER.md`](MINIMUM_VIABLE_ADOPTER.md). |

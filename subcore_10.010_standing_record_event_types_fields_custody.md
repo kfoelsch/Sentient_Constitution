@@ -18,7 +18,7 @@
 
 Subcore 10-A is the constitutional owner of four pieces of Standing Record detail: the **event-type tables** that help name what kind of help or harm a verified Standing Record describes, the **fields** each Standing Record must carry, where a Standing Record goes when a **System Charter or Institutional Charter leaves a seat unnamed**, and how **informal and small-scope work** is verified and held. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
-*In plain terms: Chapter Fourteen says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere, from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
+*In plain terms: Subcore 10-B says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere, from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
 
 ### 2. Why the Detail Is the Same for Every Adopter
 
@@ -141,7 +141,7 @@ Every Standing Record must include, at minimum:
   - maintenance;
   - causal contribution; and
   - less-visible support work;
-- the contribution measurement, as recorded here, that any later Chapter Sixteen standing effect must be based on.
+- the contribution measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.
 
 <a id="43-additional-fields-for-violation-standing-records"></a>
 
@@ -154,7 +154,7 @@ Every Standing Record must include, at minimum:
   - LEQU impact;
   - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
   - process / response character where applicable; and
-  - any Chapter Twenty designation status;
+  - any Chapter Fourteen designation status;
 - where several actors share or divide responsibility for a violation, the verified reasons for any adverse standing recorded against one particular actor, including:
   - causal role;
   - duty;
@@ -176,7 +176,7 @@ Every Standing Record must include, at minimum:
     - remedy timing;
     - backup routing; or
     - practical contestability;
-- the violation measurement, as recorded here, that any later Chapter Sixteen standing effect must be based on.
+- the violation measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.
 
 <a id="5-unnamed-seats-in-a-system-charter-or-institutional-charter"></a>
 ### 5. Unnamed Seats in a System Charter or Institutional Charter

@@ -1747,7 +1747,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / rights-collision read-with, including
   - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) and
   - [**Chapter seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1) (*Emergency Measures and Continuation Burden*));
-  - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*)).
+  - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability),
   - [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency),
@@ -1940,7 +1940,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;
     - dissent, peaceful protest, and civil disobedience protected by **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*); and
-    - [Necessity](subcore_03.070_band_accountability.md#necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*).
+    - [Necessity](subcore_03.070_band_accountability.md#necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
 <a id="subversion-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — checks whether constitutional process and remedies stay usable and answerable.
@@ -1975,6 +1975,8 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - [Governance](subcore_03.070_band_accountability.md#governance) — structures, rules, and processes by which systems are directed and held accountable.
 - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
 - [Interested Party](subcore_03.070_band_accountability.md#interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
+- [Covered Body](subcore_03.070_band_accountability.md#covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
+- [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
 - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
 - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
 - [Record Seat](subcore_03.070_band_accountability.md#record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
@@ -2061,7 +2063,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Twenty-Two forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation Lanes*);
   - **CI-21.205 §6** (*Seat catalog*);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
@@ -2168,6 +2170,94 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 ---
 
+<a id="covered-body"></a>
+
+#### Covered Body
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), whose Scope names the bodies covered.
+- Downstream:
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
+  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
+  - [Subcore 4-B](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Independence](subcore_03.070_band_accountability.md#independence), and
+  - [Primary Role](subcore_03.070_band_accountability.md#primary-role).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: a covered body is any body that decides, judges, or interprets for others: every forum, every body through which stakeholders take part in governing a system, and the bodies that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
+
+- **What it is**
+  - **In scope:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Sixteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
+  - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two, not by this term.
+  - **Depends on:** [Material stake](core_00.000_preamble.md#material-stake), by which requirements on a covered body scale.
+<a id="covered-body-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether every body exercising decision, adjudicative, or interpretive authority over others was identified and held to the non-capture and anti-influence floors that apply to covered bodies.
+
+    **Primary assessment:** Evaluate whether:
+    1. each body that decides, judges, or interprets for others was identified as covered, whatever its name or legal form; and
+    2. its members, panelists, and staff were held to the non-capture and anti-influence floors, scaled to material stake.
+<a id="covered-body-c"></a>
+- **What must hold**
+  - **Primary failure:** Treat a body that decides, judges, or interprets for others as outside the non-capture and anti-influence floors because of its name, legal form, size, or the label on its authority.
+
+---
+
+<a id="integrity-trigger"></a>
+
+#### Integrity Trigger
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
+  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) (S4-B §4);
+  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
+  - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*); and
+  - **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
+  - [Independence](subcore_03.070_band_accountability.md#independence),
+  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture).
+- Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
+
+</details>
+
+<br>
+
+*In plain terms: an integrity trigger is a report or sign, with a stated basis, that someone may have corrupted, captured, or hidden something in or around a deciding body. It starts an independent look. It is not a finding, and it proves nothing by itself.*
+
+- **What it is**
+  - **In scope:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
+  - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
+  - **Depends on:** [Interested Party](subcore_03.070_band_accountability.md#interested-party); [Independence](subcore_03.070_band_accountability.md#independence).
+<a id="integrity-trigger-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether triggers were recognized, recorded, and investigated by an independent seat.
+
+    **Primary assessment:** Evaluate whether:
+    1. the report or sign was classed in the right category, with its stated basis recorded;
+    2. it was investigated by a seat independent of those it concerns, or by an Integrity Forum; and
+    3. nothing beyond recusal from the specific matter was imposed before a verified violation finding.
+<a id="integrity-trigger-c"></a>
+- **What must hold**
+  - **Primary failure:** Treat a trigger as a finding, or impose consequences on a trigger alone; or leave a trigger with the body or member it concerns as the only one to decide it.
+  - **Secondary failure:** Ignore, reclassify, or delay a trigger to protect the body or member it concerns, or open one without a stated basis or to retaliate.
+
+---
+
 <a id="independence"></a>
 <a id="independent"></a>
 
@@ -2178,7 +2268,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Twenty-Two forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation Lanes*);
   - **CI-21.205 §6** (*Seat catalog*);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
@@ -3376,7 +3466,7 @@ The following limits also apply:
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and Chapter Twenty mechanics where materially implicated.
+  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and Chapter Fourteen mechanics where materially implicated.
 
 </details>
 
@@ -3393,7 +3483,7 @@ The following limits also apply:
 
 Outside that cluster's scope, an individual forum-family entry may still be used as a supporting Independent Definition without applying the entire cluster.
 
-Where admission scope is met, this cluster brings together the six constitutional forum families and the Chapter Twenty-Two rules for deciding where a case should go based on what is mainly at stake. It must also be read with the adjudication and dispute-resolution rules when deciding venue, formally referring a question, or coordinating across forum families.
+Where admission scope is met, this cluster brings together the six constitutional forum families and the Chapter Sixteen rules for deciding where a case should go based on what is mainly at stake. It must also be read with the adjudication and dispute-resolution rules when deciding venue, formally referring a question, or coordinating across forum families.
 
 **Cluster members.** This cluster comprises:
 
@@ -3450,7 +3540,7 @@ See **Anti-Segmentation Principle**.
     - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
     - limited to the matter and the relief the assignment covers; and
     - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.
-  - A question that Chapter Twenty-Two reserves to another forum family, or to Chapter Fourteen, Chapter Sixteen, or Chapter Twenty, stays with its owner. A forum with jurisdiction over the matter refers, sends for ruling, or stays it.
+  - A question that Chapter Sixteen reserves to another forum family, or to Subcore 10-B, Subcore 10-F, or Chapter Fourteen, stays with its owner. A forum with jurisdiction over the matter refers, sends for ruling, or stays it.
   - **Out of scope:**
     - a forum's skill, capacity, or independence;
     - who may file or contest a matter;
@@ -3461,10 +3551,10 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** For any matter, check that the forum can point to the Chapter Twenty-Two assignment that gave it the matter: a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
+    **Primary assessment:** For any matter, check that the forum can point to the Chapter Sixteen assignment that gave it the matter: a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
 <a id="jurisdiction-c"></a>
 - **What must hold**
-  - A forum may hear and decide only the matters Chapter Twenty-Two assigns it, and only to the extent of that assignment. Chapter Twenty-Two's independent backup review applies when a forum would otherwise judge its own authority.
+  - A forum may hear and decide only the matters Chapter Sixteen assigns it, and only to the extent of that assignment. Chapter Sixteen's independent backup review applies when a forum would otherwise judge its own authority.
   - **Primary failure:** a forum deciding or ordering beyond its assignment; claiming a matter by caption, party consent, funding incentive, or administrative convenience; ruling alone on a challenge to its own authority where backup review applies; or treating its skill or capacity as a substitute for assigned jurisdiction.
 
 ---
@@ -3495,11 +3585,11 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** Read the claim or defense as a whole to identify its primary stake. Include the requested relief, necessary parties, coercive safeguards, constitutional floor, practical effect, and any component question that Chapter Twenty-Two requires to be referred, sent for ruling, stayed, or coordinated.
+    **Primary assessment:** Read the claim or defense as a whole to identify its primary stake. Include the requested relief, necessary parties, coercive safeguards, constitutional floor, practical effect, and any component question that Chapter Sixteen requires to be referred, sent for ruling, stayed, or coordinated.
 <a id="primary-stakes-routing-c"></a>
 - **What must hold**
-  - A case must go to the forum family that Chapter Twenty-Two assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere. Chapter Twenty-Two's rules for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
-  - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or any consideration other than the stakes-based assignment required by Chapter Twenty-Two; or bypassing required transfer, certification, or independent backup-review rules.
+  - A case must go to the forum family that Chapter Sixteen assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere. Chapter Sixteen's rules for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
+  - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or any consideration other than the stakes-based assignment required by Chapter Sixteen; or bypassing required transfer, certification, or independent backup-review rules.
 
 ---
 
@@ -3525,7 +3615,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** Apply Chapter Twenty-Two (*Forums and Jurisdiction*) default-venue and primary-stakes rules while preserving Subcore 10-D (*Contribution, Violation, and Standing Model*) measurements. Reject routing based on a case caption when it conflicts with the primary stake in the **Sentient** row of Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*).
+    **Primary assessment:** Apply Chapter Sixteen (*Forums and Jurisdiction*) default-venue and primary-stakes rules while preserving Subcore 10-D (*Contribution, Violation, and Standing Model*) measurements. Reject routing based on a case caption when it conflicts with the primary stake in the **Sentient** row of Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
 <a id="forum-family-sentient-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to make a **Sentient** forum decide final institutional or constitutional merits when Chapter Sixteen requires another lead family. It is also non-compliant to make **Sentient** forums the only path when asymmetry or dependency requires **Institutional** or **Integrity** availability under Chapter Sixteen §4.4 (*Mixed Stakes and Routing Asymmetry*).
@@ -3555,12 +3645,12 @@ See **Anti-Segmentation Principle**.
     - standards stewardship;
     - reducing bounded uncertainty that matters to adjudication or regulation; or
     - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication).
-  - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
+  - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Sixteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
 <a id="forum-family-technical-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** Separate technical-administration stakes from rights, mandate, or ecological merits that Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*) assigns to another family. Preserve cross-family certification; technical specialization must not displace ordinary routing (Chapter Twenty-Three §3.2 (*Technical Forum Domains*)).
+    **Primary assessment:** Separate technical-administration stakes from rights, mandate, or ecological merits that Chapter Sixteen §4 (*Default Venue and Primary Stakes*) assigns to another family. Preserve cross-family certification; technical specialization must not displace ordinary routing (Chapter Seventeen §3.2 (*Technical Forum Domains*)).
 <a id="forum-family-technical-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to let a technical label automatically override primary-stakes routing or to use a technical panel to displace the lawfully assigned jurisdiction over a non-technical primary question.
@@ -3589,10 +3679,10 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*). Coordinate with **Integrity** lead defaults for Chapter Twenty classification only when Chapter Twenty-Two's collision rules allow it.
+    **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Sixteen §4 (*Default Venue and Primary Stakes*). Coordinate with **Integrity** lead defaults for Chapter Fourteen classification only when Chapter Sixteen's collision rules allow it.
 <a id="forum-family-institutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to deny **Institutional** routing when the primary-stake row in Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*) requires it. It is also non-compliant to use internal process labels to avoid independent merits review when material capture or conflict allegations require **Integrity** or backup routing under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing).
+  - **Primary failure:** It is non-compliant to deny **Institutional** routing when the primary-stake row in Chapter Sixteen §4 (*Default Venue and Primary Stakes*) requires it. It is also non-compliant to use internal process labels to avoid independent merits review when material capture or conflict allegations require **Integrity** or backup routing under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing).
 
 ---
 
@@ -3613,15 +3703,15 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** The forum family for matters whose main stake is ecological integrity, environmental preconditions, lifecycle or system-wide ecological harm, restoration or remediation of shared systems, attributable environmental burdens, or a pattern of ecological failure material to classification or Rights-Floor enforcement.
-  - **Out of scope:** ordinary private-property or contractual disputes whose primary stake is not environmental under Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*).
+  - **Out of scope:** ordinary private-property or contractual disputes whose primary stake is not environmental under Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
 <a id="forum-family-environment-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** Apply Chapter Fourteen and Chapter Twenty-Two enforcement hooks together with Chapter Twenty-Two's primary-stakes tests. Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Twenty-Three §4 (*Escalation and Questions for Ruling*).
+    **Primary assessment:** Apply Chapter Fourteen and Chapter Sixteen enforcement hooks together with Chapter Sixteen's primary-stakes tests. Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Seventeen §4 (*Escalation and Questions for Ruling*).
 <a id="forum-family-environment-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Twenty-Two §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental, or to split restoration from preconditions analysis to defeat joint ecological-merits review.
+  - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Sixteen §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental, or to split restoration from preconditions analysis to defeat joint ecological-merits review.
 
 ---
 
@@ -3632,7 +3722,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (23.000 §3.5); read with Chapter Twenty designation due-process cross-references in Chapter Twenty-Three §4.
+- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (23.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Seventeen §4.
 
 </details>
 
@@ -3650,22 +3740,22 @@ See **Anti-Segmentation Principle**.
     - a pattern of system-wide integrity failure across institutions.
   - It applies where any of the following depends on that decision:
     - Subcore 10-D impact measurement;
-    - a corresponding Chapter Twenty anti-constitutional-misconduct designation; or
+    - a corresponding Chapter Fourteen anti-constitutional-misconduct designation; or
     - Rights-Floor enforcement.
   - It includes the alignment rulings and coordinated records described in Chapter Twenty-Three §3.5 (*Integrity Forums*).
   - **Out of scope:**
     - Constitutional questions for ruling on structural validity or class-wide remedy; or
-    - independent-family lead when Chapter Twenty-Two §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires anti-self-judging backup because the main accusation is that the same family is biased, captured, conflicted, or concealing material facts.
+    - independent-family lead when Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires anti-self-judging backup because the main accusation is that the same family is biased, captured, conflicted, or concealing material facts.
 <a id="forum-family-integrity-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
-    **Primary assessment:** Use the anti-self-judging backups in Chapter Twenty-Two §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) when a forum's own bias, capture, or concealment is the main issue. Keep alignment-led coordination separate from the provisional operational-law doctrine that Chapter Twenty-Three §3.7 (*Provisional Implementation Operational Law*) governs for other families.
+    **Primary assessment:** Use the anti-self-judging backups in Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) when a forum's own bias, capture, or concealment is the main issue. Keep alignment-led coordination separate from the provisional operational-law doctrine that Chapter Seventeen §3.7 (*Provisional Implementation Operational Law*) governs for other families.
 <a id="forum-family-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - use an **Integrity** lead to quietly skip required **Constitutional** certification for structural validity or a class-wide remedy; or
-    - keep the case inside **Integrity** when Chapter Twenty-Two §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires a different independent family to lead — because the main accusation is that this same family is biased, captured, conflicted, or hiding the ball — including by refusing the written backup path that section assigns.
+    - keep the case inside **Integrity** when Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires a different independent family to lead — because the main accusation is that this same family is biased, captured, conflicted, or hiding the ball — including by refusing the written backup path that section assigns.
 
 ---
 
@@ -3699,11 +3789,11 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
     **Primary assessment:**
-    - Preserve **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)-class review safeguards and Chapter Twenty due-process hooks when a lower family certifies or escalates a matter.
-    - Distinguish constitutional questions for ruling from provisional implementation rulings on operational law under Chapter Twenty-Three §3.6 (*Constitutional Forums*), §6.7 (*Provisional Implementation Operational Law*), and §7 (*Escalation and Questions for Ruling*).
+    - Preserve **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)-class review safeguards and Chapter Fourteen due-process hooks when a lower family certifies or escalates a matter.
+    - Distinguish constitutional questions for ruling from provisional implementation rulings on operational law under Chapter Seventeen §3.6 (*Constitutional Forums*), §6.7 (*Provisional Implementation Operational Law*), and §7 (*Escalation and Questions for Ruling*).
 <a id="forum-family-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to treat temporary how-to-implement rulings or day-to-day operational detail as a final answer about constitutional meaning, validity, or a class-wide structural remedy. It is also non-compliant to weaken Chapter Twenty-Three §4 (*Escalation and Questions for Ruling*) certification so a family can skip it when those constitutional stakes are really present.
+  - **Primary failure:** It is non-compliant to treat temporary how-to-implement rulings or day-to-day operational detail as a final answer about constitutional meaning, validity, or a class-wide structural remedy. It is also non-compliant to weaken Chapter Seventeen §4 (*Escalation and Questions for Ruling*) certification so a family can skip it when those constitutional stakes are really present.
 
 ---
 
@@ -3759,7 +3849,7 @@ See **Anti-Segmentation Principle**.
     - findings; and
     - contest paths.
 
-    Even in a mixed-stakes lead record, Contribution Axis and Violation Axis measurements, any Chapter Twenty designation, and Chapter Sixteen standing effects must remain separately auditable. Keep dispute-phase material separate from Chapter Fourteen verified inputs for standing.
+    Even in a mixed-stakes lead record, Contribution Axis and Violation Axis measurements, any Chapter Fourteen designation, and Subcore 10-F standing effects must remain separately auditable. Keep dispute-phase material separate from Subcore 10-B verified inputs for standing.
 <a id="forum-case-record-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -4023,20 +4113,20 @@ See **Anti-Segmentation Principle**.
 - anti-constitutional-misconduct designation review for a Subcore 10-D slot 7–9 record; or
 - how the nature of a violation, and how process and response are characterized, interact with forum routing and remedies.
 
-Outside that cluster's scope, an individual Chapter Fourteen through Chapter Twenty hook may still be cited without applying the entire cluster.
+Outside that cluster's scope, an individual Chapter Ten through Chapter Fourteen hook may still be cited without applying the entire cluster.
 
-Where admission scope is met, this cluster is the shared home for the Chapter Three definitions that feed the Chapters Fourteen through Twenty-One standing pipeline. It covers:
+Where admission scope is met, this cluster is the shared home for the Chapter Three definitions that feed the Chapters Ten through Fourteen standing pipeline. It covers:
 
 - verified inputs for standing;
 - contribution nature and violation nature;
 - Standing Records and standing effects;
 - standing locks;
 - gated pathways, the roles, privileges, and kinds of access that standing effects open, limit, or close; and
-- Chapter Twenty designation-review vocabulary.
+- Chapter Fourteen designation-review vocabulary.
 
 **Cluster members.** This cluster comprises:
 
-- [Participant Standing](subcore_03.070_band_accountability.md#participant-standing), where **Article XXIII** (*Standing and Participation Status*) participation status intersects Chapter Fourteen Standing Records, standing effects, or role-eligibility criteria;
+- [Participant Standing](subcore_03.070_band_accountability.md#participant-standing), where **Article XXIII** (*Standing and Participation Status*) participation status intersects Chapter Ten Standing Records, standing effects, or role-eligibility criteria;
 - [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing);
 - [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature);
 - [Violation Nature](subcore_03.070_band_accountability.md#violation-nature);
@@ -4053,7 +4143,7 @@ Where admission scope is met, this cluster is the shared home for the Chapter Th
 - [Single Catastrophic Incident](subcore_03.070_band_accountability.md#single-catastrophic-incident);
 - [Sustained High-Gravity Pattern](subcore_03.070_band_accountability.md#sustained-high-gravity-pattern).
 
-**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Twenty designation review, or non-substitution discipline required by Chapters Fourteen through Twenty-One. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
+**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Twenty-One. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 See **Anti-Segmentation Principle**.
 
@@ -4116,7 +4206,7 @@ See **Anti-Segmentation Principle**.
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
     - proof that someone is a [Stakeholder](subcore_03.090_band_participation.md#stakeholder);
     - final anti-constitutional-misconduct designation for a Subcore 10-D Violation Axis slot 7, 8, or 9 record — governed by [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); or
-    - the matching [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), which attaches under Chapter Sixteen.
+    - the matching [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), which attaches under Subcore 10-F.
 <a id="participant-standing-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
@@ -4130,7 +4220,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - treat reputation, popularity, prestige, institutional brand, or social esteem as participant standing;
-    - use participant standing as a substitute for Chapter Sixteen standing effects or standing locks when imposing restrictive consequences;
+    - use participant standing as a substitute for Subcore 10-F standing effects or standing locks when imposing restrictive consequences;
     - use participant standing, competency-bar, or competency-clearance labels as opaque credentialism, arbitrary gatekeeping, or insider-control devices;
     - use participant standing to permanently exclude sentients from survival-critical systems solely on standing; or
     - use participant-standing determinations to deny audit or challenge eligibility without justification under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Necessity](subcore_03.070_band_accountability.md#necessity) where applicable documents require access.
@@ -4165,7 +4255,7 @@ See **Anti-Segmentation Principle**.
     - The admissible facts and records used to apply contribution-linked or violation-linked standing consequences.
     - For the Contribution Axis, these are the verified contribution records governed by [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature).
     - For the Violation Axis, they are the verified violation findings governed by [Violation Nature](subcore_03.070_band_accountability.md#violation-nature).
-    - Chapter Fourteen §4.1 (*Standing Records: Kinds and Subjects*) requires each to appear in an axis-pure **contribution Standing Record** or **violation Standing Record** and meet Chapter Fourteen's requirements for records, evidence, auditability, contestability, and review status.
+    - Subcore 10-B §4.1 (*Standing Records: Kinds and Subjects*) requires each to appear in an axis-pure **contribution Standing Record** or **violation Standing Record** and meet Subcore 10-B's requirements for records, evidence, auditability, contestability, and review status.
   - **Out of scope:**
     - allegations, complaints, intake labels, routing decisions, reputation, disfavored status, moral dislike, or provisional forum-phase material — each without a verified contribution record or verified violation finding.
 <a id="verified-inputs-for-standing-a"></a>
@@ -4227,14 +4317,14 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Axis I** measures **positive-only** constitutional outcomes: meeting the **baseline** and making **demonstrable** improvements beyond it under the applicable functional system conditions.
-    - Those outcomes may affect **standing effect** only when they rest on auditable, contestable, demonstrable verified contribution records that satisfy Subcores **3-A to 3-C** and Chapter Fourteen **§5.1** (*Minimum Record Contents*).
+    - Those outcomes may affect **standing effect** only when they rest on auditable, contestable, demonstrable verified contribution records that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.1 (*Minimum Record Contents*).
     - Chapter Three pointer; canonical mechanics: [Subcore 10-B](subcore_10.020_standing_assessment.md) [Subcore 10-D section 8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes), read with [**sections 3–4**](subcore_10.020_standing_assessment.md#3-the-three-questions) and **§3.1 Minimum record contents**; [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for contribution-linked effects.
   - **Out of scope:**
     - **Adverse violation findings** or non-compliance under [**violation nature**](subcore_03.070_band_accountability.md#violation-nature) on **Axis II**.
     - [Participant Standing](subcore_03.070_band_accountability.md#participant-standing) (**Article XXIII** (*Standing and Participation Status*) participation status and role eligibility).
     - Violation Axis scores, averages, nets, or offsets against Axis I.
     - reputation, popularity, formal-channel pedigree, unverified self-reports, provisional labels, or bare allegation.
-    - standing-effect / integration mechanics, which belong to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — Chapter Fourteen records carry no standing effects.
+    - standing-effect / integration mechanics, which belong to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — Subcore 10-B records carry no standing effects.
 <a id="contribution-state-a"></a>
 <a id="contribution-nature-a"></a>
 - **How to measure and assess**
@@ -4255,8 +4345,10 @@ See **Anti-Segmentation Principle**.
     - call an **adverse violation** finding a **negative contribution** on **Axis I**;
     - treat reputation, popularity, pedigree, or unverified claims as verified contribution records;
     - assign **contribution nature** for contribution-linked **standing effect** without a verified contribution record;
-    - use **contribution nature** or verified contribution records to **net away**, **average**, erase, or replace [**violation nature**](subcore_03.070_band_accountability.md#violation-nature) / verified violation findings required by Chapter Fourteen **§5.2** (*Related Standing Record Cross-References*) and Subcore 10-D **§5** (*Slot Grammar and Shared Scaling*); or
-    - use **opaque**, **non-auditable**, or **undisclosed** criteria for **contribution nature** or **standing effect** that cannot be traced to Subcore 10-D **section 4** / Chapter Fourteen **§5.1** (*Minimum Record Contents*).
+    - use **contribution nature** or verified contribution records to **net away**, **average**, erase, or replace [**violation nature**](subcore_03.070_band_accountability.md#violation-nature) / verified violation findings required by:
+      - Subcore 10-B §6.2 (*Related Standing Record Cross-References*); and
+      - Subcore 10-D **§5** (*Slot Grammar and Shared Scaling*); or
+    - use **opaque**, **non-auditable**, or **undisclosed** criteria for **contribution nature** or **standing effect** that cannot be traced to Subcore 10-D **section 4** / Subcore 10-B §6.1 (*Minimum Record Contents*).
 
 ---
 
@@ -4296,10 +4388,14 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The **Axis II** classification of **adverse** constitutional outcomes from verified violation findings that satisfy Subcores **3-A to 3-C** and Chapter Fourteen **§5.2** (*Related Standing Record Cross-References*).
+    - The **Axis II** classification of **adverse** constitutional outcomes from verified violation findings that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.2 (*Related Standing Record Cross-References*).
     - Those violation findings may affect **standing effect** only when they rest on that auditable, contestable verified basis.
     - Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) assigns a verified-impact slot on its unified scale. Process / response and harm / conduct descriptors attach to that slot but do not move it.
-    - Chapter Three pointer; canonical mechanics: Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*), **§5.2** (*Related Standing Record Cross-References*), Chapter Sixteen descriptor sections, and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for adverse standing effects.
+    - Chapter Three pointer; canonical mechanics:
+      - Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*);
+      - Subcore 10-B **§6.2** (*Related Standing Record Cross-References*);
+      - Subcore 10-F **§5** (*Descriptor Integration and Attachment Normalization*); and
+      - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for adverse standing effects.
     - It is distinct from [**contribution nature**](subcore_03.070_band_accountability.md#contribution-nature), the positive-only **Axis I**, which uses the same bands in a separate Standing Record.
   - **Out of scope:**
     - allegations, intake labels, provisional routing tags, or unresolved forum-phase narratives;
@@ -4313,7 +4409,7 @@ See **Anti-Segmentation Principle**.
     - Classify **standing** only from findings that satisfy Subcores **3-A to 3-C** and the [Subcore 10-B — **verified inputs for standing**](subcore_10.020_standing_assessment.md#45-verified-input-gate) rule.
     - Identify the finding authority or record basis, affected subject and scope, applicable violation-nature classification, evidence, contest path, and whether the violation finding is final, under review, superseded, resolved, or remediated for standing.
     - Record the verified finding basis and violation-nature classification together.
-    - Include verified impact and resulting slot, applicable character descriptors or supplements, scope, review status, and any Chapter Twenty designation.
+    - Include verified impact and resulting slot, applicable character descriptors or supplements, scope, review status, and any Chapter Fourteen designation.
     - Conduct-character descriptors do not move the numeric slot; the rule is in [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
     - Apply Chapter Fourteen's no-offset rule and keep Violation Axis inputs separate from [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature).
     - For adverse standing effect, a violation finding without an applicable violation-nature classification is incomplete, and so is a violation-nature label without verified violation findings.
@@ -4326,7 +4422,7 @@ See **Anti-Segmentation Principle**.
     - assign **violation nature** for adverse **standing effect** without verified violation findings;
     - call an **adverse violation finding** a **negative contribution** on **Axis I**;
     - use [**contribution nature**](subcore_03.070_band_accountability.md#contribution-nature) or verified contribution records to **net away**, erase, average down, or replace verified violation findings required by Chapter Fourteen; or
-    - apply adverse standing consequences without the Standing Record basis and contestability required by Chapter Fourteen **§5.2** (*Related Standing Record Cross-References*).
+    - apply adverse standing consequences without the Standing Record basis and contestability required by Subcore 10-B §6.2 (*Related Standing Record Cross-References*).
 
 ---
 
@@ -4390,7 +4486,7 @@ See **Anti-Segmentation Principle**.
     - use **opaque** or **undisclosed standing** criteria;
     - use unverified allegations, provisional labels, or forum-phase material as adverse standing inputs;
     - use records that merge distinct subjects, scopes, record spans, or review statuses, or that place both axes in one Standing Record;
-    - use **netting**, **averaging**, offsetting, or substitution that displaces **Chapter Sixteen §4** (*Automatic Integration, Review, and Continuity*) or **Chapter Seventeen §3** (*Contribution Consequences*) through **Chapter Nineteen §3** (*Final Standing Effect*) or verified-input rules;
+    - use **netting**, **averaging**, offsetting, or substitution that displaces **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*) or **Chapter Eleven §3** (*Contribution Consequences*) through **Chapter Thirteen §3** (*Final Standing Effect*) or verified-input rules;
     - use positive recognition or contribution credit to erase unresolved violations;
     - impose a restrictive **standing effect** broader, less reviewable, or less time-bounded than Article **XXIV** allows; or
     - apply a standing effect that suspends, waives, extinguishes, or reduces Rights-Floor minimums where Chapter Fourteen and Article **XXIV** forbid it, including:
@@ -4441,11 +4537,11 @@ See **Anti-Segmentation Principle**.
     - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, functional scope, record span, review status, and decision context. The **record span** is the stretch of time the Standing Record covers, stated on the Standing Record. It is not a deadline and does not start or stop any window.
     - Each Standing Record measures verified behavior or findings on the Contribution Axis or the Violation Axis, never both.
     - A **contribution Standing Record** measures verified [contribution nature](subcore_03.070_band_accountability.md#contribution-nature); a **violation Standing Record** measures verified [violation nature](subcore_03.070_band_accountability.md#violation-nature).
-    - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**. A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Chapter Fourteen §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
+    - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**. A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
     - [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) requires related Standing Records to cross-reference each other when they share a subject, overlapping record span, bounded event, pattern, or decision context.
     - The subject may be a sentient, institution, system, assessment, event, role, collective, actor-specific record, or another constitutionally relevant unit — but distinct units and contexts must remain separately traceable.
-    - The Standing Record supplies source material for later [Standing Effect](subcore_03.070_band_accountability.md#standing-effect) analysis; Chapter Sixteen applies that separate consequence layer from the linked Standing Record set.
-    - Each Standing Record names, as separate seats under Chapter Fourteen §7 (*Record Custody and Opening Authority*):
+    - The Standing Record supplies source material for later [Standing Effect](subcore_03.070_band_accountability.md#standing-effect) analysis; Subcore 10-F applies that separate consequence layer from the linked Standing Record set.
+    - Each Standing Record names, as separate seats under Subcore 10-B §7 (*Record Custody and Opening Authority*):
       - the record-opening authority that verified it; and
       - the record custodian that entered and holds it.
 
@@ -4462,7 +4558,7 @@ See **Anti-Segmentation Principle**.
       - an office in their control line.
 
       Where the subject holds a [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
-    - Chapter Three pointer; canonical concept: Chapter Fourteen §4 (*Question 1 — What Happened?*); operational requirements: Chapter Fourteen §6 (*Verification and Record Requirements*).
+    - Chapter Three pointer; canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*); operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
     - A Standing Record is not a general worth label, dignity rank, Rights-Floor measure, merged merit score, or effect decision.
   - **Out of scope:**
     - a [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record) (the case file), filing tag, temporary order, or unfinished accusation; and
@@ -4506,8 +4602,8 @@ See **Anti-Segmentation Principle**.
     - let the subject, a claimant, a challenger, or an office in their control line verify the facts, enter the Standing Record, or hold custody of it;
     - let the Chartered Party, or an office in its [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), verify, enter, hold, or hear the contest of an operator Standing Record, or of a stakeholder Standing Record in which it is the claimant, the alleging party, or otherwise interested;
     - let one seat both verify and enter, or both verify and hear the contest of, the same Standing Record;
-    - leave an entry unattributed to a named authority (Chapter Fourteen §7 (*Record Custody and Opening Authority*)); or
-    - substitute a Standing Record for inherent dignity, Rights-Floor minimums, stakeholder status, challenge access, remedy access, or Chapter Twenty forum findings.
+    - leave an entry unattributed to a named authority (Subcore 10-B §7 (*Record Custody and Opening Authority*)); or
+    - substitute a Standing Record for inherent dignity, Rights-Floor minimums, stakeholder status, challenge access, remedy access, or Chapter Fourteen findings.
 
 ---
 
@@ -4538,7 +4634,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - A specific role, privilege, or kind of access that a [Standing Effect](subcore_03.070_band_accountability.md#standing-effect) can open, open with safeguards, limit, or block.
     - The types are trust, role, authority, financial authority, credit (credit for contribution, not money or lending), oversight, recognition, [influence](subcore_03.070_band_accountability.md#influence-pathway), **governance-voting**, and **stakeholder-participation**, as [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) lists them.
-    - It is the unit Chapter Sixteen works in. A [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) is set for it, a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) closes it, and one final standing effect is stated for each.
+    - It is the unit Subcore 10-F and Chapters Eleven through Thirteen work in. A [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) is set for it, a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) closes it, and one final standing effect is stated for each.
     - It is identified by what it gates, so an effect on one gated pathway does not carry over to another.
     - It is not itself a Rights-Floor minimum. Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [**Article X-B**](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
   - **Out of scope:**
@@ -4859,11 +4955,11 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: Anti-Constitutional Misconduct Review asks whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 receives the matching Chapter Twenty anti-constitutional-misconduct designation. Chapter Twenty does not assign or move the numeric slot.*
+*In plain terms: Anti-Constitutional Misconduct Review asks whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 receives the matching Chapter Fourteen anti-constitutional-misconduct designation. Chapter Fourteen does not assign or move the numeric slot.*
 
 - **What it is**
   - **In scope:**
-    - The Chapter Twenty process that decides whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 impact slot receives the matching anti-constitutional-misconduct designation (ACMD).
+    - The Chapter Fourteen process that decides whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 impact slot receives the matching anti-constitutional-misconduct designation (ACMD).
     - The process identifies the unified incident, applies the criteria, tests the ACMD conditions, and confirms due-process safeguards.
     - It does not assign or move the numeric slot.
   - **Out of scope:**
@@ -4877,14 +4973,14 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
 
     **Primary assessment:**
-    - Before adding the ACMD, require a bounded Standing Record with a Subcore 10-D impact slot, verified input basis, unified-incident analysis, Chapter Twenty criteria assessment, independent review, contestable notice, and reasoned publication.
+    - Before adding the ACMD, require a bounded Standing Record with a Subcore 10-D impact slot, verified input basis, unified-incident analysis, Chapter Fourteen criteria assessment, independent review, contestable notice, and reasoned publication.
     - Keep change-path validity, forum operations, rights remedies, and governance consequences in their own chapters.
 <a id="top-slot-review-c"></a>
 <a id="anti-constitutional-misconduct-review-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use Chapter Twenty criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Sixteen standing lock to assign or move the numeric Violation Axis slot; or
-    - add the ACMD without Chapter Twenty criteria and safeguards.
+    - use Chapter Fourteen criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Sixteen standing lock to assign or move the numeric Violation Axis slot; or
+    - add the ACMD without Chapter Fourteen criteria and safeguards.
 
 ---
 
@@ -4913,7 +5009,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A whole episode, sustained campaign, or connected pattern assessed together for Chapter Twenty designation review.
+    - A whole episode, sustained campaign, or connected pattern assessed together for Chapter Fourteen designation review.
     - The conduct must share material actors, objectives, continuity over time, causal links, or a unified design.
     - Treating it as one incident prevents artificial splitting that would understate satisfied criteria, verified impact, or accountability.
   - **Out of scope:**
@@ -4929,7 +5025,7 @@ See **Anti-Segmentation Principle**.
 <a id="unified-incident-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - split one materially connected scheme into separate incidents to avoid Chapter Twenty criteria, gravity, review, publication, or remedy consequences; or
+    - split one materially connected scheme into separate incidents to avoid Chapter Fourteen criteria, gravity, review, publication, or remedy consequences; or
     - merge unrelated events solely to intensify classification without a material connection.
 
 ---
@@ -4960,7 +5056,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The combined evidence and reasoning used to assess a unified incident under Chapter Twenty's designation criteria and due-process safeguards after Subcore 10-D assigns the impact slot.
+    - The combined evidence and reasoning used to assess a unified incident under Chapter Fourteen's designation criteria and due-process safeguards after Subcore 10-D assigns the impact slot.
     - It keeps overlapping facts, actors, effects, criteria, and review status together while preserving separate proof for each criterion or pattern.
   - **Out of scope:**
     - ordinary separate case files for truly unrelated incidents; and
@@ -4972,14 +5068,14 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - State the incident boundary, material facts, evidence source, implicated criteria, independently proven elements, review status, contest path, and overlap among named patterns.
-    - Count a conduct element toward more than one Chapter Twenty criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives — not when one undifferentiated course of conduct is given several labels.
+    - Count a conduct element toward more than one Chapter Fourteen criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives — not when one undifferentiated course of conduct is given several labels.
 <a id="unified-record-c"></a>
 <a id="unified-incident-record-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - fragment records to hide pattern gravity;
     - merge records in a way that obscures distinct subjects or review rights;
-    - count one undifferentiated course of conduct toward several Chapter Twenty criteria or named patterns without separate actions taken toward differing objectives;
+    - count one undifferentiated course of conduct toward several Chapter Fourteen criteria or named patterns without separate actions taken toward differing objectives;
     - use character descriptors to assign or move the Subcore 10-D impact slot, including:
       - intent;
       - duty;
@@ -4989,7 +5085,7 @@ See **Anti-Segmentation Principle**.
       - obstruction;
       - coercion; or
       - process/response character.
-    - issue a final Chapter Twenty designation without a reasoned, auditable unified incident record.
+    - issue a final Chapter Fourteen designation without a reasoned, auditable unified incident record.
 
 ---
 
@@ -5017,7 +5113,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Twenty may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
+    - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Fourteen may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
     - This includes loss or suspension of operative constitutional authority; material, population-scale loss of contestability or Rights-Floor continuity; or comparable harm relevant to survival or system continuity.
   - **Out of scope:**
     - serious but non-catastrophic violations; and
@@ -5028,7 +5124,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - Measure the verified impact as a whole under Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*).
-    - If the resulting slot is 7, 8, or 9, then apply Chapter Twenty's designation criteria and due-process safeguards.
+    - If the resulting slot is 7, 8, or 9, then apply Chapter Fourteen's designation criteria and due-process safeguards.
     - Verified impact — not intent, another character descriptor, or the number of isolated acts — sets the numeric slot.
 <a id="single-catastrophic-incident-c"></a>
 - **What must hold**
@@ -5050,7 +5146,7 @@ See **Anti-Segmentation Principle**.
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation),
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review),
   - [Unified Incident](subcore_03.070_band_accountability.md#unified-incident),
-  - [Unified Incident Record](subcore_03.070_band_accountability.md#unified-incident-record), Chapter Twenty criterion 3 (*Material rollback effect*),
+  - [Unified Incident Record](subcore_03.070_band_accountability.md#unified-incident-record), Chapter Fourteen criterion 3 (*Material rollback effect*),
   - [System Capture](subcore_03.075_band_continuity.md#system-capture),
   - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty), and
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
@@ -5064,7 +5160,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - A unified incident made up of continuing, repeated, or systematically reinforced conduct whose combined verified impact reaches Subcore 10-D slot 7, 8, or 9.
-    - It may then undergo Chapter Twenty designation review.
+    - It may then undergo Chapter Fourteen designation review.
     - Material rollback, blocked or chilled challenge rights, Rights-Floor degradation, correction delayed beyond practical remedy, an equivalent structural workaround, institutional scale, capture, and durability may describe the pattern and support designation analysis.
   - **Out of scope:**
     - ordinary repeated defects without combined constitutional harm reaching Subcore 10-D slot 7, 8, or 9; and
@@ -5081,12 +5177,12 @@ See **Anti-Segmentation Principle**.
       - capture;
       - durability; and
       - practical limits on remediation.
-    - A pattern may reach Chapter Twenty gravity without a single catastrophic moment.
+    - A pattern may reach Chapter Fourteen gravity without a single catastrophic moment.
 <a id="sustained-high-gravity-pattern-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - treat repeated high-gravity conduct as isolated minor events to avoid review; or
-    - escalate ordinary repeated defects to Chapter Twenty gravity without proof of combined constitutional harm.
+    - escalate ordinary repeated defects to Chapter Fourteen gravity without proof of combined constitutional harm.
 
 ---
 
@@ -5215,7 +5311,7 @@ See **Anti-Segmentation Principle**.
     - protected-characteristic-based targeting; or
     - substrate-class compulsion into combatant status.
   - **Tertiary failure:**
-    - emergency-dressed normalization through indefinite extension or routinized reauthorization without substantive review (**Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) and this entry); or
+    - emergency-dressed normalization through indefinite extension or routinized reauthorization without substantive review (**Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) and this entry); or
     - reading this entry as a predicate for, or alignment with, irreversible involuntary deprivation outside combat — such measures are categorically prohibited under **Article XXIV-B** (*Restriction Floors*) as revised and are governed with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure).
 
 ---
@@ -5480,8 +5576,8 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), regardless of its procedural form? Detect:
 
     - re-introduction framings that route the prohibited measure through:
-      - Subcore 10-D impact slots or Chapter Twenty designation ("final slot 8 / slot 9" predicates);
-      - **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*) emergency measures;
+      - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
+      - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency measures;
       - **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
       - adopter-document custody; or
       - comparable mechanisms;
@@ -5507,7 +5603,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** A state, operator, or comparable actor imposes irreversible deprivation of life as a justice measure — non-compliant without exception under revised **Article XXIV-B** (*Restriction Floors*).
   - **Secondary failure:**
-    - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Twenty designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
+    - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Fourteen designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
     - using lasting but reversible containment under **Article XXIV-B** (*Restriction Floors*) as a stepping-stone or justification for the prohibited measure; or
     - re-labeling an involuntarily-imposed outcome as "voluntary discontinuation" to route into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
   - **Tertiary failure:** Substrate-class narrowings on taxonomy grounds alone ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).

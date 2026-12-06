@@ -248,7 +248,7 @@ When a system offers scarce capacity — network access, compute, model inferenc
 
 - **Class A** traffic and API use gets the highest continuity protection when the request or dependent workflow is survival-critical, Rights-Floor-sustaining, emergency-response, or recovery-critical
   - Throttling, queuing, paid plans, or commercial prioritization must **not** crowd out the minimum safe capacity Class A continuity needs
-  - A narrower emergency cut is allowed only under **Chapter Twenty-Three §5.1** (*Emergency Measures and Continuation Burden*), and only if it stays time-bounded, auditable, and restoration-triggered
+  - A narrower emergency cut is allowed only under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), and only if it stays time-bounded, auditable, and restoration-triggered
 - **Class B** traffic and API use gets enough priority to keep dependent systems running normally and to stop cascading degradation into Class A or broader systemic harm
   - Class B may be queued, rate-limited, or degraded **before** Class A when capacity is genuinely short
   - That degradation must be disclosed, proportionate, and designed around workable fallback or recovery paths
@@ -685,7 +685,7 @@ See **§7.5** (*Reclassification Edges*) — **Into A** row.
 
 **Impact posture:** High-assurance infrastructure-dependency class ([§1 Classification Dimensions and Real-World Application](#1-classification-dimensions-and-real-world-application); [§7 System Impact Classifications](#7-system-impact-classifications)).
 
-For classification purposes, **"systemic"** in this Class B catalog uses the [§7 local “systemic”](#cs-local-systemic-classification-language) posture (cross-domain [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) capacity across dependents), not Continuity [Systemic](subcore_03.075_band_continuity.md#systemic) / [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) alone and not Chapter Twenty-Three forum tiers.
+For classification purposes, **"systemic"** in this Class B catalog uses the [§7 local “systemic”](#cs-local-systemic-classification-language) posture (cross-domain [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) capacity across dependents), not Continuity [Systemic](subcore_03.075_band_continuity.md#systemic) / [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) alone and not Chapter Seventeen forum tiers.
 
 Comparative home: [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)–[§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity) (Class B columns).
 

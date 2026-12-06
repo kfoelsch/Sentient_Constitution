@@ -60,7 +60,7 @@ This kit also does **not**:
   - Starting useful work does not make the founding group the boss of other people ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)).
 - **Bind people who did not agree, or mint official files**
   - Host products, labs, vendors, platforms, and other sentients who did not consent are not bound.
-  - This page does not create a Chapter Fourteen Standing Record (the formal file of contribution or harm), a Chapter Eight system-alignment certificate, or a final decision on the merits.
+  - This page does not create a Chapter Ten Standing Record (the formal file of contribution or harm), a Chapter Eight system-alignment certificate, or a final decision on the merits.
 - **Stand in for a forum, or mix up an Institutional Charter with a Constitutional Charter**
   - Do not staff a dispute forum from the founding group and call that independent review.
   - A standing score is not a verdict on whether someone is a sentient ([Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction)).

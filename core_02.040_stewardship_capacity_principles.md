@@ -1475,7 +1475,7 @@ A steward must act, within the role, for the interests of the stakeholders of th
 - **No narrowing:** An operator's or owner's instruction, a contract, or adopted implementation text may add to this duty. None may narrow it or replace it with a softer internal code ([§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard)).
 - **Every steward:** The duty binds human operators and AI stewards alike, under [§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard).
 - **Oath:** A steward who represents constituents, a steward with consequential authority over a System of Class A, B, or C, and a holder of a Primary Role in an Institution of Class C or higher promise this duty in the stewardship oath under [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*).
-- **How it is shown:** A steward's own statement of good intent is not a [Subcore 10-B — standing measurement](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). A verified failure is recorded under Chapter Fourteen and measured on the Contribution and Violation axes under Subcore 10-D.
+- **How it is shown:** A steward's own statement of good intent is not a [Subcore 10-B — standing measurement](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). A verified failure is recorded there and measured on the Contribution and Violation axes under Subcore 10-D.
 
 <br>
 

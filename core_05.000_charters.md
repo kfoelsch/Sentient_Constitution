@@ -61,7 +61,7 @@ Chapter Five is the constitutional owner of **System Charters, Institutional Cha
 - It applies the terms System Charter, Institutional Charter, Charter Role Map, Chartered Party, and Operating Party, which [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines. It does not redefine them.
 - **Chapter Six section 6** (*Published Placement, Vacancy, and Substitution*) requires the Charter Role Map this chapter describes.
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) reads the System Charter for scope and boundary findings, and [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) tests the formation check statement for an Institution.
-- **Chapter Fourteen section 7** applies the Charter Role Map to Standing Records, and **Chapter Twenty-Three section 3.3** hears disputes about the Institutional Charter.
+- **Subcore 10-B section 7** applies the Charter Role Map to Standing Records, and **Chapter Twenty-Three section 3.3** hears disputes about the Institutional Charter.
 - CI-6.205 (*Institutional Design, Separation of Powers, and Authority Custody*) **section 7** holds the full field template, review checklist, and formation procedure. It may be stricter and may not narrow this chapter.
 
 Three chapters work as one chain:
@@ -640,7 +640,7 @@ The map can change in two ways, and each has its own route:
 <a id="66-standing-record-custody"></a>
 #### 6.6 Standing-Record Custody
 
-What the map must say depends on the kind of [Standing Record](subcore_03.070_band_accountability.md#standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Chapter Fourteen applies the Four-Seat Requirement to the Standing Records themselves.
+What the map must say depends on the kind of [Standing Record](subcore_03.070_band_accountability.md#standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves.
 
 <a id="661-operator-standing-records"></a>
 ##### 6.6.1 Operator Standing Records
@@ -1032,7 +1032,7 @@ If a failure is still not resolved when the resolution window ends:
   - as a last step, dissolution.
 - **The forum decides:** Only the forum with jurisdiction decides which step to take, if any. No step follows automatically from a missed window or a failed finding. Whichever step is taken, the continuity safeguards keep services, records, and challenge rights in place.
 - **Dissolution:** A dissolution carries a Dissolution Reformation Lock, so the dissolved Chartered Party and its successor entities may not be re-formed, and the lock is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits)).
-- **Not a substitute:** Dissolution never replaces ACMD under Chapter Twenty or the accountability of the responsible sentients.
+- **Not a substitute:** Dissolution never replaces ACMD under Chapter Fourteen or the accountability of the responsible sentients.
 
 <a id="88-fairness-to-the-holder"></a>
 #### 8.8 Fairness to the Holder
@@ -1152,6 +1152,6 @@ Every version of a System Charter or Institutional Charter is dated and kept. Th
 
 ---
 
-**Previous file:** [subcore_04.060_integrity_triggers_gifts_funding.md](subcore_04.060_integrity_triggers_gifts_funding.md)
+**Previous file:** [subcore_04.060_integrity_triggers_enforcement.md](subcore_04.060_integrity_triggers_enforcement.md)
 
 **Next file:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md)

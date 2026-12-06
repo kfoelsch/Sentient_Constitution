@@ -97,7 +97,7 @@ Who holds the seats also depends on who is being heard:
 
 *In plain terms: the four ways to challenge a certification, and which forum takes each.*
 
-A certification contest is a [Review Case](subcore_03.070_band_accountability.md#review-case). A System or Institutional Certification Record names four challenge paths ([Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [Subcore 9-F §5.2 Contestability Paths](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). The paths apply [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under **Chapter Twenty-Two section 4**. They are routes into the forums, not a new forum, and Chapter Twenty-Two decides which forum takes each:
+A certification contest is a [Review Case](subcore_03.070_band_accountability.md#review-case). A System or Institutional Certification Record names four challenge paths ([Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [Subcore 9-F §5.2 Contestability Paths](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). The paths apply [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under **Chapter Sixteen section 4**. They are routes into the forums, not a new forum, and Chapter Sixteen decides which forum takes each:
 
 - The **published record challenge path** is the ordinary first step for an ordinary dispute about the Certification Record. A challenge raised there is logged on the Certification Record, and the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from its receipt. Internal operator review, vendor attestation, or technical sign-off is not this path.
 - The **component forum path** takes a challenge to one certification finding to the forum family that has jurisdiction over it under the default venue table in [Subcore 16-A — §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table).
@@ -115,7 +115,7 @@ A certification contest is a [Review Case](subcore_03.070_band_accountability.md
   - It goes through **Integrity** routing, with a backup forum so the lead forum does not judge itself, under:
     - the cross-forum anti-self-judging rule in **Chapter Sixteen section 6**; and
     - backup routing in **Chapter Seventeen section 4**.
-- The **escalation path** moves a dispute to a different or higher forum, where the main stakes belong elsewhere or constitutional validity is in question. It uses one of the moves between forums in **Chapter Twenty-Three section 4** ([Ways a Matter Moves Between Forums](core_17.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums)):
+- The **escalation path** moves a dispute to a different or higher forum, where the main stakes belong elsewhere or constitutional validity is in question. It uses one of the moves between forums in **Chapter Seventeen section 4** ([Ways a Matter Moves Between Forums](core_17.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums)):
   - transfer;
   - question for ruling;
   - backup routing; or
@@ -135,7 +135,7 @@ While a challenge is pending:
 
 A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability.md#review-case). A Standing Record may be contested before or after any filing, as follows:
 
-- A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (*Challenge Received on the Standing Record*); the tier windows under **Chapter Twenty-Three §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
+- A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (*Challenge Received on the Standing Record*); the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
 - Where the record-opening authority was a Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
 - A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
   - wrong;
