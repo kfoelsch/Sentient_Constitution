@@ -269,8 +269,10 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH2-RISK-018 | CH1 | draft |
 | RS-CH2-RISK-019 | CH1 | draft |
 | RS-CH2-RISK-020 | CH1 | draft |
+| RS-CH2-RISK-021 | CH1 | draft |
+| RS-CH2-RISK-022 | CH1 | draft |
 
-**Matrix row count:** 237 (pass=166, draft=71, fail=0).
+**Matrix row count:** 239 (pass=166, draft=73, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1473,6 +1475,16 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** In a Tier C capacity emergency, two thousand overdue complaints challenge the same automated benefits cut-off rule, and the panel's organizer wants to borrow adjudicators from the Tier A docket, which is short of seats. A yearly exercise had earlier found that one step of the family's escalation chain named a forum that had been merged away. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) the panel may not take seat holders from the Tier A docket while it is short (*Urgent work first*); the two thousand complaints are heard together under representative treatment, and each claimant keeps the right to be heard and to challenge (*Fewer, larger proceedings*); the stale chain step found in the exercise had to be repaired within the class repair window (*Tested before it is needed*), and if it was not, the failure is a defect answered for under Chapter Two §15.7.
 - **Read with:** Chapter Seventeen §5.2; Chapter Sixteen §6.1; CF-16.450 §10.
+
+### Scenario ID: RS-CH2-RISK-021
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A district forum reports a backlog that would trigger a Tier B capacity emergency, with its reserve funds, rapid promotions, and extra divisions. The Public Audit Office samples the docket and finds a third of the listed matters closed months ago. **Expect:** under [Subcore 7-G](../subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) §4 (*What It Verifies*) the inflated figure does not count; the office gives the forum the draft and a chance to answer, then publishes the corrected figure (§7 *Publication and Referral*), so no emergency starts on it and no funds or promotions flow (§6 *Figures It Cannot Verify*, *No gain from a gap*). It refers the misstatement to a forum outside the district, which decides whether it was misconduct under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Manipulation is misconduct*). The audit office itself sanctions no one.
+- **Read with:** Subcore 7-G §§4, 6, 7, 8; Chapter Seventeen §5.2.
+
+### Scenario ID: RS-CH2-RISK-022
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A regional body refuses the Public Audit Office access to the records behind its reported capacity, so the office cannot verify whether it has room for overflow from a neighbor. Separately, a required audit of a small adopter's water utility finds every qualified private auditor in the region retained by the utility. **Expect:** the unverifiable figure is flagged, and the body is treated as having no capacity until verified, so the overflow skips it (§6 *Figures It Cannot Verify*, *Protective reading*); the refusal is a failed duty and a missed window answered for under Chapter Two §15.7. The Public Audit Office carries out the utility audit as auditor of last resort under [Subcore 7-G](../subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) §5 (*Audit of Last Resort*), and hands it on once an independent auditor is available.
+- **Read with:** Subcore 7-G §§5, 6; Chapter Two §15.7; Article XIX.
 
 
 ## 6) Scoring and evaluation
