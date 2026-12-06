@@ -1318,7 +1318,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Timeliness:** in disclosure and recusal before a matter is decided, and in remedy when these floors are contested.
 
 - **Scope:**
-  - **Who is covered:** The safeguards below apply to every body that exercises decision, adjudicative, or interpretive authority over others:
+  - **Who is covered:** The safeguards below apply to every [**covered body**](subcore_03.070_band_accountability.md#covered-body), that is, every body that exercises decision, adjudicative, or interpretive authority over others, together with the bodies that seat and remove their members:
     - every **forum** family under **Chapter Sixteen**;
     - **Stakeholder System Participation** bodies under [Article XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*); and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
@@ -1396,7 +1396,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
     - preserve impartiality;
     - prevent capture; and
     - remain contestable.
-  - **Rules and safeguards:** They, their **appointing authorities**, and **adopting institutions** must use transparent membership rules and conflict safeguards sufficient to prevent durable control by any single:
+  - **Rules and safeguards:** They must use transparent membership rules and conflict safeguards sufficient to prevent durable control by any single:
     - appointing authority;
     - institution; or
     - stakeholder bloc.
@@ -1454,7 +1454,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*):
 
-- **Anti-pretext:** this floor governs every step below. **Appointing authorities**, covered bodies, and **adopting institutions** must not use removal, an interim hold, restructuring, or redesign of a body or its panels as a pretext to:
+- **Anti-pretext:** this floor governs every step below. Covered bodies must not use removal, an interim hold, restructuring, or redesign of a body or its panels as a pretext to:
   - defeat independence;
   - terminate pending review;
   - retaliate for good-faith dissent;
@@ -1466,7 +1466,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - capture participation;
   - persistent procedural unfairness.
 - **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
-- **Periodic revalidation:** The institutional design of covered bodies — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
+- **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 #### Article XV-D: Oath of Office and Stewardship
 
@@ -1569,7 +1569,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** interested parties, funders, and members answer for concealed contact, accepted benefits, and steering by money.
 - **Timeliness:** in disclosure before a matter is decided, and in remedy when these floors are contested.
 
-**Scope:** this Article protects the covered bodies, **appointing authorities**, and **adopting institutions** named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), and its requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency in the same way.
+**Scope:** this Article protects the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), and its requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency in the same way.
 
 *Sub-Articles:*
 
@@ -1656,11 +1656,11 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 **Scope:**
 
-- **Who it binds:** These floors apply to [**covered bodies**](subcore_03.070_band_accountability.md#covered-body), their **appointing authorities**, and **adopting institutions**. Requirements scale with material stake.
+- **Who it binds:** These floors apply to [**covered bodies**](subcore_03.070_band_accountability.md#covered-body). Requirements scale with material stake.
 - **What influence contact is:** an approach by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) to a member, panelist, staff member, facilitator, or briefing source, made to shape a pending or foreseeable matter outside that matter's open Forum Case Record. A document filed on a matter's open Forum Case Record is not influence contact. It is the Forum Case Record.
 - **Contact by systems or in bulk:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 
-**Published rules for influence contact:** Covered bodies, their **appointing authorities**, and **adopting institutions** must publish rules for **influence contact**. The rules scale with material stake and must at least cover:
+**Published rules for influence contact:** Covered bodies must publish rules for **influence contact**. The rules scale with material stake and must at least cover:
 
 - **Recording:** Each material influence contact is recorded: who made it, when, by what channel, about which matter, and a summary of what was asked or offered. The influence-contact record is kept in a seat independent of the member, panelist, or staff member contacted ([Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - **Disclosure and the open Forum Case Record:** Material contacts are **disclosed** in the matter record in time for other participants to respond. Evidence and argument stay on the open Forum Case Record: private contact may not supply evidence or argument that a decision relies on.
@@ -1693,13 +1693,13 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 *In plain terms: members step aside when a fair-minded observer would doubt their impartiality, even without proof of bias, unless an independent seat clears them in a public decision. The rest follows from that: they turn down gifts that could buy influence, and they wait out a cooling-off period before taking a job from a party whose matter they handled.*
 
-This sub-Article applies to the covered bodies, **appointing authorities**, and **adopting institutions** named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 
 **Apparent conflicts:** A member or panelist must also disclose, and must recuse unless an independent seat clears the matter in a published decision, where a fair-minded and informed observer would reasonably doubt their impartiality, even if no actual bias is shown. An apparent conflict that is disclosed and handled this way is not by itself misconduct.
 
 The rules below apply that floor where impartiality is most often doubted:
 
-**Benefits that could buy influence:** Members, panelists, staff, and the officers of **appointing authorities** and **adopting institutions** must not accept gifts, hospitality, travel, loans on non-commercial terms, or other benefits that could reasonably be seen as given to influence them:
+**Benefits that could buy influence:** Members, panelists, officers, and staff of covered bodies must not accept gifts, hospitality, travel, loans on non-commercial terms, or other benefits that could reasonably be seen as given to influence them:
 
 - **From an interested party:** nothing of value from an [**interested party**](subcore_03.070_band_accountability.md#interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
 - **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**. Until an adopter publishes its threshold, the default is the median local daily wage;
@@ -1709,7 +1709,7 @@ The rules below apply that floor where impartiality is most often doubted:
 **Later roles and the revolving door:**
 
 - **Prospective-role conflict:** Discussing a later role, employment, contract, or benefit with an [**interested party**](subcore_03.070_band_accountability.md#interested-party) while that party's matter is open before a member, panelist, or staff member is a conflict. It must be disclosed, and that member, panelist, or staff member must recuse until an independent seat clears it.
-- **Post-service rules:** Covered bodies and **adopting institutions** must also publish post-service rules scaled to material stake. These rules bar accepting a role or benefit from an interested party in connection with a matter they handled until the cooling-off period has passed or an independent seat has cleared the offer in a published decision.
+- **Post-service rules:** Covered bodies must also publish post-service rules scaled to material stake. These rules bar accepting a role or benefit from an interested party in connection with a matter they handled until the cooling-off period has passed or an independent seat has cleared the offer in a published decision.
 - **Default cooling-off period:** The default is **five years** from the end of the member's, panelist's, or staff member's last involvement in the matter.
 - **Variation:** An adopting institution may set a longer period. It may set a shorter one only where material stake is low, and it must publish its reasons.
 - **Public to private seats:** separately, a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** of five years from the day they left has passed, whether or not they handled a matter of that institution, under [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles). Where both periods apply, the longer governs, and the low-stake shortening above never shortens that one.

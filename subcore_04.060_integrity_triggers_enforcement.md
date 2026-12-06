@@ -162,7 +162,7 @@ The map says where to start reading. A trigger finding meets a pattern only if t
 
 *In plain terms: **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XVI-C** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This subsection says how an institution keeps the registers and logs that make those rules checkable.*
 
-**Gift register:** Each covered body, **appointing authority**, and **adopting institution** keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
+**Gift register:** Each covered body keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
 
 - who received the offer, who made it, and when;
 - what was offered and its estimated value;
