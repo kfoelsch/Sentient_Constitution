@@ -2478,4 +2478,7 @@ Committed on branch `work`.
 - **Enforcement:** the three items, unchanged, now at the top level under the category.
 - Committed on `work`.
 
+**One thousand three hundred and twenty-fifth move (Article XVI-A's *Sortition bodies* item split into sub-items; 2026-12-06; layout only, no change in meaning).** Decision (custodian, in session: "Much better. Subbullets here please", on the *Sortition bodies* item). **Effect on a rule:** none. In [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries), *Sortition bodies* keeps its lead sentence (the strictest level of these floors) and gains two sub-items with the same wording: *Private contact barred* (only through the open briefing record, per Chapter Twenty-One §3.1.2) and *Lot drawn from an elected pool* (the bar covers interested parties; members of the authorizing community may make logged contact in their own capacity, per Subcore 21-D §6).
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)
