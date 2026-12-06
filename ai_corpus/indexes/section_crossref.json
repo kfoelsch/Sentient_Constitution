@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-06T10:31:10+00:00",
+  "generated_at": "2026-12-06T10:34:36+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -139,7 +139,7 @@
     "subcore_03.090_band_participation.md",
     "subcore_03.095_band_performance.md",
     "subcore_04.050_data_types.md",
-    "subcore_04.060_integrity_triggers_gifts_funding.md",
+    "subcore_04.060_integrity_triggers_enforcement.md",
     "subcore_06.010_constitutional_lanes.md",
     "subcore_07.010_electoral_office.md",
     "subcore_07.020_public_policy_office.md",

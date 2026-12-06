@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T10:31:09+00:00",
+  "generated_at": "2026-12-06T10:34:34+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1549,7 +1549,7 @@
         {"header":"10.13.6 Disputes and Succession","level":5,"line_start":1642,"line_end":1653,"anchor":null}
       ]
     },
-    "subcore_04.060_integrity_triggers_gifts_funding.md": {
+    "subcore_04.060_integrity_triggers_enforcement.md": {
       "total_lines": 232,
       "sections": [
         {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":3,"line_end":232,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},

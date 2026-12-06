@@ -498,7 +498,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 - Downstream:
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), which applies this principle to the bodies it covers;
   - [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#7-recusal-failures-and-review-routing) and [§8 Disclosure Audits](subcore_04.060_integrity_triggers_gifts_funding.md#8-disclosure-audits);
+  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) and [§8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits);
   - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
 </details>
 

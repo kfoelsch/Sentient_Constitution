@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-06T10:31:10+00:00",
+  "generated_at": "2026-12-06T10:34:36+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -56,7 +56,7 @@
     ["subcore_03.090_band_participation.md","subcore"],
     ["subcore_03.095_band_performance.md","subcore"],
     ["subcore_04.050_data_types.md","subcore"],
-    ["subcore_04.060_integrity_triggers_gifts_funding.md","subcore"],
+    ["subcore_04.060_integrity_triggers_enforcement.md","subcore"],
     ["subcore_06.010_constitutional_lanes.md","subcore"],
     ["subcore_07.010_electoral_office.md","subcore"],
     ["subcore_07.020_public_policy_office.md","subcore"],

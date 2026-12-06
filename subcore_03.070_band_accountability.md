@@ -2177,9 +2177,9 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
-  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_gifts_funding.md#4-what-a-trigger-sets-off) (S4-B §4);
-  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_gifts_funding.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
+  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
+  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) (S4-B §4);
+  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*); and
   - **CJS-3.110 §6** (*integrity assurance and resilience operations*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
@@ -2197,7 +2197,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: an integrity trigger is a report or sign, with a stated basis, that someone may have corrupted, captured, or hidden something in or around a deciding body. It starts an independent look. It is not a finding, and it proves nothing by itself.*
 
 - **What it is**
-  - **In scope:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
+  - **In scope:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
   - **Depends on:** [Interested Party](subcore_03.070_band_accountability.md#interested-party); [Independence](subcore_03.070_band_accountability.md#independence).
 <a id="integrity-trigger-a"></a>
