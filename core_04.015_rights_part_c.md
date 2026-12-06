@@ -1650,23 +1650,29 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 </details>
 
-This sub-Article sets out the following floors:
+**Scope:**
 
-- **Scope:** These floors apply to covered bodies, their **appointing authorities**, and **adopting institutions**. Requirements scale with material stake. A document filed on a matter's open Forum Case Record is not influence contact. It is the Forum Case Record.
-- **Influence-contact boundaries:** Covered bodies, their **appointing authorities**, and **adopting institutions** must publish rules for **influence contact**. Influence contact is an approach by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) to a member, panelist, staff member, facilitator, or briefing source, made to shape a pending or foreseeable matter outside that matter's open Forum Case Record. The rules scale with material stake and must at least:
-  - **record** each material influence contact: who made it, when, by what channel, about which matter, and a summary of what was asked or offered;
-  - keep that influence-contact record in a seat independent of the member, panelist, or staff member contacted ([Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties));
-  - **disclose** material contacts in the matter record in time for other participants to respond;
-  - keep evidence and argument on the open Forum Case Record: private contact may not supply evidence or argument that a decision relies on;
-  - treat any offer of a gift, benefit, or future role, and any threat, as a conflict to be disclosed, refused, and routed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), not as ordinary contact; and
-  - protect open advocacy, petition, and public comment made on the Forum Case Record, and the access of affected sentients to any body that must hear them. These rules must not be used to limit what affected sentients may say about their own stake.
-- **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
-- **Automated, generated, and bulk approach:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+- **Who it binds:** These floors apply to covered bodies, their **appointing authorities**, and **adopting institutions**. Requirements scale with material stake.
+- **What influence contact is:** an approach by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) to a member, panelist, staff member, facilitator, or briefing source, made to shape a pending or foreseeable matter outside that matter's open Forum Case Record. A document filed on a matter's open Forum Case Record is not influence contact. It is the Forum Case Record.
+- **Contact by systems or in bulk:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+
+**Published rules for influence contact:** Covered bodies, their **appointing authorities**, and **adopting institutions** must publish rules for **influence contact**. The rules scale with material stake and must at least cover:
+
+- **Recording:** Each material influence contact is recorded: who made it, when, by what channel, about which matter, and a summary of what was asked or offered. The influence-contact record is kept in a seat independent of the member, panelist, or staff member contacted ([Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
+- **Disclosure and the open Forum Case Record:** Material contacts are **disclosed** in the matter record in time for other participants to respond. Evidence and argument stay on the open Forum Case Record: private contact may not supply evidence or argument that a decision relies on.
+- **Offers and threats:** Any offer of a gift, benefit, or future role, and any threat, is a conflict to be disclosed, refused, and routed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), not ordinary contact.
+- **Open advocacy:** Open advocacy, petition, and public comment made on the Forum Case Record are protected, and so is the access of affected sentients to any body that must hear them. These rules must not be used to limit what affected sentients may say about their own stake.
+
+**Special cases:**
+
 - **Sortition bodies:** Selected members of a sortition body get the strictest level of these floors. Private contact with them about the matter is barred except through the open briefing record, as [Chapter Twenty-One §3.1.2 Sortition Integrity and Anti-Capture Use](core_21.000_governance.md#312-sortition-integrity-and-anti-capture-use) requires. In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**; a member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)).
-- **Enforcement:**
-  - **Integrity triggers:** Concealed influence contact, offers of benefit, and fabricated voices are integrity triggers.
-  - **Misconduct path:** Purposeful or reckless flooding with inauthentic voices, and bribery or improper benefit exchange, may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
-  - **Integrity-first routing and no self-judging:** The routing and anti-self-judging rules of [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) apply. No body may be the only final forum deciding whether its own members or staff were improperly approached.
+- **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
+
+**Enforcement:**
+
+- **Integrity triggers:** Concealed influence contact, offers of benefit, and fabricated voices are integrity triggers.
+- **Misconduct path:** Purposeful or reckless flooding with inauthentic voices, and bribery or improper benefit exchange, may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
+- **Integrity-first routing and no self-judging:** The routing and anti-self-judging rules of [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) apply. No body may be the only final forum deciding whether its own members or staff were improperly approached.
 
 #### Article XVI-B: Conflicts of Interest, Gifts, and Benefits
 

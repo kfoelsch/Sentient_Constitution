@@ -2470,4 +2470,12 @@ Committed on branch `work`.
 - **Audit:** `tools/implementation_prose_audit.py` gains the `routing-label` and `file-list` kinds; a list that is the object of a rule ("subject to", "scaled to", "contrary to", a duty word, or an intro ending "under:") is not flagged. Four new tests (16 in all). The rule text under *Pointers versus rules* and the rule registry summary follow.
 - Committed on `work`.
 
+**One thousand three hundred and twenty-fourth move (Article XVI-A's items grouped under four categories; 2026-12-06; layout only, no change in meaning).** Decision (custodian, in session: "There are a lot of bullets in Article XVI-A: Influence-Contact and Lobbying Boundaries, including one long list of subbullets. Can we use categories to organize them better?"). **Effect on a rule:** none. What changed in [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries):
+
+- **Scope:** *Who it binds* (the old *Scope* item, less its Forum Case Record sentence); *What influence contact is* (the definition, moved out of the publishing item, with the Forum Case Record sentence); *Contact by systems or in bulk* (the old *Automated, generated, and bulk approach* item).
+- **Published rules for influence contact:** the duty to publish rules, then the six-item sub-list regrouped as four labeled items: *Recording* (record each contact; keep the influence-contact record in an independent seat), *Disclosure and the open Forum Case Record* (disclose in time; evidence and argument stay on the open record), *Offers and threats*, and *Open advocacy*. The six requirements are restated as what the rules must cover, in the same words where possible.
+- **Special cases:** *Sortition bodies* (unchanged) and *Later roles and post-service conflicts* (unchanged).
+- **Enforcement:** the three items, unchanged, now at the top level under the category.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)
