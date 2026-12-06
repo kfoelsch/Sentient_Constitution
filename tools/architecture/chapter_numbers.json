@@ -678,6 +678,20 @@
       "ordinal_name": "S7-H"
     },
     {
+      "old_id": "Subcore 7-I (new)",
+      "original_file": "subcore_07.090_public_disclosure_office.md",
+      "machine_id": "SUB-07090",
+      "display_id": "S7-I",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "S7-I",
+      "destination_file": "subcore_07.090_public_disclosure_office.md",
+      "status": "active",
+      "machine_number": "07090",
+      "layer_digit": "0",
+      "ordinal_name": "S7-I"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",

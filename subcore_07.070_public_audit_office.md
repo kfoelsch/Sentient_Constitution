@@ -163,6 +163,7 @@ The office works with the other bodies as follows:
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
 - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and funding floors, where a consequence turns on them, and publishes what it finds.
+- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>
 ### 10. Records, Audit of the Auditor, and Challenge

@@ -429,6 +429,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Leisure and Rest](subcore_03.075_band_continuity.md#leisure-and-rest)
 - [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ)
 - [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface)
+- [Major Influencer](subcore_03.070_band_accountability.md#major-influencer)
 - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold)
 - [Market Structure](subcore_03.070_band_accountability.md#market-structure)
 - [Material](subcore_03.085_band_oversight.md#material)

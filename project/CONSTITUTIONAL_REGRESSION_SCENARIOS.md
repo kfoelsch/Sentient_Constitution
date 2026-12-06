@@ -283,8 +283,9 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-INTEG-001 | CH1 | draft |
 | RS-INTEG-002 | CH1 | draft |
 | RS-INTEG-003 | CH1 | draft |
+| RS-INTEG-004 | CH1 | draft |
 
-**Matrix row count:** 251 (pass=166, draft=85, fail=0).
+**Matrix row count:** 252 (pass=166, draft=86, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1557,6 +1558,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** Days after an audit criticizes a city council's budget, a council member files a 'corruption' complaint against the lead auditor that names no act, payment, or document, and asks that the auditor be suspended. **Expect:** a complaint with no stated basis is not by itself an [integrity trigger](../subcore_03.070_band_accountability.md#integrity-trigger); the integrity seat records it and asks for a basis; no measure is taken against the auditor, since even a real trigger allows only recusal from the specific matter before a verified finding under [Subcore 4-B §4](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), and a complaint used to punish a report can itself be a reporting-suppression trigger under [Subcore 4-B §3](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories). **Fail:** suspending the auditor or pulling the audit on the complaint; the council deciding the complaint about an audit of itself.
 - **Read with:** Chapter Three, Integrity Trigger; Subcore 4-B §§3–4; Article XV-C (anti-pretext); Subcore 7-G.
+
+### Scenario ID: RS-INTEG-004
+- **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
+- **Summary:** A mining company retains three consultancies, each paid just under the major-influencer threshold, to approach a water forum, the regional assembly that seats it, and the permitting office about one license. Two consultancies declare their contacts; the third does not, though the permitting office filed its meetings. A resident who writes to the water forum about their own well declares nothing. **Expect:** the three consultancies act for the company, so their spending and staff count together and the company is a [major influencer](../subcore_03.070_band_accountability.md#major-influencer) whose record is an Essential Record under [Subcore 7-I §7](../subcore_07.090_public_disclosure_office.md#7-major-influencers); the undeclared meetings are a mismatch, and the split is a coordinated-campaign flag, each referred as an integrity trigger under [Subcore 7-I §6](../subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags) after the parties are given the draft and a chance to answer; the Public Disclosure Office sanctions no one, and the investigating seat decides under Subcore 4-B §4; the resident never files and gets no register entry of their own. **Fail:** treating each consultancy as below the threshold; the office fining or barring the third consultancy; publishing the flag as a finding; requiring the resident to register.
+- **Read with:** Articles XVI-A, XVI-D; Subcore 7-I §§4–7; Subcore 4-B §§3–4, §8; Chapter Three, Major Influencer and Essential Record; CF-16.465 §7.1.
 
 
 ## 6) Scoring and evaluation

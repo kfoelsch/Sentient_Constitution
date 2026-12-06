@@ -252,4 +252,4 @@ The office works with the other bodies as follows:
 
 **Previous file:** [subcore_07.070_public_audit_office.md](subcore_07.070_public_audit_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.090_public_disclosure_office.md](subcore_07.090_public_disclosure_office.md)

@@ -58,6 +58,7 @@ CORE_CHAIN = (
     "subcore_07.060_public_safety_office.md",
     "subcore_07.070_public_audit_office.md",
     "subcore_07.080_public_tax_office.md",
+    "subcore_07.090_public_disclosure_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",
