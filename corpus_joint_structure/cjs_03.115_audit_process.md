@@ -56,7 +56,7 @@ This file is the joint-structure implementation home for **CJS-3.115 §3** (*Aud
 
 ## Purpose, Role, and Scope
 
-**Purpose:** Make the shared audit process understandable across systems, institutions, and forums.
+**Purpose:** Give every auditor, and every sentient who reads an audit, one process to follow and check, whatever kind of body is audited.
 
 **Role:** This file states what auditing is, why and how it is done, when it runs, and how the sibling audit modes relate. The Rights Floor and the Auditability definition remain in their constitutional homes.
 

@@ -2603,4 +2603,15 @@ Committed on `work`.
 - **Choices made in drafting, for the custodian to confirm:** the three institution thresholds (100, 50, 50 times the median local yearly wage) and counting institutions under common control; that candidates and former holders of a Primary Role or covered-body seat are public figures; that the 24-hour pre-vote variant of the register entry period does not apply. **Confirmed** by the custodian on 2026-12-06 ("Confirmed. Thank you").
 - Committed on `work`.
 
+**One thousand three hundred and forty-first move (Purpose lines that repeated their plain-terms lines: Chapter Four Parts B to F, Chapter Six, Chapter Twenty-One, and CJS-3.115; new audit PURPOSE-ECHO-01; 2026-12-06; wording and audit, no change in meaning).** Decision (custodian, in session: "In chapter 4, part D, this looks very redundant … Please fix"; the coordinating session asked that the other Part and chapter intros be checked and fixed the same way, with an audit if the pattern was common). **Effect on a rule:** a new blocking audit rule, PURPOSE-ECHO-01; no duty, authority, threshold, clock, or scope changes. What changed:
+
+- **Chapter Four Part D:** the plain-terms line and the Purpose both listed the six topics of Articles XVII to XXII, which the Part scope list below lists again. The plain-terms line now says in plain words what the Part protects, and the Purpose says what its floors are for, from a system's design to its retirement.
+- **Parts B and C:** the plain-terms lines no longer repeat the Purpose's list of topics; they say in plain words what the Articles protect. The Purposes, with their Aims and Tetrad lists, are unchanged.
+- **Parts E and F:** the plain-terms lines say in plain words what the Articles protect; the Purposes now say what the Parts are for (E: status, remedies, and ways out that do not depend on the goodwill of those with power, and fair review of the Constitution's meaning; F: keeping the constitutional order correctable over time). Part F's plain-terms line no longer calls Article XXX "conflict resolution"; its title is *Timely Retrospective Review and Restorative Alignment*.
+- **Chapter Six:** the Purpose no longer repeats the plain-terms sentence that whoever seeks an outcome cannot also check it, keep its record, or decide the challenge (the seat rules of §3 state it); it keeps the four seats.
+- **Chapter Twenty-One:** the Purpose no longer repeats "what must be true for governing power to count as legitimate … The minimum bar lives here" from the plain-terms line.
+- **CJS-3.115:** the Purpose now says what the shared audit process is for rather than restating the plain-terms line.
+- **Audit:** `tools/purpose_echo_audit.py` (PURPOSE-ECHO-01, `make purpose-echo-audit`, in `make regression`) flags a **Purpose:** line where at least 60% of its content words (eight or more) appear in the *In plain terms* line within six lines above it; three tests; registered in the audit, scope, and rule registries. It found the eight lines above before the fix and none after.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

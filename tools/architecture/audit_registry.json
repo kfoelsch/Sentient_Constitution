@@ -289,6 +289,12 @@
       "writes": false,
       "note": "ARTICLE-LIST-ORDER-01; in make regression; --fix reorders in place"
     },
+    "purpose-echo-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false,
+      "note": "PURPOSE-ECHO-01; in make regression; a Purpose line that repeats the plain-terms line above it"
+    },
     "chapter-topic-cite-audit": {
       "category": "links",
       "run": "auto",
@@ -836,6 +842,11 @@
       "writes": false
     },
     "article-list-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

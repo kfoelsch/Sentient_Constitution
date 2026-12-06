@@ -327,6 +327,13 @@
       "status": "blocking"
     },
     {
+      "id": "PURPOSE-ECHO-01",
+      "legacy_ref": "Purpose repeating its plain-terms line",
+      "summary": "A **Purpose:** line does not repeat the *In plain terms* line just above it: the plain-terms line says in plain words what the text does, and the Purpose says what it is for. Flagged where at least 60% of the Purpose's content words (eight or more) appear in the plain-terms line within six lines above it.",
+      "make_target": "purpose-echo-audit",
+      "status": "blocking"
+    },
+    {
       "id": "SUBARTICLE-FRAMING-01",
       "legacy_ref": "Sub-Article Aims/Tetrad framing",
       "summary": "The Two Constitutional Aims and Constitutional Tetrad framing is stated once in a Chapter Four Article intro; a sub-Article body does not repeat it (an 'under the Two Constitutional Aims' intro, 'Legitimate pursuit runs through the Constitutional Tetrad', or Flourishing/Continuity/Participation/Oversight/Accountability/Timeliness items outside widgets). The sub-Article's own points go in its Trace widget.",

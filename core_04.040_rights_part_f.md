@@ -23,9 +23,9 @@ Chapter Four, Part F, is the constitutional owner of **Rights Floors for conflic
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part F covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXX through XXXII, including re-baselining under **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).*
+*In plain terms: past decisions and harms are reviewed in time and put right, the Constitution can change and cannot be locked in place, and a society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must — Articles XXX through XXXII.*
 
-**Purpose:** Part F carries the floors for conflict resolution, review, constitutional evolution, and Adoption Transition, including re-baselining.
+**Purpose:** Part F keeps the constitutional order correctable over time: it repairs what went wrong, keeps the Constitution itself open to change, and governs the move onto it, including re-baselining under **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 **Role:** Part F is the sixth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 

@@ -36,7 +36,7 @@ Chapter Twenty-One is the constitutional owner of **constitutional-contract legi
 
 *In plain terms: this chapter states the constitutional contract for governing power — what must be true for rule-making to count as legitimate and stewardship to count as constitutional. The minimum bar lives here; most operating detail lives in implementation layers.*
 
-**Purpose:** Chapter Twenty-One states the Constitutional Contract Layer: what must be true for governing power to count as legitimate, and for stewardship to count as constitutional. It defines who may govern, what permits governing power, and what stewardship character must be maintained. The minimum bar lives here.
+**Purpose:** Chapter Twenty-One states the Constitutional Contract Layer. It defines who may govern, what permits governing power, and what stewardship character must be maintained.
 
 **Role:** The chapter sets constitutional requirements for governing authority itself, not full operating detail:
 

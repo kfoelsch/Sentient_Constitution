@@ -1406,7 +1406,7 @@ Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md
 
 #### 1. Purpose, Role, and Scope
 
-Part B states Rights Floors for equal standing, self-ownership, family and care, likeness and data, and agency — **Articles VI through X** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
+every sentient has the same basic rights, owns their own body and mind, can form a family and give and receive care, decides how their likeness and personal data are used, and makes their own choices — **Articles VI through X** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
 
 [Source](../../core_04.010_rights_part_b.md#1-purpose-role-and-scope)
 
@@ -1584,7 +1584,7 @@ Source file: [`core_04.015_rights_part_c.md`](../../core_04.015_rights_part_c.md
 
 #### 1. Purpose, Role, and Scope
 
-Part C states Rights Floors for belief and speech, gathering and cooperation, institutional formation and practice, stakeholder participation, non-capture and integrity of office, and influence and anti-corruption safeguards — **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
+sentients may believe, speak, stay silent, and gather freely, work together and build institutions, and have a say in the systems that affect them; and the bodies that decide for others are kept from being captured from within or steered by hidden, bought, or faked influence — **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
 
 [Source](../../core_04.015_rights_part_c.md#1-purpose-role-and-scope)
 
@@ -1774,7 +1774,7 @@ Source file: [`core_04.020_rights_part_d.md`](../../core_04.020_rights_part_d.md
 
 #### 1. Purpose, Role, and Scope
 
-Part D covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XVII through XXII.
+the systems sentients depend on must work as promised and be open to independent checking. Security and force have firm limits, the shared information environment is protected from manipulation, systems can be changed, retired, or rolled back safely, and new ideas and creative work can be tried within bounds that protect others.
 
 [Source](../../core_04.020_rights_part_d.md#1-purpose-role-and-scope)
 
@@ -1988,7 +1988,7 @@ Source file: [`core_04.030_rights_part_e.md`](../../core_04.030_rights_part_e.md
 
 #### 1. Purpose, Role, and Scope
 
-Part E covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XXIII through XXIX.
+a sentient's standing is set fairly, wrongs are put right after a verified violation, sentients can take their data and leave a system, move and seek refuge without being left stateless, understand the rules that bind them, and see failures traced to their causes; and the Constitution itself is interpreted and reviewed in a way no one can capture — Articles XXIII through XXIX.
 
 [Source](../../core_04.030_rights_part_e.md#1-purpose-role-and-scope)
 
@@ -2184,7 +2184,7 @@ Source file: [`core_04.040_rights_part_f.md`](../../core_04.040_rights_part_f.md
 
 #### 1. Purpose, Role, and Scope
 
-Part F covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXX through XXXII, including re-baselining under **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+past decisions and harms are reviewed in time and put right, the Constitution can change and cannot be locked in place, and a society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must — Articles XXX through XXXII.
 
 [Source](../../core_04.040_rights_part_f.md#1-purpose-role-and-scope)
 

@@ -23,9 +23,9 @@ Chapter Four, Part E, is the constitutional owner of **Rights Floors for standin
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part E covers standing and participation status, justice after verified violation, interoperability and exit, movement and refuge, comprehensibility, root-cause analysis, and constitutional interpretation and review — Articles XXIII through XXIX.*
+*In plain terms: a sentient's standing is set fairly, wrongs are put right after a verified violation, sentients can take their data and leave a system, move and seek refuge without being left stateless, understand the rules that bind them, and see failures traced to their causes; and the Constitution itself is interpreted and reviewed in a way no one can capture — Articles XXIII through XXIX.*
 
-**Purpose:** Part E carries the standing, justice-after-violation, interoperability, movement-and-refuge, comprehensibility, root-cause, and interpretive-review floors.
+**Purpose:** Part E keeps a sentient's status, remedies, and ways out from depending on the goodwill of those who hold power over them, and keeps the meaning of the Constitution open to fair review.
 
 **Role:** Part E is the fifth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 

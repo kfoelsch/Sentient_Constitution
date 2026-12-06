@@ -23,9 +23,9 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustwo
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part D covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XVII through XXII.*
+*In plain terms: the systems sentients depend on must work as promised and be open to independent checking. Security and force have firm limits, the shared information environment is protected from manipulation, systems can be changed, retired, or rolled back safely, and new ideas and creative work can be tried within bounds that protect others.*
 
-**Purpose:** Part D carries the trustworthy-systems, security, information-integrity, verification, lifecycle, and sandboxed-innovation floors.
+**Purpose:** Part D states the Rights Floors that keep systems, force, and information trustworthy, from a system's design and checking to its retirement, while leaving room to try new things safely.
 
 **Role:** Part D is the fourth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 

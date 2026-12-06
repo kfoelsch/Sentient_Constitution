@@ -72,7 +72,7 @@ Chapter Six is the constitutional owner of the **functional-independence and sep
 
 *In plain terms: before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) and to [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.*
 
-**Purpose:** Chapter Six keeps the jobs inside a materially binding act apart. A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the independent check, control the official record, or decide the challenge to it. The chapter does this with four seats: ask or act, check, keep the official record, and hear the challenge.
+**Purpose:** Chapter Six keeps the jobs inside a materially binding act apart, using four seats: ask or act, check, keep the official record, and hear the challenge.
 
 **Role:** Chapter Six is the constitutional owner of the functional-independence and separation-of-duties requirement for materially binding acts. Where it sits:
 

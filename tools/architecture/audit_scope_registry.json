@@ -585,6 +585,9 @@
   "chapter-topic-cite-audit": {
    "scope": "corpus"
   },
+  "purpose-echo-audit": {
+   "scope": "corpus"
+  },
   "subarticle-framing-audit": {
    "scope": "corpus"
   },
