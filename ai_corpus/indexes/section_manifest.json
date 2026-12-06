@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T20:02:18+00:00",
+  "generated_at": "2026-12-06T20:34:55+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -318,9 +318,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1797,
+      "total_lines": 1795,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1797,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1795,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":103,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":104,"line_end":452,"anchor":null},
@@ -347,11 +347,11 @@
         {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1409,"line_end":1441,"anchor":null},
         {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1442,"line_end":1474,"anchor":null},
         {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1475,"line_end":1535,"anchor":null},
-        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1536,"line_end":1797,"anchor":null},
-        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1592,"line_end":1682,"anchor":null},
-        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1683,"line_end":1724,"anchor":null},
-        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1725,"line_end":1747,"anchor":null},
-        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1748,"line_end":1797,"anchor":null}
+        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1536,"line_end":1795,"anchor":null},
+        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1592,"line_end":1680,"anchor":null},
+        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1681,"line_end":1722,"anchor":null},
+        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1723,"line_end":1745,"anchor":null},
+        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1746,"line_end":1795,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {

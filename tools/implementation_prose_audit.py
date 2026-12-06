@@ -39,6 +39,14 @@ custody clause by clause.
   files, which belong in the unit's Implementation widget; a rule they carry stays in the body
   as a plain sentence.
 
+* **An enforcement pointer (since move 1338):** a body item labeled "Enforcement:", "Routing:",
+  or "How it is enforced:" (any label ending in one of those) whose only content is that something
+  is enforced, routed, governed, or handled under a section of another binding file ("Fabricated
+  voices and flooding are integrity triggers, enforced under [Subcore 4-B §4 …]"), with no duty
+  word of its own. The owning section already states the rule; the pointer goes in the Trace
+  "Read with, for enforcement" line. An item that states a duty (must, may, shall, cannot, no
+  one, never, only) stays.
+
 Also allowed: a "Worked examples" line. It points to illustrations (CJS-14.105 vignettes and the
 like) that add no rule, and the house style keeps it in the body beside the rule it illustrates.
 
@@ -101,6 +109,13 @@ FILE_ITEM_RE = re.compile(
     r"(?:\*\*)?\[?(?:\*\*)?(?:CJS|CS|CI|CF)-\d+\.\d+(?: §[\d.]+)?(?:\*\*)?\]?(?:\([^)\s]+\))?(?:\*\*)?"
     r"(?: \(\*[^*]+\*\))?(?:, \*[^*]+\*)?(?: field \d+)?[;,.]?(?: and| or)?\s*)+$"
 )
+# A labeled body item that only sends enforcement to another binding section (move 1338).
+ENFORCEMENT_LABEL_RE = re.compile(
+    r"^\s*(?:[-*+] )?\*\*(?:[^*:\n]{0,30}\b)?(?:Enforcement|Routing|How it is enforced)\s*:\*\*\s*(?P<rest>\S.*)$",
+    re.IGNORECASE,
+)
+ENFORCED_UNDER_RE = re.compile(r"\b(?:enforced|routed|governed|handled|route|routes)\s+(?:under|through|by)\s+\[[^\]]+\]\((?:\.\./)?(?:core|subcore)_[^)#]+\.md#", re.IGNORECASE)
+DUTY_WORDS_RE = re.compile(r"\b(?:must|may|shall|cannot|never|only|no one|nobody)\b", re.IGNORECASE)
 INCORPORATION_RE = re.compile(r"\b(?:subject to|scaled to|contrary to|must|may|shall|cannot|comply with|satisfy|meet)\b|\bunder:\s*$", re.IGNORECASE)
 LIST_ITEM_RE = re.compile(r"^\s*[-*+]\s")
 WORKED_EXAMPLES_RE = re.compile(r"^\s*(?:[-*+] )?\*?Worked examples?\b", re.IGNORECASE)
@@ -152,6 +167,10 @@ class Finding:
         elif self.kind == "file-list":
             why = ("a list intro is followed only by implementation documents; list them in the unit's "
                    "Implementation widget or inline line and keep only the rule in the body")
+        elif self.kind == "enforcement-pointer":
+            why = ("a body item labeled 'Enforcement', 'Routing', or 'How it is enforced' only sends the reader to "
+                   "another binding section; put the pointer in the Trace 'Read with, for enforcement' line and keep "
+                   "any duty in the body under a label that names it")
         elif self.kind == "label":
             why = ("a body item labeled 'Implementation…' names an implementation file; list the file in the "
                    "unit's Implementation widget or inline line and keep only the rule in the body")
@@ -247,6 +266,10 @@ def scan_text(rel: str, text: str) -> list[Finding]:
         if items and all(FILE_ITEM_RE.match(item) for item in items):
             findings.append(Finding(rel, idx + 1, "file-list", line.strip()))
             label_rows.add(idx)
+    for idx, line in lines:
+        match = ENFORCEMENT_LABEL_RE.match(line)
+        if match and ENFORCED_UNDER_RE.search(match.group("rest")) and not DUTY_WORDS_RE.search(match.group("rest")):
+            findings.append(Finding(rel, idx + 1, "enforcement-pointer", line.strip()))
     for idx, line in lines:
         if WHERE_LABEL_RE.match(line):
             findings.append(Finding(rel, idx + 1, "where-label", line.strip()))

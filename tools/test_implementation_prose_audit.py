@@ -112,5 +112,18 @@ class ImplementationProseTests(unittest.TestCase):
         body = ("## 5. S\n\nEach record must show:\n\n- who made it, under **CI-6.210** (*Conflict*);\n- when.\n")
         self.assertEqual(kinds(body), [])
 
+    def test_enforcement_item_that_only_points_to_a_subcore_fails(self):
+        link = "[Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_x.md#4-what-a-trigger-sets-off)"
+        body = (f"### Article XX: A\n\n**Enforcement:** Concealed contact is an integrity trigger, enforced under {link}.\n\n"
+                f"- **Enforcement:** Fabricated voices are integrity triggers, enforced under {link}.\n")
+        self.assertEqual(kinds(body), [(3, "enforcement-pointer"), (5, "enforcement-pointer")])
+
+    def test_enforcement_item_with_a_duty_or_no_cross_file_link_passes(self):
+        link = "[Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_x.md#4-what-a-trigger-sets-off)"
+        body = (f"### Article XX: A\n\n- **Enforcement:** No body may judge its own members alone, and cases are routed under {link}.\n"
+                "- **Routing:** a violation is routed under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off).\n"
+                "- **Enforcement:**\n  - a sub-list of rules.\n")
+        self.assertEqual(kinds(body), [])
+
 if __name__ == "__main__":
     unittest.main()
