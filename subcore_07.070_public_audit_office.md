@@ -172,7 +172,11 @@ The office works with the other bodies as follows:
 - **Public trail:** the office keeps its methods, verification calendar, findings, flags, corrections, and referrals open to the public, subject to Chapter Seven §3 (*Information handling and privacy*).
 - **Yearly report:** it reports each year on the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
 
-**Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by the audit office of another adopter, chosen by rotation, or, where none is available, by a panel drawn by lot from qualified auditors with no stake in the office. The office does not choose its auditor, and the findings and its response are published.
+**Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors, and the findings and its response are published. These sentients are left out of the draw:
+
+- anyone with a conflict of interest in the office or its findings;
+- the office's decision-makers and staff, during their term and the cooling-off period of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
+- anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
 
 **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it under Chapter Seven §3 (*Audit and challenge*), before a forum that is not the office and has no stake in the figure. A successful challenge leads to a published correction, and the original stays visible beside it.
 
