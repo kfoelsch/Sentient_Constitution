@@ -340,6 +340,15 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Transparency, Participation, and Accessible Challenge and Service Pathways](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
+- [Resource Stewardship and Incentive Integrity](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
+
+</details>
 <br>
 
 *In plain terms: where the institution's own conduct touches one of the areas a system is checked on when it is implicated, the same evaluation is made on the institution, once.*
@@ -351,12 +360,7 @@ Where an Institution's own conduct implicates a matter covered by [Subcore 8-B �
 - **Assembly, collective organization, and institutional formation:** the matter is tested jointly under the Anti-Segmentation Principle, and not through one framing alone ([Subcore 8-B §5.3 Assembly, Collective Organization, and Institutional Formation](subcore_08.020_system_alignment_certification_evaluation.md#53-assembly-collective-organization-and-institutional-formation)).
 - **Dissent and peaceful protest:** the Institution may not use dissent or protected nonviolent civil disobedience as an adverse input, directly or through proxies ([Subcore 8-B §5.3.1 Dissent and Peaceful Protest](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest)).
 
-The institutional duties themselves are owned by adopted institutional text, including:
-
-- **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
-- **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*);
-- **CI-4.215** (*Resource stewardship and incentive integrity*); and
-- **CI-19.210** (*Remedy systems and institutional redress capacity*).
+The institutional duties themselves are owned by adopted institutional text.
 
 This Chapter cites them and does not restate them. Whether the Institution keeps them in fact is tested under [§4 Whole-Institution Certification Evaluation](#4-whole-institution-certification-evaluation) (item 8). An evaluation already made on a cited System Certification Record is not made again.
 

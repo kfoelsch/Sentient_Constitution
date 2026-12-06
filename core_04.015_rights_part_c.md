@@ -1257,6 +1257,14 @@ This Article sets out the scope of participation weighting, the constraints on i
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Transparency, Participation, and Accessible Challenge and Service Pathways](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+
+</details>
 <br>
 
 *In plain terms: roles must carry real responsibility, not just titles — and anyone facing a material decision gets notice, a real chance to be heard, impartial decision-making, and a way to contest the outcome.*
@@ -1277,10 +1285,6 @@ This Article sets out the floors for internal roles and due process:
   - contest or secondary review, read with [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
   
   Outcomes must remain traceable to stated reasons and to evidence sufficient to support review under **Subcores 3-A to 3-C**.
-- **Institutional routing:** The operating detail for this Article is set out in the institutions corpus:
-  - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) — role taxonomy and accountability-chain implementation;
-  - **CI-16.205** (*Procedure integrity, contestability, and secondary review*) — due-process operational procedures;
-  - **CI-4.205** (*Transparency, Participation, and Accessible Challenge and Service Pathways*) — supporting detail on access to challenge pathways.
 ### Article XV: Non-Capture and Integrity of Office
 
 <details>
@@ -1621,6 +1625,15 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)
+- [Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-panel-formation-disclosure-recusal-and-lawful-bench-constitution)
+- [Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
+
+</details>
 <br>
 
 *In plain terms: **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XVI-D** (*Authentic Voices and System-Mediated Influence*).*
@@ -1650,14 +1663,10 @@ This sub-Article sets out the following floors:
 - **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
 - **Automated, generated, and bulk approach:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 - **Sortition bodies:** Selected members of a sortition body get the strictest level of these floors. Private contact with them about the matter is barred except through the open briefing record, as [Chapter Twenty-One §3.1.2 Sortition Integrity and Anti-Capture Use](core_21.000_governance.md#312-sortition-integrity-and-anti-capture-use) requires. In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**; a member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)).
-- **Enforcement and routing:**
-  - **Integrity triggers:** Concealed influence contact, offers of benefit, and fabricated voices route as integrity triggers under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+- **Enforcement:**
+  - **Integrity triggers:** Concealed influence contact, offers of benefit, and fabricated voices are integrity triggers.
   - **Misconduct path:** Purposeful or reckless flooding with inauthentic voices, and bribery or improper benefit exchange, may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
   - **Integrity-first routing and no self-judging:** The routing and anti-self-judging rules of [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) apply. No body may be the only final forum deciding whether its own members or staff were improperly approached.
-- **Institutional routing:** Detailed rules are governed by:
-  - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
-  - **CJS-3.110 §6** (*integrity assurance and resilience operations*), *Influence-contact and lobbying boundaries*;
-  - for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 
 #### Article XVI-B: Conflicts of Interest, Gifts, and Benefits
 

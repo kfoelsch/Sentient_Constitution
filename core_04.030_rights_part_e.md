@@ -1475,6 +1475,13 @@ This Article sets out the reversibility preference and its guard against delay a
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+
+</details>
 <br>
 
 *In plain terms: **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.*
@@ -1500,7 +1507,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIV** (*Justice After Verified Violation*)](#article-xxiv-justice-after-verified-violation), interpretive review must preserve challenge rights and justice constraints without narrowing those floors.
 
-**Institutional routing:** **[CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) implement composition and conflict controls without substituting for the Rights Floors stated here.
+**Implementation and the Rights Floors:** implementation text carries out composition and conflict controls; it does not substitute for the Rights Floors stated here.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
@@ -1613,6 +1620,13 @@ This Article sets out the floors for independent challenge and secondary review 
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+
+</details>
 <br>
 
 *In plain terms: the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
@@ -1625,7 +1639,6 @@ This Article sets out the independence and external-review floors for Constituti
   - capture indicators;
   - decision quality;
   - Rights-Floor integrity.
-- **Institutional routing:** Detailed appointment pathways, rotation controls, and conflict/recusal procedures for **Constitutional Forum** panels are governed by [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), including interpretive-body composition controls, and **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*).
 
 #### Article XXIX-D: Removal for Cause and Non-Entrenchment
 <details>

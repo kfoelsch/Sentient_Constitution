@@ -31,6 +31,14 @@ custody clause by clause.
   with" line; an item that states custody or a duty keeps its text under a label that names its
   rule.
 
+* **A routing label or a file list (since move 1323):** a body item labeled "Institutional
+  routing:", "Implementation routing:", "Enforcement and routing:" (any label ending in one of
+  those) that names an implementation file in its own line or its sub-items; and a list intro
+  (a line ending in a colon) whose list items are nothing but implementation documents
+  ("**CI-6.210** (*title*);", "for forum panels, **CF-16.410** (*title*)"). Both are lists of
+  files, which belong in the unit's Implementation widget; a rule they carry stays in the body
+  as a plain sentence.
+
 Also allowed: a "Worked examples" line. It points to illustrations (CJS-14.105 vignettes and the
 like) that add no rule, and the house style keeps it in the body beside the rule it illustrates.
 
@@ -82,6 +90,19 @@ WHERE_LABEL_RE = re.compile(
 # "sets out how" or "sets out in full" something (move 1290). "This section sets out how…" is not
 # a pointer and does not match.
 SETS_OUT_RE = re.compile(r"^\s*(?:[-*+] )?\[[^\]]+\]\([^)#][^)]*\)[^.;]{0,120}?\bsets? out (?:in full|how)\b")
+# A body label that routes to implementation files (move 1323): flagged when its block names one.
+ROUTING_LABEL_RE = re.compile(
+    r"^(\s*)(?:[-*+] )?\*\*(?:[^*:\n]{0,30}\b)?(?:Institutional|Implementation|Enforcement and) routing\s*:\*\*",
+    re.IGNORECASE,
+)
+# A list item that only names implementation documents (move 1323).
+FILE_ITEM_RE = re.compile(
+    r"^\s*[-*+]\s+(?:(?:and |or |for [^,*\n]{1,60}, )?"
+    r"(?:\*\*)?\[?(?:\*\*)?(?:CJS|CS|CI|CF)-\d+\.\d+(?: §[\d.]+)?(?:\*\*)?\]?(?:\([^)\s]+\))?(?:\*\*)?"
+    r"(?: \(\*[^*]+\*\))?(?:, \*[^*]+\*)?(?: field \d+)?[;,.]?(?: and| or)?\s*)+$"
+)
+INCORPORATION_RE = re.compile(r"\b(?:subject to|scaled to|contrary to|must|may|shall|cannot|comply with|satisfy|meet)\b|\bunder:\s*$", re.IGNORECASE)
+LIST_ITEM_RE = re.compile(r"^\s*[-*+]\s")
 WORKED_EXAMPLES_RE = re.compile(r"^\s*(?:[-*+] )?\*?Worked examples?\b", re.IGNORECASE)
 CUSTODY_ITEM_RE = re.compile(r"^\s*(?:[-*+] )?\*\*Canonical owner\b", re.IGNORECASE)
 POINTER_RE = re.compile(
@@ -124,6 +145,13 @@ class Finding:
         elif self.kind == "sets-out":
             why = ("a sentence only says another document sets out how something works; put the pointer in "
                    "the Trace 'Read with' line or the Implementation widget")
+        elif self.kind == "routing-label":
+            why = ("a body item labeled '…routing' names an implementation file; list the file in the unit's "
+                   "Implementation widget or inline line and keep only the rule in the body, under a label "
+                   "that names the rule")
+        elif self.kind == "file-list":
+            why = ("a list intro is followed only by implementation documents; list them in the unit's "
+                   "Implementation widget or inline line and keep only the rule in the body")
         elif self.kind == "label":
             why = ("a body item labeled 'Implementation…' names an implementation file; list the file in the "
                    "unit's Implementation widget or inline line and keep only the rule in the body")
@@ -167,6 +195,10 @@ def scan_text(rel: str, text: str) -> list[Finding]:
     label_rows: set[int] = set()
     for pos, (idx, line) in enumerate(lines):
         match = LABEL_RE.match(line)
+        kind = "label"
+        if not match:
+            match = ROUTING_LABEL_RE.match(line)
+            kind = "routing-label"
         if not match:
             continue
         indent = len(match.group(1))
@@ -189,8 +221,32 @@ def scan_text(rel: str, text: str) -> list[Finding]:
             block.append(nxt)
             rows.append(idx2)
         if ID_RE.search(" ".join(block)):
-            findings.append(Finding(rel, idx + 1, "label", line.strip()))
+            findings.append(Finding(rel, idx + 1, kind, line.strip()))
             label_rows.update(rows)
+    for pos, (idx, line) in enumerate(lines):
+        if idx in label_rows or not line.rstrip().endswith((":", ":**")) or WHERE_LABEL_RE.match(line):
+            continue
+        indent = _indent(line)
+        items: list[str] = []
+        for _idx2, nxt in lines[pos + 1:]:
+            if not nxt.strip():
+                if items:
+                    break
+                continue
+            if not LIST_ITEM_RE.match(nxt):
+                break
+            if _indent(nxt) < indent or (_indent(nxt) == indent and LIST_ITEM_RE.match(line)):
+                break
+            if items and _indent(nxt) != _indent(items[0]):
+                if _indent(nxt) < _indent(items[0]):
+                    break
+                continue  # deeper sub-items are read with their parent
+            items.append(nxt)
+        if INCORPORATION_RE.search(line):
+            continue  # "subject to …", "… under:", "must meet:": the list is the object of a rule
+        if items and all(FILE_ITEM_RE.match(item) for item in items):
+            findings.append(Finding(rel, idx + 1, "file-list", line.strip()))
+            label_rows.add(idx)
     for idx, line in lines:
         if WHERE_LABEL_RE.match(line):
             findings.append(Finding(rel, idx + 1, "where-label", line.strip()))

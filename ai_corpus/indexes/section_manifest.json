@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T08:31:24+00:00",
+  "generated_at": "2026-12-06T08:45:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -242,9 +242,9 @@
       ]
     },
     "core_04.000_rights_part_a.md": {
-      "total_lines": 1578,
+      "total_lines": 1586,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1578,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1586,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":30,"line_end":72,"anchor":null},
         {"header":"2. Why the Rights Floor Exists","level":3,"line_start":73,"line_end":269,"anchor":"#2-why-the-rights-floor-exists"},
         {"header":"2.1 Practical Enforcement","level":4,"line_start":164,"line_end":223,"anchor":null},
@@ -266,20 +266,20 @@
         {"header":"Article II-D: Post-Sale Access and Subscription Integrity","level":4,"line_start":693,"line_end":725,"anchor":null},
         {"header":"Article II-E: Data Handling and Network Dependency","level":4,"line_start":726,"line_end":797,"anchor":"#article-ii-e-info-sphere-dependency-continuity-and-operator-non-viability"},
         {"header":"Article II-F: Continuity and Operator Shutdown","level":4,"line_start":798,"line_end":854,"anchor":null},
-        {"header":"Article III: Survival and Essential Access","level":3,"line_start":855,"line_end":1226,"anchor":null},
+        {"header":"Article III: Survival and Essential Access","level":3,"line_start":855,"line_end":1234,"anchor":null},
         {"header":"Article III-A: Survival","level":4,"line_start":907,"line_end":953,"anchor":null},
-        {"header":"Article III-B: Bodily-Maintenance and Healthcare Access","level":4,"line_start":954,"line_end":1009,"anchor":null},
-        {"header":"Article III-C: Labor and Economic Floor","level":4,"line_start":1010,"line_end":1092,"anchor":null},
-        {"header":"Article III-D: Safe Working Conditions","level":4,"line_start":1093,"line_end":1137,"anchor":null},
-        {"header":"Article III-E: Rest and Recuperation","level":4,"line_start":1138,"line_end":1168,"anchor":null},
-        {"header":"Article III-F: Safe Products and Health Information","level":4,"line_start":1169,"line_end":1226,"anchor":null},
-        {"header":"Article IV: Right to Sentient-Centered Education","level":3,"line_start":1227,"line_end":1406,"anchor":null},
-        {"header":"Article IV-A: Equal Educational Access","level":4,"line_start":1294,"line_end":1332,"anchor":null},
-        {"header":"Article IV-B: Capability-Building Education Right","level":4,"line_start":1333,"line_end":1371,"anchor":null},
-        {"header":"Article IV-C: Lifelong and Adaptive Learning and Contestability","level":4,"line_start":1372,"line_end":1406,"anchor":null},
-        {"header":"Article V: Resource Allocation, Dependencies, and Ecosystem Funding","level":3,"line_start":1407,"line_end":1578,"anchor":null},
-        {"header":"Article V-A: Dependency Mapping and Resource-Flow Transparency","level":4,"line_start":1456,"line_end":1511,"anchor":null},
-        {"header":"Article V-B: Cross-System Fairness and Sustainability","level":4,"line_start":1512,"line_end":1578,"anchor":null}
+        {"header":"Article III-B: Bodily-Maintenance and Healthcare Access","level":4,"line_start":954,"line_end":1011,"anchor":null},
+        {"header":"Article III-C: Labor and Economic Floor","level":4,"line_start":1012,"line_end":1094,"anchor":null},
+        {"header":"Article III-D: Safe Working Conditions","level":4,"line_start":1095,"line_end":1142,"anchor":null},
+        {"header":"Article III-E: Rest and Recuperation","level":4,"line_start":1143,"line_end":1173,"anchor":null},
+        {"header":"Article III-F: Safe Products and Health Information","level":4,"line_start":1174,"line_end":1234,"anchor":null},
+        {"header":"Article IV: Right to Sentient-Centered Education","level":3,"line_start":1235,"line_end":1414,"anchor":null},
+        {"header":"Article IV-A: Equal Educational Access","level":4,"line_start":1302,"line_end":1340,"anchor":null},
+        {"header":"Article IV-B: Capability-Building Education Right","level":4,"line_start":1341,"line_end":1379,"anchor":null},
+        {"header":"Article IV-C: Lifelong and Adaptive Learning and Contestability","level":4,"line_start":1380,"line_end":1414,"anchor":null},
+        {"header":"Article V: Resource Allocation, Dependencies, and Ecosystem Funding","level":3,"line_start":1415,"line_end":1586,"anchor":null},
+        {"header":"Article V-A: Dependency Mapping and Resource-Flow Transparency","level":4,"line_start":1464,"line_end":1519,"anchor":null},
+        {"header":"Article V-B: Cross-System Fairness and Sustainability","level":4,"line_start":1520,"line_end":1586,"anchor":null}
       ]
     },
     "core_04.010_rights_part_b.md": {
@@ -318,9 +318,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1759,
+      "total_lines": 1768,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1759,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1768,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":103,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":104,"line_end":452,"anchor":null},
@@ -338,20 +338,20 @@
         {"header":"Article XIII-B: Institutional Formation and Business Creation","level":4,"line_start":850,"line_end":979,"anchor":null},
         {"header":"Article XIII-C: Recertification for New Material Authority","level":4,"line_start":980,"line_end":1035,"anchor":"#what-a-gate-leaves-open"},
         {"header":"Article XIII-D: Practice Licenses and Practice Clearances","level":4,"line_start":1036,"line_end":1087,"anchor":null},
-        {"header":"Article XIV: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":1088,"line_end":1283,"anchor":null},
+        {"header":"Article XIV: Stakeholder System Participation, Representation, and Due Process","level":3,"line_start":1088,"line_end":1287,"anchor":null},
         {"header":"Article XIV-A: Stakeholder System Participation and Representation","level":4,"line_start":1143,"line_end":1196,"anchor":null},
         {"header":"Article XIV-B: Weighted Participation and Anti-Token Constraints","level":4,"line_start":1197,"line_end":1241,"anchor":null},
-        {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1242,"line_end":1283,"anchor":null},
-        {"header":"Article XV: Non-Capture and Integrity of Office","level":3,"line_start":1284,"line_end":1527,"anchor":null},
-        {"header":"Article XV-A: Non-Capture Structure","level":4,"line_start":1341,"line_end":1403,"anchor":null},
-        {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1404,"line_end":1435,"anchor":null},
-        {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1436,"line_end":1466,"anchor":null},
-        {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1467,"line_end":1527,"anchor":null},
-        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1528,"line_end":1759,"anchor":null},
-        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1584,"line_end":1661,"anchor":null},
-        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1662,"line_end":1692,"anchor":null},
-        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1693,"line_end":1715,"anchor":null},
-        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1716,"line_end":1759,"anchor":null}
+        {"header":"Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements","level":4,"line_start":1242,"line_end":1287,"anchor":null},
+        {"header":"Article XV: Non-Capture and Integrity of Office","level":3,"line_start":1288,"line_end":1531,"anchor":null},
+        {"header":"Article XV-A: Non-Capture Structure","level":4,"line_start":1345,"line_end":1407,"anchor":null},
+        {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1408,"line_end":1439,"anchor":null},
+        {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1440,"line_end":1470,"anchor":null},
+        {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1471,"line_end":1531,"anchor":null},
+        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1532,"line_end":1768,"anchor":null},
+        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1588,"line_end":1670,"anchor":null},
+        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1671,"line_end":1701,"anchor":null},
+        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1702,"line_end":1724,"anchor":null},
+        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1725,"line_end":1768,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
@@ -396,9 +396,9 @@
       ]
     },
     "core_04.030_rights_part_e.md": {
-      "total_lines": 1660,
+      "total_lines": 1673,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1660,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1673,"anchor":null},
         {"header":"Part E: Standing, Justice, Interoperability, Movement and Refuge, Comprehensibility, Root-Cause Review, and Constitutional Interpretation","level":3,"line_start":18,"line_end":23,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":93,"anchor":null},
         {"header":"Article XXIII: Standing and Participation Status","level":3,"line_start":94,"line_end":455,"anchor":"#article-xxiii-standing-and-participation-status"},
@@ -426,11 +426,11 @@
         {"header":"Article XXVIII: Root Cause Analysis and Adaptive Response","level":3,"line_start":1288,"line_end":1445,"anchor":"#article-xxviii-root-cause-analysis-and-adaptive-response"},
         {"header":"Article XXVIII-A: Diagnostic Rigor and Causal Attribution","level":4,"line_start":1372,"line_end":1409,"anchor":null},
         {"header":"Article XXVIII-B: Auditability, Challenge, and Reversibility Preference","level":4,"line_start":1410,"line_end":1445,"anchor":null},
-        {"header":"Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards","level":3,"line_start":1446,"line_end":1660,"anchor":"#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards"},
-        {"header":"Article XXIX-A: Bounded Interpretive Mandate and Public Reasons","level":4,"line_start":1515,"line_end":1564,"anchor":null},
-        {"header":"Article XXIX-B: Challenge Rights and Independent Review","level":4,"line_start":1565,"line_end":1592,"anchor":null},
-        {"header":"Article XXIX-C: Constitutional Forum Independence and External Review","level":4,"line_start":1593,"line_end":1629,"anchor":null},
-        {"header":"Article XXIX-D: Removal for Cause and Non-Entrenchment","level":4,"line_start":1630,"line_end":1660,"anchor":null}
+        {"header":"Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards","level":3,"line_start":1446,"line_end":1673,"anchor":"#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards"},
+        {"header":"Article XXIX-A: Bounded Interpretive Mandate and Public Reasons","level":4,"line_start":1522,"line_end":1571,"anchor":null},
+        {"header":"Article XXIX-B: Challenge Rights and Independent Review","level":4,"line_start":1572,"line_end":1599,"anchor":null},
+        {"header":"Article XXIX-C: Constitutional Forum Independence and External Review","level":4,"line_start":1600,"line_end":1642,"anchor":null},
+        {"header":"Article XXIX-D: Removal for Cause and Non-Entrenchment","level":4,"line_start":1643,"line_end":1673,"anchor":null}
       ]
     },
     "core_04.040_rights_part_f.md": {
@@ -1975,9 +1975,9 @@
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
-      "total_lines": 394,
+      "total_lines": 398,
       "sections": [
-        {"header":"SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION","level":1,"line_start":1,"line_end":394,"anchor":null},
+        {"header":"SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION","level":1,"line_start":1,"line_end":398,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":64,"line_end":112,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Institutional Alignment Certification Exists","level":3,"line_start":113,"line_end":231,"anchor":"#2-why-institutional-alignment-certification-exists"},
         {"header":"2.1 Who Is Certified","level":4,"line_start":170,"line_end":191,"anchor":"#21-who-is-certified"},
@@ -1987,8 +1987,8 @@
         {"header":"3.1 Institution Class","level":4,"line_start":257,"line_end":269,"anchor":"#31-institution-class"},
         {"header":"3.2 Scaling by Class","level":4,"line_start":270,"line_end":281,"anchor":"#32-scaling-by-class"},
         {"header":"4. Whole-Institution Certification Evaluation","level":3,"line_start":282,"line_end":326,"anchor":"#4-whole-institution-certification-evaluation"},
-        {"header":"5. Evaluations Where Implicated","level":3,"line_start":327,"line_end":364,"anchor":"#5-evaluations-where-implicated"},
-        {"header":"6. Rights-Floor and Domain Evaluations","level":3,"line_start":365,"line_end":394,"anchor":"#6-rights-floor-and-domain-evaluations"}
+        {"header":"5. Evaluations Where Implicated","level":3,"line_start":327,"line_end":368,"anchor":"#5-evaluations-where-implicated"},
+        {"header":"6. Rights-Floor and Domain Evaluations","level":3,"line_start":369,"line_end":398,"anchor":"#6-rights-floor-and-domain-evaluations"}
       ]
     },
     "subcore_09.030_institutional_certification_seats_sequence_readiness.md": {
@@ -2481,15 +2481,15 @@
       ]
     },
     "subcore_21.060_binding_collective_choice.md": {
-      "total_lines": 139,
+      "total_lines": 145,
       "sections": [
-        {"header":"SUBCORE 21-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":139,"anchor":"#subcore-21-f-binding-collective-choice"},
+        {"header":"SUBCORE 21-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":145,"anchor":"#subcore-21-f-binding-collective-choice"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":29,"anchor":null},
         {"header":"2. Why Binding Collective Choice Is the Same for Every Adopter","level":3,"line_start":30,"line_end":51,"anchor":null},
         {"header":"3. Records, Gates, and Method Neutrality","level":3,"line_start":52,"line_end":84,"anchor":"#3-records-gates-and-method-neutrality"},
         {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":85,"line_end":101,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
-        {"header":"5. Charter Pointer Rule","level":3,"line_start":102,"line_end":117,"anchor":"#5-charter-pointer-rule"},
-        {"header":"6. Related Rules Elsewhere","level":3,"line_start":118,"line_end":139,"anchor":"#6-related-rules-elsewhere"}
+        {"header":"5. Charter Pointer Rule","level":3,"line_start":102,"line_end":123,"anchor":"#5-charter-pointer-rule"},
+        {"header":"6. Related Rules Elsewhere","level":3,"line_start":124,"line_end":145,"anchor":"#6-related-rules-elsewhere"}
       ]
     },
     "subcore_22.010_non_regression_determinations.md": {
