@@ -1345,7 +1345,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - Upstream: Principles: Chapter Two
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
-  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), including [§17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal).
 - Read with:
   - [System Capture](subcore_03.075_band_continuity.md#system-capture);
   - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture);
@@ -1400,11 +1400,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 
 **Disclosure and recusal:**
 
-- **Ongoing disclosure and recusal:** Members and panelists must disclose material affiliations, dependencies, and conflicts on an ongoing basis. **Recusal** must be available where impartiality is materially compromised.
-- **Disclosures audited:** Disclosures are checked by random audit and by pinpointed audit on a published trigger, carried out by the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) under [Subcore 4-B §6 Disclosure Audits](subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits). What an audit finds goes to an **Integrity** forum, which decides recusal and its consequences.
-- **Apparent conflicts, gifts, and approach:** Apparent conflicts and gifts are governed by [Article XV-E](#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); approach by interested parties and post-service conflicts by [Article XV-D](#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
-- **No self-judging:** No body may be the only final forum deciding whether its own member should have stepped aside.
-- **Recusal failures:** A verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct**, and is routed to **Integrity** forums first, under [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing).
+- **Principle applied:** [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) applies in full to every covered body and its members and panelists: ongoing disclosure, recusal, disclosures audited by the Public Audit Office with an **Integrity** forum deciding, no self-judging, and the routing of recusal failures.
 
 #### Article XV-B: Procedural Integrity and External Review
 <details>

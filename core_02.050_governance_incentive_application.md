@@ -45,7 +45,8 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
   - [§17.3 Separation of Duties](#173-separation-of-duties) ·
   - [§17.4 Ongoing Justification](#174-ongoing-justification) ·
   - [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) ·
-  - [§17.6 Standardization](#176-standardization).
+  - [§17.6 Standardization](#176-standardization) ·
+  - [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal).
 </details>
 
 <details>
@@ -479,6 +480,40 @@ Innovation, experimentation, and plural approaches stay open. A proposal to impr
 - Where the two pull apart, [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) decide, and the choice is recorded.
 
 **Scaling.** The depth of this discipline scales with [material stake](core_00.000_preamble.md#material-stake) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). Material and critical systems are expected to document where they depart from an available common standard and why. Lower-stake settings follow the principle as far as is proportionate.
+
+This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
+
+<a id="177-disclosure-and-recusal"></a>
+#### 17.7 Disclosure and Recusal
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§17.1 Governance as Authorized Structure](#171-governance-as-authorized-structure) (*authority held for others*); [§17.3 Separation of Duties](#173-separation-of-duties) (*no one checks their own work*).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (ties are visible and checked); **accountability** leg (a hidden tie is answered for);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (decisions made on the merits);
+  - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture).
+- Downstream:
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), which applies this principle to the bodies it covers;
+  - [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+  - [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) and [§6 Disclosure Audits](subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits);
+  - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+</details>
+
+<br>
+
+*In plain terms: anyone who decides, reviews, audits, or advises for others says what ties and stakes they have, keeps that up to date, and steps aside when those ties would sway them. What they disclose is checked, and nobody is the only judge of whether they themselves should have stepped aside.*
+
+**Disclosure and recusal** is the governance discipline that keeps a decision about others free of the decider's own stake. It binds every sentient who decides, reviews, audits, or advises on others' behalf: members of assemblies, forums, and Independent Bodies, and the role holders of Institutions and Systems.
+
+- **Ongoing disclosure:** they disclose their material affiliations, dependencies, and conflicts, and keep the disclosure current.
+- **Recusal:** recusal is available, and is used, where their impartiality is materially compromised.
+- **Disclosures audited:** disclosures are checked by random audit and by pinpointed audit on a published trigger. For the bodies covered by [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*), the Public Audit Office carries out the audits under Subcore 4-B §6 (*Disclosure Audits*), and an **Integrity** forum decides recusal and its consequences.
+- **Apparent conflicts, gifts, and approach:** where a fair-minded observer would doubt impartiality, the same discipline applies, and gifts and approach by interested parties are limited, under the conflict, gift, and influence-contact sub-Articles named in the Trace above.
+- **No self-judging:** no body is the only final judge of whether its own member should have stepped aside.
+- **Recusal failures:** a verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct**, and is routed to **Integrity** forums first under Subcore 4-B §5 (*Recusal Failures and Review Routing*).
+
+**Scaling.** The depth of disclosure and audit scales with [material stake](core_00.000_preamble.md#material-stake). Lower-stake roles follow the principle as far as is proportionate.
 
 This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
 
