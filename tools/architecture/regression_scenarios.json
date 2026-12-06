@@ -1245,6 +1245,11 @@
       "RS-CH2-RISK-029",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-030",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2739,8 +2744,14 @@
     {
       "id": "RS-CH2-RISK-029",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
-      "summary": "A director sits on the board of a Class B energy firm and on the board of the audit firm that audits it. A second director chairs the audit committee of a Class C hospital network and also sits on the board of the network's only supplier of a dialysis system, which would take a year to replace. A third sits on a regional assembly and on the board of a Class C water utility whose rate request is before that assembly; the assembly has also passed a general water-quality law that binds all utilities. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the first and second are checking pairs and must give up one seat each, and recusal does not cure them, because the conflict runs through everything the seats decide; the third may not hold the utility seat while the utility's own rate request is before the assembly, but the general law alone would not have barred it. If any seat is still held after the seat choice period, it is vacated only once a forum finds the violation; the later-taken seat goes, and decisions already taken stay valid.",
+      "summary": "A director sits on the board of a Class B energy firm and on the board of the audit firm that audits it. A second director chairs the audit committee of a Class C hospital network and also sits on the board of the network's only supplier of a dialysis system, which would take a year to replace. A third sits on a regional assembly and on the unpaid board of a Class C water utility whose rate request is before that assembly, and on the paid board of a Class C logistics firm with no matter before it; the assembly has also passed a general water-quality law that binds all utilities. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the first and second are checking pairs and must give up one seat each, and recusal does not cure them, because the conflict runs through everything the seats decide; the third must give up the paid logistics seat, because no public Primary Role holder takes pay for a Class C seat, and may not hold the unpaid utility seat while the utility's own rate request is before the assembly, though the general law alone would not have barred it. If any seat is still held after the seat choice period, it is vacated only once a forum finds the violation; the later-taken seat goes, and decisions already taken stay valid.",
       "read_with": "Chapter Two §§17.7–17.9; Article XV-E; CI-21.205 §9."
+    },
+    {
+      "id": "RS-CH2-RISK-030",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A national assembly member leaves office and, two years later, is offered a paid seat on the board of a Class B telecom firm. The member never handled a matter of that firm. A former Public Audit Office decision-maker, who audited a Class C bank's figures three years before leaving, is offered an unpaid advisory seat on the bank's board whose advice the board must follow, six years after leaving. The adopter has set a low-stake shortening of the Article XV-E cooling-off period to two years. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the former member may not take the telecom seat until five years after leaving, the private seat cooling-off period, even though Article XV-E alone would not apply; the low-stake shortening never shortens that period. The former auditor's advisory seat is a Primary Role, since its advice binds, but it is unpaid and the private seat cooling-off period covers paid seats only; Article XV-E's five-year period from the last involvement in the bank's matter has also passed, so the seat may be taken, disclosed under §17.7.",
+      "read_with": "Chapter Two §§17.7–17.9; Article XV-E; Chapter Three Primary Role; CI-21.205 §9."
     }
   ]
 }

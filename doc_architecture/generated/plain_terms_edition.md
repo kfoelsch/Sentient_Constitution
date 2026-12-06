@@ -926,7 +926,7 @@ one sentient may hold a seat with real power over others in only one public inst
 
 ##### 17.9 Private Primary Roles
 
-in large private institutions, one sentient may not hold seats with real power in two rivals, in a firm and in whoever checks it, or in more than four such institutions at once, only one of them as an executive. Someone holding a public seat may not hold a private seat in an institution whose own matters come before that public body. Owning shares, working, volunteering, and sitting on the boards of smaller institutions are not limited.
+in large private institutions, one sentient may not hold seats with real power in two rivals, in a firm and in whoever checks it, or in more than four such institutions at once, only one of them as an executive. Someone holding a public seat with real power may not take pay for a seat in any large private institution, and may not sit unpaid in one whose own matters come before that public body. After leaving the public seat, they wait out the private seat cooling-off period of five years from the day they left before taking a paid seat in one. Owning shares, working, volunteering, and sitting on the boards of smaller institutions are not limited.
 
 [Source](../../core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
