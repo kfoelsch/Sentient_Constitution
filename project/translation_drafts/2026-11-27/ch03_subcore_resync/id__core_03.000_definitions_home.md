@@ -162,6 +162,21 @@ Catatan itu tidak mengulangi aturan ini, karena aturan ini sudah berlaku bagi se
 
 Definisi yang termasuk dalam klaster dependen tetap terikat oleh klaster itu, sekalipun diberi label Mandiri atau Semi-Mandiri. Ketika klaster berlaku, semua anggotanya harus dipenuhi bersama dalam seluruh konteks dunia nyata sistem. Tidak satu pun anggota boleh dipisahkan, diberi label ulang, atau diterapkan sendiri dengan cara yang mengubah apakah sistem mematuhi aturan.
 
+
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### Tambahan staging — §5 Cara Kerja Definisi dan Pembuktian
+
+*Dalam bahasa sederhana: suatu kata dalam Konstitusi ini harus memiliki arti yang dapat diperiksa; tidak seorang pun boleh menang dengan mempertahankan kata itu sambil menghindari tujuannya; dan siapa pun yang menyatakan patuh harus membuktikannya. Aturan lengkapnya terdapat dalam tiga berkas subcore bab ini.*
+
+Jaminan ini berlaku bagi setiap definisi dan setiap klaim kepatuhan menurut Konstitusi ini:
+
+- **Setiap definisi dapat diperiksa:** setiap definisi menyatakan apa istilah itu, bagaimana ia diukur, bagaimana ia dinilai, dan apa yang harus benar dalam praktik; keempat bagian itu harus dipenuhi dalam sistem sebagaimana benar-benar berjalan ([Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), *Struktur Definisi*).
+- **Tidak boleh menang dengan mengelak:** mempertahankan kata-kata definisi sambil menggagalkan tujuannya — dengan mempersempit penerapannya, memecah suatu bahaya menjadi bagian-bagian terlalu kecil untuk dihitung, atau menguji hanya di tempat masalah tidak ada — berarti gagal memenuhi definisi itu ([Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), *Integritas Definisi*).
+- **Pihak yang mengklaim kepatuhan membuktikannya:** beban pembuktian berada pada pihak yang mengklaim patuh, bukan pada sentien yang terdampak; buktinya harus dapat ditelusuri, terbuka untuk diperiksa, dan dapat diuji pihak lain, sekalipun keamanan membatasi bagaimana atau kapan bukti ditampilkan ([Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification), *Beban Pembuktian, Ketertelusuran, dan Verifikasi*).
+
+Setiap berkas subcore memuat aturan lengkapnya. Tidak satu pun boleh mempersempit ketentuan pada bagian ini.
+
 <a id="chapter-five-foundational-definitions"></a>
 # BAB LIMA: DEFINISI FONDASIONAL
 

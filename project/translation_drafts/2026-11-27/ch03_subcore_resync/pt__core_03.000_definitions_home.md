@@ -160,6 +160,22 @@ A nota não repete esta regra, pois ela já se aplica a todos os agrupamentos.
 
 Uma definição que pertença a um agrupamento dependente continua vinculada a ele, mesmo que seja rotulada como Independente ou Semindependente. Quando o agrupamento se aplicar, todos os seus membros deverão ser cumpridos em conjunto, no contexto integral do mundo real do sistema. Nenhum membro poderá ser separado, rotulado de novo ou aplicado isoladamente de modo a alterar a conformidade do sistema.
 
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### Adição de staging — §5 Como as definições e a prova funcionam
+
+*Em termos simples: uma palavra nesta Constituição deve ter um significado que possa ser verificado; ninguém pode vencer mantendo a palavra e frustrando seu propósito; e quem afirma estar em conformidade deve prová-la. As regras completas estão nos três arquivos de subcore deste capítulo.*
+
+Estas garantias valem para toda definição e toda afirmação de conformidade nos termos desta Constituição:
+
+- **Toda definição pode ser verificada:** cada definição diz o que o termo significa, como é medido, como é avaliado e o que deve ocorrer na prática; os quatro componentes devem ser cumpridos no funcionamento real do sistema ([Subcore 3-A](../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), *Estrutura das Definições*).
+- **Não se vence por evasão:** conservar as palavras de uma definição enquanto se frustra seu propósito — restringindo onde ela se aplica, dividindo um dano em partes pequenas demais para contar ou testando apenas onde o problema não existe — é descumpri-la ([Subcore 3-B](../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), *Integridade das Definições*).
+- **Quem afirma conformidade deve prová-la:** o ônus da prova recai sobre quem afirma estar em conformidade, não sobre o sentiente afetado; a prova deve ser rastreável, aberta à inspeção e verificável por outras pessoas, mesmo quando a segurança limita como ou quando ela é mostrada ([Subcore 3-C](../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification), *Ônus da Prova, Rastreabilidade e Verificação*).
+
+Cada arquivo de subcore contém a regra completa. Nenhum deles pode restringir uma regra desta seção.
+
+---
+
 <a id="chapter-five-foundational-definitions"></a>
 # CAPÍTULO CINCO: DEFINIÇÕES FUNDACIONAIS
 

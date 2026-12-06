@@ -162,6 +162,21 @@ Draft provenance
 
 依存クラスターに属する定義は、独立または半独立と表示されていても、そのクラスターに拘束されたままです。クラスターが適用されるときは、システムの現実世界での全体的な文脈の中で、その構成員すべてを一緒に満たさなければなりません。遵守の有無が変わるような方法で、構成員を切り離したり、ラベルを付け替えたり、単独で適用したりしてはなりません。
 
+
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### ステージング追加 — §5 定義と立証の働き
+
+*平易に言えば：この憲法の言葉には、点検できる意味がなければならない。言葉を残したままその目的をかわして勝つ者がいてはならない。そして、遵守を主張する者はそれを立証しなければならない。詳細な規則は本章の三つのサブコア・ファイルにある。*
+
+この保障は、この憲法のすべての定義とすべての遵守主張に適用される：
+
+- **すべての定義は点検可能である：** 各定義は、その用語が何か、どう測定されるか、どう評価されるか、実務で何が成り立たなければならないかを示す。実際に稼働するシステムについて、この四つすべてが満たされなければならない（[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)、*定義構造*）。
+- **回避して勝つことはできない：** 定義の言葉を保ちながら目的を損なうこと — 適用範囲を狭める、害を数えられないほど小さな断片に分ける、または問題がない場所だけで検査すること — は、その定義を満たさないことである（[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)、*定義の誠実性*）。
+- **遵守を主張する者が立証する：** 立証責任は、影響を受ける感知者ではなく、遵守を主張する者にある。証明は追跡可能で、実務上点検でき、他者も検証できなければならない。セキュリティが開示の方法または時期を制限する場合も同じである（[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)、*立証責任、追跡可能性、検証*）。
+
+各サブコア・ファイルが完全な規則を定める。いずれも本節の要件を狭めてはならない。
+
 <a id="chapter-five-foundational-definitions"></a>
 # 第五章：基礎定義
 

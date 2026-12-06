@@ -158,6 +158,22 @@ Draft provenance
 
 ---
 
+<!-- Staging addition: translation of pinned current source §5. Source: core_03.000_definitions_home.md#5-how-definitions-and-proof-work; base commit da1576d8d; SHA-256 c7305c4f280f6f95944fb031b8dcb950255ceaea1c01fe52cf36ad42f625f418. AI-assisted; partial; unintegrated; unreviewed; not ready for synchronization. Preserve separately from the legacy body. -->
+<a id="5-how-definitions-and-proof-work"></a>
+### 스테이징 추가 — §5 정의와 증명은 어떻게 작동하는가
+
+*쉽게 말해: 이 헌법의 단어는 확인할 수 있는 의미를 가져야 하고, 누구도 그 단어를 유지하면서 그 취지를 피할 수 없으며, 준수한다고 말하는 자는 이를 입증해야 한다. 전체 규칙은 이 장의 세 하위 코어 파일에 있다.*
+
+이 헌법에 따른 모든 정의와 준수 주장에는 다음 보장이 적용된다.
+
+- **모든 정의는 확인할 수 있다:** 각 정의는 용어가 무엇인지, 어떻게 측정되는지, 어떻게 평가되는지, 실제로 무엇이 성립해야 하는지를 말하며, 실제 운영되는 시스템에서 네 부분 모두 충족되어야 한다 ([Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), *정의 구조*).
+- **회피로 이길 수 없다:** 정의의 문구는 유지하면서 그 취지를 무력화하는 것—적용 범위를 좁히거나, 피해를 너무 작은 조각으로 나누거나, 문제가 없는 곳에서만 시험하는 것—은 그 정의를 충족하지 못하는 것이다 ([Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), *정의 무결성*).
+- **준수를 주장하는 자가 입증한다:** 입증 책임은 준수한다고 주장하는 자에게 있고 영향을 받는 감지자에게 있지 않다. 보안이 공개 방식이나 시점을 제한하더라도, 증거는 추적 가능하고, 실제로 검사할 수 있도록 공개되며, 다른 이들이 확인할 수 있어야 한다 ([Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification), *입증 책임, 추적 가능성 및 검증*).
+
+각 하위 코어 파일은 전체 규칙을 제시한다. 어느 파일도 이 절의 기준을 좁혀서는 안 된다.
+
+---
+
 # 제5장: 기초 정의
 
 <details>
