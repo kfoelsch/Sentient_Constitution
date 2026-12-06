@@ -1603,6 +1603,10 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
   - [Chapter Twenty-One §3.2](core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (21.000 §3.2)(*Eligibility, Contested Selection, and Democratic Minimums*).
+- Read with, for enforcement:
+  - integrity triggers: [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_gifts_funding.md#3-integrity-trigger-categories);
+  - misconduct: [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5), verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets **Subcores 3-A to 3-C**;
+  - no self-judging: [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing).
 - Aims, as framed for the whole of [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*):
   - Flourishing — an open way to be heard for those without money, staff, or tools; decisions rest on the open Forum Case Record, not private access.
   - Continuity — resistance to quiet influence through private access, offers of benefit, later jobs, faked support, or automation at scale.
@@ -1673,8 +1677,8 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 **Enforcement:**
 
 - **Integrity triggers:** Concealed influence contact, offers of benefit, and fabricated voices are integrity triggers.
-- **Misconduct path:** Purposeful or reckless flooding with inauthentic voices, and bribery or improper benefit exchange, may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
-- **Integrity-first routing and no self-judging:** The routing and anti-self-judging rules of [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) apply. No body may be the only final forum deciding whether its own members or staff were improperly approached.
+- **Misconduct:** Purposeful or reckless flooding with inauthentic voices, and bribery or improper benefit exchange, may be alleged as **anti-constitutional misconduct** under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*).
+- **No self-judging:** No body may be the only final forum deciding whether its own members or staff were improperly approached.
 
 #### Article XVI-B: Conflicts of Interest, Gifts, and Benefits
 

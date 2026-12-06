@@ -53,7 +53,7 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 ### 3. Integrity Trigger Categories
 
-*In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, procurement capture, and the rest — so training, control maps, and routing stay consistent. Shared cross-layer routing is governed by **CJS-3.110 §6** (*integrity assurance and resilience operations*); Standing Records and measurement remain in **Chapter Fourteen** and **Subcore 10-D**; **Chapter Twenty** owns the separate misconduct designation.*
+*In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, procurement capture, and the rest — so training, control maps, and routing stay consistent. Shared cross-layer routing is governed by **CJS-3.110 §6** (*integrity assurance and resilience operations*). Standing Records, measurement, and the separate misconduct designation are handled in their own chapters.*
 
 These are the integrity trigger categories every institution uses in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*). Apply **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) **Integrity-trigger routing chain** for shared cross-layer traceability.
 
@@ -120,11 +120,18 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 *In plain terms: when a member should have stepped aside and did not, the case goes first to an Integrity Forum, never only to the member's own body. When an Integrity Forum's own integrity is in question, its outside review goes elsewhere.*
 
-These rules carry [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*):
+These rules carry:
 
-- **Misconduct path:** A verified **failure to recuse** while **impartiality was materially compromised** may be alleged as **anti-constitutional misconduct** under **Chapter Twenty** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Twenty** criteria set.
+- [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+- [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
+- the no-self-judging floor of [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+
+The rules are as follows:
+
+- **Misconduct path:** A verified **failure to recuse** while **impartiality was materially compromised** may be alleged as **anti-constitutional misconduct** under **Chapter Fourteen** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen** criteria set.
 - **Integrity-first routing:** If the dispute is mainly about that recusal failure, or about a final serious misconduct finding that comes from it, it goes to **Integrity** forums first under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), using the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
 - **No self-judging:** No body may be the only final forum deciding whether its own member should have stepped aside.
+- **Improper approach:** The integrity-first routing above and the backup routing below also apply when the dispute is mainly about whether members or staff of a covered body were improperly approached under [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and no body may be the only final forum deciding that question about its own members or staff.
 - **Backup routing for external review:** Where the integrity of an **Integrity** forum is itself materially at issue, its required external review follows the backup routing of Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*), without narrowing the duty to review.
 
 <a id="6-disclosure-audits"></a>

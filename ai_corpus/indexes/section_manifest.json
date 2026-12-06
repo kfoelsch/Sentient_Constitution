@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T09:19:40+00:00",
+  "generated_at": "2026-12-06T09:30:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -318,9 +318,9 @@
       ]
     },
     "core_04.015_rights_part_c.md": {
-      "total_lines": 1776,
+      "total_lines": 1780,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1776,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1780,"anchor":null},
         {"header":"Part C: Expression, Association, and Institutions","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":103,"anchor":null},
         {"header":"Article XI: Conscience, Expression, Silence, and Press","level":3,"line_start":104,"line_end":452,"anchor":null},
@@ -347,11 +347,11 @@
         {"header":"Article XV-B: Procedural Integrity and External Review","level":4,"line_start":1408,"line_end":1439,"anchor":null},
         {"header":"Article XV-C: Removal for Cause and Revalidation","level":4,"line_start":1440,"line_end":1470,"anchor":null},
         {"header":"Article XV-D: Oath of Office and Stewardship","level":4,"line_start":1471,"line_end":1531,"anchor":null},
-        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1532,"line_end":1776,"anchor":null},
-        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1588,"line_end":1678,"anchor":null},
-        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1679,"line_end":1709,"anchor":null},
-        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1710,"line_end":1732,"anchor":null},
-        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1733,"line_end":1776,"anchor":null}
+        {"header":"Article XVI: Influence and Anti-Corruption Safeguards","level":3,"line_start":1532,"line_end":1780,"anchor":null},
+        {"header":"Article XVI-A: Influence-Contact and Lobbying Boundaries","level":4,"line_start":1588,"line_end":1682,"anchor":null},
+        {"header":"Article XVI-B: Conflicts of Interest, Gifts, and Benefits","level":4,"line_start":1683,"line_end":1713,"anchor":null},
+        {"header":"Article XVI-C: Funding Integrity","level":4,"line_start":1714,"line_end":1736,"anchor":null},
+        {"header":"Article XVI-D: Authentic Voices and System-Mediated Influence","level":4,"line_start":1737,"line_end":1780,"anchor":null}
       ]
     },
     "core_04.020_rights_part_d.md": {
@@ -1549,15 +1549,15 @@
       ]
     },
     "subcore_04.060_integrity_triggers_gifts_funding.md": {
-      "total_lines": 147,
+      "total_lines": 154,
       "sections": [
-        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS, GIFTS, AND FUNDING","level":1,"line_start":2,"line_end":147,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
+        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS, GIFTS, AND FUNDING","level":1,"line_start":2,"line_end":154,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":29,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":30,"line_end":53,"anchor":null},
         {"header":"3. Integrity Trigger Categories","level":3,"line_start":54,"line_end":85,"anchor":"#3-integrity-trigger-categories"},
         {"header":"4. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":86,"line_end":118,"anchor":"#4-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"5. Recusal Failures and Review Routing","level":3,"line_start":119,"line_end":130,"anchor":"#5-recusal-failures-and-review-routing"},
-        {"header":"6. Disclosure Audits","level":3,"line_start":131,"line_end":147,"anchor":"#6-disclosure-audits"}
+        {"header":"5. Recusal Failures and Review Routing","level":3,"line_start":119,"line_end":137,"anchor":"#5-recusal-failures-and-review-routing"},
+        {"header":"6. Disclosure Audits","level":3,"line_start":138,"line_end":154,"anchor":"#6-disclosure-audits"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {

@@ -646,7 +646,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - **Counting:** Repeated suspensions on the same or substantially the same facts count as one suspension.
   - **Care:** A suspension for the sentient's own care in a health crisis follows **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this floor.
 - **Rights floor against irreversible deprivation of life as a justice measure:** State, operator, or comparable justice systems must not impose irreversible deprivation of life as a penalty, sanction, or public-safety disposition.
-  - Where restraint is required, **Restraint to protect others** under this Article and imprisonment under **Chapter Twenty** §7.2 (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
+  - Where restraint is required, **Restraint to protect others** under this Article and imprisonment under **Chapter Fourteen** §7.2 (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
   - This floor does not govern a sentient's own freely formed decision under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*). Coercion, relabeling, or state/operator conversion of that choice into an imposed outcome returns the matter to this floor.
 
 <a id="article-xxv-interoperability-portability-and-exit-integrity"></a>
