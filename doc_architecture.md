@@ -2284,4 +2284,12 @@ Committed on branch `work`.
 - **Regression scenarios:** RS-CH2-RISK-018 (shared roster, cascade, early declaration, hysteresis) and RS-CH2-RISK-019 (spent reserve, three reviews, permanent capacity ordered).
 - Committed on `work`.
 
+**One thousand three hundred and third move (emergency fixes: urgent work first, fewer and larger proceedings, tested chains; 2026-12-06; CHANGE IN MEANING).** Decision (custodian, in session: "Generally, I think all of your proposed fixes are good."). **Effect on a rule:** new musts in Chapter Seventeen §5.2. What changed:
+
+- **Urgent work first:** an emergency panel is staffed only from seat holders not needed for more urgent tiers; no one is drawn from Tier A or B work while it is short of seats.
+- **Fewer, larger proceedings:** during a capacity emergency, panels and forums use Chapter Sixteen §6.1 representative treatment and consolidation for matters sharing a practice, decision rule, or system, and may use a simplified procedure published in advance for Tier L and P matters, keeping the right to be heard, to see the reasons, and to challenge.
+- **Tested before it is needed:** each deciding body tests its escalation chain, line of successors, and emergency reserve roster in the CF-16.450 §10 exercises and publishes the results; a missing or stale chain, line, or roster is a breakdown repaired within the class repair window. CF-16.450 §10 adds the item.
+- **Regression scenario:** RS-CH2-RISK-020 (representative treatment of two thousand complaints; no borrowing from a short Tier A docket; a stale chain step found in an exercise).
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

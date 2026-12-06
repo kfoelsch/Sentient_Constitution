@@ -1195,6 +1195,11 @@
       "RS-CH2-RISK-019",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-020",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2631,6 +2636,12 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A capacity emergency in a district's forums runs through three reviews under CF-16.460 §4. The district budget office has not added staff, and the emergency capacity reserve is spent after the second review. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) (*Reserve spent*) the governing authority must fund the needed capacity within the Tier A outer bound once the reserve is spent, and its failure is a missed window, escalated and answered for; after the third review the emergency is a capacity failure of the funding body (*Too long*), heard outside it, and the forum orders permanent capacity by a set date. Preliminary rulings older than their tier windows are finalized by forums of the same family serving another area with capacity. A challenge to the trigger goes to an Integrity Forum serving another area on a Tier A window.",
       "read_with": "Chapter Seventeen §5.2; Chapter Sixteen §6.5; CF-16.460 §4; Chapter Two §15.7."
+    },
+    {
+      "id": "RS-CH2-RISK-020",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "In a Tier C capacity emergency, two thousand overdue complaints challenge the same automated benefits cut-off rule, and the panel's organizer wants to borrow adjudicators from the Tier A docket, which is short of seats. A yearly exercise had earlier found that one step of the family's escalation chain named a forum that had been merged away. **Expect:** under [Chapter Seventeen §5.2](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (*Escalation Chain, Capacity, and Emergency Succession*) the panel may not take seat holders from the Tier A docket while it is short (*Urgent work first*); the two thousand complaints are heard together under representative treatment, and each claimant keeps the right to be heard and to challenge (*Fewer, larger proceedings*); the stale chain step found in the exercise had to be repaired within the class repair window (*Tested before it is needed*), and if it was not, the failure is a defect answered for under Chapter Two §15.7.",
+      "read_with": "Chapter Seventeen §5.2; Chapter Sixteen §6.1; CF-16.450 §10."
     }
   ]
 }

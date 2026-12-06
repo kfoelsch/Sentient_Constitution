@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T01:10:26+00:00",
+  "generated_at": "2026-12-06T01:11:49+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -742,9 +742,9 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 1063,
+      "total_lines": 1067,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1063,"anchor":null},
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1067,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":81,"line_end":109,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
         {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":408,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
@@ -767,10 +767,10 @@
         {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":627,"line_end":692,"anchor":null},
         {"header":"Referral Distinguished from Expansion","level":4,"line_start":693,"line_end":700,"anchor":null},
         {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":701,"line_end":709,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":1011,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":1015,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
         {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":891,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":1011,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1012,"line_end":1063,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":1015,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1016,"line_end":1067,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -3455,9 +3455,9 @@
       ]
     },
     "corpus_forum/cf_16.450_forum_continuity.md": {
-      "total_lines": 231,
+      "total_lines": 232,
       "sections": [
-        {"header":"CF-16.450: Forum Continuity","level":1,"line_start":1,"line_end":231,"anchor":null},
+        {"header":"CF-16.450: Forum Continuity","level":1,"line_start":1,"line_end":232,"anchor":null},
         {"header":"CF-16.450 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":88,"anchor":null},
         {"header":"CF-16.450 §2 Why Forum Continuity Exists","level":2,"line_start":89,"line_end":101,"anchor":null},
         {"header":"CF-16.450 §3 Rights-Floor Continuity Rule","level":2,"line_start":102,"line_end":115,"anchor":null},
@@ -3467,7 +3467,7 @@
         {"header":"CF-16.450 §7 Record Continuity and Custody","level":2,"line_start":168,"line_end":185,"anchor":null},
         {"header":"CF-16.450 §8 Communication Duties","level":2,"line_start":186,"line_end":198,"anchor":null},
         {"header":"CF-16.450 §9 Cross-System and Cross-Institution Coordination","level":2,"line_start":199,"line_end":211,"anchor":null},
-        {"header":"CF-16.450 §10 Exercises and Testing","level":2,"line_start":212,"line_end":231,"anchor":null}
+        {"header":"CF-16.450 §10 Exercises and Testing","level":2,"line_start":212,"line_end":232,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.455_fallback_operation.md": {
