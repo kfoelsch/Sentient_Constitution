@@ -289,6 +289,12 @@
       "writes": false,
       "note": "ARTICLE-LIST-ORDER-01; in make regression; --fix reorders in place"
     },
+    "subarticle-framing-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false,
+      "note": "SUBARTICLE-FRAMING-01; in make regression; no Aims/Tetrad framing block in a sub-Article body outside its widgets"
+    },
     "article-neighbors-self-audit": {
       "category": "layout",
       "run": "auto",
@@ -824,6 +830,11 @@
       "writes": false
     },
     "article-list-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "subarticle-framing-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

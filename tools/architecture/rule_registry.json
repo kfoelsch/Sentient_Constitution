@@ -320,6 +320,13 @@
       "status": "blocking"
     },
     {
+      "id": "SUBARTICLE-FRAMING-01",
+      "legacy_ref": "Sub-Article Aims/Tetrad framing",
+      "summary": "The Two Constitutional Aims and Constitutional Tetrad framing is stated once in a Chapter Four Article intro; a sub-Article body does not repeat it (an 'under the Two Constitutional Aims' intro, 'Legitimate pursuit runs through the Constitutional Tetrad', or Flourishing/Continuity/Participation/Oversight/Accountability/Timeliness items outside widgets). The sub-Article's own points go in its Trace widget.",
+      "make_target": "subarticle-framing-audit",
+      "status": "blocking"
+    },
+    {
       "id": "ARTICLE-NEIGHBORS-WIDGET-01",
       "legacy_ref": "Article neighbors widget form",
       "summary": "Neighbors orientation is a <details open> widget with the summary 'Article neighbors' in the blue house style; a plain *Article neighbors:* label or a collapsed neighbors widget is flagged.",

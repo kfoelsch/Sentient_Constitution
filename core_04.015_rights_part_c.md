@@ -1599,6 +1599,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
   - [Chapter Twenty-One §3.2](core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (21.000 §3.2)(*Eligibility, Contested Selection, and Democratic Minimums*).
+- Aims, as framed for the whole of [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*):
+  - Flourishing — an open way to be heard for those without money, staff, or tools; decisions rest on the open Forum Case Record, not private access.
+  - Continuity — resistance to quiet influence through private access, offers of benefit, later jobs, faked support, or automation at scale.
+- Constitutional Tetrad, as applied here:
+  - Participation — open advocacy, petition, and public comment, and access to any body that must hear affected sentients;
+  - Oversight — contact records kept in an independent seat, and disclosure in the matter record;
+  - Accountability — for private approach, concealed contact, fabricated voices, and offers of benefit;
+  - Timeliness — disclosure of contact in time for other participants to respond.
 </details>
 
 <details>
@@ -1617,17 +1625,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 *In plain terms: **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XVI-D** (*Authentic Voices and System-Mediated Influence*).*
 
-This sub-Article sets out how **interested parties** may approach the sentients and systems that decide, review, audit, procure, or support a decision. It applies to the covered bodies named in [**Article XV**](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), their **appointing authorities**, and **adopting institutions**, under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
-
-- **Flourishing:** affected sentients keep a real, open way to be heard, including those without money, staff, or tools, and decisions rest on the open Forum Case Record rather than on private access.
-- **Continuity:** the bodies that decide stay resistant to quiet influence over time, whether it comes through private access, offers of benefit, later jobs, faked support, or automation at scale.
-
-Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
-
-- **Participation:** open advocacy, petition, and public comment stay protected, and affected sentients keep access to any body that must hear them.
-- **Oversight:** through contact records kept in an independent seat and disclosure in the matter record.
-- **Accountability:** interested parties, operators, and bodies must answer for private approach, concealed contact, fabricated voices, and offers of benefit.
-- **Timeliness:** in disclosing contact in time for other participants to respond.
+This sub-Article sets out how **interested parties** may approach the sentients and systems that decide, review, audit, procure, or support a decision. The Two Constitutional Aims and the Constitutional Tetrad that frame it are stated once for the whole Article in [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*); this sub-Article's own points are in its Trace.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
