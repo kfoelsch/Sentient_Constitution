@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 321,
+  "term_count": 322,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -1609,6 +1609,13 @@
       "anchor": "#press-and-journalistic-activity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.085_band_oversight.md#press-and-journalistic-activity"
+    },
+    {
+      "term": "Primary Role",
+      "file": "subcore_03.070_band_accountability.md",
+      "anchor": "#primary-role",
+      "plain_terms": null,
+      "href": "../../subcore_03.070_band_accountability.md#primary-role"
     },
     {
       "term": "Primary-Stakes Routing",

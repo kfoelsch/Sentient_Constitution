@@ -98,9 +98,9 @@ A constitution that cannot change will fail, and one that can be changed quietly
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
 - Chapter Four Articles:
   - [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
-  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXX-B](core_04.040_rights_part_f.md#article-xxx-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*);
-  - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
+  - [Article XXIX-B](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXXI-B](core_04.040_rights_part_f.md#article-xxxi-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*);
+  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
 
 <a id="3-amendment-procedure-requirements"></a>
 ### 3. Amendment Procedure Requirements
@@ -157,7 +157,7 @@ Every such change follows this chapter in full, including heightened review unde
   - [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)and [§6.2](core_21.000_governance.md#62-records-gates-and-method-neutrality) (27.000 §6.2) electorate and records;
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)Tier C outer bound;
   - [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names);
-  - [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
+  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
 </details>
 
 <br>
@@ -184,7 +184,7 @@ The **Constitutional Forum** takes up a proposal for determination when it has a
 Sign-off is counted from the electorate record published under [Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality), by a party independent of the proposers.
 - Each distinct subject signs once, as with one subject, one vote under **Chapter Twenty-One §6.1** (*Entitlement and Eligibility*).
 - Creating sentients, or inducing branches to elect to be distinct, in order to reach the share is non-compliant conduct by the creator.
-- Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XV-D** (*Influence-Contact and Lobbying Boundaries*).
+- Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 ##### 3.2.4 Counting a Forum or Steward Majority
 
@@ -203,7 +203,7 @@ Any sentient may respond to a proposal on the Forum Case Record. The window for 
 
 ##### 3.2.6 Determination
 
-When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) and publishes its determination with reasons under **Article XXVIII-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXVIII-B** (*Challenge Rights and Independent Review*).
+When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) and publishes its determination with reasons under **Article XXIX-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXIX-B** (*Challenge Rights and Independent Review*).
 
 ##### 3.2.7 Corrections
 
@@ -311,7 +311,7 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
 - Downstream: [§9](#9-review-triggers) automatic heightened review; [§10](#10-provisional-effect-rule) irreversible effect timing.
-- Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) (*the general test this section applies*); [Article XVI-A](core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
+- Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) (*the general test this section applies*); [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXIX](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
 </details>
 
 <br>
@@ -339,7 +339,7 @@ A proposed amendment is invalid unless the process that makes it meets [Contesta
 
 Heightened review is automatically triggered for amendments that materially affect any of the following:
 - rights (**Chapter Four**)
-- constitutional interpretation and review safeguards (**Article XXVIII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*))
+- constitutional interpretation and review safeguards (**Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*))
 - standing effects ([Chapter Thirteen §3 — *Final standing effect*](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect); read with the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — separate-axis measurement)
 - emergency powers
 - cross-jurisdiction enforcement pathways
@@ -533,7 +533,7 @@ Additional parties may **join** as adopters under rules published by existing ad
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§12.2](#122-adoption-document) adoption document.
-- Downstream: [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
+- Downstream: [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
 - Read with: [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) and [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter).
 </details>
 
@@ -548,7 +548,7 @@ Besides the adoption document, an adopter keeps and publishes two documents: the
 
 The Adoption Transition Record is kept during the transition:
 
-- **When:** From the day the adopting document takes effect until the steady-state phase begins, the adopter keeps and publishes an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) with the contents [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) requires.
+- **When:** From the day the adopting document takes effect until the steady-state phase begins, the adopter keeps and publishes an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) with the contents [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) requires.
 - **Provisional entries:** It carries, marked provisional, the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
 - **Trust needs a forum:** An adopter that extends any level of trust above the public level must have at least a provisional forum authority assignment.
 

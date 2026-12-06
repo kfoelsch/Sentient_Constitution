@@ -38,14 +38,17 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
   - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity);
   - [Chapter Twenty-One](core_21.000_governance.md) (21.000)(*Constitutional Contract Layer* operationalization);
-  - [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member floors*).
+  - [Article XXIX](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member floors*).
 - Subsections (reading order):
   - [§17.1 Governance as Authorized Structure](#171-governance-as-authorized-structure) ·
   - [§17.2 Institutional Secularism and Worldview Neutrality](#172-institutional-secularism-and-worldview-neutrality) ·
   - [§17.3 Separation of Duties](#173-separation-of-duties) ·
   - [§17.4 Ongoing Justification](#174-ongoing-justification) ·
   - [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) ·
-  - [§17.6 Standardization](#176-standardization).
+  - [§17.6 Standardization](#176-standardization) ·
+  - [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal) ·
+  - [§17.8 One Public Primary Role](#178-one-public-primary-role) ·
+  - [§17.9 Private Primary Roles](#179-private-primary-roles).
 </details>
 
 <details>
@@ -94,7 +97,7 @@ This section carries [Governance](subcore_03.070_band_accountability.md#governan
   - [§17.4 Ongoing Justification](#174-ongoing-justification);
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
   - [Chapter Twenty-One](core_21.000_governance.md) (21.000)(*Constitutional Contract Layer* operationalization);
-  - [Article XXVIII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member disclosure, recusal, and anti-capture floors*);
+  - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member disclosure, recusal, and anti-capture floors*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)(*forum-family supervision*).
 </details>
 
@@ -140,7 +143,7 @@ The more power, influence, or responsibility someone has under this Constitution
 
 - **No excuses:** Holding high office, having rare expertise, being short-staffed, or wanting to protect an institution's reputation never justifies being less accountable to this Constitution.
 - **Judges and interpreters are held to the highest standard:** Sentients on constitutional forums and panels who interpret the Constitution or decide disputes under it are especially bound by this rule.
-- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXVIII](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXIX](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
 
 **Necessary, not sufficient.** Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the following would undermine durable constitutional alignment, [**Continuity**](core_00.000_preamble.md#continuity), [**Flourishing**](core_00.000_preamble.md#flourishing), or Rights-Floor integrity:
 
@@ -254,8 +257,8 @@ Every decision or action that materially binds sentients must follow the separat
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (durable alignment is not freeze-in-place); **Flourishing** aim (voice and challenge remain real as arrangements age).
 - Read with: [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty); [Contestability](subcore_03.070_band_accountability.md#contestability); [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 - Downstream:
-  - [Article XXX-A: Non-Entrenchment and Revisability](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) and
-  - [Article XXX-B: Periodic Revalidation and Transparent Change](core_04.040_rights_part_f.md#article-xxx-b-periodic-revalidation-and-transparent-change) (*Rights-Floor non-entrenchment and transparent-change floors — they do not narrow this principle*); **
+  - [Article XXXI-A: Non-Entrenchment and Revisability](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) and
+  - [Article XXXI-B: Periodic Revalidation and Transparent Change](core_04.040_rights_part_f.md#article-xxxi-b-periodic-revalidation-and-transparent-change) (*Rights-Floor non-entrenchment and transparent-change floors — they do not narrow this principle*); **
   - [CJS-3.125 §11](corpus_joint_structure/cjs_03.125_accountability_operations.md#baseline-governance-accountability-conditions)** (*Baseline governance accountability conditions*);
   - [Chapter Twenty-One](core_21.000_governance.md) (21.000)(*Constitutional Contract Layer* operationalization).
 </details>
@@ -316,8 +319,8 @@ Important governance choices cannot be set once and forgotten. They must be rech
   - [§11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
 - Downstream:
   - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*dependency maps*);
-  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*exit and portability*);
-  - [Article XXVI-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
+  - [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*exit and portability*);
+  - [Article XXVII-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
   - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 </details>
 
@@ -370,9 +373,9 @@ Material systems should be built so that their parts, and the dependencies betwe
 - dependencies are **explicit**: declared at interfaces, not implicit in shared state, side channels, or undocumented conventions;
 - dependencies are **minimal and directional**: coupling is kept no broader than function requires, and one-way or chained reliance is visible rather than buried;
 - dependencies are **mapped to the same boundaries that are audited**, so the dependency map required by [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) lines up with the components a reviewer can actually inspect;
-- dependencies preserve **substitutability and exit** where function allows, consistent with [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
+- dependencies preserve **substitutability and exit** where function allows, consistent with [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 
-**Boundaries must not become hiding places.** Modularity is legitimate only when responsibility and observability survive every internal boundary. Partitioning is the layering that [Article XXVI-B](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) prohibits when it:
+**Boundaries must not become hiding places.** Modularity is legitimate only when responsibility and observability survive every internal boundary. Partitioning is the layering that [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) prohibits when it:
 
 - moves responsibility to an unaccountable layer;
 - makes the whole unauditable even though each part is individually inspectable; or
@@ -385,10 +388,10 @@ Further:
 
 **Scaling.** The depth of modular discipline scales with [material stake](core_00.000_preamble.md#material-stake) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) under [Proportionality](subcore_03.070_band_accountability.md#proportionality):
 
-- Critical systems **must** meet the [Article XXVI-B](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) modularity floor.
+- Critical systems **must** meet the [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) modularity floor.
 - Lower-stake systems are expected to follow the principle as far as is proportionate.
 - This section does not require any particular architectural style.
-- This section does not narrow the floors in [Article XXVI-B](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) or [CS-4.315 — Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
+- This section does not narrow the floors in [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) or [CS-4.315 — Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
 
 This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
 
@@ -406,7 +409,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (*the counterweight: local choice, kept interoperable*);
   - [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) and
   - [§11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) (*standards must not become lock-in*).
-- Downstream: [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*interoperability, portability, and exit*); [Article XXVI-B](core_04.030_rights_part_e.md#article-xxvi-b-complexity-audit-and-modularity-requirements) (*complexity and modularity floor*).
+- Downstream: [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*interoperability, portability, and exit*); [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*complexity and modularity floor*).
 </details>
 
 <details>
@@ -449,7 +452,7 @@ When a system has to do everyday things like defining its terms, connecting to o
 
 - **Treats like cases alike:** When everyone is judged by the same criteria and steps, unequal treatment is easier to spot and challenge. It can't hide behind local differences (see [§3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment)).
 - **Makes review easier and stronger:** A reviewer who understands one standard can check every place it is used. When every location does things its own way, there is far more to learn, audit, and explain. When a common standard was available, that extra work can be [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-- **Keeps parts connectable and replaceable:** Shared formats and connection points let you move, repair, or swap out a component, provider, or record without rebuilding everything around it. This supports [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) and [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
+- **Keeps parts connectable and replaceable:** Shared formats and connection points let you move, repair, or swap out a component, provider, or record without rebuilding everything around it. This supports [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) and [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 - **Makes things easier to understand:** When sentients meet the same terms, forms, and steps everywhere, they can follow what is happening to them. This fits [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty).
 
 **The standard itself has to be sound.** Standardization only counts when the standard is:
@@ -482,6 +485,156 @@ Innovation, experimentation, and plural approaches stay open. A proposal to impr
 
 This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
 
+<a id="177-disclosure-and-recusal"></a>
+#### 17.7 Disclosure and Recusal
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§17.1 Governance as Authorized Structure](#171-governance-as-authorized-structure) (*authority held for others*); [§17.3 Separation of Duties](#173-separation-of-duties) (*no one checks their own work*).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (ties are visible and checked); **accountability** leg (a hidden tie is answered for);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (decisions made on the merits);
+  - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture).
+- Downstream:
+  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), which applies this principle to the bodies it covers;
+  - [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+  - [Subcore 4-B §5 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_gifts_funding.md#5-recusal-failures-and-review-routing) and [§6 Disclosure Audits](subcore_04.060_integrity_triggers_gifts_funding.md#6-disclosure-audits);
+  - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+</details>
+
+<br>
+
+*In plain terms: anyone who decides, reviews, audits, or advises for others says what ties and stakes they have, keeps that up to date, and steps aside when those ties would sway them. What they disclose is checked, and nobody is the only judge of whether they themselves should have stepped aside.*
+
+**Disclosure and recusal** is the governance discipline that keeps a decision about others free of the decider's own stake. It binds every sentient who decides, reviews, audits, or advises on others' behalf: members of assemblies, forums, and Independent Bodies, and the role holders of Institutions and Systems.
+
+- **Ongoing disclosure:** they disclose their material affiliations, dependencies, and conflicts, and keep the disclosure current.
+- **Recusal:** recusal is available, and is used, where their impartiality is materially compromised.
+- **Disclosures audited:** disclosures are checked by random audit and by pinpointed audit on a published trigger. For the bodies covered by [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), the Public Audit Office carries out the audits under Subcore 4-B §6 (*Disclosure Audits*), and an **Integrity** forum decides recusal and its consequences. For every other role, the institution's own independent auditor checks disclosures; where none exists, or the usual auditor is conflicted, the Public Audit Office audits as auditor of last resort.
+- **Apparent conflicts, gifts, and approach:** where a fair-minded observer would doubt impartiality, the same discipline applies, and gifts and approach by interested parties are limited, under the conflict, gift, and influence-contact sub-Articles named in the Trace above.
+- **No self-judging:** no body is the only final judge of whether its own member should have stepped aside.
+- **Recusal failures:** a verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct**, and is routed to **Integrity** forums first under Subcore 4-B §5 (*Recusal Failures and Review Routing*).
+
+**Scaling.** The depth of disclosure and audit scales with [material stake](core_00.000_preamble.md#material-stake). Lower-stake roles follow the principle as far as is proportionate.
+
+This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
+
+<a id="178-one-public-primary-role"></a>
+#### 17.8 One Public Primary Role
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§17.3 Separation of Duties](#173-separation-of-duties) (*no one checks their own work*); [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no one sits on both sides of an oversight relationship); **participation** leg (public power spread across more sentients);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (no quiet concentration of public power);
+  - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
+  - [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (17.000 §5.2).
+- Downstream:
+  - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*);
+  - [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), whose reviewer may not include decision-makers from the reviewed body's recent panels;
+  - [§17.9 Private Primary Roles](#179-private-primary-roles), which applies the same discipline to large private institutions.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Primary Role](subcore_03.070_band_accountability.md#primary-role) · [O](subcore_03.070_band_accountability.md#primary-role) · [M](subcore_03.070_band_accountability.md#primary-role-a) · [A](subcore_03.070_band_accountability.md#primary-role-a) · [C](subcore_03.070_band_accountability.md#primary-role-c)
+
+</details>
+
+<br>
+
+*In plain terms: one sentient may hold a seat with real power over others in only one public institution at a time. Ordinary public jobs, volunteer work, and being drawn by lot for one matter are not limited. Seats that check each other can never be held together.*
+
+**One public Primary Role** is the governance discipline that keeps public power spread out and every form of oversight real. A sentient may hold a [Primary Role](subcore_03.070_band_accountability.md#primary-role) in only one public institution at a time: a public body, a forum, an Independent Body, or an assembly. Every Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
+
+**What is not limited:** ordinary employment, volunteer work, and one-off service drawn by lot for a single matter, such as a panel that audits the Public Audit Office or the fieldwork of a disclosure audit, are not Primary Roles. A sentient never serves by lot on a matter of a body in which they hold a Primary Role.
+
+**Never together:** no exception below lets one sentient hold, at the same time, roles in two institutions where one checks the other: auditor and audited, reviewer and reviewed, certifier and certified, funder and funded, or a forum and a party before it.
+
+**Exceptions:**
+
+- **Emergency service:** emergency succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
+- **Small adopters:** an adopter too small to fill every public Primary Role from different sentients may allow a second one by a published exception that gives its reasons, names the roles, and ends at a stated time. It is renewed only with fresh reasons.
+- **Joint roles this Constitution requires:** none at present. A seat that this Constitution or adopted implementation text assigns as part of another Primary Role is part of that role.
+
+**Taking a second role, and transition:**
+
+- **Taking a second role:** a sentient who takes a second public Primary Role leaves the first when the second begins.
+- **At adoption:** a sentient who holds Primary Roles in more than one public institution when this principle takes effect for an adopter chooses one within the **seat choice period**, which is ninety days. The others are vacated at its end and filled under each institution's rules.
+
+This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
+
+<a id="179-private-primary-roles"></a>
+#### 17.9 Private Primary Roles
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§17.3 Separation of Duties](#173-separation-of-duties) (*no one checks their own work*); [§17.7 Disclosure and Recusal](#177-disclosure-and-recusal); [§17.8 One Public Primary Role](#178-one-public-primary-role).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no one sits on both sides of an oversight relationship); **accountability** leg (each seat answers to one institution's stakeholders);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (markets stay contestable); **Flourishing** aim (fair access to livelihood and enterprise);
+  - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11), whose concentration threshold sets the competitor test below and whose domination and consolidation review counts shared Primary Roles between rivals;
+  - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), under which this limit on association is justified.
+- Downstream:
+  - [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), whose cooling-off period governs a move from a public seat to a private one;
+  - **CI-21.205 §9** (*Private Primary Roles: Registers, Thresholds, and Vacating a Seat*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Primary Role](subcore_03.070_band_accountability.md#primary-role) · [O](subcore_03.070_band_accountability.md#primary-role) · [M](subcore_03.070_band_accountability.md#primary-role-a) · [A](subcore_03.070_band_accountability.md#primary-role-a) · [C](subcore_03.070_band_accountability.md#primary-role-c)
+- [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) · [O](subcore_03.070_band_accountability.md#material-control-line) · [M](subcore_03.070_band_accountability.md#material-control-line-a) · [A](subcore_03.070_band_accountability.md#material-control-line-a) · [C](subcore_03.070_band_accountability.md#material-control-line-c)
+
+</details>
+
+<br>
+
+*In plain terms: in large private institutions, one sentient may not hold seats with real power in two rivals, in a firm and in whoever checks it, or in more than four such institutions at once, only one of them as an executive. Someone holding a public seat with real power may not hold such a seat in any large private institution, paid or unpaid. After leaving the public seat, they wait out the private seat cooling-off period of five years from the day they left before taking one. Owning shares, working, volunteering, and sitting on the boards of smaller institutions are not limited.*
+
+**Private Primary Roles** is the governance discipline that keeps private seats with real power from linking rivals, joining what is checked to what checks it, or piling up in a few hands. It applies to [Primary Roles](subcore_03.070_band_accountability.md#primary-role) in Institutions of Class C or higher, whatever their legal form: firms, cooperatives, foundations, and other nonprofits alike, since the class follows the Institution's impact, not its form. For the rules on rivals, checking pairs, and public and private seats, it is enough that one of the two institutions is of Class C or higher. Every such Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
+
+**What counts as one institution:** a group of institutions under common practical control within one [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), such as a parent and the subsidiaries it controls, counts as one institution. Seats across such a group are one Primary Role for the cap below.
+
+**What is not limited:** owning shares or other stakes without a seat, ordinary employment, volunteer work, membership, and Primary Roles in Institutions below Class C, except where such a role pairs with one in an Institution of Class C or higher under the rules below. These remain under §17.7 (*Disclosure and Recusal*), and a sentient recuses where a tie materially compromises their judgment.
+
+**The rules:**
+
+- **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market where their combined share of that market reaches the market concentration threshold set under [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable). Where an adopter has set no threshold for a market, the default is a combined share of ten percent. An adopter may set a higher or lower threshold for a market under §11.1 (*Market Concentration Threshold Mechanism*), with its reasons.
+- **No checking pairs:** no sentient holds Primary Roles at the same time in an institution and in one that checks it or that it materially depends on:
+  - its auditor, certifier, or rater;
+  - a lender, funder, or supplier on which it materially depends; or
+  - a body that regulates it.
+- **A cap:** no sentient holds more than four Primary Roles in Institutions of Class C or higher, and no more than one of them as chief executive or in an equivalent executive office. An adopter may set lower caps, never higher.
+- **Public and private:** a sentient who holds a public Primary Role under §17.8 (*One Public Primary Role*) holds no Primary Role, paid or unpaid, in any Institution of Class C or higher.
+- **Cooling-off after public service:** a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** has passed: five years from the day they left. An adopter may set a longer period, never a shorter one. The cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) still applies to any role with an interested party in a matter they handled, and where both apply, the longer governs.
+- **No seat by proxy:** a sentient who directs a seat through a nominee, or through an adviser whose advice the institution must follow, holds that Primary Role.
+- **Oath:** every holder of a Primary Role in an Institution of Class C or higher takes the stewardship oath under [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) before first acting in it.
+
+**Rivals and market structure:** shared Primary Roles between institutions in the same market are a form of coordination between them. Review under [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) and [§11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) counts them, below the threshold as well as above it.
+
+**Why this limit is allowed:** this principle limits two freedoms:
+
+- association, under [Article XII](core_04.015_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) (*Assembly, Association, and Cooperative Interaction*); and
+- institutional formation, under [Article XIII](core_04.015_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) (*Institutional Formation, Authority, and Practice*).
+
+It meets [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) on each of its tests:
+
+- **Necessary to prevent material harm and systemic risk:** the harms are concrete and recur. Shared seats between rivals carry collusion and shared secrets. A seat on both sides of an audit, rating, or certification hollows that oversight, as auditor and rater failures have shown. Too many seats leave each one poorly watched.
+- **Proportionate:** recusal works for a single matter, but where a conflict runs through everything a seat decides, the holder would have to step aside from nearly every decision and the seat would do nothing. So the principle reaches only Primary Roles, only in Institutions of Class C or higher, and only the overlaps above. Ownership, work, and membership stay free.
+- **Reversible and overseen:** the sentient chooses which seat to keep, a seat is vacated only after a forum finds a violation, and the thresholds and caps are published and open to challenge.
+
+**Taking a seat, and transition:**
+
+- **Taking a seat:** a sentient who takes a Primary Role that this principle would bar leaves the conflicting role before the new one begins.
+- **When facts change:** where a conflict arises without a new seat, because an institution reaches Class C, two institutions come to compete, or a market crosses the threshold, the sentient chooses within the seat choice period of §17.8 (*One Public Primary Role*), counted from when the change is published.
+- **At adoption:** a sentient whose Primary Roles conflict when this principle takes effect for an adopter chooses within the same seat choice period. The private seat cooling-off period applies to those who leave a public Primary Role after this principle takes effect.
+- **A seat held in violation:** a seat held in violation of this principle after that period is vacated once a forum finds the violation. The later-taken seat is the one vacated. Decisions the institution took while the seat was held stay valid unless challenged for another reason.
+
+This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
+
 <a id="18-systemic-evaluation-requirement"></a>
 ### 18. Systemic Evaluation Requirement
 
@@ -496,7 +649,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [§17 Governance under Stewardship Discipline](#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with: **[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)** — the factors used to evaluate a whole system for certification. Certification is one especially large audit under the **oversight** leg of the Tetrad, not the only place audits happen.
-- Read with: **Article XIX** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) — auditing floors that Chapter Eight must satisfy and that sibling audit modes also implement.
+- Read with: **Article XX** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) — auditing floors that Chapter Eight must satisfy and that sibling audit modes also implement.
 - Read with: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) — class-scaled application, record form, reclassification triggers, and handling profiles.
 - Upstream: [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [§17 Governance under Stewardship Discipline](#17-governance-under-stewardship-discipline); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 - Downstream: [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) — verifies pursuit of the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaling under the system's incentive and control structure, not only its stated rationale.
@@ -526,7 +679,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 <br>
 
-*In plain terms: this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XIX** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability)).*
+*In plain terms: this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XX** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability)).*
 
 **How these sections connect:**
 
@@ -556,7 +709,7 @@ The detailed evaluation factors and System Certification Records are owned by:
 That Chapter Eight process:
 - is principle-layer auditing under [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional);
 - is one especially large audit process among sibling modes;
-- does not relocate or replace **Article XIX** (*Audit, Transparency, and Independent Verification*).
+- does not relocate or replace **Article XX** (*Audit, Transparency, and Independent Verification*).
 
 
 <a id="19-incentive-alignment-and-system-capture"></a>
@@ -583,10 +736,10 @@ That Chapter Eight process:
   - [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); especially
   - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
   - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process),
-  - [Article XVI-D: Incentive-Alignment Constraint](core_04.020_rights_part_d.md#article-xvi-d-incentive-alignment-constraint),
-  - [Article XVIII: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xviii-info-sphere-integrity),
-  - [Article XXII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status), and
-  - [Article XXVIII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - [Article XVII-D: Incentive-Alignment Constraint](core_04.020_rights_part_d.md#article-xvii-d-incentive-alignment-constraint),
+  - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
+  - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status), and
+  - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards).
 - Steward door (non-operative): Next-step card: [Incentive alignment](implementation/STEWARD_ENTRY_DOORS.md#incentive-alignment).
 </details>
 
@@ -1274,7 +1427,7 @@ This subsection sets out how verified duties survive successor and formal-struct
   - [§1 Purpose, Role, and Scope](core_02.000_values_principles.md#1-purpose-role-and-scope).
 - Downstream: [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) must be read through this chapter's integrated-value framework.
   - Bounded interpretation, public reasons, challenge, external review, and rights-collision procedure do the key downstream work.
-  - Especially [Article XXVIII-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxviii-a-bounded-interpretive-mandate-and-public-reasons), [Article XXVIII-B: Challenge Rights and Independent Review](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review), and [Article XXIX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxix-b-rights-collision-procedure-and-restorative-alignment).
+  - Especially [Article XXIX-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxix-a-bounded-interpretive-mandate-and-public-reasons), [Article XXIX-B: Challenge Rights and Independent Review](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review), and [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment).
   - Chapter Four non-contraction defaults under [§14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution).
 - Read with: [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) — Chapter Three, including its subcore as interpretive and evidentiary layer.
 </details>
@@ -1305,7 +1458,7 @@ The principles in [§1 Purpose, Role, and Scope](core_02.000_values_principles.m
 
 - **Reading rules:** [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
 - **Value collisions:** [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
-- **Institutional interpretation safeguards:** **Chapter Four** **Article XXVIII** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) implements — it does not replace — that framework.
+- **Institutional interpretation safeguards:** **Chapter Four** **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) implements — it does not replace — that framework.
 
 All foundational principles in this chapter must:
 

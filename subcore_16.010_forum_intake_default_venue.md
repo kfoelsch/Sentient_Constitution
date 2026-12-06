@@ -40,9 +40,9 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:
-  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXIX-C](core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXIX-B](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-intake-triage-body-first-touch-desk"></a>
 
@@ -104,7 +104,7 @@ These rules limit how the table's default leads interact. They do not replace [C
 
 - **Primary-stakes collision:** If the main fight is about what an institution is allowed to do, what it is charged to do, or whether it followed the rules that govern it, the Chapter Fourteen **Integrity** lead default (set in **section 7**) does not override the **Institutional** row. **Chapter Sixteen sections 4.4 and 6** govern mixed stakes, necessary institutional parties, and lead forum selection.
 - **Constitutional questions for ruling:** **Integrity** lead for a Chapter Fourteen designation does not displace Chapter Ten numeric slot measurement, sending a question for ruling, or escalation to **Constitutional** forums under **Chapter Seventeen section 4** where constitutional meaning, validity, or class-wide structural remedy requires determination under the **Constitutional** row or through family-to-family escalation.
-- **Anti-self-judging backup:** Where material allegations warrant independent merits review of **Integrity** forum integrity in a Chapter Fourteen designation proceeding concerning a Chapter Ten slot 7–9 record, backup routing under **Chapter Sixteen section 5** and **Chapter Seventeen section 3** applies without narrowing **Chapter Fourteen section 7** or **Article XXIII** (*Justice After Verified Violation*).
+- **Anti-self-judging backup:** Where material allegations warrant independent merits review of **Integrity** forum integrity in a Chapter Fourteen designation proceeding concerning a Chapter Ten slot 7–9 record, backup routing under **Chapter Sixteen section 5** and **Chapter Seventeen section 3** applies without narrowing **Chapter Fourteen section 7** or **Article XXIV** (*Justice After Verified Violation*).
 
 <a id="7-special-routing-rules"></a>
 
@@ -119,7 +119,7 @@ These rules apply on top of the default venue table in **section 5**. **Section 
   - **Constitutional** certification where needed;
   - institutional-party rules; and
   - anti-self-judging backup under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Twenty-Three section 4**.
-- **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation — including on a **Constitutional** forum panel under **[Article XXVIII-C](core_04.030_rights_part_e.md#article-xxviii-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)** — route it to **Integrity** forums first. Under **Chapter Twenty-Two section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused. Standing-lock discipline: **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)**. Named misconduct pattern: **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation)**.
+- **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation — including on a **Constitutional** forum panel under **[Article XXIX-C](core_04.030_rights_part_e.md#article-xxix-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)** — route it to **Integrity** forums first. Under **Chapter Twenty-Two section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused. Standing-lock discipline: **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)**. Named misconduct pattern: **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation)**.
 - **Technical how-to questions:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when those are the primary stake or component questions for ruling.
 - **System-alignment sign-off:**
   - Official **constitutional alignment certification** for new materially impactful systems, and **ongoing alignment validation** for existing ones, default to **Integrity** as lead. So does institutional alignment certification of an Institution, which keeps **Institutional** forums as holders of the institutional mandate and duty-compliance components.

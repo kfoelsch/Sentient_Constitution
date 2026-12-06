@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-06T04:00:12+00:00
+Generated: 2026-12-06T08:19:47+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **320/320** terms pass tier audit.
+Approved progress: **321/321** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -316,6 +316,7 @@ Approved progress: **320/320** terms pass tier audit.
 | Non-Compliance Finding Profile | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Outcome-Resolution Source | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Participant Standing | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Primary Role | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Primary-Stakes Routing | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Proportionality | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Protected Reporting (Whistleblowing) | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |

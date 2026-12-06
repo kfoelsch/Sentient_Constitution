@@ -47,7 +47,7 @@ Chapter Two, Part D is the constitutional owner of **constitutional interpretati
   - [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (22.000)and
   - [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#chapter-twenty-four-expansion-supremacy-and-external-legal-orders) (24.000)(*non-regression and adopter hierarchy gates under
   - [§14.4 Constitutional Meaning Conflict Resolution](#144-constitutional-meaning-conflict-resolution)*).
-- Read with: [Article XXVIII: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxviii-constitutional-interpretation-review-and-anti-capture-safeguards) for institutional interpretation safeguards (not a substitute for this section).
+- Read with: [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) for institutional interpretation safeguards (not a substitute for this section).
 - Read with: [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) — the seat-architecture floor that the anti-bypass list in [§14.1 Constitutional No-Bypass Principle](#141-constitutional-no-bypass-principle) protects (not restated here).
 </details>
 

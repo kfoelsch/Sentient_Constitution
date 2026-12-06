@@ -81,8 +81,8 @@ Three rules keep every defined term in one place:
   - [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
   - [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle);
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXVII-A](core_04.030_rights_part_e.md#article-xxvii-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
 <a id="3-interdependent-definitions"></a>
 <a id="3-independent-definitions"></a>
@@ -471,6 +471,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Pilot](subcore_03.075_band_continuity.md#pilot)
 - [Portfolio](subcore_03.075_band_continuity.md#portfolio)
 - [Press and Journalistic Activity](subcore_03.085_band_oversight.md#press-and-journalistic-activity)
+- [Primary Role](subcore_03.070_band_accountability.md#primary-role)
 - [Primary-Stakes Routing](subcore_03.070_band_accountability.md#primary-stakes-routing)
 - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational)
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
@@ -639,7 +640,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1); [Article XXX-B](core_04.040_rights_part_f.md#article-xxx-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
+- Downstream: Principles: [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1); [Article XXXI-B](core_04.040_rights_part_f.md#article-xxxi-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -719,7 +720,7 @@ A dependent cluster adds a head before its members. The head says when the clust
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
-  - [Article XXIX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxix-b-rights-collision-procedure-and-restorative-alignment), and
+  - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
@@ -889,7 +890,7 @@ See **Anti-Segmentation Principle**.
     - structural duties —
     the **Stakeholder System Participation** record discipline read together with:
     - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-    - **Article XXIX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
   - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
     - rights in tension → the operative rule and triggering facts;
     - feasible alternatives → alternatives considered;
@@ -909,7 +910,7 @@ See **Anti-Segmentation Principle**.
     - accepted trade-offs;
     - uncertainty treatment; and
     - review or reversal triggers —
-    consistent with **Article XXIX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXIX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
 - **What must hold**
   - **Primary failure:**
     - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or

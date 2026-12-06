@@ -93,6 +93,11 @@
       "status": "approved",
       "ch00_category": "3.6 Accountability"
     },
+    "Primary Role": {
+      "tier_depth": "primary_only",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
     "Independence": {
       "tier_depth": "primary_only",
       "status": "approved",

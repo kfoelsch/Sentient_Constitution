@@ -73,8 +73,8 @@ Chapter Nine sets what an institution is evaluated on. The institution has every
 - Chapter Four Articles:
   - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXIX-B](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
 
 <a id="3-forum-process"></a>
 

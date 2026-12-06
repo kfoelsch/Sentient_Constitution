@@ -249,45 +249,6 @@ Draft provenance
 - не должны заменять [Истину](subcore_03.085_band_oversight.md#truth-constitutional-constraint) или [Безопасность](subcore_03.075_band_continuity.md#safety-constitutional-constraint), а также обязанности по **§§4**, **5** или **6**.
 
 
-<!-- Staging translation of pinned Subcore 3-C §8; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #8-relationship-to-system-alignment-certification; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
-
-> **Подготовительный перевод §8 текущего источника (еще не интегрирован):** этот блок остается отдельно от прежнего переведенного текста, который не изменялся; он не подтверждает точность всего файла.
-
-<a id="8-relationship-to-system-alignment-certification"></a>
-#### §8 Связь с сертификацией согласованности системы
-
-<details>
-<summary><strong>Связи и обоснование</strong></summary>
-
-- **Предшествующие материалы:** [Структура определений и требования к компонентам](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (S3-A); [Целостность определений, уклонение и несоответствие](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) (S3-B); [Главы Третья и Четвертая](#3-exclusive-enforcement-and-burden-allocation).
-- **Последующие материалы:** [Subcore 8-B — Сертификация согласованности системы](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B); [Subcore 10-B — Записи о статусе](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- **Читайте вместе с:** [Subcore 8-D — §4 — Результаты сертификации](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4): подтвержденное несоответствие по Subcores 3-A—3-C может привести к повторному открытию или отмене сертификации независимо от прежней сертификации.
-
-</details>
-
-<br>
-
-*Простыми словами: Subcores 3-A—3-C устанавливают правила, которым должно соответствовать каждое заявление о соответствии: что означают определения, когда поведение нарушает их и как должны предъявляться доказательства. Глава Восьмая описывает отдельный процесс сертификации под надзором форума, который применяет эти правила, когда системе требуется формальная сертификация согласованности. Действующая сертификация не освобождает от Subcores 3-A—3-C.*
-
-Этот раздел **неоперативный**. Он обозначает только **границу компетенции владельцев правил**.
-
-**Subcores 3-A, 3-B и 3-C** задают постоянную основу определений и проверки:
-- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — как строятся определения и поддерживается их внутренняя согласованность (O/M/A/C);
-- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — как определения применяются к реальному поведению, включая несоответствие и уклонение;
-- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)** (разделы **1**–**6**) — бремя доказывания, карты прослеживаемости, наблюдаемость, ограничения безопасности и стандарты доказательств.
-
-Они применяются при каждой оценке соответствия — с сертификацией или без нее.
-
-**[Subcore 8-B — Сертификация согласованности системы](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)** устанавливает, когда это существенно, процесс сертификации под надзором форума: области оценки всей системы, обязанности по ведению записей о сертификации системы и института, результаты сертификации, ее интервал, цепочку оспаривания и мост проверенных входных данных к Главе Четырнадцатой. Он **применяет** Subcores 3-A—3-C, но не повторяет их.
-
-Читателям не следует считать:
-- **запись о сертификации системы или института** заменой продолжающегося соблюдения Subcores 3-A—3-C;
-- сертификацию, условную сертификацию или повторную сертификацию по **Главе Восьмой** способом снизить стандарты доказывания, прослеживаемости или доказательств, установленные настоящей главой;
-- **Subcores 3-A—3-C** необязательными лишь потому, что система уже была сертифицирована: подтвержденное несоответствие по этим Subcores может привести к повторному открытию или отмене сертификации по Главе Восьмой.
-
----
-
-<a id="1-exclusive-enforcement-and-burden-allocation"></a>
 <!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #7-compliance-evidence-standard; AI-assisted; unreviewed. -->
 
 > **Подготовительное добавление §7 из текущего источника (пока не интегрировано):** этот перевод остается отдельным от прежнего текста, который не изменялся. Он не перенумеровывает этот текст и не подтверждает точность всего файла.
@@ -371,6 +332,45 @@ Draft provenance
 
 **Доступность простого языка.** [Глава первая §5.2 — Доступность простого языка (обязанность участия и ответственного управления)](core_01_a_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) применяется к материалам управления, разбирательств и эксплуатации, которыми сущности пользуются для осуществления прав, оспаривания решений или проверки соблюдения. Простой язык **не** меняет и не снижает требований Глав второй—четвёртой. Если версия простым языком расходится с приведёнными здесь определениями или правилами проверки, преимущество имеют эти правила. Использование жаргона, нагромождения сложности или непрозрачности для блокирования доступа к [оспоримости](../../core_05.035_band_accountability.md#contestability) или [Статье XVI: Аудит, прозрачность и независимая проверка](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) является несоблюдением настоящей главы и **Главы первой §5.2 Доступность простого языка (обязанность участия и ответственного управления)**.
 
+<!-- Staging translation of pinned Subcore 3-C §8; source commit da1576d8d; source SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; source anchor #8-relationship-to-system-alignment-certification; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+
+> **Подготовительный перевод §8 текущего источника (еще не интегрирован):** этот блок остается отдельно от прежнего переведенного текста, который не изменялся; он не подтверждает точность всего файла.
+
+<a id="8-relationship-to-system-alignment-certification"></a>
+#### §8 Связь с сертификацией согласованности системы
+
+<details>
+<summary><strong>Связи и обоснование</strong></summary>
+
+- **Предшествующие материалы:** [Структура определений и требования к компонентам](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (S3-A); [Целостность определений, уклонение и несоответствие](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) (S3-B); [Главы Третья и Четвертая](#3-exclusive-enforcement-and-burden-allocation).
+- **Последующие материалы:** [Subcore 8-B — Сертификация согласованности системы](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B); [Subcore 10-B — Записи о статусе](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- **Читайте вместе с:** [Subcore 8-D — §4 — Результаты сертификации](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4): подтвержденное несоответствие по Subcores 3-A—3-C может привести к повторному открытию или отмене сертификации независимо от прежней сертификации.
+
+</details>
+
+<br>
+
+*Простыми словами: Subcores 3-A—3-C устанавливают правила, которым должно соответствовать каждое заявление о соответствии: что означают определения, когда поведение нарушает их и как должны предъявляться доказательства. Глава Восьмая описывает отдельный процесс сертификации под надзором форума, который применяет эти правила, когда системе требуется формальная сертификация согласованности. Действующая сертификация не освобождает от Subcores 3-A—3-C.*
+
+Этот раздел **неоперативный**. Он обозначает только **границу компетенции владельцев правил**.
+
+**Subcores 3-A, 3-B и 3-C** задают постоянную основу определений и проверки:
+- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — как строятся определения и поддерживается их внутренняя согласованность (O/M/A/C);
+- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — как определения применяются к реальному поведению, включая несоответствие и уклонение;
+- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)** (разделы **1**–**6**) — бремя доказывания, карты прослеживаемости, наблюдаемость, ограничения безопасности и стандарты доказательств.
+
+Они применяются при каждой оценке соответствия — с сертификацией или без нее.
+
+**[Subcore 8-B — Сертификация согласованности системы](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)** устанавливает, когда это существенно, процесс сертификации под надзором форума: области оценки всей системы, обязанности по ведению записей о сертификации системы и института, результаты сертификации, ее интервал, цепочку оспаривания и мост проверенных входных данных к Главе Четырнадцатой. Он **применяет** Subcores 3-A—3-C, но не повторяет их.
+
+Читателям не следует считать:
+- **запись о сертификации системы или института** заменой продолжающегося соблюдения Subcores 3-A—3-C;
+- сертификацию, условную сертификацию или повторную сертификацию по **Главе Восьмой** способом снизить стандарты доказывания, прослеживаемости или доказательств, установленные настоящей главой;
+- **Subcores 3-A—3-C** необязательными лишь потому, что система уже была сертифицирована: подтвержденное несоответствие по этим Subcores может привести к повторному открытию или отмене сертификации по Главе Восьмой.
+
+---
+
+<a id="1-exclusive-enforcement-and-burden-allocation"></a>
 <a id="2-definition-traceability-requirement"></a>
 ### 2. Требование прослеживаемости определения
 <details>

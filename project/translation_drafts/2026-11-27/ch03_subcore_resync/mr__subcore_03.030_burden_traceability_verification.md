@@ -242,6 +242,7 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
 - [सत्य (घटनात्मक बंधन)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [सुरक्षितता (घटनात्मक बंधन)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) किंवा **sections 4, 5 किंवा 6** मधील जबाबदाऱ्यांची जागा घेऊ नये.
 
 <!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="7-compliance-evidence-standard"></a>
 <a id="staging-subcore-3-c-section-7-mr"></a>
 ### 7. अनुपालन पुरावा मानक — स्टेजिंग भर
 

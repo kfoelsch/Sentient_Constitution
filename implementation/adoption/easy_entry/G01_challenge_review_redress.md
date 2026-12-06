@@ -25,13 +25,13 @@ A cutoff, lockout, or decision hit you. The office says file a form, wait, or re
 - **Today:** The only door is a specialist portal, a hop count, or “come back when you have a lawyer.”
 - **With this Constitution:** Challenge, review, and being made whole have to work in practice. A file that never finishes is still a refusal.
 
-See: [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline) and [Article XVI-B](../../../core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy).
+See: [Article XVII-A](../../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy).
 
 **A good-faith report is not a punishable act.**
 - **Today:** Speaking up costs the lease, the shift, or the next appointment.
 - **With this Constitution:** Good-faith reports must not be punished. The boxed next-step for those running the system is on the same article.
 
-See: [Article XVI-A](../../../core_04.020_rights_part_d.md#article-xvi-a-reliability-and-trustworthiness-baseline).
+See: [Article XVII-A](../../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline).
 
 **A form on paper is not being made whole.**
 - **Today:** There is an inbox and a policy page. Nobody can actually restore the water, the pay, or the record.

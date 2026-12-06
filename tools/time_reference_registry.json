@@ -52,7 +52,7 @@
     },
     {
       "name": "cooling-off period",
-      "owner": "Article XV-E and CI-21.205 §2"
+      "owner": "Article XVI-B and CI-21.205 §2"
     },
     {
       "name": "half-life",
@@ -64,7 +64,7 @@
     },
     {
       "name": "exclusivity term",
-      "owner": "Article XXI-D to XXI-F"
+      "owner": "Article XXII-D to XXII-F"
     },
     {
       "name": "record span",
@@ -84,7 +84,7 @@
     },
     {
       "name": "suspension escalation point",
-      "owner": "Article XXIII-B"
+      "owner": "Article XXIV-B"
     },
     {
       "name": "root-cause review period",
@@ -157,6 +157,14 @@
     {
       "name": "bond lock period",
       "owner": "Chapter Eighteen §10.2"
+    },
+    {
+      "name": "seat choice period",
+      "owner": "Chapter Two §17.8"
+    },
+    {
+      "name": "private seat cooling-off period",
+      "owner": "Chapter Two §17.9"
     },
     {
       "name": "roll correction period",

@@ -247,6 +247,7 @@ Jika suatu batas menghalangi validasi independen yang bermakna, klaim kepatuhan 
 
 > **Terjemahan staging §7 dari sumber yang dipatok (belum terintegrasi):** Blok ini menerjemahkan §7 sumber saat ini. Teks lama di bawah tetap terpisah dan tidak dinomori ulang. Blok ini tidak menyatakan bahwa seluruh berkas telah direkonsiliasi.
 
+<a id="7-compliance-evidence-standard"></a>
 <a id="staging-7-compliance-evidence-standard-id"></a>
 #### §7 Standar Bukti Kepatuhan
 

@@ -79,7 +79,7 @@ Every system of rules rests on someone's authority to make them. If that authori
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*);
   - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XXVIII-D](core_04.030_rights_part_e.md#article-xxviii-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
+  - [Article XXIX-D](core_04.030_rights_part_e.md#article-xxix-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
 
 ### 3. Authorization and Legitimacy of Governing Authority
 <details>
@@ -96,7 +96,7 @@ Every system of rules rests on someone's authority to make them. If that authori
   - [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000) legitimacy, participation, and contestability in Chapter Four — especially
   - [Article XIV-A: Stakeholder System Participation and Representation](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
   - [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.015_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
-  - [Article XXII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status), and the expression, assembly, and procedural-fairness articles keyed in the operative text below.
+  - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status), and the expression, assembly, and procedural-fairness articles keyed in the operative text below.
 - Read with: designated **corpus** hooks named in this section:
   - **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)**;
   - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*);
@@ -140,7 +140,7 @@ Sortition is governed by these rules:
 - **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The bodies it may serve and the capture routes it guards against are listed in [Subcore 21-D §3 Anti-Capture Uses](subcore_21.040_sortition_integrity.md#3-anti-capture-uses).
 - **Required use for Independent Bodies:** The decision-makers of every Independent Body are drawn by lot from the candidates who pass its competency gate, under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 - **Integrity requirement:** A sortition mechanism that exercises or materially shapes **governing authority** must publish auditable rules for how members are selected, excluded, replaced, supported, briefed, and protected, and contest routes for selection failure, manipulation, capture, or procedural distortion. The full list is in [Subcore 21-D §4 Published Integrity Rules](subcore_21.040_sortition_integrity.md#4-published-integrity-rules).
-  - Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**Article XV-D**](core_04.015_rights_part_c.md#article-xv-d-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest. For a standing assembly drawn from an elected pool, the bar applies to [**interested parties**](subcore_03.070_band_accountability.md#interested-party), and contact from members of the authorizing community in their own capacity is allowed when logged in the open briefing record, as [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) sets out.
+  - Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**Article XVI-A**](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest. For a standing assembly drawn from an elected pool, the bar applies to [**interested parties**](subcore_03.070_band_accountability.md#interested-party), and contact from members of the authorizing community in their own capacity is allowed when logged in the open briefing record, as [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) sets out.
 - **No legitimacy laundering:** A civic lottery, citizens' assembly, or randomly selected panel must not be used as legitimacy theater for decisions when an interested authority controls, in a way that defeats meaningful deliberation, contestability, or the participation gates of **Article XIV-A** (*Stakeholder System Participation and Representation*) and **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*):
   - the agenda;
   - the evidence record;
@@ -170,8 +170,8 @@ Authorization can fail, and more than one legitimate arrangement can exist:
 
 - **Failure and Correction:** Where authorization is contested, materially drifted, or captured, systems must provide **contestable challenge pathways**. Those challenge pathways include:
   - **Article XIV-A** (*Stakeholder System Participation and Representation*) and **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*);
-  - **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XVI-B** (*Right to Redress and Remedy*);
-  - **Article XXIII-A** (*Justice Objective and Scope*); and
+  - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*);
+  - **Article XXIV-A** (*Justice Objective and Scope*); and
   - applicable procedural-integrity safeguards in adopted implementation text.
   Where feasible, systems should provide **peaceful succession or reauthorization** rather than unreviewable continuity of power.
 - **Pluralism:** This Constitution does **not** mandate a single global polity structure. Multiple mechanisms may coexist across federations if boundaries, **non-domination**, and Rights Floors in Chapter Four remain satisfied.
@@ -193,7 +193,7 @@ The democratic-institution minimum checks in [§3.2.3 Contested Selection, Oppos
     - be used as a reason to remove them from a role.
 - A design fails these minimum checks, and the **Pluralism** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism), if it lets opposition exist on paper while shutting it out in practice. Ways of shutting it out include:
     - making opponents secretly dependent on the information channels they need to reach others (covert info-sphere dependency);
-    - capturing the stewardship of high-autonomy systems, contrary to **Article XVI-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*); and
+    - capturing the stewardship of high-autonomy systems, contrary to **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*); and
     - any other structural means with the same effect.
 
 <a id="322-eligibility-for-governing-and-critical-stewardship-roles"></a>
@@ -222,7 +222,7 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
         - **Article XI-B** (*Ordinary Expression*);
         - **Article XI-E** (*Press and Journalistic Activity*);
         - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
-        - **Article XVII-A** (*Protected Activity*).
+        - **Article XVIII-A** (*Protected Activity*).
 3. **Peaceful-succession guarantee** — the mechanism must say how power is handed to someone new or renewed for those who hold it, and that handover must happen on the terms the mechanism states. Blocking the handover, or making it materially harder, counts as a failure of the mechanism, to be challenged and corrected under the **Failure and Correction** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism).
 
 <a id="324-selection-funding-boundaries"></a>
@@ -249,7 +249,7 @@ Money given or spent to influence a selection is limited by these rules:
     - **Dependency:** Support that creates material dependency between the selected sentient and the supporter is a conflict under **Article XV-A** (*Non-Capture Structure*). It must be disclosed, and the selected sentient must recuse from matters in which the supporter has a material stake.
 - **Enforcement and review:**
     - **Enforcement:** Compliance must be audited by a body structurally separate from the candidates and appointers, which is an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum or an equivalent independent check. It may order correction, clawback of ineligible funds, and disqualification where a violation is material. Violations route as integrity triggers under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and **CJS-3.110 §6** (*integrity assurance and resilience operations*).
-    - **Outcome review:** At each periodic revalidation under [**Article XXX-A**](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed, and revise them where they fall short. The measures it must publish are in [Subcore 21-B §8 Outcome Review Measures](subcore_21.020_selection_funding.md#8-outcome-review-measures).
+    - **Outcome review:** At each periodic revalidation under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed, and revise them where they fall short. The measures it must publish are in [Subcore 21-B §8 Outcome Review Measures](subcore_21.020_selection_funding.md#8-outcome-review-measures).
 
 <a id="325-forum-appointment-independence-requirement"></a>
 
@@ -299,7 +299,7 @@ Forums judge the very authorities that govern, so those authorities must not get
     - other incorporated procedure.
 - **Anti-serial abuse and stability:** Recall must not become a tool for structured harassment or permanent campaigning.
     - Mechanisms must include **cooling** or **anti-serial** rules proportionate to **material impact** and to the system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
-    - Bad-faith patterns remain contestable under **Article XVI-A** (*Reliability and Trustworthiness Baseline*) and **Article XXIII-A** (*Justice Objective and Scope*).
+    - Bad-faith patterns remain contestable under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XXIV-A** (*Justice Objective and Scope*).
 - **High-impact alignment:** A recall vote that would change a **Foundational Constitutional Choice** outcome or the legitimacy mechanism itself remains subject to:
     - the **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gate; and
     - the requirements of [§4 Ethical Culture and Integrity (Federated Scale)](#4-ethical-culture-and-integrity-federated-scale), where they apply.
@@ -461,7 +461,7 @@ Where an adopter's legitimacy mechanism includes collective voting or an analogo
 - Upstream: [§6](#6-voting-and-binding-collective-choice-protocols) collective-choice framework; [§3](#3-authorization-and-legitimacy-of-governing-authority) legitimacy mechanism for binding choice procedures.
 - Downstream: Governance participation and standing in
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
-  - [Article XXII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxii-standing-and-participation-status); foundational constitutional choice and stakeholder machinery in
+  - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status); foundational constitutional choice and stakeholder machinery in
   - [Chapter Three — Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) (S3-L) and related
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) entries as operative text routes;
   - **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final anti-constitutional-misconduct designation (ACMD)** on qualifying **Violation Axis slot 7, 8, or 9** findings and due-process safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause in this subsection.
@@ -524,7 +524,7 @@ This subsection sets the requirements for the outcome records, gates, and method
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) entitlement, records, and legitimacy-gate requirements.
-- Downstream: Rights-collision discipline under [Article XXIX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxix-b-rights-collision-procedure-and-restorative-alignment) and [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) as referenced; challenge and reopening pathways in Chapter Four.
+- Downstream: Rights-collision discipline under [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) and [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) as referenced; challenge and reopening pathways in Chapter Four.
 - Read with:
   - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), including
   - [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-collective-choice-decision-resolution-process),
@@ -542,7 +542,7 @@ Where material disagreement requires a **binding stakeholder choice** within an 
 
 - **Structured process:** deliberation starts locally, options are evaluated in more than one way, and the decision can be reopened when results diverge from the plan.
 - **Limited weighting:** stakeholder representation and weight stay within published limits.
-- **Open rights collisions:** a conflict between rights is resolved and recorded openly, under **Article XXIX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+- **Open rights collisions:** a conflict between rights is resolved and recorded openly, under **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
 - **Narrow emergencies:** acting before deliberation is allowed only as a narrow, temporary exception, read with [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
 - **Charter Pointer:** a System Charter or Institutional Charter points to these published process rules rather than repeating them ([Subcore 21-F §5 Charter Pointer Rule](subcore_21.060_binding_collective_choice.md#5-charter-pointer-rule)).
 

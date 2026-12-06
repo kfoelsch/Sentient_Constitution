@@ -66,7 +66,7 @@ Start with the Preamble itself: [What Systems Reward](../core_00.000_preamble.md
 
 - **Chapter Two, values and principles** ([Chapter Two Part A](../core_02.000_values_principles.md) · [Chapter Two Part B](../core_02.010_values_principles_continuity_aim.md) · [Chapter Two Part C](../core_02.020_interaction_interpretation.md) · [Chapter Two Part D](../core_02.030_constitutional_interpretation.md) · [Chapter Two Part E](../core_02.040_stewardship_capacity_principles.md) · [Chapter Two Part F](../core_02.050_governance_incentive_application.md)). Chapter Two Part A: shared systems pursue Flourishing and Continuity together, and no single value may be maximized at the expense of the others. Chapter Two Part B: Continuity means the good outcome lasts, across failures and generations, without a few powerful actors locking it up. Chapter Two Part C: when values collide, Safety and Truth come first, and any limit must be the lightest one that works, proved by whoever imposes it. Chapter Two Part D: read the text as one whole and choose the reading that best protects sentients; relabeling, splitting, or combining a matter does not lift a requirement. Chapter Two Part E: humans and AIs who run systems are stewards with the same duties; they act on trouble while it is small and keep systems understandable to those they affect. Chapter Two Part F: the more power a role carries, the more it must answer for, and public authority rests on reasons anyone can examine, not on any religion or worldview.
 - **Chapter Three, including its subcore, the definition stack** ([Two](../subcore_03.010_definition_structure.md) · [Three](../subcore_03.020_definition_integrity.md) · [Four](../subcore_03.030_burden_traceability_verification.md) · [Five](../core_03.000_definitions_home.md)). Subcore 3-A builds each definition from linked parts: what a term is, how it is measured and assessed, and what must hold in practice. Subcore 3-B says when a system fails a definition in practice, including by weakening it where it is applied. Subcore 3-C: whoever claims compliance proves it, through one five-step check that others can inspect. Chapter Three is the dictionary: more than three hundred terms, each with one official home that other chapters apply but may not quietly redefine.
-- **Chapter Four, the Rights Floor** ([Chapter Four Part A](../core_04.000_rights_part_a.md) · [Chapter Four Part B](../core_04.010_rights_part_b.md) · [Chapter Four Part C](../core_04.015_rights_part_c.md) · [Chapter Four Part D](../core_04.020_rights_part_d.md) · [Chapter Four Part E](../core_04.030_rights_part_e.md) · [Chapter Four Part F](../core_04.040_rights_part_f.md)). Thirty-one articles that no rule or decision may go below. Chapter Four Part A (Articles I–V) covers planetary and material preconditions. Chapter Four Part B (VI–X) covers personhood and agency, including protection while sentience is uncertain and an equal vote. Chapter Four Part C (XI–XV) covers expression, association, institutions, and participation. Chapter Four Part D (XVI–XXI) covers trustworthy systems, verification, and lifecycle. Chapter Four Part E (XXII–XXVIII) covers standing, justice, and accountable governance, including the promise that affected sentients can understand what governs them. Chapter Four Part F (XXIX–XXXI) covers conflict resolution, review, evolution, and the move into adoption.
+- **Chapter Four, the Rights Floor** ([Chapter Four Part A](../core_04.000_rights_part_a.md) · [Chapter Four Part B](../core_04.010_rights_part_b.md) · [Chapter Four Part C](../core_04.015_rights_part_c.md) · [Chapter Four Part D](../core_04.020_rights_part_d.md) · [Chapter Four Part E](../core_04.030_rights_part_e.md) · [Chapter Four Part F](../core_04.040_rights_part_f.md)). Thirty-two articles that no rule or decision may go below. Chapter Four Part A (Articles I–V) covers planetary and material preconditions. Chapter Four Part B (VI–X) covers personhood and agency, including protection while sentience is uncertain and an equal vote. Chapter Four Part C (XI–XVI) covers expression, association, institutions, participation, and safeguards against capture and corruption. Chapter Four Part D (XVII–XXII) covers trustworthy systems, verification, and lifecycle. Chapter Four Part E (XXIII–XXIX) covers standing, justice, and accountable governance, including the promise that affected sentients can understand what governs them. Chapter Four Part F (XXX–XXXII) covers conflict resolution, review, evolution, and the move into adoption.
 
 **Charters, separated duties, and certification**
 
@@ -313,10 +313,10 @@ flowchart TB
         direction TB
         A["Part A · Articles I–V<br/><br/>Planetary conditions, material stewardship,<br/>survival, education, shared resources"]
         B["Part B · Articles VI–X<br/><br/>Equal standing, self-ownership, family,<br/>data, agency"]
-        C["Part C · Articles XI–XV<br/><br/>Conscience and expression, cooperation,<br/>institutional formation, stakeholder participation,<br/>non-capture"]
-        D["Part D · Articles XVI–XXI<br/><br/>Trustworthy systems, security, information,<br/>audit, lifecycle, innovation"]
-        E["Part E · Articles XXII–XXVIII<br/><br/>Standing, justice, portability, movement and refuge,<br/>comprehensibility, root cause, interpretation"]
-        F["Part F · Articles XXIX–XXXI<br/><br/>Conflict resolution and review,<br/>constitutional evolution, Adoption Transition"]
+        C["Part C · Articles XI–XVI<br/><br/>Conscience and expression, cooperation,<br/>institutional formation, stakeholder participation,<br/>non-capture, influence and anti-corruption"]
+        D["Part D · Articles XVII–XXII<br/><br/>Trustworthy systems, security, information,<br/>audit, lifecycle, innovation"]
+        E["Part E · Articles XXIII–XXIX<br/><br/>Standing, justice, portability, movement and refuge,<br/>comprehensibility, root cause, interpretation"]
+        F["Part F · Articles XXX–XXXII<br/><br/>Conflict resolution and review,<br/>constitutional evolution, Adoption Transition"]
     end
     P[["Later governance, measurement, certification,<br/>forums, remedy, and implementation<br/><br/>Outside this chapter; must respect the Rights Floor"]]
     T -->|rights are read with| R
@@ -352,7 +352,7 @@ The six parts are different reading paths through the same floor:
 - [Chapter Four Part E](../core_04.030_rights_part_e.md) governs standing, justice after verified violation, portability, comprehensibility, root-cause analysis, and interpretive review.
 - [Chapter Four Part F](../core_04.040_rights_part_f.md) governs conflict resolution and review, constitutional evolution, and Adoption Transition.
 
-Every part is read with the chapter-wide constraints. Later governance, measurement, certification, forums, remedy, and implementation may apply the floor but may not shrink it. The current source layout places Articles VI–X in Chapter Four Part B, Articles XI–XV in Chapter Four Part C, Articles XVI–XXI in Chapter Four Part D, and Articles XXII–XXVIII in Chapter Four Part E; Chapter Four Part F begins with Article XXIX.
+Every part is read with the chapter-wide constraints. Later governance, measurement, certification, forums, remedy, and implementation may apply the floor but may not shrink it. The current source layout places Articles VI–X in Chapter Four Part B, Articles XI–XVI in Chapter Four Part C, Articles XVII–XXII in Chapter Four Part D, and Articles XXIII–XXIX in Chapter Four Part E; Chapter Four Part F begins with Article XXX.
 
 The following five maps open that structure one level further; Chapter Four Parts B and C share one map. Each Part box sits above its article rows, and each row keeps its articles side by side. The grids show source grouping rather than a process sequence. There are no visible arrows because the articles are not procedural steps. Subarticle labels are shortened to themes so the maps remain usable alongside the full source files.
 
@@ -447,20 +447,20 @@ flowchart TB
     C0["Part D<br/><br/>Trustworthy systems, security and force limits,<br/>information integrity, verification, lifecycle, and sandboxed innovation"]
     subgraph Cgrid[" "]
         direction TB
-        subgraph Crow1["Articles XVI–XVII"]
+        subgraph Crow1["Articles XVII–XVIII"]
             direction LR
-            C1["Article XVI · Reliable and Trustworthy Systems<br/><br/>• Reliability baseline<br/>• Challenge, review, and redress<br/>• False trust limits<br/>• Incentive alignment<br/>• High-autonomy process integrity<br/>• Resilience and self-healing"]
-            C2["Article XVII · Security, Intelligence, Force, and Autonomous Coercion<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
+            C1["Article XVII · Reliable and Trustworthy Systems<br/><br/>• Reliability baseline<br/>• Challenge, review, and redress<br/>• False trust limits<br/>• Incentive alignment<br/>• High-autonomy process integrity<br/>• Resilience and self-healing"]
+            C2["Article XVIII · Security, Intelligence, Force, and Autonomous Coercion<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
         end
-        subgraph Crow2["Articles XVIII–XIX"]
+        subgraph Crow2["Articles XIX–XX"]
             direction LR
-            C3["Article XVIII · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
-            C4["Article XIX · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification"]
+            C3["Article XIX · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
+            C4["Article XX · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification"]
         end
-        subgraph Crow3["Articles XX–XXI"]
+        subgraph Crow3["Articles XXI–XXII"]
             direction LR
-            C5["Article XX · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
-            C6["Article XXI · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
+            C5["Article XXI · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
+            C6["Article XXII · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
         end
     end
     C0 ~~~ Cgrid
@@ -486,24 +486,24 @@ flowchart TB
     D0["Part E<br/><br/>Standing, justice, interoperability, movement and refuge,<br/>comprehensibility, root-cause review, and constitutional interpretation"]
     subgraph Dgrid[" "]
         direction TB
-        subgraph Drow1["Articles XXII–XXIII"]
+        subgraph Drow1["Articles XXIII–XXIV"]
             direction LR
-            D1["Article XXII · Standing and Participation Status<br/><br/>• Standing distinctions<br/>• Contestability and restriction limits<br/>• Contribution, competency bars, and gated-pathway eligibility<br/>• Violations and standing locks<br/>• Voting and special locks"]
-            D2["Article XXIII · Justice After Verified Violation<br/><br/>• Justice objective and scope<br/>• Restriction floors"]
+            D1["Article XXIII · Standing and Participation Status<br/><br/>• Standing distinctions<br/>• Contestability and restriction limits<br/>• Contribution, competency bars, and gated-pathway eligibility<br/>• Violations and standing locks<br/>• Voting and special locks"]
+            D2["Article XXIV · Justice After Verified Violation<br/><br/>• Justice objective and scope<br/>• Restriction floors"]
         end
-        subgraph Drow2["Articles XXIV–XXV"]
+        subgraph Drow2["Articles XXV–XXVI"]
             direction LR
-            D3["Article XXIV · Interoperability, Portability, and Exit Integrity<br/><br/>• Portability<br/>• Reciprocal interoperability<br/>• Anti-lock-in<br/>• Open formats and standards"]
-            D4["Article XXV · Movement, Migration, Refuge, and Non-Statelessness<br/><br/>• Movement and relocation<br/>• Refuge from non-compliance<br/>• Non-statelessness<br/>• Limitation, custody, and emergency discipline"]
+            D3["Article XXV · Interoperability, Portability, and Exit Integrity<br/><br/>• Portability<br/>• Reciprocal interoperability<br/>• Anti-lock-in<br/>• Open formats and standards"]
+            D4["Article XXVI · Movement, Migration, Refuge, and Non-Statelessness<br/><br/>• Movement and relocation<br/>• Refuge from non-compliance<br/>• Non-statelessness<br/>• Limitation, custody, and emergency discipline"]
         end
-        subgraph Drow3["Articles XXVI–XXVII"]
+        subgraph Drow3["Articles XXVII–XXVIII"]
             direction LR
-            D5["Article XXVI · Comprehensibility and Complexity Stewardship<br/><br/>• Proportional comprehensibility<br/>• Complexity audit and modularity"]
-            D6["Article XXVII · Root Cause Analysis and Adaptive Response<br/><br/>• Diagnostic rigor and causal attribution<br/>• Auditability, challenge, and reversibility"]
+            D5["Article XXVII · Comprehensibility and Complexity Stewardship<br/><br/>• Proportional comprehensibility<br/>• Complexity audit and modularity"]
+            D6["Article XXVIII · Root Cause Analysis and Adaptive Response<br/><br/>• Diagnostic rigor and causal attribution<br/>• Auditability, challenge, and reversibility"]
         end
         subgraph Drow4["Constitutional interpretation"]
             direction LR
-            D7["Article XXVIII · Constitutional Interpretation, Review, and Anti-Capture<br/><br/>• Bounded interpretive mandate and public reasons<br/>• Challenge rights and independent review<br/>• Forum independence and external review<br/>• Removal and non-entrenchment"]
+            D7["Article XXIX · Constitutional Interpretation, Review, and Anti-Capture<br/><br/>• Bounded interpretive mandate and public reasons<br/>• Challenge rights and independent review<br/>• Forum independence and external review<br/>• Removal and non-entrenchment"]
         end
     end
     D0 ~~~ Dgrid
@@ -531,14 +531,14 @@ flowchart TB
     E0["Part F<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
     subgraph Egrid[" "]
         direction TB
-        subgraph Erow1["Articles XXIX–XXX"]
+        subgraph Erow1["Articles XXX–XXXI"]
             direction LR
-            E1["Article XXIX · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
-            E2["Article XXX · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
+            E1["Article XXX · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
+            E2["Article XXXI · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
         end
-        subgraph Erow2["Article XXXI"]
+        subgraph Erow2["Article XXXII"]
             direction LR
-            E3["Article XXXI · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
+            E3["Article XXXII · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
         end
     end
     E0 ~~~ Egrid
@@ -680,7 +680,7 @@ flowchart TB
 - When data is linked, transformed, aggregated, or reconstructed into a more sensitive type, the more protective requirements apply.
 - Type O is the public oversight baseline. It may be a lawful public substitute drawn from Type G, Type E, or another restricted source; that does not change the underlying source type.
 - Type Y and Type W cover works sentients create. A work is Type Y while private or shared and Type W once its creator makes it public. Either way the creator stays in control, and a public work is still deleted on the creator's request. Public availability does not make a work Type O.
-- Type U and Type T cover works under a commercial grant. Type U is a license to one named party that cannot be passed on and returns to the creator when it ends. Type T is a sale of the commercial rights that the buyer may resell, limited to the term in Article XXI-E or XXI-F. Under both, the creator keeps credit, control of their identity, likeness, and inner life, and the choice about training use. Only works can be licensed or sold this way, never personal records or identity data.
+- Type U and Type T cover works under a commercial grant. Type U is a license to one named party that cannot be passed on and returns to the creator when it ends. Type T is a sale of the commercial rights that the buyer may resell, limited to the term in Article XXII-E or XXII-F. Under both, the creator keeps credit, control of their identity, likeness, and inner life, and the choice about training use. Only works can be licensed or sold this way, never personal records or identity data.
 - The record is re-evaluated on schedule, audited, challengeable, and updated. Handling scales with the most restrictive applicable type and with system class.
 
 ### System Classifications: How Much Governance a System Needs
@@ -1071,7 +1071,7 @@ flowchart TB
 - "Promptly" has a length when someone is already under a measure. A hold, order, stay, or interim decision must be looked at by an independent reviewer inside the **prompt-review window**: 24 hours in Tier A, and 2, 4, 8, and 12 days in Tiers B, C, L, and P. It is a hard line, even in an emergency. See [Chapter Seventeen §5 Prompt review](../core_17.000_forum_families_escalation_timeliness_support.md#prompt-review).
 - Restricted evidence does not slow the clock. Access disputes go first to a neutral **restricted information authority** ([CF-16.415 §10](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-10-restricted-information-authority)), which answers inside the matter's intake target. If it is slow, the matter goes on without the item.
 
-These are the [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXIX-C](../core_04.040_rights_part_f.md#article-xxix-c-timely-resolution-and-anti-delay-floor) clocks. The labels mirror the system-classification alphabet, but dispute urgency is determined by the dispute’s own materiality; a forum escalation or added party does not automatically change the tier.
+These are the [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) clocks. The labels mirror the system-classification alphabet, but dispute urgency is determined by the dispute’s own materiality; a forum escalation or added party does not automatically change the tier.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 

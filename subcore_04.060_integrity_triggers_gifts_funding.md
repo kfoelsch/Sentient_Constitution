@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §4 was its section 4.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
 > **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
 
 </details>
@@ -21,7 +21,7 @@
 Subcore 4-B is the constitutional owner of:
 
 - the **integrity trigger categories** every institution uses;
-- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*);
+- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
 - the **disclosure audits** that verify [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures; and
 - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
 
@@ -46,8 +46,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XV-F](core_04.015_rights_part_c.md#article-xv-f-funding-integrity) (*Funding Integrity*).
+  - [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
 
 <a id="3-integrity-trigger-categories"></a>
 
@@ -85,7 +85,7 @@ Standing Records remain under [Subcore 10-B](subcore_10.020_standing_assessment.
 
 ### 4. Gifts, Apparent Conflicts, and Funding Integrity
 
-*In plain terms: **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XV-F** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This subsection says how an institution keeps the registers and logs that make those rules checkable.*
+*In plain terms: **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XVI-C** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This subsection says how an institution keeps the registers and logs that make those rules checkable.*
 
 **Gift register:** Each covered body, **appointing authority**, and **adopting institution** keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
 
@@ -102,14 +102,14 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 - **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)-D (*Non-Capture Structure*).
 - **Nominal value:** the adopting institution also publishes a nominal value below which no register entry is needed. It must be well below the gift threshold.
 
-**What is not a gift:** The following are not gifts for **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*), though each is still recorded where this subsection or another rule requires it:
+**What is not a gift:** The following are not gifts for **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), though each is still recorded where this subsection or another rule requires it:
 
 - ordinary pay, expenses, and benefits from the body itself;
 - gifts from family or close personal friends, given for personal reasons and not connected to any matter; such gifts are still barred where the giver is an interested party with a pending matter;
 - refreshments and materials offered on equal terms to every participant in a meeting or event; and
 - public awards made openly by a body with no matter before the recipient.
 
-**Apparent-conflict clearance:** A member or panelist who discloses an apparent conflict under **Article XV-E** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter. The clearance decision is published, names the facts disclosed, and gives reasons. A cleared member may be challenged by any party, and the challenge is decided by a seat other than the one that cleared the member.
+**Apparent-conflict clearance:** A member or panelist who discloses an apparent conflict under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter. The clearance decision is published, names the facts disclosed, and gives reasons. A cleared member may be challenged by any party, and the challenge is decided by a seat other than the one that cleared the member.
 
 **Funding-change log:** Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. The log must let a reader see whether a change followed a decision adverse to the funder.
 

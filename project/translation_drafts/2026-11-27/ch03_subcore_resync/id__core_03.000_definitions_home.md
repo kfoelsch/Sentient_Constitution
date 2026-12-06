@@ -1023,12 +1023,12 @@ Menyebut suatu definisi Mandiri atau Semi-mandiri tidak mengizinkannya melewati 
 
 Direktori ini mendaftar **Definisi A-Z** dan **Klaster A-Z** secara terpisah. Setiap label definisi Bab Lima yang tampak muncul sekali, dan setiap heading klaster bernomor muncul sekali. Tautan memakai jangkar stabil hanya untuk navigasi; mereka tidak menciptakan aturan perutean, entri penunjuk, rumah alternatif, atau definisi stub. Aturan pemenuhan bersama bagi klaster dependen dinyatakan di bawah [bagian 2 — Aturan meta klaster dependen](#2-aturan-meta-klaster-dependen) di atas.
 
-<a id="independent-definitions-a-z"></a>
-<a id="semi-independent-definitions-a-z"></a>
-<a id="dependent-clusters-a-z"></a>
-<a id="definitions-a-z-unified"></a>
-<a id="all-definitions-and-clusters-a-z"></a>
-<a id="definitions-a-z"></a>
+<a id="legacy-independent-definitions-a-z"></a>
+<a id="legacy-semi-independent-definitions-a-z"></a>
+<a id="legacy-dependent-clusters-a-z"></a>
+<a id="legacy-definitions-a-z-unified"></a>
+<a id="legacy-all-definitions-and-clusters-a-z"></a>
+<a id="legacy-definitions-a-z"></a>
 
 #### Definisi A-Z
 
@@ -1298,7 +1298,7 @@ Direktori ini mendaftar **Definisi A-Z** dan **Klaster A-Z** secara terpisah. Se
 - [Senjata bahaya massal](../../core_05.035_band_accountability.md#weapons-of-mass-harm)
 - [Kesejahteraan](../../core_05.040_band_continuity.md#wellbeing)
 
-<a id="clusters-a-z"></a>
+<a id="legacy-clusters-a-z"></a>
 
 #### Klaster A-Z
 

@@ -39,7 +39,7 @@ Two adopters that trust each other are tempted to share more than they should, a
 - Chapter Two principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
-  - [Article XVI-B](core_04.020_rights_part_d.md#article-xvi-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+  - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 
 <a id="3-gatekeeper-checks-across-adopters"></a>
 ### 3. Gatekeeper Checks Across Adopters

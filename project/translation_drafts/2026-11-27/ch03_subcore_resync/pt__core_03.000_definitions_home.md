@@ -758,12 +758,12 @@ Chamar Independente ou Semi-independente uma definição não lhe permite pular 
 
 Este diretório enumera **Definições A-Z** e **Aglomerados A-Z** em separado. Cada rótulo visível de definição do Capítulo Cinco aparece uma vez, e cada cabeçalho numerado de aglomerado aparece uma vez. Os links usam âncoras estáveis só para navegação; não criam regras de roteamento, entradas de ponteiro, lares alternativos nem definições stub. As regras de satisfação conjunta para aglomerados dependentes enunciam-se sob [seção 2 — Regras meta de aglomerado dependente](#2-regras-meta-de-aglomerado-dependente) acima.
 
-<a id="independent-definitions-a-z"></a>
-<a id="semi-independent-definitions-a-z"></a>
-<a id="dependent-clusters-a-z"></a>
-<a id="definitions-a-z-unified"></a>
-<a id="all-definitions-and-clusters-a-z"></a>
-<a id="definitions-a-z"></a>
+<a id="legacy-independent-definitions-a-z"></a>
+<a id="legacy-semi-independent-definitions-a-z"></a>
+<a id="legacy-dependent-clusters-a-z"></a>
+<a id="legacy-definitions-a-z-unified"></a>
+<a id="legacy-all-definitions-and-clusters-a-z"></a>
+<a id="legacy-definitions-a-z"></a>
 
 #### Definições A-Z
 
@@ -1033,7 +1033,7 @@ Este diretório enumera **Definições A-Z** e **Aglomerados A-Z** em separado. 
 - [Armas de dano em massa](../../core_05.035_band_accountability.md#weapons-of-mass-harm)
 - [Bem-estar](../../core_05.040_band_continuity.md#wellbeing)
 
-<a id="clusters-a-z"></a>
+<a id="legacy-clusters-a-z"></a>
 
 #### Aglomerados A-Z
 

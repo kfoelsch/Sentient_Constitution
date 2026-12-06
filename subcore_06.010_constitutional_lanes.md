@@ -66,7 +66,7 @@ Chapter Six keeps the four seats apart on each single act. The lanes do the same
     - [Flourishing](core_00.000_preamble.md#flourishing): failures are caught before they harm sentients;
     - [Continuity](core_00.000_preamble.md#continuity): separated lanes make capture of a whole institution harder;
 - Chapter Two principles: [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
-- Chapter Four Articles: [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*);
+- Chapter Four Articles: [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*);
 - Chapter Six: [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
 
 ---

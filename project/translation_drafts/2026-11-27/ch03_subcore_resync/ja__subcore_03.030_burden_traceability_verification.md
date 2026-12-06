@@ -247,6 +247,7 @@ Draft provenance
 
 > **現行ソース§7のステージング訳（未統合）：** このブロックは固定したソースの§7を訳したもの。下の旧本文とは分けて置き、旧本文の番号は変更せず、ファイル全体の照合が済んだことを示すものではない。
 
+<a id="7-compliance-evidence-standard"></a>
 <a id="staging-7-compliance-evidence-standard-ja"></a>
 #### §7 遵守証拠基準
 

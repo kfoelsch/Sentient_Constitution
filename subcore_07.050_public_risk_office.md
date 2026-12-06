@@ -64,8 +64,8 @@
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXI](core_04.020_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXII](core_04.020_rights_part_d.md#article-xxii-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
@@ -76,7 +76,7 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Apart from the Public Information Office:**
 
-- **Separate decision-makers:** no one may at the same time hold a decision seat in this office and in the Public Information Office. Each office has its own competency gate, pool, and draw.
+- **Separate decision-makers:** under Chapter Two §17.8 (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Information Office. Each office has its own competency gate, pool, and draw.
 - **Separate money:** each office has its own funding floor and reserve. Neither sets, reduces, or conditions the other's funding.
 - **No direction either way:** neither office directs the other's methods, findings, warnings, or release.
 - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under *Access to information* in Chapter Seven §3 (*What Makes a Body Independent*).
@@ -85,7 +85,7 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 **Apart from those it watches:**
 
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in Chapter Seven §3 (*What Makes a Body Independent*) applies in full, because a warning can move prices.
-- **After leaving:** the cooling-off period of [Article XV-E](core_04.015_rights_part_c.md#article-xv-e-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.
 - **Not paid by those it watches:** no part of the office's funding comes from fees, charges, or gifts from a body whose risk it assesses.
 
 **Seats and removal:**

@@ -1011,12 +1011,12 @@ See **Anti-Segmentation Principle**.
 
 이 색인은 **정의 A-Z**와 **무리 A-Z**를 따로 열거한다. 보이는 제5장 정의 꼬리표는 각 한 번, 번호 붙은 무리 머리글은 각 한 번 나타난다. 링크는 탐색만을 위한 안정 앵커를 쓴다; 라우팅 규칙, 포인터 항목, 대체 거처, 또는 스텁 정의를 만들지 않는다. 의존 무리의 공동 충족 규칙은 위의 [2절 — 의존 무리 메타 규칙](#2-의존-무리-메타-규칙)에서 말한다.
 
-<a id="independent-definitions-a-z"></a>
-<a id="semi-independent-definitions-a-z"></a>
-<a id="dependent-clusters-a-z"></a>
-<a id="definitions-a-z-unified"></a>
-<a id="all-definitions-and-clusters-a-z"></a>
-<a id="definitions-a-z"></a>
+<a id="legacy-independent-definitions-a-z"></a>
+<a id="legacy-semi-independent-definitions-a-z"></a>
+<a id="legacy-dependent-clusters-a-z"></a>
+<a id="legacy-definitions-a-z-unified"></a>
+<a id="legacy-all-definitions-and-clusters-a-z"></a>
+<a id="legacy-definitions-a-z"></a>
 
 - [추상적 엄격성](../../core_05.045_band_integrative.md#abstract-strictness)
 - [접근성](../../core_05.055_band_participation.md#accessibility)
@@ -1280,7 +1280,7 @@ See **Anti-Segmentation Principle**.
 - [대규모 해 무기](../../core_05.035_band_accountability.md#weapons-of-mass-harm)
 - [복지](../../core_05.040_band_continuity.md#wellbeing)
 
-<a id="clusters-a-z"></a>
+<a id="legacy-clusters-a-z"></a>
 
 #### 무리 A-Z
 

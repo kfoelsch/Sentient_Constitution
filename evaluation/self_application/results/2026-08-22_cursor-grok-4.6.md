@@ -112,7 +112,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Finding:** Yes
 
-**Load-bearing home:** [Article XVII — Audit, Transparency, and Independent Verification](../../../core_06.015_rights_part_c.md#article-xviii-audit-transparency-and-independent-verification); [Auditability](../../../core_05.050_band_oversight.md#auditability); [Oversight measurement family](../../../core_05.020_apex_oversight_leg.md#oversight-measurement-family).
+**Load-bearing home:** [Article XVII — Audit, Transparency, and Independent Verification](../../../core_06.015_rights_part_c.md#article-xix-audit-transparency-and-independent-verification); [Auditability](../../../core_05.050_band_oversight.md#auditability); [Oversight measurement family](../../../core_05.020_apex_oversight_leg.md#oversight-measurement-family).
 
 **Falsifier:** If the steward’s word, a single auditor, a happy-path snapshot, or a ceremonial review could substitute for reconstructable independent verification; or if dropping audit trails to hit a deadline were a valid compliance path.
 
