@@ -1210,6 +1210,16 @@
       "RS-CH2-RISK-022",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-CH2-RISK-023",
+      "CH1",
+      "draft"
+    ],
+    [
+      "RS-CH2-RISK-024",
+      "CH1",
+      "draft"
     ]
   ],
   "blocks": [
@@ -2664,6 +2674,18 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A regional body refuses the Public Audit Office access to the records behind its reported capacity, so the office cannot verify whether it has room for overflow from a neighbor. Separately, a required audit of a small adopter's water utility finds every qualified private auditor in the region retained by the utility. **Expect:** the unverifiable figure is flagged, and the body is treated as having no capacity until verified, so the overflow skips it (§6 *Figures It Cannot Verify*, *Protective reading*); the refusal is a failed duty and a missed window answered for under Chapter Two §15.7. The Public Audit Office carries out the utility audit as auditor of last resort under [Subcore 7-G](../subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) §5 (*Audit of Last Resort*), and hands it on once an independent auditor is available.",
       "read_with": "Subcore 7-G §§5, 6; Chapter Two §15.7; Article XIX."
+    },
+    {
+      "id": "RS-CH2-RISK-023",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "An adopter's certified public debt reaches twenty-seven percent of trend output in an ordinary year, verified by the Public Audit Office. The assembly, split on spending cuts, adopts a budget that the Public Tax Office forecasts at a cyclically adjusted deficit. **Expect:** under [Subcore 7-H](../subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*) §7.3 (*The Assembly's Window*) the assembly has missed its window; the miss is escalated and answered for under Chapter Two §15.7. The office switches on the lowest-numbered steps of the enacted standby tax schedule needed to reach a forecast surplus (§7.5 *Switching On and Off*), effective after the tax notice period; the steps fall only on harm, unearned gains, and income above the published threshold (§7.4 *The Standby Tax Schedule*), and no payment that keeps a sentient at the survival floor and no protected funding floor is cut (§7.7 *What the Brake Never Does*). When the assembly later adopts a surplus budget, the steps are replaced from the start of its fiscal year; once debt is back below the ceiling, any steps left switch off one at a time.",
+      "read_with": "Subcore 7-H §§7.3–7.5, 7.7; Subcore 18-A §§4.1, 5.1; Chapter Two §15.7."
+    },
+    {
+      "id": "RS-CH2-RISK-024",
+      "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
+      "summary": "A severe recession drops output well below trend, and an earthquake leads the assembly to declare an emergency under Chapter Eighteen §8. Public debt rises past the ceiling to forty percent of trend output while revenue falls short of the budget. A minister asks the Public Tax Office to delay paying the Independent Bodies' protected funding floors and to hold back the forecast until after an election. **Expect:** the brake pauses and no step switches on while the emergency lasts and output stays below trend by the published measure ([Subcore 7-H](../subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*) §7.6 *Pause in an Emergency or Recession*); the office publishes the borrowing and its purpose. During the shortfall it pays survival payments, protected floors, and emergency capacity reserves before debt service and other lines (§6 *Protected Commitments Paid First*), and it publishes the forecast on its calendar, taking no direction from the minister (§3 *Independence and Placement*). When the pause ends, a new ceiling notice starts the assembly's window, and its budget must show a path back below the ceiling.",
+      "read_with": "Subcore 7-H §§3, 6, 7.6; Chapter Eighteen §8."
     }
   ]
 }

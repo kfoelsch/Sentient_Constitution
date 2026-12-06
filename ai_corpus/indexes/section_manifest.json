@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-06T01:14:57+00:00",
+  "generated_at": "2026-12-06T01:22:41+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -545,13 +545,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 279,
+      "total_lines": 286,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":279,"anchor":"#chapter-seven-independent-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":39,"line_end":53,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":54,"line_end":81,"anchor":"#2-why-independent-bodies-exist"},
-        {"header":"3. What Makes a Body Independent","level":3,"line_start":82,"line_end":206,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":207,"line_end":279,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":286,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":54,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":55,"line_end":82,"anchor":"#2-why-independent-bodies-exist"},
+        {"header":"3. What Makes a Body Independent","level":3,"line_start":83,"line_end":207,"anchor":"#3-what-makes-a-body-independent"},
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":208,"line_end":286,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -1693,6 +1693,29 @@
         {"header":"8. Limits on Its Power","level":3,"line_start":139,"line_end":154,"anchor":"#8-limits-on-its-power"},
         {"header":"9. Working with the Other Offices","level":3,"line_start":155,"line_end":165,"anchor":"#9-working-with-the-other-offices"},
         {"header":"10. Records, Audit of the Auditor, and Challenge","level":3,"line_start":166,"line_end":185,"anchor":"#10-records-audit-of-the-auditor-and-challenge"}
+      ]
+    },
+    "subcore_07.080_public_tax_office.md": {
+      "total_lines": 250,
+      "sections": [
+        {"header":"SUBCORE 7-H: PUBLIC TAX OFFICE","level":1,"line_start":2,"line_end":250,"anchor":"#subcore-7-h-public-tax-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Tax Office Exists","level":3,"line_start":44,"line_end":72,"anchor":"#2-why-the-public-tax-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":73,"line_end":85,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Revenue Administration","level":3,"line_start":86,"line_end":98,"anchor":"#4-revenue-administration"},
+        {"header":"5. Forecasts and Certified Figures","level":3,"line_start":99,"line_end":112,"anchor":"#5-forecasts-and-certified-figures"},
+        {"header":"6. Protected Commitments Paid First","level":3,"line_start":113,"line_end":127,"anchor":"#6-protected-commitments-paid-first"},
+        {"header":"7. The Debt Ceiling and the Fiscal Brake","level":3,"line_start":128,"line_end":203,"anchor":"#7-the-debt-ceiling-and-the-fiscal-brake"},
+        {"header":"7.1 The Ceiling","level":4,"line_start":133,"line_end":141,"anchor":"#71-the-ceiling"},
+        {"header":"7.2 How Debt Is Measured","level":4,"line_start":142,"line_end":150,"anchor":"#72-how-debt-is-measured"},
+        {"header":"7.3 The Assembly's Window","level":4,"line_start":151,"line_end":159,"anchor":"#73-the-assemblys-window"},
+        {"header":"7.4 The Standby Tax Schedule","level":4,"line_start":160,"line_end":170,"anchor":"#74-the-standby-tax-schedule"},
+        {"header":"7.5 Switching On and Off","level":4,"line_start":171,"line_end":180,"anchor":"#75-switching-on-and-off"},
+        {"header":"7.6 Pause in an Emergency or Recession","level":4,"line_start":181,"line_end":194,"anchor":"#76-pause-in-an-emergency-or-recession"},
+        {"header":"7.7 What the Brake Never Does","level":4,"line_start":195,"line_end":203,"anchor":"#77-what-the-brake-never-does"},
+        {"header":"8. Limits on Its Power","level":3,"line_start":204,"line_end":219,"anchor":"#8-limits-on-its-power"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":220,"line_end":231,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Public Trail, Audit, and Challenge","level":3,"line_start":232,"line_end":250,"anchor":"#10-public-trail-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {

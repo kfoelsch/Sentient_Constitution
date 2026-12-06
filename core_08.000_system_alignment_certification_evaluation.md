@@ -54,6 +54,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.070_public_audit_office.md](subcore_07.070_public_audit_office.md)
+**Previous file:** [subcore_07.080_public_tax_office.md](subcore_07.080_public_tax_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)

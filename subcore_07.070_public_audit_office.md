@@ -160,7 +160,7 @@ The office works with the other bodies as follows:
 
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
-- **Governing authorities:** it verifies fiscal figures and funding floors where a consequence turns on them, and publishes what it finds.
+- **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and funding floors, where a consequence turns on them, and publishes what it finds.
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>
 ### 10. Records, Audit of the Auditor, and Challenge
@@ -182,4 +182,4 @@ The office works with the other bodies as follows:
 
 **Previous file:** [subcore_07.060_public_safety_office.md](subcore_07.060_public_safety_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.080_public_tax_office.md](subcore_07.080_public_tax_office.md)

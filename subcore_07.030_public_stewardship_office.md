@@ -118,7 +118,7 @@ It looks beyond the fifth outlook horizon (100 years) where a risk requires it. 
     - the condition of [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity), including the aging and replacement of infrastructure;
 - **Ecology:** ecological limits and footprint, as **Article I-B** (*Ecological Footprint and Transparency*) requires to be visible, including climate, biodiversity, soil, and water;
 - **Critical systems:** the resilience of systems whose failure would be catastrophic or hard to recover from;
-- **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry;
+- **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*);
 - **Opportunities:** developments that could markedly improve life, and what it would take to reach them;
 - **Scenarios:** more than one plausible future, including severe ones, and what would tell them apart early; and
 - **Confidence:** how sure the office is of each part, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder). The office rates its own findings using the published criteria and independent checking those rules require.
