@@ -2402,4 +2402,7 @@ Committed on branch `work`.
 - **Regression scenarios:** RS-CH2-RISK-029 (the assembly member gives up the unpaid utility seat as well as the paid one) and RS-CH2-RISK-030 (the former auditor is offered the binding advisory seat three years after leaving, and waits) updated.
 - Committed on `work`.
 
+**One thousand three hundred and eighteenth move (Article XV-C leads with its anti-pretext floor; 2026-12-06; layout only, no change in meaning).** Decision (custodian, in session: "If we put Anti-pretext first in its subarticle, I think it would simplify the structure"). In [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), the **Anti-pretext** floor now comes first and says it governs every step below; it names an interim hold beside removal, restructuring, and redesign, and the *Interim hold* item drops its own sentence applying that floor "in full", which said the same thing. The order is now anti-pretext, removal for cause, interim hold, periodic revalidation. No anchor or citation changed.
+- Committed on `work`.
+
 **Next file:** [README.md](README.md)

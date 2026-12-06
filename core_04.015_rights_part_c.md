@@ -1451,18 +1451,18 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-influence-and-anti-corruption-safeguards) (*Non-Capture, Influence, and Anti-Corruption Safeguards*):
 
+- **Anti-pretext:** this floor governs every step below. **Appointing authorities**, covered bodies, and **adopting institutions** must not use removal, an interim hold, restructuring, or redesign of a body or its panels as a pretext to:
+  - defeat independence;
+  - terminate pending review;
+  - retaliate for good-faith dissent;
+  - narrow challenge rights.
 - **Removal for cause:** Members and panelists are removable by their **appointing authorities** through transparent due-process procedures for:
   - material violation;
   - concealment;
   - corruption;
   - capture participation;
   - persistent procedural unfairness.
-- **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family, and the **Anti-pretext** floor below applies to it in full. It starts with step-aside from one matter and does not drop or end the review the member was part of.
-- **Anti-pretext:** **Appointing authorities**, covered bodies, and **adopting institutions** must not use removal, restructuring, or redesign of a body or its panels as a pretext to:
-  - defeat independence;
-  - terminate pending review;
-  - retaliate for good-faith dissent;
-  - narrow challenge rights.
+- **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
 - **Periodic revalidation:** The institutional design of covered bodies — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXX-A**](core_04.040_rights_part_f.md#article-xxx-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 #### Article XV-D: Influence-Contact and Lobbying Boundaries
