@@ -242,6 +242,7 @@ Draft provenance
 - [진실 (헌법상 제약)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)이나 [안전 (헌법상 제약)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), 또는 **sections 4, 5 또는 6**의 의무를 대체하지 않는다.
 
 <!-- Staging translation of pinned Subcore 3-C §7; source commit da1576d8d; source anchor #7-compliance-evidence-standard; SHA-256 32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a; AI-assisted; unintegrated; unreviewed; not ready for synchronization. -->
+<a id="7-compliance-evidence-standard"></a>
 <a id="staging-subcore-3-c-section-7-ko"></a>
 ### 7. 준수 증거 기준 — 스테이징 추가
 
