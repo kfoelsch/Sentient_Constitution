@@ -117,6 +117,14 @@ ENFORCEMENT_LABEL_RE = re.compile(
 ENFORCED_UNDER_RE = re.compile(r"\b(?:enforced|routed|governed|handled|route|routes)\s+(?:under|through|by)\s+\[[^\]]+\]\((?:\.\./)?(?:core|subcore)_[^)#]+\.md#", re.IGNORECASE)
 DUTY_WORDS_RE = re.compile(r"\b(?:must|may|shall|cannot|never|only|no one|nobody)\b", re.IGNORECASE)
 INCORPORATION_RE = re.compile(r"\b(?:subject to|scaled to|contrary to|must|may|shall|cannot|comply with|satisfy|meet)\b|\bunder:\s*$", re.IGNORECASE)
+# A pointer intro ending in "are in the implementation text:" / "live in ...:" is still a file-list
+# pointer even if a subordinate clause earlier in the line contains "must" or "may" (move 1354).
+POINTER_LIST_INTRO_RE = re.compile(
+    r"\b(?:(?:are|is|live|lives|sit|sits|reside|resides|appear|appears) in"
+    r"|(?:are|is) (?:set out|kept|found|listed|given|spelled out|detailed|described) in)"
+    r"[^:\n]{0,60}:\s*$",
+    re.IGNORECASE,
+)
 LIST_ITEM_RE = re.compile(r"^\s*[-*+]\s")
 WORKED_EXAMPLES_RE = re.compile(r"^\s*(?:[-*+] )?\*?Worked examples?\b", re.IGNORECASE)
 CUSTODY_ITEM_RE = re.compile(r"^\s*(?:[-*+] )?\*\*Canonical owner\b", re.IGNORECASE)
@@ -261,7 +269,7 @@ def scan_text(rel: str, text: str) -> list[Finding]:
                     break
                 continue  # deeper sub-items are read with their parent
             items.append(nxt)
-        if INCORPORATION_RE.search(line):
+        if INCORPORATION_RE.search(line) and not POINTER_LIST_INTRO_RE.search(line):
             continue  # "subject to …", "… under:", "must meet:": the list is the object of a rule
         if items and all(FILE_ITEM_RE.match(item) for item in items):
             findings.append(Finding(rel, idx + 1, "file-list", line.strip()))
