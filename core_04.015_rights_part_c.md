@@ -9,7 +9,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part C position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part C** presents **Articles XI–XVI** in that order.
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part C** presents **Articles XI–XVI** in that order.
 
 </details>
 
@@ -22,7 +22,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) §1 (*Purpose, Role, and Scope*) — chapter-wide default constraint stack and interpretive hubs.
+- Upstream: [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) §1 (*Purpose, Role, and Scope*) — chapter-wide Interpretive Boundaries and interpretive hubs.
 - Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); [material stake](core_00.000_preamble.md#material-stake).
 - Read with: **Articles I–V** in Part A — planet-first material, survival, education, and resource-flow floors that Part C rights presume but do not replace; and **Articles VI–X** in [Part B](core_04.010_rights_part_b.md) (4.010) — the personhood and agency floors that these collective and institutional rights build on.
 </details>

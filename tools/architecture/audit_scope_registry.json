@@ -591,6 +591,9 @@
   "purpose-echo-audit": {
    "scope": "corpus"
   },
+  "cite-title-echo-audit": {
+   "scope": "corpus"
+  },
   "subarticle-framing-audit": {
    "scope": "corpus"
   },

@@ -9,7 +9,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part F position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part F** presents **Articles XXX–XXXII**, including the Adoption Transition and re-baselining in **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part F** presents **Articles XXX–XXXII**, including the Adoption Transition and re-baselining in **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 </details>
 
@@ -601,7 +601,7 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 - Read with:
   - **Article III-A** (*Survival*), **Article XVII** (*Right to Reliable and Trustworthy Systems*), and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
   - **Chapter Fourteen**, and **Chapter Two**, including §6 rights-collision procedure.
-  - The **default constraint stack** at the opening of Chapter Four (*possession and remediation interface*).
+  - The [Interpretive Boundaries](core_04.000_rights_part_a.md#interpretive-boundaries) at the opening of Chapter Four (*possession and remediation interface*).
   - [[**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-1-interface--article-xxxii-d-non-compliant-property-and-systems-voluntary-turnover-incentives-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*)](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxii-d-non-compliant-property-seizure-voluntary-incentives) (*Adoption Transition governance and institutional evolution*).
 </details>
 

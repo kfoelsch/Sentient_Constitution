@@ -9,7 +9,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide default constraint stack, planet-first reading order, and interpretive hubs. **Part D** presents **Articles XVII–XXII** in that order.
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part D** presents **Articles XVII–XXII** in that order.
 
 </details>
 
@@ -335,7 +335,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - proactive prevention of problems most of all — preventing a problem earns more than remedying it.
 
   The principle, including its bar on earning prevention rewards by hiding problems, is in [Chapter Two §19.1.1](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*What Incentives Must Do*).
-- **Constraint and non-absoluteness:** Both rights are subject to the **default constraint stack** at the opening of this chapter. They are also subject, where materially relevant, to **Chapter Two §19.5** (*Contingent Claims, Games of Chance, and Event-Contract Markets*) on contingent claims, games of chance, and event-contract markets.
+- **Constraint and non-absoluteness:** Both rights are subject to the [Interpretive Boundaries](core_04.000_rights_part_a.md#interpretive-boundaries) at the opening of this chapter. They are also subject, where materially relevant, to **Chapter Two §19.5** (*Contingent Claims, Games of Chance, and Event-Contract Markets*).
 
 #### Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity
 <details>
