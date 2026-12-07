@@ -212,16 +212,16 @@ flowchart TB
     Map --> C
     E -.->|recorded scope| Act
     C -.->|confirmed or corrected outcome| Act
-    style A fill:none,stroke:#64748b,color:#ffffff
-    style H fill:none,stroke:#0f766e,color:#ffffff
-    style M fill:none,stroke:#64748b,color:#ffffff
-    style X fill:none,stroke:#ea580c,color:#ffffff
-    style Map fill:none,stroke:#2563eb,color:#ffffff
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style E fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
-    style Act fill:none,stroke:#9333ea,color:#ffffff
+    style A fill:#1e293b,stroke:#64748b,color:#ffffff
+    style H fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style M fill:#1e293b,stroke:#64748b,color:#ffffff
+    style X fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Map fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Act fill:#1e293b,stroke:#9333ea,color:#ffffff
     style Z fill:none,stroke:none
 ```
 

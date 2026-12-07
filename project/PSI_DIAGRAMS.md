@@ -2,7 +2,7 @@
 
 **Status:** working visuals for author review. Mermaid renders on GitHub and in most Markdown viewers. A PNG of each chart is in `diagrams/`.
 
-**Conventions.** Charts here follow the rules in [`doc_architecture.md`](../doc_architecture.md): top to bottom (**VIS-CHART-ORIENT-04**), a blank line between box title and content (**VIS-CHART-READABILITY-01**), and unfilled nodes with white text and palette outlines (**VIS-CHART-THEME-02**). White labels need a dark canvas, so the PNGs are rendered on one. In a light-mode viewer the labels may be hard to read.
+**Conventions.** Charts here follow the rules in [`doc_architecture.md`](../doc_architecture.md): top to bottom (**VIS-CHART-ORIENT-04**), a blank line between box title and content (**VIS-CHART-READABILITY-01**), and dark slate fills with white text and palette outlines (**VIS-CHART-THEME-02**), so labels stay readable in both light-mode and dark-mode viewers.
 
 ## 1. Top level
 
@@ -49,22 +49,22 @@ flowchart TB
   sod ~~~ rule
   rule -.-> forum
 
-  style aims fill:none,stroke:#64748b,color:#ffffff
-  style tetrad fill:none,stroke:#64748b,color:#ffffff
-  style floors fill:none,stroke:#64748b,color:#ffffff
-  style ccl fill:none,stroke:#2563eb,color:#ffffff
-  style ssp fill:none,stroke:#0f766e,color:#ffffff
-  style inst fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray:5 3
-  style proc fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray:5 3
-  style sys fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray:5 3
-  style sod fill:none,stroke:#2563eb,color:#ffffff
-  style rule fill:none,stroke:#ea580c,color:#ffffff,stroke-dasharray:5 3
-  style forum fill:none,stroke:#ea580c,color:#ffffff
-  style impl fill:none,stroke:#16a34a,color:#ffffff
-  style V fill:none,stroke:#334155,color:#ffffff
-  style L fill:none,stroke:#334155,color:#ffffff
-  style O fill:none,stroke:#334155,color:#ffffff
-  style R fill:none,stroke:#334155,color:#ffffff
+  style aims fill:#1e293b,stroke:#64748b,color:#ffffff
+  style tetrad fill:#1e293b,stroke:#64748b,color:#ffffff
+  style floors fill:#1e293b,stroke:#64748b,color:#ffffff
+  style ccl fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style ssp fill:#1e293b,stroke:#0f766e,color:#ffffff
+  style inst fill:#1e293b,stroke:#64748b,color:#ffffff,stroke-dasharray:5 3
+  style proc fill:#1e293b,stroke:#64748b,color:#ffffff,stroke-dasharray:5 3
+  style sys fill:#1e293b,stroke:#64748b,color:#ffffff,stroke-dasharray:5 3
+  style sod fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style rule fill:#1e293b,stroke:#ea580c,color:#ffffff,stroke-dasharray:5 3
+  style forum fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style impl fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style V fill:#0f172a,stroke:#334155,color:#ffffff
+  style L fill:#0f172a,stroke:#334155,color:#ffffff
+  style O fill:#0f172a,stroke:#334155,color:#ffffff
+  style R fill:#0f172a,stroke:#334155,color:#ffffff
 ```
 
 **How to read it**

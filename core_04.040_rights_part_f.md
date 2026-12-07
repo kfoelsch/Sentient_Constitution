@@ -60,10 +60,10 @@ flowchart TB
     DH2 ~~~ D3
     style DH1 fill:none,stroke:none
     style DH2 fill:none,stroke:none
-    style D0 fill:none,stroke:#2563eb,color:#ffffff
-    style D1 fill:none,stroke:#ea580c,color:#ffffff
-    style D2 fill:none,stroke:#9333ea,color:#ffffff
-    style D3 fill:none,stroke:#9333ea,color:#ffffff
+    style D0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D1 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D2 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style D3 fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 **Articles XXX–XXXII** below state these floors in full.

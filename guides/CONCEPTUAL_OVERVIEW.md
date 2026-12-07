@@ -123,13 +123,13 @@ flowchart TB
     A -->|pursued through| T
     T -->|duties apply to| X
     R -->|protect affected sentients in| X
-    style A fill:none,stroke:#16a34a,color:#ffffff
-    style T fill:none,stroke:#2563eb,color:#ffffff
-    style P fill:none,stroke:#2563eb,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style D fill:none,stroke:#2563eb,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style X fill:none,stroke:#64748b,color:#ffffff
+    style A fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style T fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style X fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 Read this as a relationship between **direction, protection, and precision**. Principles guide choices; articles state rights; definitions let readers assess claims using the same meanings. Subcores 3-A to 3-C keep those meanings connected to verifiable behavior.
@@ -171,15 +171,15 @@ flowchart TB
     TT ~~~ O
     P ~~~ A
     O ~~~ T
-    style TA fill:none,stroke:none,color:#ffffff
-    style TT fill:none,stroke:none,color:#ffffff
+    style TA fill:#1e293b,stroke:none,color:#ffffff
+    style TT fill:#1e293b,stroke:none,color:#ffffff
     style GAP fill:none,stroke:none
-    style F fill:none,stroke:#16a34a,color:#ffffff
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style A fill:none,stroke:#db2777,color:#ffffff
-    style T fill:none,stroke:#9333ea,color:#ffffff
+    style F fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 The aims describe what shared systems must pursue; the Tetrad describes the duties that keep that pursuit legitimate. All four duties scale with [material stake](../core_00.000_preamble.md#material-stake), and both aims remain bounded by the Rights Floor.
@@ -215,13 +215,13 @@ flowchart TB
     S --> R
     T --> R
     R --> G
-    style NN fill:none,stroke:#64748b,stroke-dasharray:6 4,color:#ffffff
-    style F fill:none,stroke:#16a34a,color:#ffffff
-    style W fill:none,stroke:#9333ea,color:#ffffff
-    style S fill:none,stroke:#64748b,color:#ffffff
-    style T fill:none,stroke:#ea580c,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style G fill:none,stroke:#0f766e,color:#ffffff
+    style NN fill:#0f172a,stroke:#64748b,stroke-dasharray:6 4,color:#ffffff
+    style F fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style W fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style S fill:#1e293b,stroke:#64748b,color:#ffffff
+    style T fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style G fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
 Flourishing is stated as an outcome (wellbeing) and sustained by principles that depend on one another. **Safety** and **Truth** come first as non-negotiable constraints: systems may not foreseeably endanger sentients or deceive them. Both feed **Trust**, because reliance has to be earned on safe and honest ground, and Trust in turn supports **Freedom**, the bounded agency that lets sentients choose, dissent, organize, and leave. The arrows show how the principles build on one another. They do not rank the principles or override the integrated reading described in [Authority Stack and Internal Hierarchy](#authority-stack-and-internal-hierarchy).
@@ -255,12 +255,12 @@ flowchart TB
     MKT -->|"is verified as a whole by"| EV
     EV -->|"confirms the whole system serves"| FL
     CAP -.->|"is a means toward"| FL
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style CAP fill:none,stroke:#9333ea,color:#ffffff
-    style FL fill:none,stroke:#16a34a,color:#ffffff
-    style RES fill:none,stroke:#64748b,color:#ffffff
-    style MKT fill:none,stroke:#0f766e,color:#ffffff
-    style EV fill:none,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style CAP fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style FL fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style RES fill:#1e293b,stroke:#64748b,color:#ffffff
+    style MKT fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style EV fill:#1e293b,stroke:#ea580c,color:#ffffff
     style GL fill:none,stroke:none,color:#111111
     style GE fill:none,stroke:none,color:#111111
     style GF fill:none,stroke:none,color:#111111
@@ -288,10 +288,10 @@ flowchart TB
     P2 --> TETRAD
     P3 --> TETRAD
     style Pillars fill:none,stroke:none
-    style P1 fill:none,stroke:#64748b,color:#ffffff
-    style P2 fill:none,stroke:#64748b,color:#ffffff
-    style P3 fill:none,stroke:#64748b,color:#ffffff
-    style TETRAD fill:none,stroke:#2563eb,color:#ffffff
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style TETRAD fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 The Tetrad says which duties keep a shared system legitimate. Stewardship is how those duties get carried by the people and institutions actually running it. All three pillars work together rather than in sequence, and each is bounded by Safety, Truth, Necessity, Proportionality, Avoidable Burden, and Epistemic Integrity — they operate within those constraints, not around them.
@@ -332,15 +332,15 @@ flowchart TB
     D -.-> P
     E -.-> P
     F -.-> P
-    style T fill:none,stroke:#2563eb,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style A fill:none,stroke:#16a34a,color:#ffffff
-    style B fill:none,stroke:#0f766e,color:#ffffff
-    style C fill:none,stroke:#0f766e,color:#ffffff
-    style D fill:none,stroke:#ea580c,color:#ffffff
-    style E fill:none,stroke:#0f766e,color:#ffffff
-    style F fill:none,stroke:#9333ea,color:#ffffff
-    style P fill:none,stroke:#2563eb,color:#ffffff
+    style T fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style A fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style B fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style D fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style F fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style P fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 The six parts are different reading paths through the same floor:
@@ -385,12 +385,12 @@ flowchart TB
     style Arow1 fill:none,stroke:none
     style Arow2 fill:none,stroke:none
     style Arow3 fill:none,stroke:none
-    style A0 fill:none,stroke:#2563eb,color:#ffffff
-    style A1 fill:none,stroke:#16a34a,color:#ffffff
-    style A2 fill:none,stroke:#16a34a,color:#ffffff
-    style A3 fill:none,stroke:#16a34a,color:#ffffff
-    style A4 fill:none,stroke:#16a34a,color:#ffffff
-    style A5 fill:none,stroke:#16a34a,color:#ffffff
+    style A0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style A1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A2 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A3 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A4 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A5 fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 #### Parts B and C · Personhood, Agency, and Participation
@@ -428,14 +428,14 @@ flowchart TB
     style Brow2 fill:none,stroke:none
     style Brow3 fill:none,stroke:none
     style Brow4 fill:none,stroke:none
-    style B0 fill:none,stroke:#2563eb,color:#ffffff
-    style B1 fill:none,stroke:#0f766e,color:#ffffff
-    style B2 fill:none,stroke:#0f766e,color:#ffffff
-    style B3 fill:none,stroke:#0f766e,color:#ffffff
-    style B4 fill:none,stroke:#0f766e,color:#ffffff
-    style B5 fill:none,stroke:#0f766e,color:#ffffff
-    style B6 fill:none,stroke:#0f766e,color:#ffffff
-    style B7 fill:none,stroke:#0f766e,color:#ffffff
+    style B0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style B1 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style B2 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style B3 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style B4 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style B5 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style B6 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style B7 fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
 #### Part D · Trustworthy Systems, Audit and Verification, Lifecycle, Information Integrity, Security and Force Limits, and Sandboxed Innovation
@@ -468,13 +468,13 @@ flowchart TB
     style Crow1 fill:none,stroke:none
     style Crow2 fill:none,stroke:none
     style Crow3 fill:none,stroke:none
-    style C0 fill:none,stroke:#2563eb,color:#ffffff
-    style C1 fill:none,stroke:#16a34a,color:#ffffff
-        style C2 fill:none,stroke:#ea580c,color:#ffffff
-        style C3 fill:none,stroke:#16a34a,color:#ffffff
-    style C4 fill:none,stroke:#ea580c,color:#ffffff
-        style C5 fill:none,stroke:#db2777,color:#ffffff
-    style C6 fill:none,stroke:#16a34a,color:#ffffff
+    style C0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+        style C2 fill:#1e293b,stroke:#ea580c,color:#ffffff
+        style C3 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C4 fill:#1e293b,stroke:#ea580c,color:#ffffff
+        style C5 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style C6 fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 #### Part E · Standing, Justice, and Accountable Governance
@@ -512,14 +512,14 @@ flowchart TB
     style Drow2 fill:none,stroke:none
     style Drow3 fill:none,stroke:none
     style Drow4 fill:none,stroke:none
-    style D0 fill:none,stroke:#2563eb,color:#ffffff
-    style D1 fill:none,stroke:#0f766e,color:#ffffff
-    style D2 fill:none,stroke:#0f766e,color:#ffffff
-    style D3 fill:none,stroke:#0f766e,color:#ffffff
-    style D4 fill:none,stroke:#0f766e,color:#ffffff
-    style D5 fill:none,stroke:#2563eb,color:#ffffff
-    style D6 fill:none,stroke:#ea580c,color:#ffffff
-    style D7 fill:none,stroke:#ea580c,color:#ffffff
+    style D0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D1 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style D2 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style D3 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style D4 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style D5 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D6 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D7 fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
 #### Part F · Conflict Resolution, Review, Evolution, and Adoption Transition
@@ -545,10 +545,10 @@ flowchart TB
     style Egrid fill:none,stroke:none
     style Erow1 fill:none,stroke:none
     style Erow2 fill:none,stroke:none
-    style E0 fill:none,stroke:#2563eb,color:#ffffff
-    style E1 fill:none,stroke:#ea580c,color:#ffffff
-    style E2 fill:none,stroke:#9333ea,color:#ffffff
-    style E3 fill:none,stroke:#9333ea,color:#ffffff
+    style E0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style E1 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E2 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style E3 fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 ### Definitions Connect Promises to Evidence
@@ -603,15 +603,15 @@ flowchart TB
     style Drow2 fill:none,stroke:none
     style Drow3 fill:none,stroke:none
     style Drow4 fill:none,stroke:none
-    style D0 fill:none,stroke:#2563eb,color:#ffffff
-    style F fill:none,stroke:#16a34a,color:#ffffff
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style A fill:none,stroke:#db2777,color:#ffffff
-    style T fill:none,stroke:#9333ea,color:#ffffff
-    style K fill:none,stroke:#16a34a,color:#ffffff
-    style I fill:none,stroke:#2563eb,color:#ffffff
+    style D0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style F fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style T fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style K fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style I fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 The chart distinguishes the two constitutional aims from the four Tetrad legs and from the Continuity and Integrative source bands. It also makes the current Timeliness routing visible: Timeliness remains a constitutional leg even though its implementing leaf definitions currently live in the Accountability band. The category map is reader guidance; the canonical definitions and dependent-cluster rules remain in [Chapter Three](../core_03.000_definitions_home.md).
@@ -662,18 +662,18 @@ flowchart TB
     style TypeRow2 fill:none,stroke:none
     style TypeRow3 fill:none,stroke:none
     style TypeRow4 fill:none,stroke:none
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style E fill:none,stroke:#64748b,color:#ffffff
-    style O fill:none,stroke:#64748b,color:#ffffff
-    style G fill:none,stroke:#64748b,color:#ffffff
-    style H fill:none,stroke:#64748b,color:#ffffff
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style S fill:none,stroke:#64748b,color:#ffffff
-    style N fill:none,stroke:#64748b,color:#ffffff
-    style Y fill:none,stroke:#64748b,color:#ffffff
-    style W fill:none,stroke:#64748b,color:#ffffff
-    style U fill:none,stroke:#64748b,color:#ffffff
-    style T fill:none,stroke:#64748b,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style E fill:#1e293b,stroke:#64748b,color:#ffffff
+    style O fill:#1e293b,stroke:#64748b,color:#ffffff
+    style G fill:#1e293b,stroke:#64748b,color:#ffffff
+    style H fill:#1e293b,stroke:#64748b,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style S fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Y fill:#1e293b,stroke:#64748b,color:#ffffff
+    style W fill:#1e293b,stroke:#64748b,color:#ffffff
+    style U fill:#1e293b,stroke:#64748b,color:#ffffff
+    style T fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 - Subcore 4-A assigns a type by functional content and handling need, not by label, file format, or pipeline stage.
@@ -724,25 +724,25 @@ flowchart TB
     Assess -->|sets the applicable level| Outcome
     Outcome ~~~ ImpactBand
     ImpactBand ~~~ Dependency
-    style ImpactBand fill:none,stroke:#64748b,stroke-width:2px,color:#ffffff
-    style Dependency fill:none,stroke:#64748b,stroke-width:2px,color:#ffffff
+    style ImpactBand fill:#0f172a,stroke:#64748b,stroke-width:2px,color:#ffffff
+    style Dependency fill:#0f172a,stroke:#64748b,stroke-width:2px,color:#ffffff
     style ImpactRow1 fill:none,stroke:none,color:#ffffff
     style ImpactRow2 fill:none,stroke:none,color:#ffffff
     style DependencyRow1 fill:none,stroke:none,color:#ffffff
     style DependencyRow2 fill:none,stroke:none,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style Assess fill:none,stroke:#ea580c,color:#ffffff
-    style Outcome fill:none,stroke:#9333ea,color:#ffffff
-    style A fill:none,stroke:#16a34a,color:#ffffff
-    style B fill:none,stroke:#16a34a,color:#ffffff
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style L fill:none,stroke:#16a34a,color:#ffffff
-    style P fill:none,stroke:#16a34a,color:#ffffff
-    style DA fill:none,stroke:#16a34a,color:#ffffff
-    style DB fill:none,stroke:#16a34a,color:#ffffff
-    style DC fill:none,stroke:#16a34a,color:#ffffff
-    style DL fill:none,stroke:#16a34a,color:#ffffff
-    style DP fill:none,stroke:#16a34a,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Assess fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Outcome fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style A fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style B fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style L fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style DA fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style DB fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style DC fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style DL fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style DP fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 - Impact class and dependency type are separate findings. Matching letters do not collapse them into one score.
@@ -792,18 +792,18 @@ flowchart TB
     E -->|verified contribution| C
     E -->|verified violation| V
     F -.->|supervises all stages| E
-    style K fill:none,stroke:#2563eb,color:#ffffff
-    style D fill:none,stroke:#2563eb,color:#ffffff
-    style S fill:none,stroke:#16a34a,color:#ffffff
-    style I fill:none,stroke:#16a34a,color:#ffffff
-    style E fill:none,stroke:#64748b,color:#ffffff
-    style C fill:none,stroke:#db2777,color:#ffffff
-    style V fill:none,stroke:#db2777,color:#ffffff
-    style U fill:none,stroke:#9333ea,color:#ffffff
-    style R fill:none,stroke:#9333ea,color:#ffffff
-    style M fill:none,stroke:#db2777,color:#ffffff
-    style L fill:none,stroke:#9333ea,color:#ffffff
-    style F fill:none,stroke:#ea580c,color:#ffffff
+    style K fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style S fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style I fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style E fill:#1e293b,stroke:#64748b,color:#ffffff
+    style C fill:#1e293b,stroke:#db2777,color:#ffffff
+    style V fill:#1e293b,stroke:#db2777,color:#ffffff
+    style U fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style R fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style M fill:#1e293b,stroke:#db2777,color:#ffffff
+    style L fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style F fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
 For each constitutional process and the institution that runs it, with where it lives, what happens in one line, and the principles that bear on it most, see [Constitutional Processes and Institutions](PROCESSES_AND_INSTITUTIONS.md).
@@ -828,11 +828,11 @@ flowchart TB
     Q2 --> V
     C --> Q3
     V --> Q3
-    style Q1 fill:none,stroke:#ea580c,color:#ffffff
-    style Q2 fill:none,stroke:#ea580c,color:#ffffff
-    style C fill:none,stroke:#db2777,color:#ffffff
-    style V fill:none,stroke:#db2777,color:#ffffff
-    style Q3 fill:none,stroke:#9333ea,color:#ffffff
+    style Q1 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q2 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#db2777,color:#ffffff
+    style V fill:#1e293b,stroke:#db2777,color:#ffffff
+    style Q3 fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 <a id="lequ"></a>
@@ -857,12 +857,12 @@ flowchart TB
     LEQU -->|same proportional scale; no offset| V
     C --> Effects
     V --> Effects
-    style Facts fill:none,stroke:#64748b,color:#ffffff
-    style Measure fill:none,stroke:#ea580c,color:#ffffff
-    style LEQU fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#db2777,color:#ffffff
-    style V fill:none,stroke:#db2777,color:#ffffff
-    style Effects fill:none,stroke:#9333ea,color:#ffffff
+    style Facts fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Measure fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style LEQU fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#db2777,color:#ffffff
+    style V fill:#1e293b,stroke:#db2777,color:#ffffff
+    style Effects fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 - One LEQU roughly expresses saving or destroying one sentient lifetime of rights-consistent wellbeing. It is sentient-generic, not a species-bound lifespan or ordinary calendar-year count.
@@ -905,16 +905,16 @@ flowchart TB
     style BandRow1 fill:none,stroke:none
     style BandRow2 fill:none,stroke:none
     style BandRow3 fill:none,stroke:none
-    style Scale fill:none,stroke:#2563eb,color:#ffffff
-    style S1 fill:none,stroke:#db2777,color:#ffffff
-    style S2 fill:none,stroke:#db2777,color:#ffffff
-    style S3 fill:none,stroke:#db2777,color:#ffffff
-    style S4 fill:none,stroke:#db2777,color:#ffffff
-    style S5 fill:none,stroke:#db2777,color:#ffffff
-    style S6 fill:none,stroke:#db2777,color:#ffffff
-    style S7 fill:none,stroke:#db2777,color:#ffffff
-    style S8 fill:none,stroke:#db2777,color:#ffffff
-    style S9 fill:none,stroke:#db2777,color:#ffffff
+    style Scale fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style S1 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S2 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S3 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S4 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S5 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S6 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S7 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S8 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S9 fill:#1e293b,stroke:#db2777,color:#ffffff
 ```
 
 Each box pairs the Contribution Axis display label with the corresponding Violation Axis display label at the same magnitude band. The axes remain separate: the shared scale compares verified outcome magnitude, not moral worth, and never permits contribution to offset violation. The time ranges marked with `*` are the corpus’s illustrative 80-year human calibration; the binding unit is sentient-generic and substrate-agnostic.
@@ -1007,16 +1007,16 @@ flowchart TB
     style Frow1 fill:none,stroke:none
     style Frow2 fill:none,stroke:none
     style ConstitutionalPath fill:none,stroke:none
-    style D fill:none,stroke:#64748b,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style R fill:none,stroke:#ea580c,color:#ffffff
-    style S fill:none,stroke:#ea580c,color:#ffffff
-    style T fill:none,stroke:#ea580c,color:#ffffff
-    style E fill:none,stroke:#ea580c,color:#ffffff
-    style I fill:none,stroke:#ea580c,color:#ffffff
-    style G fill:none,stroke:#ea580c,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
-    style CR fill:none,stroke:#ea580c,color:#ffffff
+    style D fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style R fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style S fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style T fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style I fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style CR fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
 These are **six families with different responsibilities**. The boxes identify their subject areas; the [default venue rules](../core_16.000_forum.md#4-default-venue-and-primary-stakes) determine the actual lead. Sentient routing, for example, depends on no institution being a necessary party and no other family holding the primary stake. The intake desk sorts the matter; it does not replace a merits panel. Direct access remains available when delay would materially endanger rights, evidence, independence, or practical restoration under [dispute sequencing](../core_16.000_forum.md#dispute-sequencing).
@@ -1053,13 +1053,13 @@ flowchart TB
     C --> Clock
     L --> Clock
     P --> Clock
-    style M fill:none,stroke:#ea580c,color:#ffffff
-    style A fill:none,stroke:#ea580c,color:#ffffff
-    style B fill:none,stroke:#ea580c,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
-    style L fill:none,stroke:#ea580c,color:#ffffff
-    style P fill:none,stroke:#ea580c,color:#ffffff
-    style Clock fill:none,stroke:#9333ea,color:#ffffff
+    style M fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style A fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style B fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style L fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style P fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Clock fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 - Tier A requires immediate attention, interim protection where needed, and intake, acknowledgment, and evidence preservation within days. Emergency deferral of notice or challenge starts at Tier A unless a lower-urgency showing is documented.
@@ -1098,15 +1098,15 @@ flowchart TB
     U -->|valid adoption supplies recorded scope for| B
     B -->|identifies binding implementation| I
     I -->|implements core requirements in| G
-    style A fill:none,stroke:#2563eb,color:#ffffff
-    style G fill:none,stroke:#2563eb,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style R fill:none,stroke:#ea580c,color:#ffffff
-    style N fill:none,stroke:#2563eb,color:#ffffff
-    style H fill:none,stroke:#2563eb,color:#ffffff
-    style U fill:none,stroke:#9333ea,color:#ffffff
-    style B fill:none,stroke:#9333ea,color:#ffffff
-    style I fill:none,stroke:#16a34a,color:#ffffff
+    style A fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style G fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style R fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style N fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style H fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style U fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style B fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style I fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 The upper loop concerns **governing authority and its continuing accountability**. The change-and-adoption path concerns **the Constitution and its incorporated implementation**. Both operate within the principles and Rights Floor shown in the first view. Participation within a system does not itself authorize that system's governing authority.
@@ -1151,14 +1151,14 @@ flowchart TB
     Rules -.->|only if genuine residual incompatibility remains| H
     Rules --> Result
     H --> Result
-    style Core fill:none,stroke:#2563eb,color:#ffffff
-    style Impl fill:none,stroke:#16a34a,color:#ffffff
-    style Support fill:none,stroke:#64748b,color:#ffffff
-    style Owner fill:none,stroke:#2563eb,color:#ffffff
-    style Defs fill:none,stroke:#2563eb,color:#ffffff
-    style Rules fill:none,stroke:#2563eb,color:#ffffff
-    style H fill:none,stroke:#ea580c,color:#ffffff
-    style Result fill:none,stroke:#9333ea,color:#ffffff
+    style Core fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Impl fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Support fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Owner fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Defs fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Rules fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style H fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Result fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 This is a reading discipline, not a new precedence rule:
@@ -1206,16 +1206,16 @@ flowchart TB
     Map --> C
     E -.->|recorded scope| Act
     C -.->|confirmed or corrected outcome| Act
-    style A fill:none,stroke:#64748b,color:#ffffff
-    style H fill:none,stroke:#0f766e,color:#ffffff
-    style M fill:none,stroke:#64748b,color:#ffffff
-    style X fill:none,stroke:#ea580c,color:#ffffff
-    style Map fill:none,stroke:#2563eb,color:#ffffff
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style E fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
-    style Act fill:none,stroke:#9333ea,color:#ffffff
+    style A fill:#1e293b,stroke:#64748b,color:#ffffff
+    style H fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style M fill:#1e293b,stroke:#64748b,color:#ffffff
+    style X fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Map fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Act fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 The dotted arrows inside the box show a typical record lifecycle; the arrows to implementation are trace links, not a mandatory wait-for-review sequence.
@@ -1252,14 +1252,14 @@ flowchart TB
     Bridge -->|designates incorporated text| I
     Bridge -->|designates incorporated text| F
     Support -.->|points readers to the source| Core
-    style Core fill:none,stroke:#2563eb,color:#ffffff
-    style Bridge fill:none,stroke:#9333ea,color:#ffffff
-    style Adopt fill:none,stroke:#9333ea,color:#ffffff
-    style J fill:none,stroke:#16a34a,color:#ffffff
-    style S fill:none,stroke:#16a34a,color:#ffffff
-    style I fill:none,stroke:#16a34a,color:#ffffff
-    style F fill:none,stroke:#ea580c,color:#ffffff
-    style Support fill:none,stroke:#64748b,color:#ffffff
+    style Core fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Bridge fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Adopt fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style J fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style S fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style I fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Support fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 The four adopted corpora divide implementation work:

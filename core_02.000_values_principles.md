@@ -153,15 +153,15 @@ flowchart TB
     TT ~~~ O
     P ~~~ A
     O ~~~ T
-    style TA fill:none,stroke:none,color:#ffffff
-    style TT fill:none,stroke:none,color:#ffffff
+    style TA fill:#1e293b,stroke:none,color:#ffffff
+    style TT fill:#1e293b,stroke:none,color:#ffffff
     style GAP fill:none,stroke:none
-    style F fill:none,stroke:#16a34a,color:#ffffff
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style A fill:none,stroke:#db2777,color:#ffffff
-    style T fill:none,stroke:#9333ea,color:#ffffff
+    style F fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 *The aims describe what shared systems must pursue; the Tetrad describes the duties that keep that pursuit legitimate. All four duties scale with [material stake](core_00.000_preamble.md#material-stake), and both aims remain bounded by the Rights Floor. Reproduced from the [Conceptual Overview](guides/CONCEPTUAL_OVERVIEW.md#two-aims-and-the-constitutional-tetrad).*
@@ -271,13 +271,13 @@ flowchart TB
     S --> R
     T --> R
     R --> G
-    style NN fill:none,stroke:#64748b,stroke-dasharray:6 4,color:#ffffff
-    style F fill:none,stroke:#16a34a,color:#ffffff
-    style W fill:none,stroke:#9333ea,color:#ffffff
-    style S fill:none,stroke:#64748b,color:#ffffff
-    style T fill:none,stroke:#ea580c,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style G fill:none,stroke:#0f766e,color:#ffffff
+    style NN fill:#0f172a,stroke:#64748b,stroke-dasharray:6 4,color:#ffffff
+    style F fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style W fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style S fill:#1e293b,stroke:#64748b,color:#ffffff
+    style T fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style G fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
 *Flourishing is stated as an outcome and sustained first by the non-negotiable constraints, Safety and Truth, which both feed Trust, which in turn feeds Freedom. Colors are reusable visual cues, not claims of priority. Each principle's Trace names its Articles, and its Definitions (O · M · A · C) widget names its definitions. Reproduced in the [Conceptual Overview](guides/CONCEPTUAL_OVERVIEW.md#flourishing-and-its-principles).*

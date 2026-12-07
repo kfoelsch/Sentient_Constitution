@@ -137,20 +137,20 @@ flowchart TB
     S8 --> S9
     S9 -.->|"§4 — qualifying slot 7–9<br/>where ACMD is at issue"| X14
     S9 -.->|"§3 — verified error<br/>or material new facts"| X15
-    style I fill:none,stroke:#9333ea,color:#ffffff
-    style X14 fill:none,stroke:#9333ea,color:#ffffff
-    style X15 fill:none,stroke:#9333ea,color:#ffffff
-    style S2 fill:none,stroke:#db2777,color:#ffffff
-    style S3 fill:none,stroke:#db2777,color:#ffffff
-    style S4 fill:none,stroke:#db2777,color:#ffffff
-    style S6 fill:none,stroke:#db2777,color:#ffffff
-    style S7 fill:none,stroke:#db2777,color:#ffffff
-    style S51 fill:none,stroke:#db2777,color:#ffffff
-    style S52 fill:none,stroke:#db2777,color:#ffffff
-    style S8 fill:none,stroke:#ea580c,color:#ffffff
-    style S9 fill:none,stroke:#db2777,color:#ffffff
-    style V fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
-    style C fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style I fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style X14 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style X15 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style S2 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S3 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S4 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S6 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S7 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S51 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S52 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S8 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style S9 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style V fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style C fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
 ```
 
 Chapter Ten starts with the verified Standing Records produced under Chapter Ten. That is the first step of the  processing order, and its purpose is to keep consequences separate from the facts and measurements they rest on. It uses only records that apply to the decision, and it keeps contribution and violation records separate. This section sets out which records it uses, what happens when one axis has no Standing Record, what stays fixed, what does not count as standing, how a Standing Record can change, and the Rights Floor.

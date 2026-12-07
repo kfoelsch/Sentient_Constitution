@@ -124,10 +124,10 @@ flowchart TB
     S1 -.-> I1
     S2 -.-> I1
     S2 -.-> I2
-    style S1 fill:none,stroke:#16a34a,color:#ffffff
-    style S2 fill:none,stroke:#16a34a,color:#ffffff
-    style I1 fill:none,stroke:#2563eb,color:#ffffff
-    style I2 fill:none,stroke:#2563eb,color:#ffffff
+    style S1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style S2 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style I1 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I2 fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 Composition by link has two sides, the Institution's first.

@@ -123,14 +123,14 @@ flowchart TB
     B ~~~ E
     C ~~~ F
     Parts -.-> P
-    style T fill:none,stroke:#2563eb,color:#ffffff
-    style A fill:none,stroke:#16a34a,color:#ffffff
-    style B fill:none,stroke:#0f766e,color:#ffffff
-    style C fill:none,stroke:#0f766e,color:#ffffff
-    style D fill:none,stroke:#ea580c,color:#ffffff
-    style E fill:none,stroke:#0f766e,color:#ffffff
-    style F fill:none,stroke:#9333ea,color:#ffffff
-    style P fill:none,stroke:#2563eb,color:#ffffff
+    style T fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style A fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style B fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style D fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style F fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style P fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 The six parts are different reading paths through the same floor:
@@ -300,12 +300,12 @@ flowchart TB
     style AH1 fill:none,stroke:none
     style AH2 fill:none,stroke:none
     style AH3 fill:none,stroke:none
-    style A0 fill:none,stroke:#2563eb,color:#ffffff
-    style A1 fill:none,stroke:#16a34a,color:#ffffff
-    style A2 fill:none,stroke:#16a34a,color:#ffffff
-    style A3 fill:none,stroke:#16a34a,color:#ffffff
-    style A4 fill:none,stroke:#16a34a,color:#ffffff
-    style A5 fill:none,stroke:#16a34a,color:#ffffff
+    style A0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style A1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A2 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A3 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A4 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A5 fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 **Articles I–V** below state these floors in full. Part A is the planet-first entry point: environmental and material conditions, survival essentials, equal access to education, and the resource flows every later right presumes.

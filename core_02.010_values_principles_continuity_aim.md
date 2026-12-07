@@ -107,12 +107,12 @@ flowchart TB
     MKT -->|"is verified as a whole by"| EV
     EV -->|"confirms the whole system serves"| FL
     CAP -.->|"is a means toward"| FL
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style CAP fill:none,stroke:#9333ea,color:#ffffff
-    style FL fill:none,stroke:#16a34a,color:#ffffff
-    style RES fill:none,stroke:#64748b,color:#ffffff
-    style MKT fill:none,stroke:#0f766e,color:#ffffff
-    style EV fill:none,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style CAP fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style FL fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style RES fill:#1e293b,stroke:#64748b,color:#ffffff
+    style MKT fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style EV fill:#1e293b,stroke:#ea580c,color:#ffffff
     style GL fill:none,stroke:none,color:#111111
     style GE fill:none,stroke:none,color:#111111
     style GF fill:none,stroke:none,color:#111111

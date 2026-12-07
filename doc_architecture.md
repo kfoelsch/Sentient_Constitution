@@ -258,7 +258,7 @@ Keep constitutional concept + O/M/A/C boundary only; cite owner homes for instit
 | MD-SECTION-LEAD-01 | A section's first body line (after widgets, spacers, callouts, and `*In plain terms*` gloss) is lead-in prose, not a bare list item. Container sections whose first content is a child heading are out of scope. **Carve-out:** Chapter Three definition files (`core_05.*.md`), whose entries open with O / E / C bullets by design. Blocking (`make regression`). | `make section-bullet-lead-audit` |
 | MD-SUBSECTION-ONE-01 | A numbered section or subsection may have exactly one numbered subsection. Do not add a second subsection, split the content, or fold the single child into its parent only to avoid a lone child. The numbered heading earns its place when other text cites that part, or when it holds a self-contained block (a table or checklist) that the parent points to. No audit flags a lone child; 16 exist across 10 `core_*` files as of the 357th move. | Manual (editorial convention; nothing in `make regression` checks it) |
 | VIS-CHART-READABILITY-01 | Mermaid chart boxes with a title and explanatory content use `<br/><br/>` between the title and content for a blank visual line. | Manual (see **Chart readability standard** below) |
-| VIS-CHART-THEME-02 | Reader-facing Mermaid nodes use transparent fills, white labels, and the shared semantic-outline palette; do not rely on renderer-default label colors. | Manual (see **Chart color and theme standard** below) |
+| VIS-CHART-THEME-02 | Reader-facing Mermaid nodes use dark slate fills (`#1e293b`), white labels (`#ffffff`), and the shared semantic-outline palette (with `#0f172a` fills on styled subgraph containers); do not use transparent fills (`fill:none`) with white labels or rely on renderer-default label colors. | Manual (see **Chart color and theme standard** below) |
 | VIS-CHART-SYNC-03 | When an Article or subarticle is renumbered, renamed, added, moved, split, or removed, update every reader-facing Mermaid chart that lists it so numbers, titles, and bullets match the current headings. | Manual (see **Chart sync on renumbering (VIS-CHART-SYNC-03)**) |
 | VIS-CHART-ORIENT-04 | Mermaid flowcharts flow top to bottom (`flowchart TB`); a left-to-right, right-to-left, or bottom-up chart needs a stated exception. | `make chart-orientation-audit` (in `make regression`) |
 | VIS-CHART-CENTER-05 | Mermaid flowcharts keep boxes horizontally centered on one another: a node sits centered under its parent, or under the midpoint of its parents; a node that fans out to a row of siblings is centered over the row; a node that the row converges on is centered under it. Exceptions need a stated reason. | Manual (see **Chart centering standard** below) |
@@ -344,7 +344,7 @@ Mermaid chart boxes that contain a title and explanatory content must separate t
 
 ### Chart color and theme standard (VIS-CHART-THEME-02)
 
-Reader-facing Mermaid diagrams use **unfilled nodes with white text and explicit colored outlines**. Do not rely on a renderer's default text color: theme defaults can produce white text over a pale fill or black text over a dark canvas.
+Reader-facing Mermaid diagrams use **dark slate fills (`#1e293b`) with white text (`#ffffff`) and explicit colored outlines**. Do not use `fill:none` with white labels (which disappears on light-mode canvases) and do not rely on a renderer's default text color (which can produce white text over a pale fill or black text over a dark canvas).
 
 **Shared semantic-outline palette:**
 
@@ -356,19 +356,24 @@ Reader-facing Mermaid diagrams use **unfilled nodes with white text and explicit
 - **Standing / accountability finding / misconduct** — rose `#db2777`
 - **Effect / remedy / restoration / constitutional change** — purple `#9333ea`
 
-Assign a node by its primary role in the diagram. Color is a reusable visual cue, not a claim of authority, severity, sequence, or normative priority; relationship labels and nearby prose continue to carry that meaning. Nodes without a clear semantic role use slate. Subgraph containers remain unfilled and unstyled unless their boundary itself needs explanation.
+Assign a node by its primary role in the diagram. Color is a reusable visual cue, not a claim of authority, severity, sequence, or normative priority; relationship labels and nearby prose continue to carry that meaning. Nodes without a clear semantic role use slate.
 
-Use an explicit style on every colored node, with `fill:none`, `color:#ffffff`, and the palette's outline color. Example:
+- **Regular nodes:** use `fill:#1e293b`, `color:#ffffff`, and the palette's outline color (`stroke:<hex>`).
+- **Standalone borderless header nodes** (nodes with `stroke:none` and visible text): use `fill:#1e293b,stroke:none,color:#ffffff`.
+- **Styled subgraph containers** (subgraphs with a visible white title): use `fill:#0f172a`, `color:#ffffff`, and the outline color, so nested `#1e293b` nodes stand out cleanly and any nested borderless row-label subgraphs keep readable white text on `#0f172a`.
+- **Unstyled layout-only subgraphs** (blank titles used only for alignment): remain `fill:none,stroke:none` with no `color` declaration.
+
+Example:
 
 ```mermaid
 flowchart TB
     A["Source record"] --> B["Review route"] --> C["Named effect"]
-    style A fill:none,stroke:#2563eb,color:#ffffff
-    style B fill:none,stroke:#ea580c,color:#ffffff
-    style C fill:none,stroke:#9333ea,color:#ffffff
+    style A fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style B fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-Before publishing a diagram to a different rendering surface, visually confirm that its canvas is dark enough for white labels; if it is not, choose an explicitly contrasting label/fill pair rather than depending on theme defaults.
+Explicit dark fills paired with `#ffffff` labels maintain high contrast across both light-mode and dark-mode viewers (GitHub, VS Code, GitHub Pages, and static exports) without depending on canvas color or theme defaults.
 
 ### Chart orientation standard (VIS-CHART-ORIENT-04)
 
@@ -390,7 +395,7 @@ A chart that is merely easier to draw another way is not an exception.
 - Use an invisible link (`a ~~~ b ~~~ c`) to force nodes into one row when the renderer wraps them.
 - To center a node when a long link pulls the layout to one side, see **Chart centering standard (VIS-CHART-CENTER-05)** below.
 
-**Scope.** This standard covers flowcharts, the only Mermaid type the corpus uses. It sits beside **VIS-CHART-READABILITY-01** (title and content spacing) and **VIS-CHART-THEME-02** (unfilled nodes, white labels, palette outlines), **VIS-CHART-CENTER-05** (horizontal centering), **VIS-CHART-CROSSING-06** (no crossing links), **VIS-CHART-EXTERNAL-07** (outside processes), and **VIS-CHART-SYMBOLS-08** (standard flowchart symbols); a chart meets all seven.
+**Scope.** This standard covers flowcharts, the only Mermaid type the corpus uses. It sits beside **VIS-CHART-READABILITY-01** (title and content spacing) and **VIS-CHART-THEME-02** (dark slate node fills, white labels, palette outlines), **VIS-CHART-CENTER-05** (horizontal centering), **VIS-CHART-CROSSING-06** (no crossing links), **VIS-CHART-EXTERNAL-07** (outside processes), and **VIS-CHART-SYMBOLS-08** (standard flowchart symbols); a chart meets all seven.
 
 **Check.** `make chart-orientation-audit` scans the full chart-bearing corpus scope. For an allowed non-default direction, put a reason-bearing Mermaid comment immediately after the direction line: `%% VIS-CHART-ORIENT-04 exception: side-by-side comparison`. The audit checks that the exception is stated; the reason must still fit one of the accepted cases above.
 
@@ -1315,19 +1320,19 @@ flowchart TB
   end
   sc --> cjs --> impl
   sc --> impl
-  style C1 fill:none,stroke:#2563eb,color:#ffffff
-  style C5 fill:none,stroke:#2563eb,color:#ffffff
-  style C6 fill:none,stroke:#2563eb,color:#ffffff
-  style C6B fill:none,stroke:#2563eb,color:#ffffff
-  style C7 fill:none,stroke:#16a34a,color:#ffffff
-  style C8 fill:none,stroke:#db2777,color:#ffffff
-  style C9 fill:none,stroke:#9333ea,color:#ffffff
-  style C10 fill:none,stroke:#db2777,color:#ffffff
-  style C11 fill:none,stroke:#ea580c,color:#ffffff
-  style C16 fill:none,stroke:#9333ea,color:#ffffff
-  style R fill:none,stroke:#2563eb,color:#ffffff
-  style P fill:none,stroke:#16a34a,color:#ffffff
-  style OPS fill:none,stroke:#16a34a,color:#ffffff
+  style C1 fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C5 fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C6 fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C6B fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C7 fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style C8 fill:#1e293b,stroke:#db2777,color:#ffffff
+  style C9 fill:#1e293b,stroke:#9333ea,color:#ffffff
+  style C10 fill:#1e293b,stroke:#db2777,color:#ffffff
+  style C11 fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style C16 fill:#1e293b,stroke:#9333ea,color:#ffffff
+  style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style P fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style OPS fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 ---
@@ -2666,5 +2671,15 @@ Committed on `work`.
 - **Article XVII-D** (*Incentive-Alignment Constraint*): the two sentences now read "This sets the minimum. The detailed rules for how incentives must be designed are in Chapter Three, under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)." The vague pointer to "incorporated implementation obligations on mechanism integrity" named no file and is dropped; the duty list below it, which makes these conditions subject to "incorporated implementation obligations, where designated", is unchanged.
 - **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*): the body item *Scope routing* ("Scope and assessment meaning for unjustified trust, misleading reliance, and trustworthiness remain governed by Chapter Three (Trust; Trustworthiness) together with incorporated implementation obligations on trust and reliability") was a pure pointer, so NAV-IMPL-PROSE-01 moves it to the Trace as a *Read with* line naming Chapter Three [Trust] and [Trustworthiness]. A missing blank line before the Article XVII-D heading was added.
 - **Sweep:** "states the right-level floor and does not restate" and "incorporated implementation obligations on …" occurred only in these two places. The other ten "remain governed by" lines in core, subcore, and corpus files say who governs a matter (custody or routing, which NAV-IMPL-PROSE-01 keeps in the body), so they were left. With only two instances no new audit rule was added; NAV-IMPL-PROSE-01 already flags a labeled pointer item such as *Scope routing*.
+
+**One thousand three hundred and forty-ninth move (VIS-CHART-THEME-02 updated for light-mode readability; dark slate fills applied across active Mermaid charts; 2026-12-06; layout and house style, no change in meaning).** Decision (custodian, asked in session: "Please fix the light mode issues and update our house style."). **Effect on a rule:** updates **VIS-CHART-THEME-02** so reader-facing Mermaid nodes use explicit dark slate fills (`#1e293b`) with white text (`#ffffff`) and palette outlines, and styled subgraph containers with visible white titles use `#0f172a` fills, replacing `fill:none` with white labels (which disappeared on light-mode canvases). No constitutional duty, authority, threshold, clock, or scope changes.
+
+- **House style:** updated the **VIS-CHART-THEME-02** table row, section, example, and **VIS-CHART-ORIENT-04** scope summary in `doc_architecture.md`, plus the conventions note in `project/PSI_DIAGRAMS.md`.
+- **Corpus sweep:** updated 31 active English files (509 nodes to `fill:#1e293b`, 13 styled subgraph containers to `fill:#0f172a`, keeping 4 nested borderless row-label subgraphs inside `#0f172a` containers transparent). Translations, `archive/`, and `project/translation_drafts/` were left untouched under the translation standing decision.
+- Committed on `work`.
+
+**One thousand three hundred and fiftieth move (Preamble First Question: scope "reward" to stewardship credit rather than per-challenge payouts; 2026-12-06; wording clarification, no change in underlying duty).** Decision (custodian, asked in session: "Option A please" on the proposed wording for [core_00.000_preamble.md](core_00.000_preamble.md#what-systems-reward)). **Effect on a rule:** clarifies the Preamble's First Question failure condition so it aligns with Chapter Two §3.2.1 (*Recognition and Reinforcement*) and §19.1.1 (*What Incentives Must Do*) without implying a per-incident payout for every contestation regardless of merit. The lead-in now reads "is penalized, openly or quietly, or treated as a career or standing liability rather than credited as stewardship", the second bullet adds "in good faith" ("contesting a decision in good faith"), and the closing note adds "Reward here means proportionate recognition, protection, and institutional credit for genuine stewardship ([Chapter Two §3.2.1 Recognition and Reinforcement](core_02.000_values_principles.md#321-recognition-and-reinforcement)), not a payout for every challenge regardless of merit." Committed on `work`.
+
+**One thousand three hundred and fifty-first move (Preamble §2.3: drop duplicate sentence on Chapter Three measurement-family links; 2026-12-06; wording only, no change in meaning).** Decision (custodian, asked in session: "Then please resolve item 4."). Dropped the duplicate trailing sentence from the second paragraph of [core_00.000_preamble.md](core_00.000_preamble.md#2-measurements-overview) §2.3 ("Each category in the table below links to its Chapter Three measurement-family home, which traces it to its canonical definitions."), which repeated the preceding paragraph. No duty, authority, threshold, clock, or scope changes. Committed on `work`.
 
 **Next file:** [README.md](README.md)

@@ -465,23 +465,23 @@ flowchart TB
     style Sp fill:none,stroke:none,color:#111111
     style SpL fill:none,stroke:none,color:#111111
     style SpA fill:none,stroke:none,color:#111111
-    style PA fill:none,stroke:#16a34a,color:#ffffff
-    style Ch fill:none,stroke:#16a34a,color:#ffffff
-    style F fill:none,stroke:#ea580c,color:#ffffff
-    style Rec fill:none,stroke:#2563eb,color:#ffffff
-    style S fill:none,stroke:#db2777,color:#ffffff
-    style S2 fill:none,stroke:#db2777,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style Fc fill:none,stroke:#9333ea,color:#ffffff
-    style Pc fill:none,stroke:#9333ea,color:#ffffff
-    style Nc fill:none,stroke:#9333ea,color:#ffffff
-    style G fill:none,stroke:#ea580c,color:#ffffff
-    style Pub fill:none,stroke:#2563eb,color:#ffffff
-    style Rm fill:none,stroke:#9333ea,color:#ffffff
-    style Hold fill:none,stroke:#16a34a,color:#ffffff
-    style Re fill:none,stroke:#16a34a,color:#ffffff
-    style A1 fill:none,stroke:#64748b,color:#ffffff
-    style A2 fill:none,stroke:#64748b,color:#ffffff
+    style PA fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Ch fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Rec fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style S fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S2 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Fc fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Pc fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Nc fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Pub fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Rm fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Hold fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Re fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 <a id="41-go-live-gate"></a>

@@ -90,13 +90,13 @@ flowchart TB
     style CH1 fill:none,stroke:none
     style CH2 fill:none,stroke:none
     style CH3 fill:none,stroke:none
-    style C0 fill:none,stroke:#2563eb,color:#ffffff
-    style C1 fill:none,stroke:#0f766e,color:#ffffff
-    style C2 fill:none,stroke:#0f766e,color:#ffffff
-    style C3 fill:none,stroke:#0f766e,color:#ffffff
-    style C4 fill:none,stroke:#0f766e,color:#ffffff
-    style C5 fill:none,stroke:#0f766e,color:#ffffff
-    style C6 fill:none,stroke:#0f766e,color:#ffffff
+    style C0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C1 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C2 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C3 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C4 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C5 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C6 fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
 **Articles XI–XVI** below state these floors in full.

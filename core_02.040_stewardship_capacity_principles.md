@@ -153,11 +153,11 @@ flowchart TB
     TETRAD["Constitutional Tetrad<br/><br/>Participation, Oversight, and Timeliness legs, scaled to material stake"]
     P1 --> P2 --> P3a --> TETRAD
     P2 --> P3b --> TETRAD
-    style P1 fill:none,stroke:#16a34a,color:#ffffff
-    style P2 fill:none,stroke:#64748b,color:#ffffff
-    style P3a fill:none,stroke:#0f766e,color:#ffffff
-    style P3b fill:none,stroke:#0f766e,color:#ffffff
-    style TETRAD fill:none,stroke:#2563eb,color:#ffffff
+    style P1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3a fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style P3b fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style TETRAD fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 **Pillar 1 — Consequential stewardship ([§16 Consequential Stewardship](#16-consequential-stewardship-the-steward-role)):**
@@ -870,13 +870,13 @@ flowchart TB
     I19 --> FL
     I19 --> CO
     I19 --> TET
-    style S16 fill:none,stroke:#64748b,color:#ffffff
-    style S17 fill:none,stroke:#16a34a,color:#ffffff
-    style G18 fill:none,stroke:#2563eb,color:#ffffff
-    style I19 fill:none,stroke:#ea580c,color:#ffffff
-    style FL fill:none,stroke:#16a34a,color:#ffffff
-    style CO fill:none,stroke:#16a34a,color:#ffffff
-    style TET fill:none,stroke:#9333ea,color:#ffffff
+    style S16 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style S17 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style G18 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I19 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style FL fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style CO fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style TET fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 **Reading the chart:**
@@ -1328,13 +1328,13 @@ flowchart TB
     IN --> TEST
     TEST --> STEPS
     STEPS --> OPEN
-    style STEPS fill:none,stroke:#64748b,stroke-dasharray:6 4,color:#ffffff
-    style IN fill:none,stroke:#64748b,color:#ffffff
-    style TEST fill:none,stroke:#2563eb,color:#ffffff
-    style REF fill:none,stroke:#16a34a,color:#ffffff
-    style DOC fill:none,stroke:#16a34a,color:#ffffff
-    style ESC fill:none,stroke:#ea580c,color:#ffffff
-    style OPEN fill:none,stroke:#0f766e,color:#ffffff
+    style STEPS fill:#0f172a,stroke:#64748b,stroke-dasharray:6 4,color:#ffffff
+    style IN fill:#1e293b,stroke:#64748b,color:#ffffff
+    style TEST fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style REF fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style DOC fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style ESC fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style OPEN fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
 [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (*Duty to Resist*) applies this duty to standing effects, and [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*Inspectable, attributable action*) sets the minimum record of a refusal.

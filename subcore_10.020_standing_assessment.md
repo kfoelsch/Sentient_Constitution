@@ -232,17 +232,17 @@ flowchart TB
     C --> K
     K --> L
     L -.->|"§4.1 — every consequence<br/>must trace back to a record"| X
-    style E fill:none,stroke:#64748b,color:#ffffff
-    style N fill:none,stroke:#ea580c,color:#ffffff
-    style S fill:none,stroke:#64748b,color:#ffffff
-    style D fill:none,stroke:#ea580c,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style C fill:none,stroke:#db2777,color:#ffffff
-    style Con fill:none,stroke:#db2777,color:#ffffff
-    style Vio fill:none,stroke:#db2777,color:#ffffff
-    style K fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
-    style L fill:none,stroke:#db2777,color:#ffffff
-    style X fill:none,stroke:#9333ea,color:#ffffff
+    style E fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style S fill:#1e293b,stroke:#64748b,color:#ffffff
+    style D fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#db2777,color:#ffffff
+    style Con fill:#1e293b,stroke:#db2777,color:#ffffff
+    style Vio fill:#1e293b,stroke:#db2777,color:#ffffff
+    style K fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style L fill:#1e293b,stroke:#db2777,color:#ffffff
+    style X fill:#1e293b,stroke:#9333ea,color:#ffffff
     style SP1 fill:none,stroke:none,color:#111111
     style SP2 fill:none,stroke:none,color:#111111
 ```
@@ -792,17 +792,17 @@ flowchart TB
     L --> E
     I --> E
     E -.->|"§8 Every effect must<br/>trace to an attributed entry"| T
-    style S fill:none,stroke:#64748b,color:#ffffff
-    style Q1 fill:none,stroke:#ea580c,color:#ffffff
-    style Q2 fill:none,stroke:#ea580c,color:#ffffff
-    style Q3 fill:none,stroke:#ea580c,color:#ffffff
-    style G fill:none,stroke:#db2777,color:#ffffff
-    style N fill:none,stroke:#2563eb,color:#ffffff
-    style L fill:none,stroke:#2563eb,color:#ffffff
-    style I fill:none,stroke:#ea580c,color:#ffffff
-    style X fill:none,stroke:#9333ea,color:#ffffff
-    style E fill:none,stroke:#db2777,color:#ffffff
-    style T fill:none,stroke:#9333ea,color:#ffffff
+    style S fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Q1 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q2 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q3 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style G fill:#1e293b,stroke:#db2777,color:#ffffff
+    style N fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style L fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style X fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style E fill:#1e293b,stroke:#db2777,color:#ffffff
+    style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 The rules for Standing Records under such a System Charter or Institutional Charter are set out in full in [Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter). Their guarantees are:

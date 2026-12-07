@@ -26,12 +26,12 @@ flowchart TB
   S --> E[Effects and remedy<br/><br/>Chapters Ten to Thirteen]
   E --> F[Forum families<br/><br/>Chapters Sixteen and Seventeen]
   F --> A1((A))
-  style C fill:none,stroke:#16a34a,color:#ffffff
-  style S fill:none,stroke:#db2777,color:#ffffff
-  style E fill:none,stroke:#9333ea,color:#ffffff
-  style F fill:none,stroke:#ea580c,color:#ffffff
-  style A0 fill:none,stroke:#64748b,color:#ffffff
-  style A1 fill:none,stroke:#64748b,color:#ffffff
+  style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style S fill:#1e293b,stroke:#db2777,color:#ffffff
+  style E fill:#1e293b,stroke:#9333ea,color:#ffffff
+  style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style A0 fill:#1e293b,stroke:#64748b,color:#ffffff
+  style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 *Caption: forums supervise the chain; a filed case is not standing by itself.*

@@ -318,17 +318,17 @@ flowchart TB
     W -.->|"No: still unresolved — §8.7"| R
     R -.->|"Lesser steps fail"| E
     K -.->|"§9"| X
-    style Q fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#2563eb,color:#ffffff
-    style H fill:none,stroke:#db2777,color:#ffffff
-    style K fill:none,stroke:#2563eb,color:#ffffff
-    style X fill:none,stroke:#16a34a,color:#ffffff
-    style P fill:none,stroke:#64748b,color:#ffffff
-    style D fill:none,stroke:#db2777,color:#ffffff
-    style F fill:none,stroke:#db2777,color:#ffffff
-    style W fill:none,stroke:#db2777,color:#ffffff
-    style R fill:none,stroke:#16a34a,color:#ffffff
-    style E fill:none,stroke:#16a34a,color:#ffffff
+    style Q fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style H fill:#1e293b,stroke:#db2777,color:#ffffff
+    style K fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style X fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P fill:#1e293b,stroke:#64748b,color:#ffffff
+    style D fill:#1e293b,stroke:#db2777,color:#ffffff
+    style F fill:#1e293b,stroke:#db2777,color:#ffffff
+    style W fill:#1e293b,stroke:#db2777,color:#ffffff
+    style R fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style E fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 <a id="4-the-right-to-form-and-five-narrow-limits"></a>

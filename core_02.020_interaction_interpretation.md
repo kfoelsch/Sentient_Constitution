@@ -161,15 +161,15 @@ flowchart TB
     TT --> O
     TT --> A
     TT --> T
-    style PA fill:none,stroke:#16a34a,color:#ffffff
-    style P13 fill:none,stroke:#2563eb,color:#ffffff
-    style P14 fill:none,stroke:#2563eb,color:#ffffff
-    style P15 fill:none,stroke:#2563eb,color:#ffffff
-    style TT fill:none,stroke:#2563eb,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style A fill:none,stroke:#db2777,color:#ffffff
-    style T fill:none,stroke:#9333ea,color:#ffffff
+    style PA fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P13 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P14 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P15 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style TT fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 *The principles and aims in Parts A and B can collide and can be read more than one way. Parts C and D resolve Constitutional Collisions, bar override, and fix how the text is read, so that each Tetrad leg stays real at the level material stake requires. Outline colors reuse the Tetrad leg colors and are visual cues, not claims of priority. Each section's Trace names the legs it engages.*
@@ -251,14 +251,14 @@ flowchart TB
     C --> N --> H --> PR --> FL --> R --> B
     C -.->|"where disclosure or privacy is at issue"| D
     D --> B
-    style C fill:none,stroke:#64748b,color:#ffffff
-    style N fill:none,stroke:#2563eb,color:#ffffff
-    style H fill:none,stroke:#2563eb,color:#ffffff
-    style PR fill:none,stroke:#2563eb,color:#ffffff
-    style FL fill:none,stroke:#2563eb,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style D fill:none,stroke:#2563eb,color:#ffffff
-    style B fill:none,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style H fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style PR fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style FL fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style B fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 *A Constitutional Collision runs the stack in order: necessity, harm minimization, proportionality, the constitutional floors, and the form of any surviving restriction. Disclosure and privacy conflicts also answer to §12.2 (*Epistemic Disclosure Constraints*). §12.3 (*Minimization of Avoidable Burden*) applies to whatever passes. Each box lists the Tetrad legs its Trace names. Colors are visual cues, not claims of priority.*

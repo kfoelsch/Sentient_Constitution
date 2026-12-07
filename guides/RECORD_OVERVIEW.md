@@ -36,14 +36,14 @@ flowchart TB
     R -->|source records and versions are cross-referenced| G
     G -->|states| E
 
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style A fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style S fill:none,stroke:#16a34a,color:#ffffff
-    style F fill:none,stroke:#ea580c,color:#ffffff
-    style R fill:none,stroke:#db2777,color:#ffffff
-    style G fill:none,stroke:#9333ea,color:#ffffff
-    style E fill:none,stroke:#9333ea,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style A fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style S fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style R fill:#1e293b,stroke:#db2777,color:#ffffff
+    style G fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style E fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 Inputs can be important evidence, but they are not automatically official determinations. An [Act Record](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) supplies the attributable, versioned trail for a materially binding act. It can be carried by one applicable official record or by an integrity-preserving linked set; it does not require a duplicate parallel document. A log, signature, model trace, checklist, attestation, or unverified claim may support that trail, but does not by itself establish that the act was valid.
@@ -108,10 +108,10 @@ flowchart TB
     R["Record seat<br/><br/>enters and holds the official version"]
     C["Contest seat<br/><br/>hears the challenge"]
     I --> V --> R --> C
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
 These are functions for a particular act, not permanent job titles. The point is independence: the actor or its material control line cannot supply the supposedly independent check, control the official record of that check, and decide the challenge to it. The [Four-Seat Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) scales proportionately, but a missing, conflicted, or wrong seat is routed and documented rather than silently assumed.
