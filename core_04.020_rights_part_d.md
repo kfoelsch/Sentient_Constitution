@@ -250,7 +250,8 @@ This Article sets out the right to redress and remedy and what makes it usable i
   - acknowledgment; and
   - proportionate interim relief where ongoing harm is material under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
-  Indefinite pendency without documented tier-appropriate justification is incompatible with this Article.
+  A claim may not be left open with no end date unless the delay has written reasons. The reasons must fit the claim's materiality tier, which sorts claims by how serious the harm is and sets their time limits ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
+
 #### Article XVII-C: Prohibition of False Trust and Misleading Reliance
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
