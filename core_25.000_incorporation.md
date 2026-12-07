@@ -66,7 +66,7 @@ Chapter Twenty-Five is the constitutional owner of **the incorporation bridge**,
   - [**Truth (Constitutional Constraint)**](subcore_03.085_band_oversight.md#truth-constitutional-constraint), proportionality, necessity, systemic evaluation).
 - Downstream: [§3 Custody, Editions, and Operative Effect](#3-custody-editions-and-operative-effect) (*what is implemented, which edition is pinned, and who keeps it*); [§4 Safeguards](#4-safeguards) (*anti-drift and anti-evasion rules*); [§5 Adoption Framing and Scope of Authority](#5-adoption-framing-and-scope-of-authority) (*how adoption and jurisdiction are described*).
 - Read with:
-  - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*Rights-Floor default constraint stack*);
+  - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*Rights-Floor Interpretive Boundaries*);
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Trust](subcore_03.075_band_continuity.md#trust), and
   - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) in

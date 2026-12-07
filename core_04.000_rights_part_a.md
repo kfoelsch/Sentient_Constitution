@@ -84,17 +84,20 @@ To legitimately pursue these Rights Floors, four duties must be followed, with t
 - **Accountability**
 - **Timeliness**
 
-The rest of the Constitution explains how this floor is understood, where its limits are, how it is checked, and how it is enforced. Unless a specific provision in this chapter says differently, every Rights Floor in Chapter Four must be read together with:
+<a id="interpretive-boundaries"></a>
+
+**Interpretive Boundaries:** The rest of the Constitution sets the chapter-wide rules for reading Rights Floors together with Chapters Two and Three and locating their lawful boundaries — how this floor is understood, where its limits are, how it is checked, and how it is enforced. Unless a specific provision in this chapter says differently, every Rights Floor in Chapter Four must be read together with:
 - **Chapter Two**, including:
   - **value constraints** — Safety, Truth, Necessity, Proportionality, and weighing effects locally, in total, over time, and across systems;
   - **interaction discipline** — [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process);
+  - **constitutional interpretation** — [Chapter Two §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), including no-bypass, integrated reading, and [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) without contracting Rights Floors outside expressly permitted interaction rules;
   - **constitutional scaling** — the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), and matching the effort to [material stake](core_00.000_preamble.md#material-stake);
   - **incentive alignment and system capture** — [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) and related stewardship rules, but only where incentives, trust, fidelity, capture, market structure, or a defended limit actually matter to the situation.
 - **Subcores 3-A to 3-C** — keeping definitions honest, tracking who bears what burden, being able to see what is happening, verifying claims in ways sentients can use, and limiting observation where security requires it.
 - **Chapter Three** — definitions that actually matter to the right, behavior, system, or limit being judged.
 - **Classification and scale rules** — **Materiality**, [Dependency](subcore_03.075_band_continuity.md#dependency), and any class, stewardship level, or timing rule added by the adopting body.
 
-These background rules apply to every article in this chapter unless a specific article says otherwise.
+These **Interpretive Boundaries** apply to every article in this chapter unless a specific article says otherwise.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): chapter structure map</span></strong></summary>
@@ -142,7 +145,7 @@ The six parts are different reading paths through the same floor:
 - [Part E](core_04.030_rights_part_e.md) governs standing, justice after verified violation, and interpretive review.
 - [Part F](core_04.040_rights_part_f.md) governs conflict resolution, constitutional evolution, and Adoption Transition.
 
-Every part is read with the chapter-wide constraints stated above. Later governance, measurement, certification, forums, remedy, and implementation may apply this floor but may not shrink it.
+Every part is read with the chapter-wide [Interpretive Boundaries](#interpretive-boundaries) stated above. Later governance, measurement, certification, forums, remedy, and implementation may apply this floor but may not shrink it.
 
 **Grounded in:**
 
