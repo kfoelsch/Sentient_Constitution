@@ -257,6 +257,7 @@ This Article sets out the right to redress and remedy and what makes it usable i
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- Read with: Chapter Three [Trust](subcore_03.075_band_continuity.md#trust) and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness), for what counts as unjustified trust and how trustworthiness is assessed.
 </details>
 
 <details>
@@ -280,7 +281,7 @@ This Article sets out the prohibition of false trust and the scope of that prohi
     - omissions;
     - presentation choices;
     - other cues that make reliance appear warranted when it is not.
-- **Scope routing:** Scope and assessment meaning for unjustified trust, misleading reliance, and trustworthiness remain governed by **Chapter Three** (*Trust*; *Trustworthiness*) together with incorporated implementation obligations on trust and reliability.
+
 #### Article XVII-D: Incentive-Alignment Constraint
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -313,7 +314,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - misleading behavior;
   - agency-undermining conduct.
 
-  Operative incentive-structure requirements remain governed by **Chapter Three** (*Incentive Alignment*) and incorporated implementation obligations on mechanism integrity. This subsection states the right-level floor and does not restate full mechanism-design criteria.
+  This sets the minimum. The detailed rules for how incentives must be designed are in Chapter Three, under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment).
 - **Safety-incentive alignment (right-level constraint):** Sentients have the right not to be subjected to systems whose underlying incentives predictably produce harmful behavior — including conduct that:
   - degrades reliability;
   - obscures risk;
