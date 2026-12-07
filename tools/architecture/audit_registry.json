@@ -295,6 +295,12 @@
       "writes": false,
       "note": "PURPOSE-ECHO-01; in make regression; a Purpose line that repeats the plain-terms line above it"
     },
+    "cite-title-echo-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false,
+      "note": "CITE-TITLE-ECHO-01; in make regression; a parenthetical cite title echoed by trailing prose"
+    },
     "chapter-topic-cite-audit": {
       "category": "links",
       "run": "auto",
@@ -859,6 +865,11 @@
       "writes": false
     },
     "purpose-echo-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cite-title-echo-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

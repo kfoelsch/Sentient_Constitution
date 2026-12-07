@@ -348,6 +348,13 @@
       "status": "blocking"
     },
     {
+      "id": "CITE-TITLE-ECHO-01",
+      "legacy_ref": "Parenthetical cite title echoed by trailing prose",
+      "summary": "A parenthetical italicized cite title (*Title*) is not immediately echoed by a trailing on/for/about/regarding/governing/covering phrase that adds no distinct qualifier. Flagged where at least 75% of the trailing phrase's content words appear in the title and at least 60% of the title's content words are echoed (narrowing a broad multi-topic document to one subtopic is allowed).",
+      "make_target": "cite-title-echo-audit",
+      "status": "blocking"
+    },
+    {
       "id": "SUBARTICLE-FRAMING-01",
       "legacy_ref": "Sub-Article Aims/Tetrad framing",
       "summary": "The Two Constitutional Aims and Constitutional Tetrad framing is stated once in a Chapter Four Article intro; a sub-Article body does not repeat it (an 'under the Two Constitutional Aims' intro, 'Legitimate pursuit runs through the Constitutional Tetrad', or Flourishing/Continuity/Participation/Oversight/Accountability/Timeliness items outside widgets). The sub-Article's own points go in its Trace widget.",

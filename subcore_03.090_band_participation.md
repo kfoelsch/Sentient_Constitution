@@ -840,7 +840,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Owner floor:
   - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
-  - [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) for practice license and practice clearance;
+  - [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*);
   - [Article XVIII-D](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation).
 - Read with:

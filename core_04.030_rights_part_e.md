@@ -1026,7 +1026,7 @@ This Article sets out the grounds for refuge and the duties of receiving regimes
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4) and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
-- Downstream: [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvi-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*) for interim recognition.
+- Downstream: [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvi-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
 </details>
 
 <details>

@@ -99,7 +99,7 @@ Scope, boundary, and the shared implementation-corpus contract live in **CJS-0.1
 
 **Editors and auditors only — authoritative router table**
 
-Do not open the full router table below for ordinary reading. Stay in the primary owner file for a topic — for example **CF-16.440** (*Technical specialist forums and specialist chambers*) for technical specialist forums or **CI-16.210** (*Cross-institution coordination and escalation*) for cross-institution coordination. Each owner file's Trace block states its routing role. Use the table only when editing implementation files or auditing bidirectional routing completeness; apply **CJS-25.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) and **CJS-25.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*) for deliberate splits and two-layer definitions.
+Do not open the full router table below for ordinary reading. Stay in the primary owner file for a topic — for example **CF-16.440** (*Technical specialist forums and specialist chambers*) or **CI-16.210** (*Cross-institution coordination and escalation*). Each owner file's Trace block states its routing role. Use the table only when editing implementation files or auditing bidirectional routing completeness; apply **CJS-25.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) and **CJS-25.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*) for deliberate splits and two-layer definitions.
 
 **How cross-file topics work**
 
