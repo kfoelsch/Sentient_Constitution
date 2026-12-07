@@ -136,7 +136,7 @@ During the Adoption Transition, systems or property that are seriously non-compl
 - Prompt notice, stated reasons, and a workable way to contest it.
 - Protection against discriminatory, pretextual, or selective enforcement.
 
-**If the effect goes beyond fixing the problem** (beyond remediation, repayment, preservation, or protecting others going forward), the stricter Article XIX-B restriction rules kick in.
+**If the effect goes beyond fixing the problem** (beyond remediation, repayment, preservation, or protecting others going forward), the stricter Article XXI-B restriction rules kick in.
 
 **Holding is easier than destroying.** Adoption Transition can quarantine or hold property to stop harm. Permanently taking it, destroying it, or wiping out a sentient's economic stake is a much higher bar. It requires:
 - stronger documented reasons;
@@ -153,7 +153,7 @@ And if the property is a system with a credible sentience indicator or an open s
 - they fit with reliability and protected-reporting safeguards; and
 - where practical, the people deciding who gets rewarded are separate from the people carrying out seizures, so payouts don't drive who gets targeted.
 
-**The fine print can't shrink the floor.** Operating details (triggers, valuation, appeals, chain of custody, funds, reviews) live in CI-6.275 §1 to CI-6.275 §3 and in adopting documents. None of them can weaken this Article, Subcore 10-D, or Article XIX-B.
+**The fine print can't shrink the floor.** Operating details (triggers, valuation, appeals, chain of custody, funds, reviews) live in CI-6.275 §1 to CI-6.275 §3 and in adopting documents. None of them can weaken this Article, Subcore 10-D, or Article XXI-B.
 
 ## Where the detail lives
 - **Phase gates, goals, owners, and proof of completion:** CI-6.275, Adoption Transition governance and institutional evolution.

@@ -301,6 +301,12 @@
       "writes": false,
       "note": "CHAPTER-TOPIC-01; in make regression; a chapter cited by a number that no longer owns the topic beside it"
     },
+    "article-renumber-check": {
+      "category": "links",
+      "run": "never",
+      "writes": false,
+      "note": "ARTICLE-RENUMBER-CHECK-01; needs BASE, MAP, PART; run by hand after an Article renumbering, before commit"
+    },
     "article-topic-cite-audit": {
       "category": "links",
       "run": "auto",
@@ -858,6 +864,11 @@
       "writes": false
     },
     "chapter-topic-cite-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "article-renumber-check-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """One-pass Part D Article renumbering for the 2026-12 migration.
 
+Record of move 1345. Do not reuse as is: its companion renaming (by file name)
+and its history link pass (by number) were wrong and were undone in move 1346.
+For the next renumbering, follow project/plans/article_renumbering_procedure.md
+and check the result with tools/article_renumber_check.py.
+
 The script deliberately owns a narrow source scope. Generated files are rebuilt
 by their generators; translations, drafts, evidence, archives, and dated
 history wording are excluded. Run from the repository root.

@@ -334,6 +334,13 @@
       "status": "blocking"
     },
     {
+      "id": "ARTICLE-RENUMBER-CHECK-01",
+      "legacy_ref": "Article renumbering checked against its base",
+      "summary": "After Articles are renumbered and before the move is committed, make article-renumber-check passes against the base commit: every changed file's Article numeral counts are an exact permutation of the base counts (ranges expanded), moved Article blocks are verbatim, translations and archives are unchanged, dated history changes only in link targets retargeted by heading title, every Article anchor resolves, and no plain-language companion is renamed unless it belonged to its Article at base. Files changed on purpose are passed with --allow and named in the move log. Procedure: project/plans/article_renumbering_procedure.md.",
+      "make_target": "article-renumber-check",
+      "status": "blocking"
+    },
+    {
       "id": "PURPOSE-ECHO-01",
       "legacy_ref": "Purpose repeating its plain-terms line",
       "summary": "A **Purpose:** line does not repeat the *In plain terms* line just above it: the plain-terms line says in plain words what the text does, and the Purpose says what it is for. Flagged where at least 60% of the Purpose's content words (eight or more) appear in the plain-terms line within six lines above it.",

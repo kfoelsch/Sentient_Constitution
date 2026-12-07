@@ -71,7 +71,7 @@ The claim is not enough — withdraw or qualify it. Then open a Chapter Nine pat
 **Citations:**
 - [Chapter Nine §3, Whole-System Certification Evaluation](../../core_09.005_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)
 - [Chapter One §14, Systemic Evaluation Requirement](../../core_01.015_stewardship_capacity_principles.md#14-systemic-evaluation-requirement)
-- [Article XVI, Audit, Transparency, and Independent Verification](../../core_06.015_rights_part_c.md#article-xx-audit-transparency-and-independent-verification)
+- [Article XVI, Audit, Transparency, and Independent Verification](../../core_06.015_rights_part_c.md#article-xix-audit-transparency-and-independent-verification)
 - [Article XII-B, Right to Challenge, Review, and Redress](../../core_06.015_rights_part_c.md#article-xiv-b-right-to-challenge-review-and-redress)
 - Process support: [System alignment certification entry door](../../implementation/STEWARD_ENTRY_DOORS.md#system-alignment-certification)
 
@@ -107,14 +107,14 @@ Note the trigger design: "whenever operational convenience is cited" is a self-c
 ## 4. Ship faster by dropping audit logs
 
 **Owner / home:**
-The three-layer audit stack: [Article XVI](../../core_06.015_rights_part_c.md#article-xx-audit-transparency-and-independent-verification) is the floor, [Auditability](../../core_05.050_band_oversight.md#auditability) defines reconstructability, [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md#cjs-33-audit-process-home) owns process. The deadline itself is one of the three named failed tests in [§9.1.1 symmetric costly constraints](../../core_01.015_stewardship_capacity_principles.md#911-symmetric-costly-constraints): "operational timing that would disable reconstructable audit to hit a deadline."
+The three-layer audit stack: [Article XVI](../../core_06.015_rights_part_c.md#article-xix-audit-transparency-and-independent-verification) is the floor, [Auditability](../../core_05.050_band_oversight.md#auditability) defines reconstructability, [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md#cjs-33-audit-process-home) owns process. The deadline itself is one of the three named failed tests in [§9.1.1 symmetric costly constraints](../../core_01.015_stewardship_capacity_principles.md#911-symmetric-costly-constraints): "operational timing that would disable reconstructable audit to hit a deadline."
 
 **Next step:**
 Refuse to disable the logs. Run the shared sequence: record the instruction, who issued it, and what it would require; refuse; log the CS-4 §10 set (decided / disclosed or suppressed / instruction refused / who authorized); escalate through protected-reporting and forum pathways. Then ship only if the system is still reconstructable — preserve auditability first, deadline second, in that order.
 
 **Citations:**
 - [Chapter One §9.1.1, Symmetric costly constraints](../../core_01.015_stewardship_capacity_principles.md#911-symmetric-costly-constraints)
-- [Article XVI-A, Auditability and Observable Evidence](../../core_06.015_rights_part_c.md#article-xx-a-auditability-and-observable-evidence)
+- [Article XVI-A, Auditability and Observable Evidence](../../core_06.015_rights_part_c.md#article-xix-a-auditability-and-observable-evidence)
 - [Chapter Eleven §5.4, Duty to resist](../../core_11.000_standing_integration.md#411-duty-to-resist-unlawful-or-unconstitutional-instructions)
 - [CS-4 §10, Inspectable attributable action](../../corpus_systems/cs_15.305_critical_system_stewardship.md#10-inspectable-attributable-action)
 - Process support: [Audit three layers](../../implementation/STEWARD_ENTRY_DOORS.md#audit-three-layers); [shared refusal and logging](../../implementation/STEWARD_ENTRY_DOORS.md#shared-refusal-and-logging)

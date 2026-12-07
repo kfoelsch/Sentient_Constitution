@@ -155,7 +155,7 @@ Two things this doesn't mean:
 - **Your right to leave doesn't fade.** It stays real even as you come to depend on a system more. It stays real if the company changes owners.
 - **Delay can't be used as a weapon.** Endless paperwork, slow replies, or confusing steps can't be used to wear you down until leaving becomes impossible.
 - **Systems have to answer for traps.** If a system locks people in, it can be held responsible.
-- **Your "standing" can't trap you.** [Standing](Article_XVIII_plain_language.md) is whether you qualify for certain roles. It can't, by itself, stop you from taking your data or leaving a system. And a standing label can never replace a fair look at your own case.
+- **Your "standing" can't trap you.** [Standing](Article_XX_plain_language.md) is whether you qualify for certain roles. It can't, by itself, stop you from taking your data or leaving a system. And a standing label can never replace a fair look at your own case.
 
 ---
 

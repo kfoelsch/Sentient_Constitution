@@ -1,10 +1,10 @@
 # Article XX, in Plain Language
 
-## Innovation, Experimentation, and Creative Freedom
+## Standing and Participation Status
 
-*Trying new things, and getting fairly rewarded for what you make.*
+*Who qualifies for which roles, and how that can be fairly challenged, limited, and restored.*
 
-> **This is an everyday-reader version, not the official text.** If anything here seems to differ from the official [Article XX](../../core_04.020_rights_part_d.md#article-xx-innovation-experimentation-and-creative-freedom), the official text is what counts.
+> **This is an everyday-reader version, not the official text.** If anything here seems to differ from the official [Article XX](../../core_04.030_rights_part_e.md#article-xx-standing-and-participation-status), the official text is what counts.
 >
 > A note on "you" and "people": this constitution protects every sentient being it covers, not only humans. Here, "people" means all of them.
 
@@ -12,254 +12,198 @@
 
 ### The big idea
 
-You are free to experiment, invent, and create.
+**"Standing" is whether you qualify for a particular role.** Roles like managing shared money, overseeing a system, judging a dispute, or voting on certain decisions. It's decided from checked records and fair, published rules.
 
-When a project only affects you, and people who chose to take part, you get lighter rules. But calling something "just an experiment" doesn't get you out of anything. Once your project starts affecting other people, or other people start relying on it, the full rules apply.
+Standing is **not**:
 
-You can also be rewarded for good ideas, but not by locking away things other people need to live, learn, fix things, or check the facts.
+- how popular you are, your brand, or a social score;
+- your worth as a being;
+- your basic rights;
+- whether you get a say because a decision actually affects you.
+
+Your standing can be lowered or paused if you did something wrong and it was actually proven. When that happens, you get clear reasons, a real way to push back, limits that fit what you did, and a real path back. And no matter what, low standing can never cut you off from the things you need to survive, or from your ability to challenge a decision and get harm fixed.
 
 ### Why this article exists
 
-The article has two halves:
+The article has five parts:
 
-- **Freedom to try (Parts A–C):** when lighter rules apply, what you owe everyone else, and when your project has to move up to the full rules.
-- **Fair reward (Parts D–F):** shared rules for rewarding inventors and creators (D), then specific rules for creative work (E) and for inventions (F).
+- **Part A:** what standing is, and what it must never be confused with.
+- **Part B:** the fair-process rules for every standing decision.
+- **Part C:** how doors open: help, qualification bars, and eligibility.
+- **Part D:** how doors close: proven harm and locks.
+- **Part E:** extra rules for locks that touch your vote, and for the most serious cases.
 
 It has two goals:
 
-- **Let people thrive.** Give people room to try new things without heavy rules, as long as they're honest, others join by choice, and rewards leave room for everyone else to build, repair, and question.
-- **Keep things safe over time.** Stop "it's only an experiment" from quietly becoming a permanent loophole, and stop useful inventions from turning into chokepoints that trap people.
+- **Let people thrive.** Everyone gets fair, checkable routes into roles, based on what they can actually show, not on who they know or how famous they are.
+- **Keep things safe over time.** Restrictions stay fair, temporary where possible, and fixable, so nobody is shut out forever over something that's been dealt with.
 
 ---
 
-### Part A: When the lighter rules apply
+### Part A: Standing is not your worth
 
-You have the right to experiment, build, and express yourself under lighter rules, but only if all three of these are true:
+Standing only decides which roles and privileges you can use. Nothing more.
 
-1. **It's actually contained.** Its effects stay inside the project.
-2. **It can be undone.** Mistakes can be reversed.
-3. **It isn't deeply connected to shared systems.** Other people's everyday systems don't depend on it.
+#### Having no record is normal
 
-Just calling something a "sandbox" isn't enough. It has to really be one.
+Most people will never have a standing record at all, and that's fine.
 
-> **Example:** A personal art generator you run on your own laptop qualifies. An "experimental" app that thousands of people now use to pay their bills does not.
+- Having no record can't be held against you.
+- Nobody can demand a record, or a "clean record" certificate, before letting you get survival essentials, buy and sell normally, or be heard when a decision affects you.
+- Standing results can't be combined into a profile, ranking, or public scoreboard.
 
----
+#### Standing never decides who counts
 
-### Part B: Be honest, and don't drag anyone in
+A standing score, a certification badge, a benefit score, or a product label can **never** be used to decide whether someone is a sentient being with rights. That question has its own separate process ([Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)).
 
-**Tell people up front:**
+---|---|
+| **Governance vote** | The big, foundational questions: who governs and under what rules. Everyone's voice counts equally. |
+| **Stakeholder voice** | Having a weighted say *inside* a particular system, because that system affects you. |
 
-- that it's an experiment, not a finished product;
-- what the real risks are;
-- where the walls of the sandbox are;
-- what outside services, companies, or shared systems it depends on.
-
-**Don't push your risks onto others.** If something could go wrong, it shouldn't spill onto bystanders or the systems everyone shares.
-
-**Joining must be a real choice.** For riskier experiments, especially ones close to the basic systems people depend on:
-
-- People should opt in on purpose wherever that's possible.
-- Nobody should be signed up by a default setting, a pre-checked box, or a hidden connection.
-- People should have a realistic way to undo things or recover. The bigger the risk, the stronger that safety net needs to be.
+A lock on one doesn't automatically take away the other. And a lock on your stakeholder voice doesn't erase the fact that the system affects you.
 
 ---
 
-### Part C: Graduating out of the sandbox
+### Part B: You can always challenge it, and limits must fit
 
-Projects grow. When yours starts to have more impact, gets more people relying on it, becomes harder to undo, or gets more tied into shared systems, it has to move up to the full rules for real-world systems (see [Article XXI](../../core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility)).
+These rules apply to every standing decision, whether it opens a door or closes one.
 
-That means:
+#### Only proven facts count
 
-- **Be open about it, and don't stall** to gain an advantage.
-- **Add temporary safety measures** that match the current risk while you make the switch.
-- **Stop calling it an experiment** for any part that's already having real-world effects.
-- **Finish in a reasonable time.** The faster and bigger the growth, the faster the switch.
+Anything that affects your standing must be based on verified records, not rumors, open cases, or early labels.
 
----
+Every standing record must tell you:
 
-### Part D: Rewards for inventors and creators, without locking things up
+- how to challenge it;
+- who reviews it;
+- how it can be corrected, restored, expire, or come up for scheduled review.
 
-**You can be rewarded** for ideas that are genuinely new, genuinely useful, and properly explained.
+Records of help and records of harm are kept separate. They can't be blended into one score.
 
-But rewards must be set up so that other people can still:
+#### No single gatekeeper
 
-- build new things on top of your idea;
-- get access to it;
-- experiment with it;
-- repair things that use it;
-- make other products work with it;
-- check whether your claims are true.
+No single authority, database, reputation service, or hidden algorithm gets to decide your standing in a way you can't meaningfully challenge.
 
-Rewards can't be designed to give you permanent control.
+> **Example:** A platform's secret "trust score" can't, on its own, be what keeps you out of a role.
 
-#### Exclusive rights must be small, short, and open to review
+#### Review bodies can fix records
 
-If you get the exclusive right to control an invention, design, method, or creative work, that right must be:
+Independent review bodies (called *forums* in the constitution) hear challenges. Once facts are verified, they can open, update, or correct a record, or **throw out a bad one**. Simply filing a case doesn't change anyone's standing.
 
-- **narrow:** it covers only what it needs to;
-- **temporary:** it has an end date;
-- **reviewable:** others can challenge it;
-- **fair in size:** it matches what you actually contributed and what it really cost you to develop.
+#### When your standing is limited
 
-**It's up to you to justify** why you deserve exclusive rights. Nobody else has to prove you don't.
+The limit must be the least restrictive one that works, and you must get:
 
-**Credit can last forever. Control can't.** Your name can stay on your work permanently, but exclusive control must end, and nobody may create fake scarcity.
+- a **clear explanation** of why;
+- a **time limit**, wherever that's possible;
+- a **working way** to challenge it, get it reviewed, fix the problem, and ask for another look.
 
-**One clock for everything:** Creative works and inventions both get at most **30 years**, counted from when the work is made public. Parts E and F explain how each kind of work uses that time.
+While your challenge is pending, any temporary limits can only be as broad, and as hard to undo, as safety or fairness truly require.
 
-#### Creative work or invention?
+#### What standing can never take away
 
-What matters is what your claim actually controls, not what you call it.
+Standing, qualification bars, and locks only control **roles and privileges**. They can never:
 
-- **Creative work (Part E):** how something is *expressed*: words, pictures, sound, music, story, characters, performance, or a purely decorative look.
-- **Invention (Part F):** how something *works*: a method, process, machine, formula, interface, file format, protocol, or how a system behaves.
+- reduce your basic rights;
+- cut you off from what you need to survive;
+- block you from challenging decisions, requesting audits, or getting harm fixed.
 
-Lots of things are both, so each part is sorted separately:
-
-| Thing | Creative part | Invention part |
-|---|---|---|
-| Software | The written code | What the code does |
-| A game | Art, story, music | Code (rules and mechanics: see below) |
-| A product design | A purely decorative look | A shape that affects how it works |
-| Interfaces, file formats, protocols, AI models | — | All of it |
-
-**Copyright can't be used to control how things work.** You can't use a creative-work claim (on a manual or on software, say) to stop people from repairing something, making things work together, or getting around the invention rules. If a claim would do that, that part is treated as an invention.
-
-**Game rules and mechanics belong to everyone.** How a game is played (its rules and mechanics) can't be owned at all, as either a creative work or an invention. Anyone can use them. Only the art, story, music, and code that bring a game to life can be protected.
+> **Example:** A lock that keeps someone from being a community treasurer can't stop them from buying food, getting medical care, or filing a complaint.
 
 ---
 
-### Part E: Creative work
+### Part C: How doors open
 
-"Copyright-like protection" means a temporary right to control who copies, shares, displays, performs, adapts, or sells a creative work. When it ends, protections for credit, authenticity, and against fraud can continue.
+#### Present evidence, not past reputation
 
-Two terms decide when the clock starts:
+Eligibility for roles and votes must be based on **current, observable evidence** that can be challenged, not reputation, how big or famous you are, or what you did long ago.
 
-- **Published** means you deliberately release the work to the public, to buyers, or to an open audience. Sharing privately, sending it for confidential review, working with collaborators, or storing it in an archive nobody can access is *not* publishing.
-- **First appearance** means the first time a recognizable version is publicly available to anyone, including a free draft you posted online.
+Ordinary participation, including the governance vote, stays open as long as you meet the published rules and no lock applies. Eligibility rules are **checked continuously** and **updated** when the facts change.
 
-**The time limits:**
+#### Qualification bars
 
-| Situation | Protection lasts up to |
-|---|---|
-| Published work | **30 years** after publication |
-| Never published, but it has appeared publicly (e.g., a free draft posted online) | **50 years** after first appearance |
-| Appeared first, then published later | **Whichever of those two limits ends first** |
+Some roles need trust or skill. Each one must have a **published** qualification standard that anyone can see and challenge. If your checked experience and track record meet that standard, you're **cleared** for that role.
 
-> **Example:** You post a free draft in 2030, so the 50-year limit is 2080. You publish it in 2040, so the 30-year limit is 2070. Protection ends in **2070**, whichever comes first.
+A qualification bar or clearance isn't a rank, a reputation, an insider's favor, or a permanent entitlement.
 
-This is different from many current laws, which tie protection to the creator's lifetime plus several decades. Here, the clock depends on when the work came out, not when the creator dies.
+> **Example:** Someone who has spent ten years running a volunteer repair shop can qualify for a role just as well as someone with a formal job title, as long as the experience can be shown to the same standard. **Informal, community, teaching, repair, and mutual-aid experience counts.**
 
-**No tricks.** You can't use drafts or delayed publishing to:
+#### Help is recorded on its own track
 
-- keep control forever;
-- stop archives and libraries from preserving the work;
-- block people from quoting or criticizing it;
-- keep control over works that have become part of everyone's shared culture, education, safety standards, or information.
-
-**Shorter protection, or none at all,** applies when a work is:
-
-- paid for with public money;
-- something people critically depend on;
-- used like a standard;
-- a basic part of education;
-- relevant to safety;
-- mainly used as shared culture or public information.
+Verified help is kept in its own records. It can help you qualify for a role, but it never cancels a verified finding of harm, and being cleared for a role doesn't override a lock on it.
 
 ---
 
-### Part F: Inventions
+### Part D: How doors close
 
-#### Show your work first
+A **lock** keeps you out of a specific role or privilege because of a verified finding of harm that hasn't been fixed yet.
 
-To get any reward, you must publicly explain your invention clearly enough that others can understand it, check it, and later rebuild it. Temporary secrecy is allowed only when it's truly justified. **An invention you keep secret earns no exclusive rights.** The clock starts on the day you make the explanation public.
+#### Rules for locks
 
-#### Fifteen years exclusive, then fifteen years open for a fee
+- **Accusations aren't findings.** A complaint, a pending case, or an early label can't lower your standing. Only a verified finding can.
+- **Every lock must say:** exactly which role or privilege is blocked, who it protects, what you have to fix, where you can appeal, and when it will be looked at again.
+- **A lock isn't a punishment for everything.** It isn't a lower rank as a being, a cut to your basic rights, or automatic payback.
+- **Help doesn't erase harm.** A strong record of help can't cancel an unresolved finding of harm. And being cleared for a role doesn't override a lock on it.
 
-| Years after you go public | What you get |
-|---|---|
-| **0–15** | **Exclusive control.** You can say no to others using it. |
-| **15–30** | **Open for a fee.** Anyone may use it, as long as they pay the published fee. You can't say no, stall, or add other conditions. |
-| **After 30** | **Free for everyone.** Your name stays on it. |
+**Going along with wrongdoing counts too.** If you had a real duty and a real ability to refuse an unlawful or unconstitutional order, and you went along with it anyway, that can be taken into account.
 
-These are the *longest* limits. Many inventions will get less (see below).
+#### Limits must fit what you did
 
-**How the fee is set: fair wages for time.** The fee is based on how much real good the invention does, measured in LEQU (Lifespan Equivalent Units). That's the constitution's standard way of measuring benefit: one LEQU is roughly one lifetime of wellbeing for one sentient being. That benefit is turned into money by treating it as *time* and paying a fair wage for it:
+- The lock must match what was actually proven and what it protects.
+- A **minor** finding doesn't justify a long exclusion, unless there's a pattern, you dodged responsibility, or it's tied to real harm.
+- Stricter limits for repeat or hidden wrongdoing must still be necessary, fair in size, reviewable, and based on verified findings.
 
-- If the invention saves people work, the fee is based on the working time it saves, paid at a fair wage.
-- If it does other good, like saving lives or improving health, the fee is based on the lifetime-equivalent time LEQU measures, paid at a fair wage.
-- The fee is only a *share* of the gain, so the people using the invention keep a real part of the benefit.
+#### A real way back
 
-So the more an invention makes people more productive or better off, the more its inventor earns.
-
-**How big a share?** Never more than half. The more widely an invention is used, the smaller the share per user, but never below 1%. It can never shrink so fast that the inventor earns less overall as more sentients use it. The default schedule:
-
-| Sentients who benefit | Most the fee can take | Inventor's total reward (compared with 1,000 users) |
-|---|---|---|
-| Up to 1,000 | 50% of the gain | 1× |
-| 10,000 | 25% | 5× |
-| 1 million | about 6% | about 125× |
-| 1 billion or more | 1% (the floor) | about 20,000× |
-
-Widely used inventions earn far more in total, but each user pays a much smaller slice. The 1% floor applies only where there's a fee at all. For medicines, core standards, and other critical areas, a prize or public buyout may replace the fee entirely.
-
-> **Example:** A new tool saves each of 10,000 workers one hour a week. The fee can be at most 25% of the value of that hour at a fair wage, so both the inventor and the users come out ahead.
-
-The fee is *not* based on how badly someone needs it, how hard it is to switch, or what the market will bear. The fee schedule must be public, the same for everyone in similar situations, and open to challenge, and it can never be set so high that it blocks the uses listed below.
-
-> **Example:** You publish the design for a new battery in 2030. Until 2045, only you, and whoever you choose, can make it. From 2045 to 2060, any company can make it by paying you the published fee. From 2060, anyone can make it for free.
-
-#### Some uses can never be blocked
-
-In either phase, invention rights can't be used, beyond what's strictly necessary and open to review, to block:
-
-- repairs;
-- safety work;
-- making things work together;
-- archiving;
-- research;
-- education;
-- switching to a different provider.
-
-#### The more people depend on it, the tighter the limits
-
-The constitution sorts systems by how much the world depends on them. For the most important ones (survival-critical systems, critical systems many people depend on, and widely coordinated systems):
-
-- Rewards that **keep access open** are strongly preferred.
-- Exclusive rights must be **especially narrow**, **quickly reviewable**, and **easy to override** when keeping things running, compatibility, repair, or the public interest is at stake.
-- Either phase can be shortened, or an invention can go **straight to "open for a fee"** with no exclusive phase at all.
-
-Smaller, low-stakes inventions can use the full 15 + 15 years, as long as the details are really disclosed, people can easily switch to something else, and protections against lock-in actually work.
-
-#### Areas where locking things up is presumed off-limits
-
-Strong exclusive rights are presumed a bad idea, and may be banned outright, for:
-
-- medicines and public-health essentials;
-- infrastructure people need to survive;
-- core communication and compatibility standards;
-- foundational scientific knowledge;
-- the tools this constitution uses for safety, auditing, and compliance checks.
-
-In these areas, and other survival-critical or standard-setting ones, the preferred approach is to reward inventors with **prizes**, **direct payment**, **shared pools**, **required licensing**, or **the public buying the rights**, so everyone can still use, repair, and spread the invention.
-
-#### When a small thing becomes a big thing
-
-Sometimes something that started small becomes a system everyone runs through, like a platform, a protocol, an AI model, an online marketplace, or a payment network. When that happens, it must be re-evaluated. Any remaining exclusive rights can be **narrowed**, **converted** (for example, into required licensing), or **ended** if they would:
-
-- trap people with no real way out;
-- choke off competition;
-- seriously threaten the stability of shared systems, access to the truth, or fair participation.
+- **No permanent exclusion based only on the past.** Any ongoing restriction needs a current, checkable reason.
+- **Fixing things opens a real review.** If you correct the problem, pay back what's owed, accept monitoring, or add safeguards, you get a genuine chance to be reassessed.
+- **Not fixing things keeps the finding active.**
 
 ---
 
-### Where did the science rules go?
+### Part E: Extra rules for votes and serious cases
 
-Rules on publishing, reviewing, repeating, and correcting scientific work used to be part of this article. They now live in [Article XVI-C](../../core_04.020_rights_part_d.md#article-xvi-a-scientific-publication-review-and-replication-integrity), under Info-Sphere Integrity, alongside the other rules on keeping shared information honest.
+Some locks carry extra protections, or extra weight, on top of the rules in Part D.
+
+#### A lock on one kind of vote doesn't touch the other
+
+The constitution separates two kinds of say:
+
+| Kind of vote | What it covers |
+|
+
+#### Special protection for your vote
+
+Taking away someone's right to vote on who governs is serious. Any lock on it needs:
+
+- a finding about **you specifically**, made through a fair process;
+- a real **need** for it, and a size that **fits**;
+- a **narrow** link to the specific kind of wrongdoing;
+- a **real** path back, not just one on paper.
+
+These are never allowed:
+
+- sweeping whole broad categories of misconduct into voting bans;
+- lock patterns that end up targeting people by race, sex, disability, or other protected traits, or by stand-ins for them.
+
+**The one exception:** after a **final** finding of the most serious kind of attack on the constitution itself, a person loses their foundational vote **until they've fully made things right**. Even then, the vote can't be withheld just because of poverty, disability, exile, loss of the body or hardware they run on, or uncertainty about how much is owed, if they're making good-faith, ongoing repayment. (Details are in [Chapter Twenty-One §5.1](../../core_21.000_governance.md#51-entitlement-and-eligibility).)
+
+#### Three special locks for serious cases
+
+1. **Judges who should have stepped aside.** If someone judging a dispute had a conflict, was required to step aside, didn't, and it really compromised fairness, they're locked out of judging roles. Getting back in takes a strict independent review. An apology, past service, being hard to replace, or a staffing shortage isn't enough by itself.
+2. **Rigging stakeholder votes.** If someone faked or inflated their stake, bought votes, coerced others, or hid conflicts to take over a system, they lose their weighted say *in that system*. They keep their governance vote and their standing as someone affected.
+3. **The most serious attacks on the constitution itself.** After a final finding of this kind of misconduct, the person is barred from any role or real influence over the most important systems, over courts and review bodies, and over constitutional oversight, until a strict independent review shows they've truly made things right.
+
+---
+
+### Where did the movement and refuge rules go?
+
+The rule that standing can never be used as a border used to be its own part of this article. It now lives in [Article XXIII-D](../../core_04.030_rights_part_e.md#article-xxiii-d-limitation-custody-and-emergency-discipline), alongside the other rules on moving, finding refuge, and never being left without a country.
+
+In short: lower standing, or a lock, can never by itself stop you from moving, deny you refuge, trap you in a system, or leave you without any authority that protects your basic rights. Real dangers are handled only through a full, fair justice process.
 
 ---
 
 ### The whole article in one breath
 
-Experiment freely when it only affects you and willing participants. Be honest about the risks. Step up to the full rules as soon as your project matters to other people. Get rewarded for good ideas, but only for a limited time, and never by locking up what others need.
+Your standing decides which roles you qualify for, never your worth or your rights. It must rest on today's proven facts, be open to challenge, fit what you actually did, and come with a real way back. It can never cut off survival, your right to seek a remedy, or your freedom to move and find refuge.

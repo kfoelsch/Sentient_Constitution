@@ -113,7 +113,7 @@ This article doesn't stop a government from locking up or supervising someone wh
 
 #### A label is not a wall
 
-This constitution gives people a **standing**, a status that decides which roles and privileges they can take on ([Article XVIII](Article_XVIII_plain_language.md)). A low standing, or a lock on some role, **can never by itself**:
+This constitution gives people a **standing**, a status that decides which roles and privileges they can take on ([Article XX](Article_XX_plain_language.md)). A low standing, or a lock on some role, **can never by itself**:
 
 - stop you from moving;
 - deny you refuge;

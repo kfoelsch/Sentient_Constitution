@@ -116,7 +116,7 @@ These choose meaning, so none has been drafted into core text.
 
 ### 7.1 Decided so far (2026-11-15)
 
-Decision 1 is decided and entered in core under the 536th move in `doc_architecture.md`. The custodian's reasoning: the human equivalent of a pause is a medical coma, so the subject comes out as soon as the harm is resolved, and one rule covers every substrate. The [Suspension floor in Article XXII-B](../../core_04.030_rights_part_e.md#xix-b-suspension) now states:
+Decision 1 is decided and entered in core under the 536th move in `doc_architecture.md`. The custodian's reasoning: the human equivalent of a pause is a medical coma, so the subject comes out as soon as the harm is resolved, and one rule covers every substrate. The [Suspension floor in Article XXII-B](../../core_04.030_rights_part_e.md#xxi-b-suspension) now states:
 
 - a full stop is a liberty restriction from the moment it starts, including during contested status;
 - it is a bridge only, allowed where closing pathways or holding the sentient awake in a secure setting would not prevent serious harm;

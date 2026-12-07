@@ -1,6 +1,6 @@
 {
-  "edition": "SC-Corpus-2026.12.06",
-  "effective_date": "2026-12-06",
+  "edition": "SC-Corpus-2026.11.25",
+  "effective_date": "2026-11-25",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "heading_count": 777,
@@ -400,7 +400,7 @@
       "sections": [
         {"file":"core_04.020_rights_part_d.md","level":1,"title":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","anchor":"chapter-four-foundational-rights","line":1,"gloss":null,"gloss_line":null},
         {"file":"core_04.020_rights_part_d.md","level":3,"title":"Part D: Trustworthy Systems, Audit and Verification, Lifecycle, Information Integrity, Security and Force Limits, and Sandboxed Innovation","anchor":"part-d-trustworthy-systems-audit-and-verification-lifecycle-information-integrity-security-and-force-limits-and-sandboxed-innovation","line":18,"gloss":null,"gloss_line":null},
-        {"file":"core_04.020_rights_part_d.md","level":3,"title":"1. Purpose, Role, and Scope","anchor":"1-purpose-role-and-scope","line":24,"gloss":"The systems sentients depend on must work as promised and be open to independent checking. Systems can be changed, retired, or rolled back safely. The shared information environment is protected from manipulation. Security and force have firm limits. New ideas and creative work can be tried within bounds that protect others.","gloss_line":26},
+        {"file":"core_04.020_rights_part_d.md","level":3,"title":"1. Purpose, Role, and Scope","anchor":"1-purpose-role-and-scope","line":24,"gloss":"the systems sentients depend on must work as promised and be open to independent checking. Systems can be changed, retired, or rolled back safely. The shared information environment is protected from manipulation. Security and force have firm limits. New ideas and creative work can be tried within bounds that protect others.","gloss_line":26},
         {"file":"core_04.020_rights_part_d.md","level":3,"title":"Article XVII: Right to Reliable and Trustworthy Systems","anchor":"article-xvii-right-to-reliable-and-trustworthy-systems","line":84,"gloss":"**Article XVII** (*Right to Reliable and Trustworthy Systems*) is the trustworthy-systems Rights Floor — when a system materially affects your life, you are entitled to rely on it honestly, understand its limits, and challenge it when it fails. Trust has to be earned and kept, not manufactured with branding or fine print.","gloss_line":109},
         {"file":"core_04.020_rights_part_d.md","level":4,"title":"Article XVII-A: Reliability and Trustworthiness Baseline","anchor":"article-xvii-a-reliability-and-trustworthiness-baseline","line":154,"gloss":"systems that materially affect sentients must actually be reliable and honest about what they do, so that relying on them is warranted — and must stay open to challenge and audit, so that it stays warranted. No one may retaliate against good-faith challenges or reports.","gloss_line":185},
         {"file":"core_04.020_rights_part_d.md","level":4,"title":"Article XVII-B: Right to Redress and Remedy","anchor":"article-xvii-b-right-to-redress-and-remedy","line":209,"gloss":"a trustworthy system fixes what it gets wrong. When a system fails a sentient, the sentient must be made whole — through a real remedy system that answers in time, not a remedy that exists only on paper. The right to challenge lives in **Article XVII-A** (*Reliability and Trustworthiness Baseline*); this Article covers what the challenge must lead to.","gloss_line":237},
