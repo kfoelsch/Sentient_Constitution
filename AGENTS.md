@@ -53,7 +53,7 @@ Translations: Anthropic models (Claude) are not currently related to the transla
 
 Spelling: new and rewritten English text uses American spelling; older British spellings change when their text is edited or in a sweep the custodian asks for (**SPELLING-US-01** in [doc_architecture.md](doc_architecture.md)).
 
-Renumbering or renaming Articles: also update the Mermaid charts that list them (**VIS-CHART-SYNC-03** in [doc_architecture.md](doc_architecture.md#chart-sync-on-renumbering-vis-chart-sync-03)).
+Renumbering or renaming Articles: follow [the Article renumbering procedure](project/plans/article_renumbering_procedure.md), pass `make article-renumber-check` against the base commit before committing (**ARTICLE-RENUMBER-CHECK-01**), and update the Mermaid charts that list them (**VIS-CHART-SYNC-03** in [doc_architecture.md](doc_architecture.md#chart-sync-on-renumbering-vis-chart-sync-03)).
 
 Files named like another file plus ` 2` before the extension (`core_07_charters 2.md`) are copy artifacts, not corpus, and may be deleted freely when the original exists and git does not track the copy (run `make install-hooks` once per checkout and the pre-commit hook deletes them before each commit, or run `make copy-suffix-clean`; **FILE-COPY-SUFFIX-01** in [doc_architecture.md](doc_architecture.md#copy-suffixed-duplicate-files-file-copy-suffix-01)).
 

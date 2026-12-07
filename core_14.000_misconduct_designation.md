@@ -441,13 +441,13 @@ flowchart TB
     S6 --> P
     P --> K
     K -.->|"§7.2 — final ACMD handed off"| X17
-    style S5 fill:none,stroke:#db2777,color:#ffffff
-    style S6 fill:none,stroke:#db2777,color:#ffffff
-    style S61 fill:none,stroke:#9333ea,color:#ffffff
-    style S62 fill:none,stroke:#db2777,color:#ffffff
-    style S63 fill:none,stroke:#9333ea,color:#ffffff
-    style K fill:none,stroke:#9333ea,color:#ffffff
-    style X17 fill:none,stroke:#9333ea,color:#ffffff
+    style S5 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S6 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S61 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style S62 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S63 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style K fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style X17 fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 Chapter Ten remains the owner of general remedy, lock design and enforcement, and the **Anti-Constitutional Trust Lock**; this section states ACM-specific specializations only.

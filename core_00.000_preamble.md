@@ -40,14 +40,14 @@ Systems teach. Every system, whether run by humans, by AI, or by both, tells tho
 
 A system passes only if the answer to the first is yes and the answer to the second is no. Answering one does not answer the other, because a system can pay for good conduct and still pay for harm.
 
-**First question:** a system fails it when any of the following goes unrewarded or is penalized, openly or quietly:
+**First question:** a system fails it when any of the following is penalized, openly or quietly, or treated as a career or standing liability rather than credited as stewardship:
 
 - reporting a problem in good faith ([Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing))
-- contesting a decision
+- contesting a decision in good faith
 - refusing to take part in wrongdoing ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
 - surfacing or reducing a risk to others ([Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk))
 
-The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)), or being worn down.
+The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)), or being worn down. Reward here means proportionate recognition, protection, and institutional credit for genuine stewardship ([Chapter Two §3.2.1 Recognition and Reinforcement](core_02.000_values_principles.md#321-recognition-and-reinforcement)), not a payout for every challenge regardless of merit.
 
 **Second question:** a system fails it when any of the following pays, openly or quietly:
 
@@ -92,10 +92,10 @@ flowchart TB
     M -->|scales the demands of| T
     A -->|pursued within| R
     T -->|operates within| R
-    style A fill:none,stroke:#16a34a,color:#ffffff
-    style T fill:none,stroke:#2563eb,color:#ffffff
-    style M fill:none,stroke:#64748b,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
+    style A fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style T fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style M fill:#1e293b,stroke:#64748b,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 - **participation** — affected sentients get a real voice, fair representation, a fair chance to challenge decisions, and access to consequential roles in proportion to the stake
@@ -135,7 +135,7 @@ The [Subcore 7-D Public Information Office](subcore_07.040_public_information_of
 
 The overview below lists the measurement **categories**, mapping each to the [Two Constitutional Aims](#two-constitutional-aims) and the [Constitutional Tetrad](#constitutional-tetrad). Each category poses one plain-language question and names its **subcategories**, and links to its **Chapter Three measurement-family home**, where the family table, constitutional use, and definition routing live. Each subcategory links to its canonical Chapter Three definition.
 
-**Materiality** is not a separate measurement category. It sets how strongly every category applies, based on [**material stake**](#material-stake) — how much impact, dependence, and risk are involved. **Constitutional performance** is cross-cutting and instrumental to both aims. Each category in the table below links to its Chapter Three measurement-family home, which traces it to its canonical definitions.
+**Materiality** is not a separate measurement category. It sets how strongly every category applies, based on [**material stake**](#material-stake) — how much impact, dependence, and risk are involved. **Constitutional performance** is cross-cutting and instrumental to both aims.
 
 | Category | Plain question | Subcategories |
 |---|---|---|

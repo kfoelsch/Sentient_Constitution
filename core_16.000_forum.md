@@ -355,12 +355,12 @@ flowchart TB
   route --> lead
   dispute --> direct
   direct --> route
-  style dispute fill:none,stroke:#64748b,color:#ffffff
-  style challengePath fill:none,stroke:#0f766e,color:#ffffff
-  style stillOpen fill:none,stroke:#ea580c,color:#ffffff
-  style route fill:none,stroke:#ea580c,color:#ffffff
-  style lead fill:none,stroke:#ea580c,color:#ffffff
-  style direct fill:none,stroke:#ea580c,color:#ffffff
+  style dispute fill:#1e293b,stroke:#64748b,color:#ffffff
+  style challengePath fill:#1e293b,stroke:#0f766e,color:#ffffff
+  style stillOpen fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style route fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style lead fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style direct fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
 <a id="42-primary-stakes-routing-and-intake"></a>

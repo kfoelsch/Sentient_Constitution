@@ -299,13 +299,13 @@ flowchart TB
     A -->|pursued through| T
     T -->|duties apply to| X
     R -->|protect affected sentients in| X
-    style A fill:none,stroke:#16a34a,color:#ffffff
-    style T fill:none,stroke:#2563eb,color:#ffffff
-    style P fill:none,stroke:#2563eb,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style D fill:none,stroke:#2563eb,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style X fill:none,stroke:#64748b,color:#ffffff
+    style A fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style T fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style X fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 *Definitions give precision to Chapter Two's principles and Chapter Four's rights; Subcores 3-A to 3-C govern the structure, integrity, and verification of those definitions. Neither layer competes with Chapter Two — precision and testability serve the principles, they do not substitute for them. Reproduced from the [Conceptual Overview](guides/CONCEPTUAL_OVERVIEW.md#principles-articles-and-definitions).*

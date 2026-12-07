@@ -45,7 +45,7 @@ REVIEWS = [
     DomainReview(
         domain="Rights, equitable treatment, and protected persons",
         external_sections="OECD 2023 II; OHCHR 2011 GP/I/II/III",
-        internal_anchor="SC Arts V-XVI, XXI, XXVIII; Defs Ch 3-5",
+        internal_anchor="SC Arts V-XVI, XIX, XXVIII; Defs Ch 3-5",
         design=3,
         operationalization=3,
         evidence=2,
@@ -105,7 +105,7 @@ REVIEWS = [
     DomainReview(
         domain="Risk governance and internal controls",
         external_sections="FRC 2024 Section 4/Provision 29; IIA 1-6; OECD Integrity 10; NIST AI RMF Govern/Map",
-        internal_anchor="SC Ch 1 sec. 7; Arts XV-XIX, XXIV-XXIV; CI-6.205, CI-6.215; CS-4.345; CS-8.305, CS-8.310, and CS-21.305",
+        internal_anchor="SC Ch 1 sec. 7; Arts XV-XVII, XX-XXI, XXIV-XXIV; CI-6.205, CI-6.215; CS-4.345; CS-8.305, CS-8.310, and CS-21.305",
         design=3,
         operationalization=3,
         evidence=2,
@@ -120,7 +120,7 @@ REVIEWS = [
     DomainReview(
         domain="Transparency, disclosure, and public intelligibility",
         external_sections="OECD 2023 IV; OECD Integrity 9/13; NIST Govern/Measure; OHCHR II/III",
-        internal_anchor="Arts IX, XVII, XVIII, XXIV, XXVII-C, XXVIII-E; Defs Ch 4; CI-16.210, CI-0.215; CJS-3.115 §3/CJS-3.110 §4/CJS-3.125 §14–§12",
+        internal_anchor="Arts IX, XVII, XXI, XXIV, XXVII-C, XXVIII-E; Defs Ch 4; CI-16.210, CI-0.215; CJS-3.115 §3/CJS-3.110 §4/CJS-3.125 §14–§12",
         design=3,
         operationalization=2,
         evidence=2,
@@ -135,7 +135,7 @@ REVIEWS = [
     DomainReview(
         domain="Independent assurance and verification",
         external_sections="IIA Principles 4-5; OECD Integrity 12; FRC 2024 Section 4",
-        internal_anchor="Arts XVIII and XXVII; Ch 12; Defs Ch 4; CI-6.215, CI-4.205; CF-16.430, CF-16.435, CF-16.440; doc_architecture sec. 15-17",
+        internal_anchor="Arts XXI and XXVII; Ch 12; Defs Ch 4; CI-6.215, CI-4.205; CF-16.430, CF-16.435, CF-16.440; doc_architecture sec. 15-17",
         design=3,
         operationalization=3,
         evidence=3,
@@ -150,7 +150,7 @@ REVIEWS = [
     DomainReview(
         domain="AI and system lifecycle governance",
         external_sections="NIST AI RMF Govern/Map/Measure/Manage; ISO/IEC 42001 4-10; NIST GenAI Profile 2024",
-        internal_anchor="Arts XV-XX, XXIV-XXIV; CS-4.345, CS-4.315, CS-4.355, CS-4.330; CS-4.305, CS-4.310, CS-8.305, CS-8.310, and CS-21.305",
+        internal_anchor="Arts XV-XVIII, XX-XXI, XXIV-XXIV; CS-4.345, CS-4.315, CS-4.355, CS-4.330; CS-4.305, CS-4.310, CS-8.305, CS-8.310, and CS-21.305",
         design=3,
         operationalization=3,
         evidence=2,
@@ -165,7 +165,7 @@ REVIEWS = [
     DomainReview(
         domain="Remedy, redress, contestability, and restorative closure",
         external_sections="OHCHR III; OECD 2023 II; OECD Integrity 11/13",
-        internal_anchor="Arts XVI-A, XVIII, XXI-B, XXVIII, XXIX; Ch 9; CI-16.205, CI-12.210; CS-4.320",
+        internal_anchor="Arts XVI-A, XXI, XIX-B, XXVIII, XXIX; Ch 9; CI-16.205, CI-12.210; CS-4.320",
         design=3,
         operationalization=2,
         evidence=2,

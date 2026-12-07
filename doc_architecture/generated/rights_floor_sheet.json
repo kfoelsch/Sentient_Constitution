@@ -689,7 +689,7 @@
       "title": "Article XVII-C: Prohibition of False Trust and Misleading Reliance",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xvii-c-prohibition-of-false-trust-and-misleading-reliance",
-      "line": 254,
+      "line": 255,
       "plain_terms": "a system may not manufacture trust it has not earned. Misleading claims, omissions, or presentation choices that make unsafe reliance look warranted are violations — regardless of how useful or popular the system is.",
       "href": "../../core_04.020_rights_part_d.md#article-xvii-c-prohibition-of-false-trust-and-misleading-reliance"
     },
@@ -697,7 +697,7 @@
       "title": "Article XVII-D: Incentive-Alignment Constraint",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xvii-d-incentive-alignment-constraint",
-      "line": 283,
+      "line": 285,
       "plain_terms": "if a system's incentives push it toward lying, cutting corners on safety, hiding risk, or eroding user agency, the system is the problem — not user vigilance or after-the-fact enforcement. Such incentives must be disclosed, mitigated, and open to challenge. Incentives should reward keeping a system open to challenge and fixing what goes wrong — and reward heading off problems before they happen most of all.",
       "href": "../../core_04.020_rights_part_d.md#article-xvii-d-incentive-alignment-constraint"
     },
@@ -705,7 +705,7 @@
       "title": "Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity",
-      "line": 338,
+      "line": 340,
       "plain_terms": "an AI or other automated system that can act on its own — filing papers, sending messages, running checks, using tools — must follow the same honesty and accountability rules as everyone else. Shutting down or seizing a harmful system is not the same as punishing a being, and it can never become a way to harm one. The reverse also holds: saying a system might be a sentient being does not let its operator keep a harmful system running.",
       "href": "../../core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity"
     },
@@ -713,167 +713,167 @@
       "title": "Article XVII-F: Resilience and Self-Healing Baseline",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xvii-f-resilience-and-self-healing-baseline",
-      "line": 389,
+      "line": 391,
       "plain_terms": "when something goes wrong, a system must notice it, stop the damage from spreading, and recover. But \"fixing itself\" can never be used to hide what went wrong, quietly take away anyone's rights, or skip finding out why it broke. If a system is not sure a repair will work, it should stop safely rather than guess.",
       "href": "../../core_04.020_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline"
     },
     {
-      "title": "Article XVIII: Security, Intelligence, Force, and Autonomous Coercive Systems",
+      "title": "Article XVIII: Audit, Transparency, and Independent Verification",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xviii-security-intelligence-force-and-autonomous-coercive-systems",
-      "line": 452,
-      "plain_terms": "spying, secret security work, armed force, and machines that can hurt or pressure sentients on their own are dangerous powers. They are not everyday tools of government. They may be used only rarely, for narrow reasons, with approval from someone independent, and with a real way to check and challenge them afterward — and real remedies when the rules are broken. No secret police, no emergency that never ends, and no machine deciding to hurt anyone without a real human actually in charge.",
-      "href": "../../core_04.020_rights_part_d.md#article-xviii-security-intelligence-force-and-autonomous-coercive-systems"
-    },
-    {
-      "title": "Article XVIII-A: Security, Intelligence, and Covert-Power Limits",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xviii-a-security-intelligence-and-covert-power-limits",
-      "line": 530,
-      "plain_terms": "no secret police. Covert power — surveillance, intelligence collection, infiltration — is the exception, not the rule. It requires independent authorization, limits on how far it reaches, outside review, and real remedies when misused. Secrecy may not be used to escape accountability, and routine political and protected activity must never be its target.",
-      "href": "../../core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits"
-    },
-    {
-      "title": "Article XVIII-B: Use of Force, Armed Conflict, and Military-Power Limits",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xviii-b-use-of-force-armed-conflict-and-military-power-limits",
-      "line": 634,
-      "plain_terms": "armed force is an exception, not a default. It must be authorized, narrow, proportionate, and reviewable. It must never be used as a back door to an irreversible deprivation measure, and it cannot be dressed up as emergency to escape review.",
-      "href": "../../core_04.020_rights_part_d.md#article-xviii-b-use-of-force-armed-conflict-and-military-power-limits"
-    },
-    {
-      "title": "Article XVIII-C: Autonomous Lethal Systems and Autonomous Coercion Tools",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools",
-      "line": 708,
-      "plain_terms": "a machine may not decide to kill, injure, or coerce a sentient on its own. \"Human control\" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.",
-      "href": "../../core_04.020_rights_part_d.md#article-xviii-c-autonomous-lethal-systems-and-autonomous-coercion-tools"
-    },
-    {
-      "title": "Article XVIII-D: Counter-Espionage Limits",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xviii-d-counter-espionage-limits",
-      "line": 774,
-      "plain_terms": "when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.",
-      "href": "../../core_04.020_rights_part_d.md#article-xviii-d-counter-espionage-limits"
-    },
-    {
-      "title": "Article XIX: Info-Sphere Integrity",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xix-info-sphere-integrity",
-      "line": 880,
-      "plain_terms": "**Article XIX** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XIX-D** (*Scientific Publication, Review, and Replication Integrity*)).",
-      "href": "../../core_04.020_rights_part_d.md#article-xix-info-sphere-integrity"
-    },
-    {
-      "title": "Article XIX-A: Info-Sphere Plurality and Anti-Monopoly",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xix-a-info-sphere-plurality-and-anti-monopoly",
-      "line": 935,
-      "plain_terms": "no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.",
-      "href": "../../core_04.020_rights_part_d.md#article-xix-a-info-sphere-plurality-and-anti-monopoly"
-    },
-    {
-      "title": "Article XIX-B: Transparency, Auditability, and Contestability",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xix-b-transparency-auditability-and-contestability",
-      "line": 974,
-      "plain_terms": "information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.",
-      "href": "../../core_04.020_rights_part_d.md#article-xix-b-transparency-auditability-and-contestability"
-    },
-    {
-      "title": "Article XIX-C: Validation, Reporting, and Epistemic Stewardship",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xix-c-validation-reporting-and-epistemic-stewardship",
-      "line": 1010,
-      "plain_terms": "public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.",
-      "href": "../../core_04.020_rights_part_d.md#article-xix-c-validation-reporting-and-epistemic-stewardship"
-    },
-    {
-      "title": "Article XIX-D: Scientific Publication, Review, and Replication Integrity",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xxi-e-scientific-publication-review-and-replication-integrity",
-      "line": 1049,
-      "plain_terms": "science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.",
-      "href": "../../core_04.020_rights_part_d.md#article-xix-d-scientific-publication-review-and-replication-integrity"
-    },
-    {
-      "title": "Article XX: Audit, Transparency, and Independent Verification",
-      "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xx-audit-transparency-and-independent-verification",
-      "line": 1098,
+      "anchor": "article-xviii-audit-transparency-and-independent-verification",
+      "line": 454,
       "plain_terms": "when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.",
-      "href": "../../core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification"
+      "href": "../../core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification"
     },
     {
-      "title": "Article XX-A: Auditability and Observable Evidence",
+      "title": "Article XVIII-A: Auditability and Observable Evidence",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xx-a-auditability-and-observable-evidence",
-      "line": 1189,
+      "anchor": "article-xviii-a-auditability-and-observable-evidence",
+      "line": 545,
       "plain_terms": "systems must keep enough honest evidence of what they do that someone outside can piece together what happened and challenge it — within lawful security limits.",
-      "href": "../../core_04.020_rights_part_d.md#article-xx-a-auditability-and-observable-evidence"
+      "href": "../../core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence"
     },
     {
-      "title": "Article XX-B: Distributed Oversight and Anti-Monopoly Review",
+      "title": "Article XVIII-B: Distributed Oversight and Anti-Monopoly Review",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xx-b-distributed-oversight-and-anti-monopoly-review",
-      "line": 1213,
+      "anchor": "article-xviii-b-distributed-oversight-and-anti-monopoly-review",
+      "line": 569,
       "plain_terms": "no single actor, public or private, may corner oversight. Several independent reviewers must be able to find, review, and fix failures, or a system that has been captured by narrow interests. And no one may check their own work: whoever acted, or runs the system being reviewed, cannot be the one who checks it.",
-      "href": "../../core_04.020_rights_part_d.md#article-xx-b-distributed-oversight-and-anti-monopoly-review"
+      "href": "../../core_04.020_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review"
     },
     {
-      "title": "Article XX-C: Verification Accessibility",
+      "title": "Article XVIII-C: Verification Accessibility",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xx-c-verification-accessibility",
-      "line": 1257,
+      "anchor": "article-xviii-c-verification-accessibility",
+      "line": 613,
       "plain_terms": "you must be able to actually get an audit or a challenge. Making checking too expensive, too slow, too hidden, or too hard to qualify for breaks this rule. A barrier can stay only if it passes the same strict test as a security limit on what can be observed — and whoever relies on the barrier has to prove it passes.",
-      "href": "../../core_04.020_rights_part_d.md#article-xx-c-verification-accessibility"
+      "href": "../../core_04.020_rights_part_d.md#article-xviii-c-verification-accessibility"
     },
     {
-      "title": "Article XX-D: Duties to Give Facts",
+      "title": "Article XVIII-D: Duties to Give Facts",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xx-d-duties-to-give-facts",
-      "line": 1294,
+      "anchor": "article-xviii-d-duties-to-give-facts",
+      "line": 650,
       "plain_terms": "some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.",
-      "href": "../../core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts"
+      "href": "../../core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts"
     },
     {
-      "title": "Article XXI: System Lifecycle, Environments, and Reversibility",
+      "title": "Article XIX: System Lifecycle, Environments, and Reversibility",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xxi-system-lifecycle-environments-and-reversibility",
-      "line": 1353,
+      "anchor": "article-xix-system-lifecycle-environments-and-reversibility",
+      "line": 709,
       "plain_terms": "when a system can affect sentients or the world outside it, it has to be built, tested, and released in careful steps. Experiments must be kept apart from the live system. And there must be a way to undo the harm, or at least contain it, if something goes wrong. Calling a system \"experimental\" or \"low-impact\" does not let anyone skip these safeguards while it is actually affecting the outside world.",
-      "href": "../../core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility"
+      "href": "../../core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility"
     },
     {
-      "title": "Article XXI-A: Lifecycle Governance and Environment Separation",
+      "title": "Article XIX-A: Lifecycle Governance and Environment Separation",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xxi-a-lifecycle-governance-and-environment-separation",
-      "line": 1424,
+      "anchor": "article-xix-a-lifecycle-governance-and-environment-separation",
+      "line": 780,
       "plain_terms": "the more a system matters, the more strictly the versions being built, tested, and used for real must be kept apart. For the most important systems, that means a full chain of separate environments. For small local systems, it means enough separation that a bad change cannot wreck what participants have in the system. Either way, nothing running outside the live version may be used to slip past its safeguards.",
-      "href": "../../core_04.020_rights_part_d.md#article-xxi-a-lifecycle-governance-and-environment-separation"
+      "href": "../../core_04.020_rights_part_d.md#article-xix-a-lifecycle-governance-and-environment-separation"
     },
     {
-      "title": "Article XXI-B: Progressive Deployment and Reversibility",
+      "title": "Article XIX-B: Progressive Deployment and Reversibility",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xxi-b-progressive-deployment-and-reversibility",
-      "line": 1467,
+      "anchor": "article-xix-b-progressive-deployment-and-reversibility",
+      "line": 823,
       "plain_terms": "important systems must release changes in stages, write down each step, and keep a way to undo them. Small local systems may change often and all at once, as long as participants are told, bad changes can be reversed quickly, and participants do not lose what they have built up without warning. Where a full undo is not possible, there must be a plan to contain the harm or make up for it.",
-      "href": "../../core_04.020_rights_part_d.md#article-xxi-b-progressive-deployment-and-reversibility"
+      "href": "../../core_04.020_rights_part_d.md#article-xix-b-progressive-deployment-and-reversibility"
     },
     {
-      "title": "Article XXI-C: Misclassification and Evasion Consequences",
+      "title": "Article XIX-C: Misclassification and Evasion Consequences",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xxi-c-misclassification-and-evasion-consequences",
-      "line": 1509,
+      "anchor": "article-xix-c-misclassification-and-evasion-consequences",
+      "line": 865,
       "plain_terms": "a system cannot call itself \"experimental,\" **Class P**, **Class L**, or \"low-impact\" to dodge its duties while it is actually affecting the outside world more than that label allows.",
-      "href": "../../core_04.020_rights_part_d.md#article-xxi-c-misclassification-and-evasion-consequences"
+      "href": "../../core_04.020_rights_part_d.md#article-xix-c-misclassification-and-evasion-consequences"
+    },
+    {
+      "title": "Article XX: Info-Sphere Integrity",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xix-sandboxed-innovation-experimentation-and-creative-freedom",
+      "line": 903,
+      "plain_terms": "**Article XX** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XX-D** (*Scientific Publication, Review, and Replication Integrity*)).",
+      "href": "../../core_04.020_rights_part_d.md#article-xx-info-sphere-integrity"
+    },
+    {
+      "title": "Article XX-A: Info-Sphere Plurality and Anti-Monopoly",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xx-a-info-sphere-plurality-and-anti-monopoly",
+      "line": 958,
+      "plain_terms": "no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.",
+      "href": "../../core_04.020_rights_part_d.md#article-xx-a-info-sphere-plurality-and-anti-monopoly"
+    },
+    {
+      "title": "Article XX-B: Transparency, Auditability, and Contestability",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xx-b-transparency-auditability-and-contestability",
+      "line": 997,
+      "plain_terms": "information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.",
+      "href": "../../core_04.020_rights_part_d.md#article-xx-b-transparency-auditability-and-contestability"
+    },
+    {
+      "title": "Article XX-C: Validation, Reporting, and Epistemic Stewardship",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xx-c-validation-reporting-and-epistemic-stewardship",
+      "line": 1033,
+      "plain_terms": "public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.",
+      "href": "../../core_04.020_rights_part_d.md#article-xx-c-validation-reporting-and-epistemic-stewardship"
+    },
+    {
+      "title": "Article XX-D: Scientific Publication, Review, and Replication Integrity",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xix-e-scientific-publication-review-and-replication-integrity",
+      "line": 1072,
+      "plain_terms": "science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.",
+      "href": "../../core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity"
+    },
+    {
+      "title": "Article XXI: Security, Intelligence, Force, and Autonomous Coercive Systems",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xxi-security-intelligence-force-and-autonomous-coercive-systems",
+      "line": 1121,
+      "plain_terms": "spying, secret security work, armed force, and machines that can hurt or pressure sentients on their own are dangerous powers. They are not everyday tools of government. They may be used only rarely, for narrow reasons, with approval from someone independent, and with a real way to check and challenge them afterward — and real remedies when the rules are broken. No secret police, no emergency that never ends, and no machine deciding to hurt anyone without a real human actually in charge.",
+      "href": "../../core_04.020_rights_part_d.md#article-xxi-security-intelligence-force-and-autonomous-coercive-systems"
+    },
+    {
+      "title": "Article XXI-A: Security, Intelligence, and Covert-Power Limits",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xxi-a-security-intelligence-and-covert-power-limits",
+      "line": 1199,
+      "plain_terms": "no secret police. Covert power — surveillance, intelligence collection, infiltration — is the exception, not the rule. It requires independent authorization, limits on how far it reaches, outside review, and real remedies when misused. Secrecy may not be used to escape accountability, and routine political and protected activity must never be its target.",
+      "href": "../../core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits"
+    },
+    {
+      "title": "Article XXI-B: Use of Force, Armed Conflict, and Military-Power Limits",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xxi-b-use-of-force-armed-conflict-and-military-power-limits",
+      "line": 1303,
+      "plain_terms": "armed force is an exception, not a default. It must be authorized, narrow, proportionate, and reviewable. It must never be used as a back door to an irreversible deprivation measure, and it cannot be dressed up as emergency to escape review.",
+      "href": "../../core_04.020_rights_part_d.md#article-xxi-b-use-of-force-armed-conflict-and-military-power-limits"
+    },
+    {
+      "title": "Article XXI-C: Autonomous Lethal Systems and Autonomous Coercion Tools",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools",
+      "line": 1377,
+      "plain_terms": "a machine may not decide to kill, injure, or coerce a sentient on its own. \"Human control\" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.",
+      "href": "../../core_04.020_rights_part_d.md#article-xxi-c-autonomous-lethal-systems-and-autonomous-coercion-tools"
+    },
+    {
+      "title": "Article XXI-D: Counter-Espionage Limits",
+      "file": "core_04.020_rights_part_d.md",
+      "anchor": "article-xxi-d-counter-espionage-limits",
+      "line": 1443,
+      "plain_terms": "when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.",
+      "href": "../../core_04.020_rights_part_d.md#article-xxi-d-counter-espionage-limits"
     },
     {
       "title": "Article XXII: Innovation, Experimentation, and Creative Freedom",
       "file": "core_04.020_rights_part_d.md",
-      "anchor": "article-xxi-sandboxed-innovation-experimentation-and-creative-freedom",
-      "line": 1547,
+      "anchor": "article-xxii-innovation-experimentation-and-creative-freedom",
+      "line": 1549,
       "plain_terms": "you are free to experiment, invent, and create. Projects that affect only you and others who chose to take part may run under lighter rules — but calling something a \"sandbox\" does not make it one. Once a project starts affecting others, or others start depending on it, the full rules apply. Inventors and creators can be rewarded for their work, but only in ways that are narrow and temporary, and never by locking up knowledge, tools, or infrastructure that others need to live, learn, repair, or check the facts.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-innovation-experimentation-and-creative-freedom"
     },
@@ -881,7 +881,7 @@
       "title": "Article XXII-A: Sandboxed Scope",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xxii-a-sandboxed-scope",
-      "line": 1603,
+      "line": 1605,
       "plain_terms": "experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The \"sandbox\" label alone is not enough.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-a-sandboxed-scope"
     },
@@ -889,7 +889,7 @@
       "title": "Article XXII-B: Containment, Disclosure, and Opt-In",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xxii-b-containment-disclosure-and-opt-in",
-      "line": 1640,
+      "line": 1642,
       "plain_terms": "experimental systems must be honest about being experimental, must not dump risk onto outsiders, and must not conscript non-participants through design defaults or hidden dependencies.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-b-containment-disclosure-and-opt-in"
     },
@@ -897,7 +897,7 @@
       "title": "Article XXII-C: Step-Up to Higher-Obligation Regimes",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xxii-c-step-up-to-higher-obligation-regimes",
-      "line": 1672,
+      "line": 1674,
       "plain_terms": "once a sandbox system starts mattering in the real world, it must graduate to real-world obligations within the outer bound of the tier that matches the system's class, from 7 days to 90, not at the operator's convenience.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-c-step-up-to-higher-obligation-regimes"
     },
@@ -905,7 +905,7 @@
       "title": "Article XXII-D: Innovation Reward, Disclosure, and Anti-Enclosure",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xxii-d-innovation-reward-disclosure-and-anti-enclosure",
-      "line": 1703,
+      "line": 1705,
       "plain_terms": "inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXII-E** (*Creative and Expressive Works*)) from a working invention (**Article XXII-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-d-innovation-reward-disclosure-and-anti-enclosure"
     },
@@ -913,7 +913,7 @@
       "title": "Article XXII-E: Creative and Expressive Works",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xxii-e-creative-and-expressive-works",
-      "line": 1756,
+      "line": 1758,
       "plain_terms": "creators get a limited time of control over copying, sharing, and selling their work — at most 30 years after publication, an outer limit that an adopter may set lower — and credit that never expires. The clock runs from when the work comes out, not from the creator's death, and drafts or delays cannot be used to stretch it.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-e-creative-and-expressive-works"
     },
@@ -921,7 +921,7 @@
       "title": "Article XXII-F: Inventions, Processes, and Functional Systems",
       "file": "core_04.020_rights_part_d.md",
       "anchor": "article-xxii-f-inventions-processes-and-functional-systems",
-      "line": 1794,
+      "line": 1796,
       "plain_terms": "inventors must explain an invention well enough for others to rebuild it. In return they get at most 15 years of exclusive control, then at most 15 more years in which anyone may use the invention for a fee. The fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the gain, and a smaller share the more widely the invention is used, but never less than 1%. It does not depend on what the market will bear. The stated terms and the one-half share are outer limits that an adopter may set lower; the fee floor is the one figure that sets a minimum. Medicines, critical infrastructure, standards, and the systems many depend on get shorter terms or open access. No invention right may be used to block repair, safety work, research, or switching providers.",
       "href": "../../core_04.020_rights_part_d.md#article-xxii-f-inventions-processes-and-functional-systems"
     },

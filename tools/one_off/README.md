@@ -42,5 +42,6 @@ Moved from `tools/` on 2026-11-14 (509th move's follow-on; see the 510th move). 
 | `promote_cs_bold_headings.py` | Turn the bold run-in labels in the CS protocol files into real headings. |
 | `promote_cs_headings.py` | Promote CS numeric headings to CS-n.m form and drop self-only section Traces. |
 | `repair_ch5_dac_anchors.py` | Insert missing NAV-DAC-12 entry / E / C anchor tags on Chapter Five definitions. |
+| `renumber_articles.py` | One-pass Chapter Four Part D Article permutation (XX→XVIII, XXI→XIX, XIX→XX, XVIII→XXI); generated outputs are rebuilt separately. Its companion renaming and history link pass were undone in move 1346; see `project/plans/article_renumbering_procedure.md`. |
 | `split_gloss_pointer_sentence.py` | Break the three-clause pointer sentence at the end of adopted-implementation glosses. |
 | `wrap_ch5_trace_blocks.py` | Wrap plain **Trace** blocks in Chapter Five band files with NAV-DEC Trace widgets. |

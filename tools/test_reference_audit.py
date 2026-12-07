@@ -23,7 +23,7 @@ class SemanticRuleGuardTests(unittest.TestCase):
         return {
             "V": "Resource Allocation, Dependencies, and Ecosystem Funding",
             "VI": "Equal Basic Rights",
-            "XXI": "System Lifecycle, Environments, and Reversibility",
+            "XIX": "System Lifecycle, Environments, and Reversibility",
             "XXIII": "Standing and Participation Status",
             "XXVII": "Comprehensibility and Complexity Stewardship",
             "XXVIII": "Root Cause Analysis and Adaptive Response",

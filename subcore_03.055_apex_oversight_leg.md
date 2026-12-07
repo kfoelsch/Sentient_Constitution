@@ -63,8 +63,8 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
     - [Continuity](core_00.000_preamble.md#continuity): outside checks catch slow decay before it becomes failure;
 - Chapter Two principles: [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
 - Chapter Four Articles:
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XX-A](core_04.020_rights_part_d.md#article-xx-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
 
 ### Oversight: Head Definition
 
@@ -76,7 +76,7 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
   - **In scope:**
     - watching, checking, verifying, and constraining how systems behave, done by [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent actors, or institutions, and spread out where that is workable;
     - purpose: catch and fix non-compliance, and support informed [Governance](subcore_03.070_band_accountability.md#governance);
-    - oversight requires [Auditability](subcore_03.085_band_oversight.md#auditability) and related audit mechanisms under **Article XX** (*Audit, Transparency, and Independent Verification*);
+    - oversight requires [Auditability](subcore_03.085_band_oversight.md#auditability) and related audit mechanisms under **Article XVIII** (*Audit, Transparency, and Independent Verification*);
     - how much oversight is required scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
     - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process under that requirement — not the only auditing process.
   - **Depends on:** the conditions and channels this leg needs in order to work. Each term's detailed scope and how-to-measure rules live on its own definition; start from [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition):

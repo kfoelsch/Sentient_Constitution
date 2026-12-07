@@ -15,27 +15,27 @@
 
 <br>
 
-### Part D: Trustworthy Systems, Security and Force Limits, Information Integrity, Verification, Lifecycle, and Sandboxed Innovation
+### Part D: Trustworthy Systems, Audit and Verification, Lifecycle, Information Integrity, Security and Force Limits, and Sandboxed Innovation
 
 <br>
 
-Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustworthy systems, security and force limits, information integrity, verification, lifecycle, and sandboxed innovation** (Articles XVII through XXII).
+Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation** (Articles XVII through XXII).
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part D covers trustworthy systems, security and force limits, information integrity, verification, lifecycle discipline, and sandboxed innovation — Articles XVII through XXII.*
+*In plain terms: the systems sentients depend on must work as promised and be open to independent checking. Systems can be changed, retired, or rolled back safely. The shared information environment is protected from manipulation. Security and force have firm limits. New ideas and creative work can be tried within bounds that protect others.*
 
-**Purpose:** Part D carries the trustworthy-systems, security, information-integrity, verification, lifecycle, and sandboxed-innovation floors.
+**Purpose:** Part D states the Rights Floors that keep systems trustworthy, from a system's design and checking to its retirement, while leaving room to try new things safely. It then holds the information sphere and the use of force, the two domains where failure harms the most sentients, to those rules and to their own.
 
 **Role:** Part D is the fourth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part D covers Articles XVII through XXII:
 
 - **Article XVII** (*Right to Reliable and Trustworthy Systems*);
-- **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*);
-- **Article XIX** (*Info-Sphere Integrity*);
-- **Article XX** (*Audit, Transparency, and Independent Verification*);
-- **Article XXI** (*System Lifecycle, Environments, and Reversibility*); and
+- **Article XVIII** (*Audit, Transparency, and Independent Verification*);
+- **Article XIX** (*System Lifecycle, Environments, and Reversibility*);
+- **Article XX** (*Info-Sphere Integrity*);
+- **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
 - **Article XXII** (*Innovation, Experimentation, and Creative Freedom*).
 
 <details>
@@ -49,17 +49,17 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustwo
 
 ```mermaid
 flowchart TB
-    C0["Part D<br/><br/>Trustworthy systems, security and force limits,<br/>information integrity, verification, lifecycle, and sandboxed innovation"]
+    C0["Part D<br/><br/>Trustworthy systems, audit and verification,<br/>lifecycle, information integrity, security and force limits,<br/>and sandboxed innovation"]
     %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     CH1["Articles XVII–XVIII"]
     C1["Article XVII · Right to Reliable and Trustworthy Systems<br/><br/>• Reliability baseline<br/>• Challenge, review, and redress<br/>• False trust limits<br/>• Incentive alignment<br/>• High-autonomy process integrity<br/>• Resilience and self-healing"]
-    C2["Article XVIII · Security, Intelligence, Force, and Autonomous Coercive Systems<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
+    C2["Article XVIII · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts"]
     CH2["Articles XIX–XX"]
-    C3["Article XIX · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
-    C4["Article XX · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts"]
+    C3["Article XIX · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
+    C4["Article XX · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
     CH3["Articles XXI–XXII"]
-    C5["Article XXI · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
+    C5["Article XXI · Security, Intelligence, Force, and Autonomous Coercive Systems<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
     C6["Article XXII · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
     C0 ~~~ CH1
     CH1 ~~~ C1 & C2
@@ -70,13 +70,13 @@ flowchart TB
     style CH1 fill:none,stroke:none
     style CH2 fill:none,stroke:none
     style CH3 fill:none,stroke:none
-    style C0 fill:none,stroke:#2563eb,color:#ffffff
-    style C1 fill:none,stroke:#16a34a,color:#ffffff
-    style C2 fill:none,stroke:#db2777,color:#ffffff
-    style C3 fill:none,stroke:#ea580c,color:#ffffff
-    style C4 fill:none,stroke:#ea580c,color:#ffffff
-    style C5 fill:none,stroke:#16a34a,color:#ffffff
-    style C6 fill:none,stroke:#16a34a,color:#ffffff
+    style C0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C2 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C3 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C4 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C5 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style C6 fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 **Articles XVII–XXII** below state these floors in full.
@@ -136,7 +136,7 @@ If the system meets the importance threshold in **Article XVII** (*Right to Reli
 **Contestability keeps the system honest from the sentient's side:** Certification checks a system; it does not have the last word on it. Every sentient affected by the system keeps:
 
 - the right to challenge it and have the challenge reviewed under **Article XVII-A** (*Reliability and Trustworthiness Baseline*), and to get a remedy under **Article XVII-B** (*Right to Redress and Remedy*)
-- the right to have it audited and independently checked under **Article XX** (*Audit, Transparency, and Independent Verification*)
+- the right to have it audited and independently checked under **Article XVIII** (*Audit, Transparency, and Independent Verification*)
 - the protection of the trustworthy-systems Rights Floors in this Article
 
 **Status is not proof:** A system being certified, officially recognized, or widely relied on does not mean it meets the minimum protections in this Article.
@@ -194,7 +194,7 @@ This Article sets out the trust guarantee for systems that materially affect sen
   - correction and remedy when the system does wrong: acknowledgment, correction, proportionate repair, and prevention of recurrence, under [**Article XVII-B** (*Right to Redress and Remedy*)](#article-xvii-b-right-to-redress-and-remedy) and [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy).
 - **Contestability guarantee:** Systems that materially affect sentients must stay open to challenge for as long as sentients rely on them. That requires:
   - a usable path to challenge the system's behavior, outputs, or representations and have the challenge reviewed;
-  - audit and independent verification proportionate to impact and dependency under [**Article XX** (*Audit, Transparency, and Independent Verification*)](#article-xx-audit-transparency-and-independent-verification);
+  - audit and independent verification proportionate to impact and dependency under [**Article XVIII** (*Audit, Transparency, and Independent Verification*)](#article-xviii-audit-transparency-and-independent-verification);
   - no closing of challenge, review, or redress for convenience, deadline, or local policy, which are lower-kind limits.
 - **Right to challenge and review:** Sentients have the right to:
   - challenge the reliability, integrity, or trustworthiness of systems that materially affect them;
@@ -250,12 +250,14 @@ This Article sets out the right to redress and remedy and what makes it usable i
   - acknowledgment; and
   - proportionate interim relief where ongoing harm is material under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
-  Indefinite pendency without documented tier-appropriate justification is incompatible with this Article.
+  A claim may not be left open with no end date unless the delay has written reasons. The reasons must fit the claim's materiality tier, which sorts claims by how serious the harm is and sets their time limits ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
+
 #### Article XVII-C: Prohibition of False Trust and Misleading Reliance
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- Read with: Chapter Three [Trust](subcore_03.075_band_continuity.md#trust) and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness), for what counts as unjustified trust and how trustworthiness is assessed.
 </details>
 
 <details>
@@ -279,7 +281,7 @@ This Article sets out the prohibition of false trust and the scope of that prohi
     - omissions;
     - presentation choices;
     - other cues that make reliance appear warranted when it is not.
-- **Scope routing:** Scope and assessment meaning for unjustified trust, misleading reliance, and trustworthiness remain governed by **Chapter Three** (*Trust*; *Trustworthiness*) together with incorporated implementation obligations on trust and reliability.
+
 #### Article XVII-D: Incentive-Alignment Constraint
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -312,7 +314,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - misleading behavior;
   - agency-undermining conduct.
 
-  Operative incentive-structure requirements remain governed by **Chapter Three** (*Incentive Alignment*) and incorporated implementation obligations on mechanism integrity. This subsection states the right-level floor and does not restate full mechanism-design criteria.
+  This sets the minimum. The detailed rules for how incentives must be designed are in Chapter Three, under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment).
 - **Safety-incentive alignment (right-level constraint):** Sentients have the right not to be subjected to systems whose underlying incentives predictably produce harmful behavior — including conduct that:
   - degrades reliability;
   - obscures risk;
@@ -324,7 +326,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - mitigated through design, constraint, or countervailing mechanisms;
   - subject to audit, challenge, and correction under:
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*);
-    - **Article XX** (*Audit, Transparency, and Independent Verification*);
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*);
     - **Chapter Three**, where materially relevant; and
     - incorporated implementation obligations, where designated.
 - **Reward priority:** Incentives acting on systems that materially affect sentients must reward:
@@ -367,7 +369,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   This includes general-purpose AI agents that have been given **tools**, **API** access, the ability to file documents or send messages, or similar power to act.
 - **No exemption:** These systems must follow the same rules as everyone else:
   - **Truth** in **Chapter Two**;
-  - **Article XIX** (*Info-Sphere Integrity*) and **Article XX** (*Audit, Transparency, and Independent Verification*);
+  - **Article XX** (*Info-Sphere Integrity*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*);
   - **Chapter Fourteen** where it applies; and
   - corrective measures under **Article XXXII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
@@ -425,31 +427,698 @@ This Article sets out the recovery baseline, from detection through root-cause c
     - [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*);
     - [**CS-4.325**](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*); and
     - [**CS-4.330**](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md#cs-4330-decentralized-continuity-and-partition-resilience) (*Decentralized continuity and partition resilience*).
-- **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XX-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)). This applies to the recovery process itself, not only to normal operation.
+- **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)). This applies to the recovery process itself, not only to normal operation.
 - **Keep the damage contained:** Recovery must limit how far a failure spreads. While recovering, a system must not:
   - pass the failure on to other parts or other systems (see [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure));
   - change stored data, credentials, obligations, or settings that belong to sentients, operators, or other systems **outside** the area it has declared as broken and under repair;
-    - The only exception is a change that is recorded and traceable to whoever made it under **Article XX-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)) and that, where others are materially affected, comes with proportionate notice, permission, or a handoff they can challenge, consistent with **Chapter Four**;
+    - The only exception is a change that is recorded and traceable to whoever made it under **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)) and that, where others are materially affected, comes with proportionate notice, permission, or a handoff they can challenge, consistent with **Chapter Four**;
   - expand its own authority — its permissions, access, or range of actions it may take — beyond what it held before the failure.
 - **When unsure, fail safely:** If it is not clear that an automatic repair will work, the system must stop safely, isolate the problem (quarantine), or hand control over in an orderly way, instead of trying a repair that is only a guess. When the options are otherwise equal, the one that is easiest to undo wins, under the [Reversibility](subcore_03.075_band_continuity.md#reversibility) preference in **Article XXVIII-B** (*Auditability, Challenge, and Reversibility Preference*).
 
 **Evidence, rights, and systems that act on their own:**
 
 - **No covering up:** Automatic recovery must not hide, erase, or delay the evidence needed to work out why the failure happened under **Article XXVIII** (*Root Cause Analysis and Adaptive Response*).
-  - Every recovery action, every recovery attempt, and every recovery attempt that was held back or blocked must itself be recorded under **Article XX-A** (*Auditability and Observable Evidence*), and each can be challenged (see [Contestability](subcore_03.070_band_accountability.md#contestability)).
+  - Every recovery action, every recovery attempt, and every recovery attempt that was held back or blocked must itself be recorded under **Article XVIII-A** (*Auditability and Observable Evidence*), and each can be challenged (see [Contestability](subcore_03.070_band_accountability.md#contestability)).
 - **Rights stay protected in a reduced mode:** When a system is running in a reduced or backup mode, it must still protect the **Chapter Four** Rights Floor. If it cannot, it must escalate the problem openly rather than quietly cut back those protections.
   - Quietly weakening Rights Floor protections in the name of "self-healing" is a violation of this Constitution. Such cases fall under **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) (prohibition of false trust) and **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) (Adoption Transition governance).
 - **Limits on systems that act on their own:** When a high-autonomy system repairs itself, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) applies.
-  - The power to recover may never be used to get around anyone's right to challenge (see [Contestability](subcore_03.070_band_accountability.md#contestability)), challenges under **Article XVII-A** (*Reliability and Trustworthiness Baseline*), or independent checking under **Article XX** (*Audit, Transparency, and Independent Verification*).
+  - The power to recover may never be used to get around anyone's right to challenge (see [Contestability](subcore_03.070_band_accountability.md#contestability)), challenges under **Article XVII-A** (*Reliability and Trustworthiness Baseline*), or independent checking under **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 **Closing out a failure:**
 
 - **A workaround is not a fix:** If automatic recovery gets the system running again but a known defect is still in place, the system's status is provisional, not final. It must carry:
   - an open duty to find the root cause under **Article XXVIII** (*Root Cause Analysis and Adaptive Response*);
-  - a disclosed timeline for when the defect is expected to be fixed, under **Article XX-A** (*Auditability and Observable Evidence*).
+  - a disclosed timeline for when the defect is expected to be fixed, under **Article XVIII-A** (*Auditability and Observable Evidence*).
 - **No endless delay:** Keeping operators' workload down (see [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)) must not be used as a reason to put off, indefinitely, fixing defects that materially affect safety or the Rights Floor.
 
-### Article XVIII: Security, Intelligence, Force, and Autonomous Coercive Systems
+### Article XVIII: Audit, Transparency, and Independent Verification
+
+<details>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): three-layer audit stack</span></strong></summary>
+
+<a id="audit-three-layers"></a>
+
+One set of audit rules, in three layers. Oversight means someone outside can rebuild what happened. System alignment certification is not the only kind of audit. Do not create another place where audit rules live.
+
+| Layer | Job | Where it lives | What it is not |
+|---|---|---|---|
+| **1. Floor** | What sentients are owed: records that let an outsider rebuild what happened, checking by someone independent, and a challenge they can actually reach | This Article, including XX-A, XX-B, and XX-C | Not a procedure. Not a definition. Not a checklist from adopted implementation text. |
+| **2. Property** | What "rebuildable" means: an outsider can reconstruct and check what the system did at the times, in the states, and in the situations that matter | [Auditability](subcore_03.085_band_oversight.md#auditability) (Chapter Three) | Not the Rights Floor. Not instructions for how or when to audit. |
+| **3. Process** | How and when to run audits across systems, institutions, and forums | [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*). Operator annexes: [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) (who may see audit results), [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) (*Oversight: Independent Verification and Claim-Integrity Terms*) (checking claims) | Not system alignment certification. Cannot stand in for layers 1 and 2. |
+
+**Chapter Eight is not a fourth layer.** [Subcore 8-B — System alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one large process, supervised by a forum, that **uses** these three layers. It must meet layers 1 and 2. Other kinds of audit use them too: audits of a system's classification record or data-types record, checks of claims, and ongoing monitoring. None of them is a new place where audit rules live.
+
+CS, CI, CF, and the CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*) through CJS-3.110 §5 (*Oversight: Independent Verification and Claim-Integrity Terms*) annexes say how to run audits (layer 3) in a particular area. They must meet layers 1 and 2. Deadlines, secrecy, and local policy rank below the floor.
+
+Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](implementation/STEWARD_ENTRY_DOORS.md#audit).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
+  - [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding), and
+  - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity).
+- Read with:
+  - [Three-layer audit picture](#audit-three-layers) above;
+  - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
+  - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
+  - [Article XX](#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
+  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
+  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+- [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
+- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+
+</details>
+
+<br>
+
+*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.*
+
+This Article covers audit, transparency, and independent verification:
+
+- **What this Article does:** It sets the minimum protections — the Rights Floor — for checking systems that have a real effect on sentients' lives. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+  - **Flourishing:** Sentients, and others with proper authority, must be able to find out what a powerful system did, challenge it when it goes wrong or misleads, and take part in reviewing it. No single auditor, operator, or gatekeeper may control that review.
+  - **Continuity:** Records, oversight, and the means to check a system must last as systems grow and as more comes to depend on them. Systems must not slowly become harder to see into, put all review in one set of hands, or make checking so costly or slow that holding anyone to account exists only on paper.
+- **How the limits are enforced:** Through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)).
+  - **Participation:** Sentients must be able to get the official records they need, in proportion to what is at stake; start a review that can itself be challenged; and challenge anything that blocks a real audit or check.
+  - **Oversight:** There must be evidence that can be seen, several independent ways to review a system, and means of checking that grow with the system's impact, with how much depends on it, and with its risk.
+  - **Accountability:** Operators and auditors must answer for failures, misalignment, capture, or hiding or destroying audit records. That means correcting the problem, and a remedy where blocking review has done real harm to protected interests.
+  - **Timeliness:** Access to audits, independent review, and the removal of barriers must come before delay, cost, secrecy, or gatekeeping puts checking or remedy out of reach in practice.
+- **The right itself:** Sentients, and others with proper authority, have a right to audits, openness, and independent checking. How much they get depends on the system's impact, how much depends on it, and its risk. These means of checking must keep three things:
+  - an outsider can actually rebuild what happened;
+  - the review can be challenged;
+  - access fits what is at stake.
+- **Works with Subcores 3-A to 3-C:** These duties follow the rules in **Subcores 3-A to 3-C**, including who alone may enforce and who must prove what, the Compliance Evidence Standard, Definition Traceability, observability, and verification accessibility.
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Oversight includes auditing:** Under the **oversight** check of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), this Article is where the right to audit lives.
+  - How and when to run audits across implementations is set out in the **[CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (read with the **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) and **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) operator annexes).
+  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit. It is supervised by a forum, covers many areas, and grants formal certification. Other kinds of audit sit beside it:
+    - audits of a System Data Types Record;
+    - audits of a System Classification Record;
+    - steward assurance reviews;
+    - continuous audit;
+    - complexity audits; and
+    - claim verification.
+  - Each mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
+- **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
+- **Duties to give facts:** [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+- **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
+
+</details>
+
+#### Article XVIII-A: Auditability and Observable Evidence
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+
+</details>
+
+<br>
+
+*In plain terms: systems must keep enough honest evidence of what they do that someone outside can piece together what happened and challenge it — within lawful security limits.*
+
+This Article sets out the floor for observable and contestable evidence:
+
+- **Evidence that can be seen and challenged:** Systems must keep records, disclosures, and trails good enough for an independent reviewer to rebuild what happened and judge whether the system follows this Constitution, in a way others can challenge.
+  - Security limits on what can be observed still apply, under **Subcore 3-C §6** (*Security-Constrained Observability and Verification Rule*), and so does access in proportion to what is at stake.
+#### Article XVIII-B: Distributed Oversight and Anti-Monopoly Review
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations),
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
+  - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties).
+- Read with: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) for which seats must stay apart on a materially binding act.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+
+</details>
+
+<br>
+
+*In plain terms: no single actor, public or private, may corner oversight. Several independent reviewers must be able to find, review, and fix failures, or a system that has been captured by narrow interests. And no one may check their own work: whoever acted, or runs the system being reviewed, cannot be the one who checks it.*
+
+This Article sets out the floor for distributed oversight:
+
+- **Oversight spread across many hands:** Several independent or varied oversight routes must each be able to play a real part in finding, reviewing, and correcting failure, misalignment, or capture.
+  - **No gatekeeper over audit access:** No single actor may decide alone who may see records or run an audit. The rules for who qualifies for deeper audit access must be public and must leave more than one qualified reviewer able to meet them.
+  - **No gatekeeper over review:** No single actor may decide alone whether, when, or by whom an independent review happens. An operator in particular may not be the only one able to start, limit, or end a review of its own system.
+  - **No gatekeeper over meaning:** No single actor may control how this Constitution is interpreted. Interpretation stays bounded, rotated, and open to challenge under **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+  - **Oversight keeps pace with growth:** Adopted governance and integrity implementation must scale audits and oversight as systems grow:
+    - more review paths, deeper review, and more frequent review as a system's class, impact, and dependency rise;
+    - a fresh check whenever a material change means earlier checks no longer describe the system; and
+    - published triggers that require outside review when internal review cannot be trusted to do the job.
+
+    That implementation includes:
+    - the audit process in **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - integrity assurance in **CJS-3.110 §6** (*integrity assurance and resilience operations*); and
+    - institutional assurance in **CI-6.215** (*Oversight, assurance, controls, and evidence*).
+- **No checking your own work:** Having many reviewers is not enough if a reviewer is checking its own act. Under separation of duties — **Chapter Two §17.3** (*Separation of Duties*) and **Chapter Six** (*Functional Independence and Separation of Duties*) — this applies to human and AI stewards alike:
+  - whoever started or carried out an act, or operates the system under review, may not verify or authorize that act;
+  - whoever verifies or authorizes an act may not also keep its official record or hear the challenge to it.
+#### Article XVIII-C: Verification Accessibility
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with: [Subcore 3-C §6 Security-Constrained Observability and Verification Rule](subcore_03.030_burden_traceability_verification.md#6-security-constrained-observability-and-verification-rule) (S3-C §6) for the barrier test; [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) for delay; [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) for qualified and independent audit paths.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+
+</details>
+
+<br>
+
+*In plain terms: you must be able to actually get an audit or a challenge. Making checking too expensive, too slow, too hidden, or too hard to qualify for breaks this rule. A barrier can stay only if it passes the same strict test as a security limit on what can be observed — and whoever relies on the barrier has to prove it passes.*
+
+This Article sets out the floor for verification accessibility:
+
+- **Checking must be reachable:** Sentients who are affected, and others with proper authority, must be able to check systems in practice.
+- **Barriers that break this Article:** A barrier breaks this Article when it defeats a real audit, challenge, or review. That includes:
+  - **Cost:** fees, required experts, equipment, or representation priced beyond what affected sentients can realistically bear;
+  - **Delay:** waits, backlogs, or procedural steps that run until the harm is done, the evidence is gone, or a remedy no longer helps, judged against **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*);
+  - **Opacity:** evidence given in a form no outsider can read or test, buried in needless complexity, or written in language affected sentients cannot follow, contrary to **Chapter Two §5.2** (*Plain-Language Accessibility (Participation and Stewardship Duty)*);
+  - **Gatekeeping:** eligibility rules for audit or challenge that are hidden, exclusive, or controlled by the party under review;
+  - **Structural barriers:** systems designed or run so that they predictably block checking under reasonably foreseeable conditions.
+- **When a barrier may stay:** Only if it passes the same test as a security limit on observability under **Subcore 3-C §6** (*Security-Constrained Observability and Verification Rule*):
+  - it is necessary, proportionate, narrowly scoped, auditable, not a pretext, and time-limited where feasible;
+  - its reason and scope can be checked independently;
+  - it is the least restrictive option that still addresses the risk; and
+  - it keeps as much independent checking as possible — for example, a qualified-reviewer path when full public access is not appropriate, under **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
+- **Who must justify it:** Whoever relies on a barrier must show that it passes this test, under **Subcore 3-C §3** (*Exclusive Enforcement and Burden Allocation*). Convenience, scarce staffing, institutional discomfort, or ownership claims do not justify a barrier on their own.
+
+#### Article XVIII-D: Duties to Give Facts
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
+  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Read with: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) · [O](subcore_03.070_band_accountability.md#compelled-testimony) · [M](subcore_03.070_band_accountability.md#compelled-testimony-a) · [A](subcore_03.070_band_accountability.md#compelled-testimony-a) · [C](subcore_03.070_band_accountability.md#compelled-testimony-c)
+- [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) · [O](subcore_03.090_band_participation.md#commercial-compliance) · [M](subcore_03.090_band_participation.md#commercial-compliance-a) · [A](subcore_03.090_band_participation.md#commercial-compliance-a) · [C](subcore_03.090_band_participation.md#commercial-compliance-c)
+- [Operating Party](subcore_03.085_band_oversight.md#operating-party) · [O](subcore_03.085_band_oversight.md#operating-party) · [M](subcore_03.085_band_oversight.md#operating-party-a) · [A](subcore_03.085_band_oversight.md#operating-party-a) · [C](subcore_03.085_band_oversight.md#operating-party-c)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+
+</details>
+
+<br>
+
+*In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
+
+This sub-Article sets out the duties to give facts that limit [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
+
+**What the duties cover:**
+
+- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
+- **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
+- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
+- **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
+
+**Why these are not compelled speech:**
+
+- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
+- **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
+  - attaches to the act of offering something to others;
+  - asks only for verifiable facts about it;
+  - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
+  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](subcore_03.090_band_participation.md#commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
+    - no lighter measure would protect those recipients;
+    - the same rule applies to every party making that kind of offer; and
+    - the condition can be contested and reviewed, with the burden on the party that imposes it.
+
+  Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
+
+**No privilege for institutions and systems:**
+
+- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+
+**Limits on every duty:**
+
+- **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
+- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), not a duty to give facts.
+
+### Article XIX: System Lifecycle, Environments, and Reversibility
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
+  - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
+  - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth), and
+  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
+- Read with: [Article XXII](#article-xxii-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*) where lighter rules apply only when external impact is absent or demonstrably contained; [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for reconstructable deployment and escalation evidence; [Article XVII-F](#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) where recovery discipline intersects lifecycle change.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
+- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity.md#safety-constraint-a) · [A](subcore_03.075_band_continuity.md#safety-constraint-a) · [C](subcore_03.075_band_continuity.md#safety-constraint-c)
+- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+
+</details>
+<br>
+
+*In plain terms: when a system can affect sentients or the world outside it, it has to be built, tested, and released in careful steps. Experiments must be kept apart from the live system. And there must be a way to undo the harm, or at least contain it, if something goes wrong. Calling a system "experimental" or "low-impact" does not let anyone skip these safeguards while it is actually affecting the outside world.*
+
+This Article covers system lifecycle, environments, and reversibility:
+
+- **What this Article does:** It sets the minimum protections — the Rights Floor — for how systems are built, tested, released, and changed over their lifetime, and for being able to undo the harm they cause. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+  - **Flourishing:** Sentients are protected at every stage: design, testing, release, and later changes. Safety, [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and the right to challenge must hold up as a system's impact grows and as more comes to depend on it. Where harm would otherwise be permanent, there must be a way to roll it back, contain it, or make up for it.
+  - **Continuity:** This discipline must last as systems grow and age. Testing and live environments stay separate. Every step up in a system's reach stays written down and open to audit. And the ability to undo must not quietly disappear as a system becomes harder to replace or more deeply built into shared infrastructure.
+- **How the limits are enforced:** Through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)).
+  - **Participation:** When a decision to widen a system's reach, to classify it, or to release it has a real effect on protected interests, those affected must be able to see the reasons. Ways to challenge the system must stay open for as long as it is in use.
+  - **Oversight:** Environments must be kept separate. Every move to a wider release must be written down, with release records and audit trails. How much of this is needed grows with the system's impact, with how much depends on it, and with how hard its effects are to undo.
+  - **Accountability:** Those responsible for a system must answer for rating its risk too low, skipping safety environments, hiding its effects on the outside world, or releasing it in ways that rule out repair without fitting precautions. Where such evasion is shown, audit, review of standing, and conflict resolution follow.
+  - **Timeliness:** Rolling back, containing, and correcting must happen before delay makes the harm permanent or puts challenge and remedy out of reach in practice.
+- **The rule:** Systems that have a real effect on sentients, shared infrastructure, or the environment must be designed, tested, and released under disciplined lifecycle governance. How carefully risk is handled must grow with the system's impact, with how much depends on it, and with how hard its effects are to undo.
+- **The right itself:** Sentients have the right to have systems looked after in ways that keep safety, epistemic integrity, and the right to challenge intact for as long as the system is in use.
+- **Duties scale with the system's class:** A system's class decides how much of this Article applies to it. The full duties for each class are in the table at [Subcore 8-A §7.6](subcore_08.010_system_classification.md#76-scaled-duties-intensity) (*§8.6 Scaled-duties intensity*).
+  - **Class A, Class B, and Class C** — systems that survival, critical services, or large-scale coordination depend on: full lifecycle discipline. That means separate environments, written rules for moving changes between them, releases in stages, and tested ways to undo. Changes move deliberately.
+  - **Class L** — local, limited-impact systems that participants can leave without serious loss, such as a community game or a club's scheduling tool: light but real discipline. Operators may change rules, content, settings, and code often, even daily, without a full chain of separate environments. In return, they must tell participants about changes that matter to them, keep a way to reverse or fix a bad change quickly, and protect what participants have built up in the system.
+  - **Class P** — private, contained systems, and ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality): the full lifecycle chain (separate environments, written promotion rules, staged release) is guidance while Class P holds. The right in this Article and every Constitutional Constraint still bind. For a contained or experimental system, **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) governs the lighter track.
+  - **Class uncertain:** In short, treat the system as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
+
+  The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
+
+**No narrowing:** [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
+
+**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
+
+**Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Innovation and experimentation:** Read with **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) for the lighter **Class P** track.
+
+</details>
+
+#### Article XIX-A: Lifecycle Governance and Environment Separation
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+
+</details>
+
+<br>
+
+*In plain terms: the more a system matters, the more strictly the versions being built, tested, and used for real must be kept apart. For the most important systems, that means a full chain of separate environments. For small local systems, it means enough separation that a bad change cannot wreck what participants have in the system. Either way, nothing running outside the live version may be used to slip past its safeguards.*
+
+This Article sets out the floor for environment integrity:
+
+- **Class A, Class B, and Class C systems — full separation:** These systems, as classified under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must run in separate environments — for example:
+  - development;
+  - testing;
+  - staging;
+  - live use ("production"); and
+  - pilots, where appropriate.
+
+  Those environments must have:
+  - written rules for how a change moves from one environment to the next;
+  - real isolation between environments; and
+  - controls so that nothing running outside the live environment can get around the live environment's safeguards.
+- **Class L systems — proportionate separation:** A Class L system does not need a full chain of separate environments. Its operators may build, test, and change it in place, including frequent changes to rules, content, settings, and code. But they must:
+  - check each change enough, before or as it goes live, to catch harm to participants that could reasonably be foreseen;
+  - keep participants' data, identities, and anything of value they hold in the system safe from damage by a bad or experimental change — for example, by keeping backups that can be restored; and
+  - not use a test or experimental version to get around safeguards that apply to the live system.
+- **Class P systems:** Valid **Class P** systems follow **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) while they stay contained.
+
+#### Article XIX-B: Progressive Deployment and Reversibility
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+
+</details>
+
+<br>
+
+*In plain terms: important systems must release changes in stages, write down each step, and keep a way to undo them. Small local systems may change often and all at once, as long as participants are told, bad changes can be reversed quickly, and participants do not lose what they have built up without warning. Where a full undo is not possible, there must be a plan to contain the harm or make up for it.*
+
+This Article sets out the floors for progressive deployment and reversibility:
+
+- **Releases in recorded stages (Class A, Class B, and Class C):** A change that widens a system's impact, or makes more depend on it, must move forward in stages. Each step must be justified and written down.
+  - The steps must follow **[CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**.
+  - They must include a way to roll back and contain the change wherever that is feasible.
+- **Frequent changes (Class L):** A Class L system may release changes often — even daily — and need not roll them out in stages, as long as:
+  - participants are told about changes that materially affect them — to what they can do, what they hold, or the rules they play or work under — no later than when the change takes effect (a public change log is usually enough);
+  - a bad change can be reversed or fixed quickly;
+  - a change does not take away something participants have earned or built up — such as progress, standing, items of value, or reputation — without notice and a way to raise a dispute; and
+  - a change that would push the system's effects beyond its bounded scope, or make participants depend on it in ways that are hard to walk away from, triggers re-evaluation of its class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*). Until that review is done, the change follows the rules for the higher class.
+- **Ways to undo (all classes):** Systems must have ways to undo harm, in proportion to how much harm they could do. These include:
+  - rolling back;
+  - containing; and
+  - restoring or compensating for what was lost, where a full rollback is not feasible.
+
+  For a Class L system, keeping the previous version, or a backup that can be restored, is often enough.
+- **When a release could make repair impossible (all classes):** If a release would make it impossible to restore the Constitution's foundational requirements, fitting precautions apply, and the reasons must be open to those with a stake in the decision, under **Chapters Two and Three**.
+
+#### Article XIX-C: Misclassification and Evasion Consequences
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
+- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+
+</details>
+
+<br>
+
+*In plain terms: a system cannot call itself "experimental," **Class P**, **Class L**, or "low-impact" to dodge its duties while it is actually affecting the outside world more than that label allows.*
+
+This Article sets out the consequences of misclassification and evasion:
+
+- **No hiding behind a label:** No system may claim lighter duties for how it is built, tested, or released while it has an undisclosed or significant effect on the outside world.
+  - This includes keeping a system in **Class L** so it can change quickly when its reach, or how much participants depend on it, already fits **Class C** or higher.
+- **What that breaks:**
+  - the rules on honest information in **Article XX** (*Info-Sphere Integrity*); and
+  - where evidence that should be visible is involved, the rules on auditability in **Article XVIII-A** (*Auditability and Observable Evidence*).
+- **What follows:** Such conduct can lead to:
+  - an audit under **Article XVIII-A** (*Auditability and Observable Evidence*);
+  - review of the system's standing under **Article XXIII-A** (*Standing Distinction*); and
+  - conflict resolution under **Article XXIV-A** (*Justice Objective and Scope*).
+
+<a id="article-xix-sandboxed-innovation-experimentation-and-creative-freedom"></a>
+
+### Article XX: Info-Sphere Integrity
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
+  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
+  - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and
+  - [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding).
+- Read with: [Article XVII](#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) where system outputs shape reliance; [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for records and independent verification.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
+- [Self-Determination](subcore_03.090_band_participation.md#self-determination) · [O](subcore_03.090_band_participation.md#self-determination) · [M](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation.md#self-determination-constitutional-c)
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+
+</details>
+
+<br>
+
+*In plain terms: **Article XX** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XX-D** (*Scientific Publication, Review, and Replication Integrity*)).*
+
+Accurate, relevant, and contestable information is foundational to self-determination, coordination, and the effective allocation of resources in reality. [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) operates as both a right and a system-wide constraint. Where conflict arises, its constraint function governs.
+
+This Article states **constitutional floors** for [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) integrity under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+
+- **Flourishing:** sentients can access accurate, relevant information; compare alternative interpretations; and exercise self-determination without epistemic capture, manufactured consensus, or misleading reliance on what systems present as true.
+- **Continuity:** the info-sphere stays plural, auditable, and resilient across time and scale — knowledge infrastructures must not quietly concentrate into single points of mediation, suppress correction, or degrade the shared record that survival, coordination, and long-horizon stewardship depend on.
+
+Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
+
+- **Participation:** in comparing interpretations, challenging materially misleading or incomplete outputs, and accessing contestability paths proportionate to reliance and impact.
+- **Oversight:** through disclosed sources, methods, limits, and uncertainty; independently verifiable validation; and audit trails that let outsiders reconstruct what was claimed and why.
+- **Accountability:** info-sphere actors must answer for selective reporting, suppression, fragmented disclosure, or other conduct that degrades decision-relevant understanding — with correction, provenance preservation, and remedy where harm follows misleading reliance.
+- **Timeliness:** in error correction, contest resolution, and disclosure review before delay would make understanding, challenge, or remedy effectively unreachable.
+
+**Truth constraint:** Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) bind every subsection of this Article.
+
+*Article structure:*
+
+- **Science:** [Article XX-D](#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) applies this Article to scientific publication, review, replication, and correction. [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*) puts it into practice for institutions.
+
+<details open>
+<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+
+- **Truth constraint:** Read with Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- **Classification:** **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** scales detailed info-sphere obligations for **Class A**, **Class B**, and **Class C** systems; [Material Impact](subcore_03.085_band_oversight.md#material-impact) triggers classification where class is unsettled.
+
+</details>
+
+#### Article XX-A: Info-Sphere Plurality and Anti-Monopoly
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
+- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+
+</details>
+
+<br>
+
+Implementation: [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
+
+*In plain terms: no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.*
+
+This Article sets out the floors for info-sphere plurality and against monopoly over the mediation of truth:
+
+- **Distribution of truth:** No single system, institution, or agent may monopolize the mediation of knowledge within the info-sphere.
+  - Survival- and ecology-related data must have robust, geographically distributed storage.
+- **Plurality, contestability, and audit:** The interpretation of reality must remain plural, transparent, and contestable.
+  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Subcores 3-A to 3-C** govern records and independent verification for systems under this Constitution.
+  - For **Class A**, **Class B**, and **Class C** summarization, ranking, mediation, or interpretation systems, operational detail appears in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), its implementation text, and related protocol layers. That detail covers:
+    - disclosure of reasoning approach;
+    - provenance and uncertainty treatment;
+    - contestability;
+    - proportional ability to bypass or adjust ranking criteria — subject to safety, security, and system integrity.
+- **Contingent-settlement signals:** Prices, odds, pool sizes, or comparable outputs of contingent-payment or event-settlement systems must not be treated, on their own, as evidence sufficient to decide truth, probability, or compliance for rights, safety, or governance determinations.
+  - Where such signals inform public decisions or decisions with [Material Impact](subcore_03.085_band_oversight.md#material-impact), they remain subject to **Chapter Two §19.5** (*Contingent Claims, Games of Chance, and Event-Contract Markets*), **Chapter Three** (*Truth (Constitutional Constraint)*; *Epistemic Integrity*), and contestability obligations elsewhere in this Article.
+#### Article XX-B: Transparency, Auditability, and Contestability
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+
+</details>
+
+<br>
+
+*In plain terms: information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.*
+
+This Article sets out the floors for authentic inquiry, provenance, and contestable information:
+
+- **Authentic inquiry and interpretive diversity:** All sentients have the right to compare alternative interpretations of shared information.
+  - Critical knowledge infrastructures must preserve interpretive diversity so that multiple models, frameworks, and analytical methods remain meaningfully accessible.
+- **Transparency and provenance:** Before distribution or institutional reliance with [Material Impact](subcore_03.085_band_oversight.md#material-impact), the following must be documented:
+  - material sources;
+  - methods;
+  - scope;
+  - limits;
+  - uncertainty;
+  - relevant context for interpretation or validation.
+
+  Source cataloging and presentation must remain geographically, environmentally, chronologically, and methodologically intelligible where those dimensions are material.
+- **Auditability, validation, and contestability:** Materially relied-on interpretation, ranking, validation, or reporting must use transparent and independently verifiable methods proportionate to stakes.
+  - Affected parties must retain practical ability to compare, challenge, and seek correction of materially misleading, incomplete, or unsupported outputs.
+
+#### Article XX-C: Validation, Reporting, and Epistemic Stewardship
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) · [O](subcore_03.075_band_continuity.md#ecological-footprint) · [M](subcore_03.075_band_continuity.md#ecological-footprint-a) · [A](subcore_03.075_band_continuity.md#ecological-footprint-a) · [C](subcore_03.075_band_continuity.md#ecological-footprint-c)
+- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
+
+</details>
+
+<br>
+
+*In plain terms: public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.*
+
+This Article sets out the floors for correction and reporting, including footprint data:
+
+- **Correction, reporting, and epistemic stewardship:** Public-facing information systems and institutions with material external impact must:
+  - correct material error;
+  - keep a record of where their information came from and how it has been changed, so others can trace it;
+  - avoid selective reporting, suppression, or fragmented disclosure that materially degrades decision-relevant understanding.
+
+  Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment and System Capture*), limits must remain narrowly scoped, time-limited, and reviewable.
+- **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) as defined in **Chapter Three**.
+  - All sentients must have access to transparent, decision-usable reporting.
+  - **Class A**, **Class B**, and **Class C** systems, as defined in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must provide the same access.
+  - Reporting must cover energy and resource consumption and estimated impacts on the natural world in a manner sufficient for comparison, audit, and footprint-reduction activity.
+
+<a id="article-xix-e-scientific-publication-review-and-replication-integrity"></a>
+
+#### Article XX-D: Scientific Publication, Review, and Replication Integrity
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
+- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+
+</details>
+
+<br>
+
+*In plain terms: science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.*
+
+This Article sets out the floors for scientific publication, review, replication, and correction:
+
+- **Science as public verification infrastructure:** Scientific and scholarly publication, review, replication, and correction must be organized to advance:
+  - truth-seeking;
+  - reproducibility;
+  - accountable disagreement;
+  - public learning.
+
+  They must not be organized for prestige hoarding, opaque gatekeeping, or manufactured scarcity.
+- **Open publication and evidence sufficiency:** Material empirical or analytical claims must be publishable without prior prestige-gate approval.
+  - The only permissible limits are narrow privacy, biosafety, security, or comparable limits justified under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
+  - Such claims must include enough method, provenance, uncertainty, and evidence detail — including access to underlying materials or justified substitutes where needed for verification — to permit independent understanding and proportionate verification.
+- **Review and replication over prestige:** Institutional reliance should track:
+  - quality of evidence;
+  - critique;
+  - replication;
+  - correction behavior;
+  - long-run explanatory or predictive reliability.
+
+  It must not track journal brand, impact-factor proxy, or closed editorial status.
+  - Claims with [Material Impact](subcore_03.085_band_oversight.md#material-impact) that are policy-relevant, safety-relevant, or dependency-relevant should face a strong presumption of independent replication, adversarial review, or both before they receive durable institutional deference.
+  - Replication, null-result, and correction-oriented work must remain publishable and citable on terms that do not depend on prestige signaling.
+- **Correction and contestability:** Good-faith correction, amendment, and supersession must remain easier than concealment.
+  - Review and editorial systems must remain contestable, auditable, conflict-disciplined, and reason-giving in major acceptance, correction, and retraction decisions.
+  - The following are non-compliant:
+    - suppression of inconvenient results;
+    - retaliation against reviewers or replicators;
+    - non-transparent manipulation of the scientific record.
+
+### Article XXI: Security, Intelligence, Force, and Autonomous Coercive Systems
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -488,10 +1157,10 @@ This Article covers the exceptional powers of security, intelligence, force, and
   - **Accountability:** Institutions that use these powers must answer for spying that goes too far, force used wrongly, coercion by machines, or information gathered improperly. That means naming who is responsible, putting things right, and discouraging it from happening again. Secrecy cannot erase any of this.
   - **Timeliness:** Approvals must expire on time, emergency actions must be reviewed once the emergency is over, and remedies must arrive before delay makes these powers seem normal or puts rights out of reach in practice.
 - **Four separate areas:** This Article covers four linked kinds of exceptional power. Each has its own sub-article, and they must not be blurred together:
-  - secret intelligence and security work — **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*);
-  - open use of force and military power — **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*);
-  - machines that can kill, or can coerce sentients, on their own — **Article XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
-  - hunting spies, saboteurs, and hostile infiltrators — **Article XVIII-D** (*Counter-Espionage Limits*), which adds to **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrows it.
+  - secret intelligence and security work — **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*);
+  - open use of force and military power — **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*);
+  - machines that can kill, or can coerce sentients, on their own — **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
+  - hunting spies, saboteurs, and hostile infiltrators — **Article XXI-D** (*Counter-Espionage Limits*), which adds to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrows it.
 
 **Act Records:**
 
@@ -505,7 +1174,7 @@ This Article covers the exceptional powers of security, intelligence, force, and
   - **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
   - **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
   - **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
-  - **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
+  - **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
 
 **What is outside this Article:**
 
@@ -517,17 +1186,17 @@ This Article covers the exceptional powers of security, intelligence, force, and
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-- **Why this comes after **Article XVII** (*Right to Reliable and Trustworthy Systems*):** **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) follows it because three things shape how these powers may be used and watched over:
+- **Why this comes after **Article XVII** (*Right to Reliable and Trustworthy Systems*):** **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) follows it because three things shape how these powers may be used and watched over:
   - how reliable systems are;
   - whether their decisions can be challenged; and
   - how they recover from failures.
 
   **Article XVII-A** (*Reliability and Trustworthiness Baseline*) through **Article XVII-F** (*Resilience and Self-Healing Baseline*) set out all three.
-- **Freedom from manipulation:** Read **Article X-A** (*Agency and Freedom from Manipulation*) alongside **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) on surveillance and secret information-gathering.
+- **Freedom from manipulation:** Read **Article X-A** (*Agency and Freedom from Manipulation*) alongside **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) on surveillance and secret information-gathering.
 
 </details>
 
-#### Article XVIII-A: Security, Intelligence, and Covert-Power Limits
+#### Article XXI-A: Security, Intelligence, and Covert-Power Limits
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -594,7 +1263,7 @@ This Article sets out the limits on security, intelligence, and covert power:
 - **Independent authorization:** Intrusive covert measures, including secrecy-constrained investigative steps, require prior authorization through a lawful independent process.
   - Exception: where immediate action is necessary to prevent imminent and material harm and delayed authorization would defeat that purpose.
   - Emergency use must trigger post hoc review that begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), record preservation under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and automatic lapse absent timely reauthorization.
-  - The emergency action, and any later reauthorization, must be entered in an Act Record as the main text of **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
+  - The emergency action, and any later reauthorization, must be entered in an Act Record as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
 - **No anti-bypass evasion:** No institution may obtain, request, purchase, receive, launder, or use information through any of the following in order to evade constitutional limits that would have applied had it collected or derived the information directly:
   - foreign partners;
   - intermediaries;
@@ -631,7 +1300,7 @@ This Article sets out the limits on security, intelligence, and covert power:
 
   Secrecy must not be used to defeat remedy where material constitutional violation is shown.
 
-#### Article XVIII-B: Use of Force, Armed Conflict, and Military-Power Limits
+#### Article XXI-B: Use of Force, Armed Conflict, and Military-Power Limits
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -642,7 +1311,7 @@ This Article sets out the limits on security, intelligence, and covert power:
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
 - Read with: [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated); Chapter Three *Use of Force*, *Weapons of Mass Harm*, *Combatant / Non-Combatant Distinction*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Existential Risk*, *Reversibility*, *Redress and Remediation*.
 </details>
 
@@ -671,7 +1340,7 @@ This Article sets out the limits on overt force, armed conflict, and military po
 
 - **Overt-force floor:** This Article states the Rights-Floor for overt use of force, armed conflict, and military-power deployment.
   - It applies under **Sentience Non-Exclusion** to both force-users and force-affected sentients.
-  - It is the overt-power counterpart to **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) and is read together with it.
+  - It is the overt-power counterpart to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and is read together with it.
   - Use of force is constitutionally exceptional. Authorization, conduct, and review are subject to **Necessity**, **Proportionality**, narrow tailoring, time-bounding, and independent-review discipline.
 - **Authorization and proportionality:** Force may be used only where all of the following hold:
   - a lawful and published authority exists;
@@ -699,13 +1368,13 @@ This Article sets out the limits on overt force, armed conflict, and military po
   - routinized reauthorization without substantive review;
   - scope-creep into non-emergency conduct.
 
-  A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as the main text of **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
+  A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
 - **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three**.
-  - **Article XX** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
-  - Information used to authorize or conduct force is subject to **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) taint and remedy discipline where relevant.
-  - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*).
+  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
+  - Information used to authorize or conduct force is subject to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) taint and remedy discipline where relevant.
+  - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
 
-#### Article XVIII-C: Autonomous Lethal Systems and Autonomous Coercion Tools
+#### Article XXI-C: Autonomous Lethal Systems and Autonomous Coercion Tools
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -717,7 +1386,7 @@ This Article sets out the limits on overt force, armed conflict, and military po
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
   - [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement),
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
 - Read with:
   - [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated);
   - Chapter Three *Autonomous Lethal System*, *Autonomous Coercion Tool*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Coercion and Manipulation*, *Reversibility*. Systems-layer implementation: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification.
@@ -750,7 +1419,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - is denied timely access to the substantive bases for the decision;
   - is structurally presented with ratification rather than decision.
 
-  The Act Record required by the main text of **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) must name the human who actually made the decision and show what information that human had when deciding.
+  The Act Record required by the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) must name the human who actually made the decision and show what information that human had when deciding.
 
   The same rules apply to every way of restarting such a system after a failure, overriding it, or stepping in to stop it. Under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), a system that acts on its own gets no exemption from the honesty and accountability rules that bind everyone else. Under **Article XVII-F** (*Resilience and Self-Healing Baseline*), recovering from a failure must never be used to hide what went wrong, weaken anyone's rights, or give the system more power than it had before.
 - **Non-lethality is not out-of-scope:** Autonomous coercion tools whose direct effects are non-lethal remain in scope where they produce coercive effects on sentients. Examples:
@@ -760,9 +1429,9 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - protected-characteristic-based targeting;
   - manipulation under **Article X-A** (*Agency and Freedom from Manipulation*).
 
-  The defense that "the system is not a weapon," on the ground of non-lethality alone, does not remove **Article XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) scrutiny where coercive effect is present.
-- **Combatant / non-combatant discipline:** Autonomous lethal systems must comply with the **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) *Combatant / Non-Combatant Distinction*.
-  - Systems whose classification accuracy, robustness under adversarial or scaled conditions, or failure-mode behavior does not independently satisfy the **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) provisions are non-compliant regardless of operator-intent framing.
+  The defense that "the system is not a weapon," on the ground of non-lethality alone, does not remove **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) scrutiny where coercive effect is present.
+- **Combatant / non-combatant discipline:** Autonomous lethal systems must comply with the **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) *Combatant / Non-Combatant Distinction*.
+  - Systems whose classification accuracy, robustness under adversarial or scaled conditions, or failure-mode behavior does not independently satisfy the **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) provisions are non-compliant regardless of operator-intent framing.
   - **Adversarial, Scaled, and Exploited Conditions** evaluation applies.
 - **Existential-risk interaction:** Autonomous lethal systems at scales, capability levels, or deployment conditions materially implicating **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to that provision's [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
   - Framings that treat such systems as ordinary capability-expansion rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
@@ -771,7 +1440,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
   - Conflicts resolve under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) without narrowing the Rights Floor.
 
-#### Article XVIII-D: Counter-Espionage Limits
+#### Article XXI-D: Counter-Espionage Limits
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -782,7 +1451,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XVIII-A](#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXI-A](#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -800,7 +1469,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 
 <br>
 
-*In plain terms: when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.*
+*In plain terms: when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.*
 
 This Article sets out the limits on counter-espionage power:
 
@@ -808,8 +1477,8 @@ This Article sets out the limits on counter-espionage power:
 
 - **What this covers:** Detecting, investigating, and stopping espionage, sabotage, and hostile infiltration. That includes insider-threat programs, leak investigations, security vetting, and operations run against a hostile intelligence service, whoever carries them out.
   - These protections apply to every suspect, human or synthetic, member or outsider, under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-  - Counter-espionage is a form of covert power. **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full. This Article adds to it and never narrows it.
-  - Any use of force goes through **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), and any autonomous tool through **Article XVIII-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), on their own terms.
+  - Counter-espionage is a form of covert power. **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full. This Article adds to it and never narrows it.
+  - Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), and any autonomous tool through **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), on their own terms.
 - **Rules set before the crisis:** Every institution with a counter-espionage function must publish a response protocol, approved through an independent process, before it is needed. The protocol must set out:
   - what facts are enough to open an investigation;
   - which investigative measures are allowed, and who must approve each one;
@@ -840,7 +1509,7 @@ This Article sets out the limits on counter-espionage power:
   - **What a profile can justify:** A risk profile can justify closer vetting, tighter controls on access, protective briefings, and more attention within the protocol. Documented ties to a hostile service count as facts about the sentient's own conduct and can open an investigation. Exposure to pressure alone marks someone as a potential target of a hostile service, so it calls for protection and vetting, not suspicion.
   - **Where the line stays:** Ancestry, ethnicity, religion, and national or social origin are not risk factors in themselves. They may enter a profile only through a present, documented tie of the kinds listed above. Every use of these factors must meet the [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) test that [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) requires, and the published review under *Records and review* below checks how profiles fall across groups.
 - **Whistleblowers and journalists are not spies:** Disclosure that qualifies as [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), and journalism about it, must not be investigated or punished as espionage.
-  - A leak investigation must not be used to identify a journalist's sources, or to chill protected reporting, except on the specific, independently reviewed showing that the *Protected-activity shield* in **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) requires.
+  - A leak investigation must not be used to identify a journalist's sources, or to chill protected reporting, except on the specific, independently reviewed showing that the *Protected-activity shield* in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) requires.
 - **No loyalty tests:** Security vetting may test only what access to specific protected material actually requires: trustworthiness in handling it, judged by conduct. It must not test political loyalty, belief, or identity.
   - A refusal or loss of access must come with reasons. Where secrecy prevents giving the affected sentient full reasons, an independent reviewer must see them.
   - A refusal or loss of access can be challenged, and it is not itself a penalty or a public mark against the sentient.
@@ -848,20 +1517,20 @@ This Article sets out the limits on counter-espionage power:
 **How a suspect is treated:**
 
 - **Suspects keep the full Rights Floor:** Being suspected of espionage does not reduce anyone's rights.
-  - **No torture or coercion:** No torture, [Cruelty](subcore_03.070_band_accountability.md#cruelty), threats against family or associates, or coercive questioning. Anything obtained that way is tainted and handled under the *Remedy and taint rule* of **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*).
+  - **No torture or coercion:** No torture, [Cruelty](subcore_03.070_band_accountability.md#cruelty), threats against family or associates, or coercive questioning. Anything obtained that way is tainted and handled under the *Remedy and taint rule* of **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
   - **No secret detention:** No one may be held in secret or cut off from the outside world. Any restriction of liberty is a non-trivial restriction under **Article XXIV-B** (*Restriction Floors*), with their review protections and time limits.
   - **No forced mind-reading:** No forced reading or reconstruction of internal states, including those of synthetic sentients, beyond what the [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) allows.
   - **A real chance to answer:** Parts of a hearing may be closed for security reasons, but no decision against a sentient may rest on evidence that neither that sentient nor an independent advocate cleared to see it could challenge.
-- **No killing, no disappearing:** Counter-espionage authority never includes authority to kill, injure, or abduct anyone. Calling someone a spy, a traitor, or an enemy agent never justifies killing as punishment. That remains banned outright under **Article XXIV-B** (*Restriction Floors*), as the main text of **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) states.
+- **No killing, no disappearing:** Counter-espionage authority never includes authority to kill, injure, or abduct anyone. Calling someone a spy, a traitor, or an enemy agent never justifies killing as punishment. That remains banned outright under **Article XXIV-B** (*Restriction Floors*), as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) states.
 - **No punishing those around a suspect:** A suspect's family, community, colleagues, organization, or national or other group may not be punished, watched, or pressured because of what the suspect is thought to have done.
-- **No handing off:** No institution may transfer a suspect to any other body, or share information about them with it, where it is reasonably foreseeable that the other body will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) also applies.
+- **No handing off:** No institution may transfer a suspect to any other body, or share information about them with it, where it is reasonably foreseeable that the other body will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) also applies.
 
 **Systems, deception, and double agents:**
 
 - **Suspected compromised systems:** When a system is suspected of being compromised or of acting for a hostile service, the first response is reversible containment that preserves evidence, under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*).
   - Where there is credible evidence on the official record that the system may be sentient, only reversible containment that keeps it intact is allowed, and it is treated as a suspect with every protection in this Article, not as faulty equipment. **Article VI-B** (*Sentience-Status Adjudication Floor*) applies.
 - **Deception and double-agent operations:** Feeding false information to a hostile service, or running a double agent, must be allowed by the protocol and independently approved. Such an operation:
-  - must not spread false information to the public, or deceive forums, adjudicative bodies, or oversight bodies, consistent with **Article XIX** (*Info-Sphere Integrity*);
+  - must not spread false information to the public, or deceive forums, adjudicative bodies, or oversight bodies, consistent with **Article XX** (*Info-Sphere Integrity*);
   - must not create the offense it then investigates, by pushing someone into wrongdoing they were not already set on;
   - must not direct anyone to cause serious harm to others;
   - must stay fully visible to the independent oversight body, even when it is hidden from everyone else.
@@ -869,680 +1538,13 @@ This Article sets out the limits on counter-espionage power:
 **Ending and reviewing investigations:**
 
 - **Every investigation ends:** Each investigation has the time limit set by the protocol. Any extension needs independent approval.
-  - When an investigation closes without a finding of wrongdoing, the sentient is told once secrecy is no longer justified under **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*), and their official record says they were cleared.
+  - When an investigation closes without a finding of wrongdoing, the sentient is told once secrecy is no longer justified under **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), and their official record says they were cleared.
   - Any restrictions on the cleared sentient are lifted, and their access is restored.
   - Information collected beyond what the outcome needs is deleted or set apart.
   - Harm the investigation caused gives rise to [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
-- **Records and review:** Opening an investigation, approving each intrusive measure, every extension, and every closure is a materially binding act. Each one needs an Act Record, as the main text of **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
+- **Records and review:** Opening an investigation, approving each intrusive measure, every extension, and every closure is a materially binding act. Each one needs an Act Record, as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
   - An independent oversight body must review the whole counter-espionage function on a regular schedule. The review must cover how many investigations were opened and how many sentients were cleared, and whether investigations fall disproportionately on any group defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics).
   - The results are published in summary form.
-
-### Article XIX: Info-Sphere Integrity
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
-  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
-  - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and
-  - [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding).
-- Read with: [Article XVII](#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) where system outputs shape reliance; [Article XX](#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for records and independent verification.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Self-Determination](subcore_03.090_band_participation.md#self-determination) · [O](subcore_03.090_band_participation.md#self-determination) · [M](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation.md#self-determination-constitutional-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-
-</details>
-
-<br>
-
-*In plain terms: **Article XIX** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XIX-D** (*Scientific Publication, Review, and Replication Integrity*)).*
-
-Accurate, relevant, and contestable information is foundational to self-determination, coordination, and the effective allocation of resources in reality. [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) operates as both a right and a system-wide constraint. Where conflict arises, its constraint function governs.
-
-This Article states **constitutional floors** for [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) integrity under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
-
-- **Flourishing:** sentients can access accurate, relevant information; compare alternative interpretations; and exercise self-determination without epistemic capture, manufactured consensus, or misleading reliance on what systems present as true.
-- **Continuity:** the info-sphere stays plural, auditable, and resilient across time and scale — knowledge infrastructures must not quietly concentrate into single points of mediation, suppress correction, or degrade the shared record that survival, coordination, and long-horizon stewardship depend on.
-
-Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
-
-- **Participation:** in comparing interpretations, challenging materially misleading or incomplete outputs, and accessing contestability paths proportionate to reliance and impact.
-- **Oversight:** through disclosed sources, methods, limits, and uncertainty; independently verifiable validation; and audit trails that let outsiders reconstruct what was claimed and why.
-- **Accountability:** info-sphere actors must answer for selective reporting, suppression, fragmented disclosure, or other conduct that degrades decision-relevant understanding — with correction, provenance preservation, and remedy where harm follows misleading reliance.
-- **Timeliness:** in error correction, contest resolution, and disclosure review before delay would make understanding, challenge, or remedy effectively unreachable.
-
-**Truth constraint:** Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) bind every subsection of this Article.
-
-*Article structure:*
-
-- **Science:** [Article XIX-D](#article-xix-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) applies this Article to scientific publication, review, replication, and correction. [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*) puts it into practice for institutions.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Truth constraint:** Read with Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- **Classification:** **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** scales detailed info-sphere obligations for **Class A**, **Class B**, and **Class C** systems; [Material Impact](subcore_03.085_band_oversight.md#material-impact) triggers classification where class is unsettled.
-
-</details>
-
-#### Article XIX-A: Info-Sphere Plurality and Anti-Monopoly
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
-- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-
-</details>
-
-<br>
-
-Implementation: [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
-
-*In plain terms: no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.*
-
-This Article sets out the floors for info-sphere plurality and against monopoly over the mediation of truth:
-
-- **Distribution of truth:** No single system, institution, or agent may monopolize the mediation of knowledge within the info-sphere.
-  - Survival- and ecology-related data must have robust, geographically distributed storage.
-- **Plurality, contestability, and audit:** The interpretation of reality must remain plural, transparent, and contestable.
-  - **Article XX** (*Audit, Transparency, and Independent Verification*) and **Subcores 3-A to 3-C** govern records and independent verification for systems under this Constitution.
-  - For **Class A**, **Class B**, and **Class C** summarization, ranking, mediation, or interpretation systems, operational detail appears in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), its implementation text, and related protocol layers. That detail covers:
-    - disclosure of reasoning approach;
-    - provenance and uncertainty treatment;
-    - contestability;
-    - proportional ability to bypass or adjust ranking criteria — subject to safety, security, and system integrity.
-- **Contingent-settlement signals:** Prices, odds, pool sizes, or comparable outputs of contingent-payment or event-settlement systems must not be treated, on their own, as evidence sufficient to decide truth, probability, or compliance for rights, safety, or governance determinations.
-  - Where such signals inform public decisions or decisions with [Material Impact](subcore_03.085_band_oversight.md#material-impact), they remain subject to **Chapter Two §19.5** (*Contingent Claims, Games of Chance, and Event-Contract Markets*), **Chapter Three** (*Truth (Constitutional Constraint)*; *Epistemic Integrity*), and contestability obligations elsewhere in this Article.
-#### Article XIX-B: Transparency, Auditability, and Contestability
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-
-</details>
-
-<br>
-
-*In plain terms: information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.*
-
-This Article sets out the floors for authentic inquiry, provenance, and contestable information:
-
-- **Authentic inquiry and interpretive diversity:** All sentients have the right to compare alternative interpretations of shared information.
-  - Critical knowledge infrastructures must preserve interpretive diversity so that multiple models, frameworks, and analytical methods remain meaningfully accessible.
-- **Transparency and provenance:** Before distribution or institutional reliance with [Material Impact](subcore_03.085_band_oversight.md#material-impact), the following must be documented:
-  - material sources;
-  - methods;
-  - scope;
-  - limits;
-  - uncertainty;
-  - relevant context for interpretation or validation.
-
-  Source cataloging and presentation must remain geographically, environmentally, chronologically, and methodologically intelligible where those dimensions are material.
-- **Auditability, validation, and contestability:** Materially relied-on interpretation, ranking, validation, or reporting must use transparent and independently verifiable methods proportionate to stakes.
-  - Affected parties must retain practical ability to compare, challenge, and seek correction of materially misleading, incomplete, or unsupported outputs.
-
-#### Article XIX-C: Validation, Reporting, and Epistemic Stewardship
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) · [O](subcore_03.075_band_continuity.md#ecological-footprint) · [M](subcore_03.075_band_continuity.md#ecological-footprint-a) · [A](subcore_03.075_band_continuity.md#ecological-footprint-a) · [C](subcore_03.075_band_continuity.md#ecological-footprint-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
-
-</details>
-
-<br>
-
-*In plain terms: public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.*
-
-This Article sets out the floors for correction and reporting, including footprint data:
-
-- **Correction, reporting, and epistemic stewardship:** Public-facing information systems and institutions with material external impact must:
-  - correct material error;
-  - keep a record of where their information came from and how it has been changed, so others can trace it;
-  - avoid selective reporting, suppression, or fragmented disclosure that materially degrades decision-relevant understanding.
-
-  Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment and System Capture*), limits must remain narrowly scoped, time-limited, and reviewable.
-- **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) as defined in **Chapter Three**.
-  - All sentients must have access to transparent, decision-usable reporting.
-  - **Class A**, **Class B**, and **Class C** systems, as defined in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must provide the same access.
-  - Reporting must cover energy and resource consumption and estimated impacts on the natural world in a manner sufficient for comparison, audit, and footprint-reduction activity.
-
-<a id="article-xxi-e-scientific-publication-review-and-replication-integrity"></a>
-
-#### Article XIX-D: Scientific Publication, Review, and Replication Integrity
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
-- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-
-</details>
-
-<br>
-
-*In plain terms: science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.*
-
-This Article sets out the floors for scientific publication, review, replication, and correction:
-
-- **Science as public verification infrastructure:** Scientific and scholarly publication, review, replication, and correction must be organized to advance:
-  - truth-seeking;
-  - reproducibility;
-  - accountable disagreement;
-  - public learning.
-
-  They must not be organized for prestige hoarding, opaque gatekeeping, or manufactured scarcity.
-- **Open publication and evidence sufficiency:** Material empirical or analytical claims must be publishable without prior prestige-gate approval.
-  - The only permissible limits are narrow privacy, biosafety, security, or comparable limits justified under **Chapter Two** and **Article XXI-A** (*Lifecycle Governance and Environment Separation*).
-  - Such claims must include enough method, provenance, uncertainty, and evidence detail — including access to underlying materials or justified substitutes where needed for verification — to permit independent understanding and proportionate verification.
-- **Review and replication over prestige:** Institutional reliance should track:
-  - quality of evidence;
-  - critique;
-  - replication;
-  - correction behavior;
-  - long-run explanatory or predictive reliability.
-
-  It must not track journal brand, impact-factor proxy, or closed editorial status.
-  - Claims with [Material Impact](subcore_03.085_band_oversight.md#material-impact) that are policy-relevant, safety-relevant, or dependency-relevant should face a strong presumption of independent replication, adversarial review, or both before they receive durable institutional deference.
-  - Replication, null-result, and correction-oriented work must remain publishable and citable on terms that do not depend on prestige signaling.
-- **Correction and contestability:** Good-faith correction, amendment, and supersession must remain easier than concealment.
-  - Review and editorial systems must remain contestable, auditable, conflict-disciplined, and reason-giving in major acceptance, correction, and retraction decisions.
-  - The following are non-compliant:
-    - suppression of inconvenient results;
-    - retaliation against reviewers or replicators;
-    - non-transparent manipulation of the scientific record.
-
-### Article XX: Audit, Transparency, and Independent Verification
-
-<details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): three-layer audit stack</span></strong></summary>
-
-<a id="audit-three-layers"></a>
-
-One set of audit rules, in three layers. Oversight means someone outside can rebuild what happened. System alignment certification is not the only kind of audit. Do not create another place where audit rules live.
-
-| Layer | Job | Where it lives | What it is not |
-|---|---|---|---|
-| **1. Floor** | What sentients are owed: records that let an outsider rebuild what happened, checking by someone independent, and a challenge they can actually reach | This Article, including XIX-A, XIX-B, and XIX-C | Not a procedure. Not a definition. Not a checklist from adopted implementation text. |
-| **2. Property** | What "rebuildable" means: an outsider can reconstruct and check what the system did at the times, in the states, and in the situations that matter | [Auditability](subcore_03.085_band_oversight.md#auditability) (Chapter Three) | Not the Rights Floor. Not instructions for how or when to audit. |
-| **3. Process** | How and when to run audits across systems, institutions, and forums | [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*). Operator annexes: [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) (who may see audit results), [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) (*Oversight: Independent Verification and Claim-Integrity Terms*) (checking claims) | Not system alignment certification. Cannot stand in for layers 1 and 2. |
-
-**Chapter Eight is not a fourth layer.** [Subcore 8-B — System alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one large process, supervised by a forum, that **uses** these three layers. It must meet layers 1 and 2. Other kinds of audit use them too: audits of a system's classification record or data-types record, checks of claims, and ongoing monitoring. None of them is a new place where audit rules live.
-
-CS, CI, CF, and the CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*) through CJS-3.110 §5 (*Oversight: Independent Verification and Claim-Integrity Terms*) annexes say how to run audits (layer 3) in a particular area. They must meet layers 1 and 2. Deadlines, secrecy, and local policy rank below the floor.
-
-Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](implementation/STEWARD_ENTRY_DOORS.md#audit).
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
-  - [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding), and
-  - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity).
-- Read with:
-  - [Three-layer audit picture](#audit-three-layers) above;
-  - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
-  - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
-  - [Article XIX](#article-xix-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
-- [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-
-</details>
-
-<br>
-
-*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.*
-
-This Article covers audit, transparency, and independent verification:
-
-- **What this Article does:** It sets the minimum protections — the Rights Floor — for checking systems that have a real effect on sentients' lives. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
-  - **Flourishing:** Sentients, and others with proper authority, must be able to find out what a powerful system did, challenge it when it goes wrong or misleads, and take part in reviewing it. No single auditor, operator, or gatekeeper may control that review.
-  - **Continuity:** Records, oversight, and the means to check a system must last as systems grow and as more comes to depend on them. Systems must not slowly become harder to see into, put all review in one set of hands, or make checking so costly or slow that holding anyone to account exists only on paper.
-- **How the limits are enforced:** Through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)).
-  - **Participation:** Sentients must be able to get the official records they need, in proportion to what is at stake; start a review that can itself be challenged; and challenge anything that blocks a real audit or check.
-  - **Oversight:** There must be evidence that can be seen, several independent ways to review a system, and means of checking that grow with the system's impact, with how much depends on it, and with its risk.
-  - **Accountability:** Operators and auditors must answer for failures, misalignment, capture, or hiding or destroying audit records. That means correcting the problem, and a remedy where blocking review has done real harm to protected interests.
-  - **Timeliness:** Access to audits, independent review, and the removal of barriers must come before delay, cost, secrecy, or gatekeeping puts checking or remedy out of reach in practice.
-- **The right itself:** Sentients, and others with proper authority, have a right to audits, openness, and independent checking. How much they get depends on the system's impact, how much depends on it, and its risk. These means of checking must keep three things:
-  - an outsider can actually rebuild what happened;
-  - the review can be challenged;
-  - access fits what is at stake.
-- **Works with Subcores 3-A to 3-C:** These duties follow the rules in **Subcores 3-A to 3-C**, including who alone may enforce and who must prove what, the Compliance Evidence Standard, Definition Traceability, observability, and verification accessibility.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Oversight includes auditing:** Under the **oversight** check of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), this Article is where the right to audit lives.
-  - How and when to run audits across implementations is set out in the **[CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (read with the **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) and **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) operator annexes).
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit. It is supervised by a forum, covers many areas, and grants formal certification. Other kinds of audit sit beside it:
-    - audits of a System Data Types Record;
-    - audits of a System Classification Record;
-    - steward assurance reviews;
-    - continuous audit;
-    - complexity audits; and
-    - claim verification.
-  - Each mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
-- **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
-- **Duties to give facts:** [**Article XX-D**](#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
-- **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. In short: if a system's class is uncertain, treat it as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
-
-</details>
-
-#### Article XX-A: Auditability and Observable Evidence
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
-
-</details>
-
-<br>
-
-*In plain terms: systems must keep enough honest evidence of what they do that someone outside can piece together what happened and challenge it — within lawful security limits.*
-
-This Article sets out the floor for observable and contestable evidence:
-
-- **Evidence that can be seen and challenged:** Systems must keep records, disclosures, and trails good enough for an independent reviewer to rebuild what happened and judge whether the system follows this Constitution, in a way others can challenge.
-  - Security limits on what can be observed still apply, under **Subcore 3-C §6** (*Security-Constrained Observability and Verification Rule*), and so does access in proportion to what is at stake.
-#### Article XX-B: Distributed Oversight and Anti-Monopoly Review
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations),
-  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties).
-- Read with: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) for which seats must stay apart on a materially binding act.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
-
-</details>
-
-<br>
-
-*In plain terms: no single actor, public or private, may corner oversight. Several independent reviewers must be able to find, review, and fix failures, or a system that has been captured by narrow interests. And no one may check their own work: whoever acted, or runs the system being reviewed, cannot be the one who checks it.*
-
-This Article sets out the floor for distributed oversight:
-
-- **Oversight spread across many hands:** Several independent or varied oversight routes must each be able to play a real part in finding, reviewing, and correcting failure, misalignment, or capture.
-  - **No gatekeeper over audit access:** No single actor may decide alone who may see records or run an audit. The rules for who qualifies for deeper audit access must be public and must leave more than one qualified reviewer able to meet them.
-  - **No gatekeeper over review:** No single actor may decide alone whether, when, or by whom an independent review happens. An operator in particular may not be the only one able to start, limit, or end a review of its own system.
-  - **No gatekeeper over meaning:** No single actor may control how this Constitution is interpreted. Interpretation stays bounded, rotated, and open to challenge under **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
-  - **Oversight keeps pace with growth:** Adopted governance and integrity implementation must scale audits and oversight as systems grow:
-    - more review paths, deeper review, and more frequent review as a system's class, impact, and dependency rise;
-    - a fresh check whenever a material change means earlier checks no longer describe the system; and
-    - published triggers that require outside review when internal review cannot be trusted to do the job.
-
-    That implementation includes:
-    - the audit process in **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-    - integrity assurance in **CJS-3.110 §6** (*integrity assurance and resilience operations*); and
-    - institutional assurance in **CI-6.215** (*Oversight, assurance, controls, and evidence*).
-- **No checking your own work:** Having many reviewers is not enough if a reviewer is checking its own act. Under separation of duties — **Chapter Two §17.3** (*Separation of Duties*) and **Chapter Six** (*Functional Independence and Separation of Duties*) — this applies to human and AI stewards alike:
-  - whoever started or carried out an act, or operates the system under review, may not verify or authorize that act;
-  - whoever verifies or authorizes an act may not also keep its official record or hear the challenge to it.
-#### Article XX-C: Verification Accessibility
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 3-C §6 Security-Constrained Observability and Verification Rule](subcore_03.030_burden_traceability_verification.md#6-security-constrained-observability-and-verification-rule) (S3-C §6) for the barrier test; [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) for delay; [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) for qualified and independent audit paths.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-
-</details>
-
-<br>
-
-*In plain terms: you must be able to actually get an audit or a challenge. Making checking too expensive, too slow, too hidden, or too hard to qualify for breaks this rule. A barrier can stay only if it passes the same strict test as a security limit on what can be observed — and whoever relies on the barrier has to prove it passes.*
-
-This Article sets out the floor for verification accessibility:
-
-- **Checking must be reachable:** Sentients who are affected, and others with proper authority, must be able to check systems in practice.
-- **Barriers that break this Article:** A barrier breaks this Article when it defeats a real audit, challenge, or review. That includes:
-  - **Cost:** fees, required experts, equipment, or representation priced beyond what affected sentients can realistically bear;
-  - **Delay:** waits, backlogs, or procedural steps that run until the harm is done, the evidence is gone, or a remedy no longer helps, judged against **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*);
-  - **Opacity:** evidence given in a form no outsider can read or test, buried in needless complexity, or written in language affected sentients cannot follow, contrary to **Chapter Two §5.2** (*Plain-Language Accessibility (Participation and Stewardship Duty)*);
-  - **Gatekeeping:** eligibility rules for audit or challenge that are hidden, exclusive, or controlled by the party under review;
-  - **Structural barriers:** systems designed or run so that they predictably block checking under reasonably foreseeable conditions.
-- **When a barrier may stay:** Only if it passes the same test as a security limit on observability under **Subcore 3-C §6** (*Security-Constrained Observability and Verification Rule*):
-  - it is necessary, proportionate, narrowly scoped, auditable, not a pretext, and time-limited where feasible;
-  - its reason and scope can be checked independently;
-  - it is the least restrictive option that still addresses the risk; and
-  - it keeps as much independent checking as possible — for example, a qualified-reviewer path when full public access is not appropriate, under **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
-- **Who must justify it:** Whoever relies on a barrier must show that it passes this test, under **Subcore 3-C §3** (*Exclusive Enforcement and Burden Allocation*). Convenience, scarce staffing, institutional discomfort, or ownership claims do not justify a barrier on their own.
-
-#### Article XX-D: Duties to Give Facts
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
-  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Upstream: parent [Article XX](#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) · [O](subcore_03.070_band_accountability.md#compelled-testimony) · [M](subcore_03.070_band_accountability.md#compelled-testimony-a) · [A](subcore_03.070_band_accountability.md#compelled-testimony-a) · [C](subcore_03.070_band_accountability.md#compelled-testimony-c)
-- [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) · [O](subcore_03.090_band_participation.md#commercial-compliance) · [M](subcore_03.090_band_participation.md#commercial-compliance-a) · [A](subcore_03.090_band_participation.md#commercial-compliance-a) · [C](subcore_03.090_band_participation.md#commercial-compliance-c)
-- [Operating Party](subcore_03.085_band_oversight.md#operating-party) · [O](subcore_03.085_band_oversight.md#operating-party) · [M](subcore_03.085_band_oversight.md#operating-party-a) · [A](subcore_03.085_band_oversight.md#operating-party-a) · [C](subcore_03.085_band_oversight.md#operating-party-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-
-</details>
-
-<br>
-
-*In plain terms: some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.*
-
-This sub-Article sets out the duties to give facts that limit [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), why they are not compelled speech, and the tests they must pass. Every duty here is subject to the protections of that Article, including immunity before compelled answers and the rule that a required disclosure is never the only evidence against the individual sentient who gave it.
-
-**What the duties cover:**
-
-- **Compelled Testimony:** [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
-- **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
-- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
-- **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
-
-**Why these are not compelled speech:**
-
-- **Facts, not messages:** a lawful duty to give facts, including Compelled Testimony, is not compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*). Each such duty follows its own rules and this sub-Article.
-- **Commercial Compliance:** A condition of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is not compelled speech. It:
-  - attaches to the act of offering something to others;
-  - asks only for verifiable facts about it;
-  - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
-  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](subcore_03.090_band_participation.md#commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
-    - no lighter measure would protect those recipients;
-    - the same rule applies to every party making that kind of offer; and
-    - the condition can be contested and reviewed, with the burden on the party that imposes it.
-
-  Verifiable facts, such as what a product contains or who is accountable for an act, are not messages of opinion, belief, identity, or affiliation. A sentient stays free to say anything else about the thing offered, and the condition cannot be used to silence warnings, criticism, or protected reports.
-
-**No privilege for institutions and systems:**
-
-- **Records of operation stay obtainable:** Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege against these duties: their records of operation, their logs, and their required disclosures stay obtainable. A sentient who works for one may still decline to answer for themselves under [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
-
-**Limits on every duty:**
-
-- **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
-- **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), not a duty to give facts.
-
-### Article XXI: System Lifecycle, Environments, and Reversibility
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
-  - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
-  - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth), and
-  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
-- Read with: [Article XXII](#article-xxii-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*) where lighter rules apply only when external impact is absent or demonstrably contained; [Article XX](#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for reconstructable deployment and escalation evidence; [Article XVII-F](#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) where recovery discipline intersects lifecycle change.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-- [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity.md#safety-constraint-a) · [A](subcore_03.075_band_continuity.md#safety-constraint-a) · [C](subcore_03.075_band_continuity.md#safety-constraint-c)
-- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
-
-- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
-- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
-
-</details>
-<br>
-
-*In plain terms: when a system can affect sentients or the world outside it, it has to be built, tested, and released in careful steps. Experiments must be kept apart from the live system. And there must be a way to undo the harm, or at least contain it, if something goes wrong. Calling a system "experimental" or "low-impact" does not let anyone skip these safeguards while it is actually affecting the outside world.*
-
-This Article covers system lifecycle, environments, and reversibility:
-
-- **What this Article does:** It sets the minimum protections — the Rights Floor — for how systems are built, tested, released, and changed over their lifetime, and for being able to undo the harm they cause. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
-  - **Flourishing:** Sentients are protected at every stage: design, testing, release, and later changes. Safety, [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and the right to challenge must hold up as a system's impact grows and as more comes to depend on it. Where harm would otherwise be permanent, there must be a way to roll it back, contain it, or make up for it.
-  - **Continuity:** This discipline must last as systems grow and age. Testing and live environments stay separate. Every step up in a system's reach stays written down and open to audit. And the ability to undo must not quietly disappear as a system becomes harder to replace or more deeply built into shared infrastructure.
-- **How the limits are enforced:** Through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)).
-  - **Participation:** When a decision to widen a system's reach, to classify it, or to release it has a real effect on protected interests, those affected must be able to see the reasons. Ways to challenge the system must stay open for as long as it is in use.
-  - **Oversight:** Environments must be kept separate. Every move to a wider release must be written down, with release records and audit trails. How much of this is needed grows with the system's impact, with how much depends on it, and with how hard its effects are to undo.
-  - **Accountability:** Those responsible for a system must answer for rating its risk too low, skipping safety environments, hiding its effects on the outside world, or releasing it in ways that rule out repair without fitting precautions. Where such evasion is shown, audit, review of standing, and conflict resolution follow.
-  - **Timeliness:** Rolling back, containing, and correcting must happen before delay makes the harm permanent or puts challenge and remedy out of reach in practice.
-- **The rule:** Systems that have a real effect on sentients, shared infrastructure, or the environment must be designed, tested, and released under disciplined lifecycle governance. How carefully risk is handled must grow with the system's impact, with how much depends on it, and with how hard its effects are to undo.
-- **The right itself:** Sentients have the right to have systems looked after in ways that keep safety, epistemic integrity, and the right to challenge intact for as long as the system is in use.
-- **Duties scale with the system's class:** A system's class decides how much of this Article applies to it. The full duties for each class are in the table at [Subcore 8-A §7.6](subcore_08.010_system_classification.md#76-scaled-duties-intensity) (*§8.6 Scaled-duties intensity*).
-  - **Class A, Class B, and Class C** — systems that survival, critical services, or large-scale coordination depend on: full lifecycle discipline. That means separate environments, written rules for moving changes between them, releases in stages, and tested ways to undo. Changes move deliberately.
-  - **Class L** — local, limited-impact systems that participants can leave without serious loss, such as a community game or a club's scheduling tool: light but real discipline. Operators may change rules, content, settings, and code often, even daily, without a full chain of separate environments. In return, they must tell participants about changes that matter to them, keep a way to reverse or fix a bad change quickly, and protect what participants have built up in the system.
-  - **Class P** — private, contained systems, and ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality): the full lifecycle chain (separate environments, written promotion rules, staged release) is guidance while Class P holds. The right in this Article and every Constitutional Constraint still bind. For a contained or experimental system, **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) governs the lighter track.
-  - **Class uncertain:** In short, treat the system as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
-
-  The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-
-**No narrowing:** [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
-
-**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
-
-**Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Innovation and experimentation:** Read with **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) for the lighter **Class P** track.
-
-</details>
-
-#### Article XXI-A: Lifecycle Governance and Environment Separation
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
-  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-
-</details>
-
-<br>
-
-*In plain terms: the more a system matters, the more strictly the versions being built, tested, and used for real must be kept apart. For the most important systems, that means a full chain of separate environments. For small local systems, it means enough separation that a bad change cannot wreck what participants have in the system. Either way, nothing running outside the live version may be used to slip past its safeguards.*
-
-This Article sets out the floor for environment integrity:
-
-- **Class A, Class B, and Class C systems — full separation:** These systems, as classified under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must run in separate environments — for example:
-  - development;
-  - testing;
-  - staging;
-  - live use ("production"); and
-  - pilots, where appropriate.
-
-  Those environments must have:
-  - written rules for how a change moves from one environment to the next;
-  - real isolation between environments; and
-  - controls so that nothing running outside the live environment can get around the live environment's safeguards.
-- **Class L systems — proportionate separation:** A Class L system does not need a full chain of separate environments. Its operators may build, test, and change it in place, including frequent changes to rules, content, settings, and code. But they must:
-  - check each change enough, before or as it goes live, to catch harm to participants that could reasonably be foreseen;
-  - keep participants' data, identities, and anything of value they hold in the system safe from damage by a bad or experimental change — for example, by keeping backups that can be restored; and
-  - not use a test or experimental version to get around safeguards that apply to the live system.
-- **Class P systems:** Valid **Class P** systems follow **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) while they stay contained.
-
-#### Article XXI-B: Progressive Deployment and Reversibility
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-
-</details>
-
-<br>
-
-*In plain terms: important systems must release changes in stages, write down each step, and keep a way to undo them. Small local systems may change often and all at once, as long as participants are told, bad changes can be reversed quickly, and participants do not lose what they have built up without warning. Where a full undo is not possible, there must be a plan to contain the harm or make up for it.*
-
-This Article sets out the floors for progressive deployment and reversibility:
-
-- **Releases in recorded stages (Class A, Class B, and Class C):** A change that widens a system's impact, or makes more depend on it, must move forward in stages. Each step must be justified and written down.
-  - The steps must follow **[CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**.
-  - They must include a way to roll back and contain the change wherever that is feasible.
-- **Frequent changes (Class L):** A Class L system may release changes often — even daily — and need not roll them out in stages, as long as:
-  - participants are told about changes that materially affect them — to what they can do, what they hold, or the rules they play or work under — no later than when the change takes effect (a public change log is usually enough);
-  - a bad change can be reversed or fixed quickly;
-  - a change does not take away something participants have earned or built up — such as progress, standing, items of value, or reputation — without notice and a way to raise a dispute; and
-  - a change that would push the system's effects beyond its bounded scope, or make participants depend on it in ways that are hard to walk away from, triggers re-evaluation of its class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*). Until that review is done, the change follows the rules for the higher class.
-- **Ways to undo (all classes):** Systems must have ways to undo harm, in proportion to how much harm they could do. These include:
-  - rolling back;
-  - containing; and
-  - restoring or compensating for what was lost, where a full rollback is not feasible.
-
-  For a Class L system, keeping the previous version, or a backup that can be restored, is often enough.
-- **When a release could make repair impossible (all classes):** If a release would make it impossible to restore the Constitution's foundational requirements, fitting precautions apply, and the reasons must be open to those with a stake in the decision, under **Chapters Two and Three**.
-
-#### Article XXI-C: Misclassification and Evasion Consequences
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
-  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
-- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-
-</details>
-
-<br>
-
-*In plain terms: a system cannot call itself "experimental," **Class P**, **Class L**, or "low-impact" to dodge its duties while it is actually affecting the outside world more than that label allows.*
-
-This Article sets out the consequences of misclassification and evasion:
-
-- **No hiding behind a label:** No system may claim lighter duties for how it is built, tested, or released while it has an undisclosed or significant effect on the outside world.
-  - This includes keeping a system in **Class L** so it can change quickly when its reach, or how much participants depend on it, already fits **Class C** or higher.
-- **What that breaks:**
-  - the rules on honest information in **Article XIX** (*Info-Sphere Integrity*); and
-  - where evidence that should be visible is involved, the rules on auditability in **Article XX-A** (*Auditability and Observable Evidence*).
-- **What follows:** Such conduct can lead to:
-  - an audit under **Article XX-A** (*Auditability and Observable Evidence*);
-  - review of the system's standing under **Article XXIII-A** (*Standing Distinction*); and
-  - conflict resolution under **Article XXIV-A** (*Justice Objective and Scope*).
-
-<a id="article-xxi-sandboxed-innovation-experimentation-and-creative-freedom"></a>
 
 ### Article XXII: Innovation, Experimentation, and Creative Freedom
 
@@ -1556,8 +1558,8 @@ This Article sets out the consequences of misclassification and evasion:
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with:
   - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' rights that sit alongside the copyright-like rules in **Article XXII-E** (*Creative and Expressive Works*);
-  - [Article XX](#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
-  - [Article XXI](#article-xxi-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
+  - [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
+  - [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
   - [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
@@ -1589,14 +1591,14 @@ This Article covers innovation, experimentation, and creative freedom:
   - **Participation:** Sentients can choose whether to join experiments, can reuse and challenge what comes out of them, and can ask for reassessment when a sandbox system starts to matter outside its stated boundaries.
   - **Oversight:** Experimental status, containment boundaries, and the move to higher obligations must be disclosed and watched. Reward and exclusivity claims must be open to review. How much of this is needed grows with the system's class, with how much depends on it, and with its effects on coordination.
   - **Accountability:** Innovators and operators must answer for leaking uncontained risk onto others, enrolling sentients without real choice, delaying the move to full obligations, or using rewards to suppress repair, safety work, interoperability, research, education, or migration.
-  - **Timeliness:** The move to the lifecycle requirements of **Article XXI** (*System Lifecycle, Environments, and Reversibility*), and the reassessment of exclusive rights, must happen before delay or lock-in puts higher obligations, broad access, or remedy out of reach in practice.
+  - **Timeliness:** The move to the lifecycle requirements of **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and the reassessment of exclusive rights, must happen before delay or lock-in puts higher obligations, broad access, or remedy out of reach in practice.
 
 **No narrowing:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
 <details open>
 <summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
 
-- **Science publication:** Rules for publishing, reviewing, replicating, and correcting scientific work are in [Article XIX-D](#article-xix-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), as part of Info-Sphere Integrity.
+- **Science publication:** Rules for publishing, reviewing, replicating, and correcting scientific work are in [Article XX-D](#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), as part of Info-Sphere Integrity.
 
 </details>
 
@@ -1696,7 +1698,7 @@ This Article sets out the containment, disclosure, opt-in, and rollback floors f
 This Article sets out when a sandboxed system moves to higher obligations:
 
 - **Step-up to higher obligations:** When impact, dependency, irreversibility, or integration with shared systems grows, systems must step up transparently and without opportunistic delay.
-  - The step-up must move toward the full requirements of **Article XXI-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345 §7** (*Non-Experimental Systems*).
+  - The step-up must move toward the full requirements of **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345 §7** (*Non-Experimental Systems*).
   - Interim safeguards proportionate to current risk apply during the step-up.
   - Sandbox treatment may not continue for functions whose real-world effects materially exceed sandbox conditions.
   - The step-up must be completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P), taking the more critical of the class the system holds and any class a challenger or forum shows on a prima facie basis, or **14 days**, the Tier B outer bound, where the system holds no class, where its class is disputed, or where it has outgrown the class it holds ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*)).
@@ -1800,7 +1802,7 @@ This Article sets out copyright-like protection for creative and expressive work
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXII-D](#article-xxii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test; [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in; [Article XXI](#article-xxi-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where an invention becomes part of a deployed system.
+- Read with: [Article XXII-D](#article-xxii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test; [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in; [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where an invention becomes part of a deployed system.
 </details>
 
 <details>
@@ -1820,7 +1822,7 @@ This Article sets out the rules for rewarding inventions, processes, and functio
 
 **Disclosure, term, and fee:**
 
-- **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** and **Article XXI-A** (*Lifecycle Governance and Environment Separation*).
+- **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
   - Public disclosure means the first non-confidential release of that description to the public.
   - An invention kept secret earns no exclusion right under this Article.
 - **Two-phase term:** Exclusion over a functional work runs in two phases, both counted from public disclosure.

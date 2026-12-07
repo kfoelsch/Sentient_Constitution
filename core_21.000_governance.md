@@ -36,7 +36,7 @@ Chapter Twenty-One is the constitutional owner of **constitutional-contract legi
 
 *In plain terms: this chapter states the constitutional contract for governing power — what must be true for rule-making to count as legitimate and stewardship to count as constitutional. The minimum bar lives here; most operating detail lives in implementation layers.*
 
-**Purpose:** Chapter Twenty-One states the Constitutional Contract Layer: what must be true for governing power to count as legitimate, and for stewardship to count as constitutional. It defines who may govern, what permits governing power, and what stewardship character must be maintained. The minimum bar lives here.
+**Purpose:** Chapter Twenty-One states the Constitutional Contract Layer. It defines who may govern, what permits governing power, and what stewardship character must be maintained.
 
 **Role:** The chapter sets constitutional requirements for governing authority itself, not full operating detail:
 
@@ -222,7 +222,7 @@ Any legitimacy mechanism that purports to authorize governing authority must, at
         - **Article XI-B** (*Ordinary Expression*);
         - **Article XI-E** (*Press and Journalistic Activity*);
         - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*);
-        - **Article XVIII-A** (*Protected Activity*).
+        - **Article XXI-A** (*Protected Activity*).
 3. **Peaceful-succession guarantee** — the mechanism must say how power is handed to someone new or renewed for those who hold it, and that handover must happen on the terms the mechanism states. Blocking the handover, or making it materially harder, counts as a failure of the mechanism, to be challenged and corrected under the **Failure and Correction** rule of [§3.1.4 Contestation, Correction, and Pluralism](#314-contestation-correction-and-pluralism).
 
 <a id="324-selection-funding-boundaries"></a>

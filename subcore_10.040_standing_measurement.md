@@ -512,20 +512,20 @@ flowchart TB
     G --> Q
     Q -->|Yes| Y
     Q -->|No| N
-    style PRE fill:none,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
-    style P1 fill:none,stroke:#64748b,color:#ffffff
-    style P2 fill:none,stroke:#64748b,color:#ffffff
-    style P3 fill:none,stroke:#64748b,color:#ffffff
-    style Dm fill:none,stroke:#64748b,color:#ffffff
-    style K fill:none,stroke:#64748b,color:#ffffff
-    style E fill:none,stroke:#db2777,color:#ffffff
-    style A fill:none,stroke:#db2777,color:#ffffff
-    style M fill:none,stroke:#ea580c,color:#ffffff
-    style D fill:none,stroke:#db2777,color:#ffffff
-    style G fill:none,stroke:#ea580c,color:#ffffff
-    style Q fill:none,stroke:#ea580c,color:#ffffff
-    style Y fill:none,stroke:#64748b,color:#ffffff
-    style N fill:none,stroke:#64748b,color:#ffffff
+    style PRE fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Dm fill:#1e293b,stroke:#64748b,color:#ffffff
+    style K fill:#1e293b,stroke:#64748b,color:#ffffff
+    style E fill:#1e293b,stroke:#db2777,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style M fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D fill:#1e293b,stroke:#db2777,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Y fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 Apply **Proportionality** to estimate integrated LEQU impact from depth, sentient scope, vulnerability, duration, durability or irreversibility, reach, and constitutional criticality. These dimensions shape the LEQU estimate; they are not independent slot bonuses.

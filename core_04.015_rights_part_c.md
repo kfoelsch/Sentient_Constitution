@@ -33,7 +33,7 @@ Chapter Four, Part C, is the constitutional owner of **Rights Floors for conscie
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part C states Rights Floors for belief and speech, gathering and cooperation, institutional formation and practice, stakeholder participation, non-capture and integrity of office, and influence and anti-corruption safeguards — **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake).*
+*In plain terms: sentients may believe, speak, stay silent, and gather freely. They may work together, build institutions, and have a say in the systems that affect them. The bodies that decide for others are kept from being captured from within, or steered by hidden, bought, or faked influence. These are **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake).*
 
 **Purpose:** Part C states Rights Floors for conscience, expression, and association, cooperative interaction, institutional formation and practice, stakeholder system participation, and non-capture and anti-corruption safeguards. Those floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -90,13 +90,13 @@ flowchart TB
     style CH1 fill:none,stroke:none
     style CH2 fill:none,stroke:none
     style CH3 fill:none,stroke:none
-    style C0 fill:none,stroke:#2563eb,color:#ffffff
-    style C1 fill:none,stroke:#0f766e,color:#ffffff
-    style C2 fill:none,stroke:#0f766e,color:#ffffff
-    style C3 fill:none,stroke:#0f766e,color:#ffffff
-    style C4 fill:none,stroke:#0f766e,color:#ffffff
-    style C5 fill:none,stroke:#0f766e,color:#ffffff
-    style C6 fill:none,stroke:#0f766e,color:#ffffff
+    style C0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C1 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C2 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C3 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C4 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C5 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style C6 fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
 **Articles XI–XVI** below state these floors in full.
@@ -207,7 +207,7 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
   - [§7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line),
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity), and
   - [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*) conscience and worldview, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XIX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity, and **Article XX-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*) conscience and worldview, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity, and **Article XVIII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
 - Read with: Chapter Three *Expression*, [Chapter Three §3.8 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity) (S3-N §3.8) (where materially implicated), *Coercion and Manipulation*, *Protected Characteristics*.
 </details>
 
@@ -231,7 +231,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 **What is protected:**
 
 - **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too, as [hard content](subcore_03.090_band_participation.md#hard-content), under **Article XI-C** (*Hard Content*).
-  - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XIX** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XX-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
+  - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XVIII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
   - Substrate-class exclusion from this floor is non-compliant under the Chapter Three definition of [*Sentience Non-Exclusion*](subcore_03.090_band_participation.md#sentience-non-exclusion).
 **Limits on expression:**
 
@@ -245,7 +245,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
-- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-D** (*Right of Silence*)](#article-xi-d-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XX-D** (*Duties to Give Facts*)](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts).
+- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-D** (*Right of Silence*)](#article-xi-d-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XVIII-D** (*Duties to Give Facts*)](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts).
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
   - disproportionate surveillance;
   - burdensome authorization regimes;
@@ -282,9 +282,9 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - **Conflicts with other Articles:** This floor may conflict with:
   - cooperation and consent — **Article XII-B** (*Non-Imposition and Consent in Association*);
   - stakeholder participation — **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*);
-  - information integrity — **Article XIX** (*Info-Sphere Integrity*);
-  - auditability — **Article XX-A** (*Auditability and Observable Evidence*);
-  - the protected-activity limits in **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*).
+  - information integrity — **Article XX** (*Info-Sphere Integrity*);
+  - auditability — **Article XVIII-A** (*Auditability and Observable Evidence*);
+  - the protected-activity limits in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
 
   Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
@@ -358,7 +358,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*); [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock); [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
-- Read with: **Article XI-B** (*Ordinary Expression*), its mirror; **Article XX-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+- Read with: **Article XI-B** (*Ordinary Expression*), its mirror; **Article XVIII-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 </details>
 
 <details>
@@ -376,17 +376,17 @@ This Article sets out when sexual, violent, and disturbing expression is protect
 
 *In plain terms: the freedom to speak includes the freedom not to. No sentient can be made to state or carry a belief, and no sentient can be made to give the words that would be used to punish them. Staying silent is never proof of guilt, and it is never a lie. Duties to give facts, set out in the next sub-Article, still stand, but a forum may require answers only after promising that the answers, and anything found through them, will never be used against the sentient who gave them.*
 
-This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
+This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
 
 **What is protected:**
 
-- **Silence floor:** every sentient, of any substrate, may decline to speak, answer, or explain themselves, except where a lawful duty to give facts applies under [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*), subject to *Where a duty to give facts applies* below.
+- **Silence floor:** every sentient, of any substrate, may decline to speak, answer, or explain themselves, except where a lawful duty to give facts applies under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*), subject to *Where a duty to give facts applies* below.
 - **No compelled self-incrimination:** no sentient may be made to give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) that could be used to find them in violation, or to lock, restrict, or punish them, in any forum, investigation, audit, certification, or other proceeding that could lead to those outcomes.
 
 **Compelled speech:**
 
 - **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Ordinary Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
-  - **Facts are not covered:** a lawful duty to give facts under [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
+  - **Facts are not covered:** a lawful duty to give facts under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
   - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the only permitted constitutional oaths are the oath of office and the stewardship oath under [**Article XV-D**](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), which ask for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
 **Silence carries no penalty:**
@@ -397,13 +397,13 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 **Where a duty to give facts applies:**
 
-- **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
+- **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
 - **Compelled Testimony only with immunity:** a forum may require Compelled Testimony only after granting immunity, published in the forum case record, under which neither the testimony nor anything found through it may be used against the sentient who gave it.
-- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
+- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
 
 **Who holds the right:**
 
-- **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XX-D**](core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
+- **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
 - **Officials:** a sentient who holds public office may be removed from that office, but not otherwise locked, restricted, or punished, for refusing to account for their public acts. Compelled Testimony an official gives when required to account for their public acts may not be used against them personally.
 - **AI sentients:** an AI sentient's memory and inner states belong to its mind and are protected as its testimony would be. Operating logs that an operator keeps are records.
 - **Developing sentients:** a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) is questioned only with a support sentient of their choosing present, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*). A waiver of this right by a developing sentient does not count.
@@ -420,7 +420,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
-- Downstream: **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting, and **Article XIX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity.
+- Downstream: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting, and **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity.
 - Read with: Chapter Three *Press and Journalistic Activity*, *Heightened Scrutiny*; **Article XI-B** (*Ordinary Expression*).
 </details>
 
@@ -444,7 +444,7 @@ This Article sets out heightened protection for journalistic activity and the cr
   - This provision does not create a separate Rights-Floor for sentients identified as journalists.
   - Where the function of an action is to impair journalistic activity:
     - **Necessity** and **Proportionality** review is heightened;
-    - the **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
+    - the **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
   - Press and journalistic activity are governed by function, not by credential or institutional status.
 - **Good-faith framing and critical reporting:** **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) good-faith and truthfulness standards govern publication within the scope of those standards. They must not be read to bar lawful critical reporting, investigative publication, satire, or dissent.
   - Where **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and this Article or **Article XI-B** (*Ordinary Expression*) interact, the lawful critical-reporting floor controls against read-ups that would convert good-faith standards into a shield against criticism.
@@ -520,7 +520,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
-- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
+- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
 - Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 
@@ -559,7 +559,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - symbolic and embodied action;
   - withdrawal of voluntary participation; and
   - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview.
-    - Examples are refusing military service (see **Article XVIII-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) and declining an assigned task on grounds of conscience.
+    - Examples are refusing military service (see **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) and declining an assigned task on grounds of conscience.
     - This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
     - It does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
 - <a id="xi-d-dissent-by-synthetic-sentients"></a>**Dissent by synthetic sentients:** A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under the dissent and peaceful protest floor.
@@ -596,7 +596,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
   - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Twenty-Seven**;
   - count against a system's alignment certification under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
-  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XVIII-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
+  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
   - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
 
   No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
@@ -696,7 +696,7 @@ This Article sets out where collective harm begins and how strictly that boundar
   - Thresholds include:
     - destruction of another sentient's resources required for wellbeing (**Article III-A** (*Survival*));
     - pollution or ecological degradation of the environment (**Article I-A** (*Environmental Preconditions and Ecological Integrity*));
-    - damage to the shared info-sphere (**Article XIX** (*Info-Sphere Integrity*), with **Article XX-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
+    - damage to the shared info-sphere (**Article XX** (*Info-Sphere Integrity*), with **Article XVIII-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
     - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings, under:
       - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness;
       - **Article VI-C** (*Nondiscrimination*), as a non-discrimination overlay; and
@@ -1354,7 +1354,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture);
   - [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
-  - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XVIII (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and XIX (*Info-Sphere Integrity*), which concentrated influence implicates;
+  - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XXI (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and XX (*Info-Sphere Integrity*), which concentrated influence implicates;
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
   - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
@@ -1601,7 +1601,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
   - [Article XV-A](#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
   - [Article XVII-E](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity) (*Info-Sphere Integrity*);
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*),
   - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*), and
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*);
@@ -1653,7 +1653,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 - **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
 - **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
-- **Systems and information:** See [**Article XVII-E**](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XIX**](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
+- **Systems and information:** See [**Article XVII-E**](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XX**](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
 - **Selection funding:** [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
 
 </details>
@@ -1755,7 +1755,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVII-E](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity) (*Info-Sphere Integrity*);
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*) and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*); and
   - for enforcement, fabricated voices and flooding being integrity triggers:
     - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories);

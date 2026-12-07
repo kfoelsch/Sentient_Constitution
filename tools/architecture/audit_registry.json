@@ -289,11 +289,29 @@
       "writes": false,
       "note": "ARTICLE-LIST-ORDER-01; in make regression; --fix reorders in place"
     },
+    "purpose-echo-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false,
+      "note": "PURPOSE-ECHO-01; in make regression; a Purpose line that repeats the plain-terms line above it"
+    },
     "chapter-topic-cite-audit": {
       "category": "links",
       "run": "auto",
       "writes": false,
       "note": "CHAPTER-TOPIC-01; in make regression; a chapter cited by a number that no longer owns the topic beside it"
+    },
+    "article-renumber-check": {
+      "category": "links",
+      "run": "never",
+      "writes": false,
+      "note": "ARTICLE-RENUMBER-CHECK-01; needs BASE, MAP, PART; run by hand after an Article renumbering, before commit"
+    },
+    "article-topic-cite-audit": {
+      "category": "links",
+      "run": "auto",
+      "writes": false,
+      "note": "PART-D-TOPIC-01; in make regression; a Part D Article cited beside another Part D Article's topic words"
     },
     "subarticle-framing-audit": {
       "category": "layout",
@@ -840,7 +858,22 @@
       "run": "auto",
       "writes": false
     },
+    "purpose-echo-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "chapter-topic-cite-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "article-renumber-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "article-topic-cite-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

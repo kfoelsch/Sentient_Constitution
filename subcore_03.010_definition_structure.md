@@ -98,7 +98,7 @@ A rule is only as strong as the words it uses. If a term like *safety* or *fair 
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
 - Chapter Four Articles:
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXVII-A](core_04.030_rights_part_e.md#article-xxvii-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
 ### 3. Definition Components and Joint Satisfaction

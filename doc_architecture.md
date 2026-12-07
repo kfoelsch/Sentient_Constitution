@@ -258,7 +258,7 @@ Keep constitutional concept + O/M/A/C boundary only; cite owner homes for instit
 | MD-SECTION-LEAD-01 | A section's first body line (after widgets, spacers, callouts, and `*In plain terms*` gloss) is lead-in prose, not a bare list item. Container sections whose first content is a child heading are out of scope. **Carve-out:** Chapter Three definition files (`core_05.*.md`), whose entries open with O / E / C bullets by design. Blocking (`make regression`). | `make section-bullet-lead-audit` |
 | MD-SUBSECTION-ONE-01 | A numbered section or subsection may have exactly one numbered subsection. Do not add a second subsection, split the content, or fold the single child into its parent only to avoid a lone child. The numbered heading earns its place when other text cites that part, or when it holds a self-contained block (a table or checklist) that the parent points to. No audit flags a lone child; 16 exist across 10 `core_*` files as of the 357th move. | Manual (editorial convention; nothing in `make regression` checks it) |
 | VIS-CHART-READABILITY-01 | Mermaid chart boxes with a title and explanatory content use `<br/><br/>` between the title and content for a blank visual line. | Manual (see **Chart readability standard** below) |
-| VIS-CHART-THEME-02 | Reader-facing Mermaid nodes use transparent fills, white labels, and the shared semantic-outline palette; do not rely on renderer-default label colors. | Manual (see **Chart color and theme standard** below) |
+| VIS-CHART-THEME-02 | Reader-facing Mermaid nodes use dark slate fills (`#1e293b`), white labels (`#ffffff`), and the shared semantic-outline palette (with `#0f172a` fills on styled subgraph containers); do not use transparent fills (`fill:none`) with white labels or rely on renderer-default label colors. | Manual (see **Chart color and theme standard** below) |
 | VIS-CHART-SYNC-03 | When an Article or subarticle is renumbered, renamed, added, moved, split, or removed, update every reader-facing Mermaid chart that lists it so numbers, titles, and bullets match the current headings. | Manual (see **Chart sync on renumbering (VIS-CHART-SYNC-03)**) |
 | VIS-CHART-ORIENT-04 | Mermaid flowcharts flow top to bottom (`flowchart TB`); a left-to-right, right-to-left, or bottom-up chart needs a stated exception. | `make chart-orientation-audit` (in `make regression`) |
 | VIS-CHART-CENTER-05 | Mermaid flowcharts keep boxes horizontally centered on one another: a node sits centered under its parent, or under the midpoint of its parents; a node that fans out to a row of siblings is centered over the row; a node that the row converges on is centered under it. Exceptions need a stated reason. | Manual (see **Chart centering standard** below) |
@@ -344,7 +344,7 @@ Mermaid chart boxes that contain a title and explanatory content must separate t
 
 ### Chart color and theme standard (VIS-CHART-THEME-02)
 
-Reader-facing Mermaid diagrams use **unfilled nodes with white text and explicit colored outlines**. Do not rely on a renderer's default text color: theme defaults can produce white text over a pale fill or black text over a dark canvas.
+Reader-facing Mermaid diagrams use **dark slate fills (`#1e293b`) with white text (`#ffffff`) and explicit colored outlines**. Do not use `fill:none` with white labels (which disappears on light-mode canvases) and do not rely on a renderer's default text color (which can produce white text over a pale fill or black text over a dark canvas).
 
 **Shared semantic-outline palette:**
 
@@ -356,19 +356,24 @@ Reader-facing Mermaid diagrams use **unfilled nodes with white text and explicit
 - **Standing / accountability finding / misconduct** — rose `#db2777`
 - **Effect / remedy / restoration / constitutional change** — purple `#9333ea`
 
-Assign a node by its primary role in the diagram. Color is a reusable visual cue, not a claim of authority, severity, sequence, or normative priority; relationship labels and nearby prose continue to carry that meaning. Nodes without a clear semantic role use slate. Subgraph containers remain unfilled and unstyled unless their boundary itself needs explanation.
+Assign a node by its primary role in the diagram. Color is a reusable visual cue, not a claim of authority, severity, sequence, or normative priority; relationship labels and nearby prose continue to carry that meaning. Nodes without a clear semantic role use slate.
 
-Use an explicit style on every colored node, with `fill:none`, `color:#ffffff`, and the palette's outline color. Example:
+- **Regular nodes:** use `fill:#1e293b`, `color:#ffffff`, and the palette's outline color (`stroke:<hex>`).
+- **Standalone borderless header nodes** (nodes with `stroke:none` and visible text): use `fill:#1e293b,stroke:none,color:#ffffff`.
+- **Styled subgraph containers** (subgraphs with a visible white title): use `fill:#0f172a`, `color:#ffffff`, and the outline color, so nested `#1e293b` nodes stand out cleanly and any nested borderless row-label subgraphs keep readable white text on `#0f172a`.
+- **Unstyled layout-only subgraphs** (blank titles used only for alignment): remain `fill:none,stroke:none` with no `color` declaration.
+
+Example:
 
 ```mermaid
 flowchart TB
     A["Source record"] --> B["Review route"] --> C["Named effect"]
-    style A fill:none,stroke:#2563eb,color:#ffffff
-    style B fill:none,stroke:#ea580c,color:#ffffff
-    style C fill:none,stroke:#9333ea,color:#ffffff
+    style A fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style B fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-Before publishing a diagram to a different rendering surface, visually confirm that its canvas is dark enough for white labels; if it is not, choose an explicitly contrasting label/fill pair rather than depending on theme defaults.
+Explicit dark fills paired with `#ffffff` labels maintain high contrast across both light-mode and dark-mode viewers (GitHub, VS Code, GitHub Pages, and static exports) without depending on canvas color or theme defaults.
 
 ### Chart orientation standard (VIS-CHART-ORIENT-04)
 
@@ -390,7 +395,7 @@ A chart that is merely easier to draw another way is not an exception.
 - Use an invisible link (`a ~~~ b ~~~ c`) to force nodes into one row when the renderer wraps them.
 - To center a node when a long link pulls the layout to one side, see **Chart centering standard (VIS-CHART-CENTER-05)** below.
 
-**Scope.** This standard covers flowcharts, the only Mermaid type the corpus uses. It sits beside **VIS-CHART-READABILITY-01** (title and content spacing) and **VIS-CHART-THEME-02** (unfilled nodes, white labels, palette outlines), **VIS-CHART-CENTER-05** (horizontal centering), **VIS-CHART-CROSSING-06** (no crossing links), **VIS-CHART-EXTERNAL-07** (outside processes), and **VIS-CHART-SYMBOLS-08** (standard flowchart symbols); a chart meets all seven.
+**Scope.** This standard covers flowcharts, the only Mermaid type the corpus uses. It sits beside **VIS-CHART-READABILITY-01** (title and content spacing) and **VIS-CHART-THEME-02** (dark slate node fills, white labels, palette outlines), **VIS-CHART-CENTER-05** (horizontal centering), **VIS-CHART-CROSSING-06** (no crossing links), **VIS-CHART-EXTERNAL-07** (outside processes), and **VIS-CHART-SYMBOLS-08** (standard flowchart symbols); a chart meets all seven.
 
 **Check.** `make chart-orientation-audit` scans the full chart-bearing corpus scope. For an allowed non-default direction, put a reason-bearing Mermaid comment immediately after the direction line: `%% VIS-CHART-ORIENT-04 exception: side-by-side comparison`. The audit checks that the exception is stated; the reason must still fit one of the accepted cases above.
 
@@ -898,6 +903,19 @@ Mermaid chart labels are plain text, so link and anchor audits do not catch a ch
 
 Gate: manual. Charts must also keep **VIS-CHART-READABILITY-01** and **VIS-CHART-THEME-02**.
 
+### Checking a renumbering against its base (ARTICLE-RENUMBER-CHECK-01)
+
+A move that renumbers or reorders Articles follows [the Article renumbering procedure](project/plans/article_renumbering_procedure.md). Before it is committed, `make article-renumber-check BASE=<commit> MAP=<old=new,…> PART=<Rights file>` must pass. It checks the working tree against the commit the move started from:
+
+- **Permutation:** in every changed file, the count of each Article numeral is an exact permutation of its count at base (ranges expanded).
+- **Verbatim blocks:** each moved Article block is unchanged apart from its numbers.
+- **Untouched files:** translations and the archive are unchanged, and dated history changes only in link targets, retargeted by heading title.
+- **Anchors and companions:** every Article anchor resolves, and no plain-language companion is renamed or renumbered unless it belonged to its Article at base.
+
+Pass a file changed on purpose with `--allow` and name it in the move log.
+
+Gate: by hand during the move, because the check needs the base commit. Its tests run in `make regression` (`make article-renumber-check-test`).
+
 ### Chapter Eight process order (CH9-PROCESS-ORDER-01)
 
 **Decision (2026-10-07, before the pre-release announcement).** The sections of system alignment certification are numbered in the order the certification work is done, in six phases (five when first reordered; the Record phase was moved after Decide and an Operate phase added the same day; a third move on 2026-10-08 changed what sits in Frame and Operate). The numbers were moved before the announcement, not after, because once outside readers cite sections, a renumbering costs every citation (NAV-PRE-RELEASE-FRAGMENT-01 forbids redirect anchors, so a later move could not be softened). Only order, labels, and links changed. No obligation was added, dropped, or reworded; a clause-level inventory (`tools/obligation_inventory_diff.py`) shows the same clauses before and after. The work was first one chapter in Parts A, B, and C. Since the final chapter structure (the 492nd move) the three Parts are **Chapter Eight**, **Chapter Nine**, and **Chapter Ten**, and each chapter numbers its sections from §1. Section numbers below are as of 2026-11-14.
@@ -1302,19 +1320,19 @@ flowchart TB
   end
   sc --> cjs --> impl
   sc --> impl
-  style C1 fill:none,stroke:#2563eb,color:#ffffff
-  style C5 fill:none,stroke:#2563eb,color:#ffffff
-  style C6 fill:none,stroke:#2563eb,color:#ffffff
-  style C6B fill:none,stroke:#2563eb,color:#ffffff
-  style C7 fill:none,stroke:#16a34a,color:#ffffff
-  style C8 fill:none,stroke:#db2777,color:#ffffff
-  style C9 fill:none,stroke:#9333ea,color:#ffffff
-  style C10 fill:none,stroke:#db2777,color:#ffffff
-  style C11 fill:none,stroke:#ea580c,color:#ffffff
-  style C16 fill:none,stroke:#9333ea,color:#ffffff
-  style R fill:none,stroke:#2563eb,color:#ffffff
-  style P fill:none,stroke:#16a34a,color:#ffffff
-  style OPS fill:none,stroke:#16a34a,color:#ffffff
+  style C1 fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C5 fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C6 fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C6B fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style C7 fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style C8 fill:#1e293b,stroke:#db2777,color:#ffffff
+  style C9 fill:#1e293b,stroke:#9333ea,color:#ffffff
+  style C10 fill:#1e293b,stroke:#db2777,color:#ffffff
+  style C11 fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style C16 fill:#1e293b,stroke:#9333ea,color:#ffffff
+  style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+  style P fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style OPS fill:#1e293b,stroke:#16a34a,color:#ffffff
 ```
 
 ---
@@ -2602,5 +2620,66 @@ Committed on `work`.
 - **Regression scenario:** RS-INTEG-004 adds a former mayor writing about their own farm, who files nothing but is named.
 - **Choices made in drafting, for the custodian to confirm:** the three institution thresholds (100, 50, 50 times the median local yearly wage) and counting institutions under common control; that candidates and former holders of a Primary Role or covered-body seat are public figures; that the 24-hour pre-vote variant of the register entry period does not apply. **Confirmed** by the custodian on 2026-12-06 ("Confirmed. Thank you").
 - Committed on `work`.
+
+**One thousand three hundred and forty-first move (Purpose lines that repeated their plain-terms lines: Chapter Four Parts B to F, Chapter Six, Chapter Twenty-One, and CJS-3.115; new audit PURPOSE-ECHO-01; 2026-12-06; wording and audit, no change in meaning).** Decision (custodian, in session: "In chapter 4, part D, this looks very redundant … Please fix"; the coordinating session asked that the other Part and chapter intros be checked and fixed the same way, with an audit if the pattern was common). **Effect on a rule:** a new blocking audit rule, PURPOSE-ECHO-01; no duty, authority, threshold, clock, or scope changes. What changed:
+
+- **Chapter Four Part D:** the plain-terms line and the Purpose both listed the six topics of Articles XVII to XXII, which the Part scope list below lists again. The plain-terms line now says in plain words what the Part protects, and the Purpose says what its floors are for, from a system's design to its retirement.
+- **Parts B and C:** the plain-terms lines no longer repeat the Purpose's list of topics; they say in plain words what the Articles protect. The Purposes, with their Aims and Tetrad lists, are unchanged.
+- **Parts E and F:** the plain-terms lines say in plain words what the Articles protect; the Purposes now say what the Parts are for (E: status, remedies, and ways out that do not depend on the goodwill of those with power, and fair review of the Constitution's meaning; F: keeping the constitutional order correctable over time). Part F's plain-terms line no longer calls Article XXX "conflict resolution"; its title is *Timely Retrospective Review and Restorative Alignment*.
+- **Chapter Six:** the Purpose no longer repeats the plain-terms sentence that whoever seeks an outcome cannot also check it, keep its record, or decide the challenge (the seat rules of §3 state it); it keeps the four seats.
+- **Chapter Twenty-One:** the Purpose no longer repeats "what must be true for governing power to count as legitimate … The minimum bar lives here" from the plain-terms line.
+- **CJS-3.115:** the Purpose now says what the shared audit process is for rather than restating the plain-terms line.
+- **Audit:** `tools/purpose_echo_audit.py` (PURPOSE-ECHO-01, `make purpose-echo-audit`, in `make regression`) flags a **Purpose:** line where at least 60% of its content words (eight or more) appear in the *In plain terms* line within six lines above it; three tests; registered in the audit, scope, and rule registries. It found the eight lines above before the fix and none after.
+- Committed on `work`.
+
+**One thousand three hundred and forty-second move (Chapter Four Parts B to F: plain-terms lines split into short sentences; 2026-12-06; wording only, no change in meaning).** Decision (custodian, in session, on Part D's plain-terms line from move 1341: "Content good. Run on sentence bad. Fix please"). Part D's line is split into short sentences. Parts B, C, E, and F had the same long, chained sentences from move 1341 and are split the same way, each ending "These are Articles … ." No duty, authority, threshold, clock, or scope changes.
+- Committed on `work`.
+
+**One thousand three hundred and forty-third move (plan to reorder the Articles of Chapter Four Part D; 2026-12-06; plan only, nothing migrated).** Decision (custodian, in session, on the coordinating session's proposed order for Part D: "I like your first suggestion better. Please make a detailed plan for migration, using our previous tools, but don't migrate anything yet."). The plan is [project/plans/part_d_article_reorder_plan_2026-12-06.md](project/plans/part_d_article_reorder_plan_2026-12-06.md): new order XVII Reliable and Trustworthy Systems, XVIII Audit (was XX), XIX Lifecycle (was XXI), XX Info-Sphere (was XIX), XXI Security and Force (was XVIII), XXII Innovation; the full sub-Article and anchor mapping; counts (944 cites and 407 anchors outside translations, in about 140 files; 8,650 translation cites left as they are); the move-1319 method made into a committed one-off script; a single-pass renumbering so the cycle cannot double-apply; the verification audits and a temporary topic check; risks, rollback, and a split into two moves. No corpus text, numbering, or rule changes.
+- Committed on `work`.
+
+**One thousand three hundred and forty-fourth move (Part D reorder plan finalized; 2026-12-06; plan only, nothing migrated).** Decision (custodian, in session: "Yes to 1 through 3. Please finalize"). The plan of move 1343 is marked final and records three decisions: the order (Innovation stays last as XXII), the exact added Purpose clause, and the topic check as a standing audit, PART-D-TOPIC-01 (`make article-topic-cite-audit`, in `make regression`, built in the migration move). The timing of the migration is still open. No corpus text, numbering, or rule changes.
+- Committed on `work`.
+
+**One thousand three hundred and forty-fifth move (Chapter Four Part D Articles reordered and renumbered; 2026-12-06; structural renumbering, no change in meaning; uncommitted).** Decision (custodian, asked in session: "We have a migration plan for the articles in part D of chapter 4. Please implement."). **Effect on a rule:** adds the blocking audit PART-D-TOPIC-01; no constitutional duty, authority, threshold, clock, or scope changes. The Article order, titles, and text move together under the approved permutation; the approved Purpose clause explains why information and force follow the general rules.
+
+- **Chapter Four Part D:** the order is XVII Reliable and Trustworthy Systems, XVIII Audit (was XX), XIX System Lifecycle (was XXI), XX Info-Sphere Integrity (was XIX), XXI Security and Force (was XVIII), and XXII Innovation. The four moved bodies retain their text; their Article numbers, sub-Article numbers, anchors, cross-references, and reader-facing order follow the same one-pass mapping.
+- **Part D framing:** updated the heading, ownership line, scope list, plain-terms line, approved Purpose, and reader map. Chapter Four Part A and the conceptual overview now show the same order and topics.
+- **Cross-references:** renumbered across the approved English source scope, including core, subcore, adopted implementation, plain-language companions, evaluation packets, selected tools and tests, and generated files. Dated history keeps its visible wording; only link targets were retargeted. (The 1346th move redid this by heading title.) The two `XX/XX` systems-profile placeholders remain placeholders.
+- **Plain-language companions:** three existing files were renamed through temporary names. The plan expected four, but this checkout had no `Article_XVIII_plain_language.md` to move. (Undone in the 1346th move: none of the three belonged to a Part D Article.)
+- **New audit:** `tools/article_topic_cite_audit.py` implements PART-D-TOPIC-01 across the binding corpus, with tests and audit, scope, and rule registry entries. Its topic rows catch a moved number beside another Article's topic; Article XX-B's own transparency/auditability title is recorded as a legitimate overlap.
+- **Process notes—issues found and corrections:** the plan expected a fourth plain-language companion, but none existed in this checkout; the three present files were renamed and the missing companion was recorded rather than fabricated. Two Article ranges in the best-practices standard and its checker were not listed in the plan's range inventory; both were expanded to preserve the same set of Articles after renumbering. A test fixture mislabeled the Audit Article as XIX; it was corrected to XVIII, while invented fixture-only Article labels were left alone. The generic `XX/XX` systems-profile placeholders and dated historical wording were protected from renumbering; history link targets alone were retargeted. Running the edition freshness helper also produced edition-label churn in translation-related working files; that churn was reverted without undoing their preexisting content, and translations/drafts were checked to remain outside the migration. A final diff check found one extra trailing blank line in the renamed plain-language companion; it was removed. The initial `make preflight` and full audit passed; preflight was rerun after the whitespace fix, and the full audit was rerun and passed.
+- **Translation handoff (translations and translation drafts were not edited):** XX → XVIII, Audit, Transparency, and Independent Verification; XXI → XIX, System Lifecycle, Environments, and Reversibility; XIX → XX, Info-Sphere Integrity; XVIII → XXI, Security, Intelligence, Force, and Autonomous Coercive Systems. Apply this permutation in one pass when translation work resumes.
+- **Checks:** regenerated the AI indexes, plain-terms edition, boundary chunks, print pack, reader accessibility artifacts, pages corpus index, architecture index, and regression scenarios. Article order, citation/gloss, chart, fragment, heading-anchor, section-label, fossil-anchor, sub-article-gloss, reference-density (514 baseline), front-door, Markdown, PART-D-TOPIC-01 (including 5 tests), and scenario-emission checks passed. `make preflight` passed 96/96; `make audit-report` passed 165/165. `make chapter-number-audit` has 19 findings, identical to clean `HEAD` (no new findings). Comparison with the clean `HEAD` audit report showed no new regression-gate failures. Translation files and drafts remain untouched. Commit, push, and custodian-checkout sync remain pending.
+
+**One thousand three hundred and forty-sixth move (Part D migration evaluated and corrected; Purpose split in two; new check ARTICLE-RENUMBER-CHECK-01; 2026-12-06; uncommitted).** Decision (custodian, asked in session: "I used a cheaper model to do the migration. Please evaluate the results, and update our migration procedures accordingly"; the Purpose split was asked for through the project assistant). **Effect on a rule:** adds **ARTICLE-RENUMBER-CHECK-01**, a must for every Article renumbering: `make article-renumber-check` passes against the base commit before the move is committed. The check's tests join `make regression`. No duty, authority, threshold, clock, or scope changes.
+
+- **Evaluation of the 1345th move:** the four Article blocks moved verbatim (checked by mapping their numbers back), and the one-pass renumbering renumbered no cite twice. The heading, scope list, reader map, overview chart and Part A list are in the approved order. Translations and drafts are unchanged in content, the move log only gained its entry, and `make preflight` (96/96), `make audit-report` (165/165), `make regression` and PART-D-TOPIC-01 (5 tests) all passed. A 25-cite spot check found every cite naming the right Article. The defects were at the edges, where no audit looked.
+- **Fixed (mechanical):**
+  - The three plain-language companions (`Article_XIX`, `Article_XX`, `Article_XXI`) are restored, with their names, and the links to them from the `Article_XXII`, `XXIII`, `XXV`, `XXVI` and `XXIX` companions. They are stale copies of Innovation, Standing and Justice under older numbers, not Part D companions, so renaming them by number made them wrong in a new way.
+  - Eight dated history files are restored. Their links were retargeted by number, which pointed already-stale links at a different wrong Article. `--remap-history` then retargeted by heading title the only two links that worked before the move: `#article-xx-c-verification-accessibility` in two 2026-11-23 reviews, now XVIII-C.
+  - In the best-practices standard, the risk-governance row had dropped `XXIII–XXIV`, and "Articles XI-XIX" had become "XI-XX". These are now "XIV–XVII, XX–XXI, XXIII–XXIV" and "XI–XVII and XX–XXI", the same sets as before the move.
+  - Part D's plain-terms line starts with a lowercase "the" after the colon. The plan's own sample wording carried the capital.
+- **Purpose split in two sentences:** "Part D states the Rights Floors that keep systems trustworthy, from a system's design and checking to its retirement, while leaving room to try new things safely. It then holds the information sphere and the use of force, the two domains where failure harms the most sentients, to those rules and to their own."
+- **New check and procedure:** `tools/article_renumber_check.py` (9 tests in `tools/test_article_renumber_check.py`). It checks per-file permutation counts with ranges expanded, verbatim moved blocks, untouched translations and archive, link-only history changes, resolving anchors, and companions that belong to their Article at base; `--remap-history` retargets history links by title. Run on the 1345th move as found, it reports 52 findings; on the corrected tree it passes, with four files passed by `--allow`: `tools/architecture/rule_registry.json` and `tools/one_off/README.md` (new text) and `tools/test_article_list_order_audit.py` and `tools/test_reference_audit.py` (protected fixtures). New procedure `project/plans/article_renumbering_procedure.md`, a rule section here after VIS-CHART-SYNC-03, the AGENTS.md renumbering line, Makefile targets, and audit and rule registry entries (the check is `run: never` because it needs a base commit). `tools/one_off/renumber_articles.py` and its README row note what was undone.
+- **Open, not fixed:** the misnamed companions predate this move (they carry numbers from before the 1319th move and link to anchors that no longer exist), and nothing checks them because the fragment audit does not read them. A companion audit or a rename to current numbers is a separate decision.
+
+**One thousand three hundred and forty-seventh move (Article XVII-B pending-claim sentence in plain words; 2026-12-06; wording only).** Decision (custodian, asked in session: "Please rewrite for average humans: 'Indefinite pendency without documented tier-appropriate justification is incompatible with this Article.'"). No duty, authority, threshold, clock, or scope changes: the tier is the materiality tier of Chapter Seventeen §5, now named and linked. In **Article XVII-B** (*Right to Redress and Remedy*), under *Timely redress*, the sentence now reads: "A claim may not be left open with no end date unless the delay has written reasons. The reasons must fit the claim's materiality tier, which sorts claims by how serious the harm is and sets their time limits ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline))." A missing blank line before the Article XVII-C heading was added. The same phrase in a dated 2026-08-22 evaluation result was left as written. Committed on branch `work`.
+
+**One thousand three hundred and forty-eighth move (Articles XVII-C and XVII-D: routing boilerplate replaced; 2026-12-06; wording and layout only).** Decision (custodian, asked in session: "Same here please" — rewrite for average readers — on the Article XVII-D sentence "Operative incentive-structure requirements remain governed by Chapter Three (Incentive Alignment) and incorporated implementation obligations on mechanism integrity. This subsection states the right-level floor and does not restate full mechanism-design criteria."; the project assistant asked that the same boilerplate be swept under NAV-IMPL-PROSE-01). No duty, authority, threshold, clock, or scope changes.
+
+- **Article XVII-D** (*Incentive-Alignment Constraint*): the two sentences now read "This sets the minimum. The detailed rules for how incentives must be designed are in Chapter Three, under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)." The vague pointer to "incorporated implementation obligations on mechanism integrity" named no file and is dropped; the duty list below it, which makes these conditions subject to "incorporated implementation obligations, where designated", is unchanged.
+- **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*): the body item *Scope routing* ("Scope and assessment meaning for unjustified trust, misleading reliance, and trustworthiness remain governed by Chapter Three (Trust; Trustworthiness) together with incorporated implementation obligations on trust and reliability") was a pure pointer, so NAV-IMPL-PROSE-01 moves it to the Trace as a *Read with* line naming Chapter Three [Trust] and [Trustworthiness]. A missing blank line before the Article XVII-D heading was added.
+- **Sweep:** "states the right-level floor and does not restate" and "incorporated implementation obligations on …" occurred only in these two places. The other ten "remain governed by" lines in core, subcore, and corpus files say who governs a matter (custody or routing, which NAV-IMPL-PROSE-01 keeps in the body), so they were left. With only two instances no new audit rule was added; NAV-IMPL-PROSE-01 already flags a labeled pointer item such as *Scope routing*.
+
+**One thousand three hundred and forty-ninth move (VIS-CHART-THEME-02 updated for light-mode readability; dark slate fills applied across active Mermaid charts; 2026-12-06; layout and house style, no change in meaning).** Decision (custodian, asked in session: "Please fix the light mode issues and update our house style."). **Effect on a rule:** updates **VIS-CHART-THEME-02** so reader-facing Mermaid nodes use explicit dark slate fills (`#1e293b`) with white text (`#ffffff`) and palette outlines, and styled subgraph containers with visible white titles use `#0f172a` fills, replacing `fill:none` with white labels (which disappeared on light-mode canvases). No constitutional duty, authority, threshold, clock, or scope changes.
+
+- **House style:** updated the **VIS-CHART-THEME-02** table row, section, example, and **VIS-CHART-ORIENT-04** scope summary in `doc_architecture.md`, plus the conventions note in `project/PSI_DIAGRAMS.md`.
+- **Corpus sweep:** updated 31 active English files (509 nodes to `fill:#1e293b`, 13 styled subgraph containers to `fill:#0f172a`, keeping 4 nested borderless row-label subgraphs inside `#0f172a` containers transparent). Translations, `archive/`, and `project/translation_drafts/` were left untouched under the translation standing decision.
+- Committed on `work`.
+
+**One thousand three hundred and fiftieth move (Preamble First Question: scope "reward" to stewardship credit rather than per-challenge payouts; 2026-12-06; wording clarification, no change in underlying duty).** Decision (custodian, asked in session: "Option A please" on the proposed wording for [core_00.000_preamble.md](core_00.000_preamble.md#what-systems-reward)). **Effect on a rule:** clarifies the Preamble's First Question failure condition so it aligns with Chapter Two §3.2.1 (*Recognition and Reinforcement*) and §19.1.1 (*What Incentives Must Do*) without implying a per-incident payout for every contestation regardless of merit. The lead-in now reads "is penalized, openly or quietly, or treated as a career or standing liability rather than credited as stewardship", the second bullet adds "in good faith" ("contesting a decision in good faith"), and the closing note adds "Reward here means proportionate recognition, protection, and institutional credit for genuine stewardship ([Chapter Two §3.2.1 Recognition and Reinforcement](core_02.000_values_principles.md#321-recognition-and-reinforcement)), not a payout for every challenge regardless of merit." Committed on `work`.
+
+**One thousand three hundred and fifty-first move (Preamble §2.3: drop duplicate sentence on Chapter Three measurement-family links; 2026-12-06; wording only, no change in meaning).** Decision (custodian, asked in session: "Then please resolve item 4."). Dropped the duplicate trailing sentence from the second paragraph of [core_00.000_preamble.md](core_00.000_preamble.md#2-measurements-overview) §2.3 ("Each category in the table below links to its Chapter Three measurement-family home, which traces it to its canonical definitions."), which repeated the preceding paragraph. No duty, authority, threshold, clock, or scope changes. Committed on `work`.
 
 **Next file:** [README.md](README.md)

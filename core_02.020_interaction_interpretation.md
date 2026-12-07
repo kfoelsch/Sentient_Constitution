@@ -161,15 +161,15 @@ flowchart TB
     TT --> O
     TT --> A
     TT --> T
-    style PA fill:none,stroke:#16a34a,color:#ffffff
-    style P13 fill:none,stroke:#2563eb,color:#ffffff
-    style P14 fill:none,stroke:#2563eb,color:#ffffff
-    style P15 fill:none,stroke:#2563eb,color:#ffffff
-    style TT fill:none,stroke:#2563eb,color:#ffffff
-    style P fill:none,stroke:#0f766e,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style A fill:none,stroke:#db2777,color:#ffffff
-    style T fill:none,stroke:#9333ea,color:#ffffff
+    style PA fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P13 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P14 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P15 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style TT fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 *The principles and aims in Parts A and B can collide and can be read more than one way. Parts C and D resolve Constitutional Collisions, bar override, and fix how the text is read, so that each Tetrad leg stays real at the level material stake requires. Outline colors reuse the Tetrad leg colors and are visual cues, not claims of priority. Each section's Trace names the legs it engages.*
@@ -251,14 +251,14 @@ flowchart TB
     C --> N --> H --> PR --> FL --> R --> B
     C -.->|"where disclosure or privacy is at issue"| D
     D --> B
-    style C fill:none,stroke:#64748b,color:#ffffff
-    style N fill:none,stroke:#2563eb,color:#ffffff
-    style H fill:none,stroke:#2563eb,color:#ffffff
-    style PR fill:none,stroke:#2563eb,color:#ffffff
-    style FL fill:none,stroke:#2563eb,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style D fill:none,stroke:#2563eb,color:#ffffff
-    style B fill:none,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style H fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style PR fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style FL fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style B fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 *A Constitutional Collision runs the stack in order: necessity, harm minimization, proportionality, the constitutional floors, and the form of any surviving restriction. Disclosure and privacy conflicts also answer to §12.2 (*Epistemic Disclosure Constraints*). §12.3 (*Minimization of Avoidable Burden*) applies to whatever passes. Each box lists the Tetrad legs its Trace names. Colors are visual cues, not claims of priority.*
@@ -632,8 +632,8 @@ Once the tradeoff stack is satisfied, [§12.3 Minimization of Avoidable Burden](
   - [§12.2.3 Privacy and Informational Self-Determination](#1223-privacy-and-informational-self-determination), and
   - [13. Prohibition on Absolute Override](#13-prohibition-on-absolute-override).
 - Downstream: Protects the rights surface for info-sphere integrity, auditability, retrospective review, and informed contestability when disclosure is limited; especially
-  - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
-  - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+  - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
   - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards), and
   - [Article XXX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure), plus any rights context where disclosure limits affect contestability or informed participation.
 </details>
@@ -712,8 +712,8 @@ Safety-sensitive limits on publication, data access, method disclosure, or repli
   - [12. Constitutional Collision Resolution Process](#12-constitutional-collision-resolution-process).
 - Downstream: [§12.2.2 Trust-Truth Alignment](#1222-trust-truth-alignment) and [13. Prohibition on Absolute Override](#13-prohibition-on-absolute-override).
 - Downstream: Protects the rights surface for info-sphere integrity, auditability, retrospective review, and informed contestability when disclosure is limited; especially
-  - [Article XIX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xix-info-sphere-integrity),
-  - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+  - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
   - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards), and
   - [Article XXX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure), plus any rights context where disclosure limits affect contestability or informed participation.
 </details>
@@ -834,7 +834,7 @@ Trust must not be preserved through deception or suppression of truth. Where ten
   - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
   - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
-  - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+  - [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 - Read with: [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) where privacy collides with transparency, audit, safety, or other constitutional interests.
 </details>
 
@@ -1062,7 +1062,7 @@ Where incentive structures act on stewards or operators, this section reinforces
   - Especially
     - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights),
     - [Article XVII-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy),
-    - [Article XIX-B: Transparency, Auditability, and Contestability](core_04.020_rights_part_d.md#article-xix-b-transparency-auditability-and-contestability),
+    - [Article XX-B: Transparency, Auditability, and Contestability](core_04.020_rights_part_d.md#article-xx-b-transparency-auditability-and-contestability),
     - [Article XXIII-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_e.md#article-xxiii-b-contestability-and-proportional-restriction-limits), and
     - [Article XXIX-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxix-a-bounded-interpretive-mandate-and-public-reasons).
 </details>

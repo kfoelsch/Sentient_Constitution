@@ -77,7 +77,7 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
   - [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
   - [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="3-what-makes-a-body-independent"></a>
 
@@ -166,7 +166,7 @@ Where an official's decision can be overturned by a phone call, the public gets 
 
 **Openness and honesty:**
 
-- **Audit and challenge:** outsiders check its work, and anyone harmed by it can contest it, under [**Article XX**](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*):
+- **Audit and challenge:** outsiders check its work, and anyone harmed by it can contest it, under [**Article XVIII**](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*):
   - **Financial audit:** an independent financial auditor outside its Material Control Line audits its accounts each funding cycle, with a resource audit where shared resources are involved. Results go to the Integrity registrar under [CF-16.415 §8 Integrity Registrar](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-8-integrity-registrar) and are published;
   - **Audit of its work:** an independent reviewer outside the team that did the work reviews the body's methods and its materially binding acts within each method-review interval (by default, five years), and the findings and the body's response are published;
   - **Challenge:** any sentient affected by a materially binding act of the body, or by its refusal or delay to act, may challenge it before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical. The designating text lists the challenge grounds special to the body, and may add challenge grounds but may not narrow this route;

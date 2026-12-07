@@ -265,10 +265,10 @@ flowchart TB
     V -->|determination| R
     R -->|official record supports| C
     C -->|review outcome| R
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style R fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#9333ea,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style R fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 ### 8. Key Practical Process Pipelines
@@ -341,19 +341,19 @@ flowchart TB
     L -->|lock carried out| X
     F -->|orders and outcomes| X
     F -.->|reviews enforcement| X
-    style H fill:none,stroke:#2563eb,color:#ffffff
-    style D fill:none,stroke:#2563eb,color:#ffffff
-    style S fill:none,stroke:#16a34a,color:#ffffff
-    style I fill:none,stroke:#16a34a,color:#ffffff
-    style E fill:none,stroke:#64748b,color:#ffffff
-    style C fill:none,stroke:#db2777,color:#ffffff
-    style V fill:none,stroke:#db2777,color:#ffffff
-    style U fill:none,stroke:#9333ea,color:#ffffff
-    style R fill:none,stroke:#9333ea,color:#ffffff
-    style M fill:none,stroke:#db2777,color:#ffffff
-    style L fill:none,stroke:#9333ea,color:#ffffff
-    style F fill:none,stroke:#ea580c,color:#ffffff
-    style X fill:none,stroke:#ea580c,color:#ffffff
+    style H fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style S fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style I fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style E fill:#1e293b,stroke:#64748b,color:#ffffff
+    style C fill:#1e293b,stroke:#db2777,color:#ffffff
+    style V fill:#1e293b,stroke:#db2777,color:#ffffff
+    style U fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style R fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style M fill:#1e293b,stroke:#db2777,color:#ffffff
+    style L fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style X fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
 The pipeline remains one constitutional process because each stage hands forward a defined, reviewable result. It remains constitutionally bounded because:

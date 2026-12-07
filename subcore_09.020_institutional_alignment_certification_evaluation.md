@@ -124,10 +124,10 @@ flowchart TB
     S1 -.-> I1
     S2 -.-> I1
     S2 -.-> I2
-    style S1 fill:none,stroke:#16a34a,color:#ffffff
-    style S2 fill:none,stroke:#16a34a,color:#ffffff
-    style I1 fill:none,stroke:#2563eb,color:#ffffff
-    style I2 fill:none,stroke:#2563eb,color:#ffffff
+    style S1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style S2 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style I1 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I2 fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 Composition by link has two sides, the Institution's first.
@@ -163,7 +163,7 @@ On the System's side:
   - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
   - [Article XIII-C](core_04.015_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
   - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="21-who-is-certified"></a>
 

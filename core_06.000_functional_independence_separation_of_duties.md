@@ -22,7 +22,7 @@
   - [material stake](core_00.000_preamble.md#material-stake);
   - [Chapter Two §16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1);
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§2](#2-why-the-jobs-are-separated);
@@ -65,14 +65,14 @@ Chapter Six is the constitutional owner of the **functional-independence and sep
   - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) for verification substrate;
   - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
   - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) for challenge and redress;
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for independent-verification Rights Floors.
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for independent-verification Rights Floors.
 </details>
 
 <br>
 
 *In plain terms: before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) and to [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.*
 
-**Purpose:** Chapter Six keeps the jobs inside a materially binding act apart. A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the independent check, control the official record, or decide the challenge to it. The chapter does this with four seats: ask or act, check, keep the official record, and hear the challenge.
+**Purpose:** Chapter Six keeps the jobs inside a materially binding act apart, using four seats: ask or act, check, keep the official record, and hear the challenge.
 
 **Role:** Chapter Six is the constitutional owner of the functional-independence and separation-of-duties requirement for materially binding acts. Where it sits:
 
@@ -212,16 +212,16 @@ flowchart TB
     Map --> C
     E -.->|recorded scope| Act
     C -.->|confirmed or corrected outcome| Act
-    style A fill:none,stroke:#64748b,color:#ffffff
-    style H fill:none,stroke:#0f766e,color:#ffffff
-    style M fill:none,stroke:#64748b,color:#ffffff
-    style X fill:none,stroke:#ea580c,color:#ffffff
-    style Map fill:none,stroke:#2563eb,color:#ffffff
-    style I fill:none,stroke:#64748b,color:#ffffff
-    style V fill:none,stroke:#ea580c,color:#ffffff
-    style E fill:none,stroke:#2563eb,color:#ffffff
-    style C fill:none,stroke:#ea580c,color:#ffffff
-    style Act fill:none,stroke:#9333ea,color:#ffffff
+    style A fill:#1e293b,stroke:#64748b,color:#ffffff
+    style H fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style M fill:#1e293b,stroke:#64748b,color:#ffffff
+    style X fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Map fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style I fill:#1e293b,stroke:#64748b,color:#ffffff
+    style V fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style E fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style C fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Act fill:#1e293b,stroke:#9333ea,color:#ffffff
     style Z fill:none,stroke:none
 ```
 

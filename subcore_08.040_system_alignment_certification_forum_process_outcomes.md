@@ -4,9 +4,9 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Subcore 8-D** — the **forum process** (component roles, supervisory sequence, and the contestability chain) and the certification **outcomes** with the go-live gate (**§3–§4**). **Chapter Eight** — purpose, framing (system class), and evaluation requirements — is in [Subcore 8-B — `subcore_08.020_system_alignment_certification_evaluation.md`](subcore_08.020_system_alignment_certification_evaluation.md). **Chapter Ten** — the certification **record** and its integrity, **recertification and reopening**, the **challenge path**, and the **standing bridge** (**Chapter Ten §§3–6**) — is in [Subcore 8-F — `subcore_08.060_system_alignment_certification_records_recertification.md`](subcore_08.060_system_alignment_certification_records_recertification.md).
 >
-> - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and related System Certification Records**. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XX** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
+> - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and related System Certification Records**. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
 > - **Evaluation inputs:** [Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) supply evaluation outputs that the forums review and that the outcome rests on.
-> - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Subcore 10-F standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Chapter Nine also does not relocate auditing ownership from **Article XX** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
+> - **Anti-relocation rule:** Chapter Nine does not restate Chapter Eight evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Subcore 10-F standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Chapter Nine also does not relocate auditing ownership from **Article XVIII** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
 >
 > **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Sixteen forum supervision; Subcores 3-A to 3-C verification discipline.
 > **Downstream:** [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); Chapter Ten Standing Records and verified inputs; Subcore 10-F standing effects.
@@ -53,7 +53,7 @@ Chapter Eight is the constitutional owner of these parts of system alignment cer
 - It takes the evaluation outputs of **Chapter Eight section 3** through **section 6** as the inputs the forums review and the outcome rests on.
 - It rests on [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (functional independence), [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (forum supervision), and [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (verification discipline).
 - It hands the System Certification Record, recertification, challenge, and the standing bridge to Chapter Eight.
-- Under the oversight leg of the Tetrad, SAC is one especially large, high-stakes audit process among others. The auditing floors stay at **Article XX** (*Audit, Transparency, and Independent Verification*) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *Auditability*.
+- Under the oversight leg of the Tetrad, SAC is one especially large, high-stakes audit process among others. The auditing floors stay at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *Auditability*.
 
 **Chapter scope:** The chapter covers:
 
@@ -64,7 +64,7 @@ The chapter leaves:
 
 - evaluation mechanics to Chapter Eight and canonical definitions to Chapter Three;
 - standing measurement to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and standing effects to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
-- ownership of auditing to **Article XX** (*Audit, Transparency, and Independent Verification*), Def.O1, and CJS-3.110 (*Oversight Leg Operations (oDef.2–oDef.6)*) and CJS-3.115 (*Audit Process Home (oDef.3)*).
+- ownership of auditing to **Article XVIII** (*Audit, Transparency, and Independent Verification*), Def.O1, and CJS-3.110 (*Oversight Leg Operations (oDef.2–oDef.6)*) and CJS-3.115 (*Audit Process Home (oDef.3)*).
 
 The standing bridge is **Chapter Eight section 6**.
 
@@ -93,8 +93,8 @@ Chapter Eight sets how a system is evaluated. An evaluation run or chosen by the
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
   - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XX-B](core_04.020_rights_part_d.md#article-xx-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*);
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII-B](core_04.020_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*);
   - [Article XXIX-B](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
 
 ### 3. Forum Process
@@ -465,23 +465,23 @@ flowchart TB
     style Sp fill:none,stroke:none,color:#111111
     style SpL fill:none,stroke:none,color:#111111
     style SpA fill:none,stroke:none,color:#111111
-    style PA fill:none,stroke:#16a34a,color:#ffffff
-    style Ch fill:none,stroke:#16a34a,color:#ffffff
-    style F fill:none,stroke:#ea580c,color:#ffffff
-    style Rec fill:none,stroke:#2563eb,color:#ffffff
-    style S fill:none,stroke:#db2777,color:#ffffff
-    style S2 fill:none,stroke:#db2777,color:#ffffff
-    style O fill:none,stroke:#ea580c,color:#ffffff
-    style Fc fill:none,stroke:#9333ea,color:#ffffff
-    style Pc fill:none,stroke:#9333ea,color:#ffffff
-    style Nc fill:none,stroke:#9333ea,color:#ffffff
-    style G fill:none,stroke:#ea580c,color:#ffffff
-    style Pub fill:none,stroke:#2563eb,color:#ffffff
-    style Rm fill:none,stroke:#9333ea,color:#ffffff
-    style Hold fill:none,stroke:#16a34a,color:#ffffff
-    style Re fill:none,stroke:#16a34a,color:#ffffff
-    style A1 fill:none,stroke:#64748b,color:#ffffff
-    style A2 fill:none,stroke:#64748b,color:#ffffff
+    style PA fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Ch fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Rec fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style S fill:#1e293b,stroke:#db2777,color:#ffffff
+    style S2 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style O fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Fc fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Pc fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Nc fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Pub fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style Rm fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style Hold fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Re fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 <a id="41-go-live-gate"></a>

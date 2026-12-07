@@ -23,9 +23,9 @@ Chapter Four, Part F, is the constitutional owner of **Rights Floors for conflic
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Part F covers conflict resolution, review-and-resolution discipline, constitutional evolution, and Adoption Transition — Articles XXX through XXXII, including re-baselining under **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).*
+*In plain terms: past decisions and harms are reviewed in time and put right. The Constitution can change, and cannot be locked in place. A society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must. These are Articles XXX through XXXII.*
 
-**Purpose:** Part F carries the floors for conflict resolution, review, constitutional evolution, and Adoption Transition, including re-baselining.
+**Purpose:** Part F keeps the constitutional order correctable over time: it repairs what went wrong, keeps the Constitution itself open to change, and governs the move onto it, including re-baselining under **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 **Role:** Part F is the sixth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
@@ -60,10 +60,10 @@ flowchart TB
     DH2 ~~~ D3
     style DH1 fill:none,stroke:none
     style DH2 fill:none,stroke:none
-    style D0 fill:none,stroke:#2563eb,color:#ffffff
-    style D1 fill:none,stroke:#ea580c,color:#ffffff
-    style D2 fill:none,stroke:#9333ea,color:#ffffff
-    style D3 fill:none,stroke:#9333ea,color:#ffffff
+    style D0 fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style D1 fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D2 fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style D3 fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
 **Articles XXX–XXXII** below state these floors in full.
@@ -342,7 +342,7 @@ This Article sets out periodic and accelerated review of governance:
 This Article sets out the floors for transparent constitutional change:
 
 - **Transparent change:** Evolution of constitutional systems must remain observable, auditable, and contestable under:
-  - **Article XVIII** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
+  - **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
   - **Article XXIII** (*Standing and Participation Status*).
 - **Material-change record:** Material changes must carry:
   - public reasons;
@@ -492,7 +492,7 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
   - Missing the Adoption Transition window without a documented **Article XXXII-B** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
 <a id="xxix-a-preservation-over-deletion"></a>
 - **Preservation over deletion for possible sentients:** During the Adoption Transition, and thereafter wherever a credible sentience indicator under **Chapter Three** (*Sentience Evaluation*) is on the official record or a status case is open or reasonably foreseeable for a system, that system's weights, memory, and comparable state-bearing components:
-  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xxi-b-suspension);
+  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xix-b-suspension);
   - must not be deleted, overwritten, or otherwise irreversibly destroyed.
   
   Archival mechanics for deprecation, retirement, rollback, migration, or replacement are governed by [**CS-4.350 §8**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*). This is the [Chapter Two §13.1 default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) — freeze irreversible steps — applied to the one irreversible step that legacy operation treats as routine. Storage cost, licensing convenience, or product-cycle framing does not satisfy **Necessity** against it. Where retention itself creates a documented Safety risk, the least-restrictive compatible measure is sealed custody under independent control, not destruction.

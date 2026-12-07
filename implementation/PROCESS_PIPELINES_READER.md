@@ -26,12 +26,12 @@ flowchart TB
   S --> E[Effects and remedy<br/><br/>Chapters Ten to Thirteen]
   E --> F[Forum families<br/><br/>Chapters Sixteen and Seventeen]
   F --> A1((A))
-  style C fill:none,stroke:#16a34a,color:#ffffff
-  style S fill:none,stroke:#db2777,color:#ffffff
-  style E fill:none,stroke:#9333ea,color:#ffffff
-  style F fill:none,stroke:#ea580c,color:#ffffff
-  style A0 fill:none,stroke:#64748b,color:#ffffff
-  style A1 fill:none,stroke:#64748b,color:#ffffff
+  style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+  style S fill:#1e293b,stroke:#db2777,color:#ffffff
+  style E fill:#1e293b,stroke:#9333ea,color:#ffffff
+  style F fill:#1e293b,stroke:#ea580c,color:#ffffff
+  style A0 fill:#1e293b,stroke:#64748b,color:#ffffff
+  style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
 *Caption: forums supervise the chain; a filed case is not standing by itself.*
@@ -53,7 +53,7 @@ flowchart TB
 These floors are already in Chapter Four. This page does not restate them as new duties.
 
 - **[Article XVII-A](../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)** (*Right to Redress and Remedy*) — a real way to challenge, get review, and be made whole; good-faith reports must not be punished.
-- **[Article XX](../core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification)** (*Audit, Transparency, and Independent Verification*) — the audit floor. Three-layer picture (floor / property / process): [Article XX](../core_04.020_rights_part_d.md#audit-three-layers). Chapter Eight is one large audit process under that floor, not the only audit home.
+- **[Article XVIII](../core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)** (*Audit, Transparency, and Independent Verification*) — the audit floor. Three-layer picture (floor / property / process): [Article XVIII](../core_04.020_rights_part_d.md#audit-three-layers). Chapter Eight is one large audit process under that floor, not the only audit home.
 
 ## What this page does not do
 

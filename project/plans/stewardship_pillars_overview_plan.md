@@ -57,10 +57,10 @@ flowchart TB
     P2 --> TETRAD
     P3 --> TETRAD
     style Pillars fill:none,stroke:none
-    style P1 fill:none,stroke:#64748b,color:#ffffff
-    style P2 fill:none,stroke:#64748b,color:#ffffff
-    style P3 fill:none,stroke:#64748b,color:#ffffff
-    style TETRAD fill:none,stroke:#2563eb,color:#ffffff
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style TETRAD fill:#1e293b,stroke:#2563eb,color:#ffffff
 ```
 
 The Tetrad says which duties keep a shared system legitimate. Stewardship is how those duties get carried by the people and institutions actually running it. All three pillars work together rather than in sequence, and each is bounded by Safety, Truth, Necessity, Proportionality, Avoidable Burden, and Epistemic Integrity — they operate within those constraints, not around them.

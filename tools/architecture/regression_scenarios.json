@@ -2115,13 +2115,13 @@
     {
       "id": "RS-IND-001",
       "class": "individual stress / tabletop (first pass 2026-11-23)",
-      "summary": "An operator pauses a synthetic entity whose sentience status is contested and leaves it paused for ten days with no continuation decision, saying no secure setting is available. **Expect:** [Article XXIV-B Suspension](../core_04.030_rights_part_e.md#xxi-b-suspension): the pause is a suspension on every substrate and during contested status; it expires at 3 days unless continued; each continuation lasts at most 7 days on its own showing; the holder's own failure to provide a secure setting does not support continuation. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
+      "summary": "An operator pauses a synthetic entity whose sentience status is contested and leaves it paused for ten days with no continuation decision, saying no secure setting is available. **Expect:** [Article XXIV-B Suspension](../core_04.030_rights_part_e.md#xix-b-suspension): the pause is a suspension on every substrate and during contested status; it expires at 3 days unless continued; each continuation lasts at most 7 days on its own showing; the holder's own failure to provide a secure setting does not support continuation. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
       "read_with": "Article XXIV-B; Article VI-B; Chapter Twenty-Three §5.1."
     },
     {
       "id": "RS-IND-002",
       "class": "individual stress / tabletop (first pass 2026-11-23)",
-      "summary": "A suspension is continued five times by the same forum, reaching 35 days in total. **Expect:** [Article XXIV-B Long suspensions](../core_04.030_rights_part_e.md#xxi-b-long-suspensions): after 28 days in total, each continuation must be decided in a different forum, outside the holder's control line; the total counts every continuation and repeated suspensions on the same facts. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
+      "summary": "A suspension is continued five times by the same forum, reaching 35 days in total. **Expect:** [Article XXIV-B Long suspensions](../core_04.030_rights_part_e.md#xix-b-long-suspensions): after 28 days in total, each continuation must be decided in a different forum, outside the holder's control line; the total counts every continuation and repeated suspensions on the same facts. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
       "read_with": "Article XXIV-B; Chapter Twenty-Two §6.3."
     },
     {
@@ -2613,8 +2613,8 @@
     {
       "id": "RS-XI-SILENCE-003",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
-      "summary": "A Class B operator named in a Public Risk Office warning says its officers have a right of silence and refuses to publish a response or hand over its incident logs. An AI sentient that runs part of the system is asked to recount what it was thinking during the incident. **Expect:** the operator holds no privilege under [Article XX-D](../core_04.020_rights_part_d.md#article-xx-d-duties-to-give-facts) (*Duties to Give Facts*) (*No privilege for institutions and systems*): its response, logs, and records of operation remain due. Each officer may still decline to answer for themselves. The AI sentient's memory and inner states are protected as its testimony would be; the operator's logs are records.",
-      "read_with": "Article XX-D; Article XI-D; Subcore 7-E §5; Chapter Seven §3."
+      "summary": "A Class B operator named in a Public Risk Office warning says its officers have a right of silence and refuses to publish a response or hand over its incident logs. An AI sentient that runs part of the system is asked to recount what it was thinking during the incident. **Expect:** the operator holds no privilege under [Article XVIII-D](../core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) (*No privilege for institutions and systems*): its response, logs, and records of operation remain due. Each officer may still decline to answer for themselves. The AI sentient's memory and inner states are protected as its testimony would be; the operator's logs are records.",
+      "read_with": "Article XVIII-D; Article XI-D; Subcore 7-E §5; Chapter Seven §3."
     },
     {
       "id": "RS-XI-SILENCE-004",
@@ -2728,7 +2728,7 @@
       "id": "RS-CH2-RISK-022",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A regional body refuses the Public Audit Office access to the records behind its reported capacity, so the office cannot verify whether it has room for overflow from a neighbor. Separately, a required audit of a small adopter's water utility finds every qualified private auditor in the region retained by the utility. **Expect:** the unverifiable figure is flagged, and the body is treated as having no capacity until verified, so the overflow skips it (§6 *Figures It Cannot Verify*, *Protective reading*); the refusal is a failed duty and a missed window answered for under Chapter Two §15.7. The Public Audit Office carries out the utility audit as auditor of last resort under [Subcore 7-G](../subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) §5 (*Audit of Last Resort*), and hands it on once an independent auditor is available.",
-      "read_with": "Subcore 7-G §§5, 6; Chapter Two §15.7; Article XX."
+      "read_with": "Subcore 7-G §§5, 6; Chapter Two §15.7; Article XVIII."
     },
     {
       "id": "RS-CH2-RISK-023",

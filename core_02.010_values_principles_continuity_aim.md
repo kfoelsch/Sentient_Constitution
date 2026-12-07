@@ -107,12 +107,12 @@ flowchart TB
     MKT -->|"is verified as a whole by"| EV
     EV -->|"confirms the whole system serves"| FL
     CAP -.->|"is a means toward"| FL
-    style C fill:none,stroke:#16a34a,color:#ffffff
-    style CAP fill:none,stroke:#9333ea,color:#ffffff
-    style FL fill:none,stroke:#16a34a,color:#ffffff
-    style RES fill:none,stroke:#64748b,color:#ffffff
-    style MKT fill:none,stroke:#0f766e,color:#ffffff
-    style EV fill:none,stroke:#ea580c,color:#ffffff
+    style C fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style CAP fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style FL fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style RES fill:#1e293b,stroke:#64748b,color:#ffffff
+    style MKT fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style EV fill:#1e293b,stroke:#ea580c,color:#ffffff
     style GL fill:none,stroke:none,color:#111111
     style GE fill:none,stroke:none,color:#111111
     style GF fill:none,stroke:none,color:#111111
@@ -139,7 +139,7 @@ flowchart TB
   - [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access),
   - [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding),
   - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
-  - [Article XXI: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility),
+  - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
   - [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity),
   - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship), and
   - [Article XXVIII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response).
@@ -395,8 +395,8 @@ Efficiency can drive broadly shared improvement, but only inside constitutional 
 - Downstream: Shapes the rights surface for reliability-with-recovery, root-cause honesty, reversibility, and comprehensibility of degraded and restoring states.
   - Especially
     - [Article XVII: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (including **Article XVII-F** (*Resilience and Self-Healing Baseline*)),
-    - [Article XX: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xx-audit-transparency-and-independent-verification),
-    - [Article XXI: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xxi-system-lifecycle-environments-and-reversibility),
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
     - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship), and
     - [Article XXVIII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response).
 </details>
