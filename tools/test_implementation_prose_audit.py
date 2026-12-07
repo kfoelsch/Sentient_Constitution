@@ -105,6 +105,15 @@ class ImplementationProseTests(unittest.TestCase):
                 "- for forum panels, **CF-16.410** (*Panel formation*) and **CF-16.425** (*Integrity safeguards*).\n")
         self.assertEqual(kinds(body), [(3, "file-list")])
 
+    def test_pointer_file_list_with_must_in_subordinate_clause_fails(self):
+        body = (
+            "## 5. S\n\n"
+            "- The detailed technical rules for how recovery must be built are in the implementation text:\n"
+            f"  - {CS}; and\n"
+            f"  - {CI}.\n"
+        )
+        self.assertEqual(kinds(body), [(3, "file-list")])
+
     def test_rule_list_naming_documents_passes(self):
         body = ("## 5. S\n\nUse the most protective type, scaled to impact under:\n"
                 "- **CJS-3.125 §11** (*distributed terms*)\n- **CJS-3.120 §7** (*quorum terms*)\n")

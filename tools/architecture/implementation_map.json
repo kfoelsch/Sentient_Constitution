@@ -53,6 +53,7 @@
     {"file": "core_04.030_rights_part_e.md", "heading": "Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards", "owners": ["CI-6.210", "CI-21.205"], "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty-One) carry out the composition and conflict controls."},
     {"file": "core_04.030_rights_part_e.md", "heading": "Article XXIX-C: Constitutional Forum Independence and External Review", "owners": ["CI-6.210", "CI-21.205"], "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty-One) carry out the composition and conflict controls."},
     {"file": "subcore_09.020_institutional_alignment_certification_evaluation.md", "heading": "5. Evaluations Where Implicated", "owners": ["CI-4.205", "CI-4.215", "CI-6.210", "CI-19.210"], "why": "Subcore files have no Core home of their own; these institutions files own the institutional duties the evaluations test."},
-    {"file": "subcore_21.060_binding_collective_choice.md", "heading": "5. Charter Pointer Rule", "owners": ["CI-4.205 §1", "CI-4.205 §2"], "why": "Subcore files have no Core home of their own; Chapter Four's transparency and participation file carries out the publication of these materials."}
+    {"file": "subcore_21.060_binding_collective_choice.md", "heading": "5. Charter Pointer Rule", "owners": ["CI-4.205 §1", "CI-4.205 §2"], "why": "Subcore files have no Core home of their own; Chapter Four's transparency and participation file carries out the publication of these materials."},
+    {"file": "core_04.020_rights_part_d.md", "heading": "Article XVII-F: Resilience and Self-Healing Baseline", "owners": ["CS-4.345", "CS-4.325", "CS-4.330"]}
   ]
 }
