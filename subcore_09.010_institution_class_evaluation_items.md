@@ -40,7 +40,7 @@ An Institution decides a great deal for those who depend on it, and it has every
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
 
 <a id="3-institution-class-factors"></a>
 ### 3. Institution Class Factors
@@ -118,7 +118,7 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
    - Items 3, 4, and 5 are read with this one, and a fact found under one of them is not found again under another.
 8. **The Institution's own institutional duties:**
    - The Institution's compliance with the institutional duties that adopted institutional text places on it is tested against observed operation, and not taken on attestation. Those duties are **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*), **CI-4.215** (*Resource stewardship and incentive integrity*), and **CI-19.210** (*Remedy systems and institutional redress capacity*).
-   - The test asks whether the Institution's oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer inside the times the Institution itself states. Those times may not be longer than the floor timing for the Institution's class ([Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
+   - The test asks whether the Institution's oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer inside the times the Institution itself states. Those times may not be longer than the floor timing for the Institution's class ([Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
    - A route that exists only on paper, one that cannot be reached, and one that is not answered in time are each a finding.
    - The duties stay with those texts and are cited, not restated. A fact found under items 3 to 5 is not found again under this one.
 

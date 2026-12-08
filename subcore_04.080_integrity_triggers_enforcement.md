@@ -6,7 +6,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 > **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
 
 </details>
@@ -24,9 +24,9 @@ Subcore 4-B is the constitutional owner of:
 - the **integrity trigger categories** every institution uses, each with the floor it carries;
 - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
 - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
-- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
-- the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
-- the **disclosure audits** that verify [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures.
+- the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
+- the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
+- the **disclosure audits** that verify [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures.
 
 Each institution's control map, named owners, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
 
@@ -48,11 +48,11 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 - Chapter Two principles:
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
-  - [Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
+  - [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 
 <a id="3-integrity-trigger-categories"></a>
 
@@ -65,20 +65,20 @@ An [integrity trigger](subcore_03.070_band_accountability.md#integrity-trigger) 
 **Trigger categories, with the floor each carries:**
 
 - **Office and money:**
-  - **Corruption:** use of a seat or office for private gain ([Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*));
-  - **Self-dealing:** deciding or acting on a matter in which the actor holds an undisclosed stake ([Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
-  - **Offers or acceptance of benefit:** offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter ([Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
-  - **Funding steering:** using funding, budget, or payment to steer a covered body ([Article XVI-C](core_04.015_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*));
+  - **Corruption:** use of a seat or office for private gain ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*));
+  - **Self-dealing:** deciding or acting on a matter in which the actor holds an undisclosed stake ([Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
+  - **Offers or acceptance of benefit:** offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
+  - **Funding steering:** using funding, budget, or payment to steer a covered body ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*));
   - **Selection-funding circumvention:** getting around the selection-funding boundaries ([Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*)).
 - **Capture of process:**
-  - **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
-  - **Assurance capture:** capture of an audit, review, or certification ([Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
-  - **Fraud:** falsifying an Act Record, a register entry, a filing, a count, or a result ([Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
-  - **Reporting suppression:** blocking, delaying, or punishing a report of any trigger ([Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor).
+  - **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
+  - **Assurance capture:** capture of an audit, review, or certification ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
+  - **Fraud:** falsifying an Act Record, a register entry, a filing, a count, or a result ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
+  - **Reporting suppression:** blocking, delaying, or punishing a report of any trigger ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor).
 - **Hidden influence:**
-  - **Conflict concealment:** failing to disclose a conflict, or failing to recuse ([Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
-  - **Influence-contact concealment:** influence contact left unrecorded or undisclosed ([Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
-  - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*));
+  - **Conflict concealment:** failing to disclose a conflict, or failing to recuse ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
+  - **Influence-contact concealment:** influence contact left unrecorded or undisclosed ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
+  - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*));
   - **Disclosure mismatch or pattern:** a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
 
 A violation of the gift and funding rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity) is an integrity trigger in the category it fits.
@@ -119,7 +119,7 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 - **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
 - **Contest and review:** A finding can be contested under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
 
-**Before a verified finding:** The only interim measure is recusal from the specific matter the trigger concerns. Any broader hold on a member or panelist needs the process of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*).
+**Before a verified finding:** The only interim measure is recusal from the specific matter the trigger concerns. Any broader hold on a member or panelist needs the process of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*).
 
 **Outcomes of a verified finding:** One or more of:
 
@@ -205,15 +205,15 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 These rules carry:
 
-- [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-- [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
+- [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+- [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
 - the no-self-judging floor of [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off).
 
 The rules are as follows:
 
 - **Integrity-first routing:** If the dispute is mainly about a recusal failure, or about a final serious misconduct finding that comes from it, it goes to **Integrity** forums first under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), using the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
 - **Misconduct route:** A recusal failure reaches misconduct designation only under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
-- **Improper approach:** The integrity-first routing above and the backup routing below also apply when the dispute is mainly about whether members or staff of a covered body were improperly approached under [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+- **Improper approach:** The integrity-first routing above and the backup routing below also apply when the dispute is mainly about whether members or staff of a covered body were improperly approached under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 - **Backup routing for external review:** Where the integrity of an **Integrity** forum is itself materially at issue, its required external review follows the backup routing of Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*), without narrowing the duty to review.
 
 <a id="8-disclosure-audits"></a>
@@ -221,10 +221,10 @@ The rules are as follows:
 
 *In plain terms: members and panelists say what ties and stakes they have, and bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
 
-The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members. The audits work as follows:
+The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members. The audits work as follows:
 
-- **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
-- **Pinpointed audits:** only on a published trigger, such as one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories), a pattern in the gift register or the funding-change log, a report from any sentient that states its basis, or a referral from a forum. A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger when it publishes the result.
+- **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+- **Pinpointed audits:** only on a published trigger, such as one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories), a pattern in the gift register or the funding-change log, a report from any sentient that states its basis, or a referral from a forum. A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger when it publishes the result.
 - **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*).
 - **Reconciliation audits:** the office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts. It audits a sample drawn by lot each year, at a published rate that rises with material stake, and audits pinpointed on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags). It checks the Public Disclosure Office's reconciliations in the same audits.
 - **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
@@ -232,6 +232,6 @@ The Public Audit Office audits the disclosures that members and panelists of cov
 
 ---
 
-**Previous file:** [subcore_04.050_data_types.md](subcore_04.050_data_types.md)
+**Previous file:** [subcore_04.070_data_types.md](subcore_04.070_data_types.md)
 
 **Next file:** [core_05.000_charters.md](core_05.000_charters.md)

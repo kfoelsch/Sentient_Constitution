@@ -8,7 +8,7 @@
 - **Ch 1:** [core_01.000_constitutional_map.md](core_01.000_constitutional_map.md)
 - **Ch 2:** [core_02.000_values_principles.md](core_02.000_values_principles.md), [core_02.010_values_principles_continuity_aim.md](core_02.010_values_principles_continuity_aim.md), [core_02.020_interaction_interpretation.md](core_02.020_interaction_interpretation.md), [core_02.030_constitutional_interpretation.md](core_02.030_constitutional_interpretation.md), [core_02.040_stewardship_capacity_principles.md](core_02.040_stewardship_capacity_principles.md), [core_02.050_governance_incentive_application.md](core_02.050_governance_incentive_application.md)
 - **Ch 3:** [core_03.000_definitions_home.md](core_03.000_definitions_home.md)
-- **Ch 4:** [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md), [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md), [core_04.020_rights_part_d.md](core_04.020_rights_part_d.md), [core_04.030_rights_part_e.md](core_04.030_rights_part_e.md), [core_04.040_rights_part_f.md](core_04.040_rights_part_f.md)
+- **Ch 4:** [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md), [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md), [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md), [core_04.050_rights_part_f.md](core_04.050_rights_part_f.md), [core_04.060_rights_part_g.md](core_04.060_rights_part_g.md)
 - **Ch 5:** [core_05.000_charters.md](core_05.000_charters.md)
 - **Ch 6:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md)
 - **Ch 7:** [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md)

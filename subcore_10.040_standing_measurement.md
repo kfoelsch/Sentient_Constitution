@@ -92,9 +92,9 @@ Without a shared scale, the same harm could be called minor in one place and gra
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:
-  - [Article XXIV-A](core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction) (*Standing Distinction*);
-  - [Article XXV](core_04.030_rights_part_e.md#article-xxv-justice-after-verified-violation) (*Justice After Verified Violation*);
-  - [Article XXIX](core_04.030_rights_part_e.md#article-xxix-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+  - [Article XXIV-A](core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction) (*Standing Distinction*);
+  - [Article XXV](core_04.050_rights_part_f.md#article-xxv-justice-after-verified-violation) (*Justice After Verified Violation*);
+  - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
 
 ### 3. Question 2 — How Good or Bad Was It?
 <details>
@@ -246,7 +246,7 @@ Check this before you pick a Contribution Axis slot:
 | Harm pushed onto others, or a burden that was hidden | Caps the benefit credited to the disputed pathway (the specific route the benefit is credited to), or rules it out. |
 | Verified capture risk (the arrangement could be taken over by narrow interests), structural dependency (sentients are built into relying on it), or exit and lock-in design (it is hard to leave) | Limits the credit for good stewardship. |
 | Verified repair of an accessibility or participation barrier | May raise how much the benefit matters (its materiality) and support the **Access and Inclusion** benefit-route descriptor under **section 5.1**. |
-| A significant reward that came from an incentive setup that works against the Constitution, from anti-constitutional conduct, or from a materially flawed process | Does not count as benefit by default. In that case, apply [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) and the Adoption Transition limit in [Article XXXIII-A](core_04.040_rights_part_f.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). |
+| A significant reward that came from an incentive setup that works against the Constitution, from anti-constitutional conduct, or from a materially flawed process | Does not count as benefit by default. In that case, apply [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) and the Adoption Transition limit in [Article XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). |
 
 ##### 4.2.2 How the Way a Harm Was Caused Is Recorded
 
@@ -297,7 +297,7 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 
 | **What you find** | **How to record it** |
 | --- | --- |
-| Knowingly accepting or keeping a significant reward that works against the Constitution, without timely protected reporting (reporting that is shielded from retaliation) | Recorded under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), subject to [Article XXXIII-A](core_04.040_rights_part_f.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). Only the verified constitutional loss it causes affects the slot. |
+| Knowingly accepting or keeping a significant reward that works against the Constitution, without timely protected reporting (reporting that is shielded from retaliation) | Recorded under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), subject to [Article XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). Only the verified constitutional loss it causes affects the slot. |
 
 **Misaligned-reward boundary.** This chapter only measures how a verified misaligned reward (a reward that works against the Constitution) affects the Contribution Axis or the Violation Axis. [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) sets out the reporting duty, the exclusions, the consequences of giving up the reward (forfeiture), the correction duties, and the routing rules.
 

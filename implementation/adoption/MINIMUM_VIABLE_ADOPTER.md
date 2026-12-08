@@ -57,7 +57,7 @@ This page does **not**:
 - Let an estimate, a shared note, or “we are Profile 2” claim constitutional protection while dodging matching obligations
 - Bind host products, labs, vendors, platforms, or other sentients who did not consent ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
 - Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
-- Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXIV-A](../../core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction))
+- Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction))
 - Drop the **pre-release** banner or substitute for a publication cut ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md))
 
 **Same duties for both kinds of steward.** [Chapter Two §16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard). Do not invent an AI-only overlay. Do not exempt humans. Headcount *N* counts human and AI stewards who actually hold the work; it does not mint a second standard.
@@ -280,7 +280,7 @@ Treat these as **duty homes**, not automatically as separate offices. One body m
 | **CS-8.305 and Subcore 8-A** classification | Always, if you claim a class. Honesty about Class *X* is a prerequisite for every profile below |
 | **CS-21.305** critical-system stewardship | Class A/B (and Class C where gated) |
 | **CS-4.350** migration | **After** a recorded adoption document, not before |
-| **CS-4.305 onward-transfer rule** (core personal data) | Always, for any body that holds core personal data about sentients. A stock held to sell or compile, or inherited, is wound down in the body's transition plan. See [Subcore 4-A §6.0 Access-posture bands](../../subcore_04.050_data_types.md#onward-transfer-of-type-h-and-type-i-data) |
+| **CS-4.305 onward-transfer rule** (core personal data) | Always, for any body that holds core personal data about sentients. A stock held to sell or compile, or inherited, is wound down in the body's transition plan. See [Subcore 4-A §6.0 Access-posture bands](../../subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data) |
 
 ---
 

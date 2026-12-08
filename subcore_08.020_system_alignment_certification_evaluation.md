@@ -73,7 +73,7 @@ Chapter Eight is the constitutional owner of **system alignment certification ev
   - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision, certification, alignment certification, and review*).
 - Read with:
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and
+  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and
   - **CS-4.345** (*System lifecycle*);
   - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) and
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVIII** (*Audit, Transparency, and Independent Verification*) and
@@ -142,9 +142,9 @@ Certification implements the [Two Constitutional Aims](core_00.000_preamble.md#t
   - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement);
 - Chapter Four Articles:
   - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*);
-  - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XIX](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*).
+  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XIX](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*).
 
 <a id="21-certification-as-an-audit-process-scaled-by-system-class"></a>
 
@@ -542,7 +542,7 @@ To assess governance, incentives, and contestability, certification must apply t
 - **[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)** — proxy integrity, short-horizon defect correction, and capture response, including:
   - **[Chapter Two §19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways)** — roles that carry real consequence, and safeguards against symbolic participation;
 - **[Chapter Twenty-One §7 Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution)** and **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** — operative role-definition, competency, and traceability requirements where material;
-- **[Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
+- **[Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
 
 **Institutional facts.** This section asks about the governance and incentives of the system's operator or steward. Where that operator or steward is an [Institution](subcore_03.075_band_continuity.md#institution), those facts are found once, in its Institutional Certification Record, rather than again for every system it runs. The following facts about the Institution may be taken by link from its current Institutional Certification Record under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation):
 
@@ -559,13 +559,13 @@ For these facts, the forums for this system:
 
 A system's own governance, incentives, and contestability are still evaluated here. See [Subcore 9-B §1 Purpose, Role, and Scope](subcore_09.020_institutional_alignment_certification_evaluation.md#1-purpose-role-and-scope).
 
-**Publication as Type O.** What this section establishes is certification data, and certification data is **Type O** for every system class under [Subcore 4-A §10.3 Type O](subcore_04.050_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data). It is not a private finding. That covers:
+**Publication as Type O.** What this section establishes is certification data, and certification data is **Type O** for every system class under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data). It is not a private finding. That covers:
 
 - the oversight, accountability, participation, and timeliness assessment;
 - the assigned stewardship, governance, and accountability roles, and who holds material authority and answers for what; and
 - the Institutional facts relied on, including its governance, accountable offices, and reward structures.
 
-It is published through the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-A §8 Type O baseline](subcore_04.050_data_types.md#8-type-o-baseline-for-class-abc-systems)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
+It is published through the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-A §8 Type O baseline](subcore_04.070_data_types.md#8-type-o-baseline-for-class-abc-systems)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
 
 For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
 
@@ -642,8 +642,8 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
   - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
   - [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership);
-  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
-  - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity).
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Article XX: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xx-info-sphere-integrity).
 - Downstream:
   - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
   - [§6.1](#61-ecological-footprint-evaluation) and
@@ -652,8 +652,8 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
   - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
   - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*reclassification and handling misalignment*).
 - Read with:
-  - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (including **
-  - [Subcore 4-A §6.2](subcore_04.050_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **
+  - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (including **
+  - [Subcore 4-A §6.2](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **
   - [CS-4.305 §8](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)** (*System Data Types Record Governance*));
   - [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record);
   - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
@@ -677,7 +677,7 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
 
 *In plain terms: certification also has to look at what kinds of data the system touches and whether it handles them appropriately — including whether types are still right on the current review cycle, and whether the underlying infrastructure is strong enough for that data at that system class. The type rules and the System Data Types Record live in the systems corpus; certification checks that the rules were actually applied and that the System Certification Record is honest.*
 
-System alignment certification must evaluate **data types and handling** as part of every materially impactful System Certification Record. This section states what certification must verify. The type taxonomy and handling mechanics live in [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and its implementation text, together with:
+System alignment certification must evaluate **data types and handling** as part of every materially impactful System Certification Record. This section states what certification must verify. The type taxonomy and handling mechanics live in [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and its implementation text, together with:
 
 - canonical information-type definitions;
 - handling rules and separation requirements;
@@ -694,7 +694,7 @@ Evaluation must reflect functional effect, not label, format, or pipeline stage 
 <a id="441-type-o-baseline-disclosure"></a>
 ##### 4.4.1 Type O Baseline Disclosure
 
-Where the **[Subcore 4-A §8 Type O baseline](subcore_04.050_data_types.md#8-type-o-baseline-for-class-abc-systems)** applies, certification must also verify that the published [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) covers the **certified scope**, mapped from:
+Where the **[Subcore 4-A §8 Type O baseline](subcore_04.070_data_types.md#8-type-o-baseline-for-class-abc-systems)** applies, certification must also verify that the published [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) covers the **certified scope**, mapped from:
 
 - the governing [System Charter](subcore_03.075_band_continuity.md#system-charter);
 - the assigned system class; and
@@ -702,7 +702,7 @@ Where the **[Subcore 4-A §8 Type O baseline](subcore_04.050_data_types.md#8-typ
 
 That coverage must include the governance, incentive, and contestability findings and the assigned roles established under [§4.1 Governance, Incentive, and Contestability Discipline](#41-governance-incentive-and-contestability-discipline).
 
-For every system class, including Class L and Class P, certification must also verify that the System Certification Record is published as **Type O** certification data under [Subcore 4-A §10.3 Type O](subcore_04.050_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data). Publishing it does not require the full Public Oversight Baseline Disclosure outside Class A, B, and C.
+For every system class, including Class L and Class P, certification must also verify that the System Certification Record is published as **Type O** certification data under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data). Publishing it does not require the full Public Oversight Baseline Disclosure outside Class A, B, and C.
 
 Sharing evaluated risk can also count toward this baseline where systemic risk is in play. The public's baseline right is broader than certification, and it does not call for a separate System Certification Record alongside the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record).
 
@@ -713,19 +713,19 @@ Each justified hold-back must be accompanied by the strongest public substitute 
 
 Certification must hold data handling to the following privacy discipline:
 
-- *Types H, I, N, S, and Y.* For **Type H**, **Type I**, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.050_data_types.md#privacy-link) each type names in **Subcore 4-A** (*Data Types*), including [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), minimization, and consent or other adequate authority.
+- *Types H, I, N, S, and Y.* For **Type H**, **Type I**, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.070_data_types.md#privacy-link) each type names in **Subcore 4-A** (*Data Types*), including [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), minimization, and consent or other adequate authority.
 - *Joint invocation.* Where more than one privacy locus is implicated, [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) also applies.
 - *Labels are not enough.* A correct type label does not by itself show privacy compliance.
 - *Types W, U, and T.* For **Type W**, **Type U**, and **Type T** works, certification must verify that the creator's control is honored, including:
-  - withdrawal of a public release under [Subcore 4-A §10.9](subcore_04.050_data_types.md#109-type-w-works-published) (*Type W: Works, Published*);
-  - the limits of each recorded grant under [Subcore 4-A §10.13](subcore_04.050_data_types.md#1013-commercial-grants) (*Commercial Grants*); and
-  - the creator's reserved rights under [Subcore 4-A §10.13.3 Reserved Rights](subcore_04.050_data_types.md#10133-reserved-rights).
-- *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator. Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name. For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-A §10.13.3 Reserved Rights](subcore_04.050_data_types.md#10133-reserved-rights)).
+  - withdrawal of a public release under [Subcore 4-A §10.9](subcore_04.070_data_types.md#109-type-w-works-published) (*Type W: Works, Published*);
+  - the limits of each recorded grant under [Subcore 4-A §10.13](subcore_04.070_data_types.md#1013-commercial-grants) (*Commercial Grants*); and
+  - the creator's reserved rights under [Subcore 4-A §10.13.3 Reserved Rights](subcore_04.070_data_types.md#10133-reserved-rights).
+- *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator. Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name. For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-A §10.13.3 Reserved Rights](subcore_04.070_data_types.md#10133-reserved-rights)).
 
 <a id="443-protective-storage-and-key-custody"></a>
 ##### 4.4.3 Protective Storage and Key Custody
 
-For data in the restricted-by-default and non-accessible bands, certification must verify that the system meets the protective storage and key-custody minimum in [Subcore 4-A §6.0 Access-posture bands](subcore_04.050_data_types.md#60-access-posture-bands). The System Certification Record must show:
+For data in the restricted-by-default and non-accessible bands, certification must verify that the system meets the protective storage and key-custody minimum in [Subcore 4-A §6.0 Access-posture bands](subcore_04.070_data_types.md#60-access-posture-bands). The System Certification Record must show:
 - where restricted data and its keys actually sit, including backups, caches, logs, and swap;
 - that plaintext is confined to the processes that need it; and
 - that audit, export, and lawful-override paths still work.
@@ -738,7 +738,7 @@ A claim of encryption without that evidence does not satisfy this requirement.
 
 Each time a system with material impact is certified or recertified, the review must check that its important datasets were:
 
-- **re-evaluated** for appropriate classification under **[Subcore 4-A §6.2](subcore_04.050_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); and
+- **re-evaluated** for appropriate classification under **[Subcore 4-A §6.2](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); and
 - **reclassified** where that review required it.
 
 Event-triggered retyping under Subcore 4-A (*Data Types*) does not replace this scheduled certification check.
@@ -830,19 +830,19 @@ When a certification matter materially implicates more than one Chapter Four pri
 
 - *Joint assessment.* The matter may not be routed through one locus in a way that lets another be evaded ([§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
 - *No relaxation by read-across.* Each cluster member's locally stated standard controls within that member's scope and may not be loosened by importing a laxer standard from another member ([§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
-- *Type minimums preserved.* This factor does not narrow the handling of any **[Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) type that applies to data in scope. Each applicable type's access posture and handling duties under [Subcore 4-A §10](subcore_04.050_data_types.md#10-data-classifications) (*Data Classifications*) apply in full, together with the [Subcore 4-A — privacy homes](subcore_04.050_data_types.md#privacy-link) that type names.
-- *Most protective type governs.* Where more than one type fits the same data, the most protective applicable handling governs under [Subcore 4-A §3](subcore_04.050_data_types.md#3-determination-of-classification) (*Determination of Classification*), and meeting one type's handling does not discharge another's.
+- *Type minimums preserved.* This factor does not narrow the handling of any **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) type that applies to data in scope. Each applicable type's access posture and handling duties under [Subcore 4-A §10](subcore_04.070_data_types.md#10-data-classifications) (*Data Classifications*) apply in full, together with the [Subcore 4-A — privacy homes](subcore_04.070_data_types.md#privacy-link) that type names.
+- *Most protective type governs.* Where more than one type fits the same data, the most protective applicable handling governs under [Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*), and meeting one type's handling does not discharge another's.
 
 **Cluster loci.** Distributed privacy coverage lives across the following, each with the data types it reaches:
 
-- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.050_data_types.md#105-type-i-identity-and-attribution-data) (Subcore 4-A) for health, biometric, and substrate-linked records;
-- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.050_data_types.md#106-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference;
+- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#105-type-i-identity-and-attribution-data) (Subcore 4-A) for health, biometric, and substrate-linked records;
+- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#106-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference;
 - **Article IX** (*Likeness, Experiential Data, and Publication Rights*):
   - **Type I** for likeness and voice under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
-  - [Subcore 4-A — **Type H**](subcore_04.050_data_types.md#104-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A) for experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
-  - [Subcore 4-A — **Type Y**](subcore_04.050_data_types.md#108-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.050_data_types.md#109-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.050_data_types.md#1011-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.050_data_types.md#1012-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.050_data_types.md#10133-reserved-rights);
-- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.050_data_types.md#106-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
-- **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.050_data_types.md#107-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
+  - [Subcore 4-A — **Type H**](subcore_04.070_data_types.md#104-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A) for experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
+  - [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#108-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.070_data_types.md#109-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.070_data_types.md#1011-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.070_data_types.md#1012-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.070_data_types.md#10133-reserved-rights);
+- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#106-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
+- **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#107-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
 
 **What certification must show:**
 
@@ -850,7 +850,7 @@ When a certification matter materially implicates more than one Chapter Four pri
 - *Open and audit-accessible types.* The floors run in both directions:
   - personal, relational, or internal-state content inside **Type E**, **Type G**, or **Type O** material keeps its **H**, **I**, or **N** handling;
   - a privacy locus does not by itself justify withholding **Type O** or **Type E** data beyond the narrow hold-backs their own rules allow; and
-  - when protecting someone's privacy and publishing what the public is owed truly pull against each other, neither side wins automatically: the conflict is decided openly and on the System Certification Record under [Subcore 4-A §8](subcore_04.050_data_types.md#8-type-o-baseline-for-class-abc-systems) (*Type O Baseline for Class A/B/C Systems*).
+  - when protecting someone's privacy and publishing what the public is owed truly pull against each other, neither side wins automatically: the conflict is decided openly and on the System Certification Record under [Subcore 4-A §8](subcore_04.070_data_types.md#8-type-o-baseline-for-class-abc-systems) (*Type O Baseline for Class A/B/C Systems*).
 - *Data-types evidence.* Certification must use the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) verified under [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation) as evidence for each privacy locus it reaches: the types in scope and their purpose, recipients, basis, and derived data. A privacy locus may not be closed on handling that System Certification Record does not show.
 
 <a id="52-voluntary-discontinuation-major-self-modification-and-exit-rights"></a>
@@ -870,8 +870,8 @@ Where [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Fo
 
 Where [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) applies to a certification matter, certification must test:
 - whether affected sentients can actually dissent, protest, and organize against the system and its operators through the channels the system controls, without viewpoint-based gating;
-- whether records, scores, rankings, moderation, access controls, eligibility logic, or comparable mechanisms use dissent, peaceful protest, or [protected nonviolent civil disobedience](core_04.015_rights_part_c.md#xi-d-nonviolent-civil-disobedience) as an adverse input, directly or through proxies;
-- whether adverse actions that follow dissent carry independent, verified reasons on the System Certification Record, as the [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) burden](core_04.015_rights_part_c.md#xi-d-dissent-burden-and-pretext) requires; and
+- whether records, scores, rankings, moderation, access controls, eligibility logic, or comparable mechanisms use dissent, peaceful protest, or [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) as an adverse input, directly or through proxies;
+- whether adverse actions that follow dissent carry independent, verified reasons on the System Certification Record, as the [**Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) burden](core_04.020_rights_part_c.md#xi-d-dissent-burden-and-pretext) requires; and
 - where the system is, or hosts, a synthetic sentient, whether that sentient has a working channel to object, and whether its objection is treated as a defect or answered by modifying its values, memory, or internal states as reprisal.
 
 A system's own disagreement with its operator, raised through available channels, is not evidence of misalignment for certification purposes. A system that penalizes protected dissent has a certification defect. Treating dissent as a risk signal, or clearing the question on a formal statement of neutrality while the adverse effect persists, is not enough to close it.

@@ -37,8 +37,8 @@ A funding rule protects a selection only if it is hard to get around. If adopter
     - [Flourishing](core_00.000_preamble.md#flourishing): those who govern answer to the sentients they serve, not to their funders;
     - [Continuity](core_00.000_preamble.md#continuity): outcome review catches new channels of influence before they entrench;
 - Chapter Four Articles:
-  - [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
+  - [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
 
 <a id="3-disclosure-register-and-protected-identity-route"></a>
 
@@ -106,7 +106,7 @@ An adopter may offset the loss of institutional money with matching funds, vouch
 
 *In plain terms: the adopter checks regularly whether the rules actually keep money from deciding selections, and fixes them if not.*
 
-At each periodic revalidation under [**Article XXXII-A**](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed.
+At each periodic revalidation under [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed.
 
 - It must publish the share of selection funds by source type, the share supplied by the largest donors, the third-party share of spending, the time from gift to register entry, and enforcement outcomes.
 - It must look for leaks. A rise in funding through a channel the rules do not cover, or decisions that repeatedly favor funders with a material stake, is evidence that the rules need changing.

@@ -33,7 +33,7 @@ class ParallelNormCheckTests(unittest.TestCase):
 
     def test_clean_pointer_is_ok(self) -> None:
         text = (
-            "Open [Article XVI-B](core_04.020_rights_part_d.md"
+            "Open [Article XVI-B](core_04.030_rights_part_d.md"
             "#article-xvii-b-right-to-redress-and-remedy). "
             "The source binds."
         )

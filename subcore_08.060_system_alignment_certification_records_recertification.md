@@ -98,10 +98,10 @@ Systems change after they are certified: new versions ship, owners change, and r
   - [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design);
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
 - Chapter Four Articles:
-  - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Article XXXIII-A](core_04.040_rights_part_f.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
+  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
+  - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
 
 ### 3. System Certification Record
 
@@ -122,9 +122,9 @@ Systems change after they are certified: new versions ship, owners change, and r
   - [**Def.O1** *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
 - Downstream: [§4](#4-recertification-and-reopening) (*recertification and reopening*); [§6.3](#63-verified-input-gate) (*verified-input gate*); [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5) (*forum case records, Standing-Record contests*).
 - Read with:
-  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
-  - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and
+  - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and
   - **CS-4.345** (*System lifecycle*);
   - **CJS-3.110 §4** (*transparency levels and audit-access terms*).
 - Subsections:
@@ -225,12 +225,12 @@ Those findings must reflect what the evaluation actually found, not section titl
 
 <br>
 
-*In plain terms: a System Certification Record only works if sentients can read it and check it. This section puts transparency and auditability on the System Certification Record itself, as concrete requirements rather than abstract ideals. Under the **oversight** Tetrad leg, oversight requires auditing. System alignment certification is one especially large audit process, and it must meet those floors here. It does not own or replace [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) or the other audit modes. The third requirement, that sentients can push back, is in [§5 Challenging a Certification](#5-challenging-a-certification).*
+*In plain terms: a System Certification Record only works if sentients can read it and check it. This section puts transparency and auditability on the System Certification Record itself, as concrete requirements rather than abstract ideals. Under the **oversight** Tetrad leg, oversight requires auditing. System alignment certification is one especially large audit process, and it must meet those floors here. It does not own or replace [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) or the other audit modes. The third requirement, that sentients can push back, is in [§5 Challenging a Certification](#5-challenging-a-certification).*
 
 This section applies [Transparency](subcore_03.085_band_oversight.md#transparency) and [Auditability](subcore_03.085_band_oversight.md#auditability) to System Certification Records. They are the "reachable" and "reconstructable" parts of [Record Integrity](subcore_03.070_band_accountability.md#record-integrity), which covers the whole System Certification Record ([§3 System Certification Record](#3-system-certification-record)). Canonical term homes and owner boundaries are in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation). Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
 
 - **Transparency** and **auditability** put **oversight** into practice; and
-- Record clarity under [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) puts **timeliness** into practice, scaled to system class and [material stake](core_00.000_preamble.md#material-stake).
+- Record clarity under [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) puts **timeliness** into practice, scaled to system class and [material stake](core_00.000_preamble.md#material-stake).
 
 **Transparency** — sentients must be able to see what matters:
 
@@ -242,10 +242,10 @@ This section applies [Transparency](subcore_03.085_band_oversight.md#transparenc
   - certification conditions;
   - outcomes; and
   - reliance limits;
-- A System Certification Record is **Type O** certification data for every system class. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §10.3 Type O](subcore_04.050_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data);
+- A System Certification Record is **Type O** certification data for every system class. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data);
 - Limits on disclosure justified by safety or security are permitted only where they are consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) and Chapter Two disclosure constraints;
 - Volume, formatting, or technical obscurity must not stand in for decision-relevant clarity; and
-- The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](subcore_03.085_band_oversight.md#transparency) and Public Oversight Baseline Disclosure, and implemented as **Type O** data under **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, read with **CJS-3.110 §4** (*transparency levels and audit-access terms*).
+- The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](subcore_03.085_band_oversight.md#transparency) and Public Oversight Baseline Disclosure, and implemented as **Type O** data under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, read with **CJS-3.110 §4** (*transparency levels and audit-access terms*).
 
 **Auditability** — sentients must be able to reconstruct and check the System Certification Record:
 
@@ -281,7 +281,7 @@ This section applies [Transparency](subcore_03.085_band_oversight.md#transparenc
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*reopened forum supervision*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- Read with: **[Subcore 4-A §6.2](subcore_04.050_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*).
+- Read with: **[Subcore 4-A §6.2](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*).
 - Subsections:
   - [§4.1](#41-recertification-schedule-and-the-new-system-certification-record) (*recertification schedule and the new System Certification Record*);
   - [§4.2](#42-reopening-triggers) (*reopening triggers*);
@@ -357,7 +357,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
   - an ecological objection.
 - **Classification and data-type misalignment:**
   - system-class misalignment, or overdue reassessment, under **[Subcore 8-A §3 Criticality, Concentration, Temporal, and Adversarial Factors](subcore_08.010_system_classification.md#3-criticality-concentration-temporal-and-adversarial-factors)**, specifically its [Subcore 8-A §3.5 reclassification requirement](subcore_08.010_system_classification.md#35-reclassification-requirement);
-  - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-A §6 Cross-Domain Governance Principles](subcore_04.050_data_types.md#6-cross-domain-governance-principles)**, specifically its [Subcore 4-A §6.2 reclassification and lifecycle governance](subcore_04.050_data_types.md#62-reclassification-and-lifecycle-governance);
+  - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-A §6 Cross-Domain Governance Principles](subcore_04.070_data_types.md#6-cross-domain-governance-principles)**, specifically its [Subcore 4-A §6.2 reclassification and lifecycle governance](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance);
   - classification misalignment.
 - **System Charter and operator governance:**
   - a [System Charter](subcore_03.075_band_continuity.md#system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;
@@ -498,7 +498,7 @@ Evasion of this chapter's obligations is governed by Subcore 3-B — this chapte
   - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (*the outcome a challenge may contest*);
   - [§3](#3-system-certification-record) (*the System Certification Record that names the challenge paths*);
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
-  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 - Downstream: [§4](#4-recertification-and-reopening) (*a credible challenge reopens review*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*the forum paths for a challenged point*).
 - Subsections:
   - [§5.1](#51-when-the-path-opens) (*when the path opens*); and
@@ -519,7 +519,7 @@ Evasion of this chapter's obligations is governed by Subcore 3-B — this chapte
 
 This section is part of sub-phase **VIa** of Phase VI (Operate), with [§4 Recertification and Reopening](#4-recertification-and-reopening). It covers how affected parties challenge a System Certification Record. The published record challenge path opens when the outcome is published, as [§5.1 When the Path Opens](#51-when-the-path-opens) says.
 
-Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Contestability](subcore_03.070_band_accountability.md#contestability) puts **accountability** into practice and keeps **participation** open in challenge paths. Contest windows under [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) put **timeliness** into practice.
+Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Contestability](subcore_03.070_band_accountability.md#contestability) puts **accountability** into practice and keeps **participation** open in challenge paths. Contest windows under [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) put **timeliness** into practice.
 
 Affected parties must have real ways to challenge the System Certification Record:
 
@@ -548,7 +548,7 @@ Affected parties must have real ways to challenge the System Certification Recor
 When the path opens, and how long it stays open:
 
 - For a system that is not yet operating, the published record challenge path opens when the system's first certification outcome is published, whatever the outcome. That lets a challenge be filed, and reliance stayed, before the system goes live under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate).
-- A system that is already operating already has stakeholders. So its path is already open, or it opens when the system's record opens. That covers a system under an [Article XXXIII-A](core_04.040_rights_part_f.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) Adoption Transition window and a later certification pass.
+- A system that is already operating already has stakeholders. So its path is already open, or it opens when the system's record opens. That covers a system under an [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) Adoption Transition window and a later certification pass.
 - **Stakeholders** are sentients the system materially affects or who materially rely on it, as found in evaluation and not as identified by the operator.
 - Until the path opens for a system not yet operating, the System Certification Record still names it ([Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)). The component, lead-integrity, and escalation paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 - The path stays open while the system has stakeholders. A system that gains stakeholders after certification reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening).
@@ -565,14 +565,14 @@ A System Certification Record must name the four challenge paths below, so anyon
 - **Published record challenge path** — the ordinary first step for an ordinary dispute about the System Certification Record. The System Certification Record names the contest seat ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)):
   - who receives the challenge;
   - how to file it; and
-  - that windows under [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
+  - that windows under [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
 
   Internal operator review, vendor attestation, or technical sign-off is not this path.
 - **Component forum path** — for a challenge to one finding in the System Certification Record. It goes to the Chapter Sixteen forum family that has authority over that finding.
 - **Lead-integrity path** — for a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon. It goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
 - **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Sixteen. That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another. It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
 
-Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration. Unfinished use of the published record challenge path must not stall those forum paths or use up [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
+Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration. Unfinished use of the published record challenge path must not stall those forum paths or use up [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
 <a id="6-relationship-to-standing"></a>
 

@@ -42,10 +42,11 @@ assert CORE_FILES == _CORE_FILES_CHECK
 RIGHTS_FILES = (
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
-    "core_04.015_rights_part_c.md",
-    "core_04.020_rights_part_d.md",
-    "core_04.030_rights_part_e.md",
-    "core_04.040_rights_part_f.md",
+    "core_04.020_rights_part_c.md",
+    "core_04.030_rights_part_d.md",
+    "core_04.040_rights_part_e.md",
+    "core_04.050_rights_part_f.md",
+    "core_04.060_rights_part_g.md",
 )
 ARTICLE_TITLE = re.compile(r"^Article\s+[IVXLCDM]+(?:-[A-Z])?\b")
 GENERATED_DIR = "doc_architecture/generated"

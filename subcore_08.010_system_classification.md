@@ -71,7 +71,7 @@ If every system carried the full weight of every duty, small and private systems
 - Chapter Two principles: [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement);
 - Chapter Four Articles:
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-  - [Article XVII](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
+  - [Article XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
 
 ### 3. Criticality, Concentration, Temporal, and Adversarial Factors
 
@@ -238,7 +238,7 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
 - **Contingent claims and event markets**
   - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
   - Constitutional direction: [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Stewardship scale: **CS-21.305 — Critical system stewardship**
-  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XX** (*Info-Sphere Integrity*)](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
+  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XX** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xx-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
   - This layer does **not** set licensing, criminal, or tax rules for gambling
 
 <a id="63-scarce-capacity-api-and-traffic-priority-handling"></a>

@@ -27,7 +27,7 @@
       },
       "rights_floor": {
         "label": "Article XXXI-C",
-        "href": "core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+        "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
       },
       "emergency_reuse": {
         "label": "Chapter Seventeen §5.1 restore-challenge windows",
@@ -148,7 +148,7 @@
       "owners": [
         {
           "label": "Article XVIII",
-          "href": "core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification"
+          "href": "core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification"
         },
         {
           "label": "Subcore 3-M — Auditability",
@@ -190,7 +190,7 @@
         },
         {
           "label": "Article XVII-B",
-          "href": "core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy"
+          "href": "core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy"
         },
         {
           "label": "Chapter Two §6.1 Correction and Remedy",
@@ -243,7 +243,7 @@
           },
           {
             "label": "Article XXXI-C",
-            "href": "core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+            "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
           }
         ]
       },
@@ -268,11 +268,11 @@
       "owners": [
         {
           "label": "Article XVII-A",
-          "href": "core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline"
+          "href": "core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline"
         },
         {
           "label": "Article XVII-B",
-          "href": "core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy"
+          "href": "core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy"
         },
         {
           "label": "Subcore 3-L — Authority Stack",
@@ -356,7 +356,7 @@
         },
         {
           "label": "Article XVII-A",
-          "href": "core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline"
+          "href": "core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline"
         }
       ],
       "conflict_rule": "No instruction requiring unlawful or unconstitutional conduct is a valid compliance defense. A principal's offer to take responsibility does not transfer the duty.",
@@ -496,7 +496,7 @@
         },
         {
           "label": "Article XXX",
-          "href": "core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards"
+          "href": "core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards"
         }
       ],
       "conflict_rule": "Value and rights collisions in operation use §6, not an invented article-to-article override. Interpreters must not resolve ambiguity by Abstract Strictness or by contracting Chapter Four except where Chapter Two expressly permits.",
@@ -522,7 +522,7 @@
       "owners": [
         {
           "label": "Article XXVIII-A",
-          "href": "core_04.030_rights_part_e.md#article-xxviii-a-proportional-comprehensibility-right"
+          "href": "core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right"
         },
         {
           "label": "Chapter Two §15.1 Distributed Understanding",
@@ -530,7 +530,7 @@
         },
         {
           "label": "Article XVII-A",
-          "href": "core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline"
+          "href": "core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline"
         }
       ],
       "conflict_rule": "Complexity and specialist-only surfaces must not defeat Article XVII-A. Companions may add explanation; they may not hide the next step.",
@@ -626,7 +626,7 @@
       "owners": [
         {
           "label": "Article XXXI-C",
-          "href": "core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+          "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
         },
         {
           "label": "Chapter Seventeen §5",
@@ -650,7 +650,7 @@
           },
           {
             "label": "Article XXXI-C",
-            "href": "core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+            "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
           }
         ]
       },

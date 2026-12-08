@@ -68,7 +68,7 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 - Chapter Four Articles:
   - [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*);
   - [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*);
-  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-independence-and-placement"></a>
 
@@ -182,7 +182,7 @@ Each stewardship plan answers the outlook for the body's own area and the sentie
 - **the focus risks:** the register risks and priorities that the outlook marks as material for bodies of its kind and class, at most a published number (by default, five), together with any others the body chooses to add;
 - what the body will do about each, by when, and with what resources, or why it will not act, in concrete steps for the first and second outlook horizons and as a stated direction for the third, fourth, and fifth outlook horizons;
 - any other planning the body judges important to the sentients it represents;
-- how the stakeholders it represents were heard in making the plan, through the routes [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
+- how the stakeholders it represents were heard in making the plan, through the routes [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
 - the indicators by which progress will be judged; and
 - for a public body, how the plan fits the governing authority's strategy under [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 
@@ -215,10 +215,10 @@ The office reviews and publishes what it receives, but the plan stays the body's
     - **Evaluates plans:** checking whether each plan deals with the risks and priorities in the outlook that bear on the body, and whether its steps, timing, and resources could actually deliver what it promises;
     - **Evaluates progress reports:** checking whether the body has moved forward on the indicators its own plan set, not merely been busy;
     - **When:** the reviews of each cycle's plans and reports appear in the next Yearly Stewardship Report under §4 (*Long-Term Outlook*).
-- **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-A §10.3 Type O](subcore_04.050_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §10 Data Classifications](subcore_04.050_data_types.md#10-data-classifications):
-    - **Typing first:** the body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](subcore_04.050_data_types.md#3-determination-of-classification), and where more than one type fits, the most protective one governs;
+- **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §10 Data Classifications](subcore_04.070_data_types.md#10-data-classifications):
+    - **Typing first:** the body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification), and where more than one type fits, the most protective one governs;
     - **What is withheld:** content of a type that is restricted or non-accessible by default, such as personal, relational, or identity data (Type H, Type I), inner-state data (Type N), security-sensitive material (Type S), or a sentient's own unreleased works (Type Y), is never published raw; Type G source records stay non-public but open to structured audit access;
-    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §8 Type O Baseline for Class A/B/C Systems](subcore_04.050_data_types.md#8-type-o-baseline-for-class-abc-systems);
+    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §8 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#8-type-o-baseline-for-class-abc-systems);
     - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why; no withholding may hide a material risk, a failure, or a lack of progress.
 - **Limits:**
     - the office may say that a plan falls short and why;
@@ -249,7 +249,7 @@ Each review ends with an **alignment rating** on a five-point ladder, so that re
 - **A rating below 3 opens the body to forum contest:**
     - **Who may bring it:** any sentient the body represents or materially affects, or the office itself; for a public body, any sentient;
     - **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
-    - **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+    - **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
     - **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
 
 <a id="76-failure-to-submit"></a>

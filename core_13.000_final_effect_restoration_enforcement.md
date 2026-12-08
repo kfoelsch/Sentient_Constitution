@@ -67,10 +67,10 @@ After the earlier steps, the results have to land somewhere concrete. If they be
   - [§5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
   - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - Chapter Four Articles:
-  - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*);
-  - [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXIV-B](core_04.050_rights_part_f.md#article-xxiv-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*);
+  - [Article XXV-B](core_04.050_rights_part_f.md#article-xxv-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 ### 3. Final Standing Effect
 
@@ -205,7 +205,7 @@ This subsection sets out what is public, what stays private, and how a public no
 - **No scoring or screening from notices:** Publishing a notice does not license anyone to use published notices to build a score, ranking, grade, badge, or screening product about a subject that is used to decide access or treatment, or to infer general trustworthiness, worth, or risk from them. That is the aggregation [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects) bars, and doing it is itself violation conduct.
   - Reporting, research, journalism, and oversight work that draws on published notices is not barred.
   - A gatekeeper uses the gatekeeper check in [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects), so no such product is ever needed.
-- **What the notice leaves out:** The notice carries no contact or location information and no activity history about the subject beyond the event itself. A published notice does not license anyone to compile contact, location, or activity data about the subject. That data stays Type I or Type H and falls under the onward-transfer rule in [Subcore 4-A §6.0 Access-posture bands](subcore_04.050_data_types.md#onward-transfer-of-type-h-and-type-i-data).
+- **What the notice leaves out:** The notice carries no contact or location information and no activity history about the subject beyond the event itself. A published notice does not license anyone to compile contact, location, or activity data about the subject. That data stays Type I or Type H and falls under the onward-transfer rule in [Subcore 4-A §6.0 Access-posture bands](subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data).
 - **Accuracy before publication:** Before a notice is published, the subject may point out errors of fact, which the custodian must correct where verified. This corrects errors of fact and does not reopen the violation finding.
 
 <a id="34-gatekeeper-checks-across-adopters-and-levels-of-trust"></a>

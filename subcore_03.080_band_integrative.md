@@ -247,7 +247,7 @@ A constitution with many parts can be played off against itself: one rule cited 
   - [Chapter Twenty-One §3 Authorization and Legitimacy of Governing Authority](core_21.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (27.000 §3);
   - [Chapter Twenty-One §3.1 Mechanism Families, Auditability, and Pluralism](core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1);
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
-  - [Article XIV-A: Stakeholder System Participation and Representation](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
+  - [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - Read with:
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
@@ -267,7 +267,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - how it is renewed, reauthorized, or transferred; and
     - the scope of the authority and the material limits on any power it delegates.
 
-    Recognized mechanism families, including hybrids, are listed in [Chapter Twenty-One §3.1 Mechanism Families, Auditability, and Pluralism](core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism). Hybrid or ordered designs must pass the [Article XIV-A](core_04.015_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions. Different mechanisms may coexist across federations if Rights Floors and non-domination hold.
+    Recognized mechanism families, including hybrids, are listed in [Chapter Twenty-One §3.1 Mechanism Families, Auditability, and Pluralism](core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism). Hybrid or ordered designs must pass the [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions. Different mechanisms may coexist across federations if Rights Floors and non-domination hold.
   - **Out of scope:**
     - silence, usage alone, market presence, or **marketing alignment** treated as authorization;
     - unwritten custom or an unpublished rule; and
@@ -387,6 +387,48 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 ---
 
+<a id="prior-art"></a>
+
+#### Prior Art
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Read with:
+  - [Innovation Reward and Anti-Enclosure](#innovation-reward-and-anti-enclosure) for the boundary between real contribution and enclosure;
+  - [Article XXI-D](core_04.030_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and [Article XXI-F](core_04.030_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for novelty, disclosure, and open prior-art challenge duties.
+
+</details>
+
+<br>
+
+*In plain terms: anything already known, published, used, or publicly accessible anywhere — including traditional, Indigenous, community-held, or orally preserved knowledge — cannot be newly claimed or locked up as someone's invention.*
+
+- **What it is**
+  - **In scope:** All knowledge, techniques, designs, implementations, publications, uses, or disclosures publicly accessible anywhere before a claimant's public disclosure of a functional work under [Article XXI-F](core_04.030_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
+    - Includes written, digital, physical, oral, traditional, Indigenous, and community-held knowledge and practices, regardless of format, language, institutional prestige, or geographic location.
+    - Also bars claims over trivial or obvious variations of existing prior art that add no material novelty.
+  - **Depends on:** [Innovation Reward and Anti-Enclosure](#innovation-reward-and-anti-enclosure) and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) — exclusion is warranted only for genuine, verifiable new contribution, never for enclosing shared or pre-existing knowledge.
+  - **Out of scope:**
+    - confidential private notes or secret internal work never made publicly accessible (except that an independent prior user keeps the right to continue their own use under **Article XXI-F** (*Inventions, Processes, and Functional Systems*)); and
+    - attribution or provenance credit for a newly created expressive work under **Article XXI-E** (*Creative and Expressive Works*), which is governed by originality rather than functional novelty.
+<a id="prior-art-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Are claims checked against real public and community knowledge before and after grant?* Use it here to test whether a claimed functional work is genuinely novel over everything already publicly accessible, not merely over formal patent databases.
+  - **Primary assessment:** Assess novelty against prior art by checking:
+    1. **Global and community reach:** Search technical literature, public repositories, open standards, and community-held or traditional-knowledge records — never limiting search to commercial registries.
+    2. **Claimant disclosure:** Require the claimant to disclose all relevant prior art they know of at filing and during examination.
+    3. **Non-obviousness:** Test whether the claimed advance would be obvious to a skilled practitioner combining existing prior art.
+    4. **Open challenge:** Allow any sentient or community to submit prior art before or after grant and narrow or cancel the claim where verified prior art covers it.
+<a id="prior-art-c"></a>
+- **What must hold**
+  - **Primary failure:** Granting or maintaining an exclusion right over knowledge, techniques, or designs already covered by prior art, including traditional, Indigenous, or community-held knowledge, or over trivial variations of existing work.
+  - **Secondary failure:** Intentionally withholding known relevant prior art when seeking or defending an exclusion claim; doing so voids the exclusion claim.
+  - **Tertiary failure:** Blocking an independent prior user who built and used the functional work before the claimant's public disclosure from continuing to use it without permission or fee.
+
+
+---
+
 <a id="no-bypass"></a>
 
 #### No-Bypass
@@ -394,7 +436,7 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1); [Article XXXII-B](core_04.040_rights_part_f.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
+- Downstream: Principles: [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1); [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -463,7 +505,7 @@ A constitution with many parts can be played off against itself: one rule cited 
   - [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12) (*the process that resolves collisions*);
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5);
   - [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13);
-  - [Article XXXI-B](core_04.040_rights_part_f.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
+  - [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
   - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint),
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
@@ -522,7 +564,7 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*); [Article XXXI-B](core_04.040_rights_part_f.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
+- Downstream: Principles: [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*); [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
   - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision),
   - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record),
@@ -994,7 +1036,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - **When it applies:** where [material stake](core_00.000_preamble.md#material-stake) calls for it and the applicable information-type rules permit it.
     - **What must stay available:** governance-relevant data, audit paths, and review tools, accessible to materially affected sentients. They must not be locked inside a single operator, vendor, or oversight bloc.
     - **What this default favors:** inspectable processes, contestable official records, and independent verification, consistent with [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration).
-    - **Subject to:** [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*). These include Type N (data that is non-accessible by default) and other classification limits on what may be collected, published, retained, or reconstructed.
+    - **Subject to:** [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*). These include Type N (data that is non-accessible by default) and other classification limits on what may be collected, published, retained, or reconstructed.
   - **Out of scope:** disclosure that information-type rules forbid. Openness is a default that yields to those limits, not a way around them.
 <a id="open-systems-data-and-auditing-a"></a>
 - **How to measure and assess**

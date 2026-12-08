@@ -94,9 +94,9 @@ Protections are most often lost not by repeal but by small steps: a narrower def
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
 - Chapter Four Articles:
-  - [Article XXX-A](core_04.030_rights_part_e.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*);
-  - [Article XXXII](core_04.040_rights_part_f.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*);
-  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*);
+  - [Article XXXII](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*);
+  - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 ### 3. Non-Regression Floor
 <details>
@@ -145,7 +145,7 @@ Material weakening includes indirect narrowing through:
 - Read with:
   - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) non-negotiable principle constraints;
   - [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) (21.000)legitimacy obligations;
-  - [Article XXX-A](core_04.030_rights_part_e.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*) and [Article XXX-B](core_04.030_rights_part_e.md#article-xxx-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*) for the forum's determination and its review;
+  - [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*) and [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*) for the forum's determination and its review;
   - [Chapter Twenty-Three §3.2](core_23.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (23.000 §3.2)for how a proposal is brought to that forum.
 </details>
 
