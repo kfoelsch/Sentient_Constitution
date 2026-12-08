@@ -51,7 +51,7 @@ See: [Protected Characteristics](../../../subcore_03.090_band_participation.md#p
 - **Today:** A new ID wallet, mobile lender, or NGO app is now the gate to water, a stall permit, a remittance, or a clinic queue. A fee or a data-share is the price of staying visible. Modernization means one vendor, opaque formats, and a fee to exit.
 - **With this Constitution:** Leaving, taking your records with you, and systems that can actually work with each other have to work in practice. Tricks that make leaving costly or confusing are violations.
 
-See: [Article XXV](../../../core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity); [Article XXV-C](../../../core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule).
+See: [Article XXVI](../../../core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity); [Article XXVI-C](../../../core_04.030_rights_part_e.md#article-xxvi-c-anti-lock-in-rule).
 
 **Unpaid care still cannot be the price of staying alive.**
 - **Today:** The household absorbs the clinic queue and the water walk, then the earner is told to “just work more.”
@@ -75,7 +75,7 @@ See: [CI-4.255](../../../corpus_institutions/ci_04.255_commons_cooperatives_mutu
 
 - **“This isn’t our law.”** Correct. It does not override applicable law ([Chapter Twenty-Four §7](../../../core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). Use inside an existing framework has to stay consistent with that framework.
 
-- **“Call this ‘developing world’ and you have already ranked us.”** You do not have to take that label to use this page. This brief is for someone who sells in a market, cooks, builds, drives, cares, or takes platform tasks, with thin public protections and a newly arrived ID, payment, or aid gate. It does not change the Rights Floor that applies to you. The same lock-in and labor patterns appear in rich cities. When work or leaving an app is actually at stake, those rules are located in the sections on [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) and [Article XXV](../../../core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity).
+- **“Call this ‘developing world’ and you have already ranked us.”** You do not have to take that label to use this page. This brief is for someone who sells in a market, cooks, builds, drives, cares, or takes platform tasks, with thin public protections and a newly arrived ID, payment, or aid gate. It does not change the Rights Floor that applies to you. The same lock-in and labor patterns appear in rich cities. When work or leaving an app is actually at stake, those rules are located in the sections on [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) and [Article XXVI](../../../core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity).
 
 ## What this will not pretend to give you
 

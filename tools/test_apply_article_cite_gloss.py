@@ -43,10 +43,10 @@ class GlossLineTests(unittest.TestCase):
 
     def test_repeated_title_with_double_closing_emphasis(self) -> None:
         t = "Justice Objective and Scope"
-        line = f"**Article XXIV-A** (*{t}*)** (*{t}*)** (justice objective)"
+        line = f"**Article XXV-A** (*{t}*)** (*{t}*)** (justice objective)"
         self.assertEqual(
             gloss_line(line, TITLES),
-            f"**Article XXIV-A** (*{t}*)** (justice objective)",
+            f"**Article XXV-A** (*{t}*)** (justice objective)",
         )
 
     def test_gloss_inside_link_text_repeated_after_link(self) -> None:

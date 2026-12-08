@@ -44,9 +44,9 @@ Protections are lost as easily through who decides as through what is written. I
     - [Flourishing](core_00.000_preamble.md#flourishing): protections sentients rely on are not traded away against the weaker class;
     - [Continuity](core_00.000_preamble.md#continuity): the floor holds across changes of power;
 - Chapter Four Articles:
-  - [Article XXIX-A](core_04.030_rights_part_e.md#article-xxix-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*);
-  - [Article XXIX-B](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXX-A](core_04.030_rights_part_e.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*);
+  - [Article XXX-B](core_04.030_rights_part_e.md#article-xxx-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 <a id="3-trade-offs-between-classes"></a>
 
@@ -67,9 +67,9 @@ A change that strengthens a protection for one covered class while weakening it 
 *In plain terms: the Constitutional Forum decides whether a change weakens a protection, in public, with reasons, after everyone has had time to respond.*
 
 Whether a change fails Substantive Test 1 is decided in public, by a forum, and not by the proposer:
-- **Decider:** Whether a proposed amendment fails Substantive Test 1 is decided by the **Constitutional Forum**, in a published determination with reasons under **Article XXIX-A** (*Bounded Interpretive Mandate and Public Reasons*);
+- **Decider:** Whether a proposed amendment fails Substantive Test 1 is decided by the **Constitutional Forum**, in a published determination with reasons under **Article XXX-A** (*Bounded Interpretive Mandate and Public Reasons*);
 - **Timing:** The determination follows the amendment comment window in **Chapter Twenty-Three §3.2** (*Proposal, Hearing, and Comment Window*);
-- **Review:** The determination is open to independent review under **Article XXIX-B** (*Challenge Rights and Independent Review*); and
+- **Review:** The determination is open to independent review under **Article XXX-B** (*Challenge Rights and Independent Review*); and
 - **Proposer's statement:** A proposer's own statement that a change is not a weakening is an input to that determination, not the determination.
 
 <a id="5-replacing-a-mechanism"></a>

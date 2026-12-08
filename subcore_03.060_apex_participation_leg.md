@@ -70,7 +70,7 @@ Decisions made without those they affect miss harms that only those sentients ca
 - Chapter Two principles: [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
 - Chapter Four Articles:
   - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
-  - [Article XXIII](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status) (*Standing and Participation Status*).
+  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status) (*Standing and Participation Status*).
 
 ### Participation: Head Definition
 

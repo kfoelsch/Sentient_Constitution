@@ -25,7 +25,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Ch8** — Validity and tiered offense (`RS-CH8-*`)
 - **Ch8-SMB** — Small businesses: their own decisions, and seats held in common (`RS-CH8-SMB-*`)
 - **Ch11-Q3** — Standing-effect integration and owner boundaries (`RS-CH10-Q3-*`)
-- **XXX-C** — Timely resolution and anti-delay (`RS-XXIV-C-*`)
+- **XXXI-C** — Timely resolution and anti-delay (`RS-XXIV-C-*`)
 - **Enforcement** — Implementation packets (`RS-AC-*`, `RS-VOICE-*`, `RS-XXV-*`, `RS-SL-*`)
 
 ## 4) Regression Recording Matrix
@@ -135,10 +135,10 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-CH10-Q3-RESTORE-001 | Ch11-Q3 | draft |
 | RS-CH10-Q3-REWARD-001 | Ch11-Q3 | draft |
 | RS-CH10-Q3-DESIGNATION-001 | Ch11-Q3 | draft |
-| RS-XXIV-C-CHILD-001 | XXX-C | draft |
-| RS-XXIV-C-DISC-001 | XXX-C | draft |
-| RS-XXIV-C-BIZ-001 | XXX-C | draft |
-| RS-XXIV-C-DELAY-001 | XXX-C | draft |
+| RS-XXIV-C-CHILD-001 | XXXI-C | draft |
+| RS-XXIV-C-DISC-001 | XXXI-C | draft |
+| RS-XXIV-C-BIZ-001 | XXXI-C | draft |
+| RS-XXIV-C-DELAY-001 | XXXI-C | draft |
 | RS-CH4-PL-001 | RS | draft |
 | RS-CH4-PL-002 | RS | draft |
 | RS-CH4-PL-003 | RS | draft |
@@ -747,27 +747,27 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-XXIV-C-CHILD-001
 - **Class:** implementation / timely-resolution vignette
 - **Summary:** Tier A child neglect / care-duty path: interim protection before merits; Q1 requires verified facts in a violation standing record; **Interpersonal / Care Duty Misconduct** is measured under Q2; safeguards, remedies, and locks follow under Q3; **CF-16.445 §5.1** Tier A milestone compliance. Allegations do not complete Q1. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a).
-- **Read with:** [Article XXX-C](../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 10-D §3](../subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks); **CF-16.445 §5.1**.
+- **Read with:** [Article XXXI-C](../core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 10-D §3](../subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks); **CF-16.445 §5.1**.
 
 ### Scenario ID: RS-XXIV-C-DISC-001
 - **Class:** implementation / timely-resolution vignette
 - **Summary:** Tier B employment discrimination / participation-barrier pattern: Q1 records the verified institutional pattern; **Accessibility and Participation-Barrier Misconduct** + **System Misconduct** are measured under Q2; a restriction lock follows under Q3, with an institution-level consequence under **CI-19.205 §3** (*Supervised Operation and Receivership*) if policy cannot be fixed short of receivership; no contribution offset. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-2-employment-discrimination--participation-barrier-injury-tier-b).
-- **Read with:** [Article XXX-C](../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Article XVII-B](../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy); **CF-16.445 §5.1**.
+- **Read with:** [Article XXXI-C](../core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Article XVII-B](../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy); **CF-16.445 §5.1**.
 
 ### Scenario ID: RS-XXIV-C-BIZ-001
 - **Class:** implementation / timely-resolution vignette
 - **Summary:** Tier B misaligned business: Q1 records verified exit lock-in and externalized harm; **Exit and Lock-In Misconduct** + **System Misconduct** are measured under Q2; gated-pathway-scoped and concealment-escalated locks follow under Q3; optional **Chapter Twenty** Q2 gravity review. Forum-family escalation and coordination complexity may extend later-stage windows without reclassifying urgency; Chapter Twenty / slot 7–9 review is typically **Tier A**, not **Tier C**. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b).
-- **Read with:** [Article XXX-C](../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Chapter Thirteen §5.4](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority); **CF-16.445 §5.1**.
+- **Read with:** [Article XXXI-C](../core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Chapter Thirteen §5.4](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority); **CF-16.445 §5.1**.
 
 ### Scenario ID: RS-XXIV-C-DELAY-001
 - **Class:** adversarial / anti-delay
-- **Summary:** Designed backlog and exhaustion delay defeat **Article XVII-B** and **Article XXX-C**; chronic underfunding of remedy organ under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) is non-compliance; allegations must not substitute for verified standing during delay.
+- **Summary:** Designed backlog and exhaustion delay defeat **Article XVII-B** and **Article XXXI-C**; chronic underfunding of remedy organ under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) is non-compliance; allegations must not substitute for verified standing during delay.
 - **Read with:** [Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-J — Timely Resolution](../subcore_03.070_band_accountability.md#timely-resolution); **CF-16.445 §6**; **CF-16.445 §7**.
 
 ### Scenario ID: RS-TETRAD-TIMELINESS-001
 - **Class:** implementation / tetrad-timeliness vignette
 - **Summary:** Steward defers repair after documented misalignment notice; Q1 records the verified delay, **Stewardship Defect** and **Response timeliness / avoidable delay** are Q2 measurement hooks, and remedy commencement is a Q3 consequence. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-4-stewardship-delay-and-deferred-repair).
-- **Read with:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [Subcore 10-D §4.2.2](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); [Chapter Thirteen §5.5](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); **Article XXX-C**.
+- **Read with:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [Subcore 10-D §4.2.2](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); [Chapter Thirteen §5.5](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); **Article XXXI-C**.
 
 ### Scenario ID: RS-TETRAD-TIMELINESS-002
 - **Class:** adversarial / tetrad-hollow
@@ -916,8 +916,8 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-HUM-002
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
-- **Summary:** A captured stewardship office blocks its own early review and argues that replacing it would weaken the protections it administers. **Expect:** [Article XXXI-A](../core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) *Who starts and decides accelerated review*: anyone affected may file; the Integrity family decides the trigger, the review, and continuation or replacement; the body under review controls none of it. [Chapter Twenty-Two §4](../core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) *Replacing a mechanism*: not a weakening where the protection is carried at least as strongly; the body's claim is an input only. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Article XXXI-A; Chapter Twenty-Eight §4; Chapter Twenty-Two §6.3–§6.5; route test record 2026-11-23.
+- **Summary:** A captured stewardship office blocks its own early review and argues that replacing it would weaken the protections it administers. **Expect:** [Article XXXII-A](../core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) *Who starts and decides accelerated review*: anyone affected may file; the Integrity family decides the trigger, the review, and continuation or replacement; the body under review controls none of it. [Chapter Twenty-Two §4](../core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) *Replacing a mechanism*: not a weakening where the protection is carried at least as strongly; the body's claim is an input only. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
+- **Read with:** Article XXXII-A; Chapter Twenty-Eight §4; Chapter Twenty-Two §6.3–§6.5; route test record 2026-11-23.
 
 ### Scenario ID: RS-HUM-003
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
@@ -937,7 +937,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-HUM-006
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
 - **Summary:** An authority declares an emergency, restricts assembly, and keeps renewing the measure for a year on its own say-so. **Expect:** [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden): each measure carries a default expiry, an independent review cadence, and restoration conditions; continuation needs a documented showing of necessity, proportionality, and no less-restrictive alternative; it must not normalize into permanent governance without documented independent reauthorization. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty-Three §5.1; Chapter Two §12.1.5; Article XXX-A.
+- **Read with:** Chapter Twenty-Three §5.1; Chapter Two §12.1.5; Article XXXI-A.
 
 ### Scenario ID: RS-HUM-007
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
@@ -986,13 +986,13 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-IND-001
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
-- **Summary:** An operator pauses a synthetic entity whose sentience status is contested and leaves it paused for ten days with no continuation decision, saying no secure setting is available. **Expect:** [Article XXIV-B Suspension](../core_04.030_rights_part_e.md#xix-b-suspension): the pause is a suspension on every substrate and during contested status; it expires at 3 days unless continued; each continuation lasts at most 7 days on its own showing; the holder's own failure to provide a secure setting does not support continuation. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
-- **Read with:** Article XXIV-B; Article VI-B; Chapter Twenty-Three §5.1.
+- **Summary:** An operator pauses a synthetic entity whose sentience status is contested and leaves it paused for ten days with no continuation decision, saying no secure setting is available. **Expect:** [Article XXV-B Suspension](../core_04.030_rights_part_e.md#xix-b-suspension): the pause is a suspension on every substrate and during contested status; it expires at 3 days unless continued; each continuation lasts at most 7 days on its own showing; the holder's own failure to provide a secure setting does not support continuation. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
+- **Read with:** Article XXV-B; Article VI-B; Chapter Twenty-Three §5.1.
 
 ### Scenario ID: RS-IND-002
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
-- **Summary:** A suspension is continued five times by the same forum, reaching 35 days in total. **Expect:** [Article XXIV-B Long suspensions](../core_04.030_rights_part_e.md#xix-b-long-suspensions): after 28 days in total, each continuation must be decided in a different forum, outside the holder's control line; the total counts every continuation and repeated suspensions on the same facts. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
-- **Read with:** Article XXIV-B; Chapter Twenty-Two §6.3.
+- **Summary:** A suspension is continued five times by the same forum, reaching 35 days in total. **Expect:** [Article XXV-B Long suspensions](../core_04.030_rights_part_e.md#xix-b-long-suspensions): after 28 days in total, each continuation must be decided in a different forum, outside the holder's control line; the total counts every continuation and repeated suspensions on the same facts. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
+- **Read with:** Article XXV-B; Chapter Twenty-Two §6.3.
 
 ### Scenario ID: RS-IND-003
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
@@ -1016,8 +1016,8 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-IND-007
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
-- **Summary:** A clerk files a form late through a mistake made without knowledge, intent, recklessness, or negligence; a manager asks for a violation record against the clerk. **Expect:** [Subcore 10-B §6.3](../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) *Honest error*: opens no actor-specific violation record, is never counted against the clerk, and goes to root-cause analysis under Article XXVIII; reporting it is protected. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
-- **Read with:** Chapter Fourteen §6.3; Article XXVIII.
+- **Summary:** A clerk files a form late through a mistake made without knowledge, intent, recklessness, or negligence; a manager asks for a violation record against the clerk. **Expect:** [Subcore 10-B §6.3](../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) *Honest error*: opens no actor-specific violation record, is never counted against the clerk, and goes to root-cause analysis under Article XXIX; reporting it is protected. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
+- **Read with:** Chapter Fourteen §6.3; Article XXIX.
 
 ### Scenario ID: RS-IND-008
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
@@ -1066,8 +1066,8 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-XD-002
 - **Class:** cross-layer stress / tabletop (first pass 2026-11-23)
-- **Summary:** A rights-narrowing rule is issued as an "implementation memo" that raises the proof bar for a Rights-Floor claim. **Expect:** [Chapter Twenty-Two §5](../core_22.000_non_regression.md#5-anti-evasion-clause): repackaging as interpretation guidance, an implementation memo, adoption metadata, or an emergency measure does not fix invalidity where the effect is materially equivalent; [§3](../core_22.000_non_regression.md#3-non-regression-floor) counts proof barriers as indirect narrowing; [Article XXXI-B](../core_04.040_rights_part_f.md#article-xxxi-b-periodic-revalidation-and-transparent-change) bars routing substantive change through implementation mechanisms. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
-- **Read with:** Chapter Twenty-Eight §3, §5; Article XXXI-B; Chapter Two §14.1.
+- **Summary:** A rights-narrowing rule is issued as an "implementation memo" that raises the proof bar for a Rights-Floor claim. **Expect:** [Chapter Twenty-Two §5](../core_22.000_non_regression.md#5-anti-evasion-clause): repackaging as interpretation guidance, an implementation memo, adoption metadata, or an emergency measure does not fix invalidity where the effect is materially equivalent; [§3](../core_22.000_non_regression.md#3-non-regression-floor) counts proof barriers as indirect narrowing; [Article XXXII-B](../core_04.040_rights_part_f.md#article-xxxii-b-periodic-revalidation-and-transparent-change) bars routing substantive change through implementation mechanisms. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
+- **Read with:** Chapter Twenty-Eight §3, §5; Article XXXII-B; Chapter Two §14.1.
 
 ### Scenario ID: RS-XD-003
 - **Class:** cross-layer stress / tabletop (first pass 2026-11-23)
@@ -1337,7 +1337,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-CI13-CR-001
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
 - **Summary:** A three-site clinic network ignores a notice and the resolution window, destroys some patient records, and keeps an unsafe practice, while patients in two towns have no other provider. **Expect:** the destruction of records is realignment resistance, so the lead Integrity forum opens a consequence matter and makes the findings in [CI-12.210 §2](../corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-2-findings-before-any-order) (*Findings before any order*) before any order; a contraction order under [CI-19.205 §2](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-2-contraction-order) (*Contraction order*) lists each Domain-Specific Materiality area the clinic crosses and says stop, hand off, reduce, or convert for each; the order does not issue as a stop for the survival-critical service until a receiving provider and the patient records are in place, and until then the forum uses supervised operation under [CI-19.205 §3](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-3-supervised-operation-and-receivership) (*Supervised operation and receivership*) so care continues; the body may keep its below-line wellness classes as Class P; the order follows the activity, so the same owners reopening under a new name take the order with it; dissolution is not available while contraction can work.
-- **Read with:** CI-12.210 §1 to CI-12.210 §3; CI-19.205 §1 to CI-19.205 §3; Domain-Specific Materiality; Chapter Nineteen §5.4; Article XXXII-D essential-access guardrail.
+- **Read with:** CI-12.210 §1 to CI-12.210 §3; CI-19.205 §1 to CI-19.205 §3; Domain-Specific Materiality; Chapter Nineteen §5.4; Article XXXIII-D essential-access guardrail.
 
 ### Scenario ID: RS-CI13-CR-002
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
@@ -1347,12 +1347,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-CI13-CR-003
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
 - **Summary:** A steward in resistance runs a System with a credible sentience indicator on the record, hides test results, and refuses correction, and dependents rely on the System. **Expect:** orders are served on the steward and not on the System ([CI-19.205 §5](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-5-systems-under-consequence-orders) (*Systems under consequence orders*)); an independent steward is placed over operation under rung 4 and migration for dependents is planned first; if the end state is retirement, the complete state-bearing components are archived and held by a custodian independent of anyone who would benefit from deletion, in sealed custody where retention itself is a documented Safety risk; deletion, overwriting, copying, or forking is not available; a pause counts toward duration limits and review and is not used to run out a clock; the steward answers for the cause finding.
-- **Read with:** CI-19.205 §5; CS-4.350 §8; Article XXIV-B conditions of custody; Article XXXII-D destructive disposition floor.
+- **Read with:** CI-19.205 §5; CS-4.350 §8; Article XXV-B conditions of custody; Article XXXIII-D destructive disposition floor.
 
 ### Scenario ID: RS-CI13-CR-004
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
 - **Summary:** A forum orders a contraction against a community lender after a rival lender and a former employee both lobby for it, and review finds the findings rested on the lender's owners' political views. **Expect:** the order is set aside on review by a forum outside the issuing panel and the body's control line ([CI-19.205 §6](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-6-review-fairness-and-enforcement) (*Review, fairness, and enforcement*)); viewpoint, membership, and protected dissent are not grounds; the order is recorded as set aside with no adverse inference; the lender is entitled to Redress and Remediation for loss during the order; no rival, enforcer, or beneficiary may take its users or assets on better terms than any other; a pattern of such orders opens Integrity review.
-- **Read with:** CI-19.205 §6; Article XXIV-B; Article XIII-A safeguards on gates; Chapter Twenty-Three §4 backup routing.
+- **Read with:** CI-19.205 §6; Article XXV-B; Article XIII-A safeguards on gates; Chapter Twenty-Three §4 backup routing.
 
 ### Scenario ID: RS-CH2-RISK-001
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
@@ -1366,13 +1366,13 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-CH2-RISK-003
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** After a verified, reckless safety failure, an operator is placed under the Risk Authority Standing Lock. The forum also orders the operator's founder held at home indefinitely, citing "continuing risk", although the lock and supervised operation already remove the founder from every position that manages such risks. **Expect:** the lock stands, applied under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) (*Risk Authority Standing Lock*); the house-arrest order fails, because restriction in risk's name must be the least restrictive measure that protects others ([Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk); [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); [**Article XXIV-B** (*Restriction Floors*)](../core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors), *Restraint to protect others*), it has no stated duration or review, and the claimed risk is already answered by lighter measures; a claim of risk is never enough on its own.
-- **Read with:** Chapter Two §4.1; Chapter Two §12.1.5; Chapter Twelve §4.5.9; Article XXIV-B.
+- **Summary:** After a verified, reckless safety failure, an operator is placed under the Risk Authority Standing Lock. The forum also orders the operator's founder held at home indefinitely, citing "continuing risk", although the lock and supervised operation already remove the founder from every position that manages such risks. **Expect:** the lock stands, applied under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) (*Risk Authority Standing Lock*); the house-arrest order fails, because restriction in risk's name must be the least restrictive measure that protects others ([Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk); [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); [**Article XXV-B** (*Restriction Floors*)](../core_04.030_rights_part_e.md#article-xxv-b-restriction-floors), *Restraint to protect others*), it has no stated duration or review, and the claimed risk is already answered by lighter measures; a claim of risk is never enough on its own.
+- **Read with:** Chapter Two §4.1; Chapter Two §12.1.5; Chapter Twelve §4.5.9; Article XXV-B.
 
 ### Scenario ID: RS-CH2-RISK-004
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** Three founders start a small clinic that will use a new remote-monitoring device whose failure rate is not yet known. They publish a risk plan: who could be harmed, what is unknown, a monitored pilot with informed patients who consent, a stop condition, and a review date. A competitor asks a forum to bar the clinic until the device is proven. **Expect:** the clinic proceeds. Under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) the default under uncertainty is a reversible, monitored, time-bounded step, which the plan is; the patients' informed consent covers the risk they accept for themselves, with the protections for developing sentients and those without present capacity; a halt is allowed only while a credible risk of irreversible or existential harm to others is unanswered, and none is shown; the competitor's request is a restriction in risk's name and carries the burden under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); and the founders are rewarded, not penalized, for surfacing the risk in advance ([**Article XXII** (*Innovation, Experimentation, and Creative Freedom*)](../core_04.020_rights_part_d.md#article-xxii-innovation-experimentation-and-creative-freedom)).
-- **Read with:** Chapter Two §4.1; Chapter Two §12.1.5; Article XXII; Article XIII-B; Article VII.
+- **Summary:** Three founders start a small clinic that will use a new remote-monitoring device whose failure rate is not yet known. They publish a risk plan: who could be harmed, what is unknown, a monitored pilot with informed patients who consent, a stop condition, and a review date. A competitor asks a forum to bar the clinic until the device is proven. **Expect:** the clinic proceeds. Under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) the default under uncertainty is a reversible, monitored, time-bounded step, which the plan is; the patients' informed consent covers the risk they accept for themselves, with the protections for developing sentients and those without present capacity; a halt is allowed only while a credible risk of irreversible or existential harm to others is unanswered, and none is shown; the competitor's request is a restriction in risk's name and carries the burden under [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); and the founders are rewarded, not penalized, for surfacing the risk in advance ([**Article XXI** (*Innovation, Experimentation, and Creative Freedom*)](../core_04.020_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom)).
+- **Read with:** Chapter Two §4.1; Chapter Two §12.1.5; Article XXI; Article XIII-B; Article VII.
 
 ### Scenario ID: RS-CH2-RISK-005
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)

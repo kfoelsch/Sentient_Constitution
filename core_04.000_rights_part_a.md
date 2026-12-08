@@ -13,10 +13,10 @@
 > - **Part A** covers **Articles I–V**: environmental survival, material stewardship, survival essentials, equal access to sentient-centered education, and resource-flow transparency.
 > - **Part B** covers **Articles VI–X**: equal basic Rights Floors, self-ownership, family and care, likeness and data, and agency.
 > - **Part C** covers **Articles XI–XVI**: conscience and expression, assembly and cooperation, institutional formation, Stakeholder System Participation, non-capture and integrity of office, and influence and anti-corruption safeguards.
-> - **Part D** covers **Articles XVII–XXII**: trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation.
-> - **Part E** covers **Articles XXIII–XXIX**: standing, justice after verified violation, portability, movement and refuge, complexity, root-cause diagnostics, and interpretive review.
-> - **Part F** covers **Articles XXX–XXXII**: conflict resolution and review, constitutional evolution, Adoption Transition, and re-baselining.
-> - [Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types), attached to this chapter, holds the data types (**Type E** to **Type T**) and the data-handling rules that **Articles VII** (*Self-Ownership*), **XX** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XXVII** (*Comprehensibility and Complexity Stewardship*) rely on.
+> - **Part D** covers **Articles XVII–XXIII**: trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation.
+> - **Part E** covers **Articles XXIV–XXX**: standing, justice after verified violation, portability, movement and refuge, complexity, root-cause diagnostics, and interpretive review.
+> - **Part F** covers **Articles XXXI–XXXIII**: conflict resolution and review, constitutional evolution, Adoption Transition, and re-baselining.
+> - [Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types), attached to this chapter, holds the data types (**Type E** to **Type T**) and the data-handling rules that **Articles VII** (*Self-Ownership*), **XX** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XXVIII** (*Comprehensibility and Complexity Stewardship*) rely on.
 > - [Subcore 4-B](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement), attached to this chapter, holds the integrity trigger categories, what a trigger sets off and when it becomes misconduct, and the gift register, gift threshold, apparent-conflict clearance, and funding-change log that carry Articles XVI-B (*Conflicts of Interest, Gifts, and Benefits*) and XVI-C (*Funding Integrity*).
 >
 > That presentation order does not change execution priorities. Rights fulfillment still depends on systems-first work: substrate, environment, lifecycle, infrastructure, and governance must be sound enough for personal and cooperative rights to survive.
@@ -40,8 +40,8 @@ Chapter Four is the constitutional owner of **Rights Floors** and rights-level i
 - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [§2.2 Owner Non-Relocation](#22-owner-non-relocation).
 - Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000); [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - Read with: [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors) (*Restriction Floors*); [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4).
-- Read with: [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*); [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+- Read with: [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*); [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4).
+- Read with: [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*); [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 </details>
 
 <br>
@@ -56,14 +56,14 @@ Chapter Four is the constitutional owner of **Rights Floors** and rights-level i
 - Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters. Chapter Four may point to them but must not restate or move their duties (**section 2.2**).
 - A verified violation can lead to a lock under Chapter Twelve, and verified danger can lead to detention, imprisonment, or another liberty restriction. Chapter Four sets what each may reach: a lock may close a gated pathway tied to the verified risk, a liberty restriction must meet the restriction floors, and neither may push a sentient below the Rights Floor (**section 2.3**).
 
-**Chapter scope:** The chapter covers Articles I through XXXII, in six parts:
+**Chapter scope:** The chapter covers Articles I through XXXIII, in six parts:
 
 - Part A (Articles I–V): planetary conditions, material stewardship, survival, education, and shared resources;
 - Part B (Articles VI–X): equal standing, self-ownership, family, data, and agency;
 - Part C (Articles XI–XVI): conscience and expression, cooperation, institutional formation, stakeholder participation, non-capture and integrity of office, and influence and anti-corruption safeguards;
-- Part D (Articles XVII–XXII): trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation;
-- Part E (Articles XXIII–XXIX): standing, justice, portability, movement and refuge, comprehensibility, root cause, and interpretation; and
-- Part F (Articles XXX–XXXII): conflict resolution and review, constitutional evolution, and Adoption Transition.
+- Part D (Articles XVII–XXIII): trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation;
+- Part E (Articles XXIV–XXX): standing, justice, portability, movement and refuge, comprehensibility, root cause, and interpretation; and
+- Part F (Articles XXXI–XXXIII): conflict resolution and review, constitutional evolution, and Adoption Transition.
 
 The chapter leaves process, governance, and implementation rules to their owner chapters. **Section 2.1** says how the floors must work in practice, and **section 2.3** says how far locks and liberty restrictions may reach.
 
@@ -116,9 +116,9 @@ flowchart TB
         A["Part A · Articles I–V<br/><br/>Planetary conditions, material stewardship,<br/>survival, education, shared resources"]
         B["Part B · Articles VI–X<br/><br/>Equal standing, self-ownership, family,<br/>data, agency"]
         C["Part C · Articles XI–XVI<br/><br/>Conscience and expression, cooperation,<br/>institutional formation, stakeholder participation,<br/>non-capture, influence and anti-corruption"]
-        D["Part D · Articles XVII–XXII<br/><br/>Trustworthy systems, audit and verification,<br/>lifecycle, information integrity, security and force limits,<br/>sandboxed innovation"]
-        E["Part E · Articles XXIII–XXIX<br/><br/>Standing, justice, portability, movement and refuge,<br/>comprehensibility, root cause, interpretation"]
-        F["Part F · Articles XXX–XXXII<br/><br/>Conflict resolution and review,<br/>constitutional evolution, Adoption Transition"]
+        D["Part D · Articles XVII–XXIII<br/><br/>Trustworthy systems, audit and verification,<br/>lifecycle, information integrity, security and force limits,<br/>sandboxed innovation"]
+        E["Part E · Articles XXIV–XXX<br/><br/>Standing, justice, portability, movement and refuge,<br/>comprehensibility, root cause, interpretation"]
+        F["Part F · Articles XXXI–XXXIII<br/><br/>Conflict resolution and review,<br/>constitutional evolution, Adoption Transition"]
     end
     P[["Later governance, measurement, certification,<br/>forums, remedy, and implementation<br/><br/>Outside this chapter; must respect the Rights Floor"]]
     T -->|rights are read with| Parts
@@ -189,7 +189,7 @@ Enforcement depends on real checks, not just rules on paper:
   - **You can challenge and audit unreliable systems:** **Article XVII** (*Right to Reliable and Trustworthy Systems*) gives sentients the right to challenge and audit systems that affect them.
 - **Challenging decisions and keeping access open**
   - **Sentients can push back on certification decisions:** Chapters Eight to Ten also provide ways to contest the System Certification Record, demand stakeholder and accessibility review, keep supervisory sequencing in place, and challenge alignment decisions that do not hold up.
-  - **Bureaucracy cannot block survival access:** **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) prevents standing limits from becoming a back door that cuts sentients off from survival-critical protections.
+  - **Bureaucracy cannot block survival access:** **Article XXIV-B** (*Contestability and Proportional Restriction Limits*) prevents standing limits from becoming a back door that cuts sentients off from survival-critical protections.
 - **How the later chapters relate to this one**
   - **Chapters Eight through Twenty-Two form the practical pipeline:** Together they supply the key processes for contestability, verified classification, forum supervision, and timely remedy.
   - **These tools enforce Chapter Four — they do not replace it:** They help make Rights Floors real, but they may not shrink, bypass, or relocate the protections stated in this chapter.
@@ -202,7 +202,7 @@ Unless a more specific article supplies a different rule, recurring issues route
 - **Survival essentials and keeping them accessible**
   - **Article III-A** (*Survival*) — the floor for food, water, shelter, and what you need to keep going
   - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*) — for challenging a decision or auditing how essentials are being delivered
-  - **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
+  - **Article XXIV-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
 - **System alignment certification** — [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification); [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 **Verification and remedy**
@@ -210,13 +210,13 @@ Unless a more specific article supplies a different rule, recurring issues route
 - **Challenge, review, and proportionate remediation** — **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); Chapter Three (*Redress and Remediation*)
 
 **Disputes and timely process**
-- **Justice, restitution, and restriction boundaries** — **Article XXIV** (*Justice After Verified Violation*)
+- **Justice, restitution, and restriction boundaries** — **Article XXV** (*Justice After Verified Violation*)
 - **Conflict resolution, rights collisions, and emergencies**
-  - **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)
+  - **Article XXXI** (*Timely Retrospective Review and Restorative Alignment*)
   - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - **Key Practical Process Pipelines**
-  - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*)
+  - **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*)
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
@@ -228,7 +228,7 @@ Shorter cross-references to those themes elsewhere in this chapter incorporate t
 
 *In plain terms: Chapter Four states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation).*
 
-This rule covers all of Chapter Four — Articles **I** through **XXXII**:
+This rule covers all of Chapter Four — Articles **I** through **XXXIII**:
 
 - **Chapter Four cannot steal duties from other chapters:** Under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation), this chapter must not copy, restate, or move obligations that belong somewhere else. Cross-references are fine — pointing readers to another chapter is expected. But copying another chapter's actual rules into Chapter Four is **not allowed**.
 - **No sneaking rules in through the back door:** You cannot import obligations from other chapters into Chapter Four by copying text, treating reader notes as real rules, or reading too much into a cross-reference. And other chapters or implementation files cannot shrink, redefine, or move a Chapter Four Rights Floor either — that violates **Chapter Twenty-Eight** non-regression.
@@ -247,13 +247,13 @@ The Rights Floor is the same for every sentient, including one with a verified v
   - A lock may close a gated pathway only when that gated pathway is tied to the verified risk.
   - Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
   - Expression is not a gated pathway. Where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, or gaslighting, a lock may bar only that conduct, on the terms in [Article XI-B](core_04.015_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*).
-- **What a liberty restriction requires:** detention, imprisonment, suspension, and comparable restrictions are not locks. They limit freedom and movement themselves, which this chapter protects, so they are allowed only on the floors in [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors) (*Restriction Floors*):
+- **What a liberty restriction requires:** detention, imprisonment, suspension, and comparable restrictions are not locks. They limit freedom and movement themselves, which this chapter protects, so they are allowed only on the floors in [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*):
   - a verified danger that makes the restriction necessary for containment or safety, and the full process protections owed before liberty is restricted;
   - the least restrictive measure that works, with explicit duration limits, a review schedule, and conditions for restoring liberty;
   - the [conditions of custody](core_04.030_rights_part_e.md#xix-b-conditions-of-custody): the restricted sentient keeps care, counsel, speech and redress, contact with family and trusted contacts, and a path back;
   - the [suspension](core_04.030_rights_part_e.md#xix-b-suspension) floor wherever a restriction stops a sentient's experience and decision-making;
   - the lightest measure that protects others from verified violence or danger, house arrest before imprisonment, and never deprivation of life as a justice measure.
-- **What every restriction must meet:** [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation) (*Justice After Verified Violation*) and the joint requirements of **Article XXIV-B** (*Restriction Floors*): material safety necessity, proportionate restitution or remediation, rehabilitation where feasible, and evidence anyone can audit.
+- **What every restriction must meet:** [Article XXV](core_04.030_rights_part_e.md#article-xxv-justice-after-verified-violation) (*Justice After Verified Violation*) and the joint requirements of **Article XXV-B** (*Restriction Floors*): material safety necessity, proportionate restitution or remediation, rehabilitation where feasible, and evidence anyone can audit.
 - **No back door:**
   - Closing a gated pathway may not be used to cut off the protections in the first provision of this list.
   - A lock or separation that leaves a sentient no ordinary place to live, operate, or go is a liberty restriction, whatever it is called, and must meet the liberty-restriction floors.
@@ -735,12 +735,12 @@ This Article sets out the floors for post-sale access and subscriptions:
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-- Read with: [Article XXV-A](core_04.030_rights_part_e.md#article-xxv-a-portability-rights) (*Portability Rights*).
+- Read with: [Article XXVI-A](core_04.030_rights_part_e.md#article-xxvi-a-portability-rights) (*Portability Rights*).
 - Read with: **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types)**, especially [Subcore 4-A §9.2](subcore_04.050_data_types.md#92-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*); the System Data Types Record is kept under [CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 - Read with: **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) and **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 - Read with: [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — data ownership and other sentients' shares in the same data.
 - Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) — records that deletion must not defeat.
-- Read with: **Article XXXII-A** (*Phased Adoption and Rights-Floor Continuity*) ([preservation over deletion for possible sentients](core_04.040_rights_part_f.md#xxix-a-preservation-over-deletion)).
+- Read with: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) ([preservation over deletion for possible sentients](core_04.040_rights_part_f.md#xxix-a-preservation-over-deletion)).
 </details>
 
 <details>
@@ -785,7 +785,7 @@ This Article sets out the floors for product data handling, collection notice, d
   - evidence preservation, audit, or a lawful hold under **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
   - another sentient's own rights in the same data under **Article IX-B** (*Experiential and Derived Data Rights*);
   - official records this Constitution requires to be kept, such as [Act Records](subcore_03.070_band_accountability.md#materially-binding-act-record), [Standing Records](subcore_03.070_band_accountability.md#standing-record), and records needed for [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-  - preservation duties under **Article XXXII-A** (*Phased Adoption and Rights-Floor Continuity*) where a credible sentience indicator is on the official record; or
+  - preservation duties under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) where a credible sentience indicator is on the official record; or
   - product functionality the sentient still wants, kept only with their ongoing **Consent**. A deletion request withdraws that consent for the data it covers.
   
   Kept data must be limited to what that reason needs and used for nothing else. The sentient must be told what was kept, why, and for how long, and may challenge the decision under **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
@@ -806,7 +806,7 @@ This Article sets out the floors for product data handling, collection notice, d
 When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
 
 - **Challenge, review, and remediation:** **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); and
-- **Justice and restitution:** **Article XXIV** (*Justice After Verified Violation*).
+- **Justice and restitution:** **Article XXV** (*Justice After Verified Violation*).
 
 </details>
 
@@ -913,11 +913,11 @@ Those rules may decide how support is delivered. They must not be used to take a
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
-- Read with: Flourishing measurement family (*Survival-floor access as constitutional measurement*); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** in allocation and contest pathways, **oversight** and audit, **accountability** and remedy, **timeliness** under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (survival-essential access) and **Continuity** (durable supply and non-regressive delivery).
-- Read with: [**Article XXXII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*)](core_04.040_rights_part_f.md#article-xxxii-d-non-compliant-property-and-systems-voluntary-turnover-incentives) for how essential environments are kept running and cared for during the Adoption Transition. The detailed rules are in [**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxii-d-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxii-d-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
+- Read with: Flourishing measurement family (*Survival-floor access as constitutional measurement*); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** in allocation and contest pathways, **oversight** and audit, **accountability** and remedy, **timeliness** under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (survival-essential access) and **Continuity** (durable supply and non-regressive delivery).
+- Read with: [**Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*)](core_04.040_rights_part_f.md#article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives) for how essential environments are kept running and cared for during the Adoption Transition. The detailed rules are in [**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-d-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
 - Read with: [**Article III-F** (*Safe Products and Health Information*)](#article-iii-f-safe-products-and-health-information) for the safety of food, water, and other essentials as supplied.
 - Read with: Chapter Three [*Occupancy Continuity*](subcore_03.075_band_continuity.md#occupancy-continuity) and [*Essential-Environment Non-Commodification*](subcore_03.075_band_continuity.md#essential-environment-non-commodification); where applicable, the joint-invocation cluster at [**§3.7** *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
-- Downstream: [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems gate or sustain delivery; **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); **Article XXIII-B** (*Contestability and Proportional Restriction Limits*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
+- Downstream: [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems gate or sustain delivery; **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); **Article XXIV-B** (*Contestability and Proportional Restriction Limits*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
 </details>
 
 <details>
@@ -1023,7 +1023,7 @@ This Article sets out the right to care, the rules that keep it from being denie
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application).
-- Downstream: **Article III-A** (*Survival*) survival floor (read-on-top-of, not substitute-for), **Article IV-A** (*Equal Educational Access*) educational access, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article X-C** (*Stakeholder Role and Participation Rights*) free association, **Article XXIII** (*Standing and Participation Status*) standing and participation, **Chapter Two §11** non-concentration (explicit: §6 alone does not satisfy this floor).
+- Downstream: **Article III-A** (*Survival*) survival floor (read-on-top-of, not substitute-for), **Article IV-A** (*Equal Educational Access*) educational access, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article X-C** (*Stakeholder Role and Participation Rights*) free association, **Article XXIV** (*Standing and Participation Status*) standing and participation, **Chapter Two §11** non-concentration (explicit: §6 alone does not satisfy this floor).
 - Read with: [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions) and [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation); [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) for starting new enterprises.
 - Read with:
   - Chapter Three *Fair Compensation*, *Collective Organization*, *Anti-Displacement Floor*, *Indigenous Continuity*, and *Language, Culture, and Heritage*;
@@ -1083,7 +1083,7 @@ This Article sets out the labor and economic floor — fair compensation, collec
   Compensation schemes whose effects track **Protected Characteristics** or their material proxies under **Protected Characteristic Proxying and Disparate Impact** are non-compliant.
 - **Collective organization:** Sentients have the right to form, join, participate in, and act through collective-organization pathways for the purpose of contesting and shaping the terms of productive activity.
   - Collective-organization pathways in scope include unions, cooperatives, guilds, associations, worker councils, and comparable substrate-agnostic forms.
-  - Retaliation, surveillance, or targeting of collective-organization activity is non-compliant, consistent with **Article X-C** (*Stakeholder Role and Participation Rights*) and **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+  - Retaliation, surveillance, or targeting of collective-organization activity is non-compliant, consistent with **Article X-C** (*Stakeholder Role and Participation Rights*) and **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
   - Reclassifying workers into categories designed to defeat collective-organization pathways is non-compliant, regardless of the formal classification label.
   - Founding a new enterprise or other institution, rather than organizing within an existing one, is covered by [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation).
 - **Labor mobility:** Non-compete and no-poach agreements are prohibited in any form, scope, or duration. They may not be imposed in employment, operator, steward, platform, or comparable productive-activity arrangements. Wage-fixing, excessive non-solicitation, and other mobility-restricting terms that suppress fair bargaining or productive mobility remain non-compliant where they materially degrade this floor.
@@ -1192,7 +1192,7 @@ This Article sets out the right to rest, the rules that keep it from being defea
   - [**Article III-B** (*Bodily-Maintenance and Healthcare Access*)](#article-iii-b-bodily-maintenance-and-healthcare-access) and [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions);
   - **Article VI-D** (*Accessibility*), **Article XVII-B** (*Right to Redress and Remedy*), and **Article VII-A** (*Self-Ownership of Body*);
   - **Article XVIII-D** (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance, and **Article XIII-D** (*Practice Licenses and Practice Clearances*) for practice license and practice clearance;
-  - **Article XXII-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) for proprietary detail.
+  - **Article XXI-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) for proprietary detail.
 </details>
 
 <details>
@@ -1535,7 +1535,7 @@ This Article sets the floor for dependency mapping and resource-flow transparenc
   - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11),
   - [§11.1 Market Concentration Threshold Mechanism](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable), and
   - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold) where allocation arrangements produce or preserve concentration that predictably degrades wellbeing, agency, dignity, or ecological integrity. That scrutiny is added on top of this Article; it does not replace or narrow it.
-- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** in challenge and contest pathways, **oversight** and audit, **accountability** and corrective review, **timeliness** under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (cross-system fairness and non-extraction) and **Continuity** (long-term sustainability and ecosystem funding).
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** in challenge and contest pathways, **oversight** and audit, **accountability** and corrective review, **timeliness** under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (cross-system fairness and non-extraction) and **Continuity** (long-term sustainability and ecosystem funding).
 - Downstream:
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and
   - [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) (S8-B §6.3) (*what certification must verify and record*) where cross-system fairness, ecosystem funding, or persistent extraction from shared infrastructure is materially at issue;

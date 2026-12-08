@@ -9,7 +9,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part D** presents **Articles XVII–XXII** in that order.
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part D** presents **Articles XVII–XXIII** in that order.
 
 </details>
 
@@ -19,7 +19,7 @@
 
 <br>
 
-Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation** (Articles XVII through XXII).
+Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustworthy systems, audit and verification, lifecycle, information integrity, security and force limits, and sandboxed innovation** (Articles XVII through XXI).
 
 ### 1. Purpose, Role, and Scope
 
@@ -29,14 +29,15 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustwo
 
 **Role:** Part D is the fourth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
-**Part scope:** Part D covers Articles XVII through XXII:
+**Part scope:** Part D covers Articles XVII through XXI:
 
 - **Article XVII** (*Right to Reliable and Trustworthy Systems*);
 - **Article XVIII** (*Audit, Transparency, and Independent Verification*);
 - **Article XIX** (*System Lifecycle, Environments, and Reversibility*);
 - **Article XX** (*Info-Sphere Integrity*);
-- **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*); and
-- **Article XXII** (*Innovation, Experimentation, and Creative Freedom*).
+- **Article XXI** (*Innovation, Experimentation, and Creative Freedom*);
+- **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*); and
+- **Article XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D article map</span></strong></summary>
@@ -58,15 +59,16 @@ flowchart TB
     CH2["Articles XIX–XX"]
     C3["Article XIX · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
     C4["Article XX · Info-Sphere Integrity<br/><br/>• Plurality and anti-monopoly<br/>• Transparency and contestability<br/>• Validation, reporting, and epistemic stewardship<br/>• Scientific publication, review, and replication"]
-    CH3["Articles XXI–XXII"]
-    C5["Article XXI · Security, Intelligence, Force, and Autonomous Coercive Systems<br/><br/>• Covert-power limits<br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Counter-espionage limits"]
-    C6["Article XXII · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
+    CH3["Articles XXI–XXIII"]
+    C5["Article XXI · Innovation, Experimentation, and Creative Freedom<br/><br/>• Sandboxed scope<br/>• Containment, disclosure, and opt-in<br/>• Step-up to higher-obligation regimes<br/>• Innovation reward and anti-enclosure<br/>• Creative and expressive works<br/>• Inventions, processes, and functional systems"]
+    C6["Article XXII · Use of Force, Military Power, and Autonomous Coercive Systems<br/><br/>• Use of force and armed conflict<br/>• Autonomous lethal and coercive systems<br/>• Conscription and force accountability<br/>• Act Records for exceptional powers"]
+    C7["Article XXIII · Security, Intelligence, Covert Power, and Counter-Espionage<br/><br/>• Covert-power limits<br/>• Counter-espionage protocols<br/>• Investigation thresholds and vetting<br/>• Suspects, operations, and review<br/>• Safeguards and accountability"]
     C0 ~~~ CH1
     CH1 ~~~ C1 & C2
     C1 & C2 ~~~~ CH2
     CH2 ~~~ C3 & C4
     C3 & C4 ~~~~ CH3
-    CH3 ~~~ C5 & C6
+    CH3 ~~~ C5 & C6 & C7
     style CH1 fill:none,stroke:none
     style CH2 fill:none,stroke:none
     style CH3 fill:none,stroke:none
@@ -75,11 +77,12 @@ flowchart TB
     style C2 fill:#1e293b,stroke:#ea580c,color:#ffffff
     style C3 fill:#1e293b,stroke:#16a34a,color:#ffffff
     style C4 fill:#1e293b,stroke:#ea580c,color:#ffffff
-    style C5 fill:#1e293b,stroke:#db2777,color:#ffffff
-    style C6 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C5 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style C6 fill:#1e293b,stroke:#db2777,color:#ffffff
+    style C7 fill:#1e293b,stroke:#db2777,color:#ffffff
 ```
 
-**Articles XVII–XXII** below state these floors in full.
+**Articles XVII–XXIII** below state these floors in full.
 
 ### Article XVII: Right to Reliable and Trustworthy Systems
 
@@ -248,7 +251,7 @@ This Article sets out the right to redress and remedy and what makes it usable i
 - **Timely redress:** Practical access includes:
   - time-bounded intake;
   - acknowledgment; and
-  - proportionate interim relief where ongoing harm is material under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+  - proportionate interim relief where ongoing harm is material under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 
   A claim may not be left open with no end date unless the delay has written reasons. The reasons must fit the claim's materiality tier, which sorts claims by how serious the harm is and sets their time limits ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
 
@@ -371,12 +374,12 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   - **Truth** in **Chapter Two**;
   - **Article XX** (*Info-Sphere Integrity*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*);
   - **Chapter Fourteen** where it applies; and
-  - corrective measures under **Article XXXII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+  - corrective measures under **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
-- **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
+- **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
   - holding a sentient accountable under [**Chapter Fourteen**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*); and
-  - **Article XXIV-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
+  - **Article XXV-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
 
   Measures against a system follow the same violation and lock rules that apply to every sentient:
   - the violation must be verified on the Standing Record under **Subcore 10-D**; and
@@ -386,7 +389,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 - **The reverse also holds:** Claiming that a deployed system is sentient — whether the claim is disputed or accepted — does not let anyone keep a harmful deployment running.
   - The claim protects the entity itself under **Article VI-B** (*Sentience-Status Adjudication Floor*). It does not shield the operator.
   - The deployment can still be contained, halted, or quarantined in ways that respect the entity's Rights Floor.
-  - Where credible evidence on the official record suggests the entity may be sentient, only reversible containment that keeps the entity intact is allowed. Destroying it is off the table while its status is disputed or accepted, under **Article XXXII-A** (*Phased Adoption and Rights-Floor Continuity*) and **Article XXXII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+  - Where credible evidence on the official record suggests the entity may be sentient, only reversible containment that keeps the entity intact is allowed. Destroying it is off the table while its status is disputed or accepted, under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) and **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
 #### Article XVII-F: Resilience and Self-Healing Baseline
 <details>
@@ -442,21 +445,21 @@ This Article sets out the recovery baseline, from detection through root-cause c
     - stop safely;
     - isolate the problem (quarantine); or
     - hand control over in an orderly way.
-  - When the options are otherwise equal, the one that is easiest to undo wins, under the [Reversibility](subcore_03.075_band_continuity.md#reversibility) preference in **Article XXVIII-B** (*Auditability, Challenge, and Reversibility Preference*).
+  - When the options are otherwise equal, the one that is easiest to undo wins, under the [Reversibility](subcore_03.075_band_continuity.md#reversibility) preference in **Article XXIX-B** (*Auditability, Challenge, and Reversibility Preference*).
 
 **Evidence, rights, and systems that act on their own:**
 
-- **No covering up:** Automatic recovery must not hide, erase, or delay the evidence needed to work out why the failure happened under **Article XXVIII** (*Root Cause Analysis and Adaptive Response*).
+- **No covering up:** Automatic recovery must not hide, erase, or delay the evidence needed to work out why the failure happened under **Article XXIX** (*Root Cause Analysis and Adaptive Response*).
   - Every recovery action, every recovery attempt, and every recovery attempt that was held back or blocked must itself be recorded under **Article XVIII-A** (*Auditability and Observable Evidence*), and each can be challenged (see [Contestability](subcore_03.070_band_accountability.md#contestability)).
 - **Rights stay protected in a reduced mode:** When a system is running in a reduced or backup mode, it must still protect the **Chapter Four** Rights Floor. If it cannot, it must escalate the problem openly rather than quietly cut back those protections.
-  - Quietly weakening Rights Floor protections in the name of "self-healing" is a violation of this Constitution. Such cases fall under **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) (prohibition of false trust) and **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) (Adoption Transition governance).
+  - Quietly weakening Rights Floor protections in the name of "self-healing" is a violation of this Constitution. Such cases fall under **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) (prohibition of false trust) and **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) (Adoption Transition governance).
 - **Limits on systems that act on their own:** When a high-autonomy system repairs itself, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) applies.
   - The power to recover may never be used to get around anyone's right to challenge (see [Contestability](subcore_03.070_band_accountability.md#contestability)), challenges under **Article XVII-A** (*Reliability and Trustworthiness Baseline*), or independent checking under **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 **Closing out a failure:**
 
 - **A workaround is not a fix:** If automatic recovery gets the system running again but a known defect is still in place, the system's status is provisional, not final. It must carry:
-  - an open duty to find the root cause under **Article XXVIII** (*Root Cause Analysis and Adaptive Response*);
+  - an open duty to find the root cause under **Article XXIX** (*Root Cause Analysis and Adaptive Response*);
   - a disclosed timeline for when the defect is expected to be fixed, under **Article XVIII-A** (*Auditability and Observable Evidence*).
 - **No endless delay:** Keeping operators' workload down (see [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)) must not be used as a reason to put off, indefinitely, fixing defects that materially affect safety or the Rights Floor.
 
@@ -607,7 +610,7 @@ This Article sets out the floor for distributed oversight:
 - **Oversight spread across many hands:** Several independent or varied oversight routes must each be able to play a real part in finding, reviewing, and correcting failure, misalignment, or capture.
   - **No gatekeeper over audit access:** No single actor may decide alone who may see records or run an audit. The rules for who qualifies for deeper audit access must be public and must leave more than one qualified reviewer able to meet them.
   - **No gatekeeper over review:** No single actor may decide alone whether, when, or by whom an independent review happens. An operator in particular may not be the only one able to start, limit, or end a review of its own system.
-  - **No gatekeeper over meaning:** No single actor may control how this Constitution is interpreted. Interpretation stays bounded, rotated, and open to challenge under **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+  - **No gatekeeper over meaning:** No single actor may control how this Constitution is interpreted. Interpretation stays bounded, rotated, and open to challenge under **Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
   - **Oversight keeps pace with growth:** Adopted governance and integrity implementation must scale audits and oversight as systems grow:
     - more review paths, deeper review, and more frequent review as a system's class, impact, and dependency rise;
     - a fresh check whenever a material change means earlier checks no longer describe the system; and
@@ -623,7 +626,7 @@ This Article sets out the floor for distributed oversight:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 3-C §6 Security-Constrained Observability and Verification Rule](subcore_03.030_burden_traceability_verification.md#6-security-constrained-observability-and-verification-rule) (S3-C §6) for the barrier test; [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) for delay; [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) for qualified and independent audit paths.
+- Read with: [Subcore 3-C §6 Security-Constrained Observability and Verification Rule](subcore_03.030_burden_traceability_verification.md#6-security-constrained-observability-and-verification-rule) (S3-C §6) for the barrier test; [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) for delay; [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) for qualified and independent audit paths.
 </details>
 
 <details>
@@ -644,7 +647,7 @@ This Article sets out the floor for verification accessibility:
 - **Checking must be reachable:** Sentients who are affected, and others with proper authority, must be able to check systems in practice.
 - **Barriers that break this Article:** A barrier breaks this Article when it defeats a real audit, challenge, or review. That includes:
   - **Cost:** fees, required experts, equipment, or representation priced beyond what affected sentients can realistically bear;
-  - **Delay:** waits, backlogs, or procedural steps that run until the harm is done, the evidence is gone, or a remedy no longer helps, judged against **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*);
+  - **Delay:** waits, backlogs, or procedural steps that run until the harm is done, the evidence is gone, or a remedy no longer helps, judged against **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*);
   - **Opacity:** evidence given in a form no outsider can read or test, buried in needless complexity, or written in language affected sentients cannot follow, contrary to **Chapter Two §5.2** (*Plain-Language Accessibility (Participation and Stewardship Duty)*);
   - **Gatekeeping:** eligibility rules for audit or challenge that are hidden, exclusive, or controlled by the party under review;
   - **Structural barriers:** systems designed or run so that they predictably block checking under reasonably foreseeable conditions.
@@ -719,7 +722,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Innovation and experimentation:** Read with **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) for the lighter **Class P** track.
+- **Innovation and experimentation:** Read with **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) for the lighter **Class P** track.
 
 </details>
 
@@ -732,7 +735,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
   - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth), and
   - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
-- Read with: [Article XXII](#article-xxii-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*) where lighter rules apply only when external impact is absent or demonstrably contained; [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for reconstructable deployment and escalation evidence; [Article XVII-F](#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) where recovery discipline intersects lifecycle change.
+- Read with: [Article XXI](#article-xxi-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*) where lighter rules apply only when external impact is absent or demonstrably contained; [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for reconstructable deployment and escalation evidence; [Article XVII-F](#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) where recovery discipline intersects lifecycle change.
 </details>
 
 <details>
@@ -778,14 +781,14 @@ These limits are enforced through the four duties of the [Constitutional Tetrad]
 - **Duties scale with the system's class:** A system's class decides how much of this Article applies to it. The full duties for each class are in the table at [Subcore 8-A §7.6](subcore_08.010_system_classification.md#76-scaled-duties-intensity) (*§8.6 Scaled-duties intensity*).
   - **Class A, Class B, and Class C** — systems that survival, critical services, or large-scale coordination depend on: full lifecycle discipline. That means separate environments, written rules for moving changes between them, releases in stages, and tested ways to undo. Changes move deliberately.
   - **Class L** — local, limited-impact systems that participants can leave without serious loss, such as a community game or a club's scheduling tool: light but real discipline. Operators may change rules, content, settings, and code often, even daily, without a full chain of separate environments. In return, they must tell participants about changes that matter to them, keep a way to reverse or fix a bad change quickly, and protect what participants have built up in the system.
-  - **Class P** — private, contained systems, and ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality): the full lifecycle chain (separate environments, written promotion rules, staged release) is guidance while Class P holds. The right in this Article and every Constitutional Constraint still bind. For a contained or experimental system, **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) governs the lighter track.
+  - **Class P** — private, contained systems, and ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality): the full lifecycle chain (separate environments, written promotion rules, staged release) is guidance while Class P holds. The right in this Article and every Constitutional Constraint still bind. For a contained or experimental system, **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) governs the lighter track.
   - **Class uncertain:** In short, treat the system as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
 
   The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 
 **No narrowing:** [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
-**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
+**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
 
 **Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
 
@@ -830,7 +833,7 @@ This Article sets out the floor for environment integrity:
   - check each change enough, before or as it goes live, to catch harm to participants that could reasonably be foreseen;
   - keep participants' data, identities, and anything of value they hold in the system safe from damage by a bad or experimental change — for example, by keeping backups that can be restored; and
   - not use a test or experimental version to get around safeguards that apply to the live system.
-- **Class P systems:** Valid **Class P** systems follow **Article XXII** (*Innovation, Experimentation, and Creative Freedom*) while they stay contained.
+- **Class P systems:** Valid **Class P** systems follow **Article XXI** (*Innovation, Experimentation, and Creative Freedom*) while they stay contained.
 
 #### Article XIX-B: Progressive Deployment and Reversibility
 <details>
@@ -904,8 +907,8 @@ This Article sets out the consequences of misclassification and evasion:
   - where evidence that should be visible is involved, the rules on auditability in **Article XVIII-A** (*Auditability and Observable Evidence*).
 - **What follows:** Such conduct can lead to:
   - an audit under **Article XVIII-A** (*Auditability and Observable Evidence*);
-  - review of the system's standing under **Article XXIII-A** (*Standing Distinction*); and
-  - conflict resolution under **Article XXIV-A** (*Justice Objective and Scope*).
+  - review of the system's standing under **Article XXIV-A** (*Standing Distinction*); and
+  - conflict resolution under **Article XXV-A** (*Justice Objective and Scope*).
 
 <a id="article-xix-sandboxed-innovation-experimentation-and-creative-freedom"></a>
 
@@ -1132,18 +1135,370 @@ They must not be organized for prestige hoarding, opaque gatekeeping, or manufac
     - retaliation against reviewers or replicators;
     - non-transparent manipulation of the scientific record.
 
-### Article XXI: Security, Intelligence, Force, and Autonomous Coercive Systems
+### Article XXI: Innovation, Experimentation, and Creative Freedom
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Why this comes after **Article XVII** (*Right to Reliable and Trustworthy Systems*):** **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) follows it because three things shape how these powers may be used and watched over:
+- **Science publication:** Rules for publishing, reviewing, replicating, and correcting scientific work are in [Article XX-D](#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), as part of Info-Sphere Integrity.
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
+  - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Read with:
+  - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' rights that sit alongside the copyright-like rules in **Article XXI-E** (*Creative and Expressive Works*);
+  - [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
+  - [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
+  - [Article XXVI-C](core_04.030_rights_part_e.md#article-xxvi-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
+- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
+- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
+
+</details>
+<br>
+
+*In plain terms: you are free to experiment, invent, and create. Projects that affect only you and others who chose to take part may run under lighter rules — but calling something a "sandbox" does not make it one. Once a project starts affecting others, or others start depending on it, the full rules apply. Inventors and creators can be rewarded for their work, but only in ways that are narrow and temporary, and never by locking up knowledge, tools, or infrastructure that others need to live, learn, repair, or check the facts.*
+
+This Article sets the minimum protections — the Rights Floor — for two linked freedoms: the freedom to try new things, and fair reward for what comes of them. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+
+- **Flourishing:** Sentients can innovate, experiment, and create with fewer structural requirements when their work has no real effect on the outside world, or when any effect is shown to be contained. This rests on genuine opt-in, honest disclosure, and rewards that leave others free to experiment, repair, make things work together, and check claims.
+- **Continuity:** Sandbox treatment must not turn into permanent light-rules operation as a project's impact, the dependence on it, or its ties to shared systems grow. The move to higher obligations must happen on time. Exclusive rights stay narrow and open to review, and innovations that many depend on must not harden into lasting enclosure or lock-in.
+
+The limits are enforced through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)):
+
+- **Participation:** Sentients can choose whether to join experiments, can reuse and challenge what comes out of them, and can ask for reassessment when a sandbox system starts to matter outside its stated boundaries.
+- **Oversight:** Experimental status, containment boundaries, and the move to higher obligations must be disclosed and watched. Reward and exclusivity claims must be open to review. How much of this is needed grows with the system's class, with how much depends on it, and with its effects on coordination.
+- **Accountability:** Innovators and operators must answer for leaking uncontained risk onto others, enrolling sentients without real choice, delaying the move to full obligations, or using rewards to suppress repair, safety work, interoperability, research, education, or migration.
+- **Timeliness:** The move to the lifecycle requirements of **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and the reassessment of exclusive rights, must happen before delay or lock-in puts higher obligations, broad access, or remedy out of reach in practice.
+
+*Article structure:* This Article sets seven linked floors — three for the freedom to experiment, and four for reward without enclosure:
+
+- **Article XXI-A** (*Sandboxed Scope*) sets when lighter rules apply;
+- **Article XXI-B** (*Containment, Disclosure, and Opt-In*) sets what experimenters owe everyone else;
+- **Article XXI-C** (*Step-Up to Higher-Obligation Regimes*) sets when a project must move up to the full rules;
+- **Article XXI-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) sets the shared rules for rewarding inventors and creators without cutting off access, repair, research, or later innovation;
+- **Article XXI-E** (*Creative and Expressive Works*) covers creative and expressive works;
+- **Article XXI-F** (*Inventions, Processes, and Functional Systems*) covers disclosure, the two-phase term, always-open uses, and stricter rules for functional works; and
+- **Article XXI-G** (*Open-Licensing Fees for Functional Works*) sets how LEQU-based open-licensing fees are calculated, capped, published, and challenged.
+
+**No narrowing:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
+
+#### Article XXI-A: Sandboxed Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Material Impact](subcore_03.085_band_oversight.md#material-impact) · [O](subcore_03.085_band_oversight.md#material-impact) · [M](subcore_03.085_band_oversight.md#material-impact-a) · [A](subcore_03.085_band_oversight.md#material-impact-a) · [C](subcore_03.085_band_oversight.md#material-impact-c)
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+
+*In plain terms: experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The "sandbox" label alone is not enough.*
+
+This Article sets out the innovation and experimentation right and when sandbox treatment applies:
+
+- **Innovation and experimentation right:** Sentients have the right to innovate, experiment, and express themselves through systems that operate with reduced structural requirements when material external impact is absent or demonstrably contained.
+- **Sandbox eligibility:** Sandboxed treatment — including valid **Class P** classification under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** where applicable — depends on:
+  - actual containment;
+  - reversibility;
+  - limited integration with shared systems.
+
+  It may not be claimed by label alone.
+- **No constraint relief:** Sandboxed treatment reduces structure and process. It never reduces a Constitutional Constraint: Safety, Truth, and the Rights Floor bind a sandboxed system in full.
+
+#### Article XXI-B: Containment, Disclosure, and Opt-In
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
+- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: experimental systems must be honest about being experimental, must not dump risk onto outsiders, and must not conscript non-participants through design defaults or hidden dependencies.*
+
+This Article sets out the containment, disclosure, opt-in, and rollback floors for experimental systems:
+
+- **Containment and disclosure:** Such systems must clearly disclose:
+  - experimental or non-production status;
+  - material risks;
+  - boundaries of isolation;
+  - any expected reliance on shared infrastructure, third parties, or ecosystems.
+
+  They must not externalize uncontained risk onto others, shared infrastructure, or ecosystems.
+- **Opt-in and rollback:** Participation in elevated-risk or substrate-proximate experimentation must be genuinely opt-in where feasible.
+  - Non-participating affected parties must not be involuntarily enrolled by design, default, or opaque dependency.
+  - Stakeholders must retain practicable rollback or restoration pathways proportionate to risk.
+#### Article XXI-C: Step-Up to Higher-Obligation Regimes
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
+- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: once a sandbox system starts mattering in the real world, it must graduate to real-world obligations within the outer bound of the tier that matches the system's class, from 7 days to 90, not at the operator's convenience.*
+
+When impact, dependency, irreversibility, or integration with shared systems grows, sandboxed systems must step up transparently and without opportunistic delay:
+
+- The step-up must move toward the full requirements of **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345 §7** (*Non-Experimental Systems*).
+- Interim safeguards proportionate to current risk apply during the step-up.
+- Sandbox treatment may not continue for functions whose real-world effects materially exceed sandbox conditions.
+- The step-up must be completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P), using whichever class carries the stricter deadline — the system's current class, or a higher class that a challenger or forum presents credible initial evidence for ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*)).
+- Where the system holds no class, where its class is disputed, or where it has outgrown the class it holds, the step-up must be completed within **14 days** (the Tier B outer bound).
+#### Article XXI-D: Innovation Reward, Disclosure, and Anti-Enclosure
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: [Article XXI-E](#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXI-F](#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Innovation Reward, Disclosure, and Anti-Enclosure](corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure).
+
+*In plain terms: inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXI-E** (*Creative and Expressive Works*)) from a working invention (**Article XXI-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.*
+
+Sentients may be rewarded for materially novel, socially useful, and adequately disclosed innovation. Reward must be structured to sustain:
+
+- future innovation;
+- broad access;
+- downstream experimentation;
+- repair;
+- interoperability;
+- truthful scrutiny.
+
+Reward must not be structured for durable enclosure.
+- **Temporary and reviewable exclusivity only:** Any exclusion right over a materially useful invention, design, interface, process, or expressive work must implement the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and must be:
+  - narrow;
+  - time-bounded;
+  - reviewable;
+  - proportionate to actual contribution and justified development burden.
+
+  The burden of justification remains on the claimant. Attribution and provenance may persist beyond an exclusivity term. Durable exclusion and artificial scarcity may not.
+- **Ordinary exclusivity terms:** Creative and expressive works carry an ordinary outer exclusivity term of the lesser of 100 years from publication or 70 years after the creator's death (**Article XXI-E** (*Creative and Expressive Works*)). Functional works carry an ordinary outer exclusivity term of 30 years from public disclosure — at most 15 years exclusive, followed by up to 15 years of open licensing (**Article XXI-F** (*Inventions, Processes, and Functional Systems*)). These are outer limits: an adopting document may set shorter terms, and every claim must still be proportionate.
+- **Expressive or functional:** A claim is judged by what it actually controls, not by what it is called.
+  - **Expressive work:** the claim covers how something is expressed — text, images, sound, music, story, characters, performance, or purely decorative appearance. **Article XXI-E** (*Creative and Expressive Works*) applies.
+  - **Functional work:** the claim covers how something works — a method, process, mechanism, formulation, composition of matter, software code, interface, file format, protocol, or system behavior. **Article XXI-F** (*Inventions, Processes, and Functional Systems*) applies.
+  - **Mixed works:** Many works are both. Each part of a claim is sorted on its own. For example:
+    - in software, the source and object code, interfaces, file formats, protocols, and AI models are functional; bundled creative assets — such as art, story, music, and prose — are expressive;
+    - in games, art, story, and music are expressive, the software code is functional, and rules and mechanics are not protectable at all (see below);
+    - in design, a purely decorative look is expressive, and a shape that affects how something works is functional.
+  - **Expressive protection never reaches function:** A copyright-like claim may not be used to control how something operates, connects to other things, or is repaired, or to get around the limits in **Article XXI-F** (*Inventions, Processes, and Functional Systems*). Where it would, that part of the claim is treated as functional.
+  - **Algorithms, mathematics, and abstract ideas stay free:** Raw algorithms, mathematical methods, and abstract ideas — as distinct from a specific, disclosed technical implementation — may not be the subject of any exclusion right under this Article, as either an expressive or a functional work. Anyone may use them.
+  - **Game rules and mechanics stay free:** The rules and mechanics of a game — how it is played, as distinct from the art, story, music, or code that presents it — may not be the subject of any exclusion right under this Article, as either an expressive or a functional work. Anyone may use them.
+
+#### Article XXI-E: Creative and Expressive Works
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' attribution, training-data, and compensation rights; [Article XXI-D](#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [Creative Work Attribution](subcore_03.075_band_continuity.md#creative-work-attribution) · [O](subcore_03.075_band_continuity.md#creative-work-attribution) · [M](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-a) · [A](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-a) · [C](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+
+</details>
+
+<br>
+
+*In plain terms: creators get a limited exclusivity term of control over copying, sharing, and selling their work — at most the lesser of 100 years after publication or 70 years after the creator's death, an outer limit that an adopter may set lower — and credit that never expires. The 100-year exclusivity term cap keeps protection bounded for institutional or long-lived creators, and drafts or delays cannot be used to stretch it.*
+
+This Article governs copyright-like protection for creative and expressive works — a temporary exclusionary reward over a fixed expressive work, including control over copying, distribution, public display or performance, adaptation, and commercial exploitation. Attribution, provenance, integrity, and anti-fraud protections may persist after exclusion expires.
+
+- **Publication and initial appearance:** Publication means the creator's or lawful right-holder's intentional release of a fixed expressive work to the public, commercial market, or a materially open audience. Private circulation, confidential review, limited collaboration, archival deposit without public access, or non-commercial draft sharing does not by itself constitute publication. Initial appearance means the first non-confidential public availability of a materially identifiable version of the work, including non-commercial draft availability.
+- **Outer exclusivity terms:** Copyright-like exclusivity terms are bounded by whichever cap expires first:
+  - A published work may receive an exclusivity term of no more than the lesser of `publication+100` years or `creator's death+70` years (for joint works, counted from the last surviving creator's death; where no natural-life death applies, such as for an institutional or non-mortal creator, `publication+100` years caps the exclusivity term).
+  - A non-commercial draft or unpublished expressive work that has made an initial appearance may receive an exclusivity term of no more than the lesser of `initial appearance+100` years or `creator's death+70` years.
+  - If a work with an initial appearance is later published, the exclusivity term is capped by the earliest of `initial appearance+100`, `publication+100`, or `creator's death+70`.
+  - No draft, unpublished-work, or delayed-publication rule may be used to create indefinite exclusion, suppress archiving, defeat lawful quotation or criticism, or extend control over works that function as shared cultural, educational, safety, standards, or informational infrastructure.
+- **Shorter terms and public access:** Shorter terms, earlier compulsory-access conversion, or immediate public-access treatment apply where the work is:
+  - publicly funded;
+  - dependency-critical;
+  - standards-like;
+  - educationally foundational;
+  - safety-relevant;
+  - primarily used as shared cultural or informational infrastructure.
+
+#### Article XXI-F: Inventions, Processes, and Functional Systems
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Read with: [Article XXI-D](#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test; [Article XXI-G](#article-xxi-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*) for how open-licensing fees are set, capped, published, and challenged; [Article XXVI-C](core_04.030_rights_part_e.md#article-xxvi-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in; [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where an invention becomes part of a deployed system.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
+- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+
+</details>
+
+<br>
+
+*In plain terms: inventors must explain an invention well enough for others to rebuild it. In return they get an exclusivity term of at most 15 years of exclusive control, then at most 15 more years in which anyone may use the invention for a fee set under the next subarticle. Those terms are outer limits that an adopter may set lower. Medicines, critical infrastructure, standards, and the systems many depend on get shorter terms or open access. No invention right may be used to block repair, safety work, research, or switching providers.*
+
+This Article sets out the rules for rewarding inventions, processes, and functional systems:
+
+**Disclosure and term:**
+
+- **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
+  - Public disclosure means the first non-confidential release of that description to the public.
+  - An invention kept secret earns no exclusion right under this Article.
+- **Two-phase term:** Exclusion over a functional work runs in two phases, both counted from public disclosure. These are outer limits: every claim must still be proportionate, and may be shorter under the rules below.
+  - **Exclusive phase:** For no more than `disclosure+15` years, the right-holder may refuse permission to others.
+  - **Open-licensing phase:** From the end of the exclusive phase until the `disclosure+30` years outer bound of the exclusivity term, anyone may use the invention without the right-holder's permission, on payment of a LEQU-based fee under **Article XXI-G** (*Open-Licensing Fees for Functional Works*). The right-holder may not refuse, delay, or attach conditions beyond the fee.
+  - **After the term:** The invention is free for all to use. Attribution and provenance may persist.
+
+**What stays open:**
+
+- **Always-open uses:** In both phases, reward claims are non-compliant where they are used — beyond what is strictly necessary and reviewable — to suppress:
+  - repair;
+  - safety work;
+  - interoperability;
+  - archiving;
+  - research;
+  - education;
+  - migration.
+
+**Systems and fields with stricter rules:**
+
+- **Classification-scaled innovation treatment:** Innovation reward must scale with system class, dependency, and coordination effects under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
+  - For **Class A**, **Class B**, and **Class C** systems, access-preserving reward mechanisms are strongly preferred. Exclusion must remain especially narrow, rapidly reviewable, and easy to override where continuity, interoperability, repair, or public-interest implementation is materially implicated. This may include shortening either phase, or starting in the open-licensing phase.
+  - Lower-dependency innovation outside those classes may use the full two-phase term where disclosure is real, switching costs are low, and anti-lock-in safeguards remain effective.
+- **Domain carve-outs and stronger defaults:** Strong exclusionary reward is presumed disfavored — and may be categorically unavailable where adoption documents so provide — for:
+  - medicines and public-health essentials;
+  - survival-critical infrastructure;
+  - core communication or interoperability standards;
+  - foundational scientific knowledge;
+  - constitutional safety, audit, or compliance mechanisms.
+
+  In those domains, and in other survival-critical, foundational, or standards-setting domains, institutions should prefer prizes, direct reward, pooled access, compulsory licensing, public buyout, or equivalent mechanisms that preserve implementation, repair, and broad diffusion.
+- **Reclassification and tightening:** Where an innovation initially treated as lower-dependency later becomes a dependency-critical coordination layer — for example, a platform, protocol, model, marketplace, or payment rail — institutions must reassess it under the applicable **CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) — System classification and handling** class.
+  - Reassessment may narrow, convert, or terminate remaining exclusion where continued exclusivity would create:
+    - coercive lock-in;
+    - anti-competitive bottlenecks;
+    - material threats to continuity, truth, or equitable participation.
+
+#### Article XXI-G: Open-Licensing Fees for Functional Works
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Read with: [Article XXI-F](#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) · [O](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) · [M](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ-a) · [A](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ-a) · [C](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ-c)
+- [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) · [O](subcore_03.075_band_continuity.md#fair-compensation) · [M](subcore_03.075_band_continuity.md#fair-compensation-constitutional-a) · [A](subcore_03.075_band_continuity.md#fair-compensation-constitutional-a) · [C](subcore_03.075_band_continuity.md#fair-compensation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half share is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.*
+
+During the open-licensing phase under **Article XXI-F** (*Inventions, Processes, and Functional Systems*), the open-licensing fee must be set in proportion to the verified constitutional benefit the invention contributes, measured in [Lifespan Equivalent Units (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) on the Contribution Axis under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*unified proportional LEQU scale*):
+
+- **Fair wages for time:** Verified benefit is converted into a fee by valuing it as sentient time at a fair wage.
+  - For gains in productivity, that time is the working time the invention saves, or the productive time it adds, for those who use it.
+  - For other benefits, that time is the lifetime-equivalent time given by the LEQU measure.
+  - That time is valued at a wage that meets [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation).
+
+  The more an invention verifiably raises productivity or wellbeing, the larger the reward.
+- **Share of the gain:** The fee may take only a share of the verified gain, so that users keep a real part of the benefit.
+  - The share may never exceed half of the verified gain.
+  - The share must fall as the number of sentients who benefit from the invention grows. Breadth is counted by the sentients who actually benefit, not by the number of licensees.
+  - The share must not fall so fast that the invention's total reward shrinks as its use widens.
+  - Where a fee is charged, the share may not fall below 1% of the verified gain except at the voluntary request of the inventor (who may always set a lower fee or waive it). This floor does not require a fee where **Article XXI-F** (*Inventions, Processes, and Functional Systems*) or an adoption document calls for prizes, pooled access, public buyout, or open access instead.
+- **Prohibited fee bases:** The fee must not be based on market power, scarcity, switching costs, or what a user could be pressured to pay.
+- **Publication, equal terms, and challenge:** The fee schedule, including the time estimate and wage rate used, must be published, the same for all users in comparable circumstances, and open to challenge.
+- **Always-open uses protected:** A fee may not be set so as to price out the always-open uses under **Article XXI-F** (*Inventions, Processes, and Functional Systems*).
+
+### Article XXII: Use of Force, Military Power, and Autonomous Coercive Systems
+
+<details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Why this comes after **Article XVII** (*Right to Reliable and Trustworthy Systems*):** **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*) follows it because three things shape how coercive powers may be used and watched over:
   - how reliable systems are;
   - whether their decisions can be challenged; and
   - how they recover from failures.
 
   **Article XVII-A** (*Reliability and Trustworthiness Baseline*) through **Article XVII-F** (*Resilience and Self-Healing Baseline*) set out all three.
-- **Freedom from manipulation:** Read **Article X-A** (*Agency and Freedom from Manipulation*) alongside **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) on surveillance and secret information-gathering.
+- **Covert power and counter-espionage:** Read **Article XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) alongside this Article for surveillance, secret intelligence work, and counter-espionage.
 
 </details>
 
@@ -1169,44 +1524,289 @@ They must not be organized for prestige hoarding, opaque gatekeeping, or manufac
 
 <br>
 
-*In plain terms: spying, secret security work, armed force, and machines that can hurt or pressure sentients on their own are dangerous powers. They are not everyday tools of government. They may be used only rarely, for narrow reasons, with approval from someone independent, and with a real way to check and challenge them afterward — and real remedies when the rules are broken. No secret police, no emergency that never ends, and no machine deciding to hurt anyone without a real human actually in charge.*
+*In plain terms: armed force, military power, and machines that can hurt or pressure sentients on their own are dangerous powers. They are not everyday tools of government. They may be used only rarely, for narrow reasons, with approval from someone independent, and with a real way to check and challenge them afterward — and real remedies when the rules are broken. No emergency that never ends, and no machine deciding to hurt anyone without a real human actually in charge.*
 
-This Article sets the minimum protections — the Rights Floor — that apply whenever an institution uses the exceptional powers of security, intelligence, force, or autonomous coercive systems. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+This Article sets the minimum protections — the Rights Floor — that apply whenever an institution uses armed force, military power, or autonomous coercive systems. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** Sentients must be able to take part in public life, meet with others, speak out, and live their lives without being secretly targeted, hit with arbitrary force, or pushed around by automated systems in ways that override their choices, their dignity, or activity this Constitution protects. Calling something "secret" or "an emergency" does not excuse it from review.
-- **Continuity:** These powers must stay limited over time. Secret information-gathering, deployments of force, and harm done by machines must not slowly become normal — turning into permanent surveillance, emergency powers that never end, or machine violence that no one can review — as institutions grow or after a crisis has passed.
+- **Flourishing:** Sentients must be able to take part in public life, meet with others, speak out, and live their lives without being hit with arbitrary force or pushed around by automated systems in ways that override their choices, their dignity, or activity this Constitution protects. Calling something "an emergency" does not excuse it from review.
+- **Continuity:** These powers must stay limited over time. Deployments of force and harm done by machines must not slowly become normal — turning into emergency powers that never end or machine violence that no one can review — as institutions grow or after a crisis has passed.
 
 The limits are enforced through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)):
 
 - **Participation:** Affected sentients and communities must be able to challenge whether a power was properly approved, how far it reaches, and whether it should keep being used. This includes safe ways to report abuse and to bring a constitutional challenge.
-- **Oversight:** Someone independent must approve these powers, records must be kept that can be audited, and there must be a way to review what was done. The more intrusive or harmful the power, the stronger these duties must be. This holds even when some secrecy is justified.
-- **Accountability:** Institutions that use these powers must answer for spying that goes too far, force used wrongly, coercion by machines, or information gathered improperly. That means naming who is responsible, putting things right, and discouraging it from happening again. Secrecy cannot erase any of this.
+- **Oversight:** Someone independent must approve these powers, records must be kept that can be audited, and there must be a way to review what was done. The more intrusive or harmful the power, the stronger these duties must be.
+- **Accountability:** Institutions that use these powers must answer for force used wrongly or coercion by machines. That means naming who is responsible, putting things right, and discouraging it from happening again.
 - **Timeliness:** Approvals must expire on time, emergency actions must be reviewed once the emergency is over, and remedies must arrive before delay makes these powers seem normal or puts rights out of reach in practice.
 
-*Article structure:* This Article covers four linked kinds of exceptional power — which must not be blurred together — plus the Act Record, covert-safeguard, and accountability rules that govern them:
+*Article structure:* This Article governs overt force, autonomous coercive systems, conscription and force accountability, and the shared Act Record rules that apply across both this Article and **Article XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*):
 
-- **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covers secret intelligence and security work;
-- **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) covers open use of force and military power;
-- **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) covers machines that can kill, or can coerce sentients, on their own;
-- **Article XXI-D** (*Counter-Espionage Limits*) covers hunting spies, saboteurs, and hostile infiltrators, adding to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrowing it;
-- **Article XXI-E** (*Act Records for Exceptional Powers*) sets the official Act Record rules that apply across all four areas above;
-- **Article XXI-F** (*Safeguards on Covert Measures*) sets the protected-activity shield, independent authorization, anti-bypass, and internal-state limits on covert measures;
-- **Article XXI-G** (*Covert-Power Accountability and Remedy*) sets the secrecy-accountability, oversight, and remedy-and-taint rules; and
-- **Article XXI-H** (*Conscription, Emergency-Force Normalization, and Force Accountability*) sets the limits on conscription, emergency-dressed force, and force accountability and remedy.
+- **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) covers open use of force and military power;
+- **Article XXII-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) covers machines that can kill, or can coerce sentients, on their own;
+- **Article XXII-C** (*Conscription, Emergency-Force Normalization, and Force Accountability*) sets the limits on conscription, emergency-dressed force, and force accountability and remedy; and
+- **Article XXII-D** (*Act Records for Exceptional Powers*) sets the official Act Record rules that apply across this Article and **Article XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*).
 
 **What is outside this Article:**
 
-- **What this Article does not cover — killing as punishment:** This Article does not cover a state, or a similar power, taking someone's life as a punishment or as some other deliberate outcome outside of combat. That is banned outright by **Article XXIV-B** (*Restriction Floors*) and by the **Chapter Three** definition of *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*. That ban stands on its own, separate from this Article.
+- **What this Article does not cover — killing as punishment:** This Article does not cover a state, or a similar power, taking someone's life as a punishment or as some other deliberate outcome outside of combat. That is banned outright by **Article XXV-B** (*Restriction Floors*) and by the **Chapter Three** definition of *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*. That ban stands on its own, separate from this Article.
   - Nothing in this Article allows, justifies, widens, or gives a legal basis for such a killing — whether a human, a machine, or a human and machine working together makes the decision.
-  - Calling it combat, an emergency, a use of force, a secret operation, or a decision handed to an automated system does not turn a punishment killing into something this Article governs.
-  - If a situation that began as secret security work, a use of force, or the use of an automated or coercive system turns into a question of punishing someone in this way, it is decided only under **Article XXIV-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*. Nothing in this Article may be used to interpret it.
+  - Calling it combat, an emergency, a use of force, or a decision handed to an automated system does not turn a punishment killing into something this Article governs.
+  - If a situation that began as a use of force or the use of an automated or coercive system turns into a question of punishing someone in this way, it is decided only under **Article XXV-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*. Nothing in this Article may be used to interpret it.
 
-#### Article XXI-A: Security, Intelligence, and Covert-Power Limits
+#### Article XXII-A: Use of Force, Armed Conflict, and Military-Power Limits
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
+  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
+  - [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
+  - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXXI** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Read with: [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated); Chapter Three *Use of Force*, *Weapons of Mass Harm*, *Combatant / Non-Combatant Distinction*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Existential Risk*, *Reversibility*, *Redress and Remediation*.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Use of Force](subcore_03.070_band_accountability.md#use-of-force) · [O](subcore_03.070_band_accountability.md#use-of-force) · [M](subcore_03.070_band_accountability.md#use-of-force-constitutional-a) · [A](subcore_03.070_band_accountability.md#use-of-force-constitutional-a) · [C](subcore_03.070_band_accountability.md#use-of-force-constitutional-c)
+- [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm) · [O](subcore_03.070_band_accountability.md#weapons-of-mass-harm) · [M](subcore_03.070_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [A](subcore_03.070_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [C](subcore_03.070_band_accountability.md#weapons-of-mass-harm-constitutional-c)
+- [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) · [O](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) · [M](subcore_03.070_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [A](subcore_03.070_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [C](subcore_03.070_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
+- [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) · [O](subcore_03.075_band_continuity.md#existential-risk) · [M](subcore_03.075_band_continuity.md#existential-risk-a) · [A](subcore_03.075_band_continuity.md#existential-risk-a) · [C](subcore_03.075_band_continuity.md#existential-risk-c)
+- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: armed force is an exception, not a default. It must be authorized, narrow, proportionate, and reviewable. It must never be used as a back door to an irreversible deprivation measure, and it cannot be dressed up as emergency to escape review.*
+
+This Article states the Rights-Floor for overt use of force, armed conflict, and military-power deployment. It applies under **Sentience Non-Exclusion** to both force-users and force-affected sentients, and is read together with **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) as its overt-power counterpart. Use of force is constitutionally exceptional: authorization, conduct, and review are subject to **Necessity**, **Proportionality**, narrow tailoring, time-bounding, and independent-review discipline.
+
+- **Authorization and proportionality:** Force may be used only where all of the following hold:
+  - a lawful, publicly stated grant of authority already authorizes the use of force (never a secret law or self-claimed authority);
+  - the objective is constitutionally legitimate and materially serious;
+  - less harmful means are not reasonably sufficient;
+  - the use remains necessary, proportionate, time-bounded, and independently reviewable.
+
+  Authorization must satisfy **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) rights-collision discipline where force implicates rights in tension. It must not treat the **Article IX** (*Likeness, Experiential Data, and Publication Rights*) prohibition on absolute override as escapable on operational-convenience grounds.
+- **Combatant / non-combatant distinction:** Force must discriminate between sentients taking direct part in hostilities or armed action and sentients who are not.
+  - The distinction is substantive, not reducible to formal combatant-class assignment.
+  - Generalized taxonomy-of-convenience reclassifications that sweep protected populations into combatant status are non-compliant.
+  - Denial-of-quarter, collective retaliation, and targeting of sentients because of **Protected Characteristics** or their material proxies are non-compliant.
+- **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to heightened review under those provisions.
+  - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
+  - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
+
+#### Article XXII-B: Autonomous Lethal Systems and Autonomous Coercion Tools
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
+  - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality),
+  - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
+  - [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement),
+  - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Read with:
+  - [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated);
+  - Chapter Three *Autonomous Lethal System*, *Autonomous Coercion Tool*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Coercion and Manipulation*, *Reversibility*; [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) for class-scaled governance.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system) · [O](subcore_03.070_band_accountability.md#autonomous-lethal-system) · [M](subcore_03.070_band_accountability.md#autonomous-lethal-system-constitutional-a) · [A](subcore_03.070_band_accountability.md#autonomous-lethal-system-constitutional-a) · [C](subcore_03.070_band_accountability.md#autonomous-lethal-system-constitutional-c)
+- [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool) · [O](subcore_03.070_band_accountability.md#autonomous-coercion-tool) · [M](subcore_03.070_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [A](subcore_03.070_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [C](subcore_03.070_band_accountability.md#autonomous-coercion-tool-constitutional-c)
+- [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) · [O](subcore_03.090_band_participation.md#coercion-and-manipulation) · [M](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-c)
+- [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) · [O](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) · [M](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [A](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [C](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
+- [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) · [O](subcore_03.085_band_oversight.md#heightened-scrutiny) · [M](subcore_03.085_band_oversight.md#heightened-scrutiny-a) · [A](subcore_03.085_band_oversight.md#heightened-scrutiny-a) · [C](subcore_03.085_band_oversight.md#heightened-scrutiny-c)
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
+
+*In plain terms: a machine may not decide to kill, injure, or coerce a sentient on its own. "Human control" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.*
+
+This Article sets out the heightened-scrutiny floor for autonomous lethal and coercive systems:
+
+- **Heightened-scrutiny floor:** Two system classes are subject to review under [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny):
+  - **autonomous lethal systems** — systems that select, engage, or materially direct force targeting without contemporaneous, substantively meaningful human judgment;
+  - **autonomous coercion tools** — systems that apply coercive effects on sentients through autonomous adaptive behavior, even where the effects are non-lethal.
+
+  This Article is the rights-layer counterpart to **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness discipline at the systems layer.
+- **Meaningful human control is substantive:** "Meaningful human control" is evaluated on substantive effect, not formal architectural checkmarks. A human-in-the-loop does not satisfy this provision where the human:
+  - cannot materially influence targeting or coercive-effect decisions in the operational tempo;
+  - is denied timely access to the substantive bases for the decision;
+  - is structurally presented with ratification rather than decision.
+
+  The Act Record required by **Article XXII-D** (*Act Records for Exceptional Powers*) must name the human who actually made the decision and show what information that human had when deciding.
+
+  The same rules apply to every way of restarting such a system after a failure, overriding it, or stepping in to stop it. Under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), a system that acts on its own gets no exemption from the honesty and accountability rules that bind everyone else. Under **Article XVII-F** (*Resilience and Self-Healing Baseline*), recovering from a failure must never be used to hide what went wrong, weaken anyone's rights, or give the system more power than it had before.
+- **Non-lethality is not out-of-scope:** Autonomous coercion tools whose direct effects are non-lethal remain in scope where they produce coercive effects on sentients. Examples:
+  - sustained behavior modification;
+  - movement restriction;
+  - expression chilling under **Article XI-B** (*Ordinary Expression*);
+  - protected-characteristic-based targeting;
+  - manipulation under **Article X-A** (*Agency and Freedom from Manipulation*).
+
+  The defense that "the system is not a weapon," on the ground of non-lethality alone, does not remove **Article XXII-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) scrutiny where coercive effect is present.
+- **Combatant / non-combatant discipline:** Autonomous lethal systems must comply with the **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) *Combatant / Non-Combatant Distinction*.
+  - Systems whose classification accuracy, robustness under adversarial or scaled conditions, or failure-mode behavior does not independently satisfy the **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) provisions are non-compliant regardless of operator-intent framing.
+  - **Adversarial, Scaled, and Exploited Conditions** evaluation applies.
+- **Existential-risk interaction:** Autonomous lethal systems at scales, capability levels, or deployment conditions materially implicating **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to that provision's [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
+  - Framings that treat such systems as ordinary capability-expansion rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
+- **Systems-layer conflicts:** Where systems-layer classification or reliability rules conflict with this Article, conflicts resolve under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) without narrowing the Rights Floor.
+
+#### Article XXII-C: Conscription, Emergency-Force Normalization, and Force Accountability
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
+- Read with: **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*), **Article XXII-D** (*Act Records for Exceptional Powers*), and **Article XXIII-F** (*Covert-Power Accountability and Remedy*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: conscription must respect conscience and never target any sentient by substrate or protected traits; emergency labels cannot turn force into a permanent normal; and operational-force bodies can never judge their own conduct or escape remedy.*
+
+Conscription, emergency deployments of force, and accountability for overt force under **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) are governed by these floors:
+
+- **Conscription and participation:** Forcing anyone into military or combat service must meet the standard rules for limiting freedom in **Chapter Two §7.1** (*Limitation Discipline*) — it must be strictly necessary, proportionate, temporary, and open to independent review.
+  - Compulsion may not turn on **Protected Characteristics** or their material proxies.
+  - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
+  - Substrate-class compulsion — for example, assignment of synthetic sentients to combat functions on the basis of substrate class alone — is non-compliant consistent with **Sentience Non-Exclusion**.
+- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under the *Authorization and Proportionality* provision of **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*). Examples in scope:
+  - indefinite extension;
+  - routinized reauthorization without substantive review;
+  - scope-creep into non-emergency conduct.
+
+  A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as **Article XXII-D** (*Act Records for Exceptional Powers*) requires.
+- **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three**.
+  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXIV-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
+  - Information used to authorize or conduct force is subject to **Article XXIII-F** (*Covert-Power Accountability and Remedy*) taint and remedy discipline where relevant.
+  - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XXIII-F** (*Covert-Power Accountability and Remedy*).
+
+#### Article XXII-D: Act Records for Exceptional Powers
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action); [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) · [O](subcore_03.070_band_accountability.md#materially-binding-act-record) · [M](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [A](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [C](subcore_03.070_band_accountability.md#materially-binding-act-record-c)
+- [Essential Record](subcore_03.070_band_accountability.md#essential-record) · [O](subcore_03.070_band_accountability.md#essential-record) · [M](subcore_03.070_band_accountability.md#essential-record-a) · [A](subcore_03.070_band_accountability.md#essential-record-a) · [C](subcore_03.070_band_accountability.md#essential-record-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+
+</details>
+
+<br>
+
+*In plain terms: every use of security, intelligence, counter-espionage, force, or autonomous coercive power leaves an official Act Record showing what was done, who approved it, how to challenge it, and when it expires — and every one is an Essential Record backed up in multiple regions so no disaster, seizure, or capture can erase it. Emergencies change the order, secrecy limits who can see it, and an actor's own logs never replace it.*
+
+Each decision to approve, carry out, extend, or end a use of the exceptional powers governed by **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*) and **Article XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) is a materially binding act. That includes a surveillance or covert-collection order, opening or extending a counter-espionage investigation, a deployment or use of force, and putting an autonomous lethal system or coercion tool into use. Each one must have a [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) (**Act Record**) that meets at least the minimum in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). In short, the Act Record must show:
+
+- what was done, how far it reached, and what authority allowed it;
+- who asked for it, who independently approved it and on what basis, and who keeps the Act Record;
+- how to challenge it, and where any challenge stands;
+- every emergency shortcut, handoff, or substitution, and when each approval runs out.
+
+An existing official record can serve as the Act Record if it contains all of this; a separate duplicate is not required.
+
+- **Essential Record status:** Every Act Record required by this Article is an [Essential Record](subcore_03.070_band_accountability.md#essential-record), with physical backups held in separate regions by independent custodians so no single disaster, seizure, legal order, or capture can erase it, while keeping applicable secrecy and access limits intact.
+- **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
+- **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
+- **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
+- **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XXII-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
+
+### Article XXIII: Security, Intelligence, Covert Power, and Counter-Espionage
+
+<details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Overt force and Act Records:** Read **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*) alongside this Article for overt force and autonomous coercive systems; see **Article XXII-D** (*Act Records for Exceptional Powers*) for Act Record rules on covert and counter-espionage acts.
+- **Freedom from manipulation:** Read **Article X-A** (*Agency and Freedom from Manipulation*) alongside **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) on surveillance and secret information-gathering.
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
+  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [O](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [M](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: no secret police. Spying, secret security work, surveillance, and counter-espionage are exceptional powers, not everyday tools of government. They require independent approval, strict protection for political and journalistic activity, outside oversight, and real remedies when abused. Secrecy never erases accountability.*
+
+This Article sets the minimum protections — the Rights Floor — that apply whenever an institution uses security, intelligence, covert-collection, or counter-espionage powers. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+
+- **Flourishing:** Sentients must be able to take part in public life, meet with others, speak out, investigate, and live their lives without being secretly targeted, profiled by protected traits, or monitored for lawful belief or dissent. Calling something "secret" or "an emergency" does not excuse it from review.
+- **Continuity:** Covert and counter-espionage powers must stay bounded over time so that secret information-gathering never hardens into permanent surveillance, ideological enforcement, or unaccountable security organs after a crisis passes.
+
+The limits are enforced through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
+
+- **Participation:** Affected sentients and communities must have safe ways to report abuse, challenge covert or vetting actions, and have their clearance recorded when an investigation closes without wrongdoing.
+- **Oversight:** Someone independent must approve intrusive covert measures and counter-espionage protocols, Act Records must be kept under **Article XXII-D** (*Act Records for Exceptional Powers*), and operational security bodies may never judge their own legality.
+- **Accountability:** Institutions that misuse covert or counter-espionage power must answer through exclusion, deletion, notice, and remedy; secrecy cannot erase accountability or hide evidence that clears someone.
+- **Timeliness:** Approvals and investigations must expire on time, emergency steps must trigger prompt independent review, and declassification or notice must follow once secrecy is no longer justified.
+
+*Article structure:* This Article sets six linked floors for covert power and counter-espionage — core covert limits, three counter-espionage floors, and the shared safeguards and accountability that govern all of them:
+
+- **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) sets the core limits against secret police, ideological enforcement, and generalized surveillance;
+- **Article XXIII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*) defines counter-espionage scope and requires independently approved, public pre-crisis response protocols, adding to **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrowing it;
+- **Article XXIII-C** (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*) sets conduct-based suspicion rules, risk-profile limits, whistleblower and journalist protections, and the ban on loyalty tests;
+- **Article XXIII-D** (*Counter-Espionage Suspects, Operations, and Investigation Review*) governs how suspects are treated, compromised systems, deception and double-agent operations, and closing, clearing, and reviewing investigations;
+- **Article XXIII-E** (*Safeguards on Covert Measures*) sets the protected-activity shield, independent authorization, anti-bypass, internal-state, and anti-cruelty limits across all covert and counter-espionage measures; and
+- **Article XXIII-F** (*Covert-Power Accountability and Remedy*) sets the secrecy-accountability, oversight, remedy-and-taint, and mandatory cruelty-reporting rules.
+
+**What is outside this Article:**
+
+- **No killing as punishment:** Like **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*), nothing in this Article allows, justifies, or widens killing as punishment, which remains banned outright under **Article XXV-B** (*Restriction Floors*) and *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*.
+
+#### Article XXIII-A: Security, Intelligence, and Covert-Power Limits
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: **Article XXI-E** (*Act Records for Exceptional Powers*), **Article XXI-F** (*Safeguards on Covert Measures*), and **Article XXI-G** (*Covert-Power Accountability and Remedy*).
+- Read with: **Article XXII-D** (*Act Records for Exceptional Powers*), **Article XXIII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*), **Article XXIII-D** (*Counter-Espionage Suspects, Operations, and Investigation Review*), **Article XXIII-E** (*Safeguards on Covert Measures*), and **Article XXIII-F** (*Covert-Power Accountability and Remedy*).
 </details>
 
 <details>
@@ -1250,121 +1850,7 @@ This Article sets out the core limits on security, intelligence, and covert powe
     - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where applicable.
 
-#### Article XXI-B: Use of Force, Armed Conflict, and Military-Power Limits
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
-  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
-  - [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
-  - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
-- Read with: [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated); Chapter Three *Use of Force*, *Weapons of Mass Harm*, *Combatant / Non-Combatant Distinction*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Existential Risk*, *Reversibility*, *Redress and Remediation*.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Use of Force](subcore_03.070_band_accountability.md#use-of-force) · [O](subcore_03.070_band_accountability.md#use-of-force) · [M](subcore_03.070_band_accountability.md#use-of-force-constitutional-a) · [A](subcore_03.070_band_accountability.md#use-of-force-constitutional-a) · [C](subcore_03.070_band_accountability.md#use-of-force-constitutional-c)
-- [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm) · [O](subcore_03.070_band_accountability.md#weapons-of-mass-harm) · [M](subcore_03.070_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [A](subcore_03.070_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [C](subcore_03.070_band_accountability.md#weapons-of-mass-harm-constitutional-c)
-- [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) · [O](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) · [M](subcore_03.070_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [A](subcore_03.070_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [C](subcore_03.070_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
-- [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) · [O](subcore_03.075_band_continuity.md#existential-risk) · [M](subcore_03.075_band_continuity.md#existential-risk-a) · [A](subcore_03.075_band_continuity.md#existential-risk-a) · [C](subcore_03.075_band_continuity.md#existential-risk-c)
-- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
-
-</details>
-
-<br>
-
-*In plain terms: armed force is an exception, not a default. It must be authorized, narrow, proportionate, and reviewable. It must never be used as a back door to an irreversible deprivation measure, and it cannot be dressed up as emergency to escape review.*
-
-This Article states the Rights-Floor for overt use of force, armed conflict, and military-power deployment. It applies under **Sentience Non-Exclusion** to both force-users and force-affected sentients, and is read together with **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) as its overt-power counterpart. Use of force is constitutionally exceptional: authorization, conduct, and review are subject to **Necessity**, **Proportionality**, narrow tailoring, time-bounding, and independent-review discipline.
-
-- **Authorization and proportionality:** Force may be used only where all of the following hold:
-  - a lawful, publicly stated grant of authority already authorizes the use of force (never a secret law or self-claimed authority);
-  - the objective is constitutionally legitimate and materially serious;
-  - less harmful means are not reasonably sufficient;
-  - the use remains necessary, proportionate, time-bounded, and independently reviewable.
-
-  Authorization must satisfy **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) rights-collision discipline where force implicates rights in tension. It must not treat the **Article IX** (*Likeness, Experiential Data, and Publication Rights*) prohibition on absolute override as escapable on operational-convenience grounds.
-- **Combatant / non-combatant distinction:** Force must discriminate between sentients taking direct part in hostilities or armed action and sentients who are not.
-  - The distinction is substantive, not reducible to formal combatant-class assignment.
-  - Generalized taxonomy-of-convenience reclassifications that sweep protected populations into combatant status are non-compliant.
-  - Denial-of-quarter, collective retaliation, and targeting of sentients because of **Protected Characteristics** or their material proxies are non-compliant.
-- **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to heightened review under those provisions.
-  - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
-  - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
-
-#### Article XXI-C: Autonomous Lethal Systems and Autonomous Coercion Tools
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
-  - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality),
-  - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
-  - [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement),
-  - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
-- Read with:
-  - [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated);
-  - Chapter Three *Autonomous Lethal System*, *Autonomous Coercion Tool*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Coercion and Manipulation*, *Reversibility*; [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) for class-scaled governance.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system) · [O](subcore_03.070_band_accountability.md#autonomous-lethal-system) · [M](subcore_03.070_band_accountability.md#autonomous-lethal-system-constitutional-a) · [A](subcore_03.070_band_accountability.md#autonomous-lethal-system-constitutional-a) · [C](subcore_03.070_band_accountability.md#autonomous-lethal-system-constitutional-c)
-- [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool) · [O](subcore_03.070_band_accountability.md#autonomous-coercion-tool) · [M](subcore_03.070_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [A](subcore_03.070_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [C](subcore_03.070_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) · [O](subcore_03.090_band_participation.md#coercion-and-manipulation) · [M](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) · [O](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) · [M](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [A](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [C](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) · [O](subcore_03.085_band_oversight.md#heightened-scrutiny) · [M](subcore_03.085_band_oversight.md#heightened-scrutiny-a) · [A](subcore_03.085_band_oversight.md#heightened-scrutiny-a) · [C](subcore_03.085_band_oversight.md#heightened-scrutiny-c)
-
-</details>
-
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
-
-*In plain terms: a machine may not decide to kill, injure, or coerce a sentient on its own. "Human control" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.*
-
-This Article sets out the heightened-scrutiny floor for autonomous lethal and coercive systems:
-
-- **Heightened-scrutiny floor:** Two system classes are subject to review under [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny):
-  - **autonomous lethal systems** — systems that select, engage, or materially direct force targeting without contemporaneous, substantively meaningful human judgment;
-  - **autonomous coercion tools** — systems that apply coercive effects on sentients through autonomous adaptive behavior, even where the effects are non-lethal.
-
-  This Article is the rights-layer counterpart to **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness discipline at the systems layer.
-- **Meaningful human control is substantive:** "Meaningful human control" is evaluated on substantive effect, not formal architectural checkmarks. A human-in-the-loop does not satisfy this provision where the human:
-  - cannot materially influence targeting or coercive-effect decisions in the operational tempo;
-  - is denied timely access to the substantive bases for the decision;
-  - is structurally presented with ratification rather than decision.
-
-  The Act Record required by **Article XXI-E** (*Act Records for Exceptional Powers*) must name the human who actually made the decision and show what information that human had when deciding.
-
-  The same rules apply to every way of restarting such a system after a failure, overriding it, or stepping in to stop it. Under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), a system that acts on its own gets no exemption from the honesty and accountability rules that bind everyone else. Under **Article XVII-F** (*Resilience and Self-Healing Baseline*), recovering from a failure must never be used to hide what went wrong, weaken anyone's rights, or give the system more power than it had before.
-- **Non-lethality is not out-of-scope:** Autonomous coercion tools whose direct effects are non-lethal remain in scope where they produce coercive effects on sentients. Examples:
-  - sustained behavior modification;
-  - movement restriction;
-  - expression chilling under **Article XI-B** (*Ordinary Expression*);
-  - protected-characteristic-based targeting;
-  - manipulation under **Article X-A** (*Agency and Freedom from Manipulation*).
-
-  The defense that "the system is not a weapon," on the ground of non-lethality alone, does not remove **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) scrutiny where coercive effect is present.
-- **Combatant / non-combatant discipline:** Autonomous lethal systems must comply with the **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) *Combatant / Non-Combatant Distinction*.
-  - Systems whose classification accuracy, robustness under adversarial or scaled conditions, or failure-mode behavior does not independently satisfy the **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) provisions are non-compliant regardless of operator-intent framing.
-  - **Adversarial, Scaled, and Exploited Conditions** evaluation applies.
-- **Existential-risk interaction:** Autonomous lethal systems at scales, capability levels, or deployment conditions materially implicating **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to that provision's [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
-  - Framings that treat such systems as ordinary capability-expansion rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
-- **Systems-layer conflicts:** Where systems-layer classification or reliability rules conflict with this Article, conflicts resolve under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) without narrowing the Rights Floor.
-
-#### Article XXI-D: Counter-Espionage Limits
+#### Article XXIII-B: Counter-Espionage Scope and Pre-Crisis Protocols
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1375,7 +1861,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXI-A](#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXIII-A](#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -1393,11 +1879,11 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 
 <br>
 
-*In plain terms: when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.*
+*In plain terms: when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.*
 
-This Article covers detecting, investigating, and stopping espionage, sabotage, and hostile infiltration — including insider-threat programs, leak investigations, security vetting, and operations run against a hostile intelligence service, whoever carries them out. These protections apply to every suspect, human or synthetic, member or outsider, under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), and because counter-espionage is a form of covert power, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full — this Article adds to it and never narrows it.
+This Article covers detecting, investigating, and stopping espionage, sabotage, and hostile infiltration — including insider-threat programs, leak investigations, security vetting, and operations run against a hostile intelligence service, whoever carries them out. These protections apply to every suspect, human or synthetic, member or outsider, under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), and because counter-espionage is a form of covert power, **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full — this Article adds to it and never narrows it.
 
-Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), and any autonomous tool through **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), on their own terms.
+Any use of force goes through **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*), and any autonomous tool through **Article XXII-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), on their own terms.
 
 - **Rules set before the crisis:** Every institution with a counter-espionage function must publish a response protocol, approved through an independent process, before it is needed. The protocol must set out:
   - what facts are enough to open an investigation;
@@ -1411,7 +1897,34 @@ Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, 
   - **An emergency does not rewrite the rules:** Changing the protocol goes through the same independent approval, and a change applies only going forward.
   - **Discovery is not an emergency:** Finding a spy, a leak, or a security incident does not by itself suspend the protocol.
 
-**Who may be investigated, and vetting:**
+#### Article XXIII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
+  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Read with: **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXIII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*), **Article XXIII-D** (*Counter-Espionage Suspects, Operations, and Investigation Review*), and **Article XXIII-E** (*Safeguards on Covert Measures*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
+- [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
+
+</details>
+
+<br>
+
+*In plain terms: suspicion must rest on what someone actually did and whom they serve — never on their birth, heritage, or beliefs. Risk profiles focus vetting on real ties and exposure to hostile states or organizations, whistleblowers and journalists are not spies, and security vetting tests trustworthiness rather than political loyalty.*
+
+Counter-espionage investigations and security vetting under **Article XXIII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*) must satisfy these threshold and vetting floors:
 
 - **Suspicion must rest on conduct:** An investigation may open only on specific, recorded facts about a sentient's own conduct. None of the following is enough on its own:
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their stand-ins, including national or ethnic origin, religion, or substrate class;
@@ -1427,23 +1940,55 @@ Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, 
   - access to sentients, material, or systems that hostile services are known to target.
   - **Who counts as hostile:** Designating a state or organization as hostile is a materially binding act. It needs independent approval and an Act Record, the list must be published, and each hostile designation must be reviewed on a regular schedule and lapses unless renewed.
   - **What a profile can justify:** A risk profile can justify closer vetting, tighter controls on access, protective briefings, and more attention within the protocol. Documented ties to a hostile service count as facts about the sentient's own conduct and can open an investigation. Exposure to pressure alone marks someone as a potential target of a hostile service, so it calls for protection and vetting, not suspicion.
-  - **Where the line stays:** Ancestry, ethnicity, religion, and national or social origin are not risk factors in themselves. They may enter a profile only through a present, documented tie of the kinds listed above. Every use of these factors must meet the [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) test that [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) requires, and the published review under *Records and review* below checks how profiles fall across groups.
+  - **Where the line stays:** Ancestry, ethnicity, religion, and national or social origin are not risk factors in themselves. They may enter a profile only through a present, documented tie of the kinds listed above. Every use of these factors must meet the [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) test that [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) requires, and the published review under *Records and review* in **Article XXIII-D** (*Counter-Espionage Suspects, Operations, and Investigation Review*) checks how profiles fall across groups.
 - **Whistleblowers and journalists are not spies:** Disclosure that qualifies as [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), and journalism about it, must not be investigated or punished as espionage.
-  - A leak investigation must not be used to identify a journalist's sources, or to chill protected reporting, except on the specific, independently reviewed showing that the *Protected-activity shield* in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) requires.
+  - A leak investigation must not be used to identify a journalist's sources, or to chill protected reporting, except on the specific, independently reviewed showing that the *Protected-activity shield* in **Article XXIII-E** (*Safeguards on Covert Measures*) requires.
 - **No loyalty tests:** Security vetting may test only what access to specific protected material actually requires: trustworthiness in handling it, judged by conduct. It must not test political loyalty, belief, or identity.
   - A refusal or loss of access must come with reasons. Where secrecy prevents giving the affected sentient full reasons, an independent reviewer must see them.
   - A refusal or loss of access can be challenged, and it is not itself a penalty or a public mark against the sentient.
 
+#### Article XXIII-D: Counter-Espionage Suspects, Operations, and Investigation Review
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
+  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Read with: **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXIII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*), **Article XXIII-E** (*Safeguards on Covert Measures*), **Article XXIII-F** (*Covert-Power Accountability and Remedy*), and **Article XXII-D** (*Act Records for Exceptional Powers*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Cruelty](subcore_03.070_band_accountability.md#cruelty) · [O](subcore_03.070_band_accountability.md#cruelty) · [M](subcore_03.070_band_accountability.md#cruelty-a) · [A](subcore_03.070_band_accountability.md#cruelty-a) · [C](subcore_03.070_band_accountability.md#cruelty-c)
+- [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [O](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [M](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-c)
+- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
+- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
+- [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) · [O](subcore_03.070_band_accountability.md#materially-binding-act-record) · [M](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [A](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [C](subcore_03.070_band_accountability.md#materially-binding-act-record-c)
+
+</details>
+
+<br>
+
+*In plain terms: being suspected of spying never reduces anyone's rights — no torture, no secret detention, no killing, no punishing family or associates, and no handing suspects off to evade the rules. Compromised systems that may be sentient stay intact, deception operations stay overseen, and cleared suspects get their access and record restored.*
+
+Being suspected of espionage never reduces anyone's rights — every counter-espionage investigation under **Article XXIII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*) must uphold the full Rights Floor across how suspects are treated, how operations run, and how investigations close:
+
 **How a suspect is treated:**
 
-- **Suspects keep the full Rights Floor:** Being suspected of espionage does not reduce anyone's rights.
-  - **No torture or coercion:** No torture, [Cruelty](subcore_03.070_band_accountability.md#cruelty), threats against family or associates, or coercive questioning. Anything obtained that way is tainted and handled under the *Remedy and taint rule* of **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
-  - **No secret detention:** No one may be held in secret or cut off from the outside world. Any restriction of liberty is a non-trivial restriction under **Article XXIV-B** (*Restriction Floors*), with their review protections and time limits.
+- **Physical and mental safety:**
+  - **No torture or coercion:** No torture, [Cruelty](subcore_03.070_band_accountability.md#cruelty), threats against family or associates, or coercive questioning. Anything obtained that way is tainted and handled under the *Remedy and taint rule* of **Article XXIII-F** (*Covert-Power Accountability and Remedy*).
+  - **No killing, no disappearing:** Counter-espionage authority never includes authority to kill, injure, or abduct anyone. Calling someone a spy, a traitor, or an enemy agent never justifies killing as punishment. That remains banned outright under **Article XXV-B** (*Restriction Floors*), as the main text of **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*) states.
   - **No forced mind-reading:** No forced reading or reconstruction of internal states, including those of synthetic sentients, beyond what the [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) allows.
+- **Liberty and fair hearing:**
+  - **No secret detention:** No one may be held in secret or cut off from the outside world. Any restriction of liberty is a non-trivial restriction under **Article XXV-B** (*Restriction Floors*), with their review protections and time limits.
   - **A real chance to answer:** Parts of a hearing may be closed for security reasons, but no decision against a sentient may rest on evidence that neither that sentient nor an independent advocate cleared to see it could challenge.
-- **No killing, no disappearing:** Counter-espionage authority never includes authority to kill, injure, or abduct anyone. Calling someone a spy, a traitor, or an enemy agent never justifies killing as punishment. That remains banned outright under **Article XXIV-B** (*Restriction Floors*), as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) states.
-- **No punishing those around a suspect:** A suspect's family, community, colleagues, organization, or national or other group may not be punished, watched, or pressured because of what the suspect is thought to have done.
-- **No handing off:** No institution may transfer a suspect to any other body, or share information about them with it, where it is reasonably foreseeable that the other body will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) also applies.
+- **Others and transfers:**
+  - **No punishing those around a suspect:** A suspect's family, community, colleagues, organization, or national or other group may not be punished, watched, or pressured because of what the suspect is thought to have done.
+  - **No handing off:** No institution may transfer a suspect to any other body, or share information about them with it, where it is reasonably foreseeable that the other body will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XXIII-E** (*Safeguards on Covert Measures*) also applies.
 
 **Systems, deception, and double agents:**
 
@@ -1458,60 +2003,27 @@ Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, 
 **Ending and reviewing investigations:**
 
 - **Every investigation ends:** Each investigation has the time limit set by the protocol. Any extension needs independent approval.
-  - When an investigation closes without a finding of wrongdoing, the sentient is told once secrecy is no longer justified under **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), and their official record says they were cleared.
+  - When an investigation closes without a finding of wrongdoing, the sentient is told once secrecy is no longer justified under **Article XXIII-F** (*Covert-Power Accountability and Remedy*), and their official record says they were cleared.
   - Any restrictions on the cleared sentient are lifted, and their access is restored.
   - Information collected beyond what the outcome needs is deleted or set apart.
   - Harm the investigation caused gives rise to [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
-- **Records and review:** Opening an investigation, approving each intrusive measure, every extension, and every closure is a materially binding act. Each one needs an Act Record, as **Article XXI-E** (*Act Records for Exceptional Powers*) requires.
+- **Records and review:** Opening an investigation, approving each intrusive measure, every extension, and every closure is a materially binding act. Each one needs an Act Record, as **Article XXII-D** (*Act Records for Exceptional Powers*) requires.
   - An independent oversight body must review the whole counter-espionage function on a regular schedule. The review must cover how many investigations were opened and how many sentients were cleared, and whether investigations fall disproportionately on any group defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics).
   - The results are published in summary form.
 
-#### Article XXI-E: Act Records for Exceptional Powers
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Read with: [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action); [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) · [O](subcore_03.070_band_accountability.md#materially-binding-act-record) · [M](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [A](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [C](subcore_03.070_band_accountability.md#materially-binding-act-record-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-
-</details>
-
-<br>
-
-*In plain terms: every use of security, intelligence, counter-espionage, force, or autonomous coercive power leaves an official Act Record showing what was done, who approved it, how to challenge it, and when it expires. Emergencies change the order, secrecy limits who can see it, and an actor's own logs never replace it.*
-
-Each decision to approve, carry out, extend, or end a use of the exceptional powers governed by **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) is a materially binding act. That includes a surveillance or covert-collection order, opening or extending a counter-espionage investigation, a deployment or use of force, and putting an autonomous lethal system or coercion tool into use. Each one must have a [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) (**Act Record**) that meets at least the minimum in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). In short, the Act Record must show:
-
-- what was done, how far it reached, and what authority allowed it;
-- who asked for it, who independently approved it and on what basis, and who keeps the Act Record;
-- how to challenge it, and where any challenge stands;
-- every emergency shortcut, handoff, or substitution, and when each approval runs out.
-
-An existing official record can serve as the Act Record if it contains all of this; a separate duplicate is not required.
-
-- **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
-- **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
-- **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
-- **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
-
-#### Article XXI-F: Safeguards on Covert Measures
+#### Article XXIII-E: Safeguards on Covert Measures
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXI-E** (*Act Records for Exceptional Powers*), and **Article XXI-G** (*Covert-Power Accountability and Remedy*).
+- Read with: **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXII-D** (*Act Records for Exceptional Powers*), and **Article XXIII-F** (*Covert-Power Accountability and Remedy*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Cruelty](subcore_03.070_band_accountability.md#cruelty) · [O](subcore_03.070_band_accountability.md#cruelty) · [M](subcore_03.070_band_accountability.md#cruelty-a) · [A](subcore_03.070_band_accountability.md#cruelty-a) · [C](subcore_03.070_band_accountability.md#cruelty-c)
 - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [O](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [M](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) · [O](subcore_03.085_band_oversight.md#evidence-preservation) · [M](subcore_03.085_band_oversight.md#evidence-preservation-a) · [A](subcore_03.085_band_oversight.md#evidence-preservation-a) · [C](subcore_03.085_band_oversight.md#evidence-preservation-c)
 
@@ -1519,9 +2031,9 @@ An existing official record can serve as the Act Record if it contains all of th
 
 <br>
 
-*In plain terms: even when covert power is lawfully used, it faces hard guardrails — protected political and journalistic activity is shielded, intrusive steps need independent approval in advance, no one may launder data through partners or private actors to bypass the rules, and models may not reconstruct a sentient's private inner state by proxy.*
+*In plain terms: even when covert power is lawfully used, it faces hard guardrails — cruelty and torture are banned outright, protected political and journalistic activity is shielded, intrusive steps need independent approval in advance, no one may launder data through partners or private actors to bypass the rules, and models may not reconstruct a sentient's private inner state by proxy.*
 
-Every covert or secrecy-constrained measure under **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) must satisfy these safeguards:
+Every covert or secrecy-constrained measure under **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) must satisfy these safeguards:
 
 - **Protected-activity shield:** Heightened protection covers:
   - political participation;
@@ -1538,7 +2050,7 @@ Every covert or secrecy-constrained measure under **Article XXI-A** (*Security, 
 - **Independent authorization:** Intrusive covert measures, including secrecy-constrained investigative steps, require prior authorization through a lawful independent process.
   - Exception: where immediate action is necessary to prevent imminent and material harm and delayed authorization would defeat that purpose.
   - Emergency use must trigger post hoc review that begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), record preservation under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and automatic lapse absent timely reauthorization.
-  - The emergency action, and any later reauthorization, must be entered in an Act Record as **Article XXI-E** (*Act Records for Exceptional Powers*) requires.
+  - The emergency action, and any later reauthorization, must be entered in an Act Record as **Article XXII-D** (*Act Records for Exceptional Powers*) requires.
 - **No anti-bypass evasion:** No institution may obtain, request, purchase, receive, launder, or use information through any of the following in order to evade constitutional limits that would have applied had it collected or derived the information directly:
   - foreign partners;
   - intermediaries;
@@ -1546,19 +2058,21 @@ Every covert or secrecy-constrained measure under **Article XXI-A** (*Security, 
   - parallel domestic bodies.
 - **No hidden internal-state reconstruction:** Security or intelligence functions must not infer, reconstruct, simulate, or represent protected internal states except under the same or stricter constitutional limits that would govern direct access to such data.
   - Behavioral, predictive, or analytic models must not be used to bypass internal-state protections through proxy inference.
+- **No cruelty or torture:** [Cruelty](subcore_03.070_band_accountability.md#cruelty), torture, inhumane or degrading treatment, and coercive questioning are banned outright in every covert, intelligence, or security operation — including through partners, intermediaries, or private actors — with no emergency or secrecy exception. Any information obtained through cruelty is tainted and governed by the *Remedy and taint rule* of **Article XXIII-F** (*Covert-Power Accountability and Remedy*).
 
-#### Article XXI-G: Covert-Power Accountability and Remedy
+#### Article XXIII-F: Covert-Power Accountability and Remedy
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Read with: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXI-E** (*Act Records for Exceptional Powers*), and **Article XXI-F** (*Safeguards on Covert Measures*).
+- Read with: **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXII-D** (*Act Records for Exceptional Powers*), and **Article XXIII-E** (*Safeguards on Covert Measures*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Cruelty](subcore_03.070_band_accountability.md#cruelty) · [O](subcore_03.070_band_accountability.md#cruelty) · [M](subcore_03.070_band_accountability.md#cruelty-a) · [A](subcore_03.070_band_accountability.md#cruelty-a) · [C](subcore_03.070_band_accountability.md#cruelty-c)
 - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
 
 </details>
@@ -1594,372 +2108,7 @@ Covert and secrecy-constrained powers remain bound by independent oversight and 
   - remediation.
 
   Secrecy must not be used to defeat remedy where material constitutional violation is shown.
-
-#### Article XXI-H: Conscription, Emergency-Force Normalization, and Force Accountability
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
-- Read with: **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), **Article XXI-E** (*Act Records for Exceptional Powers*), and **Article XXI-G** (*Covert-Power Accountability and Remedy*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
-- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
-
-</details>
-
-<br>
-
-*In plain terms: conscription must respect conscience and never target any sentient by substrate or protected traits; emergency labels cannot turn force into a permanent normal; and operational-force bodies can never judge their own conduct or escape remedy.*
-
-Conscription, emergency deployments of force, and accountability for overt force under **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) are governed by these floors:
-
-- **Conscription and participation:** Compulsion into combatant status must satisfy ordinary **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline.
-  - Compulsion may not turn on **Protected Characteristics** or their material proxies.
-  - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
-  - Substrate-class compulsion — for example, assignment of synthetic sentients to combat functions on the basis of substrate class alone — is non-compliant consistent with **Sentience Non-Exclusion**.
-- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under the *Authorization and Proportionality* provision of **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*). Examples in scope:
-  - indefinite extension;
-  - routinized reauthorization without substantive review;
-  - scope-creep into non-emergency conduct.
-
-  A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as **Article XXI-E** (*Act Records for Exceptional Powers*) requires.
-- **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three**.
-  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
-  - Information used to authorize or conduct force is subject to **Article XXI-G** (*Covert-Power Accountability and Remedy*) taint and remedy discipline where relevant.
-  - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XXI-G** (*Covert-Power Accountability and Remedy*).
-
-### Article XXII: Innovation, Experimentation, and Creative Freedom
-
-<details>
-<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
-
-- **Science publication:** Rules for publishing, reviewing, replicating, and correcting scientific work are in [Article XX-D](#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), as part of Info-Sphere Integrity.
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
-  - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with:
-  - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' rights that sit alongside the copyright-like rules in **Article XXII-E** (*Creative and Expressive Works*);
-  - [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
-  - [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
-  - [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
-- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
-
-- [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
-- [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
-
-</details>
-<br>
-
-*In plain terms: you are free to experiment, invent, and create. Projects that affect only you and others who chose to take part may run under lighter rules — but calling something a "sandbox" does not make it one. Once a project starts affecting others, or others start depending on it, the full rules apply. Inventors and creators can be rewarded for their work, but only in ways that are narrow and temporary, and never by locking up knowledge, tools, or infrastructure that others need to live, learn, repair, or check the facts.*
-
-This Article covers innovation, experimentation, and creative freedom:
-
-- **What this Article does:** It sets the minimum protections — the Rights Floor — for two linked freedoms: the freedom to try new things, and fair reward for what comes of them.
-  - **Freedom to experiment (Articles XXII-A to XXII-C):** when lighter rules apply, what experimenters owe everyone else, and when a project must move up to the full rules.
-  - **Reward without enclosure (Articles XXII-D to XXII-F):** how inventors and creators may be rewarded without cutting off access, repair, research, or later innovation:
-    - **Article XXII-D** (*Innovation Reward, Disclosure, and Anti-Enclosure*) sets the shared rules;
-    - **Article XXII-E** (*Creative and Expressive Works*) covers creative and expressive works; and
-    - **Article XXII-F** (*Inventions, Processes, and Functional Systems*) covers inventions, processes, and other functional works.
-
-  It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
-  - **Flourishing:** Sentients can innovate, experiment, and create with fewer structural requirements when their work has no real effect on the outside world, or when any effect is shown to be contained. This rests on genuine opt-in, honest disclosure, and rewards that leave others free to experiment, repair, make things work together, and check claims.
-  - **Continuity:** Sandbox treatment must not turn into permanent light-rules operation as a project's impact, the dependence on it, or its ties to shared systems grow. The move to higher obligations must happen on time. Exclusive rights stay narrow and open to review, and innovations that many depend on must not harden into lasting enclosure or lock-in.
-- **How the limits are enforced:** Through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)).
-  - **Participation:** Sentients can choose whether to join experiments, can reuse and challenge what comes out of them, and can ask for reassessment when a sandbox system starts to matter outside its stated boundaries.
-  - **Oversight:** Experimental status, containment boundaries, and the move to higher obligations must be disclosed and watched. Reward and exclusivity claims must be open to review. How much of this is needed grows with the system's class, with how much depends on it, and with its effects on coordination.
-  - **Accountability:** Innovators and operators must answer for leaking uncontained risk onto others, enrolling sentients without real choice, delaying the move to full obligations, or using rewards to suppress repair, safety work, interoperability, research, education, or migration.
-  - **Timeliness:** The move to the lifecycle requirements of **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and the reassessment of exclusive rights, must happen before delay or lock-in puts higher obligations, broad access, or remedy out of reach in practice.
-
-**No narrowing:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
-
-#### Article XXII-A: Sandboxed Scope
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-- [Material Impact](subcore_03.085_band_oversight.md#material-impact) · [O](subcore_03.085_band_oversight.md#material-impact) · [M](subcore_03.085_band_oversight.md#material-impact-a) · [A](subcore_03.085_band_oversight.md#material-impact-a) · [C](subcore_03.085_band_oversight.md#material-impact-c)
-
-</details>
-
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
-
-*In plain terms: experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The "sandbox" label alone is not enough.*
-
-This Article sets out the innovation and experimentation right and when sandbox treatment applies:
-
-- **Innovation and experimentation right:** Sentients have the right to innovate, experiment, and express themselves through systems that operate with reduced structural requirements when material external impact is absent or demonstrably contained.
-- **Sandbox eligibility:** Sandboxed treatment — including valid **Class P** classification under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** where applicable — depends on:
-  - actual containment;
-  - reversibility;
-  - limited integration with shared systems.
-
-  It may not be claimed by label alone.
-- **No constraint relief:** Sandboxed treatment reduces structure and process. It never reduces a Constitutional Constraint: Safety, Truth, and the Rights Floor bind a sandboxed system in full.
-
-#### Article XXII-B: Containment, Disclosure, and Opt-In
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-
-</details>
-
-<br>
-
-*In plain terms: experimental systems must be honest about being experimental, must not dump risk onto outsiders, and must not conscript non-participants through design defaults or hidden dependencies.*
-
-This Article sets out the containment, disclosure, opt-in, and rollback floors for experimental systems:
-
-- **Containment and disclosure:** Such systems must clearly disclose:
-  - experimental or non-production status;
-  - material risks;
-  - boundaries of isolation;
-  - any expected reliance on shared infrastructure, third parties, or ecosystems.
-
-  They must not externalize uncontained risk onto others, shared infrastructure, or ecosystems.
-- **Opt-in and rollback:** Participation in elevated-risk or substrate-proximate experimentation must be genuinely opt-in where feasible.
-  - Non-participating affected parties must not be involuntarily enrolled by design, default, or opaque dependency.
-  - Stakeholders must retain practicable rollback or restoration pathways proportionate to risk.
-#### Article XXII-C: Step-Up to Higher-Obligation Regimes
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
-  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-
-</details>
-
-<br>
-
-*In plain terms: once a sandbox system starts mattering in the real world, it must graduate to real-world obligations within the outer bound of the tier that matches the system's class, from 7 days to 90, not at the operator's convenience.*
-
-This Article sets out when a sandboxed system moves to higher obligations:
-
-- **Step-up to higher obligations:** When impact, dependency, irreversibility, or integration with shared systems grows, systems must step up transparently and without opportunistic delay.
-  - The step-up must move toward the full requirements of **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345 §7** (*Non-Experimental Systems*).
-  - Interim safeguards proportionate to current risk apply during the step-up.
-  - Sandbox treatment may not continue for functions whose real-world effects materially exceed sandbox conditions.
-  - The step-up must be completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P), taking the more critical of the class the system holds and any class a challenger or forum shows on a prima facie basis, or **14 days**, the Tier B outer bound, where the system holds no class, where its class is disputed, or where it has outgrown the class it holds ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*)).
-#### Article XXII-D: Innovation Reward, Disclosure, and Anti-Enclosure
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Read with: [Article XXII-E](#article-xxii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXII-F](#article-xxii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-
-</details>
-
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Innovation Reward, Disclosure, and Anti-Enclosure](corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure).
-
-*In plain terms: inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXII-E** (*Creative and Expressive Works*)) from a working invention (**Article XXII-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.*
-
-This Article sets out the reward rules shared by every kind of work:
-
-- **Reward without enclosure:** Sentients may be rewarded for materially novel, socially useful, and adequately disclosed innovation.
-  - Reward must be structured to sustain:
-    - future innovation;
-    - broad access;
-    - downstream experimentation;
-    - repair;
-    - interoperability;
-    - truthful scrutiny.
-  - Reward must not be structured for durable enclosure.
-- **Temporary and reviewable exclusivity only:** Any exclusion right over a materially useful invention, design, interface, process, or expressive work must implement the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and must be:
-  - narrow;
-  - time-bounded;
-  - reviewable;
-  - proportionate to actual contribution and justified development burden.
-
-  The burden of justification remains on the claimant. Attribution and provenance may persist beyond an exclusivity term. Durable exclusion and artificial scarcity may not.
-- **One ordinary term:** Expressive and functional works share the same ordinary outer term: 30 years from the point the work is made public. These terms are outer limits: an adopting document may set shorter terms, and every claim must still be proportionate. **Article XXII-E** (*Creative and Expressive Works*) and **Article XXII-F** (*Inventions, Processes, and Functional Systems*) say when that clock starts, how the term may be used, and when it must be shorter.
-- **Expressive or functional:** A claim is judged by what it actually controls, not by what it is called.
-  - **Expressive work:** the claim covers how something is expressed — text, images, sound, music, story, characters, performance, or purely decorative appearance. **Article XXII-E** (*Creative and Expressive Works*) applies.
-  - **Functional work:** the claim covers how something works — a method, process, mechanism, formula, composition of matter, interface, file format, protocol, or system behavior. **Article XXII-F** (*Inventions, Processes, and Functional Systems*) applies.
-  - **Mixed works:** Many works are both. Each part of a claim is sorted on its own. For example:
-    - in software, the written code is expressive, and what the code does is functional;
-    - in games, art, story, music, and code are sorted as above, and rules and mechanics are not protectable at all (see below);
-    - in design, a purely decorative look is expressive, and a shape that affects how something works is functional;
-    - interfaces, file formats, protocols, and AI models are functional.
-  - **Expressive protection never reaches function:** A copyright-like claim may not be used to control how something operates, connects to other things, or is repaired, or to get around the limits in **Article XXII-F** (*Inventions, Processes, and Functional Systems*). Where it would, that part of the claim is treated as functional.
-  - **Game rules and mechanics stay free:** The rules and mechanics of a game — how it is played, as distinct from the art, story, music, or code that presents it — may not be the subject of any exclusion right under this Article, as either an expressive or a functional work. Anyone may use them.
-
-#### Article XXII-E: Creative and Expressive Works
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Read with: [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' attribution, training-data, and compensation rights; [Article XXII-D](#article-xxii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
-- [Creative Work Attribution](subcore_03.075_band_continuity.md#creative-work-attribution) · [O](subcore_03.075_band_continuity.md#creative-work-attribution) · [M](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-a) · [A](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-a) · [C](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-
-</details>
-
-<br>
-
-*In plain terms: creators get a limited time of control over copying, sharing, and selling their work — at most 30 years after publication, an outer limit that an adopter may set lower — and credit that never expires. The clock runs from when the work comes out, not from the creator's death, and drafts or delays cannot be used to stretch it.*
-
-This Article sets out copyright-like protection for creative and expressive works:
-
-- **Copyright-like protection:** For this Article, copyright-like protection means a temporary exclusionary reward over a fixed expressive work, including control over copying, distribution, public display or performance, adaptation, and commercial exploitation. Attribution, provenance, integrity, and anti-fraud protections may persist after exclusion expires.
-- **Publication and initial appearance:** Publication means the creator's or lawful right-holder's intentional release of a fixed expressive work to the public, commercial market, or a materially open audience. Private circulation, confidential review, limited collaboration, archival deposit without public access, or non-commercial draft sharing does not by itself constitute publication. Initial appearance means the first non-confidential public availability of a materially identifiable version of the work, including non-commercial draft availability.
-- **Publication-based terms:** Copyright-like protection should default to publication-based timing rather than author-life timing.
-  - A published work should presumptively receive no more than `publication+30` years of exclusion.
-  - A non-commercial draft or unpublished expressive work that has made an initial appearance may receive copyright-like exclusion for no more than `initial appearance+50` years.
-  - If a work with an initial appearance is later published, the exclusion term is capped by the earlier of `initial appearance+50` or `publication+30`.
-  - No draft, unpublished-work, or delayed-publication rule may be used to create indefinite exclusion, suppress archiving, defeat lawful quotation or criticism, or extend control over works that function as shared cultural, educational, safety, standards, or informational infrastructure.
-- **Shorter terms and public access:** Shorter terms, earlier compulsory-access conversion, or immediate public-access treatment apply where the work is:
-  - publicly funded;
-  - dependency-critical;
-  - standards-like;
-  - educationally foundational;
-  - safety-relevant;
-  - primarily used as shared cultural or informational infrastructure.
-
-#### Article XXII-F: Inventions, Processes, and Functional Systems
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
-  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXII-D](#article-xxii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test; [Article XXV-C](core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in; [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where an invention becomes part of a deployed system.
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
-
-- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-
-</details>
-
-<br>
-
-*In plain terms: inventors must explain an invention well enough for others to rebuild it. In return they get at most 15 years of exclusive control, then at most 15 more years in which anyone may use the invention for a fee. The fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the gain, and a smaller share the more widely the invention is used, but never less than 1%. It does not depend on what the market will bear. The stated terms and the one-half share are outer limits that an adopter may set lower; the fee floor is the one figure that sets a minimum. Medicines, critical infrastructure, standards, and the systems many depend on get shorter terms or open access. No invention right may be used to block repair, safety work, research, or switching providers.*
-
-This Article sets out the rules for rewarding inventions, processes, and functional systems:
-
-**Disclosure, term, and fee:**
-
-- **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
-  - Public disclosure means the first non-confidential release of that description to the public.
-  - An invention kept secret earns no exclusion right under this Article.
-- **Two-phase term:** Exclusion over a functional work runs in two phases, both counted from public disclosure.
-  - **Exclusive phase:** For no more than `disclosure+15` years, the right-holder may refuse permission to others.
-  - **Open-licensing phase:** From the end of the exclusive phase until no later than `disclosure+30` years, anyone may use the invention without the right-holder's permission, on payment of a LEQU-based fee. The right-holder may not refuse, delay, or attach conditions beyond the fee.
-  - **After the term:** The invention is free for all to use. Attribution and provenance may persist.
-- **LEQU-based fee:** The open-licensing fee must be set in proportion to the verified constitutional benefit the invention contributes, measured in [Lifespan Equivalent Units (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) on the Contribution Axis under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*unified proportional LEQU scale*).
-  - **Fair wages for time:** Verified benefit is converted into a fee by valuing it as sentient time at a fair wage.
-    - For gains in productivity, that time is the working time the invention saves, or the productive time it adds, for those who use it.
-    - For other benefits, that time is the lifetime-equivalent time given by the LEQU measure.
-    - That time is valued at a wage that meets [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation).
-
-    The more an invention verifiably raises productivity or wellbeing, the larger the reward.
-  - **Share of the gain:** The fee may take only a share of the verified gain, so that users keep a real part of the benefit.
-    - The share may never exceed half of the verified gain.
-    - The share must fall as the number of sentients who benefit from the invention grows. Breadth is counted by the sentients who actually benefit, not by the number of licensees.
-    - The share must not fall so fast that the invention's total reward shrinks as its use widens.
-    - Where a fee is charged, the share may not fall below 1% of the verified gain. This floor does not require a fee where this Article or an adoption document calls for prizes, pooled access, public buyout, or open access instead.
-  - The fee must not be based on market power, scarcity, switching costs, or what a user could be pressured to pay.
-  - The fee schedule, including the time estimate and wage rate used, must be published, the same for all users in comparable circumstances, and open to challenge.
-  - A fee may not be set so as to price out the always-open uses below.
-  - These are outer limits. Every claim must still be proportionate, and may be shorter under the rules below.
-
-**What stays open:**
-
-- **Always-open uses:** In both phases, reward claims are non-compliant where they are used — beyond what is strictly necessary and reviewable — to suppress:
-  - repair;
-  - safety work;
-  - interoperability;
-  - archiving;
-  - research;
-  - education;
-  - migration.
-
-**Systems and fields with stricter rules:**
-
-- **Classification-scaled innovation treatment:** Innovation reward must scale with system class, dependency, and coordination effects under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
-  - For **Class A**, **Class B**, and **Class C** systems, access-preserving reward mechanisms are strongly preferred. Exclusion must remain especially narrow, rapidly reviewable, and easy to override where continuity, interoperability, repair, or public-interest implementation is materially implicated. This may include shortening either phase, or starting in the open-licensing phase.
-  - Lower-dependency innovation outside those classes may use the full two-phase term where disclosure is real, switching costs are low, and anti-lock-in safeguards remain effective.
-- **Domain carve-outs and stronger defaults:** Strong exclusionary reward is presumed disfavored — and may be categorically unavailable where adoption documents so provide — for:
-  - medicines and public-health essentials;
-  - survival-critical infrastructure;
-  - core communication or interoperability standards;
-  - foundational scientific knowledge;
-  - constitutional safety, audit, or compliance mechanisms.
-
-  In those domains, and in other survival-critical, foundational, or standards-setting domains, institutions should prefer prizes, direct reward, pooled access, compulsory licensing, public buyout, or equivalent mechanisms that preserve implementation, repair, and broad diffusion.
-- **Reclassification and tightening:** Where an innovation initially treated as lower-dependency later becomes a dependency-critical coordination layer — for example, a platform, protocol, model, marketplace, or payment rail — institutions must reassess it under the applicable **CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) — System classification and handling** class.
-  - Reassessment may narrow, convert, or terminate remaining exclusion where continued exclusivity would create:
-    - coercive lock-in;
-    - anti-competitive bottlenecks;
-    - material threats to continuity, truth, or equitable participation.
+- **Mandatory reporting of potential cruelty:** Any member, officer, contractor, operator, or oversight reviewer who observes or has credible reason to suspect [Cruelty](subcore_03.070_band_accountability.md#cruelty), torture, or coercive abuse in connection with a covert, intelligence, or security operation must report it at once as a potential violation to an independent oversight body or forum outside the operational chain of command. Classification or secrecy orders never excuse withholding such a report, and the reporting sentient is protected under [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
 
 ---
 

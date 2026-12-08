@@ -158,7 +158,7 @@ As an oversight mechanism, certification is one especially large audit process u
   - System Classification Record audits under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*)
   - steward assurance reviews under **CS-21.305** (*Critical system stewardship*)
   - continuous audit under **CS-4.345** (*System lifecycle*) ACA
-  - complexity audits under **CS-4.315** (*Comprehensibility and Complexity Stewardship*) and **Article XXVII-B** (*Complexity Audit and Modularity Requirements*)
+  - complexity audits under **CS-4.315** (*Comprehensibility and Complexity Stewardship*) and **Article XXVIII-B** (*Complexity Audit and Modularity Requirements*)
   - claim verification under **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*)
 - You can still run any of these evaluations on their own, without going through certification. Certification doesn't replace them.
 
@@ -842,7 +842,7 @@ When a certification matter materially implicates more than one Chapter Four pri
   - [Subcore 4-A — **Type H**](subcore_04.050_data_types.md#104-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A) for experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
   - [Subcore 4-A — **Type Y**](subcore_04.050_data_types.md#108-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.050_data_types.md#109-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.050_data_types.md#1011-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.050_data_types.md#1012-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.050_data_types.md#10133-reserved-rights);
 - **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.050_data_types.md#106-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
-- **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.050_data_types.md#107-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
+- **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.050_data_types.md#107-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
 
 **What certification must show:**
 

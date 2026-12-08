@@ -19,7 +19,7 @@
 > - **Constitutional owner:** **section 1** (*purpose*, *role*, and *chapter scope*); **primary adjudicative application** of norms this chapter allocates, **as distinct from** routine **executive administration**, and **accountability** requirements (**section 3**); **Dispute sequencing** for ordinary disputes inside already-authorized systems, **published**, **predictable** **threshold** placement, **default starting venue**, **primary-stakes** routing, **intake triage body** (**first-touch desk**), mixed stakes, asymmetry, Standing-Record contests, **good-faith characterization and anti-gaming**, and **sentient-accessible** **threshold** **access** expectations (**section 4**, **read with** **`corpus_forum.md`**); **transfer**, **consolidation**, and **coordination** (**section 6**, read with **Chapter Seventeen section 4** certification and backup); **anti-self-judging** backup routing; and escalation hooks tied to **Chapter Ten**, **Chapter Ten**, and **Chapter Four** justice and challenge rights.
 > - **Pipeline navigation:** [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) — [§§1–6](#1-purpose-role-and-scope) in this chapter; forum families, escalation, timely resolution, and support in [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support).
 > - **Chapters Ten–Thirteen standing and consequence pipeline:** Chapter Ten **sections 4–6** answer Question 1 (*what happened?*) through verified, axis-pure records. [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) and the [Subcore 10-D §8 unified proportional LEQU scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) answer Question 2 (*how good or bad was it?*) through evaluation dimensions, shared five-times LEQU bands, and the shared **s** = 1...9 grammar while preserving separate Contribution and Violation records. [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) answers Question 3 (*what happens because of it?*) through remedies, safeguards, competency bars and clearances, and standing locks. The Violation Axis slot is controlled only by verified impact; negligence, concealment, coercion, response, and comparable character descriptors do not move it. [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) may add the corresponding anti-constitutional-misconduct designation to a Chapter Ten slot 7, 8, or 9 record but does not assign the numeric slot.
-> - **Forums (non-operative gloss):** **Forum families** under this chapter are the primary **forums** that apply [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) classifications to concrete disputes — including matters where separately recorded **contribution nature**, **Violation Axis impact slot**, and process / response character **co-present** and must be handled under **Chapter Ten** joint-assessment and non-substitution discipline. **Research funding**, **financing**, and **incentive** mechanisms outside adjudication remain in adopted implementation and **[corpus_systems.md](corpus_systems.md)** (see **Chapter Ten** reader guidance); they may support prevention and root-cause inquiry and **must not** substitute for **threshold** routing, **merits** determination, authoritative Chapter Ten numeric slot assignment, any corresponding **Chapter Fourteen** designation, or **Article XXIV** (*Justice After Verified Violation*) constraints. **Section 3** allocates **primary** responsibility for **incentive** structures **primarily** **within** each **family’s** **sphere** (granular detail in **corpus** and implementation); that **allocation** **does** **not** relocate **system-wide** **budget** or **governance-scale** choices reserved to [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) and **[corpus_systems.md](corpus_systems.md)**.
+> - **Forums (non-operative gloss):** **Forum families** under this chapter are the primary **forums** that apply [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) classifications to concrete disputes — including matters where separately recorded **contribution nature**, **Violation Axis impact slot**, and process / response character **co-present** and must be handled under **Chapter Ten** joint-assessment and non-substitution discipline. **Research funding**, **financing**, and **incentive** mechanisms outside adjudication remain in adopted implementation and **[corpus_systems.md](corpus_systems.md)** (see **Chapter Ten** reader guidance); they may support prevention and root-cause inquiry and **must not** substitute for **threshold** routing, **merits** determination, authoritative Chapter Ten numeric slot assignment, any corresponding **Chapter Fourteen** designation, or **Article XXV** (*Justice After Verified Violation*) constraints. **Section 3** allocates **primary** responsibility for **incentive** structures **primarily** **within** each **family’s** **sphere** (granular detail in **corpus** and implementation); that **allocation** **does** **not** relocate **system-wide** **budget** or **governance-scale** choices reserved to [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) and **[corpus_systems.md](corpus_systems.md)**.
 > - **Implementation owner:** published intake **classes**, day-to-day docket rules, staffing, budgets, granular procedure, operational escalation mechanics, and forum-support operational requirements live in adopted implementation text and in **[corpus_forum.md](corpus_forum.md)** (**CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*), **CF-16.430** (*Forum Forensic and Analytical Support*), **CF-16.435** (*Independent Investigative Service and Prosecution Interface*), and related sections).
 > - **Anti-relocation rule:** adopting documents must not satisfy this chapter through procedures that collapse distinct forum functions, strip **independence** or **real review**, or route integrity challenges back to the same captured forum this chapter forbids as the sole final merits home.
 >
@@ -96,7 +96,7 @@ Chapter Sixteen is the constitutional owner of **forum supervision and standards
   - [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) and [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) for contest, secondary review, and integrity monitoring, which does not replace assigned forum jurisdiction;
   - [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and
   - [Article XVII-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy);
-  - [Article XXIV family](core_04.030_rights_part_e.md#article-xxiv-a-justice-objective-and-scope) (*justice constraints referenced in the Corpus placement widget*).
+  - [Article XXV family](core_04.030_rights_part_e.md#article-xxv-a-justice-objective-and-scope) (*justice constraints referenced in the Corpus placement widget*).
 </details>
 
 <br>
@@ -107,7 +107,7 @@ Chapter Sixteen is the constitutional owner of **forum supervision and standards
 
 - forums that are independent and contestable;
 - a clear starting point for each kind of dispute; and
-- an accessible way to challenge decisions that affect sentients, backed by forensic and technical support and by the timeliness floor in **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+- an accessible way to challenge decisions that affect sentients, backed by forensic and technical support and by the timeliness floor in **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 
 What it produces is the set of forum families and the routing that sends each dispute to one of them.
 
@@ -152,9 +152,9 @@ A right that cannot be brought before someone independent is only a hope. Disput
 - Chapter Four Articles:
   - [Article XIV-C](core_04.015_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*Internal Roles, Accountability, and Due-Process Requirements*);
   - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXIX-B](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
-  - [Article XXIX-C](core_04.030_rights_part_e.md#article-xxix-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
-  - [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXX-B](core_04.030_rights_part_e.md#article-xxx-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXX-C](core_04.030_rights_part_e.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*);
+  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-forum-family-supervision-and-standards"></a>
 
@@ -176,7 +176,7 @@ A right that cannot be brought before someone independent is only a hope. Disput
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, and **timeliness** legs;
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*);
-  - [Article XXIV-A](core_04.030_rights_part_e.md#article-xxiv-a-justice-objective-and-scope) (*justice objective and scope*).
+  - [Article XXV-A](core_04.030_rights_part_e.md#article-xxv-a-justice-objective-and-scope) (*justice objective and scope*).
 </details>
 
 <details>
@@ -232,7 +232,7 @@ Forum families:
 - must satisfy **independence**, **contestability**, and **tracing** expectations in:
   - **Subcores 3-A to 3-C**;
   - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), where challenge and remediation are implicated; and
-  - **Article XXIV** (*Justice After Verified Violation*), where justice constraints govern.
+  - **Article XXV** (*Justice After Verified Violation*), where justice constraints govern.
 - are subject to this Constitution's most stringent expressed procedural and integrity-accountability requirements, including:
   - public justification and traceability;
   - recusal and panel discipline; and
@@ -258,7 +258,7 @@ Each **forum family** bears primary responsibility for incentive structures prim
 - a real merits decision by a lawfully constituted panel;
 - Chapter Ten impact-slot measurement;
 - any matching **Chapter Fourteen** designation; and
-- the justice constraints in **Article XXIV** (*Justice After Verified Violation*).
+- the justice constraints in **Article XXV** (*Justice After Verified Violation*).
 
 <a id="323-relation-to-implementation-files"></a>
 
@@ -304,8 +304,8 @@ Two limits keep that work in its place:
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*);
   - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*), and **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*) (*system classification, deployment, and recertification duties*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6)(*anti-constitutional-misconduct designation for qualifying Chapter Ten slots 7–9*);
-  - [Chapter Fourteen §7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000 §7)(*due process for the anti-constitutional-misconduct designation read with this chapter and **Article XXIV** (*Justice After Verified Violation*)*);
-  - [Article XXIV-A](core_04.030_rights_part_e.md#article-xxiv-a-justice-objective-and-scope) (*justice objective and scope*).
+  - [Chapter Fourteen §7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000 §7)(*due process for the anti-constitutional-misconduct designation read with this chapter and **Article XXV** (*Justice After Verified Violation*)*);
+  - [Article XXV-A](core_04.030_rights_part_e.md#article-xxv-a-justice-objective-and-scope) (*justice objective and scope*).
 </details>
 
 <details>
@@ -338,7 +338,7 @@ Inside a system, institution, or decision area that is already authorized, an or
 Three rules keep this sequence from becoming a way to delay:
 
 - **Integrity**, **Technical Forum Domains**, **Environment**, and **Constitutional** forums lead by default when their area is the primary stake. That is the normal order, not an exception that skips the sequence.
-- An unfinished internal process, an "exhaustion" label, or a claim that internal review is not done must not stall those leads, push aside their decision on the merits, or use up the time limits in **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+- An unfinished internal process, an "exhaustion" label, or a claim that internal review is not done must not stall those leads, push aside their decision on the merits, or use up the time limits in **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 - Direct access stays open when waiting would materially endanger rights, evidence, independence, or a practical way to restore what was lost.
 
 ```mermaid
@@ -404,7 +404,7 @@ Operational requirements — including **published intake classes**, attributabl
 
 Time expectations for forum access must:
 - be **sentient-accessible**;
-- be calibrated to harm urgency and matter complexity under **Chapter Seventeen section 5** and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*);
+- be calibrated to harm urgency and matter complexity under **Chapter Seventeen section 5** and **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*);
 - favor real threshold access and lawful interim relief under **Chapter Seventeen section 4** (*Interim Protection*) over administrative convenience.
 
 The **intake triage body** under this section, together with **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*), satisfies this obligation and must implement **Chapter Seventeen section 5** tier-default windows within incorporation scope.
@@ -522,7 +522,7 @@ A forum works with four kinds of record, and none of them by itself changes anyo
   - final findings in that case.
 - A **System or Institutional Certification Record** states a certification outcome and its limits on reliance. It is kept under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) and [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 - A **Standing Record** is a Chapter Ten **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](subcore_03.070_band_accountability.md#standing-record)).
-- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
+- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXIII-A](core_04.040_rights_part_f.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
 
 These two rules keep the kinds of record apart:
 

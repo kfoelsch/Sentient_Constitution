@@ -68,9 +68,9 @@ After the earlier steps, the results have to land somewhere concrete. If they be
   - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - Chapter Four Articles:
   - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXIII-B](core_04.030_rights_part_e.md#article-xxiii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*);
-  - [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXIV-B](core_04.030_rights_part_e.md#article-xxiv-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*);
+  - [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 ### 3. Final Standing Effect
 
@@ -89,7 +89,7 @@ The final standing effect is governed by the following rule groups:
   - Each still has its own job, and none may do the work of another.
 - **Limits on restriction:**
   - Closer or automated scrutiny is not, by itself, a reason to impose a harsher restriction.
-  - Any restriction must be necessary, matched to the verified facts, backed by evidence, open to review, and consistent with **Article XXIV** (*Justice After Verified Violation*).
+  - Any restriction must be necessary, matched to the verified facts, backed by evidence, open to review, and consistent with **Article XXV** (*Justice After Verified Violation*).
 
 The integration record must state the final effect separately for each affected gated pathway:
 
@@ -160,7 +160,7 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
 
 This subsection sets out what the subject must be told when an effect attaches:
 
-- **Plain-language statement to the subject:** When a final effect other than **no effect** attaches, the subject must receive a plain-language statement. The statement must satisfy [Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) and **Article XXVII-A** (*Proportional Comprehensibility Right*), and must name:
+- **Plain-language statement to the subject:** When a final effect other than **no effect** attaches, the subject must receive a plain-language statement. The statement must satisfy [Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) and **Article XXVIII-A** (*Proportional Comprehensibility Right*), and must name:
   - each affected gated pathway;
   - what the subject may and may not do while the effect holds;
   - the corrective conditions and reassessment point;
@@ -372,7 +372,7 @@ Forums and implementation systems must be able to look through formal structure 
 <a id="55-timely-implementation"></a>
 #### 5.5 Timely Implementation
 
-Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Delay that compounds harm, conceals non-performance, or defeats review is a new verified fact for Question 3 and may justify escalated safeguards without changing the original Subcore 10-D slot.
+Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*). Delay that compounds harm, conceals non-performance, or defeats review is a new verified fact for Question 3 and may justify escalated safeguards without changing the original Subcore 10-D slot.
 
 Rights and standing consequences are real only when sentients can invoke them, verify them, fund practical repair, obtain timely review, and enforce obligations against the actors functionally responsible.
 

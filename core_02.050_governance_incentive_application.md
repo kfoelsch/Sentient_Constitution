@@ -38,7 +38,7 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
   - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity);
   - [Chapter Twenty-One](core_21.000_governance.md) (21.000)(*Constitutional Contract Layer* operationalization);
-  - [Article XXIX](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member floors*).
+  - [Article XXX](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member floors*).
 - Subsections (reading order):
   - [§17.1 Governance as Authorized Structure](#171-governance-as-authorized-structure) ·
   - [§17.2 Institutional Secularism and Worldview Neutrality](#172-institutional-secularism-and-worldview-neutrality) ·
@@ -97,7 +97,7 @@ This section carries [Governance](subcore_03.070_band_accountability.md#governan
   - [§17.4 Ongoing Justification](#174-ongoing-justification);
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
   - [Chapter Twenty-One](core_21.000_governance.md) (21.000)(*Constitutional Contract Layer* operationalization);
-  - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member disclosure, recusal, and anti-capture floors*);
+  - [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member disclosure, recusal, and anti-capture floors*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)(*forum-family supervision*).
 </details>
 
@@ -143,7 +143,7 @@ The more power, influence, or responsibility someone has under this Constitution
 
 - **No excuses:** Holding high office, having rare expertise, being short-staffed, or wanting to protect an institution's reputation never justifies being less accountable to this Constitution.
 - **Judges and interpreters are held to the highest standard:** Sentients on constitutional forums and panels who interpret the Constitution or decide disputes under it are especially bound by this rule.
-- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXIX](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXX](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
 
 **Necessary, not sufficient.** Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the following would undermine durable constitutional alignment, [**Continuity**](core_00.000_preamble.md#continuity), [**Flourishing**](core_00.000_preamble.md#flourishing), or Rights-Floor integrity:
 
@@ -257,8 +257,8 @@ Every decision or action that materially binds sentients must follow the separat
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (durable alignment is not freeze-in-place); **Flourishing** aim (voice and challenge remain real as arrangements age).
 - Read with: [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty); [Contestability](subcore_03.070_band_accountability.md#contestability); [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 - Downstream:
-  - [Article XXXI-A: Non-Entrenchment and Revisability](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) and
-  - [Article XXXI-B: Periodic Revalidation and Transparent Change](core_04.040_rights_part_f.md#article-xxxi-b-periodic-revalidation-and-transparent-change) (*Rights-Floor non-entrenchment and transparent-change floors — they do not narrow this principle*); **
+  - [Article XXXII-A: Non-Entrenchment and Revisability](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) and
+  - [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.040_rights_part_f.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Rights-Floor non-entrenchment and transparent-change floors — they do not narrow this principle*); **
   - [CJS-3.125 §11](corpus_joint_structure/cjs_03.125_accountability_operations.md#baseline-governance-accountability-conditions)** (*Baseline governance accountability conditions*);
   - [Chapter Twenty-One](core_21.000_governance.md) (21.000)(*Constitutional Contract Layer* operationalization).
 </details>
@@ -319,8 +319,8 @@ Important governance choices cannot be set once and forgotten. They must be rech
   - [§11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
 - Downstream:
   - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*dependency maps*);
-  - [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*exit and portability*);
-  - [Article XXVII-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
+  - [Article XXVI](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity) (*exit and portability*);
+  - [Article XXVIII-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_e.md#article-xxviii-b-complexity-audit-and-modularity-requirements) (*the Rights Floor*);
   - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 </details>
 
@@ -373,9 +373,9 @@ Material systems should be built so that their parts, and the dependencies betwe
 - dependencies are **explicit**: declared at interfaces, not implicit in shared state, side channels, or undocumented conventions;
 - dependencies are **minimal and directional**: coupling is kept no broader than function requires, and one-way or chained reliance is visible rather than buried;
 - dependencies are **mapped to the same boundaries that are audited**, so the dependency map required by [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) lines up with the components a reviewer can actually inspect;
-- dependencies preserve **substitutability and exit** where function allows, consistent with [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
+- dependencies preserve **substitutability and exit** where function allows, consistent with [Article XXVI](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 
-**Boundaries must not become hiding places.** Modularity is legitimate only when responsibility and observability survive every internal boundary. Partitioning is the layering that [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) prohibits when it:
+**Boundaries must not become hiding places.** Modularity is legitimate only when responsibility and observability survive every internal boundary. Partitioning is the layering that [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) prohibits when it:
 
 - moves responsibility to an unaccountable layer;
 - makes the whole unauditable even though each part is individually inspectable; or
@@ -388,10 +388,10 @@ Further:
 
 **Scaling.** The depth of modular discipline scales with [material stake](core_00.000_preamble.md#material-stake) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) under [Proportionality](subcore_03.070_band_accountability.md#proportionality):
 
-- Critical systems **must** meet the [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) modularity floor.
+- Critical systems **must** meet the [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) modularity floor.
 - Lower-stake systems are expected to follow the principle as far as is proportionate.
 - This section does not require any particular architectural style.
-- This section does not narrow the floors in [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) or [CS-4.315 — Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
+- This section does not narrow the floors in [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*) or [CS-4.315 — Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
 
 This principle binds human and AI stewards alike under [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard).
 
@@ -409,7 +409,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (*the counterweight: local choice, kept interoperable*);
   - [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) and
   - [§11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) (*standards must not become lock-in*).
-- Downstream: [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*interoperability, portability, and exit*); [Article XXVII-B](core_04.030_rights_part_e.md#article-xxvii-b-complexity-audit-and-modularity-requirements) (*complexity and modularity floor*).
+- Downstream: [Article XXVI](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity) (*interoperability, portability, and exit*); [Article XXVIII-B](core_04.030_rights_part_e.md#article-xxviii-b-complexity-audit-and-modularity-requirements) (*complexity and modularity floor*).
 </details>
 
 <details>
@@ -452,7 +452,7 @@ When a system has to do everyday things like defining its terms, connecting to o
 
 - **Treats like cases alike:** When everyone is judged by the same criteria and steps, unequal treatment is easier to spot and challenge. It can't hide behind local differences (see [§3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment)).
 - **Makes review easier and stronger:** A reviewer who understands one standard can check every place it is used. When every location does things its own way, there is far more to learn, audit, and explain. When a common standard was available, that extra work can be [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-- **Keeps parts connectable and replaceable:** Shared formats and connection points let you move, repair, or swap out a component, provider, or record without rebuilding everything around it. This supports [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) and [Article XXV](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
+- **Keeps parts connectable and replaceable:** Shared formats and connection points let you move, repair, or swap out a component, provider, or record without rebuilding everything around it. This supports [§17.5 Modular Architecture and Dependency Discipline](#175-modular-architecture-and-dependency-discipline) and [Article XXVI](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 - **Makes things easier to understand:** When sentients meet the same terms, forms, and steps everywhere, they can follow what is happening to them. This fits [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty).
 
 **The standard itself has to be sound.** Standardization only counts when the standard is:
@@ -738,8 +738,8 @@ That Chapter Eight process:
   - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process),
   - [Article XVII-D: Incentive-Alignment Constraint](core_04.020_rights_part_d.md#article-xvii-d-incentive-alignment-constraint),
   - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
-  - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status), and
-  - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - [Article XXIV: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status), and
+  - [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards).
 - Steward door (non-operative): Next-step card: [Incentive alignment](implementation/STEWARD_ENTRY_DOORS.md#incentive-alignment).
 </details>
 
@@ -1425,7 +1425,7 @@ This subsection sets out how verified duties survive successor and formal-struct
   - [§1 Purpose, Role, and Scope](core_02.000_values_principles.md#1-purpose-role-and-scope).
 - Downstream: [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) must be read through this chapter's integrated-value framework.
   - Bounded interpretation, public reasons, challenge, external review, and rights-collision procedure do the key downstream work.
-  - Especially [Article XXIX-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxix-a-bounded-interpretive-mandate-and-public-reasons), [Article XXIX-B: Challenge Rights and Independent Review](core_04.030_rights_part_e.md#article-xxix-b-challenge-rights-and-independent-review), and [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment).
+  - Especially [Article XXX-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons), [Article XXX-B: Challenge Rights and Independent Review](core_04.030_rights_part_e.md#article-xxx-b-challenge-rights-and-independent-review), and [Article XXXI-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment).
   - Chapter Four non-contraction defaults under [§14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution).
 - Read with: [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) — Chapter Three, including its subcore as interpretive and evidentiary layer.
 </details>
@@ -1456,7 +1456,7 @@ The principles in [§1 Purpose, Role, and Scope](core_02.000_values_principles.m
 
 - **Reading rules:** [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
 - **Value collisions:** [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
-- **Institutional interpretation safeguards:** **Chapter Four** **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) implements — it does not replace — that framework.
+- **Institutional interpretation safeguards:** **Chapter Four** **Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) implements — it does not replace — that framework.
 
 All foundational principles in this chapter must:
 

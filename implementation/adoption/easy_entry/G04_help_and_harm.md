@@ -50,7 +50,7 @@ See: [Subcore 10-F](../../../subcore_10.060_standing_integration.md#subcore-10-f
 
 ## What this will not pretend to give you
 
-- A score of how trusted you are that you can spend like money, or that decides whether you count ([Article XXIII-A](../../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction)).
+- A score of how trusted you are that you can spend like money, or that decides whether you count ([Article XXIV-A](../../../core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction)).
 - A finding, in this handbook, that anyone was helped or harmed in the world. This page is not that record.
 - A way for the subject of a record to verify or enter it on their own ([Subcore 10-B §7](../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
 

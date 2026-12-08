@@ -68,7 +68,7 @@ This kit also does **not**:
   - Do not invent a two-party or *n*-party “forum” as ceremony.
   - Community governance bodies are not a seventh forum family ([Chapter Seventeen §3.1](../../core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums)).
   - An intake triage body is a family’s first-touch desk. It is not a separate constitutional forum family ([Chapter Sixteen §4](../../core_16.000_forum.md#4-default-venue-and-primary-stakes)).
-  - A standing score is not a verdict on whether someone is a sentient ([Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction)).
+  - A standing score is not a verdict on whether someone is a sentient ([Article XXIV-A](../../core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction)).
   - Having a voice inside a body that already hears disputes is not the same as being authorized to constitute that body — and authorization does not wipe the voice, challenge, and fair-process duties owed to people the body affects. [Preamble §3.2](../../core_00.000_preamble.md#32-governance-layers) names those two jobs **Constitutional Contract Layer** and **Stakeholder System Participation**.
 - **Finish the public edition**
   - This corpus is still **pre-release**. Using this kit does not publish it ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md)).
@@ -159,7 +159,7 @@ Advancement from a draft to a live forum structure must **not** rest on elapsed 
 | **Appointment independence (Track B)** | **Integrity**, **Constitutional**, and **Environment** forums, and **Technical Forum Domains** when they hear sentience-status adjudication, use published, contested, rotatable appointment or an equivalent independence check ([Chapter Sixteen §4](../../core_16.000_forum.md#4-default-venue-and-primary-stakes); [Chapter Twenty-One §3.2](../../core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums)). | Founding crew self-appointment to those benches. |
 | **Remedy capacity** | Practical capacity to deliver challenge and redress ([Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)). | Named routes with no capacity. |
 | **No self-appointment** | Effects that bind others, certify, or decide merits use the separate lawful authority assigned by this Constitution ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)). | “We founded it, so we hear it.” |
-| **Forum boundary** | Nobody is treating a filed case, intake note, or standing score as sentience status or as a Standing Record by itself. | Using this map to decide who counts ([Article XXIII-A](../../core_04.030_rights_part_e.md#article-xxiii-a-standing-distinction)). |
+| **Forum boundary** | Nobody is treating a filed case, intake note, or standing score as sentience status or as a Standing Record by itself. | Using this map to decide who counts ([Article XXIV-A](../../core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction)). |
 
 Fail any row: attach the [non-forum banner](#10-non-forum-banner). Ordinary cooperation may continue as operations-guide use plus declarations.
 
@@ -418,7 +418,7 @@ A live CF-16.405 §4 map is still not Chapter Twenty-Nine adoption, not CS-4.350
 - **Integrity operations** while a matter is live use [CF-16.425](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md).
 - **Continuity, fallback, and emergency adjudication** use [CF-16.450](../../corpus_forum/cf_16.450_forum_continuity.md), [CF-16.455](../../corpus_forum/cf_16.455_fallback_operation.md), and [CF-16.460](../../corpus_forum/cf_16.460_emergency_adjudication.md). Emergency is not a standing justification for family merger ([CF-16.405 §5](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-5-family-distinction-and-non-collapse-rule)).
 - **Systems under a recorded adoption document** migrate under [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope). Do not reuse CS-4.350 phase names as a metaphor for “we stood up a panel.”
-- **Progress** under [Article XXXII-B](../../core_04.040_rights_part_f.md#article-xxxii-b-adoption-transition-authority-limits-and-reauthorization) is shrinking interim authority and increasing functionality of constitutional institutions and processes — forums, standing and challenge routes, amendment and oversight machinery — not headcount of cooperating parties, and not the number of filled templates.
+- **Progress** under [Article XXXIII-B](../../core_04.040_rights_part_f.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization) is shrinking interim authority and increasing functionality of constitutional institutions and processes — forums, standing and challenge routes, amendment and oversight machinery — not headcount of cooperating parties, and not the number of filled templates.
 
 ---
 
@@ -483,7 +483,7 @@ If the file is also not a Chapter Twenty-Nine adoption document, attach the firs
 | [Article XVII-A](../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) | Challenge, review, and redress must stay reachable |
 | [CI-6.205 §6](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) | Binding Institutional Charter fields — leave this kit |
 | [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) | System migration **after** a recorded adoption document |
-| [Article XXXII-B](../../core_04.040_rights_part_f.md#article-xxxii-b-adoption-transition-authority-limits-and-reauthorization) | Progress = shrinking interim authority + working machinery |
+| [Article XXXIII-B](../../core_04.040_rights_part_f.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization) | Progress = shrinking interim authority + working machinery |
 | [PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) | Cut gates. This kit does not close them |
 
 ---
