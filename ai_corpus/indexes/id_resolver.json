@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-06T23:19:04+00:00",
+  "generated_at": "2026-12-08T08:59:55+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -44,8 +44,8 @@
     "CF-16.415": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment","heading":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","line":1,"kind":"family","gloss":"**CF-16.415** is day-to-day traffic control for cases — how a matter is classified on arrival, who triages it, when it may be transferred, and how anyone acting on another's behalf must be treated. Routing must be published and reviewable, so a case cannot be steered to a friendly venue in silence."},
     "CF-16.415 §1": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-1-purpose-role-and-scope","heading":"CF-16.415 §1 Purpose, Role, and Scope","line":73,"kind":"section"},
     "CF-16.415 §10": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-10-restricted-information-authority","heading":"CF-16.415 §10 Restricted Information Authority","line":299,"kind":"section"},
-    "CF-16.415 §11": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-11-backup-record-custodian","heading":"CF-16.415 §11 Backup Record Custodian","line":343,"kind":"section"},
-    "CF-16.415 §12": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-12-transfer-procedure","heading":"CF-16.415 §12 Transfer Procedure","line":401,"kind":"section"},
+    "CF-16.415 §11": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-11-backup-record-custodian","heading":"CF-16.415 §11 Backup Record Custodian","line":349,"kind":"section"},
+    "CF-16.415 §12": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-12-transfer-procedure","heading":"CF-16.415 §12 Transfer Procedure","line":407,"kind":"section"},
     "CF-16.415 §2": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-2-why-forum-routing-exists","heading":"CF-16.415 §2 Why Forum Routing Exists","line":99,"kind":"section"},
     "CF-16.415 §3": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-3-published-intake-classes","heading":"CF-16.415 §3 Published Intake Classes","line":112,"kind":"section","gloss":"Every family must publish how it sorts incoming matters by urgency, with at least three levels, and add finer sorting when volume demands it."},
     "CF-16.415 §4": {"file":"corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md","anchor":"#cf-16415-4-intake-triage-body","heading":"CF-16.415 §4 Intake Triage Body","line":122,"kind":"section","gloss":"Somebody must own the first touch — sorting arrivals into the published classes — and that role carries the same independence and challenge expectations as the rest of the process."},

@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files and the subcore, read as one text. It contains **Chapter Seven**, *Independent Bodies*: its purpose (§1), why it exists (§2), what makes a body independent (§3), and the bodies this Constitution creates (§4). Until 2026-11-20, §3 was Chapter Six §11.
 >
 > **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six)
-> **Attached subcore files:** [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), and [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*) hold the operating rules of the offices listed in §4.
+> **Attached subcore files:** [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*), and [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*) hold the operating rules of the offices listed in §4.
 > **Next:** [subcore_07.010_electoral_office.md](subcore_07.010_electoral_office.md) (Subcore 7-A)
 
 </details>
@@ -30,7 +30,8 @@
   - [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*);
   - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*);
   - [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*);
-  - [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
+  - [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*);
+  - [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*).
 </details>
 
 <br>
@@ -286,6 +287,12 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - a sentient who speaks only for their own stake never has to file anything, and no one's private contact details are published;
   - the record of every major influencer is an Essential Record, with physical backups in several regions that no one disaster, seizure, or capture can reach; and
   - the office collects, publishes, and refers only: it decides no case and sanctions no one.
+- **Public Research Evaluation Office:** evaluates external scientific and empirical claims relied on for public decisions, safety, or governance using the Public Information Office's nine-rung confidence ladder; commissions independent replications and adversarial reviews of high-impact claims; and keeps an open public registry of replications, null results, and corrections. Its operating rules are in [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*). It guarantees every sentient that:
+  - every evaluation is published with its confidence rung, evidence, contrary findings, conflict disclosures, and author response, and the office scores its own past ratings against later replications;
+  - Material Impact policy-, safety-, and dependency-relevant claims can receive funded, conflict-screened independent replication and adversarial review, with every confirming, mixed, or null outcome published in full;
+  - anyone may submit good-faith replications, null results, reanalyses, or corrections to the public registry without prestige-gate barriers, and earlier versions stay visible beside corrections;
+  - honest mistakes and preliminary work are labeled accurately on lower rungs rather than treated as violations; and
+  - the office cannot block publication, license or sanction researchers, declare official scientific truth, or share decision-makers or funding with the Public Stewardship Office.
 
 ---
 

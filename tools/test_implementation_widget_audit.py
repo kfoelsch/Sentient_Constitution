@@ -18,7 +18,16 @@ LINK_B = f"[Beta rules]({OWNER_B}#cf-22410-beta-rules)"
 WIDGET_TOP = '<details>\n<summary><strong>Trace</strong></summary>\n\n- Upstream: x\n\n</details>\n\n<br>\n\n'
 WIDGET_TOP_NO_BR = '<details>\n<summary><strong>Trace</strong></summary>\n\n- Upstream: x\n\n</details>\n\n'
 SUMMARY = '<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>'
+INLINE_PREFIX = '<strong><span style="color: #2563eb;">Implementation:</span></strong> '
 HEADING = "## 2. Default venue"
+
+
+def inline_line(link: str) -> str:
+    return f"{INLINE_PREFIX}{link}.\n\n"
+
+
+def core_inline(block: str) -> str:
+    return f"# CH\n\n{HEADING}\n\n{WIDGET_TOP_NO_BR}{block}Prose begins.\n"
 
 
 def owner(ident: str, title: str, home: str = "15") -> str:
@@ -52,8 +61,16 @@ def run(core_text: str, owners: list[str], write: bool = False, why: str | None 
 
 class AuditTests(unittest.TestCase):
     def test_single_owner_inline_passes(self):
-        findings, _ = run(core(f"Implementation: {LINK_A}.\n\n"), ["CF-22.405"])
+        findings, _ = run(core_inline(inline_line(LINK_A)), ["CF-22.405"])
         self.assertEqual(findings, [])
+
+    def test_plain_unstyled_inline_fails(self):
+        findings, _ = run(core_inline(f"Implementation: {LINK_A}.\n\n"), ["CF-22.405"])
+        self.assertTrue(any("blue widget style" in f for f in findings))
+
+    def test_br_before_inline_fails(self):
+        findings, _ = run(core(inline_line(LINK_A)), ["CF-22.405"])
+        self.assertTrue(any("remove <br> between the preceding widget and the inline Implementation line" in f for f in findings))
 
     def test_two_owners_widget_passes(self):
         findings, _ = run(core(widget(LINK_A, LINK_B)), ["CF-22.405", "CF-22.410"], why="shared")
@@ -64,7 +81,7 @@ class AuditTests(unittest.TestCase):
         self.assertTrue(any("inline" in f for f in findings))
 
     def test_two_owners_inline_fails(self):
-        findings, _ = run(core(f"Implementation: {LINK_A}; {LINK_B}.\n\n"), ["CF-22.405", "CF-22.410"], why="shared")
+        findings, _ = run(core_inline(f"{INLINE_PREFIX}{LINK_A}; {LINK_B}.\n\n"), ["CF-22.405", "CF-22.410"], why="shared")
         self.assertTrue(any("take a widget" in f for f in findings))
 
     def test_missing_block_fails(self):
@@ -83,23 +100,23 @@ class AuditTests(unittest.TestCase):
 
     def test_section_owner_links_and_names_its_section(self):
         link = f"[Gamma part]({OWNER_A}#cf-22405-2-gamma-part)"
-        findings, _ = run(core(f"Implementation: {link}.\n\n"), ["CF-22.405 §2"])
+        findings, _ = run(core_inline(inline_line(link)), ["CF-22.405 §2"])
         self.assertEqual(findings, [])
 
     def test_section_owner_linked_to_the_file_top_fails(self):
-        findings, _ = run(core(f"Implementation: {LINK_A}.\n\n"), ["CF-22.405 §2"])
+        findings, _ = run(core_inline(inline_line(LINK_A)), ["CF-22.405 §2"])
         self.assertTrue(any("not the owner's title" in f for f in findings))
         link = f"[Gamma part]({OWNER_A}#cf-22405-alpha-rules)"
-        findings, _ = run(core(f"Implementation: {link}.\n\n"), ["CF-22.405 §2"])
+        findings, _ = run(core_inline(inline_line(link)), ["CF-22.405 §2"])
         self.assertTrue(any("the entry links #cf-22405-alpha-rules" in f for f in findings))
 
     def test_trace_citing_one_section_needs_a_section_owner(self):
-        trace = '<details>\n<summary><strong>Trace</strong></summary>\n\n- Downstream: **CF-22.405 §2** (*Gamma part*).\n\n</details>\n\n<br>\n\n'
-        text = f"# CH\n\n{HEADING}\n\n{trace}Implementation: {LINK_A}.\n\nProse begins.\n"
+        trace = '<details>\n<summary><strong>Trace</strong></summary>\n\n- Downstream: **CF-22.405 §2** (*Gamma part*).\n\n</details>\n\n'
+        text = f"# CH\n\n{HEADING}\n\n{trace}{inline_line(LINK_A)}Prose begins.\n"
         findings, _ = run(text, ["CF-22.405"])
         self.assertTrue(any("NAV-IMPL-SECTION-01" in f and "CF-22.405 §2" in f for f in findings))
         link = f"[Gamma part]({OWNER_A}#cf-22405-2-gamma-part)"
-        findings, _ = run(text.replace(f"Implementation: {LINK_A}.", f"Implementation: {link}."), ["CF-22.405 §2"])
+        findings, _ = run(text.replace(inline_line(LINK_A), inline_line(link)), ["CF-22.405 §2"])
         self.assertEqual(findings, [])
 
     def test_dead_anchor_fails(self):
@@ -121,7 +138,7 @@ class AuditTests(unittest.TestCase):
         self.assertTrue(any("last in the opening stack" in f for f in findings))
 
     def test_unregistered_line_fails(self):
-        text = core(f"Implementation: {LINK_A}.\n\n") + f"\nImplementation: {LINK_B}.\n"
+        text = core_inline(inline_line(LINK_A)) + f"\n{inline_line(LINK_B)}"
         findings, _ = run(text, ["CF-22.405"])
         self.assertTrue(any("not in tools/architecture" in f for f in findings))
 
@@ -131,7 +148,8 @@ class AuditTests(unittest.TestCase):
         self.assertIn("Implementation (non-operative)", text)
         findings, text = run(core(""), ["CF-22.405"], write=True)
         self.assertEqual(findings, [])
-        self.assertIn("Implementation: [Alpha rules]", text)
+        self.assertIn(f"{INLINE_PREFIX}[Alpha rules]", text)
+        self.assertNotIn("<br>", text)
 
     def test_write_leaves_no_br_between_stacked_widgets(self):
         findings, text = run(core(""), ["CF-22.405", "CF-22.410"], write=True, why="shared")
@@ -141,23 +159,23 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(text.count("<br>"), 1)
 
     def test_prose_implementation_item_outside_a_registered_unit_fails(self):
-        text = core(f"Implementation: {LINK_A}.\n\n") + "\n## 3. Other\n\n- **Implementation detail:** see **CF-22.410** (*Beta rules*).\n"
+        text = core_inline(inline_line(LINK_A)) + "\n## 3. Other\n\n- **Implementation detail:** see **CF-22.410** (*Beta rules*).\n"
         findings, _ = run(text, ["CF-22.405"])
         self.assertTrue(any("an 'Implementation' item names CF-22.410" in f for f in findings))
 
     def test_prose_item_naming_a_file_the_unit_lists_passes(self):
-        text = core(f"Implementation: {LINK_A}.\n\n") + "\n- **Implementation:** working details belong in **CF-22.405 §2** (*Alpha rules*).\n"
+        text = core_inline(inline_line(LINK_A)) + "\n- **Implementation:** working details belong in **CF-22.405 §2** (*Alpha rules*).\n"
         findings, _ = run(text, ["CF-22.405"])
         self.assertEqual(findings, [])
 
     def test_prose_list_under_a_label_line_is_read(self):
-        text = core(f"Implementation: {LINK_A}.\n\n") + "\n**Implementation custody:**\n\n- **Where:** in these files:\n  - **CF-22.410** (*Beta rules*).\n"
+        text = core_inline(inline_line(LINK_A)) + "\n**Implementation custody:**\n\n- **Where:** in these files:\n  - **CF-22.410** (*Beta rules*).\n"
         findings, _ = run(text, ["CF-22.405"])
         self.assertTrue(any("names CF-22.410" in f for f in findings))
 
     def test_prose_item_inside_a_widget_or_without_a_file_passes(self):
         trace = "<details>\n<summary><strong>Trace</strong></summary>\n\n- Implementation owner: **CF-22.410** (*Beta rules*).\n\n</details>\n"
-        text = core(f"Implementation: {LINK_A}.\n\n") + "\n## 3. Other\n\n" + trace + "\n- **Implementation layer:** left to adopted implementation text.\n"
+        text = core_inline(inline_line(LINK_A)) + "\n## 3. Other\n\n" + trace + "\n- **Implementation layer:** left to adopted implementation text.\n"
         findings, _ = run(text, ["CF-22.405"])
         self.assertEqual(findings, [])
 
@@ -172,7 +190,7 @@ class AuditTests(unittest.TestCase):
 
     def test_trace_implementation_owner_line_covers_a_definition_entry(self):
         trace = "<details>\n<summary><strong>Trace</strong></summary>\n\n- Implementation owner: **CF-22.410** (*Beta rules*).\n\n</details>\n\n<br>\n\n"
-        text = core(f"Implementation: {LINK_A}.\n\n") + "\n##### Term\n\n" + trace + "- **Implementation routing:** governed by **CF-22.410** (*Beta rules*).\n"
+        text = core_inline(inline_line(LINK_A)) + "\n##### Term\n\n" + trace + "- **Implementation routing:** governed by **CF-22.410** (*Beta rules*).\n"
         findings, _ = run(text, ["CF-22.405"])
         self.assertEqual(findings, [])
 

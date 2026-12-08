@@ -435,9 +435,7 @@ The rules below choose among incorporated texts by [Fullest Protective Effect](s
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (emergency narrowing of incorporated duties must be published); **timeliness** leg (it must be clearly bounded and time-limited, and quiet or open-ended "temporary" narrowing does not count); **accountability** leg (it must be tied to this Constitution and the applicable emergency rules); [material stake](core_00.000_preamble.md#material-stake) scaling.
 </details>
 
-<br>
-
-Implementation: [oDef Parse Mechanics](corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md#cjs-3140-odef-parse-mechanics).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [oDef Parse Mechanics](corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md#cjs-3140-odef-parse-mechanics).
 
 *In plain terms: when one situation touches more than one incorporated how-to file — or when your adoption paperwork brings those joint-structure duties into force — doing well on one file does not count as compliance if another material duty for the same facts is still unmet.*
 

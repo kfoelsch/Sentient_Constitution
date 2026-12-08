@@ -592,7 +592,7 @@ A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#a
 
 #### 5.7 Keeping Forum Case Records
 
-Implementation: [Standard Records, Forms, and Evidence Artifacts](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-standard-records-forms-and-evidence-artifacts).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Standard Records, Forms, and Evidence Artifacts](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-standard-records-forms-and-evidence-artifacts).
 
 Forum Case Records are kept where the sentients who need them can reach them and where no single failure can erase them.
 

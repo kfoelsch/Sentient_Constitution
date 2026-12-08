@@ -297,7 +297,7 @@ Archival is not deletion. [Evidence Preservation](subcore_03.085_band_oversight.
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Enforcement Realism and Remedy Systems
 
-Implementation: [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *In plain terms: standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.*
 

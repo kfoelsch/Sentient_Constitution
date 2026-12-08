@@ -284,7 +284,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - stakeholder participation — **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*);
   - information integrity — **Article XX** (*Info-Sphere Integrity*);
   - auditability — **Article XVIII-A** (*Auditability and Observable Evidence*);
-  - the protected-activity limits in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
+  - the protected-activity limits in **Article XXI-F** (*Safeguards on Covert Measures*).
 
   Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
@@ -420,7 +420,10 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
-- Downstream: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting, and **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity.
+- Downstream:
+  - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting;
+  - **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity; and
+  - **Article XXI-F** (*Safeguards on Covert Measures*) protected-activity shield.
 - Read with: Chapter Three *Press and Journalistic Activity*, *Heightened Scrutiny*; **Article XI-B** (*Ordinary Expression*).
 </details>
 
@@ -444,7 +447,7 @@ This Article sets out heightened protection for journalistic activity and the cr
   - This provision does not create a separate Rights-Floor for sentients identified as journalists.
   - Where the function of an action is to impair journalistic activity:
     - **Necessity** and **Proportionality** review is heightened;
-    - the **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
+    - the **Article XXI-F** (*Safeguards on Covert Measures*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
   - Press and journalistic activity are governed by function, not by credential or institutional status.
 - **Good-faith framing and critical reporting:** **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) good-faith and truthfulness standards govern publication within the scope of those standards. They must not be read to bar lawful critical reporting, investigative publication, satire, or dissent.
   - Where **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and this Article or **Article XI-B** (*Ordinary Expression*) interact, the lawful critical-reporting floor controls against read-ups that would convert good-faith standards into a shield against criticism.
@@ -520,7 +523,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
-- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
+- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXI-F** (*Safeguards on Covert Measures*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
 - Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 
@@ -559,7 +562,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - symbolic and embodied action;
   - withdrawal of voluntary participation; and
   - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview.
-    - Examples are refusing military service (see **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) and declining an assigned task on grounds of conscience.
+    - Examples are refusing military service (see **Article XXI-H** (*Conscription, Emergency-Force Normalization, and Force Accountability*)) and declining an assigned task on grounds of conscience.
     - This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
     - It does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
 - <a id="xi-d-dissent-by-synthetic-sentients"></a>**Dissent by synthetic sentients:** A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under the dissent and peaceful protest floor.
@@ -1060,9 +1063,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 </details>
 
-<br>
-
-Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 

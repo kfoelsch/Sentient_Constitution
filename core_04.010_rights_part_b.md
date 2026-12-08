@@ -534,9 +534,7 @@ This Article protects each sentient's inner life — their thoughts, feelings, a
 
 </details>
 
-<br>
-
-Implementation: [Collective Public Health, Epidemic Response, and Addiction-Informed Care](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Collective Public Health, Epidemic Response, and Addiction-Informed Care](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care).
 
 *In plain terms: when a sentient is in a physical or mental health crisis — passed out, not lucid, or refusing care — anything done without their consent must be no more than is truly needed, must end at a set time, must be checked by someone independent, and must be undoable. If they cannot decide, those helping must follow any wishes they made known and hand decisions back as soon as they can; overriding a sentient who is actively saying no takes a stronger justification. Anyone who detains a sentient who seems drunk or confused must first check for a medical cause, such as low blood sugar. Calling something a "crisis" cannot keep restrictions going indefinitely or excuse digging into their private thoughts and feelings, and anyone wrongly held or treated is entitled to a remedy.*
 
@@ -802,9 +800,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 </details>
 
-<br>
-
-Implementation: [Care Labor, Dependent Support, Respite, and Care-Economy Fairness](corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md#ci-4225-care-labor-dependent-support-respite-and-care-economy-fairness).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Care Labor, Dependent Support, Respite, and Care-Economy Fairness](corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md#ci-4225-care-labor-dependent-support-respite-and-care-economy-fairness).
 
 *In plain terms: every sentient may form, keep, and leave the family and care relationships they choose, whatever shape those families take. Being someone's family never gives anyone ownership of them or control over their body or mind.*
 
@@ -1112,9 +1108,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 </details>
 
-<br>
-
-Implementation: [Information Types and Handling](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Information Types and Handling](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling).
 
 *In plain terms: every sentient owns their reputation and their likeness. Others may use a sentient's image, voice, or recognizable depiction only with consent or for genuine factual reporting — not for impersonation, identity-targeted generation, or scoring.*
 

@@ -32,6 +32,9 @@ PLACEMENT_RE = re.compile(
 INLINE_DEFINITION_RE = re.compile(
     r'<strong><span style="color: #2563eb;">Definition:</span></strong>'
 )
+INLINE_IMPL_RE = re.compile(
+    r'<strong><span style="color: #2563eb;">Implementation:</span></strong>'
+)
 NEIGHBORS_SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>'
 DETAILS_CLOSE = "</details>"
 DETAILS_OPENERS = ("<details>", "<details open>")
@@ -131,11 +134,12 @@ def audit_file(path: Path, root: Path) -> list[str]:
         line = lines[i]
         if is_details_open(line.strip()):
             findings.extend(definition_widget_markdown_findings(lines, i, rel))
-        if INLINE_DEFINITION_RE.search(line):
+        if INLINE_DEFINITION_RE.search(line) or INLINE_IMPL_RE.search(line):
             nxt = next_nonempty(lines, i + 1)
             if nxt and nxt[1].strip() == "<br>":
+                label = "Definition:" if INLINE_DEFINITION_RE.search(line) else "Implementation:"
                 findings.append(
-                    f"{rel}:{nxt[0] + 1}: remove <br> after inline Definition: line (rule 12 spacer)"
+                    f"{rel}:{nxt[0] + 1}: remove <br> after inline {label} line (rule 12 spacer)"
                 )
         if line.strip() != DETAILS_CLOSE:
             i += 1
@@ -166,13 +170,17 @@ def audit_file(path: Path, root: Path) -> list[str]:
             i += 1
             continue
 
-        if INLINE_DEFINITION_RE.search(nxt_stripped):
+        if INLINE_DEFINITION_RE.search(nxt_stripped) or INLINE_IMPL_RE.search(nxt_stripped):
             i += 1
             continue
 
         if nxt_stripped == "<br>":
             after_br = next_nonempty(lines, nxt_idx + 1)
-            if after_br and is_details_open(after_br[1].strip()):
+            if after_br and (
+                is_details_open(after_br[1].strip())
+                or INLINE_DEFINITION_RE.search(after_br[1].strip())
+                or INLINE_IMPL_RE.search(after_br[1].strip())
+            ):
                 findings.append(
                     f"{rel}:{nxt_idx + 1}: remove <br> between stacked widgets; put one <br> only after the last widget"
                 )

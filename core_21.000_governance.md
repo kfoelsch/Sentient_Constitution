@@ -133,7 +133,7 @@ Recognized mechanism families fall into three groups:
 
 ##### 3.1.2 Sortition Integrity and Anti-Capture Use
 
-Implementation: [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption).
 
 Sortition is governed by these rules:
 

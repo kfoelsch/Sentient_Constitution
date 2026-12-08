@@ -894,9 +894,7 @@ For stewards and operators under the [Two Constitutional Aims](core_00.000_pream
   - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) for the principle-layer picture of hands-on work and community competence.
 </details>
 
-<br>
-
-Implementation: [Critical System Stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Critical System Stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship).
 
 *In plain terms: sentients who run shared systems need real jobs with real skill and real say — not titles, suggestion boxes, or committees that cannot change anything. How those jobs are defined, who can grow into them, and how they are held to account is spelled out later. This subsection only says what those paths have to do: they have to make participation real, and the more that is actually at stake, the more real they have to be.*
 

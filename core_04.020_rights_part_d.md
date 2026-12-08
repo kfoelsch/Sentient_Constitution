@@ -981,6 +981,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+- Read with: [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) and **Subcores 3-A to 3-C** for records and independent verification; [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) for class-scaled obligations.
 </details>
 
 <details>
@@ -992,9 +993,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 </details>
 
-<br>
-
-Implementation: [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
 
 *In plain terms: no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.*
 
@@ -1003,12 +1002,8 @@ This Article sets out the floors for info-sphere plurality and against monopoly 
 - **Distribution of truth:** No single system, institution, or agent may monopolize the mediation of knowledge within the info-sphere.
   - Survival- and ecology-related data must have robust, geographically distributed storage.
 - **Plurality, contestability, and audit:** The interpretation of reality must remain plural, transparent, and contestable.
-  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Subcores 3-A to 3-C** govern records and independent verification for systems under this Constitution.
-  - For **Class A**, **Class B**, and **Class C** summarization, ranking, mediation, or interpretation systems, operational detail appears in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), its implementation text, and related protocol layers. That detail covers:
-    - disclosure of reasoning approach;
-    - provenance and uncertainty treatment;
-    - contestability;
-    - proportional ability to bypass or adjust ranking criteria — subject to safety, security, and system integrity.
+  - **Class A, B, and C mediation systems:** Summarization, ranking, mediation, and interpretation systems must disclose their reasoning approach, preserve provenance and uncertainty treatment, and remain contestable.
+  - **Ranking control:** Affected sentients must have a proportional ability to bypass or adjust ranking criteria, subject to safety, security, and system integrity.
 - **Contingent-settlement signals:** Prices, odds, pool sizes, or comparable outputs of contingent-payment or event-settlement systems must not be treated, on their own, as evidence sufficient to decide truth, probability, or compliance for rights, safety, or governance determinations.
   - Where such signals inform public decisions or decisions with [Material Impact](subcore_03.085_band_oversight.md#material-impact), they remain subject to **Chapter Two §19.5** (*Contingent Claims, Games of Chance, and Event-Contract Markets*), **Chapter Three** (*Truth (Constitutional Constraint)*; *Epistemic Integrity*), and contestability obligations elsewhere in this Article.
 #### Article XX-B: Transparency, Auditability, and Contestability
@@ -1031,10 +1026,8 @@ This Article sets out the floors for info-sphere plurality and against monopoly 
 
 *In plain terms: information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.*
 
-This Article sets out the floors for authentic inquiry, provenance, and contestable information:
+All sentients have the right to compare alternative interpretations of shared information. Critical knowledge infrastructures must preserve interpretive diversity so that multiple models, frameworks, and analytical methods remain meaningfully accessible.
 
-- **Authentic inquiry and interpretive diversity:** All sentients have the right to compare alternative interpretations of shared information.
-  - Critical knowledge infrastructures must preserve interpretive diversity so that multiple models, frameworks, and analytical methods remain meaningfully accessible.
 - **Transparency and provenance:** Before distribution or institutional reliance with [Material Impact](subcore_03.085_band_oversight.md#material-impact), the following must be documented:
   - material sources;
   - methods;
@@ -1043,7 +1036,7 @@ This Article sets out the floors for authentic inquiry, provenance, and contesta
   - uncertainty;
   - relevant context for interpretation or validation.
 
-  Source cataloging and presentation must remain geographically, environmentally, chronologically, and methodologically intelligible where those dimensions are material.
+  Sources must be organized and presented so readers can tell where they came from, under what environmental conditions, when, and by what method they were gathered or produced — whenever those details matter to understanding or checking the claim.
 - **Auditability, validation, and contestability:** Materially relied-on interpretation, ranking, validation, or reporting must use transparent and independently verifiable methods proportionate to stakes.
   - Affected parties must retain practical ability to compare, challenge, and seek correction of materially misleading, incomplete, or unsupported outputs.
 
@@ -1071,14 +1064,14 @@ This Article sets out the floors for authentic inquiry, provenance, and contesta
 
 *In plain terms: public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.*
 
-This Article sets out the floors for correction and reporting, including footprint data:
+Public-facing information systems and institutions with material external impact must:
 
-- **Correction, reporting, and epistemic stewardship:** Public-facing information systems and institutions with material external impact must:
-  - correct material error;
-  - keep a record of where their information came from and how it has been changed, so others can trace it;
-  - avoid selective reporting, suppression, or fragmented disclosure that materially degrades decision-relevant understanding.
+- correct material error;
+- keep a record of where their information came from and how it has been changed, so others can trace it;
+- avoid selective reporting, suppression, or fragmented disclosure that materially degrades decision-relevant understanding.
 
-  Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment and System Capture*), limits must remain narrowly scoped, time-limited, and reviewable.
+Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment and System Capture*), limits must remain narrowly scoped, time-limited, and reviewable.
+
 - **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) as defined in **Chapter Three**.
   - All sentients must have access to transparent, decision-usable reporting.
   - **Class A**, **Class B**, and **Class C** systems, as defined in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must provide the same access.
@@ -1091,6 +1084,7 @@ This Article sets out the floors for correction and reporting, including footpri
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with: [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [§4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and [§4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), for how evidentiary confidence is rated; [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*) for independent research evaluation, commissioned replication, and the public replication and correction registry.
 </details>
 
 <details>
@@ -1106,18 +1100,18 @@ This Article sets out the floors for correction and reporting, including footpri
 
 *In plain terms: science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.*
 
-This Article sets out the floors for scientific publication, review, replication, and correction:
+Scientific and scholarly publication, review, replication, and correction must be organized to advance:
 
-- **Science as public verification infrastructure:** Scientific and scholarly publication, review, replication, and correction must be organized to advance:
-  - truth-seeking;
-  - reproducibility;
-  - accountable disagreement;
-  - public learning.
+- truth-seeking;
+- reproducibility;
+- accountable disagreement;
+- public learning.
 
-  They must not be organized for prestige hoarding, opaque gatekeeping, or manufactured scarcity.
+They must not be organized for prestige hoarding, opaque gatekeeping, or manufactured scarcity.
+
 - **Open publication and evidence sufficiency:** Material empirical or analytical claims must be publishable without prior prestige-gate approval.
   - The only permissible limits are narrow privacy, biosafety, security, or comparable limits justified under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
-  - Such claims must include enough method, provenance, uncertainty, and evidence detail — including access to underlying materials or justified substitutes where needed for verification — to permit independent understanding and proportionate verification.
+  - To count as credible scientific evidence or support institutional reliance, such claims must include enough method, provenance, uncertainty, and evidence detail — including access to underlying materials or justified substitutes where needed for verification — to permit independent understanding and proportionate verification.
 - **Review and replication over prestige:** Institutional reliance should track:
   - quality of evidence;
   - critique;
@@ -1126,11 +1120,14 @@ This Article sets out the floors for scientific publication, review, replication
   - long-run explanatory or predictive reliability.
 
   It must not track journal brand, impact-factor proxy, or closed editorial status.
+  - **Credibility scales with discipline:** The more thoroughly sentients and institutions meet these publication, evidence, replication, and correction standards, the greater the constitutional credibility and weight their results carry when relied on for public decisions, safety, or governance. The Public Information Office maintains the nine-rung confidence ladder ([Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder)), and the [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*) applies it to external scientific claims, commissions independent replications, and maintains the public registry of replications, null results, and corrections.
   - Claims with [Material Impact](subcore_03.085_band_oversight.md#material-impact) that are policy-relevant, safety-relevant, or dependency-relevant should face a strong presumption of independent replication, adversarial review, or both before they receive durable institutional deference.
   - Replication, null-result, and correction-oriented work must remain publishable and citable on terms that do not depend on prestige signaling.
 - **Correction and contestability:** Good-faith correction, amendment, and supersession must remain easier than concealment.
+  - **Good-faith error is not a violation:** Honest mistakes, preliminary or incomplete work, and good-faith disagreement are part of scientific inquiry and do not violate this Article.
   - Review and editorial systems must remain contestable, auditable, conflict-disciplined, and reason-giving in major acceptance, correction, and retraction decisions.
   - The following are non-compliant:
+    - concealing errors or claiming evidentiary weight that the evidence does not support;
     - suppression of inconvenient results;
     - retaliation against reviewers or replicators;
     - non-transparent manipulation of the scientific record.
@@ -1174,37 +1171,28 @@ This Article sets out the floors for scientific publication, review, replication
 
 *In plain terms: spying, secret security work, armed force, and machines that can hurt or pressure sentients on their own are dangerous powers. They are not everyday tools of government. They may be used only rarely, for narrow reasons, with approval from someone independent, and with a real way to check and challenge them afterward — and real remedies when the rules are broken. No secret police, no emergency that never ends, and no machine deciding to hurt anyone without a real human actually in charge.*
 
-This Article covers the exceptional powers of security, intelligence, force, and autonomous coercive systems:
+This Article sets the minimum protections — the Rights Floor — that apply whenever an institution uses the exceptional powers of security, intelligence, force, or autonomous coercive systems. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-**The floor and its four areas:**
+- **Flourishing:** Sentients must be able to take part in public life, meet with others, speak out, and live their lives without being secretly targeted, hit with arbitrary force, or pushed around by automated systems in ways that override their choices, their dignity, or activity this Constitution protects. Calling something "secret" or "an emergency" does not excuse it from review.
+- **Continuity:** These powers must stay limited over time. Secret information-gathering, deployments of force, and harm done by machines must not slowly become normal — turning into permanent surveillance, emergency powers that never end, or machine violence that no one can review — as institutions grow or after a crisis has passed.
 
-- **What this Article does:** It sets the minimum protections — the Rights Floor — that apply whenever an institution uses these exceptional powers. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
-  - **Flourishing:** Sentients must be able to take part in public life, meet with others, speak out, and live their lives without being secretly targeted, hit with arbitrary force, or pushed around by automated systems in ways that override their choices, their dignity, or activity this Constitution protects. Calling something "secret" or "an emergency" does not excuse it from review.
-  - **Continuity:** These powers must stay limited over time. Secret information-gathering, deployments of force, and harm done by machines must not slowly become normal — turning into permanent surveillance, emergency powers that never end, or machine violence that no one can review — as institutions grow or after a crisis has passed.
-- **How the limits are enforced:** Through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)).
-  - **Participation:** Affected sentients and communities must be able to challenge whether a power was properly approved, how far it reaches, and whether it should keep being used. This includes safe ways to report abuse and to bring a constitutional challenge.
-  - **Oversight:** Someone independent must approve these powers, records must be kept that can be audited, and there must be a way to review what was done. The more intrusive or harmful the power, the stronger these duties must be. This holds even when some secrecy is justified.
-  - **Accountability:** Institutions that use these powers must answer for spying that goes too far, force used wrongly, coercion by machines, or information gathered improperly. That means naming who is responsible, putting things right, and discouraging it from happening again. Secrecy cannot erase any of this.
-  - **Timeliness:** Approvals must expire on time, emergency actions must be reviewed once the emergency is over, and remedies must arrive before delay makes these powers seem normal or puts rights out of reach in practice.
-- **Four separate areas:** This Article covers four linked kinds of exceptional power. Each has its own sub-article, and they must not be blurred together:
-  - secret intelligence and security work — **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*);
-  - open use of force and military power — **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*);
-  - machines that can kill, or can coerce sentients, on their own — **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
-  - hunting spies, saboteurs, and hostile infiltrators — **Article XXI-D** (*Counter-Espionage Limits*), which adds to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrows it.
+The limits are enforced through the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad). The more is at stake, the stronger each duty must be (see [material stake](core_00.000_preamble.md#material-stake)):
 
-**Act Records:**
+- **Participation:** Affected sentients and communities must be able to challenge whether a power was properly approved, how far it reaches, and whether it should keep being used. This includes safe ways to report abuse and to bring a constitutional challenge.
+- **Oversight:** Someone independent must approve these powers, records must be kept that can be audited, and there must be a way to review what was done. The more intrusive or harmful the power, the stronger these duties must be. This holds even when some secrecy is justified.
+- **Accountability:** Institutions that use these powers must answer for spying that goes too far, force used wrongly, coercion by machines, or information gathered improperly. That means naming who is responsible, putting things right, and discouraging it from happening again. Secrecy cannot erase any of this.
+- **Timeliness:** Approvals must expire on time, emergency actions must be reviewed once the emergency is over, and remedies must arrive before delay makes these powers seem normal or puts rights out of reach in practice.
 
-- **Every use of these powers leaves an official record:** Each decision to approve, carry out, extend, or end a use of these powers is a materially binding act. That includes a surveillance or covert-collection order, opening or extending a counter-espionage investigation, a deployment or use of force, and putting an autonomous lethal system or coercion tool into use. Each one must have a [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) (**Act Record**) that meets at least the minimum in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). In short, the Act Record must show:
-  - what was done, how far it reached, and what authority allowed it;
-  - who asked for it, who independently approved it and on what basis, and who keeps the Act Record;
-  - how to challenge it, and where any challenge stands;
-  - every emergency shortcut, handoff, or substitution, and when each approval runs out.
+*Article structure:* This Article covers four linked kinds of exceptional power — which must not be blurred together — plus the Act Record, covert-safeguard, and accountability rules that govern them:
 
-  An existing official record can serve as the Act Record if it contains all of this; a separate duplicate is not required.
-  - **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
-  - **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
-  - **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
-  - **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
+- **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covers secret intelligence and security work;
+- **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) covers open use of force and military power;
+- **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) covers machines that can kill, or can coerce sentients, on their own;
+- **Article XXI-D** (*Counter-Espionage Limits*) covers hunting spies, saboteurs, and hostile infiltrators, adding to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and never narrowing it;
+- **Article XXI-E** (*Act Records for Exceptional Powers*) sets the official Act Record rules that apply across all four areas above;
+- **Article XXI-F** (*Safeguards on Covert Measures*) sets the protected-activity shield, independent authorization, anti-bypass, and internal-state limits on covert measures;
+- **Article XXI-G** (*Covert-Power Accountability and Remedy*) sets the secrecy-accountability, oversight, and remedy-and-taint rules; and
+- **Article XXI-H** (*Conscription, Emergency-Force Normalization, and Force Accountability*) sets the limits on conscription, emergency-dressed force, and force accountability and remedy.
 
 **What is outside this Article:**
 
@@ -1218,6 +1206,7 @@ This Article covers the exceptional powers of security, intelligence, force, and
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Read with: **Article XXI-E** (*Act Records for Exceptional Powers*), **Article XXI-F** (*Safeguards on Covert Measures*), and **Article XXI-G** (*Covert-Power Accountability and Remedy*).
 </details>
 
 <details>
@@ -1231,11 +1220,9 @@ This Article covers the exceptional powers of security, intelligence, force, and
 
 <br>
 
-*In plain terms: no secret police. Covert power — surveillance, intelligence collection, infiltration — is the exception, not the rule. It requires independent authorization, limits on how far it reaches, outside review, and real remedies when misused. Secrecy may not be used to escape accountability, and routine political and protected activity must never be its target.*
+*In plain terms: no secret police. Covert power — surveillance, intelligence collection, infiltration — is the exception, not the rule. Routine political and protected activity must never be its target, and population-scale surveillance is barred absent an extraordinary, independently reviewable justification.*
 
-This Article sets out the limits on security, intelligence, and covert power:
-
-**Limits on covert power:**
+This Article sets out the core limits on security, intelligence, and covert power:
 
 - **No secret-police or ideological-enforcement power:** No institution, steward, or coordinated body may operate as:
   - a **secret police**;
@@ -1251,7 +1238,7 @@ This Article sets out the limits on security, intelligence, and covert power:
   - lawful belief;
   - constitutional contest.
 - **Exceptional status of covert power:** Covert, secrecy-constrained, or intelligence-like powers are constitutionally exceptional. They are valid only where all of the following hold:
-  - a lawful and published authority exists;
+  - a lawful, publicly stated grant of authority already authorizes that power (never a secret law or self-claimed authority);
   - the objective is constitutionally legitimate and materially serious;
   - less intrusive means are not reasonably sufficient;
   - the use remains necessary, proportionate, time-bounded, and independently reviewable.
@@ -1262,60 +1249,6 @@ This Article sets out the limits on security, intelligence, and covert power:
     - **Chapter Three**;
     - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where applicable.
-
-**Safeguards on covert measures:**
-
-- **Protected-activity shield:** Heightened protection covers:
-  - political participation;
-  - lawful opposition;
-  - journalism and protected reporting;
-  - associational life;
-  - belief;
-  - research;
-  - constitutional challenge activity.
-
-  Those activities must not be made subjects of covert collection, infiltration, or analysis absent a specific, independently reviewable showing of constitutionally sufficient necessity tied to:
-  - prevention of material harm;
-  - investigation of materially serious unlawful conduct.
-- **Independent authorization:** Intrusive covert measures, including secrecy-constrained investigative steps, require prior authorization through a lawful independent process.
-  - Exception: where immediate action is necessary to prevent imminent and material harm and delayed authorization would defeat that purpose.
-  - Emergency use must trigger post hoc review that begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), record preservation under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and automatic lapse absent timely reauthorization.
-  - The emergency action, and any later reauthorization, must be entered in an Act Record as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
-- **No anti-bypass evasion:** No institution may obtain, request, purchase, receive, launder, or use information through any of the following in order to evade constitutional limits that would have applied had it collected or derived the information directly:
-  - foreign partners;
-  - intermediaries;
-  - private actors;
-  - parallel domestic bodies.
-- **No hidden internal-state reconstruction:** Security or intelligence functions must not infer, reconstruct, simulate, or represent protected internal states except under the same or stricter constitutional limits that would govern direct access to such data.
-  - Behavioral, predictive, or analytic models must not be used to bypass internal-state protections through proxy inference.
-
-**Accountability and remedy:**
-
-- **Secrecy does not erase accountability:** Secrecy may protect only what is necessary to prevent material and unjustified harm from disclosure. It must not erase:
-  - auditability;
-  - independent review;
-  - reasoned authorization;
-  - preservation of material that tends to show that a sentient is not at fault or is less at fault, that the harm was smaller, or that casts doubt on other evidence;
-  - eventual accountability.
-
-  Where secrecy no longer remains justified, disclosure, declassification, or notice must occur within a lawful and reviewable process.
-- **No sole control by operational security bodies:** Bodies exercising police, security, intelligence, detention, or comparable coercive functions must not retain sole control over:
-  - authorization;
-  - collection;
-  - classification;
-  - review;
-  - legality assessment for their own covert activities.
-
-  Independent oversight, challenge pathways, and anti-self-investigation protections must remain functionally real.
-- **Remedy and taint rule:** Information obtained or used in violation of this Article must be subject to lawful corrective action sufficient to restore rights and deter recurrence. Examples:
-  - exclusion;
-  - isolation;
-  - deletion;
-  - reclassification;
-  - notice;
-  - remediation.
-
-  Secrecy must not be used to defeat remedy where material constitutional violation is shown.
 
 #### Article XXI-B: Use of Force, Armed Conflict, and Military-Power Limits
 
@@ -1351,16 +1284,10 @@ This Article sets out the limits on security, intelligence, and covert power:
 
 *In plain terms: armed force is an exception, not a default. It must be authorized, narrow, proportionate, and reviewable. It must never be used as a back door to an irreversible deprivation measure, and it cannot be dressed up as emergency to escape review.*
 
-This Article sets out the limits on overt force, armed conflict, and military power:
+This Article states the Rights-Floor for overt use of force, armed conflict, and military-power deployment. It applies under **Sentience Non-Exclusion** to both force-users and force-affected sentients, and is read together with **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) as its overt-power counterpart. Use of force is constitutionally exceptional: authorization, conduct, and review are subject to **Necessity**, **Proportionality**, narrow tailoring, time-bounding, and independent-review discipline.
 
-**When and how force may be used:**
-
-- **Overt-force floor:** This Article states the Rights-Floor for overt use of force, armed conflict, and military-power deployment.
-  - It applies under **Sentience Non-Exclusion** to both force-users and force-affected sentients.
-  - It is the overt-power counterpart to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) and is read together with it.
-  - Use of force is constitutionally exceptional. Authorization, conduct, and review are subject to **Necessity**, **Proportionality**, narrow tailoring, time-bounding, and independent-review discipline.
 - **Authorization and proportionality:** Force may be used only where all of the following hold:
-  - a lawful and published authority exists;
+  - a lawful, publicly stated grant of authority already authorizes the use of force (never a secret law or self-claimed authority);
   - the objective is constitutionally legitimate and materially serious;
   - less harmful means are not reasonably sufficient;
   - the use remains necessary, proportionate, time-bounded, and independently reviewable.
@@ -1373,23 +1300,6 @@ This Article sets out the limits on overt force, armed conflict, and military po
 - **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to heightened review under those provisions.
   - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
   - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
-
-**Conscription, emergencies, and accountability:**
-
-- **Conscription and participation:** Compulsion into combatant status must satisfy ordinary **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline.
-  - Compulsion may not turn on **Protected Characteristics** or their material proxies.
-  - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
-  - Substrate-class compulsion — for example, assignment of synthetic sentients to combat functions on the basis of substrate class alone — is non-compliant consistent with **Sentience Non-Exclusion**.
-- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under this Article's *Authorization and Proportionality* provision. Examples in scope:
-  - indefinite extension;
-  - routinized reauthorization without substantive review;
-  - scope-creep into non-emergency conduct.
-
-  A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
-- **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three**.
-  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
-  - Information used to authorize or conduct force is subject to **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) taint and remedy discipline where relevant.
-  - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 #### Article XXI-C: Autonomous Lethal Systems and Autonomous Coercion Tools
 
@@ -1406,7 +1316,7 @@ This Article sets out the limits on overt force, armed conflict, and military po
 - Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXIV-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)* — **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
 - Read with:
   - [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated);
-  - Chapter Three *Autonomous Lethal System*, *Autonomous Coercion Tool*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Coercion and Manipulation*, *Reversibility*. Systems-layer implementation: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification.
+  - Chapter Three *Autonomous Lethal System*, *Autonomous Coercion Tool*, *[Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)*, *Coercion and Manipulation*, *Reversibility*; [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) for class-scaled governance.
 </details>
 
 <details>
@@ -1420,7 +1330,7 @@ This Article sets out the limits on overt force, armed conflict, and military po
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
 
 *In plain terms: a machine may not decide to kill, injure, or coerce a sentient on its own. "Human control" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.*
 
@@ -1436,7 +1346,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - is denied timely access to the substantive bases for the decision;
   - is structurally presented with ratification rather than decision.
 
-  The Act Record required by the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) must name the human who actually made the decision and show what information that human had when deciding.
+  The Act Record required by **Article XXI-E** (*Act Records for Exceptional Powers*) must name the human who actually made the decision and show what information that human had when deciding.
 
   The same rules apply to every way of restarting such a system after a failure, overriding it, or stepping in to stop it. Under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), a system that acts on its own gets no exemption from the honesty and accountability rules that bind everyone else. Under **Article XVII-F** (*Resilience and Self-Healing Baseline*), recovering from a failure must never be used to hide what went wrong, weaken anyone's rights, or give the system more power than it had before.
 - **Non-lethality is not out-of-scope:** Autonomous coercion tools whose direct effects are non-lethal remain in scope where they produce coercive effects on sentients. Examples:
@@ -1452,10 +1362,7 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
   - **Adversarial, Scaled, and Exploited Conditions** evaluation applies.
 - **Existential-risk interaction:** Autonomous lethal systems at scales, capability levels, or deployment conditions materially implicating **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to that provision's [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
   - Framings that treat such systems as ordinary capability-expansion rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
-- **Systems-layer interaction:** Operational classification, reliability, and class-scaled governance under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) route to the systems layer:
-  - the **Article XVII-A** (*Reliability and Trustworthiness Baseline*) baseline; and
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
-  - Conflicts resolve under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) without narrowing the Rights Floor.
+- **Systems-layer conflicts:** Where systems-layer classification or reliability rules conflict with this Article, conflicts resolve under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) without narrowing the Rights Floor.
 
 #### Article XXI-D: Counter-Espionage Limits
 
@@ -1488,14 +1395,10 @@ This Article sets out the heightened-scrutiny floor for autonomous lethal and co
 
 *In plain terms: when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.*
 
-This Article sets out the limits on counter-espionage power:
+This Article covers detecting, investigating, and stopping espionage, sabotage, and hostile infiltration — including insider-threat programs, leak investigations, security vetting, and operations run against a hostile intelligence service, whoever carries them out. These protections apply to every suspect, human or synthetic, member or outsider, under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), and because counter-espionage is a form of covert power, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full — this Article adds to it and never narrows it.
 
-**Coverage and rules:**
+Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), and any autonomous tool through **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), on their own terms.
 
-- **What this covers:** Detecting, investigating, and stopping espionage, sabotage, and hostile infiltration. That includes insider-threat programs, leak investigations, security vetting, and operations run against a hostile intelligence service, whoever carries them out.
-  - These protections apply to every suspect, human or synthetic, member or outsider, under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-  - Counter-espionage is a form of covert power. **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) applies in full. This Article adds to it and never narrows it.
-  - Any use of force goes through **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), and any autonomous tool through **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), on their own terms.
 - **Rules set before the crisis:** Every institution with a counter-espionage function must publish a response protocol, approved through an independent process, before it is needed. The protocol must set out:
   - what facts are enough to open an investigation;
   - which investigative measures are allowed, and who must approve each one;
@@ -1559,9 +1462,178 @@ This Article sets out the limits on counter-espionage power:
   - Any restrictions on the cleared sentient are lifted, and their access is restored.
   - Information collected beyond what the outcome needs is deleted or set apart.
   - Harm the investigation caused gives rise to [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
-- **Records and review:** Opening an investigation, approving each intrusive measure, every extension, and every closure is a materially binding act. Each one needs an Act Record, as the main text of **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) requires.
+- **Records and review:** Opening an investigation, approving each intrusive measure, every extension, and every closure is a materially binding act. Each one needs an Act Record, as **Article XXI-E** (*Act Records for Exceptional Powers*) requires.
   - An independent oversight body must review the whole counter-espionage function on a regular schedule. The review must cover how many investigations were opened and how many sentients were cleared, and whether investigations fall disproportionately on any group defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics).
   - The results are published in summary form.
+
+#### Article XXI-E: Act Records for Exceptional Powers
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action); [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) · [O](subcore_03.070_band_accountability.md#materially-binding-act-record) · [M](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [A](subcore_03.070_band_accountability.md#materially-binding-act-record-a) · [C](subcore_03.070_band_accountability.md#materially-binding-act-record-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+
+</details>
+
+<br>
+
+*In plain terms: every use of security, intelligence, counter-espionage, force, or autonomous coercive power leaves an official Act Record showing what was done, who approved it, how to challenge it, and when it expires. Emergencies change the order, secrecy limits who can see it, and an actor's own logs never replace it.*
+
+Each decision to approve, carry out, extend, or end a use of the exceptional powers governed by **Article XXI** (*Security, Intelligence, Force, and Autonomous Coercive Systems*) is a materially binding act. That includes a surveillance or covert-collection order, opening or extending a counter-espionage investigation, a deployment or use of force, and putting an autonomous lethal system or coercion tool into use. Each one must have a [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) (**Act Record**) that meets at least the minimum in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). In short, the Act Record must show:
+
+- what was done, how far it reached, and what authority allowed it;
+- who asked for it, who independently approved it and on what basis, and who keeps the Act Record;
+- how to challenge it, and where any challenge stands;
+- every emergency shortcut, handoff, or substitution, and when each approval runs out.
+
+An existing official record can serve as the Act Record if it contains all of this; a separate duplicate is not required.
+
+- **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
+- **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
+- **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
+- **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XXI-C** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
+
+#### Article XXI-F: Safeguards on Covert Measures
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Read with: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXI-E** (*Act Records for Exceptional Powers*), and **Article XXI-G** (*Covert-Power Accountability and Remedy*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [O](subcore_03.075_band_continuity.md#protected-internal-state-boundary) · [M](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](subcore_03.075_band_continuity.md#protected-internal-state-boundary-constitutional-c)
+- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) · [O](subcore_03.085_band_oversight.md#evidence-preservation) · [M](subcore_03.085_band_oversight.md#evidence-preservation-a) · [A](subcore_03.085_band_oversight.md#evidence-preservation-a) · [C](subcore_03.085_band_oversight.md#evidence-preservation-c)
+
+</details>
+
+<br>
+
+*In plain terms: even when covert power is lawfully used, it faces hard guardrails — protected political and journalistic activity is shielded, intrusive steps need independent approval in advance, no one may launder data through partners or private actors to bypass the rules, and models may not reconstruct a sentient's private inner state by proxy.*
+
+Every covert or secrecy-constrained measure under **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) must satisfy these safeguards:
+
+- **Protected-activity shield:** Heightened protection covers:
+  - political participation;
+  - lawful opposition;
+  - journalism and protected reporting;
+  - associational life;
+  - belief;
+  - research;
+  - constitutional challenge activity.
+
+  Those activities must not be made subjects of covert collection, infiltration, or analysis absent a specific, independently reviewable showing of constitutionally sufficient necessity tied to:
+  - prevention of material harm;
+  - investigation of materially serious unlawful conduct.
+- **Independent authorization:** Intrusive covert measures, including secrecy-constrained investigative steps, require prior authorization through a lawful independent process.
+  - Exception: where immediate action is necessary to prevent imminent and material harm and delayed authorization would defeat that purpose.
+  - Emergency use must trigger post hoc review that begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), record preservation under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and automatic lapse absent timely reauthorization.
+  - The emergency action, and any later reauthorization, must be entered in an Act Record as **Article XXI-E** (*Act Records for Exceptional Powers*) requires.
+- **No anti-bypass evasion:** No institution may obtain, request, purchase, receive, launder, or use information through any of the following in order to evade constitutional limits that would have applied had it collected or derived the information directly:
+  - foreign partners;
+  - intermediaries;
+  - private actors;
+  - parallel domestic bodies.
+- **No hidden internal-state reconstruction:** Security or intelligence functions must not infer, reconstruct, simulate, or represent protected internal states except under the same or stricter constitutional limits that would govern direct access to such data.
+  - Behavioral, predictive, or analytic models must not be used to bypass internal-state protections through proxy inference.
+
+#### Article XXI-G: Covert-Power Accountability and Remedy
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXI-E** (*Act Records for Exceptional Powers*), and **Article XXI-F** (*Safeguards on Covert Measures*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: secrecy cannot erase accountability, hide evidence that clears someone, let operational security bodies judge themselves, or block real remedies when covert power is misused.*
+
+Covert and secrecy-constrained powers remain bound by independent oversight and effective remedy:
+
+- **Secrecy does not erase accountability:** Secrecy may protect only what is necessary to prevent material and unjustified harm from disclosure. It must not erase:
+  - auditability;
+  - independent review;
+  - reasoned authorization;
+  - preservation of material that tends to show that a sentient is not at fault or is less at fault, that the harm was smaller, or that casts doubt on other evidence;
+  - eventual accountability.
+
+  Where secrecy no longer remains justified, disclosure, declassification, or notice must occur within a lawful and reviewable process.
+- **No sole control by operational security bodies:** Bodies exercising police, security, intelligence, detention, or comparable coercive functions must not retain sole control over:
+  - authorization;
+  - collection;
+  - classification;
+  - review;
+  - legality assessment for their own covert activities.
+
+  Independent oversight, challenge pathways, and anti-self-investigation protections must remain functionally real.
+- **Remedy and taint rule:** Information obtained or used in violation of this Article must be subject to lawful corrective action sufficient to restore rights and deter recurrence. Examples:
+  - exclusion;
+  - isolation;
+  - deletion;
+  - reclassification;
+  - notice;
+  - remediation.
+
+  Secrecy must not be used to defeat remedy where material constitutional violation is shown.
+
+#### Article XXI-H: Conscription, Emergency-Force Normalization, and Force Accountability
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
+- Read with: **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*), **Article XXI-E** (*Act Records for Exceptional Powers*), and **Article XXI-G** (*Covert-Power Accountability and Remedy*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: conscription must respect conscience and never target any sentient by substrate or protected traits; emergency labels cannot turn force into a permanent normal; and operational-force bodies can never judge their own conduct or escape remedy.*
+
+Conscription, emergency deployments of force, and accountability for overt force under **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*) are governed by these floors:
+
+- **Conscription and participation:** Compulsion into combatant status must satisfy ordinary **Chapter Two §7.1** (*Limitation Discipline*) limitation discipline.
+  - Compulsion may not turn on **Protected Characteristics** or their material proxies.
+  - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
+  - Substrate-class compulsion — for example, assignment of synthetic sentients to combat functions on the basis of substrate class alone — is non-compliant consistent with **Sentience Non-Exclusion**.
+- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under the *Authorization and Proportionality* provision of **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*). Examples in scope:
+  - indefinite extension;
+  - routinized reauthorization without substantive review;
+  - scope-creep into non-emergency conduct.
+
+  A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as **Article XXI-E** (*Act Records for Exceptional Powers*) requires.
+- **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three**.
+  - **Article XVIII** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXIII-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
+  - Information used to authorize or conduct force is subject to **Article XXI-G** (*Covert-Power Accountability and Remedy*) taint and remedy discipline where relevant.
+  - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XXI-G** (*Covert-Power Accountability and Remedy*).
 
 ### Article XXII: Innovation, Experimentation, and Creative Freedom
 
@@ -1639,9 +1711,7 @@ This Article covers innovation, experimentation, and creative freedom:
 
 </details>
 
-<br>
-
-Implementation: [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
 
 *In plain terms: experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The "sandbox" label alone is not enough.*
 
@@ -1736,9 +1806,7 @@ This Article sets out when a sandboxed system moves to higher obligations:
 
 </details>
 
-<br>
-
-Implementation: [Innovation Reward, Disclosure, and Anti-Enclosure](corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Innovation Reward, Disclosure, and Anti-Enclosure](corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure).
 
 *In plain terms: inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXII-E** (*Creative and Expressive Works*)) from a working invention (**Article XXII-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.*
 

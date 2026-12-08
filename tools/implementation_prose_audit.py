@@ -210,7 +210,11 @@ def body_lines(text: str) -> list[tuple[int, str]]:
             depth += opens - closes
             continue
         depth += opens - closes
-        if HEADING_RE.match(line) or line.startswith("Implementation: [") or TRACE_LINE_RE.match(line):
+        if (
+            HEADING_RE.match(line)
+            or line.startswith(('<strong><span style="color: #2563eb;">Implementation:</span></strong>', "Implementation: ["))
+            or TRACE_LINE_RE.match(line)
+        ):
             continue
         out.append((idx, line))
     return out
