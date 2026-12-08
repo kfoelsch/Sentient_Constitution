@@ -364,7 +364,7 @@
     {
       "id": "ARTICLE-NEIGHBORS-WIDGET-01",
       "legacy_ref": "Article neighbors widget form",
-      "summary": "Neighbors orientation is a <details open> widget with the summary 'Article neighbors' in the blue house style; a plain *Article neighbors:* label or a collapsed neighbors widget is flagged.",
+      "summary": "Neighbors orientation is a collapsed <details> widget with the summary 'Article neighbors (non-operative)' in the blue house style; a plain *Article neighbors:* label, an open <details open> widget, or a summary without '(non-operative)' is flagged.",
       "make_target": "article-neighbors-self-audit",
       "status": "blocking"
     },
@@ -377,8 +377,8 @@
     },
     {
       "id": "NAV-NEIGHBORS-OPEN-01",
-      "legacy_ref": "Open mid-body Article neighbors widget",
-      "summary": "<details open> is used only for the Article neighbors widget, which sits in the direct content of a Chapter Four Article or subarticle after the opening stack and intro prose, at most once per unit, with no <br> after it and blank lines around its content.",
+      "legacy_ref": "Collapsed opening-stack Article neighbors widget",
+      "summary": "No widget uses <details open>; every widget is collapsed <details>. The Article neighbors (non-operative) widget sits in the opening widget stack of a Chapter Four Article or subarticle (before Trace, after Reader guidance if present), at most once per unit, never mid-body, with blank lines around its content and one <br> after the last widget in the stack.",
       "make_target": "widget-top-placement-audit",
       "status": "blocking"
     },

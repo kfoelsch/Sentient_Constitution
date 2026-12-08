@@ -2,8 +2,8 @@
 """Tests for the Article neighbors widget audit.
 
 ARTICLE-NEIGHBORS-SELF-01 (an Article is not its own neighbor), ARTICLE-NEIGHBORS-WIDGET-01
-(the widget is open by default, not a plain label), and ARTICLE-NEIGHBORS-ORIENT-01 (no rule
-wording inside it).
+(the widget is collapsed by default with summary "Article neighbors (non-operative)", not open or a
+plain label), and ARTICLE-NEIGHBORS-ORIENT-01 (no rule wording inside it).
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ import unittest
 from article_neighbors_self_audit import RULE, RULE_ORIENT, RULE_WIDGET, SUMMARY, scan_text
 
 HEAD = "### Article XII: Assembly\n\nIntro.\n\n"
-OPEN = f"<details open>\n{SUMMARY}\n\n"
+OPEN = f"<details>\n{SUMMARY}\n\n"
 CLOSE = "\n</details>\n"
 
 
@@ -84,9 +84,9 @@ class ArticleNeighborsSelfTests(unittest.TestCase):
         text = "### Article X: Agency\n\n*Article neighbors:*\n\n- **Rights detail:**\n  - **Article XII-A** (*Assembly*).\n"
         self.assertEqual(self._lines(text), [])
 
-    # --- the open widget form (ARTICLE-NEIGHBORS-WIDGET-01) ---
+    # --- the collapsed widget form (ARTICLE-NEIGHBORS-WIDGET-01) ---
 
-    def test_open_widget_passes(self) -> None:
+    def test_collapsed_widget_passes(self) -> None:
         text = HEAD + widget("- **Belief and speech:** Read with **Article XI** (*Conscience*).\n")
         self.assertEqual([f.rule for f in scan_text("core_04.015_rights_part_c.md", text)], [])
 
@@ -94,9 +94,13 @@ class ArticleNeighborsSelfTests(unittest.TestCase):
         text = HEAD + "*Article neighbors:*\n\n- **Belief:** **Article XI** (*Conscience*).\n"
         self.assertEqual(self._lines(text, RULE_WIDGET), [5])
 
-    def test_collapsed_widget_is_flagged(self) -> None:
-        text = HEAD + widget("- **Belief:** **Article XI** (*Conscience*).\n").replace("<details open>", "<details>")
+    def test_open_widget_is_flagged(self) -> None:
+        text = HEAD + widget("- **Belief:** **Article XI** (*Conscience*).\n").replace("<details>", "<details open>")
         self.assertEqual(self._lines(text, RULE_WIDGET), [5])
+
+    def test_old_summary_without_non_operative_is_flagged(self) -> None:
+        text = HEAD + widget("- **Belief:** **Article XI** (*Conscience*).\n").replace("Article neighbors (non-operative)", "Article neighbors")
+        self.assertEqual(self._lines(text, RULE_WIDGET), [6])
 
     def test_self_listing_found_inside_widget(self) -> None:
         text = HEAD + widget("- **Structure:**\n  - **Article XII-A** (*Assembly*).\n")

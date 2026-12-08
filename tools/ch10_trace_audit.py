@@ -75,6 +75,17 @@ def main() -> int:
 
             lineno = idx + 1
             details_idx = next_nonempty(lines, idx + 1)
+            # An optional collapsed Article neighbors (non-operative) widget may precede Trace
+            # in the opening widget stack (move 1356).
+            neighbors_summary = '<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>'
+            if details_idx is not None and lines[details_idx].strip() == "<details>":
+                first_sum = next_nonempty(lines, details_idx + 1)
+                if first_sum is not None and lines[first_sum].strip() == neighbors_summary:
+                    n_end = first_sum + 1
+                    while n_end < len(lines) and lines[n_end].strip() != "</details>":
+                        n_end += 1
+                    details_idx = next_nonempty(lines, n_end + 1)
+
             if details_idx is None or lines[details_idx].strip() != "<details>":
                 violations.append(
                     f"{path}:{lineno}: Chapter Four subarticles must carry a local Trace/details block immediately under the subarticle heading"

@@ -71,6 +71,16 @@ flowchart TB
 ### Article XXX: Timely Retrospective Review and Restorative Alignment
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Timeliness floor:** Resolution velocity, anti-delay discipline, and materiality-tier milestones are governed by **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), implemented through [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **Timely redress:** Read with [**Article XVII-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*timely redress access*).
+- **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Retrospective review of an emergency measure is governed by **Article XXX-A** (*Retrospective Review and Disclosure*).
+- **Justice after verified violation:** Governed by **Article XXIV** (*Justice After Verified Violation*).
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
@@ -115,16 +125,6 @@ Adjudication and dispute resolution in the constitutional sense are defined in *
 - [*Timely Resolution*](subcore_03.070_band_accountability.md#timely-resolution).
 
 Both are members of the [*Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability) cluster.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Timeliness floor:** Resolution velocity, anti-delay discipline, and materiality-tier milestones are governed by **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), implemented through [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **Timely redress:** Read with [**Article XVII-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*timely redress access*).
-- **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Retrospective review of an emergency measure is governed by **Article XXX-A** (*Retrospective Review and Disclosure*).
-- **Justice after verified violation:** Governed by **Article XXIV** (*Justice After Verified Violation*).
-
-</details>
 
 Adopted governance implementation provides:
 

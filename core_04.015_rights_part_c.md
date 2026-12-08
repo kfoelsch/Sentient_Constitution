@@ -104,6 +104,17 @@ flowchart TB
 ### Article XI: Conscience, Expression, Silence, and Press
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Consent and harm boundaries:** Read with **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
+- **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering, dissent, and peaceful protest; this Article covers belief and speech.
+- **Publication:** Where publication is involved, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) is read with:
+  - the expression floors in **Article XI-B** (*Ordinary Expression*); and
+  - the press floors in **Article XI-E** (*Press and Journalistic Activity*).
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -140,17 +151,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Article XI-C** (*Hard Content*) states when sexual, violent, and disturbing expression is protected and where that protection ends;
 - **Article XI-D** (*Right of Silence*) states the freedom not to speak; and
 - **Article XI-E** (*Press and Journalistic Activity*) states the freedom to report.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Consent and harm boundaries:** Read with **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
-- **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering, dissent, and peaceful protest; this Article covers belief and speech.
-- **Publication:** Where publication is involved, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) is read with:
-  - the expression floors in **Article XI-B** (*Ordinary Expression*); and
-  - the press floors in **Article XI-E** (*Press and Journalistic Activity*).
-
-</details>
 
 #### Article XI-A: Freedom of Conscience, Religion, and Comparable Worldview
 <details>
@@ -453,6 +453,17 @@ This Article sets out heightened protection for journalistic activity and the cr
 ### Article XII: Assembly, Association, and Cooperative Interaction
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Belief and speech:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the freedoms to believe, speak, stay silent, and report.
+- **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
+- **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
+- **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
+- **Chapter Three definitions:** [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community), [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction), and [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -497,17 +508,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - These Articles state the consent and harm boundaries that apply to that freedom, to the freedoms in **Article XI** (*Conscience, Expression, Silence, and Press*), and to the freedoms in **Article XIII** (*Institutional Formation, Authority, and Practice*):
   - **Article XII-B** (*Non-Imposition and Consent in Association*); and
   - **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Belief and speech:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the freedoms to believe, speak, stay silent, and report.
-- **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
-- **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
-- **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
-- **Chapter Three definitions:** [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community), [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction), and [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
-
-</details>
 
 #### Article XII-A: Assembly, Dissent, and Peaceful Protest
 
@@ -721,6 +721,14 @@ This Article sets out where collective harm begins and how strictly that boundar
 ### Article XIII: Institutional Formation, Authority, and Practice
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Consent and harm boundaries:** Read with **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
+- **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -759,14 +767,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Article XIII-B** (*Institutional Formation and Business Creation*) states the right to form and run institutions and enterprises;
 - **Article XIII-C** (*Recertification for New Material Authority*) states a wait for new material authority; and
 - **Article XIII-D** (*Practice Licenses and Practice Clearances*) states further requirements for named acts.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Consent and harm boundaries:** Read with **Article XII-B** (*Non-Imposition and Consent in Association*) and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
-- **Gathering and association:** **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) covers gathering and association; this Article covers forming and running what they build.
-
-</details>
 
 #### Article XIII-A: Locks and Holds on Institutional Authority
 <details>
@@ -1088,6 +1088,19 @@ Each may be required only where all of the following hold:
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Two governance layers:** [Governance](subcore_03.070_band_accountability.md#governance) in **Chapter Three** covers:
+  - (1) the **Constitutional Contract Layer** — who may govern, by what legitimacy mechanism, and on what durable terms ([Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)); and
+  - (2) **Stakeholder System Participation** — materially rights-affecting decisions within structures, rules, and processes already authorized for a specified system, institution, or bounded decision domain.
+- **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
+  - **Article X-B** (*Governance Participation and Voting Entitlement*); and
+  - **Article X-C** (*Stakeholder Role and Participation Rights*).
+- **Boundary and adjudication:** **Article X-D** (*Inclusion and Exclusion Challenge Rights*) and **Article XXIII** (*Standing and Participation Status*) supply challenge and standing discipline where participation status is contested.
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
@@ -1126,19 +1139,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Timeliness:** in remedy when participation, representation, or due-process rights are contested.
 
 **Foundational voting preserved:** The domain layer this Article addresses is not a substitute for equal-weight rules at the authorization layer (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility)).
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Two governance layers:** [Governance](subcore_03.070_band_accountability.md#governance) in **Chapter Three** covers:
-  - (1) the **Constitutional Contract Layer** — who may govern, by what legitimacy mechanism, and on what durable terms ([Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)); and
-  - (2) **Stakeholder System Participation** — materially rights-affecting decisions within structures, rules, and processes already authorized for a specified system, institution, or bounded decision domain.
-- **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
-  - **Article X-B** (*Governance Participation and Voting Entitlement*); and
-  - **Article X-C** (*Stakeholder Role and Participation Rights*).
-- **Boundary and adjudication:** **Article X-D** (*Inclusion and Exclusion Challenge Rights*) and **Article XXIII** (*Standing and Participation Status*) supply challenge and standing discipline where participation status is contested.
-
-</details>
 
 #### Article XIV-A: Stakeholder System Participation and Representation
 <details>
@@ -1288,6 +1288,13 @@ This Article sets out the floors for internal roles and due process:
 ### Article XV: Non-Capture and Integrity of Office
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+[**Article XIV**](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) sets the participation floors that these safeguards protect from capture; [**Article XVI**](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) guards the same bodies against outside pressure.
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -1334,13 +1341,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - [Article XV-B](#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*): no gaming of vacancies, rotation, or recusal, and independent external review.
 - [Article XV-C](#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*): anti-pretext, removal for cause, interim holds, and periodic revalidation.
 - [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the oath every public officeholder and enforcer takes, and the stewardship oath of representatives and of stewards in large institutions and systems, owed only to this Constitution and the duties of the office or role.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-[**Article XIV**](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) sets the participation floors that these safeguards protect from capture; [**Article XVI**](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) guards the same bodies against outside pressure.
-
-</details>
 
 #### Article XV-A: Non-Capture Structure
 <details>
@@ -1536,6 +1536,13 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 ### Article XVI: Influence and Anti-Corruption Safeguards
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+[**Article XV**](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) sets how the covered bodies are built, run, and staffed; this Article guards them from outside pressure. [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection.
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -1582,14 +1589,17 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - [Article XVI-C](#article-xvi-c-funding-integrity) (*Funding Integrity*): no steering of covered bodies by money.
 - [Article XVI-D](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*): contact made by systems or in bulk, and fabricated voices.
 
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
+#### Article XVI-A: Influence-Contact and Lobbying Boundaries
 
-[**Article XV**](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) sets how the covered bodies are built, run, and staffed; this Article guards them from outside pressure. [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection.
+<details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
+- **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
+- **Systems and information:** See [**Article XVII-E**](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XX**](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
+- **Selection funding:** [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
 
 </details>
-
-#### Article XVI-A: Influence-Contact and Lobbying Boundaries
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1647,16 +1657,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 *In plain terms: **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) is the floor for how sentients with a stake may approach those who decide. Open advocacy is protected. Private, unrecorded, bought, faked, or machine-multiplied influence is not: contact is recorded and disclosed, offers and threats are conflicts, and evidence and argument stay on the open Forum Case Record. Later jobs are covered by **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and contact made by systems or in bulk by **Article XVI-D** (*Authentic Voices and System-Mediated Influence*).*
 
 This sub-Article sets out how **interested parties** may approach the sentients and systems that decide, review, audit, procure, or support a decision. The Two Constitutional Aims and the Constitutional Tetrad that frame it are stated once for the whole Article in [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*); this sub-Article's own points are in its Trace.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
-- **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
-- **Systems and information:** See [**Article XVII-E**](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XX**](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
-- **Selection funding:** [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
-
-</details>
 
 **Scope:**
 
