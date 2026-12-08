@@ -31,7 +31,7 @@
   - [§5](#5-supremacy-relative-to-other-binding-norms)–
   - [§6](#6-disputes-involving-external-legal-orders);
   - [§7](#7-relation-to-applicable-external-law).
-- Downstream: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000)adoption and supremacy continuity during amendment; [Article XXV-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) review pathways preserved against external process gaps; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A) where external-order interfaces implicate waiver or pseudo-contract devices.
+- Downstream: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000)adoption and supremacy continuity during amendment; [Article XXV-A](core_04.060_rights_part_g.md) (*Justice Objective and Scope*) review pathways preserved against external process gaps; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A) where external-order interfaces implicate waiver or pseudo-contract devices.
 - Read with:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Justice safeguards, restitution, and rehabilitation*) where this chapter's rules cite them for carrying out decisions across jurisdictions;
   - [Chapter Thirteen §5 — *Enforcement realism*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)where cited in Chapter Sixteen §4.3;
@@ -97,7 +97,7 @@ New rights and stronger safeguards need an easy way in, so the text can improve 
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
 - Chapter Four Articles:
   - [Article VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) (*Equal Basic Rights*);
-  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+  - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
 
 ### 3. Additive Expansion Permitted
 <details>
@@ -187,7 +187,7 @@ Where external requirements appear irreconcilable with constitutional Rights Flo
 
 An adopter must not voluntarily discriminate against, punish, report, or assist external enforcement against a covered sentient on the ground of such a characteristic or protected conduct. Where a binding external demand requires action that conflicts with these protections, the adopter must document and review the demand under this section, exhaust available lawful challenges and means of narrowing it, protect sensitive information, and pursue the least harmful available course. Constitutional review and remedy pathways remain available under [§6.2 Preserved Internal Review Pathways](#62-preserved-internal-review-pathways). This rule does not itself displace applicable external law or guarantee protection from action by external authorities, as provided in [§7.1 Non-Displacement and Limited Binding Effect](#71-non-displacement-and-limited-binding-effect).
 
-**Exposure risk from external prohibitions.** Where an external prohibition or penalty targeting a protected characteristic or constitutionally protected conduct could expose a covered sentient to punishment or discrimination, the adopter must assess and reduce the risk that its data handling exposes that sentient. This includes information that identifies the sentient or can reasonably be combined or inferred to reveal the characteristic or conduct, including records of the conflict itself. The adopter must limit collection and access to what is justified for the applicable purpose and protect the information under [Subcore 4-A §6 Cross-Domain Governance Principles](subcore_04.050_data_types.md#6-cross-domain-governance-principles), including the encryption, access, audit, and export safeguards for its applicable data types. This protection does not displace required audit, review, or remedy pathways.
+**Exposure risk from external prohibitions.** Where an external prohibition or penalty targeting a protected characteristic or constitutionally protected conduct could expose a covered sentient to punishment or discrimination, the adopter must assess and reduce the risk that its data handling exposes that sentient. This includes information that identifies the sentient or can reasonably be combined or inferred to reveal the characteristic or conduct, including records of the conflict itself. The adopter must limit collection and access to what is justified for the applicable purpose and protect the information under [Subcore 4-A §6 Cross-Domain Governance Principles](subcore_04.070_data_types.md#6-cross-domain-governance-principles), including the encryption, access, audit, and export safeguards for its applicable data types. This protection does not displace required audit, review, or remedy pathways.
 
 Cross-jurisdiction coordination and anti-evasion execution follow **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Justice safeguards, restitution, and rehabilitation*), including [§9 Cross-Jurisdiction Execution and Anti-Evasion Controls](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls). Execution also follows [Chapter Thirteen §5 — *Enforcement realism*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems), where applicable.
 
@@ -197,7 +197,7 @@ Cross-jurisdiction coordination and anti-evasion execution follow **[CS-4.320](c
 
 - Upstream: [§5.3](#53-conflict-disclosure-and-mitigation) documented conflict handling.
 - Subsections: [§6.1](#61-good-faith-cooperation); [§6.2](#62-preserved-internal-review-pathways).
-- Downstream: [§7](#7-relation-to-applicable-external-law) non-displacement and alignment; [Article XXV-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) constitutional interpretation and review where external process is insufficient.
+- Downstream: [§7](#7-relation-to-applicable-external-law) non-displacement and alignment; [Article XXV-A](core_04.060_rights_part_g.md) (*Justice Objective and Scope*) constitutional interpretation and review where external process is insufficient.
 - Read with: [Chapter Twenty-Three §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_23.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (23.000 §10.1) non-suspension of challenge rights during amendment.
 </details>
 
@@ -227,7 +227,7 @@ Adopters must cooperate in good faith with competent external tribunals and regu
 
 - Upstream: [§6.1](#61-good-faith-cooperation) cooperation duty.
 - Downstream: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000)procedural validity for waivers tied to adoption documents.
-- Read with: [Article XXV-A](core_04.040_rights_part_f.md) (*Justice Objective and Scope*) review and appeal safeguards referenced in operative text; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A).
+- Read with: [Article XXV-A](core_04.060_rights_part_g.md) (*Justice Objective and Scope*) review and appeal safeguards referenced in operative text; [Subcore 14-A, section 4.1 — *Rights-Floor waivers and unconstitutional contract terms*](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A).
 </details>
 
 <br>

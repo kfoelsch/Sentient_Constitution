@@ -23,7 +23,7 @@
 - Read with:
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
   - [Chapter Four §2.1](core_04.000_rights_part_a.md#21-practical-enforcement) (4.000 §2.1) (*practical enforcement of the Rights Floor*);
-  - [Article XVII-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy);
+  - [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy);
   - [Subcore 3-C §3](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (*a different use of "enforcement": the exclusive pathway for the evaluation standards in Subcores 3-A to 3-C, not the carrying out of outcomes*).
 </details>
 
@@ -78,9 +78,9 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);
 - Chapter Four Articles:
-  - [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*);
-  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
+  - [Article XXV-B](core_04.050_rights_part_f.md#article-xxv-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
 <a id="3-what-must-be-carried-out-and-from-when"></a>
 ### 3. What Must Be Carried Out, and From When
@@ -116,7 +116,7 @@ This section says who carries an outcome out and how that seat stays separate fr
 
 - **Named in the outcome:** every outcome names the actor bound by it and the enforcement body that carries it out or verifies that it was carried out, with the time limit under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines).
 - **When no one is named:** where an outcome names no enforcement body to carry it out, the forum that issued it names one on the request of any party, inside the intake target of the matter's tier ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)). The gap does not excuse anyone bound in the meantime.
-- **Oath of office:** each sentient who carries out outcomes for an enforcement body, including under delegated authority, takes the oath of office under [**Article XV-D**](core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) before first using enforcement power, with its promises to respect the rights of every sentient they act on and to use the least force and restriction that will do the job. No one holds enforcement power before the oath, so an enforcement act taken before it is not an act of the body, and its effects are undone at once. Where a system carries out an enforcement act, the sentient who directs it and the Operating Party that deploys it have each taken the oath and answer for it.
+- **Oath of office:** each sentient who carries out outcomes for an enforcement body, including under delegated authority, takes the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) before first using enforcement power, with its promises to respect the rights of every sentient they act on and to use the least force and restriction that will do the job. No one holds enforcement power before the oath, so an enforcement act taken before it is not an act of the body, and its effects are undone at once. Where a system carries out an enforcement act, the sentient who directs it and the Operating Party that deploys it have each taken the oath and answer for it.
 - **Separate seats:** the enforcement body that carries an outcome out acts within the outcome. It is not the body that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
 - **Reaching the bound actor:** where the bound actor has a System Charter or Institutional Charter, the outcome is served through the enforcement contact that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10), and serving it there counts as serving the bound actor.
 - **Institutional detail:** how institutions are sanctioned and supervised when they are the bound actor, and remedy-system capacity, are set out in the implementation text listed for this section.

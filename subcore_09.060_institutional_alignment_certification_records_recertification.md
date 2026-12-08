@@ -77,11 +77,11 @@ Institutions merge, split, change owners, and change leaders. A certification th
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
-  - [Article XIII-B](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XIII-C](core_04.015_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Article XXXIII-A](core_04.040_rights_part_f.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
+  - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+  - [Article XIII-C](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
+  - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
 
 <a id="3-institutional-certification-record"></a>
 
@@ -94,7 +94,7 @@ Institutions merge, split, change owners, and change leaders. A certification th
   - [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3), including [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) and [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record);
   - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9);
   - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record);
-  - [Subcore 4-A §10.3 Type O](subcore_04.050_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data).
+  - [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data).
 - Downstream: [§4](#4-recertification-and-reopening); [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing).
 - Read with:
   - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record);
@@ -143,7 +143,7 @@ A System Certification Record alone, or an Institution's own report or attestati
 
 The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) apply to the Institutional Certification Record.
 
-**Type O.** The completed Institutional Certification Record is **Type O** certification data. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §10.3 Type O](subcore_04.050_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data).
+**Type O.** The completed Institutional Certification Record is **Type O** certification data. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data).
 
 <a id="4-recertification-and-reopening"></a>
 
@@ -412,7 +412,7 @@ When an Institution has a **governance violation**, review of each System in its
 - Upstream:
   - [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (S8-F §5), including [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths);
   - [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) (*the order the challenge paths run in*);
-  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
 - Downstream: [§6](#6-relationship-to-standing).
 - Read with:
@@ -441,7 +441,7 @@ In short, as Chapter Eight §5 Challenging a Certification states it:
 
 [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. When the path opens, and how long it stays open:
 
-- **An Institution that already has stakeholders:** its path is already open, or it opens when its Institutional Certification Record opens. The rule reaches an Institution in an Adoption Transition window under [Article XXXIII-A](core_04.040_rights_part_f.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), and one in a [later certification pass](subcore_03.075_band_continuity.md#certification-pass).
+- **An Institution that already has stakeholders:** its path is already open, or it opens when its Institutional Certification Record opens. The rule reaches an Institution in an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), and one in a [later certification pass](subcore_03.075_band_continuity.md#certification-pass).
 - **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome. That lets a challenge be filed, and reliance stayed, from the start. Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 
 These two provisions replace the provisions of Chapter Eight §5.1 When the path opens that depend on a System's go-live. The rest is as Chapter Eight §5.1 When the path opens states it. Stakeholders are the sentients the Institution materially affects or who materially rely on it, as found in evaluation and not as the Institution identifies them. The path stays open while the Institution has stakeholders, and an Institution that gains stakeholders after certification reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening). A claim that an Institution is aligned is unsupported while it has stakeholders but no open path for challenging the Institutional Certification Record.
@@ -454,12 +454,12 @@ These two provisions replace the provisions of Chapter Eight §5.1 When the path
 
 An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), so anyone affected knows where to take a dispute. The paths apply Chapter Sixteen's [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) to Institutional Certification Records. They are routes into the forums, not a new forum, and Chapter Sixteen still decides which forum has authority. [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) supplies the order for the institutional challenge paths. In short:
 
-- **Published record challenge path** — the ordinary first step for an ordinary dispute about the Institutional Certification Record. The Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)), which sits outside the Institution's own control line, with who receives the challenge, how to file it, and that windows under [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt. An internal review by the Institution, or its own report or attestation, is not this path.
+- **Published record challenge path** — the ordinary first step for an ordinary dispute about the Institutional Certification Record. The Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)), which sits outside the Institution's own control line, with who receives the challenge, how to file it, and that windows under [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt. An internal review by the Institution, or its own report or attestation, is not this path.
 - **Component forum path** — a challenge to one finding goes to the Chapter Sixteen forum family that has authority over it.
 - **Lead-integrity path** — a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon, goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
 - **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Sixteen goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
 
-Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration, and unfinished use of the published record challenge path may not stall it or use up [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
+Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration, and unfinished use of the published record challenge path may not stall it or use up [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
 Two points are specific to an Institution:
 

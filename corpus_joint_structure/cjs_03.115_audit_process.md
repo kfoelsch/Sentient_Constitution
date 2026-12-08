@@ -7,7 +7,7 @@
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 >
-> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XVIII** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../subcore_03.085_band_oversight.md#auditability). Three-layer picture: [Article XVIII](../core_04.020_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
+> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XVIII** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../subcore_03.085_band_oversight.md#auditability). Three-layer picture: [Article XVIII](../core_04.030_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
 
 </details>
 
@@ -26,7 +26,7 @@
 - Read with: **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
 - Read with: **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
 - Read with: **Article VII-B** (*Self-Ownership of Mind*)
-- Read with: **[Subcore 4-A — Data Types](../subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
+- Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
 - Read with: [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
 - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -145,7 +145,7 @@ Audit when any of the following applies (often more than one):
 
 ### Sibling Audit Modes (Owner Map)
 
-*In plain terms: auditing shows up in several places — this home coordinates them; it does not swallow their owner files. These modes use the three-layer stack ([picture in **Article XVIII** (*Audit, Transparency, and Independent Verification*)](../core_04.020_rights_part_d.md#audit-three-layers): **Article XVIII** (*Audit, Transparency, and Independent Verification*) floor, Auditability property, this file as how/when). They are not extra homes.*
+*In plain terms: auditing shows up in several places — this home coordinates them; it does not swallow their owner files. These modes use the three-layer stack ([picture in **Article XVIII** (*Audit, Transparency, and Independent Verification*)](../core_04.030_rights_part_d.md#audit-three-layers): **Article XVIII** (*Audit, Transparency, and Independent Verification*) floor, Auditability property, this file as how/when). They are not extra homes.*
 
 | Mode | Owner (do not restate doctrine here) |
 |---|---|

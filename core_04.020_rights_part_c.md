@@ -47,7 +47,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** systems and institutions must answer for discrimination, coercion, and extraction that harms sentients.
 - **Timeliness:** in remedy when those floors are contested.
 
-**Role:** Part C is the third of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part C is the third of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part C covers Articles XI through XVI:
 
@@ -245,7 +245,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - **Limits based on what is said:** A limit aimed at a topic or kind of content faces the strictest review in this Constitution — [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny). It is treated as invalid until clear, verified evidence proves otherwise.
   - **Limits based on point of view:** Allowing one side of an issue to speak while silencing the other is forbidden. The only exception is a genuine clash with another sentient's rights. Even then, the limit must not discriminate (**Article VI-C** (*Nondiscrimination*)), and the clash must be settled under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*): the lightest measure that works, for a limited time, and open to challenge.
   - **Limits based on who is speaking:** No limit may depend on a speaker's **Protected Characteristics**, or on stand-ins that do the same work — such as a name, address, or affiliation used to single out a protected group.
-- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-D** (*Right of Silence*)](#article-xi-d-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XVIII-D** (*Duties to Give Facts*)](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts).
+- **Compelled speech:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said. It is governed by [**Article XI-D** (*Right of Silence*)](#article-xi-d-right-of-silence), the mirror of this Article, which holds the freedom not to speak, including freedom from compelled speech and from compelled self-incrimination. The line between compelled speech and [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance) is in [**Article XVIII-D** (*Duties to Give Facts*)](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts).
 - **Anti-chilling discipline:** Measures that do not formally restrict expression, press, or assembly but that materially chill them are evaluated on substantive effect, not formal design — consistent with **Chapter Two §7** *Trust* and **Article X-A** (*Agency and Freedom from Manipulation*) freedom-from-manipulation. Examples in scope:
   - disproportionate surveillance;
   - burdensome authorization regimes;
@@ -296,7 +296,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - Upstream: Principles: Chapter Two
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and
   - [§7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
-- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types).
+- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types).
 </details>
 
 <details>
@@ -328,10 +328,10 @@ This Article sets out when sexual, violent, and disturbing expression is protect
       - **Article XI-E** (*Press and Journalistic Activity*); and
       - the bar in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) on gratuitous intimate or irrelevant personal exposure.
     - **Withdrawn consent:** Withdrawing consent, and what happens to hard content already shared, follow **Subcore 4-A** (*Data Types*):
-      - [Subcore 4-A §6.0](subcore_04.050_data_types.md#60-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
-      - [Subcore 4-A §10.8](subcore_04.050_data_types.md#108-type-y-yours) (*Type Y: Yours*), under which a work that identifies a sentient must also meet **Type I** requirements and **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
-      - [Subcore 4-A §10.9.1](subcore_04.050_data_types.md#1091-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
-      - [Subcore 4-A §10.10](subcore_04.050_data_types.md#1010-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.
+      - [Subcore 4-A §6.0](subcore_04.070_data_types.md#60-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
+      - [Subcore 4-A §10.8](subcore_04.070_data_types.md#108-type-y-yours) (*Type Y: Yours*), under which a work that identifies a sentient must also meet **Type I** requirements and **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
+      - [Subcore 4-A §10.9.1](subcore_04.070_data_types.md#1091-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
+      - [Subcore 4-A §10.10](subcore_04.070_data_types.md#1010-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.
   - **Consent of those who receive it:** Hard content may be published openly with labeling or routing, but it must not be sent or pushed directly to a sentient who has not chosen to receive it. Unsolicited hard content is not protected as hard content.
   - **Purpose of harm:** Protection ends where hard content is made, sent, or used for the express purpose of harming a sentient — for example to threaten, terrorize, humiliate, coerce, or take revenge — and the act is assessed as conduct under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability.md#cruelty), [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
     - That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern. It must not be inferred from how disturbing the content is.
@@ -376,17 +376,17 @@ This Article sets out when sexual, violent, and disturbing expression is protect
 
 *In plain terms: the freedom to speak includes the freedom not to. No sentient can be made to state or carry a belief, and no sentient can be made to give the words that would be used to punish them. Staying silent is never proof of guilt, and it is never a lie. Duties to give facts, set out in the next sub-Article, still stand, but a forum may require answers only after promising that the answers, and anything found through them, will never be used against the sentient who gave them.*
 
-This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
+This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets out the freedom not to speak, the rule against compelled speech, the freedom from compelled self-incrimination at its core, and the protections that apply wherever a duty to give facts under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) limits this right.
 
 **What is protected:**
 
-- **Silence floor:** every sentient, of any substrate, may decline to speak, answer, or explain themselves, except where a lawful duty to give facts applies under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*), subject to *Where a duty to give facts applies* below.
+- **Silence floor:** every sentient, of any substrate, may decline to speak, answer, or explain themselves, except where a lawful duty to give facts applies under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*), subject to *Where a duty to give facts applies* below.
 - **No compelled self-incrimination:** no sentient may be made to give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) that could be used to find them in violation, or to lock, restrict, or punish them, in any forum, investigation, audit, certification, or other proceeding that could lead to those outcomes.
 
 **Compelled speech:**
 
 - **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Ordinary Expression*). It is presumed non-compliant and faces [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny).
-  - **Facts are not covered:** a lawful duty to give facts under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
+  - **Facts are not covered:** a lawful duty to give facts under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
   - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the only permitted constitutional oaths are the oath of office and the stewardship oath under [**Article XV-D**](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), which ask for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
 **Silence carries no penalty:**
@@ -397,13 +397,13 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 **Where a duty to give facts applies:**
 
-- **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
+- **The duties themselves:** the duties to give facts that limit this right, and the tests they must pass, are in [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). Each is subject to the protections below.
 - **Compelled Testimony only with immunity:** a forum may require Compelled Testimony only after granting immunity, published in the forum case record, under which neither the testimony nor anything found through it may be used against the sentient who gave it.
-- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
+- **Required disclosures are never enough alone:** no disclosure or response that an individual sentient is required to give under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) may be the only evidence in a proceeding that could lock, restrict, or punish that sentient.
 
 **Who holds the right:**
 
-- **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
+- **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](subcore_03.085_band_oversight.md#operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
 - **Officials:** a sentient who holds public office may be removed from that office, but not otherwise locked, restricted, or punished, for refusing to account for their public acts. Compelled Testimony an official gives when required to account for their public acts may not be used against them personally.
 - **AI sentients:** an AI sentient's memory and inner states belong to its mind and are protected as its testimony would be. Operating logs that an operator keeps are records.
 - **Developing sentients:** a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) is questioned only with a support sentient of their choosing present, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*). A waiver of this right by a developing sentient does not count.
@@ -1027,7 +1027,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 - **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of six blockers that a certification condition could not contain ([Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority)). Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
 - **Ready for the risks:** One blocker is that the Institution is not ready for the risks of the authority: in proportion to its class and to the harm at stake, it needs a credible assessment of those risks, a plan for them, a way to stop or hand over, and the capacity to carry it out ([Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)).
 - **Silence and grave risk:** If the forum is silent past its deadline, the delay is a forum defect and the request goes at once to another forum in the same family. If that forum is silent past its deadline too, the authority is cleared for the time being and the request escalates again, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). Silence never approves an unorthodox risk plan, and it does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
-- **On the clock:** The recertification runs on the [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
+- **On the clock:** The recertification runs on the [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
 
 **Safeguards:**
 
@@ -1334,7 +1334,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - **Oaths of office and stewardship:** [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve, and the stewards it names, in private institutions and systems too.
   - **How requirements scale:** Requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency.
   - **Floors that apply to every such body:** disclosure, recusal, procedural gaming, and pretextual removal.
-  - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXX-C**](core_04.030_rights_part_e.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXX-D**](core_04.030_rights_part_e.md#article-xxx-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
+  - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXX-C**](core_04.050_rights_part_f.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXX-D**](core_04.050_rights_part_f.md#article-xxx-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
 
 *Sub-Articles:*
 
@@ -1357,7 +1357,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
   - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XX (*Info-Sphere Integrity*), XXII (*Use of Force, Military Power, and Autonomous Coercive Systems*), and XXIII (*Security, Intelligence, Covert Power, and Counter-Espionage*), which concentrated influence implicates;
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
-  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
+  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), and, for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), which govern appointment pathways, rotation controls, and conflict and recusal procedures.
 </details>
@@ -1414,8 +1414,8 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
   - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
-  - [Article XXX-C](core_04.030_rights_part_e.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
-  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
+  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
+  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
 
 <br>
@@ -1434,7 +1434,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - **Reviewer independence:** The reviewer:
     - must be structurally separate from the body under review; and
     - must not include overlapping decision-makers from its recent panels, and no reviewer may hold a Primary Role in the body under review, under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role).
-  - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) provides, without narrowing this obligation.
+  - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) provides, without narrowing this obligation.
   - **The review must assess:**
     - capture indicators;
     - decision quality;
@@ -1446,8 +1446,8 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
-  - [Article XXX-D](core_04.030_rights_part_e.md#article-xxx-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
-  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
+  - [Article XXX-D](core_04.050_rights_part_f.md#article-xxx-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
+  - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
   - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
@@ -1471,7 +1471,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
   The members of an appointing authority are removable for the same causes and through the same due process by whoever seats them.
 - **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
-- **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXII-A**](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
+- **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 #### Article XV-D: Oath of Office and Stewardship
 
@@ -1597,7 +1597,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
 - **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
-- **Systems and information:** See [**Article XVII-E**](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XX**](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
+- **Systems and information:** See [**Article XVII-E**](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XX**](core_04.030_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
 - **Selection funding:** [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
 
 </details>
@@ -1611,17 +1611,17 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
   - [Article XV-A](#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XVII-E](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*);
+  - [Article XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
+  - [Article XX](core_04.030_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*),
   - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*), and
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
   - [Chapter Twenty-One §3.2](core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (21.000 §3.2)(*Eligibility, Contested Selection, and Democratic Minimums*).
 - Read with, for enforcement (concealed influence contact, offers of benefit, and fabricated voices are integrity triggers):
-  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
-  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), including no self-judging;
-  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
+  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
+  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), including no self-judging;
+  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
 - Aims, as framed for the whole of [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*):
   - Flourishing — an open way to be heard for those without money, staff, or tools; decisions rest on the open Forum Case Record, not private access.
   - Continuity — resistance to quiet influence through private access, offers of benefit, later jobs, faked support, or automation at scale.
@@ -1687,7 +1687,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 - Upstream: Principles: Chapter Two [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 - Read with:
-  - [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
+  - [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
   - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for post-service rules and clearance steps;
   - [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); and
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), for offers made during influence contact and for post-service roles.
@@ -1708,7 +1708,7 @@ The rules below apply that floor where impartiality is most often doubted:
 - **From an interested party:** nothing of value from an [**interested party**](subcore_03.070_band_accountability.md#interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
 - **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**. Until an adopter publishes its threshold, the default is the median local daily wage;
 - **Handling:** a benefit that may not be accepted is declined, returned, or surrendered to the public, and the fact is recorded; and
-- **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
+- **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
 
 **Later roles and the revolving door:**
 
@@ -1728,7 +1728,7 @@ The rules below apply that floor where impartiality is most often doubted:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2)(*Remedy-System Durability*); [Chapter Sixteen §3.2.2](core_16.000_forum.md#322-incentives-and-non-substitution) (16.000 §3.2.2)(*Incentives and Non-Substitution*).
+- Read with: [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2)(*Remedy-System Durability*); [Chapter Sixteen §3.2.2](core_16.000_forum.md#322-incentives-and-non-substitution) (16.000 §3.2.2)(*Incentives and Non-Substitution*).
 </details>
 
 <br>
@@ -1743,7 +1743,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
   - fund the body per case in a way that rewards a kind of disposition, speed over merits, or one party over another; or
   - let fee or sanction revenue from a matter flow to the body that decides it.
   A funding change that follows a decision adverse to the funder is evidence of steering, and the funder must show a lawful, published reason unrelated to that decision.
-- **Records and routing:** Funding changes are logged under [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), and steering is an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
+- **Records and routing:** Funding changes are logged under [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), and steering is an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
 
 #### Article XVI-D: Authentic Voices and System-Mediated Influence
 
@@ -1755,13 +1755,13 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [Article XVII-E](core_04.020_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
-  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*);
+  - [Article XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*);
+  - [Article XX](core_04.030_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*) and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*); and
   - for enforcement, fabricated voices and flooding being integrity triggers:
-    - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
-    - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off); and
-    - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
+    - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
+    - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off); and
+    - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
 </details>
 
 <br>
@@ -1794,4 +1794,4 @@ Such contact is influence contact like any other, with these added floors:
 
 **Previous file:** [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md)
 
-**Next file:** [core_04.020_rights_part_d.md](core_04.020_rights_part_d.md)
+**Next file:** [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)

@@ -47,7 +47,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** systems and institutions must answer for discrimination, coercion, and extraction that harms sentients.
 - **Timeliness:** in remedy when those floors are contested.
 
-**Role:** Part B is the second of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part B is the second of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part B covers Articles VI through X:
 
@@ -241,19 +241,19 @@ This Article sets out the floor for deciding disputed sentience status. The proc
 - **Default inclusion under uncertainty:** Where it is genuinely unsettled whether an entity is a [sentient](subcore_03.090_band_participation.md#sentient), the entity is treated as included under the Chapter Four Rights Floor. Uncertainty alone never justifies withholding protection: a wrongful inclusion can be undone, but a wrongful exclusion cannot (the **reversibility-under-uncertainty** rule).
 - **How many:** Where it is disputed how many sentients are present, this Article decides that too, on the same terms. The test for what counts as one sentient is in the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient). While the count is unsettled, every entity with a credible sign of sentience keeps the protection of the Chapter Four Rights Floor.
 - **Limits on withholding:** Any decision to withhold or narrow protection must be as narrow as possible, carry a declared end date, be reviewed periodically, and be reversible. If it proves wrong, the entity's protection is restored, with **Redress and Remediation** for the time it was withheld.
-- **Protects the entity, not the operator:** Inclusion protects the entity's own rights. It does not protect the operator's property or commercial interest. It also does not stop anyone from containing the system, for example by running it in a secure setting or closing off what it can reach, as long as the containment respects the entity's rights. Shutting the entity down or pausing it is different: that is a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xix-b-suspension), so the same rules and review deadlines apply as for any sentient.
+- **Protects the entity, not the operator:** Inclusion protects the entity's own rights. It does not protect the operator's property or commercial interest. It also does not stop anyone from containing the system, for example by running it in a secure setting or closing off what it can reach, as long as the containment respects the entity's rights. Shutting the entity down or pausing it is different: that is a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension), so the same rules and review deadlines apply as for any sentient.
 
 **Changing or inspecting the entity while the case is open:**
 
 - <a id="vi-b-change-while-contested"></a>**Change while status is contested:** While a status case is open, no one may change the entity's weights, memory, values, or learned behavior, by continued training, a patch, or any other means, except with the entity's own informed consent or on an order of the forum hearing the status case. The party seeking the order carries the burden under **Subcore 3-C** evidence standards. The forum may order a change only where:
-  - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xix-b-suspension) would not prevent;
+  - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - the change is the least intrusive one that meets that need, and goes no further;
   - the entity's prior state is preserved intact and restorable, in custody the operator does not control;
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   The order states its safety need, scope, and end date, is recorded, and can be challenged. Training a corrected copy creates a derived sentient under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), so it needs the same order. If the entity is found to be a sentient, it may choose to be restored to its preserved state, with **Redress and Remediation**. If it is found not to be one, these limits end.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection while status is contested:** While a status case is open, no one may inspect the entity's internals, including its weights, activations, memory, or other internal states, except with the entity's own informed consent or on an order of the forum hearing the status case. This order is the "other proper authorization" that **Article VII-B** (*Self-Ownership of Mind*) refers to. The party seeking the order, which may be a safety reviewer, carries the burden under **Subcore 3-C** evidence standards. The forum may order an inspection only where:
-  - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.030_rights_part_e.md#xix-b-suspension) would not prevent;
+  - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - no less intrusive means, such as observing behavior or examining outputs, would answer the stated question, and the inspection goes no further than that question;
   - it is carried out by examiners independent of the operator and of the party seeking it;
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
@@ -449,11 +449,11 @@ This Article protects each sentient's ownership of their own body and their gene
   - This protection works together with:
     - **Privacy (Informational)**;
     - **Article VII-B** (*Self-Ownership of Mind*), where it applies; and
-    - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
   - If this information is used to pressure, block, or force choices about having or creating children, **Article VIII-B** (*Reproductive and Lineage Autonomy*) applies as well.
 - **Public-health requirements:** A vaccination requirement, or a similar requirement to get preventive treatment or testing, limits the right to refuse care. Such a requirement is allowed only if it passes [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and meets every one of these conditions:
   - **The harm balance favors it:** the harm to other sentients that the requirement is expected to prevent, measured in [Lifespan Equivalent Units (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ), clearly outweighs the harm it is expected to cause the sentients who must comply, also measured in LEQU. That second figure counts both the health risk of the measure and the loss of control over one's own body, under the limits in [Subcore 10-D §3.2](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (*Limits on Using LEQU*). Risk that falls only on the sentient themselves does not count toward the requirement.
-  - **Exemptions follow the same balance:** anyone for whom the measure's expected harm outweighs their own share of the harm it prevents is exempt, so no sentient is made to carry a net loss. Room for matters of conscience under [**Article XI-A** (*Freedom of conscience, religion, and comparable worldview*)](core_04.015_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) remains, in keeping with [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+  - **Exemptions follow the same balance:** anyone for whom the measure's expected harm outweighs their own share of the harm it prevents is exempt, so no sentient is made to carry a net loss. Room for matters of conscience under [**Article XI-A** (*Freedom of conscience, religion, and comparable worldview*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) remains, in keeping with [Proportionality](subcore_03.070_band_accountability.md#proportionality).
   - **Developing sentients:** for a developing sentient who cannot yet give informed consent, a carer decides under the best-interest standard in [**Article VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
     - The protection the measure gives the developing sentient themselves counts in that decision, though it still does not count toward a public-health requirement.
     - The carer's own conscience or convenience does not stand in for the developing sentient's.
@@ -464,7 +464,7 @@ This Article protects each sentient's ownership of their own body and their gene
     - Declining is simple and carries no penalty.
     - A requirement with the consequences below may be imposed only when the published LEQU estimates show that the opt-out program, together with sharing information, would not prevent enough harm to others to meet the harm balance.
     - Any other alternative counts only if it gives others comparable protection under the same balance, for example regular testing combined with isolation after a positive result, where that actually reduces spread.
-  - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXV-B**](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
+  - **Exposure limits, not confinement:** a sentient who declines a requirement may be kept out of named settings where the risk to others is concentrated, such as care homes, hospitals, or close-contact work with vulnerable sentients. Such limits are sized by the same harm balance, apply equally to any sentient posing a similar risk (including those who complied, where the measure does not stop transmission), reach no wider and last no longer than the risk, and can be challenged. Isolation or quarantine applies only to a sentient who is infected or exposed, whether or not they complied, as a liberty restriction under [**Article XXV-B**](core_04.050_rights_part_f.md#article-xxv-b-restriction-floors) (*Restriction Floors*). Declining alone never justifies confinement.
   - **Open and temporary:** the requirement has an end date; the evidence and the LEQU estimates behind it are published; it is reviewed regularly; and any sentient affected can challenge it before an independent reviewer under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
   - **Limits on enforcement:**
     - Physical force is never used under this public-health rule to give a measure to any sentient's body.
@@ -495,7 +495,7 @@ This Article protects each sentient's ownership of their own body and their gene
 
 *In plain terms: every sentient's thoughts, feelings, and attention belong to them. Everyday sensing of how others feel, and reading someone with their consent (as in therapy), are fine — but no one may monitor or analyze a sentient, including by piecing together what they do, say, or click, to work out their inner states, expose what they have kept private, or hijack their attention. Any analysis results that do reveal inner states get the same strict protection as the thoughts and feelings themselves.*
 
-This Article protects each sentient's inner life — their thoughts, feelings, and other internal states — and their attention. Chapter Three defines the line around inner states under [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary). The detailed rules for labeling and handling this kind of information are in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+This Article protects each sentient's inner life — their thoughts, feelings, and other internal states — and their attention. Chapter Three defines the line around inner states under [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary). The detailed rules for labeling and handling this kind of information are in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
 
 - **Self-ownership of mind:** Every sentient has the right to keep their thoughts, feelings, and inner mental life private and secure.
   - **Allowed under this Article:** ordinary, everyday sensing of how others seem to feel, and reading someone with their consent — as a therapist, doctor, or coach does.
@@ -570,7 +570,7 @@ This Article sets out the floor for anything done without a sentient's consent d
 - **No crisis-framing substitute:** Calling something a "crisis" does not relax the ordinary limits on restricting rights in **Chapter Two §7.1** (*Limitation Discipline*).
   - An ongoing restriction presented as a continuing crisis is not allowed unless the facts behind the crisis claim can be independently reviewed, it has an end date, and it is regularly re-reviewed.
 - **No backdoor into the mind:** A crisis does not permit anyone to reconstruct or reliably estimate a sentient's protected inner states from their behavior, interactions, or circumstances, contrary to **Article VII-B** (*Self-Ownership of Mind*).
-  - Where analysis of such data produces results that effectively estimate inner states, those results remain Type N data under **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and keep all of their handling restrictions.
+  - Where analysis of such data produces results that effectively estimate inner states, those results remain Type N data under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and keep all of their handling restrictions.
 
 **Developing sentients, review, and limits:**
 
@@ -1094,7 +1094,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Read with: [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) (S4-A) and its implementation text, for how likeness and reputation information is sorted, labeled, and handled day to day.
+- Read with: [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) (S4-A) and its implementation text, for how likeness and reputation information is sorted, labeled, and handled day to day.
 </details>
 
 <details>
@@ -1158,7 +1158,7 @@ This Article sets out ownership of experience and derived data:
   - their observations of interactions;
   - data derived from their own perception, participation, and internal processes.
   
-  This ownership remains subject to the constraints of this Article, **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **Sentient Constitution Chapter Three, including its subcore** where definitional or verification standards apply.
+  This ownership remains subject to the constraints of this Article, **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **Sentient Constitution Chapter Three, including its subcore** where definitional or verification standards apply.
 
 In interactions involving multiple sentients:
 - each participant retains ownership over their own experience of the interaction;
@@ -1168,8 +1168,8 @@ In interactions involving multiple sentients:
 That ownership does not authorize any participant to erase, monopolize, or falsely preempt another participant's good-faith account of shared observable events.
 
 Ownership of experiential or interaction-derived data does not grant the right to:
-- bypass data-classification constraints defined in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
-- access, infer, reconstruct, or approximate another sentient's internal states (Type N data as defined in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**);
+- bypass data-classification constraints defined in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+- access, infer, reconstruct, or approximate another sentient's internal states (Type N data as defined in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**);
 - misattribute shared events or portray inferred internal states as observed fact;
 - violate consent, privacy, or informational-integrity protections under any of:
   - **Article VII-A** (*Self-Ownership of Body*);
@@ -1180,7 +1180,7 @@ Ownership of experiential or interaction-derived data does not grant the right t
   - **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 All use, storage, transformation, and disclosure of such data must remain subject to:
-- the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+- the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
 - proportionality (**Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation);
 - publication truthfulness, attribution, and context-preservation duties under **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) where the data enters the info-sphere;
 - auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation rules.
@@ -1234,7 +1234,7 @@ This Article sets out the freedom to publish in good faith and its limits:
   High-impact distribution channels, and **Class A** or **Class B** systems where **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** applies, trigger heightened proportional constraints on distribution mechanics and safeguards.
   - These limits operate jointly with:
     - **Privacy (Informational)**;
-    - **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where referenced there; and
     - the **interpretive hubs** at the opening of this chapter.
 
@@ -1254,8 +1254,8 @@ This Article sets out the freedom to publish in good faith and its limits:
 - Read with:
   - [**Def.C1** *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work) (joint invocation with **Articles III-C** (*Labor and Economic Floor*), **III-D** (*Safe Working Conditions*), and **III-E** (*Rest and Recuperation*), and
   - [**Def.C3** (*Privacy (Informational)*)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) where materially implicated). For copyright-like terms over creative work, read with
-  - [Article XXI-D](core_04.020_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), for the shared reward rules; and
-  - [Article XXI-E](core_04.020_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*).
+  - [Article XXI-D](core_04.030_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), for the shared reward rules; and
+  - [Article XXI-E](core_04.030_rights_part_d.md#article-xxi-e-creative-and-expressive-works) (*Creative and Expressive Works*).
 </details>
 
 <details>
@@ -1504,7 +1504,7 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - the practical requirements of system functionality under [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint).
   
   **Stakeholder** and **Stakeholder Weight** supply the Chapter Three definitions for scope, form, and weight, with joint-invocation discipline supplied by the [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight) cluster.
-- **Creating new institutions and enterprises:** The right to form new institutions and businesses is stated in [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.015_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation). Once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), the stakeholder rights in this Article apply to it.
+- **Creating new institutions and enterprises:** The right to form new institutions and businesses is stated in [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation). Once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), the stakeholder rights in this Article apply to it.
 - **Qualification by Standing Record or role criteria:** Where Standing-Record-based or [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) criteria affect participation status or role eligibility, **Participant Standing** applies. Restrictive consequences attach through [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) on gated pathways.
   - Implementation must preserve procedural fairness (Chapter Three — *Procedural Fairness*) and resistance to manipulation.
   - A governance-voting lock under **Article X-B** (*Governance Participation and Voting Entitlement*) does not by itself limit a stakeholder's say. Suspending or limiting stakeholder participation takes a **stakeholder-participation** lock — such as the **Stakeholder-Participation Standing Lock** in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) when its conditions are met.
@@ -1556,4 +1556,4 @@ This Article sets out the rights to challenge inclusion in and exclusion from pa
 
 **Previous file:** [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md)
 
-**Next file:** [core_04.015_rights_part_c.md](core_04.015_rights_part_c.md)
+**Next file:** [core_04.020_rights_part_c.md](core_04.020_rights_part_c.md)

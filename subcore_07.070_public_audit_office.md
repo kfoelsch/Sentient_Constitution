@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-G**. It was added on 2026-12-06.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 > **Read with:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*).
 > **Downstream:** adopted implementation text that sets the audit methods, the list of verified figures for each body, and the publication calendar.
 
@@ -24,7 +24,7 @@
 
 - **Verifying, not measuring:** each body still measures and publishes its own figures. This office checks the ones that trigger consequences. The [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*) measures constitutional results across society.
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.
-- **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
+- **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
 
 **Chapter scope:** The office:
 
@@ -64,7 +64,7 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
@@ -75,7 +75,7 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
 
 - **Separate decision-makers:** under Chapter Two §17.8 (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, and never in a body whose figures it verifies.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose figures the office is verifying.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
 - **Not paid by those it checks:** no part of the office's funding comes from fees, charges, or gifts from a body whose figures it verifies.
 - **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
 - **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A finding that a body dislikes is never a cause.
@@ -93,7 +93,7 @@ The office verifies these figures:
 - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
 - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
 - **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
-- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
+- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.
 
@@ -111,7 +111,7 @@ Implementation text may add figures to the list. It may not remove one.
 Where this Constitution or adopted implementation requires an independent audit and no other qualified auditor is available, or every other one is conflicted, captured, or outside the reach of the body audited, the office carries out the audit:
 
 - **On request:** any forum, Independent Body, or affected sentient may ask it to, and it answers in public.
-- **Same standard:** it audits to the standard the governing rule sets, under [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- **Same standard:** it audits to the standard the governing rule sets, under [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 - **Disclosures:** this includes the disclosure audits that [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) requires for any role, where the institution has no independent auditor or its usual auditor is conflicted.
 - **Not a monopoly:** once another qualified and independent auditor is available, the audit may pass to it.
 
@@ -163,7 +163,7 @@ The office works with the other bodies as follows:
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
 - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and funding floors, where a consequence turns on them, and publishes what it finds.
-- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
+- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>
 ### 10. Records, Audit of the Auditor, and Challenge
@@ -178,7 +178,7 @@ The office works with the other bodies as follows:
 **Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The same panel audits the disclosures of the office's own decision-makers and staff. The office does not choose its auditors, and the findings and its response are published. These sentients are left out of the draw:
 
 - anyone with a conflict of interest in the office or its findings;
-- the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
+- the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
 - anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
 
 **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it under Chapter Seven §3 (*Audit and challenge*), before a forum that is not the office and has no stake in the figure. A successful challenge leads to a published correction, and the original stays visible beside it.

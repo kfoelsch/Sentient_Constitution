@@ -47,7 +47,7 @@ Chapter Two, Part D is the constitutional owner of **constitutional interpretati
   - [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (22.000)and
   - [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#chapter-twenty-four-expansion-supremacy-and-external-legal-orders) (24.000)(*non-regression and adopter hierarchy gates under
   - [§14.4 Constitutional Meaning Conflict Resolution](#144-constitutional-meaning-conflict-resolution)*).
-- Read with: [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) for institutional interpretation safeguards (not a substitute for this section).
+- Read with: [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) for institutional interpretation safeguards (not a substitute for this section).
 - Read with: [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) — the seat-architecture floor that the anti-bypass list in [§14.1 Constitutional No-Bypass Principle](#141-constitutional-no-bypass-principle) protects (not restated here).
 </details>
 
@@ -189,7 +189,7 @@ This section works with:
 
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** leg (privacy underpins agency and expression, which reconstruction from combined data would defeat); **accountability** leg (the party relying on a de-identified or aggregate label shows that it holds); [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Upstream: [§14.1 Constitutional No-Bypass Principle](#141-constitutional-no-bypass-principle); [§14.1.1 Anti-Segmentation Principle](#1411-anti-segmentation-principle).
-- Downstream: [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination); [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types).
+- Downstream: [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination); [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types).
 </details>
 
 <details>
@@ -244,7 +244,7 @@ Absence of intent does not take covered derived information outside this princip
 This principle does not:
 - apply to ordinary aggregates, such as anonymous traffic totals, that reveal nothing protected and cannot reasonably be used to re-identify anyone or reconstruct anything protected;
 - create, extend, or narrow any Chapter Four Rights-Floor provision; or
-- displace the data-type rules in [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types), which apply it.
+- displace the data-type rules in [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types), which apply it.
 
 <a id="142-definitional-layer-and-required-disciplines"></a>
 #### 14.2 Definitional Layer and Required Disciplines

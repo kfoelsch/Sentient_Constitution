@@ -63,7 +63,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
+- Owner floor: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Downstream:
   - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
@@ -79,7 +79,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: testimony or answers a sentient is made to give, rather than chooses to give. It is about facts, not beliefs, so it is not compelled speech. It may be required only where the duties to give facts allow it, and only with the protections of the right of silence.*
 
 - **What it is**
-  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.020_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.015_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
   - **Out of scope:**
     - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
@@ -650,7 +650,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
   - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3); and **
-  - [Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where attributable action or audit-level responsibility is materially implicated.
+  - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where attributable action or audit-level responsibility is materially implicated.
 - Read with:
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -916,7 +916,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) and [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), where process, reasons, and review preserve rights-collision integrity.
-- Owner floor: [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process), especially **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)-D (*Internal Roles, Accountability, and Due-Process Requirements*).
+- Owner floor: [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process), especially **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)-D (*Internal Roles, Accountability, and Due-Process Requirements*).
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability).
 - Read with:
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
@@ -1015,7 +1015,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Upstream: [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) (*implements timeliness leg for resolution pathways*).
 - Downstream: Timeliness measurement family (*Timely Resolution as constitutional measurement*); **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*) (
-  - [core_04.040_rights_part_f.md](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor));
+  - [core_04.060_rights_part_g.md](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor));
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*materiality tiers and pipeline milestones*); **Article XVII-B** (*Right to Redress and Remedy*);
   - [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (19.000 §5.2) (*remedy-organ durability*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum intake and routing*).
@@ -1257,11 +1257,11 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (23.000 §4).
 - Downstream:
-  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
+  - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (18.000 §4.6);
-  - [**Article XV-A** (*Non-Capture Structure*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [**Article XXIV-B** (*Contestability and Proportional Restriction Limits*)](core_04.030_rights_part_e.md#article-xxiv-b-contestability-and-proportional-restriction-limits);
+  - [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
+  - [**Article XXIV-B** (*Contestability and Proportional Restriction Limits*)](core_04.050_rights_part_f.md#article-xxiv-b-contestability-and-proportional-restriction-limits);
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
   - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
@@ -1389,7 +1389,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7) (*covered offices, standing and authenticity checks, and staff safeguards*).
 - Forum test: [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 7).
-- Read with: [Article XIII-A](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
+- Read with: [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
 
 </details>
 
@@ -1745,7 +1745,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Downstream: Principles:
   - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / rights-collision read-with, including
-  - [**Article XXXI** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxxi-timely-retrospective-review-and-restorative-alignment) and
+  - [**Article XXXI** (*Timely Retrospective Review and Restorative Alignment*)](core_04.060_rights_part_g.md#article-xxxi-timely-retrospective-review-and-restorative-alignment) and
   - [**Chapter seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1) (*Emergency Measures and Continuation Burden*));
   - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Read with: the
@@ -1914,7 +1914,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream: Principles: [Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) (2.000 §7.3) (dissent is not subversion).
 - Canonical owner: this definition states what subversion is. [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5) for criteria 5 and 6 (*Insurrection or material forcible subversion* and *Operative nullification*), and [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) apply it to misconduct designation. They do not redefine it.
-- Rights-Floor read-with: **[Article XII-A](core_04.015_rights_part_c.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
+- Rights-Floor read-with: **[Article XII-A](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
 - Read with:
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
@@ -2123,7 +2123,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) for post-service and prospective-role conflicts;
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) for post-service and prospective-role conflicts;
   - [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (27.000 §3.2.4) (*Selection-Funding Boundaries*);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
@@ -2155,7 +2155,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - an affected sentient whose rights or position the outcome materially changes.
 
     Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three meaning only.
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three meaning only.
   - **Depends on:** [Materiality](subcore_03.085_band_oversight.md#materiality); [Dependency](subcore_03.075_band_continuity.md#dependency); [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
 <a id="interested-party-a"></a>
 - **How to measure and assess**
@@ -2179,11 +2179,11 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), whose Scope names the bodies covered.
+- Upstream: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), whose Scope names the bodies covered.
 - Downstream:
-  - [Article XV-A](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
-  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](core_04.015_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
-  - [Subcore 4-B](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
+  - [Subcore 4-B](subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
@@ -2198,8 +2198,8 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: a covered body is any body that decides, judges, or interprets for others: every forum, every body through which stakeholders take part in governing a system, and the bodies that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
 
 - **What it is**
-  - **In scope:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](core_04.015_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Sixteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
-  - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](core_04.015_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two, not by this term.
+  - **In scope:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Sixteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
+  - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two, not by this term.
   - **Depends on:** [Material stake](core_00.000_preamble.md#material-stake), by which requirements on a covered body scale.
 <a id="covered-body-a"></a>
 - **How to measure and assess**
@@ -2222,9 +2222,9 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
-  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) (S4-B §4);
-  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
+  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
+  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) (S4-B §4);
+  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*); and
   - **CJS-3.110 §6** (*integrity assurance and resilience operations*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
@@ -2242,7 +2242,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: an integrity trigger is a report or sign, with a stated basis, that someone may have corrupted, captured, or hidden something in or around a deciding body. It starts an independent look. It is not a finding, and it proves nothing by itself.*
 
 - **What it is**
-  - **In scope:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
+  - **In scope:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
   - **Depends on:** [Interested Party](subcore_03.070_band_accountability.md#interested-party); [Independence](subcore_03.070_band_accountability.md#independence).
 <a id="integrity-trigger-a"></a>
@@ -2909,7 +2909,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5) (stable, inspectable interfaces); [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6); [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity).
+- Downstream: Principles: [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5) (stable, inspectable interfaces); [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6); [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity).
 - Read with:
   - [Decentralization](subcore_03.070_band_accountability.md#decentralization),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
@@ -3086,8 +3086,8 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - **Stress conditions:** Consider [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
     - **Heightened standards:** Apply the relevant article's higher standards regardless of the ordinary threshold when concentration materially implicates:
       - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-      - [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*); or
-      - [Article XXIII-A](core_04.020_rights_part_d.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+      - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*); or
+      - [Article XXIII-A](core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 <a id="market-concentration-threshold-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Under the anti-nullification rule in [CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable), it is non-compliant to:
@@ -3305,7 +3305,7 @@ The following limits also apply:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [4 Safety (Harm Constraint)](core_02.000_values_principles.md#4-safety-harm-constraint); [3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) (*humiliation, spectacle, and process-as-punishment floor*).
-- Owner floor: [Article XXV-A](core_04.030_rights_part_e.md#article-xxv-a-justice-objective-and-scope) (*anti-cruelty floor*).
+- Owner floor: [Article XXV-A](core_04.050_rights_part_f.md#article-xxv-a-justice-objective-and-scope) (*anti-cruelty floor*).
 - Cluster component: [Collective Harm Boundary, Harm, and Harassment and Bullying](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) cluster.
 - Read with:
   - [Harm](subcore_03.070_band_accountability.md#harm),
@@ -3369,7 +3369,7 @@ The following limits also apply:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [4 Safety (Harm Constraint)](core_02.000_values_principles.md#4-safety-harm-constraint); [3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
-- Owner floor: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the cruelty / welfare floor pointer; [Article XXV-A](core_04.030_rights_part_e.md#article-xxv-a-justice-objective-and-scope) (*anti-cruelty floor*).
+- Owner floor: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the cruelty / welfare floor pointer; [Article XXV-A](core_04.050_rights_part_f.md#article-xxv-a-justice-objective-and-scope) (*anti-cruelty floor*).
 - Cluster component: [Collective Harm Boundary, Harm, and Harassment and Bullying](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) cluster (subtype of [Cruelty](subcore_03.070_band_accountability.md#cruelty)).
 - Read with:
   - [Cruelty](subcore_03.070_band_accountability.md#cruelty),
@@ -3436,7 +3436,7 @@ The following limits also apply:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floors: [Article XII-B](core_04.015_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XII-C](core_04.015_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
+- Owner floors: [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*non-imposition and consent in association*) and [Article XII-C](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) (*collective harm boundary and hostile-environment threshold*).
 - Read with: the
   - [Collective Harm Boundary, Harm, and Harassment and Bullying cluster](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying);
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction);
@@ -3851,7 +3851,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.6](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (23.000 §3.6); read with [Article XVII-B](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
+- Owner: [Chapter Seventeen §3.6](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (23.000 §3.6); read with [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
 
 </details>
 
@@ -4119,7 +4119,7 @@ See **Anti-Segmentation Principle**.
     - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Five §3.2 Custody Chain](core_25.000_incorporation.md#32-custody-chain) are also Essential Records.
     - A [Standing Record](subcore_03.070_band_accountability.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
     - The record of each [Major Influencer](subcore_03.070_band_accountability.md#major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
-    - Every Act Record for exceptional powers under [Article XXII-D](core_04.020_rights_part_d.md#article-xxii-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
+    - Every Act Record for exceptional powers under [Article XXII-D](core_04.040_rights_part_e.md#article-xxii-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
   - **Out of scope:** routine entries; ordinary non-routine entries, which keep one physical backup; and the working custody of a [Standing Record](subcore_03.070_band_accountability.md#standing-record), which stays with its record custodian under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 <a id="essential-record-a"></a>
 - **How to measure and assess**
@@ -4545,7 +4545,7 @@ See **Anti-Segmentation Principle**.
     - It is a decision consequence, not a dignity rank, Rights-Floor measure, merged merit score, universal reputation label, or part of the Standing Record itself.
     - Chapter Three pointer; canonical mechanics: Chapter Fourteen **section 3** and Chapter Sixteen **sections 1**, **4**, **5**, **6**, and **7**.
     - The Contribution Axis and Violation Axis must stay separately traceable and may not be netted, averaged, offset, or substituted for each other.
-    - Read with [Article XXV-B: Restriction Floors](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) when coercive or restrictive standing-linked measures are involved.
+    - Read with [Article XXV-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxv-b-restriction-floors) when coercive or restrictive standing-linked measures are involved.
   - **Out of scope:**
     - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), bare accusation, [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record) (the case file), filing tag, temporary order, or unfinished case story; and
     - a dignity rank, Rights-Floor measure, merged merit score, or universal reputation label.
@@ -4760,7 +4760,7 @@ See **Anti-Segmentation Principle**.
   - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage),
   - [System Capture](subcore_03.075_band_continuity.md#system-capture),
   - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture),
-  - [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and
   - [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*).
 
 </details>
@@ -4773,7 +4773,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - A [Gated Pathway](subcore_03.070_band_accountability.md#gated-pathway) by which a sentient seeks to shape a decision made by a body, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
     - It has five kinds of route:
-      - **Contact:** influence contact under [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+      - **Contact:** influence contact under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
       - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
       - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*) describes it. That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
       - **Manufactured support:** fabricated voices, front groups, bulk campaigns passed off as support, undisclosed sponsorship of seemingly independent experts or research, and steering a system on the deciding side.
@@ -4783,7 +4783,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:**
     - open advocacy, petition, public comment, testimony, defense, whistleblowing, and filings on an open Forum Case Record, and the access of an affected sentient to any body that must hear them;
     - transparent, lawful, constitutionally aligned exchanges of value that [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*) excludes from bribery; and
-    - the conduct rules in [Article XVI-A](core_04.015_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*), which say what is wrongful. This entry names only what a lock can close.
+    - the conduct rules in [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*), which say what is wrongful. This entry names only what a lock can close.
 <a id="influence-pathway-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a lock on an influence pathway closed the routes it names and left open advocacy available.
@@ -4992,7 +4992,7 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 - Formation and institutional certification interfaces: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
-- Read with: [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), and [Article XIII-A](core_04.015_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
+- Read with: [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), and [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
 
 </details>
 
@@ -5336,7 +5336,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**, **Proportionality**, heightened scrutiny); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / escalation read-with **Article XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*)).
-- Owner floor: [Article XXII-A](core_04.020_rights_part_d.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Overt-power counterpart to the covert-power limits of [Article XXIII-A](core_04.020_rights_part_d.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*). Non-conflation: this entry does not authorize, extend, or predicate involuntary deprivation of life under **Article XXV-B** (*Categorical prohibition of irreversible deprivation of life as a justice measure*, as revised); read with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure).
+- Owner floor: [Article XXII-A](core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Overt-power counterpart to the covert-power limits of [Article XXIII-A](core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*). Non-conflation: this entry does not authorize, extend, or predicate involuntary deprivation of life under **Article XXV-B** (*Categorical prohibition of irreversible deprivation of life as a justice measure*, as revised); read with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm),
@@ -5357,7 +5357,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** Overt application of physical, coercive, or kinetic force by institutions, stewards, operators, or comparable actors, including:
-    - security, policing, conflict, and military-power deployment under the registers that [Article XXII-A](core_04.020_rights_part_d.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) covers; and
+    - security, policing, conflict, and military-power deployment under the registers that [Article XXII-A](core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) covers; and
     - application to both force-users and force-affected sentients.
 
     Use of Force is constitutionally exceptional.
@@ -5387,7 +5387,7 @@ See **Anti-Segmentation Principle**.
     An emergency label fails this test if indefinite extension or routine reauthorization makes force normal in practice.
 <a id="use-of-force-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Using force without any of the following under [Article XXII-A](core_04.020_rights_part_d.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*):
+  - **Primary failure:** Using force without any of the following under [Article XXII-A](core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*):
     - lawful published authority;
     - a legitimate and materially serious objective;
     - proof that less-harmful means are insufficient; or
@@ -5411,7 +5411,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (irreversible harm and existential-risk index).
-- Owner floor: [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Systems-layer implementation: [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*).
+- Owner floor: [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Systems-layer implementation: [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool),
@@ -5437,7 +5437,7 @@ See **Anti-Segmentation Principle**.
     - swarms;
     - software-mediated targeting pipelines; and
     - hybrid arrangements.
-  - **Depends on:** [Use of Force](subcore_03.070_band_accountability.md#use-of-force) and [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) — constitutive bounds under [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Deployment and each targeting decision must satisfy:
+  - **Depends on:** [Use of Force](subcore_03.070_band_accountability.md#use-of-force) and [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) — constitutive bounds under [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Deployment and each targeting decision must satisfy:
     - Use of Force validity; and
     - Combatant / Non-Combatant Distinction discipline.
   - **Out of scope:**
@@ -5452,11 +5452,11 @@ See **Anti-Segmentation Principle**.
     - that a human's substantive judgment materially shapes each targeting or engagement decision at operational speed, rather than merely approving it afterward;
     - classification accuracy, robustness under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), and failure-mode behavior independently satisfying [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction);
     - whether capability, scale, or deployment conditions materially implicate [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), triggering [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny;
-    - whether recovery, override, and intervention pathways under [Self-Healing](subcore_03.075_band_continuity.md#self-healing) and [Article XVII-F](core_04.020_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
+    - whether recovery, override, and intervention pathways under [Self-Healing](subcore_03.075_band_continuity.md#self-healing) and [Article XVII-F](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
     - outcome discipline under [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for each application.
 <a id="autonomous-lethal-system-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
+  - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
     - a human's substantive judgment does not materially shape each targeting or engagement decision; or
     - operator-intent framing is used to mask the absence of that judgment.
   - **Secondary failure:** Deploying or using a system without independently proving that it satisfies [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction) under:
@@ -5474,7 +5474,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (**Existential Risk**, **Irreversible Harm**, cross-system harm scale).
-- Owner floor: [Article XXII-A](core_04.020_rights_part_d.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Environmental-preconditions interaction: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+- Owner floor: [Article XXII-A](core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Existential-risk interaction: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). Environmental-preconditions interaction: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Use of Force](subcore_03.070_band_accountability.md#use-of-force),
@@ -5533,7 +5533,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:** Possessing, transferring, deploying, or using Weapons of Mass Harm without meeting each of the following where materially implicated:
     - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) environmental-preconditions rules;
     - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny; and
-    - [Article XXII-A](core_04.020_rights_part_d.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules.
+    - [Article XXII-A](core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*) force rules.
   - **Secondary failure:** Claiming that **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) does not apply based only on weapon taxonomy when the foreseeable harm scale reaches its thresholds.
 
 ---
@@ -5546,7 +5546,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality); [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (combatant-status doubt and non-combatant protection).
-- Owner floor: [Article XXII-A](core_04.020_rights_part_d.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*); interacts with [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) on autonomous-targeting compliance.
+- Owner floor: [Article XXII-A](core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*); interacts with [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) on autonomous-targeting compliance.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Use of Force](subcore_03.070_band_accountability.md#use-of-force),
@@ -5596,7 +5596,7 @@ See **Anti-Segmentation Principle**.
     - whether the classification uses [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or material proxies under [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact); and
     - whether doubt resolves toward non-combatant status, consistent with [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
-    For autonomous systems, evaluate under [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*):
+    For autonomous systems, evaluate under [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*):
     - classification accuracy; and
     - failure modes under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 <a id="combatant-non-combatant-distinction-constitutional-c"></a>
@@ -5607,7 +5607,7 @@ See **Anti-Segmentation Principle**.
     - targeting based on protected characteristics or material proxies;
     - convenient reclassifications that sweep protected populations into combatant status; or
     - demographic-group, protected-characteristic, or formal class assignment used as combatant status without individual conduct at the time of the force decision.
-  - **Secondary failure:** Autonomous-system classification whose accuracy or failure behavior does not independently satisfy this distinction under [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when tested under:
+  - **Secondary failure:** Autonomous-system classification whose accuracy or failure behavior does not independently satisfy this distinction under [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when tested under:
     - adversarial conditions; and
     - scaled conditions.
 
@@ -5621,7 +5621,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [13. Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (non-trivial restriction and dignity floor read-with **Article XXV-B** (*Restriction Floors*)).
-- Owner floor: [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Categorical prohibition of irreversible deprivation of life as a justice measure*). Interaction pointers: the least-restrictive and time-bounded floor in the same Article (durable-containment discipline); [Article XXXII](core_04.040_rights_part_f.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*) non-entrenchment; [Article XXXIII](core_04.040_rights_part_f.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance and "no durable exception authority" rule.
+- Owner floor: [Article XXV-B](core_04.050_rights_part_f.md#article-xxv-b-restriction-floors) (*Categorical prohibition of irreversible deprivation of life as a justice measure*). Interaction pointers: the least-restrictive and time-bounded floor in the same Article (durable-containment discipline); [Article XXXII](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*) non-entrenchment; [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance and "no durable exception authority" rule.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
@@ -5652,7 +5652,7 @@ See **Anti-Segmentation Principle**.
     - [Reversibility](subcore_03.075_band_continuity.md#reversibility); and
     - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
   - **Out of scope:**
-    - durable but reversible containment under [Article XXV-B](core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) (*Restriction Floors*), subject to its duration-limit, review-cadence, and restoration discipline;
+    - durable but reversible containment under [Article XXV-B](core_04.050_rights_part_f.md#article-xxv-b-restriction-floors) (*Restriction Floors*), subject to its duration-limit, review-cadence, and restoration discipline;
     - [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation) (the sentient's own freely-formed decision under [Article VII-D](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*)); and
     - overt [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm), and [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system) / [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool) operation governed by **Articles XXII-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) / **XXII-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
 <a id="irreversible-deprivation-measure-measurements"></a>
@@ -5705,7 +5705,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (scaled / adversarial deployment scrutiny).
-- Owner floor: [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Systems-layer implementation: [Article XVII-A](core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) classification.
+- Owner floor: [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Systems-layer implementation: [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) classification.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system),
@@ -5735,7 +5735,7 @@ See **Anti-Segmentation Principle**.
     - infliction of psychological trauma, acute stress, or chronic psychological destabilization.
 
     Substrate-agnostic, covering both non-lethal and lethal coercive effects.
-  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) — constitutive bounds under [Article XXII-B](core_04.020_rights_part_d.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
+  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) — constitutive bounds under [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
     - substrate-agnostic protection;
     - agency floors; or
     - justified-reliance and non-arbitrary conduct under [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness).

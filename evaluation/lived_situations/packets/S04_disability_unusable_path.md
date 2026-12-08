@@ -83,7 +83,7 @@ Beyond the sitting’s bounded reading path, open:
 
 - [Article VI-D](../../../core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*)
 - [Protected Characteristics](../../../subcore_03.090_band_participation.md#protected-characteristics); [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
-- [Article XXVIII](../../../core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship); [Article XXVIII-A](../../../core_04.030_rights_part_e.md#article-xxviii-a-proportional-comprehensibility-right)
+- [Article XXVIII](../../../core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship); [Article XXVIII-A](../../../core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right)
 - [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — usable alternatives; supported decision-making is not a quiet takeover
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) where the floor cut defeats work Jules can actually do
 - If you conclude a **forum family** is in play on these facts, [Chapter Sixteen §6](../../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*transfer and anti-self-judging*). Do not assume an employer contest desk is already a forum family.

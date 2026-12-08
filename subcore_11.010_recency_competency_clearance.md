@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used. [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used. [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Eleven says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
 
@@ -40,7 +40,7 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
   - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
 - Chapter Four Articles:
-  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+  - [Article XXIV-C](core_04.050_rights_part_f.md#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 <a id="3-currentness-calculation"></a>
 ### 3. Currentness Calculation
@@ -180,7 +180,7 @@ The integration record must say, in plain view, for each clearance result:
 
 *In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer, and the body that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement ends at each review, within a practice review interval of at most three years for a license and five for a clearance, unless the Public Risk Office renews its finding.*
 
-[Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
+[Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
 
 **When it may be required:** A practice license or practice clearance may be required only where all of the following hold:
 
@@ -233,7 +233,7 @@ The integration record must say, in plain view, for each clearance result:
   - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
   - A learner may act under a supervisor who holds the license or clearance.
   - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
-  - A decision runs on the [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+  - A decision runs on the [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
   - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it (*Reviewed regularly* above). The review results are published.
 
 **Safeguards:**

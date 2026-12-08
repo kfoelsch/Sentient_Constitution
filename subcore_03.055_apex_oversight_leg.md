@@ -63,8 +63,8 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
     - [Continuity](core_00.000_preamble.md#continuity): outside checks catch slow decay before it becomes failure;
 - Chapter Two principles: [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
 - Chapter Four Articles:
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XVIII-A](core_04.020_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
 
 ### Oversight: Head Definition
 

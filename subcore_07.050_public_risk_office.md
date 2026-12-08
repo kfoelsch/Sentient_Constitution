@@ -64,8 +64,8 @@
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXI](core_04.020_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
@@ -85,7 +85,7 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 **Apart from those it watches:**
 
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in Chapter Seven §3 (*What Makes a Body Independent*) applies in full, because a warning can move prices.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.015_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.
 - **Not paid by those it watches:** no part of the office's funding comes from fees, charges, or gifts from a body whose risk it assesses.
 
 **Seats and removal:**
@@ -148,7 +148,7 @@ The office refers a risk to the body whose duty it is to act on it:
 
 **To forums:**
 
-- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask for a standard where none exists, to ask whether a method is verified for a kind of risk, or to ask for the competence and the practice level that a practice license or practice clearance needs under [Article XIII-D](core_04.015_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), once the office has made its risk finding;
+- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask for a standard where none exists, to ask whether a method is verified for a kind of risk, or to ask for the competence and the practice level that a practice license or practice clearance needs under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), once the office has made its risk finding;
 - **New material authority:** filing evidence under [Subcore 9-E §3.4.2 When Silence Does Not Clear](subcore_09.050_new_material_authority_system_reopening.md#342-when-silence-does-not-clear) that new material authority risks Irreversible Harm or catastrophic harm; and
 - **Other matters:** to the forum family that [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) assigns, where a risk raises a question that forum may decide.
 

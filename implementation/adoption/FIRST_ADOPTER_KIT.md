@@ -47,7 +47,7 @@ This kit does **not**:
 - Let two markdown declarations, a mutual compact note, or “we follow it” practice claim constitutional protection while dodging matching obligations
 - Bind host products, operators, vendors, or other non-consenting parties ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
 - Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
-- Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXIV-A](../../core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction))
+- Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction))
 - Authorize [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) joining (there are no published existing-adopter joining rules yet)
 - Drop the **pre-release** banner or substitute for a publication cut ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md))
 
@@ -120,7 +120,7 @@ Fill this block **before** claiming an adoption document. If any “cannot bind�
 | Systems the adopter actually has authority to bind | Non-consenting sentients, third parties, or “the internet” |
 | A mutual cooperation protocol **only if** that protocol is in scope **and** the adopter can bind it | Other parties’ self-application declarations |
 | Obligations the adopter takes on for itself under the pinned edition | A later unadopted corpus edit ([Chapter Twenty-Five §4](../../core_25.000_incorporation.md#4-safeguards) no silent drift) |
-| How the adopter holds and discloses core personal data about sentients (the onward-transfer rule in [Subcore 4-A §6.0 Access-posture bands](../../subcore_04.050_data_types.md#onward-transfer-of-type-h-and-type-i-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
+| How the adopter holds and discloses core personal data about sentients (the onward-transfer rule in [Subcore 4-A §6.0 Access-posture bands](../../subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
 
 Partial adoption may not wipe the [Chapter Twenty-Two](../../core_22.000_non_regression.md#3-non-regression-floor) non-regression floor. Incorporation and partial adoption must not shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears.
 
@@ -219,9 +219,9 @@ Two parties must not be each other’s **sole** final merits path. [Chapter Sixt
 
 | If this is true | Then |
 |---|---|
-| An independent review path exists that is not the other signatory (published backup, external reviewer, or a forum family the parties do not solely staff) | Name it on the adoption document. Keep [Article XVII-A](../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) reachable. |
+| An independent review path exists that is not the other signatory (published backup, external reviewer, or a forum family the parties do not solely staff) | Name it on the adoption document. Keep [Article XVII-A](../../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) reachable. |
 | No such path exists yet | Do **not** claim Chapter Twenty-Nine adoption. Cooperate as operations-guide users. Keep declarations. Use steward doors. Do not invent a two-party “forum” as ceremony. Naming independent review without founding families: [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md#5-independent-review-naming-not-a-forum-family). |
-| A party wants standing effects, certification badges, or LEQU scores to decide who counts | Refuse. Those are not sentience-status determinations ([Article XXIV-A](../../core_04.030_rights_part_e.md#article-xxiv-a-standing-distinction)). |
+| A party wants standing effects, certification badges, or LEQU scores to decide who counts | Refuse. Those are not sentience-status determinations ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction)). |
 
 Remedy capacity remains [Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems). Paper remedy pathways without capacity are not a substitute.
 

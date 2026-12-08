@@ -731,7 +731,7 @@ article-topic-cite-audit-test:
 	$(PYTHON) tools/test_article_topic_cite_audit.py
 
 # ARTICLE-RENUMBER-CHECK-01: run after renumbering Articles, before committing.
-# Usage: make article-renumber-check BASE=<commit> MAP=XX=XVIII,XXI=XIX PART=core_04.020_rights_part_d.md [ALLOW="--allow FILE ..."]
+# Usage: make article-renumber-check BASE=<commit> MAP=XX=XVIII,XXI=XIX PART=core_04.030_rights_part_d.md [ALLOW="--allow FILE ..."]
 article-renumber-check:
 	$(PYTHON) tools/article_renumber_check.py --root . --base $(BASE) --map $(MAP) $(if $(PART),--part-file $(PART)) $(ALLOW)
 

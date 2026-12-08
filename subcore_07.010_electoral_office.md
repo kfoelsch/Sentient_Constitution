@@ -59,8 +59,8 @@ The Constitution gives every sentient an equal and lasting vote, but a right to 
   - [§6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
 - Chapter Four Articles:
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*);
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status) (*Standing and Participation Status*).
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXIV](core_04.050_rights_part_f.md#article-xxiv-standing-and-participation-status) (*Standing and Participation Status*).
 
 <a id="3-independence-and-placement"></a>
 
