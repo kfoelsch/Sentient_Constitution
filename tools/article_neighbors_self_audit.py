@@ -3,10 +3,11 @@
 
 Three rules, all blocking (part of ``make regression``):
 
-* **ARTICLE-NEIGHBORS-WIDGET-01** (form): neighbors orientation is an open widget,
-  ``<details open>`` with the summary "Article neighbors", in the house widget style.
-  A plain ``*Article neighbors:*`` label, or a neighbors widget collapsed with
-  ``<details>``, is flagged.
+* **ARTICLE-NEIGHBORS-WIDGET-01** (form): neighbors orientation is a collapsed widget,
+  ``<details>`` with the summary "Article neighbors (non-operative)", in the house widget
+  style, sitting in the opening widget stack (before Trace, after Reader guidance if present).
+  A plain ``*Article neighbors:*`` label, an open ``<details open>`` widget, or a summary
+  without ``(non-operative)`` is flagged.
 * **ARTICLE-NEIGHBORS-ORIENT-01** (wording): the widget is orientation, not rules.
   Rule wording inside it (must, may not, shall, applies to / apply to, binds / bind,
   cannot) is flagged: move the rule into the Article body and leave a "read with…"
@@ -58,8 +59,9 @@ ROOT = Path(__file__).resolve().parents[1]
 RULE = "ARTICLE-NEIGHBORS-SELF-01"
 RULE_WIDGET = "ARTICLE-NEIGHBORS-WIDGET-01"
 RULE_ORIENT = "ARTICLE-NEIGHBORS-ORIENT-01"
-SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>'
-OPEN_TAG = "<details open>"
+SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>'
+OLD_SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>'
+COLLAPSED_TAG = "<details>"
 RULE_WORDING_RE = re.compile(r"\b(must|may not|shall|appl(?:y|ies) to|binds?|cannot)\b", re.IGNORECASE)
 TITLE_RE = re.compile(r"\(\*[^*]+\*\)")
 
@@ -148,7 +150,8 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
             numeral = None  # a subarticle or another section: not Article level
 
         block = NEIGHBORS_RE.match(raw)
-        widget = stripped.startswith("<details") and idx + 1 < len(lines) and lines[idx + 1].strip() == SUMMARY
+        next_summary = lines[idx + 1].strip() if idx + 1 < len(lines) else ""
+        widget = stripped.startswith("<details") and next_summary in (SUMMARY, OLD_SUMMARY)
         if not (block or widget):
             idx += 1
             continue
@@ -156,8 +159,8 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         # Collect the block's lines as (1-based line number, text).
         body: list[tuple[int, str]] = []
         if block:
-            findings.append(Finding(rel_path, idx + 1, numeral or "", "use the open Article neighbors widget "
-                                    "(<details open> with the summary \"Article neighbors\"), not a plain label",
+            findings.append(Finding(rel_path, idx + 1, numeral or "", "use the collapsed Article neighbors widget "
+                                    "(<details> with the summary \"Article neighbors (non-operative)\"), not a plain label",
                                     raw.strip(), RULE_WIDGET))
             inline = block.group("inline").strip()
             if inline:
@@ -172,9 +175,12 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
                 body.append((idx + 1, line))
                 idx += 1
         else:
-            if stripped != OPEN_TAG:
-                findings.append(Finding(rel_path, idx + 1, numeral or "", "the Article neighbors widget is open "
-                                        "by default: write <details open>", stripped, RULE_WIDGET))
+            if stripped != COLLAPSED_TAG:
+                findings.append(Finding(rel_path, idx + 1, numeral or "", "the Article neighbors widget is collapsed "
+                                        "by default: write <details>", stripped, RULE_WIDGET))
+            if next_summary != SUMMARY:
+                findings.append(Finding(rel_path, idx + 2, numeral or "", "the Article neighbors summary must carry "
+                                        "(non-operative): \"Article neighbors (non-operative)\"", next_summary, RULE_WIDGET))
             idx += 2
             while idx < len(lines) and lines[idx].strip() != "</details>":
                 body.append((idx + 1, lines[idx]))
@@ -231,8 +237,8 @@ def main() -> int:
     scope = binding_corpus_scope(root, include_support_docs=False)
     findings = [f for rel_path in scope for f in scan_file(root, rel_path)]
     if not findings:
-        print(f"PASS: {RULE}, {RULE_WIDGET}, {RULE_ORIENT} — every Article neighbors widget is open, "
-              "holds orientation only, and lists no Article's own structure.")
+        print(f"PASS: {RULE}, {RULE_WIDGET}, {RULE_ORIENT} — every Article neighbors widget is collapsed, "
+              "labeled (non-operative), holds orientation only, and lists no Article's own structure.")
         return 0
     status = "ADVISORY" if args.advisory else "FAIL"
     print(f"{status}: {RULE} / {RULE_WIDGET} / {RULE_ORIENT} — {len(findings)} finding(s) in Article neighbors widgets.")

@@ -3,10 +3,8 @@
 
 Rules: NAV-DAC-12-SPACER, NAV-DAC-12-MARKDOWN, and NAV-NEIGHBORS-OPEN-01 in
 tools/architecture/rule_registry.json. One <br> follows the last widget of a stack, none
-separates stacked widgets, and O/M/A/C list content is separated from its summary and
-closing HTML tag by blank lines. The open *Article neighbors* widget (``<details open>``)
-sits mid-body, not in a stack: no <br> follows it, and its content is separated from its
-summary and closing tag by blank lines, as for O/M/A/C.
+separates stacked widgets, and O/M/A/C and Article neighbors list content is separated from
+its summary and closing HTML tag by blank lines.
 """
 
 from __future__ import annotations
@@ -34,7 +32,7 @@ PLACEMENT_RE = re.compile(
 INLINE_DEFINITION_RE = re.compile(
     r'<strong><span style="color: #2563eb;">Definition:</span></strong>'
 )
-NEIGHBORS_SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>'
+NEIGHBORS_SUMMARY = '<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>'
 DETAILS_CLOSE = "</details>"
 DETAILS_OPENERS = ("<details>", "<details open>")
 
@@ -164,15 +162,6 @@ def audit_file(path: Path, root: Path) -> list[str]:
         nxt_idx, nxt_line = nxt
         nxt_stripped = nxt_line.strip()
 
-        if kind == "neighbors":
-            if nxt_stripped == "<br>":
-                findings.append(
-                    f"{rel}:{nxt_idx + 1}: remove <br> after the open Article neighbors widget; "
-                    f"it sits mid-body, not in a widget stack (NAV-NEIGHBORS-OPEN-01)"
-                )
-            i += 1
-            continue
-
         if is_details_open(nxt_stripped):
             i += 1
             continue
@@ -200,7 +189,7 @@ def audit_file(path: Path, root: Path) -> list[str]:
             i += 1
             continue
 
-        if kind in {"trace", "dec", "reader", "placement"}:
+        if kind in {"trace", "dec", "reader", "placement", "neighbors"}:
             if nxt_stripped.startswith("<a id="):
                 i += 1
                 continue

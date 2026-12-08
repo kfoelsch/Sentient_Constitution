@@ -543,6 +543,14 @@ This Article sets out when highest scrutiny applies to existential and ecologica
 ### Article II: Material Stewardship and Durable-Use Integrity
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Environmental survival:** Read with **Article I** (*Environmental Survival*).
+- **Chapter Three scaling:** Read with Chapter Three where ecological footprint, intergenerational responsibility, and materiality apply.
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -573,14 +581,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 **Environmental consistency:** Interpretation of this Article must remain consistent with **Article I** (*Environmental Survival*).
 
 **Certification:** Where a system's or an institution's conduct triggers this Article, alignment certification evaluates it under [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Certification applies this floor; it does not narrow it.
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Environmental survival:** Read with **Article I** (*Environmental Survival*).
-- **Chapter Three scaling:** Read with Chapter Three where ecological footprint, intergenerational responsibility, and materiality apply.
-
-</details>
 
 **Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
@@ -799,6 +799,17 @@ This Article sets out the floors for product data handling, collection notice, d
   Operators must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred through the disclosed continuity and export paths. The exception is where **Necessity** requires confidentiality, security, or lawful non-disclosure. In that case, the limitation, the scope of the limitation, and any lawful substitute export path must be disclosed before commitment.
 
 #### Article II-F: Continuity and Operator Shutdown
+
+<details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
+
+- **Challenge, review, and remediation:** **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); and
+- **Justice and restitution:** **Article XXIV** (*Justice After Verified Violation*).
+
+</details>
+
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -844,16 +855,6 @@ This Article sets out the operator's continuity duties before, during, and after
   
   Operators can still be held to constitutional standards when their conduct qualifies as **Negligence** under Chapter Three. This includes harm that builds up over time because maintenance, support, or continuity duties were neglected.
 - **Successor and formal-structure duties:** Restructuring, sale, receivership, or insolvency does not by itself extinguish the duties in this Article or in **Article II-E** (*Data Handling and Network Dependency*).
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*) is broken, it is put right through the routes listed in [§2.1.3 Interpretive Hubs](#213-interpretive-hubs):
-
-- **Challenge, review, and remediation:** **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); and
-- **Justice and restitution:** **Article XXIV** (*Justice After Verified Violation*).
-
-</details>
 
 ### Article III: Survival and Essential Access
 
@@ -1238,6 +1239,14 @@ This Article sets out the safe-products floor, the information floor, the duty t
 ### Article IV: Right to Sentient-Centered Education
 
 <details>
+<summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
+
+- **Survival and essential access:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites.
+- **Equal standing:** Read with **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-C** (*Nondiscrimination*).
+
+</details>
+
+<details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two
@@ -1293,14 +1302,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - **Article VI-A** (*Dignity and Equal Moral Standing*); and
 - **Article VI-C** (*Nondiscrimination*).
-
-<details open>
-<summary><strong><span style="color: #2563eb;">Article neighbors</span></strong></summary>
-
-- **Survival and essential access:** **Article III** (*Survival and Essential Access*) sets out institutional guarantees: lawful mechanisms for funding and allocating resources, and the fiscal orientation that Article cites.
-- **Equal standing:** Read with **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-C** (*Nondiscrimination*).
-
-</details>
 
 #### Article IV-A: Equal Educational Access
 <details>
