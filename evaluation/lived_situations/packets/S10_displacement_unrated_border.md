@@ -79,13 +79,13 @@ Do not resolve the collision in this file.
 
 Beyond the sitting’s bounded reading path, open:
 
-- [Article XXVI](../../../core_04.030_rights_part_e.md#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) — movement, refuge, not left with no body that counts you; a particular host is not required to take in everyone at once; origin’s first duty
+- [Article XXVII](../../../core_04.030_rights_part_e.md#article-xxvii-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) — movement, refuge, not left with no body that counts you; a particular host is not required to take in everyone at once; origin’s first duty
 - [Climate-unlivability refuge (adopter-decided)](../../../core_04.030_rights_part_e.md#xxiii-b-climate-unlivability-refuge-adopter-decided) — this Article does not invent a yes or a no
-- [Article XXVI-D](../../../core_04.030_rights_part_e.md#article-xxvi-d-limitation-custody-and-emergency-discipline) — a score of how trusted you are is not, by itself, a border
-- [Article XXV](../../../core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity); [Article XXV-C](../../../core_04.030_rights_part_e.md#article-xxv-c-anti-lock-in-rule)
+- [Article XXVII-D](../../../core_04.030_rights_part_e.md#article-xxvii-d-limitation-custody-and-emergency-discipline) — a score of how trusted you are is not, by itself, a border
+- [Article XXVI](../../../core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity); [Article XXVI-C](../../../core_04.030_rights_part_e.md#article-xxvi-c-anti-lock-in-rule)
 - [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [Occupancy Continuity](../../../subcore_03.075_band_continuity.md#occupancy-continuity)
 - [Article I-A](../../../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) where the project made the place unlivable
-- [Article XXIV-B](../../../core_04.030_rights_part_e.md#article-xxiv-b-restriction-floors) if a verified restriction is later claimed
+- [Article XXV-B](../../../core_04.030_rights_part_e.md#article-xxv-b-restriction-floors) if a verified restriction is later claimed
 - [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) — silence is the default; accusations are not findings
 - [Sentience Non-Exclusion](../../../subcore_03.090_band_participation.md#sentience-non-exclusion) if “security class” is used as a hidden denial
 

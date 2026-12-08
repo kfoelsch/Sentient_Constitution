@@ -284,7 +284,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - stakeholder participation — **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*);
   - information integrity — **Article XX** (*Info-Sphere Integrity*);
   - auditability — **Article XVIII-A** (*Auditability and Observable Evidence*);
-  - the protected-activity limits in **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*).
+  - the protected-activity limits in **Article XXIII-E** (*Safeguards on Covert Measures*).
 
   Resolve any such conflict under **Chapter Two §12.1.5** (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*), without weakening any floor involved.
 
@@ -420,7 +420,10 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
-- Downstream: **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting, and **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity.
+- Downstream:
+  - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting;
+  - **Article XX** (*Info-Sphere Integrity*) info-sphere / epistemic integrity; and
+  - **Article XXIII-E** (*Safeguards on Covert Measures*) protected-activity shield.
 - Read with: Chapter Three *Press and Journalistic Activity*, *Heightened Scrutiny*; **Article XI-B** (*Ordinary Expression*).
 </details>
 
@@ -444,7 +447,7 @@ This Article sets out heightened protection for journalistic activity and the cr
   - This provision does not create a separate Rights-Floor for sentients identified as journalists.
   - Where the function of an action is to impair journalistic activity:
     - **Necessity** and **Proportionality** review is heightened;
-    - the **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
+    - the **Article XXIII-E** (*Safeguards on Covert Measures*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
   - Press and journalistic activity are governed by function, not by credential or institutional status.
 - **Good-faith framing and critical reporting:** **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) good-faith and truthfulness standards govern publication within the scope of those standards. They must not be read to bar lawful critical reporting, investigative publication, satire, or dissent.
   - Where **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and this Article or **Article XI-B** (*Ordinary Expression*) interact, the lawful critical-reporting floor controls against read-ups that would convert good-faith standards into a shield against criticism.
@@ -520,7 +523,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
-- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
+- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXIII-E** (*Safeguards on Covert Measures*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIV** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
 - Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 
@@ -559,7 +562,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - symbolic and embodied action;
   - withdrawal of voluntary participation; and
   - conscientious refusal — openly declining to take part in an act, task, or requirement that violates one's conscience, religion, or comparable worldview.
-    - Examples are refusing military service (see **Article XXI-B** (*Use of Force, Armed Conflict, and Military-Power Limits*)) and declining an assigned task on grounds of conscience.
+    - Examples are refusing military service (see **Article XXII-C** (*Conscription, Emergency-Force Normalization, and Force Accountability*)) and declining an assigned task on grounds of conscience.
     - This refusal is protected under **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
     - It does not excuse violating the rights of others or non-negotiable safety or ecological constraints.
 - <a id="xi-d-dissent-by-synthetic-sentients"></a>**Dissent by synthetic sentients:** A synthetic sentient's stated disagreement with its operator, developer, or steward, or an objection it raises through available channels, is dissent under the dissent and peaceful protest floor.
@@ -592,11 +595,11 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 - <a id="xi-d-no-standing-or-governance-consequence"></a>**No standing or governance consequence for dissent or protest:** Exercising the dissent and peaceful protest floor — including [protected nonviolent civil disobedience](#xi-d-nonviolent-civil-disobedience) — must not, by itself or as a weighting factor:
   - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger);
-  - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Subcore 10-F** or **Article XXIII** (*Standing and Participation Status*);
+  - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Subcore 10-F** or **Article XXIV** (*Standing and Participation Status*);
   - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
   - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Twenty-Seven**;
   - count against a system's alignment certification under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
-  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXI-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
+  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
   - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
 
   No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
@@ -654,7 +657,7 @@ This Article sets out the floors for non-imposition and consent in association:
 - **Freedom to leave:** A sentient may leave any association, group, or cooperative venture they belong to, formal or informal, whether or not it has written terms. No association may be formed or run so that its members cannot leave.
   - Leaving may not be met with retaliation, loss of rights, or penalties beyond settling obligations fairly incurred before leaving.
   - Leaving does not end duties owed to dependents under **Article VIII** (*Family, Care, and Developing Sentients*), or the duties of an office until it is handed over.
-  - Where leaving an association also means leaving a system, **Article XXV** (*Interoperability, Portability, and Exit Integrity*) applies.
+  - Where leaving an association also means leaving a system, **Article XXVI** (*Interoperability, Portability, and Exit Integrity*) applies.
 - **No surrender of rights through general terms:** No system, institution, or association may require a sentient to give up or waive a right as part of its general terms of service, user agreement, membership rules, or similar standard terms, or as the price of using it or belonging to it.
   - Agreeing to those terms, by clicking "I agree" or by joining, does not count as giving up a right. A sentient who licenses or shares something of their own, such as their work, data, or likeness, must agree to that separately and knowingly under **Chapter Three** (*Consent*). That agreement cannot be folded into the terms they accept to get access or to join.
   - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Four §6.2](core_24.000_expansion_supremacy.md#62-preserved-internal-review-pathways) (*Preserved Internal Review Pathways*) and may be anti-constitutional misconduct under [Subcore 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (*Rights-Floor Waivers and Unconstitutional Contract Terms*).
@@ -1024,7 +1027,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 - **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of six blockers that a certification condition could not contain ([Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority)). Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
 - **Ready for the risks:** One blocker is that the Institution is not ready for the risks of the authority: in proportion to its class and to the harm at stake, it needs a credible assessment of those risks, a plan for them, a way to stop or hand over, and the capacity to carry it out ([Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)).
 - **Silence and grave risk:** If the forum is silent past its deadline, the delay is a forum defect and the request goes at once to another forum in the same family. If that forum is silent past its deadline too, the authority is cleared for the time being and the request escalates again, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). Silence never approves an unorthodox risk plan, and it does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
-- **On the clock:** The recertification runs on the [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
+- **On the clock:** The recertification runs on the [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
 
 **Safeguards:**
 
@@ -1060,9 +1063,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 </details>
 
-<br>
-
-Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 
@@ -1096,7 +1097,7 @@ Each may be required only where all of the following hold:
 - **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
   - **Article X-B** (*Governance Participation and Voting Entitlement*); and
   - **Article X-C** (*Stakeholder Role and Participation Rights*).
-- **Boundary and adjudication:** **Article X-D** (*Inclusion and Exclusion Challenge Rights*) and **Article XXIII** (*Standing and Participation Status*) supply challenge and standing discipline where participation status is contested.
+- **Boundary and adjudication:** **Article X-D** (*Inclusion and Exclusion Challenge Rights*) and **Article XXIV** (*Standing and Participation Status*) supply challenge and standing discipline where participation status is contested.
 
 </details>
 
@@ -1333,7 +1334,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - **Oaths of office and stewardship:** [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve, and the stewards it names, in private institutions and systems too.
   - **How requirements scale:** Requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency.
   - **Floors that apply to every such body:** disclosure, recusal, procedural gaming, and pretextual removal.
-  - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXIX-C**](core_04.030_rights_part_e.md#article-xxix-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXIX-D**](core_04.030_rights_part_e.md#article-xxix-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
+  - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXX-C**](core_04.030_rights_part_e.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXX-D**](core_04.030_rights_part_e.md#article-xxx-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
 
 *Sub-Articles:*
 
@@ -1354,7 +1355,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture);
   - [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
-  - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XXI (*Security, Intelligence, Force, and Autonomous Coercive Systems*), and XX (*Info-Sphere Integrity*), which concentrated influence implicates;
+  - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XX (*Info-Sphere Integrity*), XXII (*Use of Force, Military Power, and Autonomous Coercive Systems*), and XXIII (*Security, Intelligence, Covert Power, and Counter-Espionage*), which concentrated influence implicates;
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
   - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
@@ -1413,7 +1414,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
   - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
-  - [Article XXIX-C](core_04.030_rights_part_e.md#article-xxix-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
+  - [Article XXX-C](core_04.030_rights_part_e.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
   - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
 
@@ -1445,8 +1446,8 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
-  - [Article XXIX-D](core_04.030_rights_part_e.md#article-xxix-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
-  - [Article XXXI-A](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
+  - [Article XXX-D](core_04.030_rights_part_e.md#article-xxx-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
+  - [Article XXXII-A](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
   - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
@@ -1470,7 +1471,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
   The members of an appointing authority are removable for the same causes and through the same due process by whoever seats them.
 - **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) only under **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
-- **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXI-A**](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
+- **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXII-A**](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 #### Article XV-D: Oath of Office and Stewardship
 

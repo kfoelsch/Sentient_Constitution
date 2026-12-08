@@ -59,7 +59,7 @@ See: [Article VIII-D](../../../core_04.010_rights_part_b.md#article-viii-d-devel
 - **Today:** Review is next term, next year, or never. Being heard is only a parent’s or school’s story.
 - **With this Constitution:** When a system fails you, there has to be a real challenge, review, and redress path, on a clock. That includes a “you are not ready” that does not match what you have shown.
 
-See: [Article XVII-A](../../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy); [Article XXX-C](../../../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor).
+See: [Article XVII-A](../../../core_04.020_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../../core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy); [Article XXXI-C](../../../core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor).
 
 ## What you might reasonably object to
 

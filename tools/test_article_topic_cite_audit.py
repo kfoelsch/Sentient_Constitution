@@ -20,7 +20,9 @@ class ArticleTopicTests(unittest.TestCase):
             "Article XVIII owns auditability and independent verification.",
             "Article XIX governs lifecycle rollback and reversibility.",
             "Article XX protects info-sphere plurality and replication.",
-            "Article XXI limits security, force, and coercion.",
+            "Article XXI protects sandboxed innovation and creative works.",
+            "Article XXII limits force and coercion.",
+            "Article XXIII limits security, intelligence, and espionage.",
         ))
         self.assertEqual(scan_text("core_04.020_rights_part_d.md", text), [])
 

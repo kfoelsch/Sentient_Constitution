@@ -94,7 +94,7 @@ Chapter Two, Part C, is the constitutional owner of **constitutional collision r
   - [default interim posture](#default-interim-posture), and
   - [13. Prohibition on Absolute Override](#13-prohibition-on-absolute-override).
 - Downstream: Governs cross-article conflicts across [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
-  - Read this with [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) and [Article XXIV: Justice After Verified Violation](core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation).
+  - Read this with [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) and [Article XXV: Justice After Verified Violation](core_04.030_rights_part_e.md#article-xxv-justice-after-verified-violation).
   - Apply this where review, emergency, or Constitutional Collision questions arise.
 </details>
 
@@ -539,7 +539,7 @@ The [Anti-Degrading-Process Principle (§3.3)](core_02.000_values_principles.md#
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — all four legs: **oversight** leg (restrictions stay independently reviewable; evidence is preserved and independent reviewers keep access while a Constitutional Collision is pending); **accountability** leg (a documented, auditable Constitutional Collision Record names the rule, the alternatives, the evidence, and the basis for selection); **participation** leg (affected parties can understand, contest, and reconstruct the decision, and are told what is frozen); **timeliness** leg (restrictions are temporary unless a stronger Rights-Floor rule says otherwise, carry a duration or review cadence and a restoration path, and a pending Constitutional Collision runs on the applicable clock); [material stake](core_00.000_preamble.md#material-stake) scaling (the burden of proof rises with severity, irreversibility, dependency concentration, and uncertainty).
-- Downstream: [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (forums apply this decision test); [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*).
+- Downstream: [Article XXXI-B: Rights-Collision Procedure and Restorative Alignment](core_04.040_rights_part_f.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (forums apply this decision test); [Article XXXI-C: Timely Resolution and Anti-Delay Floor](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*).
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
@@ -604,7 +604,7 @@ Burden of proof scales with expected harm severity, irreversibility, dependency 
 Confidentiality limits on the Collision Record must satisfy [§12.2 Epistemic Disclosure Constraints](#122-epistemic-disclosure-constraints). Where full public disclosure is not feasible, maximum feasible partial disclosure plus independent reviewer access must be maintained.
 
 <a id="default-interim-posture"></a>
-**Default interim posture while a Constitutional Collision is pending.** Until the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) process and [Article XXIX](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) resolve the Constitutional Collision, the holding pattern is fixed so a steward cannot manufacture a winner by improvising:
+**Default interim posture while a Constitutional Collision is pending.** Until the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) process and [Article XXX](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) resolve the Constitutional Collision, the holding pattern is fixed so a steward cannot manufacture a winner by improvising:
 
 - **Preserve evidence:** Do not moot the Constitutional Collision by deletion, leak, or irreversible publication.
 - **Freeze irreversible steps** that would make one of the colliding readings unavailable — do not take a step that cannot be undone if taking it would close the Constitutional Collision, moot one side, or manufacture a winner before interpretation resolves it.
@@ -634,8 +634,8 @@ Once the tradeoff stack is satisfied, [§12.3 Minimization of Avoidable Burden](
 - Downstream: Protects the rights surface for info-sphere integrity, auditability, retrospective review, and informed contestability when disclosure is limited; especially
   - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
   - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
-  - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards), and
-  - [Article XXX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure), plus any rights context where disclosure limits affect contestability or informed participation.
+  - [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards), and
+  - [Article XXXI-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxxi-a-retrospective-review-and-disclosure), plus any rights context where disclosure limits affect contestability or informed participation.
 </details>
 
 <details>
@@ -714,8 +714,8 @@ Safety-sensitive limits on publication, data access, method disclosure, or repli
 - Downstream: Protects the rights surface for info-sphere integrity, auditability, retrospective review, and informed contestability when disclosure is limited; especially
   - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
   - [Article XX: Info-Sphere Integrity](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity),
-  - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards), and
-  - [Article XXX-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure), plus any rights context where disclosure limits affect contestability or informed participation.
+  - [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards), and
+  - [Article XXXI-A: Retrospective Review and Disclosure](core_04.040_rights_part_f.md#article-xxxi-a-retrospective-review-and-disclosure), plus any rights context where disclosure limits affect contestability or informed participation.
 </details>
 
 <details>
@@ -834,7 +834,7 @@ Trust must not be preserved through deception or suppression of truth. Where ten
   - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
   - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
-  - [Article XXI-A](core_04.020_rights_part_d.md#article-xxi-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+  - [Article XXIII-A](core_04.020_rights_part_d.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 - Read with: [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle); [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) where privacy collides with transparency, audit, safety, or other constitutional interests.
 </details>
 
@@ -986,7 +986,7 @@ A correction counts only if it is on the official record:
 
 - Upstream: [§12.1 Core Tradeoff Principles](#121-core-tradeoff-principles) (applies after the tradeoff stack is satisfied); [§16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role); [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency).
 - Read with: Constitutional Performance measurement family (*Avoidable Burden as constitutional measurement*); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** leg (burden that is not constitutionally required narrows [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)); **timeliness** leg (avoidable delay is avoidable burden); **oversight** and **accountability** legs (a burden claimed as constitutionally required must meet Subcore 3-C evidence and traceability, so it can be checked and challenged); [material stake](core_00.000_preamble.md#material-stake) scaling.
-- Downstream: [§15.5 Automation](core_02.040_stewardship_capacity_principles.md#155-automation) (*when automating a stewardship step is the default, and running independent steps in parallel*); [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (incentives must not reward unnecessary burden creation); [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
+- Downstream: [§15.5 Automation](core_02.040_stewardship_capacity_principles.md#155-automation) (*when automating a stewardship step is the default, and running independent steps in parallel*); [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (incentives must not reward unnecessary burden creation); [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship).
 </details>
 
 <details>
@@ -1063,8 +1063,8 @@ Where incentive structures act on stewards or operators, this section reinforces
     - [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights),
     - [Article XVII-B: Right to Redress and Remedy](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy),
     - [Article XX-B: Transparency, Auditability, and Contestability](core_04.020_rights_part_d.md#article-xx-b-transparency-auditability-and-contestability),
-    - [Article XXIII-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_e.md#article-xxiii-b-contestability-and-proportional-restriction-limits), and
-    - [Article XXIX-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxix-a-bounded-interpretive-mandate-and-public-reasons).
+    - [Article XXIV-B: Contestability and Proportional Restriction Limits](core_04.030_rights_part_e.md#article-xxiv-b-contestability-and-proportional-restriction-limits), and
+    - [Article XXX-A: Bounded Interpretive Mandate and Public Reasons](core_04.030_rights_part_e.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons).
 </details>
 
 <details>

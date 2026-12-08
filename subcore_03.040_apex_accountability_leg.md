@@ -70,7 +70,7 @@ Every system that affects sentients holds some power over them. Accountability i
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
-  - [Article XXIV](core_04.030_rights_part_e.md#article-xxiv-justice-after-verified-violation) (*Justice After Verified Violation*).
+  - [Article XXV](core_04.030_rights_part_e.md#article-xxv-justice-after-verified-violation) (*Justice After Verified Violation*).
 
 ### Accountability: Head Definition
 

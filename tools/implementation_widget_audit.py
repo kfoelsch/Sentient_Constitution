@@ -44,6 +44,8 @@ from pathlib import Path
 REGISTRY = "tools/architecture/implementation_map.json"
 SUMMARY = "Implementation (non-operative)"
 SUMMARY_LINE = f'<summary><strong><span style="color: #2563eb;">{SUMMARY}</span></strong></summary>'
+INLINE_PREFIX = '<strong><span style="color: #2563eb;">Implementation:</span></strong> '
+OLD_INLINE_PREFIX = "Implementation: "
 ID_RE = re.compile(r"^(CJS|CS|CI|CF)-(\d+)\.(\d+)(?: §(\d+(?:\.\d+)*))?$")
 SECTION_CITE_RE = re.compile(r"\b((?:CJS|CS|CI|CF)-\d+\.\d+) §(\d+(?:\.\d+)*)")
 HEADING_RE = re.compile(r"^#{1,6}\s+(.*?)\s*$")
@@ -95,7 +97,7 @@ def owner_info(root: Path, ident: str) -> dict | None:
 def render(infos: list[dict]) -> list[str]:
     entries = [f"[{info['title']}]({info['path']}#{info['anchor']})" for info in infos]
     if len(entries) == 1:
-        return [f"Implementation: {entries[0]}.", ""]
+        return [f"{INLINE_PREFIX}{entries[0]}.", ""]
     return ["<details>", SUMMARY_LINE, ""] + [f"- {entry}" for entry in entries] + ["", "</details>", "<br>", ""]
 
 
@@ -146,7 +148,7 @@ def prose_items(lines: list[str]) -> list[tuple[int, list[str]]]:
     for i, line in enumerate(lines):
         stripped = line.strip()
         depth += stripped.count("<details") - stripped.count("</details>")
-        if depth > 0 or line.startswith("Implementation: ["):
+        if depth > 0 or line.startswith((INLINE_PREFIX, "Implementation: [")):
             continue
         match = PROSE_LABEL_RE.match(line)
         if not match:
@@ -236,7 +238,7 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
             continue
         widgets, after = opening_stack(lines, hits[0])
         impl_widgets = [w for w in widgets if lines[w[0] + 1].strip() == SUMMARY_LINE]
-        inline = lines[after].startswith("Implementation: ") if after < len(lines) else False
+        inline = lines[after].startswith((INLINE_PREFIX, OLD_INLINE_PREFIX)) if after < len(lines) else False
         label = f"{name}: {heading}"
         # A link should land on the text it carries out: when the unit's Trace cites one section of a
         # file the registry lists whole, the registry names that section instead (move 1291).
@@ -250,8 +252,8 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
                 part = next(iter(cited[ident]))
                 findings.append(f"{label}: NAV-IMPL-SECTION-01: the Trace cites {ident} §{part} only; register the owner as '{ident} §{part}' so the link lands on that section")
         if write and not impl_widgets and not inline:
-            if len(infos) > 1 and widgets:
-                # One <br> only after the last widget: the new widget takes the stack's <br>.
+            if widgets:
+                # No <br> between stacked widgets and an Implementation widget or inline Implementation line.
                 last_end = widgets[-1][1]
                 tail = [x for x in lines[last_end + 1 : after] if x.strip() != "<br>"]
                 while tail and not tail[0].strip():
@@ -262,7 +264,7 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
             path.write_text("\n".join(lines), encoding="utf-8")
             widgets, after = opening_stack(lines, hits[0])
             impl_widgets = [w for w in widgets if lines[w[0] + 1].strip() == SUMMARY_LINE]
-            inline = lines[after].startswith("Implementation: ")
+            inline = lines[after].startswith((INLINE_PREFIX, OLD_INLINE_PREFIX)) if after < len(lines) else False
         one = len(infos) == 1
         if one:
             if impl_widgets:
@@ -271,6 +273,15 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
                 findings.append(f"{label}: NAV-IMPL-WIDGET-01: missing the inline 'Implementation:' line after the opening widgets")
             else:
                 claimed.setdefault(name, set()).add(after)
+                if not lines[after].startswith(INLINE_PREFIX):
+                    findings.append(
+                        f"{label}: NAV-IMPL-WIDGET-01: inline Implementation line must use the blue widget style "
+                        f"('{INLINE_PREFIX.strip()} ...')"
+                    )
+                if widgets and any(lines[k].strip() == "<br>" for k in range(widgets[-1][1] + 1, after)):
+                    findings.append(
+                        f"{label}: NAV-IMPL-WIDGET-01: remove <br> between the preceding widget and the inline Implementation line"
+                    )
                 entries = ENTRY_RE.findall(lines[after])
                 findings.extend(check_rows(label, entries, infos))
         else:
@@ -312,7 +323,7 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
         text = path.read_text(encoding="utf-8").split("\n")
         for number, line in enumerate(text):
             is_widget = line.strip() == SUMMARY_LINE
-            is_inline = line.startswith("Implementation: ")
+            is_inline = line.startswith((INLINE_PREFIX, OLD_INLINE_PREFIX))
             if not (is_widget or is_inline):
                 continue
             key = number - 1 if is_widget else number

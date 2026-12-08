@@ -40,7 +40,7 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
   - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
 - Chapter Four Articles:
-  - [Article XXIII-C](core_04.030_rights_part_e.md#article-xxiii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+  - [Article XXIV-C](core_04.030_rights_part_e.md#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 <a id="3-currentness-calculation"></a>
 ### 3. Currentness Calculation
@@ -176,7 +176,7 @@ The integration record must say, in plain view, for each clearance result:
 <a id="45-practice-licenses-and-practice-clearances"></a>
 #### 4.5 Practice Licenses and Practice Clearances
 
-Implementation: [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
 *In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer, and the body that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement ends at each review, within a practice review interval of at most three years for a license and five for a clearance, unless the Public Risk Office renews its finding.*
 
@@ -233,7 +233,7 @@ Implementation: [Practice License, Practice Clearance, and Joint Professional Pr
   - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
   - A learner may act under a supervisor who holds the license or clearance.
   - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
-  - A decision runs on the [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+  - A decision runs on the [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
   - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it (*Reviewed regularly* above). The review results are published.
 
 **Safeguards:**

@@ -65,7 +65,7 @@
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
   - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXII](core_04.020_rights_part_d.md#article-xxii-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
+  - [Article XXI](core_04.020_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom) (*Innovation, Experimentation, and Creative Freedom*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement

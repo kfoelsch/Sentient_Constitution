@@ -251,4 +251,4 @@ The office works with the other bodies as follows:
 
 **Previous file:** [subcore_07.080_public_tax_office.md](subcore_07.080_public_tax_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.100_public_research_evaluation_office.md](subcore_07.100_public_research_evaluation_office.md)

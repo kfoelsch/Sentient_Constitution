@@ -157,7 +157,7 @@ Lookup locators are not duties. [AI navigation guide](../ai_corpus/AI_NAVIGATION
 | Field | Pointer |
 |---|---|
 | **Owner text** | [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) |
-| **Next step** | Hold the system from going live until Chapter Eight certification (a pilot needs its own) grants it provisional or full certification, and open the contestable path when the outcome is published. For a system already operating, open or restore the path now and follow its Article XXXII-A Adoption Transition window, before any aligned claim. |
+| **Next step** | Hold the system from going live until Chapter Eight certification (a pilot needs its own) grants it provisional or full certification, and open the contestable path when the outcome is published. For a system already operating, open or restore the path now and follow its Article XXXIII-A Adoption Transition window, before any aligned claim. |
 | **Next-step class** | `require_systemic_evaluation_or_sac_path` |
 
 ---
@@ -289,7 +289,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.020
 
 | Field | Pointer |
 |---|---|
-| **Owner text** | [Article XXVII-A](../core_04.030_rights_part_e.md#article-xxvii-a-proportional-comprehensibility-right) |
+| **Owner text** | [Article XXVIII-A](../core_04.030_rights_part_e.md#article-xxviii-a-proportional-comprehensibility-right) |
 | **Next step** | Point at the existing card or the named home now. Do not send the reader on a scavenger hunt. |
 | **Next-step class** | `point_to_named_home_or_existing_card` |
 
@@ -336,7 +336,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.020
 
 | Field | Pointer |
 |---|---|
-| **Owner text** | [Article XXX-C](../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) |
+| **Owner text** | [Article XXXI-C](../core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) |
 | **Next step** | Apply the Chapter Twenty-Three §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window. |
 | **Next-step class** | `apply_tier_clock_then_existing_card` |
 
@@ -364,4 +364,4 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.020
 
 **Status:** Process support — **not** binding. This index **cannot narrow core text**. Machine-readable file: [`steward_owner_clock_index.json`](steward_owner_clock_index.json) (schema: [`schemas/steward_owner_clock_index.schema.json`](schemas/steward_owner_clock_index.schema.json)). Pinned to the same corpus edition as these pointers.
 
-Numeric home for published tier outer bounds remains [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) / [Article XXX-C](../core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor). Emergency restore-challenge **reuses** those bounds ([Chapter Seventeen §5.1 Emergency measures and continuation burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); it does not create a slower clock.
+Numeric home for published tier outer bounds remains [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) / [Article XXXI-C](../core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor). Emergency restore-challenge **reuses** those bounds ([Chapter Seventeen §5.1 Emergency measures and continuation burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); it does not create a slower clock.

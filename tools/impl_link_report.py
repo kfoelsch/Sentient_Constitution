@@ -75,7 +75,7 @@ def implementation_lines(lines: list[str]) -> list[str]:
             inside = True
         elif raw.strip() == "</details>":
             inside = False
-        if inside or raw.startswith("Implementation: "):
+        if inside or raw.startswith(('<strong><span style="color: #2563eb;">Implementation:</span></strong>', "Implementation: ")):
             out.append(raw)
     return out
 

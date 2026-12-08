@@ -43,7 +43,7 @@ SPACER_RE = re.compile(r"^(?:<br\s*/?>|---+|\*\*\*+|<!--.*-->)$")
 OWNER_RE = re.compile(r"\bis the constitutional owner of\b|^This file is the [\w\s-]*\b(?:home|implementation text) for\b")
 # Inline one-item forms of opening-stack widgets: the single-definition O/M/A/C
 # line and the single-owner Implementation line (NAV-IMPL-WIDGET-01).
-STACK_LINE_RE = re.compile(r"^(?:<strong><span[^>]*>Definition:</span></strong>|Implementation: \[|Core home: )")
+STACK_LINE_RE = re.compile(r"^(?:<strong><span[^>]*>(?:Definition|Implementation):</span></strong>|Implementation: \[|Core home: )")
 
 
 @dataclass(frozen=True)

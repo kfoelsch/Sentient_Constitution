@@ -24,10 +24,10 @@ class SemanticRuleGuardTests(unittest.TestCase):
             "V": "Resource Allocation, Dependencies, and Ecosystem Funding",
             "VI": "Equal Basic Rights",
             "XIX": "System Lifecycle, Environments, and Reversibility",
-            "XXIII": "Standing and Participation Status",
-            "XXVII": "Comprehensibility and Complexity Stewardship",
-            "XXVIII": "Root Cause Analysis and Adaptive Response",
-            "XXIV": "Justice After Verified Violation",
+            "XXIV": "Standing and Participation Status",
+            "XXVIII": "Comprehensibility and Complexity Stewardship",
+            "XXIX": "Root Cause Analysis and Adaptive Response",
+            "XXV": "Justice After Verified Violation",
         }
 
     def test_shipped_rules_match_the_live_corpus(self) -> None:

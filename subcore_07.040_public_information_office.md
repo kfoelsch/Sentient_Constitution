@@ -27,6 +27,7 @@
 - The [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) keeps the electorate roll. A census is a statistical count, not that roll.
 - The [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records incidents, injuries, near misses, and outcomes, and publishes safety statistics. It is a separate Independent Body, and neither office passes the other identifiable data. This office may use its published safety statistics.
 - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches and warns of risks to others. It is a separate Independent Body: the two offices share no decision-makers or funding, neither directs the other, and this office does not pass it personal data collected for statistics, research, or the census. It may use this office's published statistics, and its past warnings are scored against this office's outcome data.
+- The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims using this office's nine-rung confidence ladder (§4.2 *The Confidence Ladder*), commissions independent replications, and keeps the public replication, null-result, and correction registry. Neither office directs the other, and this office does not pass it personal data collected for statistics, research, or the census.
 
 **Chapter scope:** The office:
 
@@ -57,7 +58,8 @@ The Constitution must be judged by what happens in the world, not only by what i
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): evidence about conditions and change helps sentients pursue flourishing and continuity;
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
-  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+  - [Article XVIII](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) and [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
@@ -105,7 +107,7 @@ The office includes the program's results, material gaps, and changes in its yea
 
 The office maintains and publishes a **confidence ladder**, numbered 1 (weakest) to 9 (strongest). It rates each substantive figure or finding it publishes against the specific claim, population, place, period, and conditions stated with it. The rating describes confidence in the evidence for that claim; it is not a probability that the claim is true, a measure of its importance, or a decision about a right. When a publication reports someone else's unrated claim, the office identifies the source and says that it is not rated; it does not present it as its own finding.
 
-The ladder considers three dimensions together: **confirmation**, meaning the amount and independence of evidence; **quality**, meaning the suitability, execution, coverage, and review of the methods; and **statistical strength**, meaning precision and other evidence suited to the claim. Higher rungs call for stronger evidence across all three, assessed by the rules for the type of finding. An impressive result on one dimension cannot erase a material weakness in another.
+The ladder considers three dimensions together: **confirmation**, meaning the amount and independence of evidence; **quality**, meaning the suitability, execution, coverage, and review of the methods; and **statistical strength**, meaning precision and other evidence suited to the claim. Higher rungs call for stronger evidence across all three, assessed by the rules for the type of finding. An impressive result on one dimension cannot erase a material weakness in another. Meeting the publication, evidence, replication, and correction standards of [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) is how scientific and scholarly evidence earns higher rungs; early, exploratory, or preliminary work belongs on lower rungs rather than being treated as a violation.
 
 | Rung | Name | What the evidence shows |
 |---:|---|---|

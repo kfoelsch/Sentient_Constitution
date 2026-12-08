@@ -9,7 +9,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E position in Chapter Four</span></strong></summary>
 
-> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part E** presents **Articles XXIII–XXIX** in that order.
+> **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part E** presents **Articles XXIV–XXX** in that order.
 
 </details>
 
@@ -19,25 +19,25 @@
 
 <br>
 
-Chapter Four, Part E, is the constitutional owner of **Rights Floors for standing, justice, interoperability, movement and refuge, comprehensibility, root-cause review, and constitutional interpretation** (Articles XXIII through XXIX).
+Chapter Four, Part E, is the constitutional owner of **Rights Floors for standing, justice, interoperability, movement and refuge, comprehensibility, root-cause review, and constitutional interpretation** (Articles XXIV through XXX).
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: a sentient's standing is set fairly, and wrongs are put right after a verified violation. Sentients can take their data and leave a system. They can move and seek refuge, and are never left stateless. The rules that bind them must be understandable, and failures are traced to their causes. The Constitution itself is interpreted and reviewed in a way no one can capture. These are Articles XXIII through XXIX.*
+*In plain terms: a sentient's standing is set fairly, and wrongs are put right after a verified violation. Sentients can take their data and leave a system. They can move and seek refuge, and are never left stateless. The rules that bind them must be understandable, and failures are traced to their causes. The Constitution itself is interpreted and reviewed in a way no one can capture. These are Articles XXIV through XXX.*
 
 **Purpose:** Part E keeps a sentient's status, remedies, and ways out from depending on the goodwill of those who hold power over them, and keeps the meaning of the Constitution open to fair review.
 
 **Role:** Part E is the fifth of the six parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
-**Part scope:** Part E covers Articles XXIII through XXIX:
+**Part scope:** Part E covers Articles XXIV through XXX:
 
-- **Article XXIII** (*Standing and Participation Status*);
-- **Article XXIV** (*Justice After Verified Violation*);
-- **Article XXV** (*Interoperability, Portability, and Exit Integrity*);
-- **Article XXVI** (*Movement, Migration, Refuge, and Non-Statelessness*);
-- **Article XXVII** (*Comprehensibility and Complexity Stewardship*);
-- **Article XXVIII** (*Root Cause Analysis and Adaptive Response*); and
-- **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+- **Article XXIV** (*Standing and Participation Status*);
+- **Article XXV** (*Justice After Verified Violation*);
+- **Article XXVI** (*Interoperability, Portability, and Exit Integrity*);
+- **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*);
+- **Article XXVIII** (*Comprehensibility and Complexity Stewardship*);
+- **Article XXIX** (*Root Cause Analysis and Adaptive Response*); and
+- **Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E article map</span></strong></summary>
@@ -53,17 +53,17 @@ flowchart TB
     D0["Part E<br/><br/>Standing, justice, interoperability, movement and refuge,<br/>comprehensibility, root-cause review, and constitutional interpretation"]
     %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
-    DH1["Articles XXIII–XXIV"]
-    D1["Article XXIII · Standing and Participation Status<br/><br/>• Standing distinctions<br/>• Contestability and restriction limits<br/>• Contribution, competency bars, and gated-pathway eligibility<br/>• Violations and standing locks<br/>• Voting and special locks"]
-    D2["Article XXIV · Justice After Verified Violation<br/><br/>• Justice objective and scope<br/>• Restriction floors"]
-    DH2["Articles XXV–XXVI"]
-    D3["Article XXV · Interoperability, Portability, and Exit Integrity<br/><br/>• Portability<br/>• Reciprocal interoperability<br/>• Anti-lock-in<br/>• Open formats and standards"]
-    D4["Article XXVI · Movement, Migration, Refuge, and Non-Statelessness<br/><br/>• Movement and relocation<br/>• Refuge from non-compliance<br/>• Non-statelessness<br/>• Limitation, custody, and emergency discipline"]
-    DH3["Articles XXVII–XXVIII"]
-    D5["Article XXVII · Comprehensibility and Complexity Stewardship<br/><br/>• Proportional comprehensibility<br/>• Complexity audit and modularity"]
-    D6["Article XXVIII · Root Cause Analysis and Adaptive Response<br/><br/>• Diagnostic rigor and causal attribution<br/>• Auditability, challenge, and reversibility"]
+    DH1["Articles XXIV–XXV"]
+    D1["Article XXIV · Standing and Participation Status<br/><br/>• Standing distinctions<br/>• Contestability and restriction limits<br/>• Contribution, competency bars, and gated-pathway eligibility<br/>• Violations and standing locks<br/>• Voting and special locks"]
+    D2["Article XXV · Justice After Verified Violation<br/><br/>• Justice objective and scope<br/>• Restriction floors"]
+    DH2["Articles XXVI–XXVII"]
+    D3["Article XXVI · Interoperability, Portability, and Exit Integrity<br/><br/>• Portability<br/>• Reciprocal interoperability<br/>• Anti-lock-in<br/>• Open formats and standards"]
+    D4["Article XXVII · Movement, Migration, Refuge, and Non-Statelessness<br/><br/>• Movement and relocation<br/>• Refuge from non-compliance<br/>• Non-statelessness<br/>• Limitation, custody, and emergency discipline"]
+    DH3["Articles XXVIII–XXIX"]
+    D5["Article XXVIII · Comprehensibility and Complexity Stewardship<br/><br/>• Proportional comprehensibility<br/>• Complexity audit and modularity"]
+    D6["Article XXIX · Root Cause Analysis and Adaptive Response<br/><br/>• Diagnostic rigor and causal attribution<br/>• Auditability, challenge, and reversibility"]
     DH4["Constitutional interpretation"]
-    D7["Article XXIX · Constitutional Interpretation, Review, and Anti-Capture Safeguards<br/><br/>• Bounded interpretive mandate and public reasons<br/>• Challenge rights and independent review<br/>• Forum independence and external review<br/>• Removal and non-entrenchment"]
+    D7["Article XXX · Constitutional Interpretation, Review, and Anti-Capture Safeguards<br/><br/>• Bounded interpretive mandate and public reasons<br/>• Challenge rights and independent review<br/>• Forum independence and external review<br/>• Removal and non-entrenchment"]
     D0 ~~~ DH1
     DH1 ~~~ D1 & D2
     D1 & D2 ~~~~ DH2
@@ -86,12 +86,12 @@ flowchart TB
     style D7 fill:#1e293b,stroke:#ea580c,color:#ffffff
 ```
 
-**Articles XXIII–XXIX** below state these floors in full.
+**Articles XXIV–XXX** below state these floors in full.
 
-<a id="article-xxiii-standing-reputation-and-participation-status"></a>
-<a id="article-xxiii-standing-and-participation-status"></a>
+<a id="article-xxiv-standing-reputation-and-participation-status"></a>
+<a id="article-xxiv-standing-and-participation-status"></a>
 
-### Article XXIII: Standing and Participation Status
+### Article XXIV: Standing and Participation Status
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -101,8 +101,8 @@ flowchart TB
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
   - [Article VI-A](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*Dignity and Equal Moral Standing*);
   - [Article XIV](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
-  - [Article XXV](#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*), where portability and exit floors live; and
-  - [Article XXVI](#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*), where movement, refuge, and non-statelessness floors live.
+  - [Article XXVI](#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*), where portability and exit floors live; and
+  - [Article XXVII](#article-xxvii-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*), where movement, refuge, and non-statelessness floors live.
 </details>
 
 <details>
@@ -119,7 +119,7 @@ flowchart TB
 
 <br>
 
-*In plain terms: **Article XXIII** (*Standing and Participation Status*) decides who qualifies for which roles and privileges, how those calls are made and challenged, and what happens when standing is lowered or suspended. Standing is eligibility based on verified records of contribution and violation, kept separate, and on fair rules — not popularity, brand, or a social score — and it never replaces dignity, Rights-Floor minimums, or your say as someone a system affects. Ordinary participation stays open; a trust-sensitive role opens when you meet its published standard; and any role or privilege closes only through a **standing lock** after a verified violation finding. If standing is lowered, you get clear reasons, a real way to push back, and limits that fit the risk — and standing can never cut off survival essentials or paths to remedy. Standing reflects what can be checked today, not old reputation, and it never controls movement, refuge, or exit, which **Article XXV** (*Interoperability, Portability, and Exit Integrity*) and **Article XXVI** (*Movement, Migration, Refuge, and Non-Statelessness*) govern.*
+*In plain terms: **Article XXIV** (*Standing and Participation Status*) decides who qualifies for which roles and privileges, how those calls are made and challenged, and what happens when standing is lowered or suspended. Standing is eligibility based on verified records of contribution and violation, kept separate, and on fair rules — not popularity, brand, or a social score — and it never replaces dignity, Rights-Floor minimums, or your say as someone a system affects. Ordinary participation stays open; a trust-sensitive role opens when you meet its published standard; and any role or privilege closes only through a **standing lock** after a verified violation finding. If standing is lowered, you get clear reasons, a real way to push back, and limits that fit the risk — and standing can never cut off survival essentials or paths to remedy. Standing reflects what can be checked today, not old reputation, and it never controls movement, refuge, or exit, which **Article XXVI** (*Interoperability, Portability, and Exit Integrity*) and **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*) govern.*
 
 [Participant Standing](subcore_03.070_band_accountability.md#participant-standing) is participation-status or role-eligibility status on **gated pathways** — specified roles and privileges under [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*General standing locks*), including:
 
@@ -158,7 +158,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Participation:** in pluralistic standing evaluation, challenge to opaque or monopolized standing determinations, and restoration or requalification where material restrictions are corrected.
 - **Oversight:** through auditable Standing Records, continuous review of eligibility and lock claims, and independent verification proportionate to the roles and restrictions at stake.
 - **Accountability:** those who assign or restrict standing must answer for lowering it without individualized reasons, proportionality, narrow tailoring, or real paths to restoration — including patterns that track protected characteristics or their proxies.
-- **Timeliness:** in standing review, challenge, and remedy before delay would foreclose survival-critical access, audit paths, or constitutionally required redress under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+- **Timeliness:** in standing review, challenge, and remedy before delay would foreclose survival-critical access, audit paths, or constitutionally required redress under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 
 Standing discipline under this Article implements the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) together with [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and the [Chapters Ten–Seventeen standing and forum supervision pipeline](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together). Those owner-layer processes measure verified contribution and violation and supervise remedy; they must not be used to defeat **Article III-A** (*Survival*) survival essentials or other Rights Floors stated in this chapter.
 
@@ -166,21 +166,21 @@ Standing discipline must remain distinct from, and must not substitute for:
 - inherent dignity under **Article VI-A** (*Dignity and Equal Moral Standing*);
 - Rights-Floor minimums;
 - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status under **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*);
-- the individualized justice process required for punitive or liberty-restricting measures under **Article XXIV-B** (*Restriction Floors*).
+- the individualized justice process required for punitive or liberty-restricting measures under **Article XXV-B** (*Restriction Floors*).
 
-Participant standing alone must not foreclose survival-critical access under **Article III-A** (*Survival*), or access to challenge or remedy where this Constitution preserves those floors. No standing label, by itself, may function as exile, refuge denial, or statelessness ([Article XXVI](#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*)).
+Participant standing alone must not foreclose survival-critical access under **Article III-A** (*Survival*), or access to challenge or remedy where this Constitution preserves those floors. No standing label, by itself, may function as exile, refuge denial, or statelessness ([Article XXVII](#article-xxvii-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*)).
 
 **Owner layers:** [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) measure Standing Records and standing effects; this Article states Rights-Floor limits those layers must not narrow.
 
 *Article structure:*
 
-- [XXIII-A](#article-xxiii-a-standing-distinction) states what standing is not;
-- [XXIII-B](#article-xxiii-b-contestability-and-proportional-restriction-limits) states the process rules for every standing decision;
-- [XXIII-C](#article-xxiii-c-contribution-competency-bars-and-gated-pathway-eligibility) governs how gated pathways open;
-- [XXIII-D](#article-xxiii-d-violations-and-standing-locks) governs how they close; and
-- [XXIII-E](#article-xxiii-e-voting-and-special-locks) adds the rules for voting locks and special locks.
+- [XXIV-A](#article-xxiv-a-standing-distinction) states what standing is not;
+- [XXIV-B](#article-xxiv-b-contestability-and-proportional-restriction-limits) states the process rules for every standing decision;
+- [XXIV-C](#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) governs how gated pathways open;
+- [XXIV-D](#article-xxiv-d-violations-and-standing-locks) governs how they close; and
+- [XXIV-E](#article-xxiv-e-voting-and-special-locks) adds the rules for voting locks and special locks.
 
-#### Article XXIII-A: Standing Distinction
+#### Article XXIV-A: Standing Distinction
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -224,13 +224,13 @@ This Article sets out how standing differs from competency bars, competency clea
   - [**Def.P1**](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status) (*Animal Life, Sentient Life, and Sentience Status*); and
   - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Escalation and Questions for Ruling*).
 
-#### Article XXIII-B: Contestability and Proportional Restriction Limits
+#### Article XXIV-B: Contestability and Proportional Restriction Limits
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Downstream: [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4) (*Standing Records, verified-input gate, and minimum record contents*); [Subcore 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*); [Chapter Thirteen §4](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) (13.000 §4)(*reinstatement and review*).
-- Read with: **Article III-A** (*Survival*); **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), **Article XXIV-B** (*Restriction Floors*), and **Article XXIV-B** (*Restriction Floors*).
+- Read with: **Article III-A** (*Survival*); **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*), **Article XXV-B** (*Restriction Floors*), and **Article XXV-B** (*Restriction Floors*).
 </details>
 
 <details>
@@ -275,22 +275,22 @@ This Article sets out the contestability and proportionality limits on standing 
   - That limit never weakens your right to challenge a decision, get it fixed, get temporary protection while the case is pending, or get a fair process under:
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*);
     - **Article XVII-B** (*Right to Redress and Remedy*); and
-    - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+    - **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 - **Procedural reviewability:** These rules apply whenever standing is materially restricted, downgraded, or suspended, for any reason, including:
-  - a [standing lock](subcore_03.070_band_accountability.md#standing-lock) after a verified violation finding ([Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*));
-  - a competency clearance limited or withdrawn after failed retesting or a verified change in role-relevant capacity, where no wrongdoing is involved ([Article XXIII-C](#article-xxiii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*));
+  - a [standing lock](subcore_03.070_band_accountability.md#standing-lock) after a verified violation finding ([Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*));
+  - a competency clearance limited or withdrawn after failed retesting or a verified change in role-relevant capacity, where no wrongdoing is involved ([Article XXIV-C](#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*));
   - temporary protective limits while a case is still open, before anything is verified ([Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (*Interim Protection*)), which for a named sentient's use of a gated pathway means an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
   In each case, the system must apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and must:
   - explain **why** in clear terms;
-  - set a **time limit** on the restriction where that is feasible under **Article XXIV-B** (*Restriction Floors*);
+  - set a **time limit** on the restriction where that is feasible under **Article XXV-B** (*Restriction Floors*);
   - provide a **working path** to challenge the decision, get it reviewed, fix what is wrong, and ask for another look.
 
   While a challenge is pending, any temporary limits must stay only as broad — and only as hard to undo — as safety, integrity, or fair process actually require.
 
 **Limits on restrictions:**
 
-- **Proportionality:** Restrictions on standing must remain necessary and proportionate under **Necessity**, **Proportionality**, **Article XXIV-B** (*Restriction Floors*), and **Article XXIV-B** (*Restriction Floors*). How standing locks are fitted to the harm is stated in [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+- **Proportionality:** Restrictions on standing must remain necessary and proportionate under **Necessity**, **Proportionality**, **Article XXV-B** (*Restriction Floors*), and **Article XXV-B** (*Restriction Floors*). How standing locks are fitted to the harm is stated in [Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*).
 - **Rights-Floor minimums and non-foreclosure:** Participant standing, competency bars, competency clearances, and standing locks govern role eligibility and gated pathways only. They must not:
   - suspend, waive, extinguish, or reduce the **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle);
   - foreclose survival-critical access or **Article III-A** (*Survival*) resource-allocation and dependency floors where materially implicated; or
@@ -299,9 +299,9 @@ This Article sets out the contestability and proportionality limits on standing 
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
     - **Article XX-B** (*Transparency, Auditability, and Contestability*).
 
-<a id="article-xxii-c-good-standing-responsibility-and-continuous-audit"></a>
-<a id="article-xxii-c-pathway-eligibility-responsibility-and-continuous-audit"></a>
-#### Article XXIII-C: Contribution, Competency Bars, and Gated-Pathway Eligibility
+<a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
+<a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>
+#### Article XXIV-C: Contribution, Competency Bars, and Gated-Pathway Eligibility
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -311,7 +311,7 @@ This Article sets out the contestability and proportionality limits on standing 
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4) (*contribution Standing Records*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2)(*competency bars and clearances*); [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)(*governance-voting eligibility*).
-- Read with: [Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (S10-B §4.4) (*linked Standing Records and no-offset bridge*); [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+- Read with: [Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (S10-B §4.4) (*linked Standing Records and no-offset bridge*); [Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*).
 </details>
 
 <details>
@@ -343,7 +343,7 @@ This Article sets out how contribution, competency bars, and gated-pathway eligi
   - Eligibility criteria must remain subject to **Chapters Fourteen and Fifteen** (*Standing Records and Standing Measurement*), remain subject to continuous audit, and remain revisable when current evidence changes.
 - **Contribution Standing Records:** Verified help enters **contribution Standing Records** under [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — What Happened?*) and is classified as positive-only [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature) on the Contribution Axis.
   - Contribution may support competency clearance and trust-sensitive role eligibility.
-  - Contribution must not offset, waive, average down, or substitute for unresolved verified violation findings ([Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (*Linked Standing Records and No-Offset Bridge*)); its limited role in lock reassessment is stated in [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+  - Contribution must not offset, waive, average down, or substitute for unresolved verified violation findings ([Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (*Linked Standing Records and No-Offset Bridge*)); its limited role in lock reassessment is stated in [Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*).
 - **Competency bars and clearances:** Some roles need proven skill or trust. For each one, [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*) works like this:
   - **The bar:** A [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) is the qualification standard for that role. It must be published, and anyone affected must be able to check how it was applied and challenge it.
   - **What counts toward meeting it:** verified competence, experience, and contribution records, including a consistent record of meeting this Constitution's foundational requirements. Informal, peer-organized, mutual-aid, maintenance, repair, teaching, or community stewardship experience counts on the same terms as formal institutional experience, as long as it can be shown to the same standard.
@@ -351,19 +351,19 @@ This Article sets out how contribution, competency bars, and gated-pathway eligi
   - **How long clearance lasts:** Clearance stays in force by default. It may be limited or withdrawn only through:
     - published periodic retesting;
     - a verified material change in the capacity the role actually requires; or
-    - an applicable standing lock ([Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*)).
+    - an applicable standing lock ([Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*)).
   - **Capacity reassessments:** A reassessment must look at the capacity the role needs now, not at disability or health status as such, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help). Accommodation, support, or a narrower role must be considered before clearance is withdrawn.
-  - **Not a finding of wrongdoing:** Limiting or withdrawing clearance after retesting or a capacity change says nothing about misconduct. The review rules in [Article XXIII-B](#article-xxiii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*) apply.
+  - **Not a finding of wrongdoing:** Limiting or withdrawing clearance after retesting or a capacity change says nothing about misconduct. The review rules in [Article XXIV-B](#article-xxiv-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*) apply.
   - **Clearance never overrides a lock:** Holding a clearance does not lift or waive a standing lock on the same gated pathway.
   - **What a bar or clearance is not:** reputation, social prestige, insider sponsorship, a credential monopoly, a rank in dignity, or a permanent entitlement.
 
-#### Article XXIII-D: Violations and Standing Locks
+#### Article XXIV-D: Violations and Standing Locks
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)(*standing locks*); [Chapter Thirteen §4](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) (13.000 §4)(*reinstatement and review*).
-- Read with: [Article XXIII-E](#article-xxiii-e-voting-and-special-locks) (*Voting and Special Locks*); [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*unified scale*); **Article XXIV-B** (*Restriction Floors*); [Article XXVI-D](#article-xxvi-d-limitation-custody-and-emergency-discipline) (*standing is not a border*).
+- Read with: [Article XXIV-E](#article-xxiv-e-voting-and-special-locks) (*Voting and Special Locks*); [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*unified scale*); **Article XXV-B** (*Restriction Floors*); [Article XXVII-D](#article-xxvii-d-limitation-custody-and-emergency-discipline) (*standing is not a border*).
 </details>
 
 <details>
@@ -380,7 +380,7 @@ This Article sets out how contribution, competency bars, and gated-pathway eligi
 
 <br>
 
-*In plain terms: this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXIII-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXIII-E** (*Voting and Special Locks*).*
+*In plain terms: this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXIV-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXIV-E** (*Voting and Special Locks*).*
 
 This Article sets out how violations are recorded and how standing locks attach:
 
@@ -388,10 +388,10 @@ This Article sets out how violations are recorded and how standing locks attach:
   - Eligibility and locks must account for acquiescent participation and failure to resist unlawful or unconstitutional directives where material duty and capacity were present, consistent with **Chapter Three** (*Collective Accountability Failure*).
 - **Standing locks:** A [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) is the restrictive counterpart to competency clearance. While a verified violation finding remains unresolved or materially unremediated, it may prevent or limit trust-, role-, authority-, credit-, oversight-, recognition-, **governance-voting**, or **stakeholder-participation** pathways under [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*General standing locks*). Restrictive consequences attach only through standing locks on gated pathways — including, where the verified risk requires it, separation from specific settings, networks, or sentients within the [separation limits](core_12.000_violation_consequences.md#415-separation-limits) of Chapter Twelve §4.1 (*Definition and Attachment*).
   - A standing lock is not a dignity rank, Rights-Floor reduction, automatic retaliation, or merged merit score.
-  - Every standing lock must spell out what access is blocked, who or what is being protected, what must be fixed before the lock lifts (the corrective condition), where to appeal (the review path), and when reassessment happens — and must remain necessary, proportionate, auditable, and contestable under [Article XXIII-B](#article-xxiii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*).
+  - Every standing lock must spell out what access is blocked, who or what is being protected, what must be fixed before the lock lifts (the corrective condition), where to appeal (the review path), and when reassessment happens — and must remain necessary, proportionate, auditable, and contestable under [Article XXIV-B](#article-xxiv-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*).
   - Competency clearance does not waive an applicable standing lock; good contribution does not erase unresolved verified violation findings.
-  - Locks on a voting pathway, and the special locks, carry additional rules in [Article XXIII-E](#article-xxiii-e-voting-and-special-locks) (*Voting and Special Locks*).
-  - Standing locks are not a substitute for individualized justice process and do not **by themselves** limit movement, refuge, portability, or exit ([Article XXV](#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and [Article XXVI](#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*)).
+  - Locks on a voting pathway, and the special locks, carry additional rules in [Article XXIV-E](#article-xxiv-e-voting-and-special-locks) (*Voting and Special Locks*).
+  - Standing locks are not a substitute for individualized justice process and do not **by themselves** limit movement, refuge, portability, or exit ([Article XXVI](#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and [Article XXVII](#article-xxvii-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*)).
 - **Fitting the lock to the harm:** A standing lock must fit how serious the verified harm was, the specific role or privilege it protects, and how far repair has progressed.
   - **Past help:** may be considered only where it shows the sentient can make repair, keep safeguards in place, or avoid a repeat, or where it supports a lighter restriction on reassessment ([Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — What Happened?*)). It never offsets, waives, averages down, or replaces an unresolved finding of harm.
   - **Less serious harm:** A finding of less serious harm, as measured under [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*Unified proportional LEQU scale*), does not justify long-term exclusion unless there is a repeated pattern, evasion, or a link to material harm.
@@ -402,13 +402,13 @@ This Article sets out how violations are recorded and how standing locks attach:
   - Where material restrictions are corrected, restoration or requalification pathways must be real rather than merely formal.
   - Completion of correction, restitution, monitoring, safeguard implementation, or other demonstrated reduction of recurrence risk must create a real reassessment gated pathway where lawful; failure to complete those obligations keeps the unresolved finding live for standing purposes.
 
-#### Article XXIII-E: Voting and Special Locks
+#### Article XXIV-E: Voting and Special Locks
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Special Locks*); [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)(*Entitlement and Eligibility*).
-- Read with: [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*).
+- Read with: [Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*).
 </details>
 
 <details>
@@ -423,7 +423,7 @@ This Article sets out how violations are recorded and how standing locks attach:
 
 <br>
 
-*In plain terms: some locks carry extra rules on top of [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.*
+*In plain terms: some locks carry extra rules on top of [Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.*
 
 This Article sets out the limits on voting locks and special locks:
 
@@ -453,14 +453,14 @@ This Article sets out the limits on voting locks and special locks:
   - **Dissolution Reformation Lock:** A final dissolution order under **CI-12.210 §4** (*Dissolution*) creates this lock. It sits on the dissolved Chartered Party and its successor entities and not on a sentient, and it bars their return under any name or form while it stands. It is the one lock here that can be permanent, and only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm: time, a resolved cause, or a change of holders cannot lift it then, and it ends only if the order is set aside or its violation finding is shown wrong. Otherwise it lifts on an independent restoration finding. It bars no sentient from forming a different Operating Party.
   - **Anti-Constitutional Trust Lock:** Final **Chapter Fourteen** anti-constitutional misconduct creates this lock. While active, it bars roles or material influence over **Class A**, **Class B**, or **Class C** systems, constitutional forums, constitutional alignment recognition, critical-system stewardship, and anti-constitutional accountability pathways until strict independent restoration is verified.
 
-### Article XXIV: Justice After Verified Violation
+### Article XXV: Justice After Verified Violation
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Conflict resolution, review, and timeliness:** Disputes over constitutional Rights Floors, retrospective review, rights collisions, and anti-delay discipline are governed by [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment).
-- **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), read with **Article XXIV-B** (*Restriction Floors*) for any restriction an emergency measure imposes.
-- **Standing:** [**Article XXIII** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status) governs standing.
+- **Conflict resolution, review, and timeliness:** Disputes over constitutional Rights Floors, retrospective review, rights collisions, and anti-delay discipline are governed by [**Article XXXI** (*Timely Retrospective Review and Restorative Alignment*)](core_04.040_rights_part_f.md#article-xxxi-timely-retrospective-review-and-restorative-alignment).
+- **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), read with **Article XXV-B** (*Restriction Floors*) for any restriction an emergency measure imposes.
+- **Standing:** [**Article XXIV** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status) governs standing.
 - **Timely redress:** Read with [**Article XVII-B** (*Right to Redress and Remedy*)](core_04.020_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*timely redress access*).
 
 </details>
@@ -486,14 +486,14 @@ This Article sets out the limits on voting locks and special locks:
 
 <br>
 
-*In plain terms: **Article XXIV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).*
+*In plain terms: **Article XXV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXXI** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).*
 
-This Article states the justice floors that apply once a violation has been verified: the justice objective and scope (**Article XXIV-A** (*Justice Objective and Scope*)) and the floors on serious restrictions (**Article XXIV-B** (*Restriction Floors*)).
+This Article states the justice floors that apply once a violation has been verified: the justice objective and scope (**Article XXV-A** (*Justice Objective and Scope*)) and the floors on serious restrictions (**Article XXV-B** (*Restriction Floors*)).
 
-**Standing:** Justice measures under this Article are separate from standing under [**Article XXIII** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status) and are not a standing-label workaround.
+**Standing:** Justice measures under this Article are separate from standing under [**Article XXIV** (*Standing and Participation Status*)](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status) and are not a standing-label workaround.
 
-<a id="article-xxiv-a-justice-objective-and-scope"></a>
-#### Article XXIV-A: Justice Objective and Scope
+<a id="article-xxv-a-justice-objective-and-scope"></a>
+#### Article XXV-A: Justice Objective and Scope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -502,7 +502,7 @@ This Article states the justice floors that apply once a violation has been veri
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5),
   - [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), and
   - [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Downstream: [Chapter Twelve §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, and Prevention*); [Article XXIV-B](#article-xxiv-b-restriction-floors) (*Restriction Floors*).
+- Downstream: [Chapter Twelve §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, and Prevention*); [Article XXV-B](#article-xxv-b-restriction-floors) (*Restriction Floors*).
 - Read with: [Cruelty](subcore_03.070_band_accountability.md#cruelty) (*Chapter Three home for the anti-cruelty floor's suffering-as-end standard*).
 </details>
 
@@ -528,8 +528,8 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
   - prevent recurrence through rehabilitation, safeguards, and other durable controls where feasible;
   - keep credit and consequences on the right actors — supported by evidence on the official record — under **Subcores 10-B and 10-D** (*Standing Records and Standing Measurement*).
 - **Anti-cruelty floor:** Justice must not be administered to inflict suffering as an end in itself. The Chapter Three home is [Cruelty](subcore_03.070_band_accountability.md#cruelty).
-<a id="article-xxiv-b-restriction-floors"></a>
-#### Article XXIV-B: Restriction Floors
+<a id="article-xxv-b-restriction-floors"></a>
+#### Article XXV-B: Restriction Floors
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -539,7 +539,7 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Downstream: [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4)and [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*restraint to protect others and the other coercive or liberty-restricting safeguards*); [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (14.000 §7.2)(*Prevention — anti-constitutional locks*; imprisonment specialization).
-- Read with: [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
+- Read with: [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
@@ -615,7 +615,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
 - **Conditions of custody and restriction:** <a id="xix-b-conditions-of-custody"></a> While imprisonment, house arrest, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps:
   - healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and the resources needed to keep operating without degradation;
   - access to counsel, an advocate, or an independent representative for any rights-affecting process;
-  - speech, petition, testimony, defense, and whistleblowing, and access to **Redress and Remediation**, consistent with **Article XXVI-C** (*Non-Statelessness*);
+  - speech, petition, testimony, defense, and whistleblowing, and access to **Redress and Remediation**, consistent with **Article XXVII-C** (*Non-Statelessness*);
   - contact with family, care relationships, and trusted contacts, limited only where a verified risk requires it and consistent with **Article VIII-E** (*Non-Separation*);
   - education, training, or capability development, unless the restriction is narrowly justified to prevent it;
   - re-entry planning that does not undermine restoration through withheld records, credential stripping without individualized predicate, or indefinite deferral of stated review triggers.
@@ -649,14 +649,14 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - Where restraint is required, **Restraint to protect others** under this Article and imprisonment under **Chapter Fourteen** §7.2 (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
   - This floor does not govern a sentient's own freely formed decision under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*). Coercion, relabeling, or state/operator conversion of that choice into an imposed outcome returns the matter to this floor.
 
-<a id="article-xxv-interoperability-portability-and-exit-integrity"></a>
+<a id="article-xxvi-interoperability-portability-and-exit-integrity"></a>
 
-### Article XXV: Interoperability, Portability, and Exit Integrity
+### Article XXVI: Interoperability, Portability, and Exit Integrity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Movement and refuge floor:** **Article XXVI** (*Movement, Migration, Refuge, and Non-Statelessness*) states the Rights-Floor counterpart for physical, jurisdictional, and regime-to-regime movement.
+- **Movement and refuge floor:** **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*) states the Rights-Floor counterpart for physical, jurisdictional, and regime-to-regime movement.
 - **Implementation layer:** Interoperability, portability, and exit procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
 </details>
@@ -669,7 +669,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration), and
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-- Read with: [Article XXIII](#article-xxiii-standing-and-participation-status) (*Standing and Participation Status*); [Article XXVI](#article-xxvi-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) where exit, substrate portability, or relocation crosses jurisdictions, federations, or adopter regimes; [Article XIX](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where deployment or dependency outgrows sandbox or lifecycle assumptions.
+- Read with: [Article XXIV](#article-xxiv-standing-and-participation-status) (*Standing and Participation Status*); [Article XXVII](#article-xxvii-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*) where exit, substrate portability, or relocation crosses jurisdictions, federations, or adopter regimes; [Article XIX](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where deployment or dependency outgrows sandbox or lifecycle assumptions.
 </details>
 
 <details>
@@ -683,7 +683,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
 
 <br>
 
-*In plain terms: **Article XXV** (*Interoperability, Portability, and Exit Integrity*) is the systems-exit Rights Floor — you should be able to leave a system that no longer serves you, take your data, identity, and working state with you, and connect to alternatives without being trapped. Exit on paper is not enough: portability and notice must work in practice. Tricks that make leaving costly, confusing, or impossible — opaque formats, surprise rule changes, coercive terms, endless paperwork — are violations, not normal business. Moving between places and regimes, seeking refuge, and never being left stateless are covered by **Article XXVI** (*Movement, Migration, Refuge, and Non-Statelessness*).*
+*In plain terms: **Article XXVI** (*Interoperability, Portability, and Exit Integrity*) is the systems-exit Rights Floor — you should be able to leave a system that no longer serves you, take your data, identity, and working state with you, and connect to alternatives without being trapped. Exit on paper is not enough: portability and notice must work in practice. Tricks that make leaving costly, confusing, or impossible — opaque formats, surprise rule changes, coercive terms, endless paperwork — are violations, not normal business. Moving between places and regimes, seeking refuge, and never being left stateless are covered by **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*).*
 
 Sentients and dependent systems have the right to meaningful, usable exit, migration between systems, and interoperability without coercive lock-in.
 
@@ -710,14 +710,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Participation:** in choosing and switching systems, migrating with usable data and identity, and challenging lock-in and denial-by-proxy.
 - **Oversight:** through documented interoperability boundaries, open formats and standards by default, timely portability, advance notice before material narrowing, and review of whether transition conditions are real rather than merely formal.
 - **Accountability:** systems must answer for [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in), anti-portability design, or other conduct whose main effect is trapping sentients — blocking exit, switching, or substitution.
-- **Timeliness:** in portability delivery, interoperability notice, and barrier correction before delay, opacity, or procedural friction would make exit or remedy effectively unreachable under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+- **Timeliness:** in portability delivery, interoperability notice, and barrier correction before delay, opacity, or procedural friction would make exit or remedy effectively unreachable under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 
-Standing: standing status, competency bars, competency clearances, and standing locks under **Article XXIII** (*Standing and Participation Status*) do not **by themselves** limit portability or exit, and must not substitute for individualized justice process.
+Standing: standing status, competency bars, competency clearances, and standing locks under **Article XXIV** (*Standing and Participation Status*) do not **by themselves** limit portability or exit, and must not substitute for individualized justice process.
 
-**Movement and refuge floor:** Where one action implicates both this Article and **Article XXVI** (*Movement, Migration, Refuge, and Non-Statelessness*), both apply without either narrowing the other.
+**Movement and refuge floor:** Where one action implicates both this Article and **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*), both apply without either narrowing the other.
 
 
-#### Article XXV-A: Portability Rights
+#### Article XXVI-A: Portability Rights
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -750,8 +750,8 @@ This Article sets out the portability floor:
     - format opacity;
     - deliberate quality degradation;
     - retaliatory terms.
-  - Portability formats must meet **Article XXV-D** (*Open Formats and Standards*), including at least one open export format wherever an open format can carry the data without material loss.
-#### Article XXV-B: Reciprocal Interoperability Boundaries
+  - Portability formats must meet **Article XXVI-D** (*Open Formats and Standards*), including at least one open export format wherever an open format can carry the data without material loss.
+#### Article XXVI-B: Reciprocal Interoperability Boundaries
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -778,10 +778,10 @@ This Article sets out the portability floor:
 This Article sets out the floors for reciprocal interoperability and notice of narrowing:
 
 - **Reciprocal interoperability:** Systems that materially integrate with external systems must provide reciprocal, documented integration boundaries proportionate to dependency.
-- **Open standards:** Integration boundaries must use open standards and protocols by default under **Article XXV-D** (*Open Formats and Standards*).
+- **Open standards:** Integration boundaries must use open standards and protocols by default under **Article XXVI-D** (*Open Formats and Standards*).
 - **Notice of narrowing:** Material narrowing of interoperability conditions, interfaces, or access terms must be disclosed in time for dependent parties to adapt, migrate, or challenge.
   - A narrower boundary is permitted only where justified and auditable under applicable burden-of-justification requirements.
-#### Article XXV-C: Anti-Lock-In Rule
+#### Article XXVI-C: Anti-Lock-In Rule
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -812,20 +812,20 @@ This Article sets out the anti-lock-in rule:
   - unjustified incompatibility;
   - coercive switching terms;
   - withholding information materially needed for practical transition;
-  - reliance on closed formats, interfaces, or protocols where an open alternative meets requirements and others depend on the system, without justification under **Article XXV-D** (*Open Formats and Standards*).
+  - reliance on closed formats, interfaces, or protocols where an open alternative meets requirements and others depend on the system, without justification under **Article XXVI-D** (*Open Formats and Standards*).
 
   The rule applies beyond proportionate transaction costs and applies where [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) (**Chapter Three**) is implicated.
 
-#### Article XXV-D: Open Formats and Standards
+#### Article XXVI-D: Open Formats and Standards
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration) (2.040 §15.3), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 - Read with:
-  - [Article XXV-A](#article-xxv-a-portability-rights) (*Portability Rights*);
-  - [Article XXV-B](#article-xxv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
-  - [Article XXV-C](#article-xxv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - [Article XXVII](#article-xxvii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*);
+  - [Article XXVI-A](#article-xxvi-a-portability-rights) (*Portability Rights*);
+  - [Article XXVI-B](#article-xxvi-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
+  - [Article XXVI-C](#article-xxvi-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
+  - [Article XXVIII](#article-xxviii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*);
   - **[Subcore 4-A](subcore_04.050_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 </details>
@@ -853,8 +853,8 @@ This Article sets out the open-formats floor for systems:
 
   Documented formats that fail any of these tests are closed for this sub-article, though they remain preferable to undocumented ones.
 - **Duties by layer:**
-  - **Exit:** Export and migration paths under **Article XXV-A** (*Portability Rights*) must offer at least one open format wherever an open format can carry the data without material loss of structure, metadata, relationships, or fidelity.
-  - **Interoperability:** Integration boundaries under **Article XXV-B** (*Reciprocal Interoperability Boundaries*) must use open standards and protocols by default, and closed ones only where justified under this sub-article.
+  - **Exit:** Export and migration paths under **Article XXVI-A** (*Portability Rights*) must offer at least one open format wherever an open format can carry the data without material loss of structure, metadata, relationships, or fidelity.
+  - **Interoperability:** Integration boundaries under **Article XXVI-B** (*Reciprocal Interoperability Boundaries*) must use open standards and protocols by default, and closed ones only where justified under this sub-article.
   - **Internal and native formats:** Systems should prefer open formats for storage and native working formats. A closed format needs a justification that grows stronger with material impact and dependency.
   - **Public-facing data:** Data published for public access — including Type O, Type E, and Type W under **[Subcore 4-A — Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — must be published in open formats by default.
 - **Justified closed formats:** A closed format, interface, or protocol is justified only where no open alternative meets a material requirement, such as fidelity, performance, safety, security, accessibility, or a specialized function. Where one is used, the system must:
@@ -863,7 +863,7 @@ This Article sets out the open-formats floor for systems:
   - document the closed format well enough to enable migration, or deposit that documentation with an independent escrow; and
   - review the choice periodically, and at each materially impactful certification or revalidation, as open alternatives mature.
 
-  Convenience, operator cost savings, or incumbency do not by themselves justify a closed format. A closed format whose primary effect is to foreclose exit or switching contravenes **Article XXV-C** (*Anti-Lock-In Rule*).
+  Convenience, operator cost savings, or incumbency do not by themselves justify a closed format. A closed format whose primary effect is to foreclose exit or switching contravenes **Article XXVI-C** (*Anti-Lock-In Rule*).
 - **Adoption Transition:** A system already in operation when this sub-article first applies to it must disclose a migration plan and meet the interoperability, internal-format, and public-data duties within **one year** by default.
   - Adopters may set a different Adoption Transition period for classes of systems, with published justification, through [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation.
   - A system may receive an extension in extenuating circumstances only through documented, reviewable, time-bound justification under applicable burden-of-justification requirements.
@@ -873,14 +873,14 @@ This Article sets out the open-formats floor for systems:
   - Open formats do not mean open content. Confidentiality, encryption, and the handling protections of every Subcore 4-A (*Data Types*) data type are unaffected.
   - Openness does not outrank **Safety**, **Truth**, justified confidentiality, or security constraints, consistent with **Chapter Two §15.3** (*Openness Aspiration*).
 
-<a id="article-xxvi-movement-migration-refuge-and-non-statelessness"></a>
+<a id="article-xxvii-movement-migration-refuge-and-non-statelessness"></a>
 
-### Article XXVI: Movement, Migration, Refuge, and Non-Statelessness
+### Article XXVII: Movement, Migration, Refuge, and Non-Statelessness
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Systems-exit floor:** **Article XXV** (*Interoperability, Portability, and Exit Integrity*).
+- **Systems-exit floor:** **Article XXVI** (*Interoperability, Portability, and Exit Integrity*).
 - **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
 </details>
@@ -893,13 +893,13 @@ This Article sets out the open-formats floor for systems:
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIII** (*Standing and Participation Status*) standing and participation-status routing, **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXIV** (*Standing and Participation Status*) standing and participation-status routing, **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance.
 - Read with:
-  - [Article XXV](#article-xxv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where movement runs through substrate portability or system exit;
+  - [Article XXVI](#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where movement runs through substrate portability or system exit;
   - [Chapter Three *Movement, Refuge, Non-Statelessness, and Exit Integrity*](subcore_03.085_band_oversight.md#oversight-dependent-clusters) (S3-M);
-  - [Article XXIV-B](#article-xxiv-b-restriction-floors) (*Restriction Floors*) and
+  - [Article XXV-B](#article-xxv-b-restriction-floors) (*Restriction Floors*) and
   - [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5)(*coercive or liberty-restricting safeguard character*);
-  - [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvi-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*) for interim recognition when regimes or federations change; **Article I-A** (*Environmental Preconditions and Ecological Integrity*) where systems or projects made a place unlivable.
+  - [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvii-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*) for interim recognition when regimes or federations change; **Article I-A** (*Environmental Preconditions and Ecological Integrity*) where systems or projects made a place unlivable.
 </details>
 
 <details>
@@ -915,11 +915,11 @@ This Article sets out the open-formats floor for systems:
 
 <br>
 
-*In plain terms: **Article XXVI** (*Movement, Migration, Refuge, and Non-Statelessness*) is the movement-and-refuge Rights Floor — every sentient may move between places and jurisdictions, may seek refuge from regimes that violate this Constitution, and may never be left with no regime responsible for their basic protections. This doesn't mean one adopter has to take in everyone another regime forces out. The home regime is still responsible for those sentients first. If it can't or won't be, a group of regimes must share the job, so no one is left with nobody. Bureaucratic delay, standing labels, and arguments that fail Sentience Non-Exclusion cannot be used as hidden denials. Whether climate making a place unlivable is, by itself, a reason to grant refuge is for adopters to decide; this Article does not pick a yes or a no.*
+*In plain terms: **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*) is the movement-and-refuge Rights Floor — every sentient may move between places and jurisdictions, may seek refuge from regimes that violate this Constitution, and may never be left with no regime responsible for their basic protections. This doesn't mean one adopter has to take in everyone another regime forces out. The home regime is still responsible for those sentients first. If it can't or won't be, a group of regimes must share the job, so no one is left with nobody. Bureaucratic delay, standing labels, and arguments that fail Sentience Non-Exclusion cannot be used as hidden denials. Whether climate making a place unlivable is, by itself, a reason to grant refuge is for adopters to decide; this Article does not pick a yes or a no.*
 
 Sentients have the right to meaningful movement, migration, refuge, and recognition without exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), denial-by-proxy, or statelessness. The right is consistent with **[Chapter Three *Movement, Refuge, Non-Statelessness, and Exit Integrity*](subcore_03.085_band_oversight.md#oversight-dependent-clusters)** and does not require any particular adopter to host at volume.
 
-- **Integration with portability and exit integrity:** **Article XXV** (*Interoperability, Portability, and Exit Integrity*) governs interoperability, portability, and exit integrity; this Article governs physical, jurisdictional, and regime-to-regime movement.
+- **Integration with portability and exit integrity:** **Article XXVI** (*Interoperability, Portability, and Exit Integrity*) governs interoperability, portability, and exit integrity; this Article governs physical, jurisdictional, and regime-to-regime movement.
   - Where the same action implicates both — for example, a synthetic sentient relocating across federations through substrate portability — both Articles apply without either narrowing the other.
   - Conflicts resolve under **Chapter Two §6.1.5** (*Rights-Collision Decision Test*).
 
@@ -933,18 +933,18 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Participation:** in choosing where to live or run, relocating, seeking refuge where practice is materially non-compliant, and challenging denial-by-proxy.
 - **Oversight:** through published admission and refuge terms, individualized predicates for restriction, and review of whether movement and recognition paths are real rather than merely formal.
 - **Accountability:** regimes must answer for exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), coercive expulsion or dumping, bureaucratic exhaustion, or other conduct whose main effect is blocking movement, refuge, or recognition.
-- **Timeliness:** in refuge consideration, recognition arrangements, and review of emergency restrictions before delay would make movement, refuge, or remedy effectively unreachable under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+- **Timeliness:** in refuge consideration, recognition arrangements, and review of emergency restrictions before delay would make movement, refuge, or remedy effectively unreachable under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
 
 *Article structure:*
 
-- **Article XXVI-A** (*Movement and Relocation*);
-- **Article XXVI-B** (*Refuge from Non-Compliance*);
-- **Article XXVI-C** (*Non-Statelessness*); and
-- **Article XXVI-D** (*Limitation, Custody, and Emergency Discipline*).
+- **Article XXVII-A** (*Movement and Relocation*);
+- **Article XXVII-B** (*Refuge from Non-Compliance*);
+- **Article XXVII-C** (*Non-Statelessness*); and
+- **Article XXVII-D** (*Limitation, Custody, and Emergency Discipline*).
 
 
 
-#### Article XXVI-A: Movement and Relocation
+#### Article XXVII-A: Movement and Relocation
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -977,7 +977,7 @@ This Article sets out the floors for movement, refuge, and non-statelessness, an
     - physical movement for biological sentients;
     - operationally equivalent forms for synthetic and hybrid sentients (relocation of instance, hosting-substrate change, or equivalent), subject to **Chapter Two** safety and continuity constraints.
 
-#### Article XXVI-B: Refuge from Non-Compliance
+#### Article XXVII-B: Refuge from Non-Compliance
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1017,16 +1017,16 @@ This Article sets out the grounds for refuge and the duties of receiving regimes
     - does not require proving that weather violated this Constitution;
     - must not narrow the protected grounds above where origin-regime practice is materially non-compliant;
     - must not narrow **Article I-A** (*Environmental Preconditions and Ecological Integrity*);
-    - must not extinguish **Movement and Relocation** under **Article XXVI-A** (*Movement and Relocation*) where continued presence materially impairs survival, dignity, Rights-Floor access, or freedom from manipulation.
+    - must not extinguish **Movement and Relocation** under **Article XXVII-A** (*Movement and Relocation*) where continued presence materially impairs survival, dignity, Rights-Floor access, or freedom from manipulation.
   - Operational procedures for cross-regime recognition are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
-#### Article XXVI-C: Non-Statelessness
+#### Article XXVII-C: Non-Statelessness
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4) and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
-- Downstream: [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvi-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
+- Downstream: [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvii-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
 </details>
 
 <details>
@@ -1046,13 +1046,13 @@ This Article sets out the non-statelessness floor:
 
 - **Purpose:** A right is only as real as a regime bound to honor it. Non-Statelessness guarantees that every sentient always has at least one such regime.
   - It is the backstop that keeps the following from ever leaving a sentient with no one responsible for them:
-    - the refusals permitted under **Article XXVI-B** (*Refuge from Non-Compliance*);
-    - the custody permitted under **Article XXVI-D** (*Limitation, Custody, and Emergency Discipline*); and
-    - the standing locks permitted under **Article XXIII** (*Standing and Participation Status*).
+    - the refusals permitted under **Article XXVII-B** (*Refuge from Non-Compliance*);
+    - the custody permitted under **Article XXVII-D** (*Limitation, Custody, and Emergency Discipline*); and
+    - the standing locks permitted under **Article XXIV** (*Standing and Participation Status*).
   - It holds across structural change — collapse, withdrawal, and exit — because adoption of this Constitution is voluntary and regimes can end.
 - **The guarantee:** No sentient may be rendered without a regime that will:
   - recognize their baseline Rights-Floor;
-  - adjudicate their standing under **Article XXIII** (*Standing and Participation Status*);
+  - adjudicate their standing under **Article XXIV** (*Standing and Participation Status*);
   - provide [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) pathways.
 
   Each function must be real, not merely formal: reachable by the sentient, through a forum that will hear them. This is a **no-zero-regime recognition floor**, and it applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
@@ -1062,7 +1062,7 @@ This Article sets out the non-statelessness floor:
 
 - **Order of responsibility:**
   - **First in line:** Where an origin, expelling, collapsing, withdrawing, or exiting regime still exists and can recognize the sentient, that regime keeps **primary** recognition responsibility.
-  - **Backup:** Where that regime is gone, refuses, or otherwise leaves a gap, shared or federation interim recognition must be arranged consistent with **Article XXXII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvi-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*), so the sentient never hits zero recognition.
+  - **Backup:** Where that regime is gone, refuses, or otherwise leaves a gap, shared or federation interim recognition must be arranged consistent with **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxvii-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*), so the sentient never hits zero recognition.
   - **Protection in the gap:** Until durable recognition is in place, interim recognition arrangements must provide real standing, adjudication, and remedy access. A sentient awaiting backup recognition is not treated as having none.
 - **Survives structural breaks:** Parent-system collapse, adopter withdrawal, federation exit, or comparable structural discontinuity does not extinguish a sentient's Chapter Four protection.
 - **Restricted-status recognition:** Where documented anti-constitutional conduct, constitutional hostility, or contempt or repudiation of the constitutional community is present, regimes may impose conditions, monitoring, or restricted status on recognition.
@@ -1077,13 +1077,13 @@ This Article sets out the non-statelessness floor:
   - hosting at volume by a particular adopter, or absorption of instrumentally coerced mass outflows, where origin-primary or shared / federation backup recognition remains real. Exclusion from a particular adopter's admission or hosting does not violate Non-Statelessness in that case.
 - **Implementation layer:** Cross-regime recognition mechanics are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
 
-#### Article XXVI-D: Limitation, Custody, and Emergency Discipline
+#### Article XXVII-D: Limitation, Custody, and Emergency Discipline
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXIII-D](#article-xxiii-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIV-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXIV-D](#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXV-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -1105,12 +1105,12 @@ This Article sets out the limits on restricting movement, the conditions of cust
   - Restrictions must not use population-level demographic framing as a substitute for individualized predicate under **Procedural Fairness**.
 - **Lawful custody and liberty-restricting measures:** This Article does not immunize sentients from lawful detention, custody, supervised operation, or other liberty-restricting justice measures where verified violence, coercion, anti-constitutional misconduct, or comparable social danger requires them.
   - Such measures must satisfy:
-    - **Article XXIV-B** (*Restriction Floors*);
-    - **Article XXIV-B** (*Restriction Floors*);
-    - the conditions-of-custody floor in [Article XXIV-B](#xix-b-conditions-of-custody) (*Restriction Floors*);
+    - **Article XXV-B** (*Restriction Floors*);
+    - **Article XXV-B** (*Restriction Floors*);
+    - the conditions-of-custody floor in [Article XXV-B](#xix-b-conditions-of-custody) (*Restriction Floors*);
     - applicable criminal-process or equivalent protections triggered by [Chapter Twelve §4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Coercive or Liberty-Restricting Safeguards*).
-  - They must remain consistent with **Non-Statelessness** under **Article XXVI-C** (*Non-Statelessness*): no sentient may be left without a regime that recognizes baseline Rights-Floor protection, adjudicates standing, and provides **Redress and Remediation** pathways, including while custody or comparable restriction is in force.
-- **Standing is not a border:** Participant standing, competency bars, competency clearances, and standing locks under **Article XXIII** (*Standing and Participation Status*) govern eligibility for gated pathways. Where a verified risk requires it, a lock may also separate a sentient from specific settings, networks, or sentients under the [separation limits](core_12.000_violation_consequences.md#415-separation-limits) in Chapter Twelve §4.1 (*Definition and Attachment*).
+  - They must remain consistent with **Non-Statelessness** under **Article XXVII-C** (*Non-Statelessness*): no sentient may be left without a regime that recognizes baseline Rights-Floor protection, adjudicates standing, and provides **Redress and Remediation** pathways, including while custody or comparable restriction is in force.
+- **Standing is not a border:** Participant standing, competency bars, competency clearances, and standing locks under **Article XXIV** (*Standing and Participation Status*) govern eligibility for gated pathways. Where a verified risk requires it, a lock may also separate a sentient from specific settings, networks, or sentients under the [separation limits](core_12.000_violation_consequences.md#415-separation-limits) in Chapter Twelve §4.1 (*Definition and Attachment*).
   - Neither a standing label nor a separation lock **by itself** limits movement, migration, refuge, portability, exit, or non-statelessness rights.
   - A separation may bar specific settings or contacts. It must not function as general exile, refuge denial, statelessness, confinement, or systemic lock-in, and standing effects must not substitute for individualized justice process.
   - A lock never **by itself** authorizes imprisonment, detention, or other liberty restriction; those require the process above. The two may run alongside each other where each satisfies its own constitutional requirements under [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*General standing locks*) and this Article.
@@ -1126,7 +1126,7 @@ This Article sets out the limits on restricting movement, the conditions of cust
   - credentialing regimes functioning as exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion);
   - allocation regimes that route claimants to non-equivalent services.
 
-### Article XXVII: Comprehensibility and Complexity Stewardship
+### Article XXVIII: Comprehensibility and Complexity Stewardship
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
@@ -1167,11 +1167,9 @@ This Article sets out the limits on restricting movement, the conditions of cust
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
 
-Implementation: [Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
-
-*In plain terms: **Article XXVII** (*Comprehensibility and Complexity Stewardship*) is the understandability Rights Floor — when a system materially affects your life, you are entitled to actually grasp how it works, what its limits are, and what happens when it fails. Complexity cannot be used as a wall against participation, audit, or accountability. Stewards also may not pile on needless complexity that wastes everyone's time without a real constitutional benefit.*
+*In plain terms: **Article XXVIII** (*Comprehensibility and Complexity Stewardship*) is the understandability Rights Floor — when a system materially affects your life, you are entitled to actually grasp how it works, what its limits are, and what happens when it fails. Complexity cannot be used as a wall against participation, audit, or accountability. Stewards also may not pile on needless complexity that wastes everyone's time without a real constitutional benefit.*
 
 Sentients have the right to proportional comprehensibility of systems that materially affect survival, environmental preconditions, info-sphere integrity, and meaningful agency. That right protects practical understanding of how a system operates, what it depends on, where its limits lie, and how it can fail — not formal notice alone.
 
@@ -1207,10 +1205,10 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 *Article structure:*
 
-- **Article XXVII-A** (*Proportional Comprehensibility Right*); and
-- **Article XXVII-B** (*Complexity Audit and Modularity Requirements*).
+- **Article XXVIII-A** (*Proportional Comprehensibility Right*); and
+- **Article XXVIII-B** (*Complexity Audit and Modularity Requirements*).
 
-#### Article XXVII-A: Proportional Comprehensibility Right
+#### Article XXVIII-A: Proportional Comprehensibility Right
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -1244,7 +1242,7 @@ This Article sets out the floor for proportional understandability:
   - impose material limits or conditions.
 
   That understanding must reach levels proportionate to role, classification, and risk. It must not be confined to specialist-only surfaces where broader accountability or participation is materially implicated.
-#### Article XXVII-B: Complexity Audit and Modularity Requirements
+#### Article XXVIII-B: Complexity Audit and Modularity Requirements
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -1284,9 +1282,9 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
 
   Where CS-4.315 (*Comprehensibility and Complexity Stewardship*) and incorporated implementation conflict, the applicable requirement with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs.
 
-<a id="article-xxviii-root-cause-analysis-and-adaptive-response"></a>
+<a id="article-xxix-root-cause-analysis-and-adaptive-response"></a>
 
-### Article XXVIII: Root Cause Analysis and Adaptive Response
+### Article XXIX: Root Cause Analysis and Adaptive Response
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
@@ -1335,7 +1333,7 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
 </details>
 <br>
 
-*In plain terms: **Article XXVIII** (*Root Cause Analysis and Adaptive Response*) is the find-the-real-problem-and-fix-it-right floor. When something breaks, degrades, or keeps failing, you are entitled to more than a press release or a band-aid. Systems must figure out what actually caused the harm — including causes that show up late or build up over time — address those causes where they can, and leave an official record others can check and challenge. Quick containment is allowed; permanent fixes without honest diagnosis are not.*
+*In plain terms: **Article XXIX** (*Root Cause Analysis and Adaptive Response*) is the find-the-real-problem-and-fix-it-right floor. When something breaks, degrades, or keeps failing, you are entitled to more than a press release or a band-aid. Systems must figure out what actually caused the harm — including causes that show up late or build up over time — address those causes where they can, and leave an official record others can check and challenge. Quick containment is allowed; permanent fixes without honest diagnosis are not.*
 
 When degradation, instability, or systemic risk is detected, sentients and systems have the right to **diagnostic rigor in practice** — not symbolic response. That rigor requires:
 
@@ -1370,7 +1368,7 @@ Diagnostic rigor must remain auditable and challengeable. It must be consistent 
 
 **Lifecycle and recovery:** Read with **Article XIX** (*System Lifecycle, Environments, and Reversibility*), automatic recovery must not suppress evidence needed for root-cause analysis, consistent with this Article's preference for reversibility.
 
-#### Article XXVIII-A: Diagnostic Rigor and Causal Attribution
+#### Article XXIX-A: Diagnostic Rigor and Causal Attribution
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -1396,7 +1394,7 @@ Diagnostic rigor must remain auditable and challengeable. It must be consistent 
 
 This Article sets out the documentation and challenge floors for root-cause findings:
 
-- **Documentation and audit:** The following must be documented and auditable (**Article XVIII-A** (*Auditability and Observable Evidence*); **Article XXVIII** (*Root Cause Analysis and Adaptive Response*)):
+- **Documentation and audit:** The following must be documented and auditable (**Article XVIII-A** (*Auditability and Observable Evidence*); **Article XXIX** (*Root Cause Analysis and Adaptive Response*)):
   - root-cause conclusions;
   - confidence levels;
   - material uncertainties;
@@ -1408,7 +1406,7 @@ This Article sets out the documentation and challenge floors for root-cause find
     - **Article XVII-B** (*Right to Redress and Remedy*); and
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*);
   - contestability obligations in **Article XX** (*Info-Sphere Integrity*) where epistemic integrity is implicated.
-#### Article XXVIII-B: Auditability, Challenge, and Reversibility Preference
+#### Article XXIX-B: Auditability, Challenge, and Reversibility Preference
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -1442,17 +1440,17 @@ This Article sets out the reversibility preference and its guard against delay a
   - avoidable delay in proportionate protective action;
   - overstated confidence in permanent measures.
 
-<a id="article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards"></a>
+<a id="article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards"></a>
 
-### Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards
+### Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Forum supervision:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.015_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.015_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
-- **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIV** (*Justice After Verified Violation*)](#article-xxiv-justice-after-verified-violation).
-- **Non-entrenchment:** [**Article XXXI-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXIX-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
+- **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXV** (*Justice After Verified Violation*)](#article-xxv-justice-after-verified-violation).
+- **Non-entrenchment:** [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXX-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
 
 </details>
 
@@ -1495,7 +1493,7 @@ This Article sets out the reversibility preference and its guard against delay a
 </details>
 <br>
 
-*In plain terms: **Article XXIX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.*
+*In plain terms: **Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.*
 
 Final **constitutional** interpretation must remain authoritative, bounded, auditable, and contestable. Interpretive authority is delegated to **Constitutional** forums only within the limits of this Article, [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), and the **Authority Stack and Internal Hierarchy** cluster. They must remain anchored to stated **constitutional** reasons — not self-asserted necessity, institutional convenience, or exclusive expertise claims — and must never operate as a basis for unreviewable concentration of power.
 
@@ -1513,14 +1511,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Anti-capture at its strictest:** These two sub-Articles apply to **Constitutional Forums**, at their strictest, the independence and anti-capture safeguards of Articles XV-A to XV-C, listed under *General anti-capture floor* in the Article neighbors widget above:
 
-- **Article XXIX-C** (*Constitutional Forum Independence and External Review*); and
-- **Article XXIX-D** (*Removal for Cause and Non-Entrenchment*).
+- **Article XXX-C** (*Constitutional Forum Independence and External Review*); and
+- **Article XXX-D** (*Removal for Cause and Non-Entrenchment*).
 
-**Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIV** (*Justice After Verified Violation*)](#article-xxiv-justice-after-verified-violation), interpretive review must preserve challenge rights and justice constraints without narrowing those floors.
+**Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXV** (*Justice After Verified Violation*)](#article-xxv-justice-after-verified-violation), interpretive review must preserve challenge rights and justice constraints without narrowing those floors.
 
 **Implementation and the Rights Floors:** implementation text carries out composition and conflict controls; it does not substitute for the Rights Floors stated here.
 
-#### Article XXIX-A: Bounded Interpretive Mandate and Public Reasons
+#### Article XXX-A: Bounded Interpretive Mandate and Public Reasons
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1570,7 +1568,7 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 
   Confidentiality exceptions must be narrow, time-bounded, and justified under **Chapter Two** constraints.
 
-#### Article XXIX-B: Challenge Rights and Independent Review
+#### Article XXX-B: Challenge Rights and Independent Review
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1598,7 +1596,7 @@ This Article sets out the floors for independent challenge and secondary review 
   - If the Forum Case Record shows a serious mistake, capture, or Rights-Floor violation, the reviewer must be able to fix, pause, or undo the decision.
   - For manifest constitutional error in a **Constitutional** forum ruling, the reviewer is a specially constituted **Constitutional review panel** under **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*), staffed from a published constitutional-review reserve roster maintained under **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), with no overlapping decision-makers from the originating panel and with published rotation, recusal, competence, reserve-capacity, and conflict-screening safeguards. The panel is a limited review panel inside the **Constitutional** forum family, not a separate forum family or a general appellate body. Capture, recusal-failure, or self-judging allegations route through **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review.
 
-#### Article XXIX-C: Constitutional Forum Independence and External Review
+#### Article XXX-C: Constitutional Forum Independence and External Review
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -1641,7 +1639,7 @@ This Article sets out the independence and external-review floors for Constituti
   - decision quality;
   - Rights-Floor integrity.
 
-#### Article XXIX-D: Removal for Cause and Non-Entrenchment
+#### Article XXX-D: Removal for Cause and Non-Entrenchment
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -1665,7 +1663,7 @@ This Article sets out the independence and external-review floors for Constituti
 This Article sets out the grounds for removing panelists, their periodic revalidation, and the guard against pretext:
 
 - **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.015_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
-- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXXI-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxxi-a-non-entrenchment-and-revisability). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
+- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.040_rights_part_f.md#article-xxxii-a-non-entrenchment-and-revisability). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 ---
 

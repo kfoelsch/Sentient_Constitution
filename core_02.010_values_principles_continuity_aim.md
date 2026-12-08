@@ -140,9 +140,9 @@ flowchart TB
   - [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding),
   - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
   - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
-  - [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity),
-  - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship), and
-  - [Article XXVIII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response).
+  - [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity),
+  - [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship), and
+  - [Article XXIX: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxix-root-cause-analysis-and-adaptive-response).
 - Subsections (reading order): [§9.1 Productive Capacity (Instrumental Good)](#91-productive-capacity-instrumental-good) · [§9.1.1 Preserve, Expand, and What Does Not Count](#911-preserve-expand-and-what-does-not-count) · [§9.2 Constitutional Efficiency](#92-constitutional-efficiency).
 </details>
 
@@ -397,8 +397,8 @@ Efficiency can drive broadly shared improvement, but only inside constitutional 
     - [Article XVII: Right to Reliable and Trustworthy Systems](core_04.020_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (including **Article XVII-F** (*Resilience and Self-Healing Baseline*)),
     - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
     - [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.020_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
-    - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship), and
-    - [Article XXVIII: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxviii-root-cause-analysis-and-adaptive-response).
+    - [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship), and
+    - [Article XXIX: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_e.md#article-xxix-root-cause-analysis-and-adaptive-response).
 </details>
 
 <details>
@@ -451,7 +451,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
   - [§11.2](#112-pro-competition-and-anti-domination) the banned conduct and its remedies); **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** (
   - [§11.3.2](#1132-consolidation-ceiling-mechanism-adopter-tunable) how to set the ceiling).
 - Read with: [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9), which uses the §11.1 threshold for its test of rivals and whose shared seats between rivals count in §11.2 and §11.3 review.
-- Downstream: Shapes the rights surface for resource allocation, fair compensation, collective organization, interoperability, exit, and anti-capture review; especially [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), and [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity).
+- Downstream: Shapes the rights surface for resource allocation, fair compensation, collective organization, interoperability, exit, and anti-capture review; especially [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding), and [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity).
 - Subsections (reading order):
   - [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) ·
   - [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable) ·
@@ -592,9 +592,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 - Downstream: [CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable) (operative threshold-setting rules).
 </details>
 
-<br>
-
-Implementation: [Market Concentration Threshold-Setting Discipline (Adopter-Tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Market Concentration Threshold-Setting Discipline (Adopter-Tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable).
 
 *In plain terms: adopters may tune the numerical triggers to their context — domain, population size, dependency density — but there is no one global number, and the requirements still hold. The detailed threshold-setting rules are in the implementation text listed for this subsection.*
 
@@ -620,7 +618,7 @@ Operative threshold-setting discipline — requirement preservation, substance-o
 - Downstream: **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (operative conduct patterns and remedies); [§11.3 Consolidation Ceiling](#113-consolidation-ceiling); [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1).
 - Read with:
   - [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (labor mobility Rights Floor);
-  - [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity);
+  - [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity);
   - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
@@ -752,7 +750,7 @@ where that power foreseeably degrades:
 <a id="1123-remedies"></a>
 ##### 11.2.3 Remedies
 
-Implementation: [Anti-Domination Conduct and Remediation Catalog](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-112-anti-domination-conduct-and-remediation-catalog).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Anti-Domination Conduct and Remediation Catalog](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-112-anti-domination-conduct-and-remediation-catalog).
 
 *In plain terms: when domination is substantiated, the response must fit the harm, restore real choice, and not punish size for its own sake.*
 

@@ -69,6 +69,17 @@ class SpacerTests(unittest.TestCase):
         out = findings(f"# H\n\n{widget}\n<br>\n\nProse.\n")
         self.assertTrue(any("blank line after the Article neighbors summary" in f for f in out))
 
+    def test_inline_implementation_after_widget_without_br_passes(self):
+        impl = '<strong><span style="color: #2563eb;">Implementation:</span></strong> [Alpha](ci.md#a).'
+        self.assertEqual(findings(f"# H\n\n{TRACE}\n\n{impl}\n\nProse.\n"), [])
+
+    def test_br_before_or_after_inline_implementation_fails(self):
+        impl = '<strong><span style="color: #2563eb;">Implementation:</span></strong> [Alpha](ci.md#a).'
+        out_before = findings(f"# H\n\n{TRACE}\n<br>\n\n{impl}\n\nProse.\n")
+        self.assertTrue(any("between stacked widgets" in f for f in out_before))
+        out_after = findings(f"# H\n\n{TRACE}\n\n{impl}\n<br>\n\nProse.\n")
+        self.assertTrue(any("after inline Implementation: line" in f for f in out_after))
+
 
 if __name__ == "__main__":
     unittest.main()

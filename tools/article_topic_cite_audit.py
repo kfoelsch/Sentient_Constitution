@@ -17,14 +17,16 @@ from corpus_paths import binding_corpus_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "PART-D-TOPIC-01"
-ROMANS = "XVIII|XIX|XXI|XX"
+ROMANS = "XVIII|XIX|XXIII|XXII|XXI|XX"
 ARTICLE_RE = re.compile(rf"\bArticles?\s+(?:\*\*)?({ROMANS})(?:-([A-Z]))?(?:\*\*)?(?![A-Za-z0-9_])")
 BARE_RE = re.compile(rf"(?<![A-Za-z0-9_])({ROMANS})(?:-([A-Z]))?(?![A-Za-z0-9_])")
 TOPICS = {
     "XVIII": re.compile(r"\baudit(?:ability|able|s)?\b|\bverification\b|duties to give facts", re.I),
     "XIX": re.compile(r"\blifecycle\b|\bdeployment\b|\brollback\b|\breversib\w*|environment separation|misclassification", re.I),
     "XX": re.compile(r"info-sphere|\bepistemic\b|scientific publication|\breplication\b|\bplurality\b", re.I),
-    "XXI": re.compile(r"\bsecurity\b|\bintelligence\b|\bforce\b|\barmed\b|\bmilitary\b|\blethal\b|\bespionage\b|\bcoercion\b", re.I),
+    "XXI": re.compile(r"\binnovation\b|\bexperimentation\b|\bcreative\b|\bsandbox\w*\b|anti-enclosure|\binventions\b|step-up", re.I),
+    "XXII": re.compile(r"\bforce\b|\barmed\b|\bmilitary\b|\blethal\b|\bcoercion\b|\bcoercive\b|\bconscription\b|act records?", re.I),
+    "XXIII": re.compile(r"\bsecurity\b|\bintelligence\b|\bcovert\b|\bespionage\b|secret police|\bvetting\b", re.I),
 }
 LEGIT_PATTERNS = {
     # Article XX-B expressly owns transparency, auditability, and contestability

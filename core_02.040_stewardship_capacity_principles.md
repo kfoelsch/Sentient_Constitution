@@ -61,10 +61,10 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
     - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
     - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.015_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process),
     - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
-    - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status),
-    - [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity),
-    - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship), and
-    - [Article XXIX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxix-constitutional-interpretation-review-and-anti-capture-safeguards).
+    - [Article XXIV: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status),
+    - [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity),
+    - [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship), and
+    - [Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.030_rights_part_e.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards).
   - Read with: [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) (21.000 §7)and **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** for operative role pathways and stewardship-development pathways.
 - Subsections (reading order):
   - [§15.1 Distributed understanding](#151-distributed-understanding) (community facet of competence at scale) ·
@@ -226,7 +226,7 @@ Stewardship is the first line, not the only one. Three different questions have 
   - [Auditability](subcore_03.085_band_oversight.md#auditability));
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Steward door (non-operative): Next-step card: [Comprehensibility](implementation/STEWARD_ENTRY_DOORS.md#comprehensibility).
-- Downstream: [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints); rights surface especially [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
+- Downstream: [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints); rights surface especially [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship).
 </details>
 
 <details>
@@ -359,7 +359,7 @@ Institutional development is the organizational facet of **Pillar 3** under **[�
   - **structured monitoring of variation over time** is one proportionate way to implement those feedback loops
   - that monitoring must be paired with **documented investigation and correction** when indicators warrant
   - **statistical process control** is a well-known implementation pattern for that discipline, not a universal requirement
-- **Scale and presentation:** the discipline is scaled to [Materiality](subcore_03.085_band_oversight.md#materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden), and is presented in **sentient-understandable** form where **Chapter Three** and **Chapter Four** assign comprehension or transparency duties, read with [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
+- **Scale and presentation:** the discipline is scaled to [Materiality](subcore_03.085_band_oversight.md#materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden), and is presented in **sentient-understandable** form where **Chapter Three** and **Chapter Four** assign comprehension or transparency duties, read with [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship).
 - **Must not:**
   - substitute favorable metrics for substantive alignment
   - narrow evaluation to convenient proxies
@@ -375,9 +375,9 @@ Institutional development is the organizational facet of **Pillar 3** under **[�
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** leg ([Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), sentient-understandable access); **oversight** leg (inspection, independent verification, and contestability); [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Downstream:
   - [§15 scope and limits](#15-stewardship-in-depth);
-  - [Article XXV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxv-interoperability-portability-and-exit-integrity) (including
-  - [Article XXV-D: Open Formats and Standards](core_04.030_rights_part_e.md#article-xxv-d-open-formats-and-standards));
-  - [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
+  - [Article XXVI: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_e.md#article-xxvi-interoperability-portability-and-exit-integrity) (including
+  - [Article XXVI-D: Open Formats and Standards](core_04.030_rights_part_e.md#article-xxvi-d-open-formats-and-standards));
+  - [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship).
 </details>
 
 <details>
@@ -431,7 +431,7 @@ The openness aspiration links the two facets of **Pillar 3**. The full definitio
   - availability of non-confidential **data** consistent with the applicable types and access rules in [Subcore 4-A: Data Types](subcore_04.050_data_types.md#subcore-4-a-data-types)
   - interoperable **systems** that support inspection, independent verification, repair, and contestability
 - **Under:** the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs and the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), rather than opaque lock-in by default.
-- **Presentation:** Where **Chapter Three** and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and contestability, read with [Article XXVII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxvii-comprehensibility-and-complexity-stewardship).
+- **Presentation:** Where **Chapter Three** and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and contestability, read with [Article XXVIII: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_e.md#article-xxviii-comprehensibility-and-complexity-stewardship).
 - **Does not:**
   - elevate openness above **Safety**, **Truth**, justified confidentiality, or security constraints
   - substitute for proportionate understanding keyed to [Materiality](subcore_03.085_band_oversight.md#materiality) and [Dependency](subcore_03.075_band_continuity.md#dependency)
@@ -629,7 +629,7 @@ This principle does not:
 - Upstream: [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) (*more real benefit for each hour of sentient time and attention*); [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (*delay no one needed is an Avoidable Burden*); [§15.5 Automation](#155-automation).
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **timeliness** leg (no avoidable delay);
-  - [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 - Downstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*the tier windows and the numbers*); [Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies) (*a copy request that states no window of its own*).
 </details>
 
@@ -676,7 +676,7 @@ This principle does not:
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no duty ends because no one checked it), **accountability** leg (those who miss a window answer for it), and **timeliness** leg (a missed window is acted on at once);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (*how a restriction ends*);
-  - [Article XXX-C](core_04.040_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXXI-C](core_04.040_rights_part_f.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 - Downstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*overrun review and backup routing*); [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines); [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*a missed license review*).
 </details>
 
@@ -812,7 +812,7 @@ This principle does not:
   - [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*one especially large audit process under oversight — not the sole auditing home*);
   - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.020_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*auditing Rights Floor*);
   - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*standing effect implements distributed competence and consequential stewardship*);
-  - [Article XXIII: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiii-standing-and-participation-status).
+  - [Article XXIV: Standing and Participation Status](core_04.030_rights_part_e.md#article-xxiv-standing-and-participation-status).
 </details>
 
 <details>

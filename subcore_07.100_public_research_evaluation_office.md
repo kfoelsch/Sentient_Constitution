@@ -1,0 +1,164 @@
+<a id="subcore-7-j-public-research-evaluation-office"></a>
+# SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-J**. It was added on 2026-12-08.
+>
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Research Evaluation Office*); [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+> **Read with:** [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), and [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
+> **Downstream:** adopted implementation text that sets the evaluation intake procedures, replication-call formats, and public registry schema; institutional local duties sit in [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*).
+
+</details>
+
+<br>
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+*In plain terms: science only works as public verification infrastructure if someone actually checks high-impact claims, pays for independent replications, and keeps null results and corrections visible. This office evaluates external scientific claims relied on for public decisions, commissions independent replications and adversarial reviews, and keeps an open registry of replications, null results, and corrections. It never blocks anyone from publishing, never licenses or punishes researchers, and never declares official scientific truth.*
+
+**Purpose:** The Public Research Evaluation Office gives sentients, public bodies, and forums independent, transparent evaluations of scientific and empirical claims relied on for public decisions, safety, or governance — and ensures that high-impact claims are independently replicated, adversarially reviewed, and tracked through corrections without prestige gatekeeping.
+
+**Role:** Subcore 7-J is the constitutional owner of **independent public research evaluation**, **public replication and adversarial-review commissioning**, and **the public replication, null-result, and correction registry**. Where it sits:
+
+- **Evaluates, never gatekeeps:** it evaluates external claims and commissions replications. Under [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), anyone remains free to publish without prior approval, and competing independent evaluations are encouraged.
+- **Uses the shared confidence ladder:** it rates external scientific and empirical claims using the nine-rung confidence ladder of [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and [§4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), keeping one shared evidentiary scale across the Constitution.
+- **Kept apart from research funding:** the [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) funds basic research through its Stewardship Fund. This office is kept apart from it so that no body grades its own grants.
+- **Feeds public decision-makers without commanding them:** the Public Policy Office, Public Information Office, Public Risk Office, public bodies, and forums may rely on this office's published evaluations and registry (§8 *Working with the Other Offices*); none of them directs its findings.
+- **Protects good-faith inquiry:** honest mistakes, preliminary or incomplete work, and good-faith disagreement belong on the lower rungs of the confidence ladder (Rungs 1 to 4) and are never treated as violations.
+
+**Chapter scope:** The office:
+
+- evaluates external scientific and empirical claims relied on for public decisions, safety, or governance (§4 *Evaluating Research Claims*);
+- commissions independent replications and adversarial reviews of high-impact claims (§5 *Commissioning Independent Replication and Adversarial Review*);
+- keeps an open public registry of replications, null results, reanalyses, and corrections (§6 *Public Registry of Replications, Null Results, and Corrections*);
+- works within firm limits on its power (§7 *Limits on Its Power*);
+- works with the other offices without being under any of them (§8 *Working with the Other Offices*); and
+- scores its own past ratings, is independently audited, and can be challenged (§9 *Records, Track Record, Audit, and Challenge*).
+
+**Out of scope:** The office does not block, delay, or pre-approve publication; does not license, fine, bar, or punish researchers or institutions; does not fund general basic research (which stays with the Public Stewardship Office); does not declare official scientific truth; and does not decide a forum case or misconduct proceeding.
+
+<a id="2-why-the-public-research-evaluation-office-exists"></a>
+### 2. Why the Public Research Evaluation Office Exists
+
+*In plain terms: private and academic incentives reward flashy new claims, not checking whether old ones hold up. Without an independent public office whose job is replication and transparent evaluation, null results disappear, corrections get buried, and institutions keep relying on shaky studies.*
+
+[Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) requires institutional reliance to track evidence quality, replication, and correction rather than prestige. Without an independent public office carrying out evaluation and replication:
+
+- **Replication goes unfunded:** private sponsors and prestige journals rarely pay for independent replication, adversarial review, or null-result publication;
+- **Funders grade their own grants:** if the same body that funds research evaluates whether its funded claims hold up, capture and confirmation bias follow;
+- **Corrections and failed replications vanish:** institutions can continue relying on a widely cited claim long after independent teams failed to replicate it or material errors were found; and
+- **Single-gatekeeper monopolies form:** without a transparent, non-gatekeeping public benchmark, closed prestige networks or commercial ranking platforms become the de facto arbiters of credibility.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): scientific claims relied on for public action are checked outside the control of their authors, sponsors, and prestige gatekeepers;
+    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): evaluations, replications, and corrections stay on the public record, and the office scores its own past ratings against later evidence;
+    - [Participation](subcore_03.060_apex_participation_leg.md#participation): any sentient may submit replications, null results, or critiques and challenge an evaluation;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because durable decisions on health, ecology, technology, and safety depend on reliable, self-correcting knowledge;
+- Chapter Two principles:
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+  - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
+- Chapter Four Articles:
+  - [Article XX](core_04.020_rights_part_d.md#article-xx-info-sphere-integrity) (*Info-Sphere Integrity*) and [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+*In plain terms: the office meets every test for an Independent Body, is kept apart from bodies that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
+
+The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+
+- **Competency gate:** its published competency gate covers scientific methodology, experimental and observational design, statistical inference, replication, and research integrity, under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
+- **Apart from funders and sponsors:** it shares no decision-makers or funding with the [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) or with any public or private research sponsor, journal, or publisher. No part of its budget comes from fees, charges, or gifts from authors, sponsors, or publishers whose work it evaluates.
+- **Conflict recusal:** no decision-maker, staff member, or external reviewer with an authorship, funding, institutional, or other [material stake](core_00.000_preamble.md#material-stake) in a claim or its competitors may take part in evaluating it or awarding a replication of it.
+- **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A rating, replication result, or dissent that an author, sponsor, or official dislikes is never a cause.
+
+<a id="4-evaluating-research-claims"></a>
+### 4. Evaluating Research Claims
+
+*In plain terms: when a public body or high-impact system wants to rely on scientific research, this office rates how strongly the evidence supports the claim on the nine-rung confidence ladder, shows its reasoning, and lets the authors respond before publication.*
+
+The office evaluates external scientific and empirical claims under these rules:
+
+- **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](subcore_03.085_band_oversight.md#material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
+  - a public body, Independent Body, or forum proposing to rely on a claim for a materially consequential decision;
+  - a request from the [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) or [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*); or
+  - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
+- **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+- **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated; a low rung reflects the current state of evidence, never a finding of misconduct or violation.
+- **Author notice and response:** before publishing a final evaluation, the office shares its draft with the original authors or institutional custodian within a published response window so they may supply missing method or data details, clarify misunderstandings, or issue a good-faith correction. Any response is published alongside the final evaluation.
+- **Open evaluation record:** every published evaluation states the exact claim rated, the rung assigned, the evidence reviewed, material contrary findings, uncertainty and limitations, reviewer conflict disclosures, and any dissent. A qualified reviewer in the independent check seat outside the evaluating team checks the rating before release.
+- **Living ratings:** when new replications, reanalyses, or corrections arrive, the office updates the rating, states the reason, and keeps the prior rating visible beside it.
+
+<a id="5-commissioning-independent-replication-and-adversarial-review"></a>
+### 5. Commissioning Independent Replication and Adversarial Review
+
+*In plain terms: when a high-impact claim has never been independently checked, this office pays independent teams to test it — and publishes every result, whether the claim holds up or falls apart.*
+
+To fulfill the strong presumption of independent replication and adversarial review in [Article XX-D](core_04.020_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), the office operates a protected replication and adversarial-review program:
+
+- **Dedicated replication budget:** the office's protected funding track includes a published allocation for commissioning independent replications, reanalyses, and adversarial reviews of Material Impact policy-relevant, safety-relevant, or dependency-relevant claims.
+- **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder).
+- **Pre-registered protocols:** where feasible, commissioned replication protocols and analysis plans are published before data collection or analysis begins, with any later deviation recorded and explained.
+- **Mandatory publication of all outcomes:** every commissioned replication or adversarial review — confirming, mixed, inconclusive, or null — is published in full in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*). No author, sponsor, or official may suppress or delay publication because of what the result shows.
+- **Access to underlying materials:** where a claim is relied on for a public decision or high-impact system and underlying materials are withheld without a narrow lawful justification under **Article XX-D** (*Scientific Publication, Review, and Replication Integrity*), the office records that access gap and reflects it in the claim's confidence rating.
+
+<a id="6-public-registry-of-replications-null-results-and-corrections"></a>
+### 6. Public Registry of Replications, Null Results, and Corrections
+
+*In plain terms: one open, searchable place where anyone can check whether a study has been replicated, contradicted, corrected, or retracted — and where null results and good-faith corrections are never buried.*
+
+The office maintains a public, machine-readable, prestige-free registry linking scientific and empirical claims to their verification history:
+
+- **What the registry holds:** links between original claims and independent replications, adversarial reviews, null results, reanalyses, author corrections, expressions of concern, supersessions, and retractions, together with any office confidence rating.
+- **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) requires.
+- **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
+- **Privacy and safety limits:** the registry respects [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*) and the narrow privacy, biosafety, and security limits of **Article XX-D** (*Scientific Publication, Review, and Replication Integrity*).
+
+<a id="7-limits-on-its-power"></a>
+### 7. Limits on Its Power
+
+*In plain terms: this office is a public check on evidence, never a censor, a licensing board, or a Ministry of Truth.*
+
+The office works within these firm limits:
+
+- **No gatekeeping or censorship:** it cannot block, delay, or require prior approval for any scientific publication, preprint, dataset, or line of inquiry.
+- **No licensing, sanctions, or retaliation:** it cannot license, fine, bar, de-fund, or punish any researcher, reviewer, or institution. Where an evaluation uncovers evidence of fabrication, concealment of errors, suppression of inconvenient results, retaliation against reviewers or replicators, or non-transparent manipulation of the scientific record, the office refers the documented record to the relevant institutional ombuds ([CI-4.270 §7](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-7-ombuds-escalation-and-technical-forum-referral) (*Ombuds, Escalation, and Technical Forum Referral*)), [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), or [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) — never deciding misconduct itself.
+- **No monopoly on truth or evaluation:** its ratings do not declare official scientific truth and do not displace plural independent review. Institutions, forums, and sentients remain free to produce, publish, and cite competing independent evaluations and replications alongside the office's work, under [Article XX-A](core_04.020_rights_part_d.md#article-xx-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
+- **No minimum rung imposed by this office:** as under [Subcore 7-D §4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), the office rates evidence; the governing rules for each public decision or forum matter control what level of confidence that decision requires.
+
+<a id="8-working-with-the-other-offices"></a>
+### 8. Working with the Other Offices
+
+*In plain terms: this office shares the confidence ladder with the Public Information Office, stays strictly apart from the Stewardship Office that funds basic research, and supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
+
+The offices are equals, and none is under another:
+
+- **The Public Information Office:** this office uses the nine-rung confidence ladder maintained by [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*) so evidentiary ratings stay consistent across official statistics and external scientific claims. Neither office directs the other, and the Public Information Office passes no identifiable data collected for statistics, research, or the census.
+- **The Public Stewardship Office:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) funds basic research through its Stewardship Fund. The two offices share no decision-makers or funding; this office may independently evaluate or commission replications of research funded by the Stewardship Fund.
+- **The Public Policy Office and Public Risk Office:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) and [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) may request priority evaluations of scientific claims material to their work and use this office's published ratings and registry. Neither directs this office's methods or findings.
+- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) may verify this office's accounts, replication-award compliance, and operational figures where consequences turn on them. It does not direct scientific methods or ratings.
+
+<a id="9-records-track-record-audit-and-challenge"></a>
+### 9. Records, Track Record, Audit, and Challenge
+
+*In plain terms: the office keeps its methods and past ratings in the open, scores itself against what later replications show, is audited from outside, and can be challenged by anyone whose work it rated or who spots an error.*
+
+The office keeps its work open, scores its own past ratings, and answers to independent audit and challenge:
+
+- **Public trail:** the office keeps its priority rules, evaluation methods, replication calls, conflict disclosures, ratings, author responses, and corrections open to the public, subject to Chapter Seven §3 (*Information handling and privacy*).
+- **Track record:** in each yearly report, the office scores its own past evaluations against subsequent replications, corrections, and empirical outcomes — including where its earlier ratings proved too high or too low — and reports on replication awards, null results published, and material access gaps.
+- **Audit:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), an independent reviewer outside the office reviews its evaluation methods, conflict screening, and replication selection, and publishes the findings and the office's response.
+- **Challenge:** any author, institution, or affected sentient may challenge an evaluation, conflict screen, registry entry, or procedural failure under Chapter Seven §3 (*Audit and challenge*), before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely methodological or technical, or an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged. A successful challenge leads to a published correction or re-evaluation, with the original kept visible beside it.
+- **Scaling:** a small adopter may share or use a Public Research Evaluation Office under Chapter Seven §3 (*Scaling*), without reducing its separation from research funders, its non-gatekeeping limits, or a sentient's route to challenge.
+
+---
+
+**Previous file:** [subcore_07.090_public_disclosure_office.md](subcore_07.090_public_disclosure_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
