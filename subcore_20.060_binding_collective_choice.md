@@ -1,11 +1,11 @@
-<a id="subcore-21-f-binding-collective-choice"></a>
-# SUBCORE 21-F: BINDING COLLECTIVE CHOICE
+<a id="subcore-20-f-binding-collective-choice"></a>
+# SUBCORE 20-F: BINDING COLLECTIVE CHOICE
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-F**. Until 2026-11-22 its text was part of Chapter Twenty-Seven §6.2 (*Records, Gates, and Method Neutrality*) and §6.3 (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 20-F**. Until 2026-11-22 its text was part of Chapter Twenty-Seven §6.2 (*Records, Gates, and Method Neutrality*) and §6.3 (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 >
-> **Upstream:** [Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+> **Upstream:** [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 > **Downstream:** the Chapter Three definitions under [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice); **CI-4.205** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) for institutional publication, and **CI-6.205** (*System and Institutional Charter Contents, Review, and Formation Template*) for the Charter Pointer field.
 
 </details>
@@ -16,16 +16,16 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 21-F is the constitutional owner of the **full rules for binding collective choice**:
+Subcore 20-F is the constitutional owner of the **full rules for binding collective choice**:
 
 - [§3 Records, Gates, and Method Neutrality](#3-records-gates-and-method-neutrality): what must be published in advance, how outcomes are verified, the gate before a high-impact choice binds, and which voting methods are allowed;
 - [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice): the process a binding stakeholder choice must follow;
 - [§5 Charter Pointer Rule](#5-charter-pointer-rule): how a System Charter or Institutional Charter points to those rules; and
 - [§6 Related Rules Elsewhere](#6-related-rules-elsewhere): where voting rules meet other chapters and implementation text.
 
-*In plain terms: Chapter Twenty-One says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
+*In plain terms: Chapter Twenty says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
 
-[Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
+[Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
 
 ### 2. Why Binding Collective Choice Is the Same for Every Adopter
 
@@ -89,7 +89,7 @@ This section sets out the official record, gate, and method-neutrality requireme
 Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must comply with the following Chapter Three definitions (operative specification and O/M/A/C decomposition reside there):
 
 - **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-collective-choice-decision-resolution-process).
-- **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility)).
+- **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
 - **Stakeholder rights-collision discipline:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice) — read with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
 - **Emergency exception:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice) — read with:
   - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency);
@@ -127,19 +127,19 @@ A governing System Charter or Institutional Charter points to the rules of [§4 
 
 Binding collective choice is read with rules held elsewhere:
 
-**Within Chapter Twenty-One §6 Voting and Binding Collective Choice Protocols:** voting rules are read with these sources:
+**Within Chapter Twenty §6 Voting and Binding Collective Choice Protocols:** voting rules are read with these sources:
 
-- **Voting requirements:** [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) and [Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality) state voting requirements together with **Chapter Four**, **Article X-B** (*Governance Participation and Voting Entitlement*).
+- **Voting requirements:** [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) state voting requirements together with **Chapter Four**, **Article X-B** (*Governance Participation and Voting Entitlement*).
 - **Technical implementation:** adopted governance, systems, and institutional implementation text provides applicable rules where **technical** implementation of voting touches classified systems, data handling, steward obligations, or designated institutional procedure.
 
 **Other chapters:** related matters are settled elsewhere:
 
-- **Adoption and amendment:** documents of **constitutional adoption** and amendment validity appear in **Chapter Twenty-Three**.
-- **External law:** **supremacy relative to external law**, **stricter external protections**, and disputes involving external tribunals appear in **Chapter Twenty-Four**.
-- **Non-regression:** **non-regression** substantive limits appear in **Chapter Twenty-Two**.
+- **Adoption and amendment:** documents of **constitutional adoption** and amendment validity appear in **Chapter Twenty-Two**.
+- **External law:** **supremacy relative to external law**, **stricter external protections**, and disputes involving external tribunals appear in **Chapter Twenty-Three**.
+- **Non-regression:** **non-regression** substantive limits appear in **Chapter Twenty-One**.
 
 ---
 
-**Previous file:** [subcore_21.050_role_holders_interpretive_bodies.md](subcore_21.050_role_holders_interpretive_bodies.md)
+**Previous file:** [subcore_20.050_role_holders_interpretive_bodies.md](subcore_20.050_role_holders_interpretive_bodies.md)
 
-**Next file:** [core_22.000_non_regression.md](core_22.000_non_regression.md)
+**Next file:** [core_21.000_non_regression.md](core_21.000_non_regression.md)

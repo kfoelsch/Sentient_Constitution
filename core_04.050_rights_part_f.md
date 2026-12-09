@@ -109,7 +109,7 @@ This Article states **constitutional floors** for standing and participation sta
 - **Continuity:** standing discipline stays revisable across time. [Standing locks](subcore_03.070_band_accountability.md#standing-lock) and other standing restrictions:
   - remain proportionate;
   - remain restorable where corrected; and
-  - must not harden into permanent exclusion from foundational constitutional voice, except where **Chapter Fourteen** **anti-constitutional misconduct** classification and [**Chapter twenty-one §6.1**](core_21.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*) expressly withhold durable political voice pending **full restitution**.
+  - must not harden into permanent exclusion from foundational constitutional voice, except where **Chapter Fourteen** **anti-constitutional misconduct** classification and [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*) expressly withhold durable political voice pending **full restitution**.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
@@ -283,7 +283,7 @@ This Article sets out the contestability and proportionality limits on standing 
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Downstream: [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4) (*contribution Standing Records*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2)(*competency bars and clearances*); [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)(*governance-voting eligibility*).
+- Downstream: [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4) (*contribution Standing Records*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2)(*competency bars and clearances*); [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)(*governance-voting eligibility*).
 - Read with: [Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (S10-B §4.4) (*linked Standing Records and no-offset bridge*); [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
 </details>
 
@@ -312,7 +312,7 @@ This Article sets out the contestability and proportionality limits on standing 
 This Article sets out how contribution, competency bars, and gated-pathway eligibility work:
 
 - **Gated-pathway eligibility on present evidence:** Published eligibility criteria for ordinary participation, trust-sensitive roles, oversight eligibility, **governance-voting**, and **stakeholder-participation** gated pathways must rest on present, observable, contestable evidence — not reputation, scale, or historical standing alone.
-  - Ordinary participation pathways, including **governance-voting**, stay open when published eligibility criteria are met and no applicable standing lock blocks them ([Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)).
+  - Ordinary participation pathways, including **governance-voting**, stay open when published eligibility criteria are met and no applicable standing lock blocks them ([Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)).
   - Eligibility criteria must remain subject to **Chapters Fourteen and Fifteen** (*Standing Records and Standing Measurement*), remain subject to continuous audit, and remain revisable when current evidence changes.
 - **Contribution Standing Records:** Verified help enters **contribution Standing Records** under [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — What Happened?*) and is classified as positive-only [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature) on the Contribution Axis.
   - Contribution may support competency clearance and trust-sensitive role eligibility.
@@ -380,7 +380,7 @@ This Article sets out how violations are recorded and how standing locks attach:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Downstream: [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Special Locks*); [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)(*Entitlement and Eligibility*).
+- Downstream: [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Special Locks*); [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)(*Entitlement and Eligibility*).
 - Read with: [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*).
 </details>
 
@@ -415,7 +415,7 @@ This Article sets out the limits on voting locks and special locks:
   - broad-misconduct categories swept into disqualification scope;
   - lock patterns that track **Protected Characteristics** or their material proxies.
 
-  **The one exception:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation, which is reserved for the gravest verified attacks on this Constitution, withholds the foundational governance vote until **full restitution** is made. That withholding is not a standing lock, so the four requirements above do not govern it; its rules and safeguards are stated in [**Chapter twenty-one §6.1**](core_21.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*).
+  **The one exception:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation, which is reserved for the gravest verified attacks on this Constitution, withholds the foundational governance vote until **full restitution** is made. That withholding is not a standing lock, so the four requirements above do not govern it; its rules and safeguards are stated in [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*).
 - **Special locks:** These locks are stated in [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (*Special Locks*):
   - **Forum-service standing lock:** A verified failure to recuse from a forum role where recusal was required and impartiality was materially compromised creates this lock. Reinstatement to forum service requires strict independent restoration; ordinary apology, prior contribution, reputation, expertise scarcity, or staffing need cannot satisfy that path by itself.
   - **Stakeholder-Participation Standing Lock:** Verified corruption, capture, false-stake abuse, coercion, or comparable material abuse of a stakeholder-participation pathway creates this lock. It limits stake-weighted vote and binding stakeholder choice in the affected domain; it does not by itself strip **governance-voting**, foundational constitutional choice, or stakeholder status. Ordinary apology, prior contribution, stake size, or operator indispensability cannot lift that lock by itself.
@@ -461,8 +461,8 @@ When verified Chapter Ten Standing Records are opened, updated, corrected, or su
   - The answer states only whether an effect applies there, what it opens, limits, or blocks, and when it expires or is next reviewed — never underlying facts, slots, descriptors, or effects on other gated pathways.
   - Every request is logged on the subject's Standing Record and visible to the subject.
 - **No onward sharing or forced disclosure:** A gatekeeper may use the answer only for that gated-pathway decision and must not pass it on to another institution, gated pathway, data service, or the public. Outside a lawful gatekeeper check, no one may require a subject to show, attest to, or consent to release a standing effect, Standing Record, or integration record.
-- **Bounded cross-pathway review exceptions:** Only named oversight and misconduct-designation proceedings — [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims, **Chapter Fourteen** anti-constitutional-misconduct designation review, and [Chapter Thirteen §5.4](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (*Anti-Evasion and Look-through Authority*) — may view cross-pathway records, strictly for that proceeding and under recusal and timeliness rules.
-- **Public-notice boundary:** Where a final, severe verified violation triggers a public notice under [Chapter Thirteen §3.3](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) (*Public Notice of Violation Findings*), the notice states only the verified event and active remedy or lock status. It excludes developing sentients and unconsenting harmed sentients, carries no contact, location, or activity history, and never licenses scoring or screening products.
+- **Bounded cross-pathway review exceptions:** Only named oversight, protective, and misconduct-designation proceedings — [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims, **Chapter Fourteen** anti-constitutional-misconduct designation review, [Chapter Thirteen §5.4](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (*Anti-Evasion and Look-through Authority*), and protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*) — may view cross-pathway records, strictly for that proceeding and under recusal and timeliness rules.
+- **Public-notice and survivor-privacy boundary:** Where a final, severe verified violation triggers a public notice under [Chapter Thirteen §3.3](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) (*Public Notice of Violation Findings*), the notice states only the verified event and active remedy or lock status. It excludes developing sentients and unconsenting harmed sentients, carries no contact, location, or activity history, never leaks survivor location or protective-proceeding details under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*), and never licenses scoring or screening products.
 
 ### Article XXIX: Justice After Verified Violation
 
@@ -835,14 +835,14 @@ This Article sets out the anti-delay floor for constitutional problem resolution
     - punish the wrong party;
     - offer a fix that does not fit the harm; or
     - cut off challenge and appeal.
-- **Forum and pipeline supervision:** The following for disputes routed through **Chapters Fourteen through Twenty-Two** are governed by [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), subject to this Article's timely, efficient, and just floor:
+- **Forum and pipeline supervision:** The following for disputes routed through **Chapters Fourteen through Twenty-One** are governed by [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), subject to this Article's timely, efficient, and just floor:
   - materiality-tier classification;
   - pipeline-stage milestones;
   - integrated-resolution outer bounds;
   - overrun review; and
   - anti-delay discipline.
   
-  Domain walkthroughs: [Chapters Fourteen–Twenty-Two application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
+  Domain walkthroughs: [Chapters Fourteen–Twenty-One application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
 - **Restore-challenge after emergency:** The same tier outer bounds are the default windows for restoring notice and challenge after emergency containment under [**Chapter seventeen §5.1 Emergency measures and continuation burden**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Continuation past those windows requires that section’s documented necessity showing. This Article does not create a slower emergency clock.
 
 ---

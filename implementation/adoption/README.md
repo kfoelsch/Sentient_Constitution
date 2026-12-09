@@ -1,6 +1,6 @@
 # Adoption process path (not the adoption document)
 
-**Status:** Process / operations-guide support — **not** binding constitutional or incorporated text. This folder **cannot narrow core text**. It is the process path *toward* a [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption document, not that adoption document. A filled template that diverges from Chapter Twenty-Nine §12 or [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
+**Status:** Process / operations-guide support — **not** binding constitutional or incorporated text. This folder **cannot narrow core text**. It is the process path *toward* a [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption document, not that adoption document. A filled template that diverges from Chapter Twenty-Nine §12 or [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
 
 **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../../README.md)). This corpus is **pre-release**.
 
@@ -32,7 +32,7 @@ Three uncollapsed substeps — fitness screen, own-conduct declaration, Chapter 
 
 - Steward entry doors, pre-publication spec, and the alignment eval framework remain in [`../`](..).
 - Evaluation sittings remain in [`evaluation/self_application/`](../../evaluation/self_application) and [`evaluation/two_party/`](../../evaluation/two_party). Do not add `evaluation/n_party/`.
-- Binding adoption text stays in [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
+- Binding adoption text stays in [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
 - Binding Institutional Charter fields stay in [CI-6.205 §6](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template). Binding forum-structure fields stay in [CF-16.405](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). The process-support kits cannot narrow those homes.
 - Post-adoption-document system migration remains [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope). The 2026-04 planning annex is archived and is **not** a CS-4.350 substitute: [`archive/TRANSITION_FRAMEWORK_2026_ARCHIVED_2026-08-31.md`](../../archive/TRANSITION_FRAMEWORK_2026_ARCHIVED_2026-08-31.md).
 - Track B constitutional-function machinery (oversight, Standing-Record admin, amendment admin, certification steward) stays in the institution kit’s [§1.1](INSTITUTION_FOUNDATION_KIT.md#11-track-b-function-pointers-same-kit). Do not add a kit per function.

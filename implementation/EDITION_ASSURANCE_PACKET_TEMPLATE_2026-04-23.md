@@ -18,7 +18,7 @@
 
 ## 3. Validity and non-regression checklist
 
-- [ ] Chapters Sixteen–Twenty-Two validity / non-regression checks satisfied for the change class
+- [ ] Chapters Sixteen–Twenty-One validity / non-regression checks satisfied for the change class
 - [ ] No silent companion-file drift outside adoption chain
 - [ ] Chapter Eleven / Seven classification routing unchanged in meaning where not intentionally amended
 

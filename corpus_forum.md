@@ -35,7 +35,7 @@ This page is the non-operative navigation home for the Forums layer. The substan
 - [Systems and Data](corpus_systems.md) — systems that support filing, records, routing, or forum continuity
 - [Joint Structure](corpus_joint_structure.md) — when this layer and another both apply to the same facts, or when you need shared operational terms
 
-**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Five](core_25.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
+**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Four](core_24.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
 **Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Forums index** below. Identifier rules remain in the [forums registry](corpus_forum/cf_00.405_registry_and_reading_rules.md).
 

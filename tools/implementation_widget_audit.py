@@ -11,7 +11,7 @@ implementation files that own their detail. For each unit the audit requires:
 * the widget or line sits last in the unit's opening stack (after Trace and O/M/A/C), before
   the first prose;
 * every row is ``[Title](path#anchor)`` with the owner file's own title and the anchor of its first
-  heading; an owner registered with a section ("CI-21.205 §7") shows that section's title and
+  heading; an owner registered with a section ("CI-20.205 §7") shows that section's title and
   links that section's heading (move 1291);
 * NAV-IMPL-SECTION-01: when the unit's Trace cites exactly one section of an owner the registry
   lists whole, the registry must name that section, so the link lands on the text it carries out;
@@ -77,7 +77,7 @@ def owner_info(root: Path, ident: str) -> dict | None:
     anchors |= set(ANCHOR_ID_RE.findall(text))
     anchor = slug(h1)
     if part:
-        # A section owner ("CI-21.205 §7"): the row names and links that section (move 1291).
+        # A section owner ("CI-20.205 §7"): the row names and links that section (move 1291).
         base = ident.split(" ", 1)[0]
         sec_re = re.compile(rf"^{re.escape(base)} §{re.escape(part)}(?::|\s)\s*(.*)$")
         sec = next((m for line in text.split("\n") if (h := HEADING_RE.match(line)) and (m := sec_re.match(h.group(1)))), None)

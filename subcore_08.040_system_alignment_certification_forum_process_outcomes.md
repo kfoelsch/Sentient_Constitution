@@ -27,7 +27,7 @@
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) through
   - [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (*record, recertification, and standing bridge*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000).
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
 - Read with: **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) and **[CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 
 </details>
@@ -110,8 +110,8 @@ Chapter Eight sets how a system is evaluated. An evaluation run or chosen by the
   - [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) (*the four seats, and the duty to say how certification uses them; applied in
   - [§3.1.1](#311-four-seats-in-a-certification)*);
   - [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) (*where the seats for a certification are placed*);
-  - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (23.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
-  - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6) (*transfer, consolidation, and anti-self-judging*); Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
+  - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (22.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
+  - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*transfer, consolidation, and anti-self-judging*); Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness**;
   - [Contestability](subcore_03.070_band_accountability.md#contestability).
 - Downstream:
@@ -120,7 +120,7 @@ Chapter Eight sets how a system is evaluated. An evaluation run or chosen by the
   - [Subcore 8-F §4](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (*recertification and reopening*);
   - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*the challenge path*);
   - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (*verified-input gate*);
-  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (23.000 §4) (*family-to-family escalation and constitutional certification*).
+  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4) (*family-to-family escalation and constitutional certification*).
 - Read with:
   - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4;
   - [Preamble §3.2](core_00.000_preamble.md#32-governance-layers);
@@ -364,7 +364,7 @@ When a forum-supervised challenge is required, internal operator review, vendor 
   - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*the challenge path opens with the outcome*);
   - [Subcore 8-F §4](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (*recertification and reopening*);
   - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) and [Subcore 8-F §6.5](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision*);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Read with: **[Subcore 4-A §6.2](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) for scheduled data-type re-evaluation, and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*) for system-class reassess triggers and SAC verification.
 - Subsections:
@@ -635,7 +635,7 @@ A good-faith dispute is not unwillingness. An operator that contests a finding t
 The forum finds whether:
 
 - **Authority:** the owners named for the correction control the cause, whether that is the design, the data, the funding, the deployment, or the governing decision. An owner who cannot change the cause is not a plan.
-- **Skill:** qualified sentients hold the work, with backup, so that correction does not rest on one head ([Chapter Two §16.6 Portable Competence](core_02.040_stewardship_capacity_principles.md#166-portable-competence); **CI-21.205 §1** (*Shared Staffing and Competency Requirement*)).
+- **Skill:** qualified sentients hold the work, with backup, so that correction does not rest on one head ([Chapter Two §16.6 Portable Competence](core_02.040_stewardship_capacity_principles.md#166-portable-competence); **CI-20.205 §1** (*Shared Staffing and Competency Requirement*)).
 - **Resources:** the work is funded and scheduled, and its cost is not pushed onto affected sentients ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding); **CI-19.210** (*Remedy systems and institutional redress capacity*)).
 - **Dependencies:** where the cause sits with a third party, such as a vendor, an upstream system, or a parent institution, someone can compel or replace it, and by when.
 - **Verifiability:** an independent verifying authority can test the fix with the access and the time given. A correction nobody can verify is not capacity.

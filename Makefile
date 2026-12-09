@@ -322,10 +322,10 @@ ch19-nested-list-candidates:
 	$(PYTHON) tools/ch5_nested_list_candidate_audit.py --root . --chapter 19
 
 ch20-nested-list-candidates:
-	$(PYTHON) tools/ch5_nested_list_candidate_audit.py --root . --chapter 20
+	$(PYTHON) tools/ch5_nested_list_candidate_audit.py --root . --Subcore 19-A
 
 nested-list-candidates:
-	$(PYTHON) tools/ch5_nested_list_candidate_audit.py --root . --chapter 0 --chapter 1 --chapter 2 --chapter 3 --chapter 4 --chapter 5 --chapter 6 --chapter 7 --chapter 8 --chapter 9 --chapter 10 --chapter 11 --chapter 12 --chapter 13 --chapter 14 --chapter 15 --chapter 16 --chapter 17 --chapter 18 --chapter 19 --chapter 20
+	$(PYTHON) tools/ch5_nested_list_candidate_audit.py --root . --chapter 0 --chapter 1 --chapter 2 --chapter 3 --chapter 4 --chapter 5 --chapter 6 --chapter 7 --chapter 8 --chapter 9 --chapter 10 --chapter 11 --chapter 12 --chapter 13 --chapter 14 --chapter 15 --chapter 16 --chapter 17 --chapter 18 --chapter 19 --Subcore 19-A
 
 ch5-alphabetical-directory-audit:
 	$(PYTHON) tools/ch5_alphabetical_directory_audit.py --root .
@@ -716,7 +716,7 @@ article-neighbors-self-audit-test:
 	$(PYTHON) tools/test_article_neighbors_self_audit.py
 
 # CHAPTER-TOPIC-01: a chapter is not cited by a number that no longer owns the topic beside it
-# ("misconduct under Chapter Twenty": designation is Chapter Fourteen).
+# ("misconduct under Subcore 19-A": designation is Chapter Fourteen).
 chapter-topic-cite-audit:
 	$(PYTHON) tools/chapter_topic_cite_audit.py --root .
 

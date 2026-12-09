@@ -27,7 +27,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 - [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
 - [Chapter Four](core_04.000_rights_part_a.md) Rights Floor themes where institutions must deliver accessible challenge and service pathways, remedy, care, health, and related floors
 - [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) where **CI-19.210** (*Remedy systems and institutional redress capacity*) carries institutional redress capacity
-- [Chapter Twenty-One](core_21.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
+- [Chapter Twenty](core_20.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
 
 **Siblings:**
 
@@ -36,7 +36,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 - [Forums](corpus_forum.md) — panels, routing, appeals, and hearing independence
 - [Joint Structure](corpus_joint_structure.md) — when this layer and another both apply to the same facts, or when you need shared operational terms
 
-**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Five](core_25.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
+**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Four](core_24.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
 **Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Institutions index** below. Identifier rules remain in the [institutions registry](corpus_institutions/ci_00.205_registry_and_reading_rules.md).
 
@@ -75,7 +75,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 | Stable family | Authoritative subfile |
 |---|---|
 | CI-6.205: Institutional Design, Separation of Powers, and Authority Custody | [ci_06.205_institutional_design_separation_of_powers.md](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) |
-| CI-21.205: Appointment, Competency, Rotation, and Removal | [ci_21.205_appointment_competency_rotation_removal.md](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md) |
+| CI-20.205: Appointment, Competency, Rotation, and Removal | [ci_20.205_appointment_competency_rotation_removal.md](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) |
 
 ### Integrity and Procedure
 

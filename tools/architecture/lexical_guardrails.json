@@ -100,7 +100,7 @@
     },
     {
       "avoid": "merits authority (also merits authorities)",
-      "prefer": "jurisdiction (a forum family's scope under Chapter Twenty-Two); decision-making authority for what a role may decide; merits forum and merits decision are not banned"
+      "prefer": "jurisdiction (a forum family's scope under Chapter Twenty-One); decision-making authority for what a role may decide; merits forum and merits decision are not banned"
     },
     {
       "avoid": "versions (as a verb, in a list of record duties)",
@@ -218,7 +218,7 @@
     },
     {
       "avoid": "certify a question / certified question(s) / refer, certify, or stay (the forum move that sends a question to another forum)",
-      "prefer": "question for ruling and send for ruling (Chapter Twenty-Three section 4); the other moves are refer (hand the question to the family that owns it), transfer (move the whole matter), and stay (pause); certify and certification stay for the certification process and its outcomes (provisional, full, conditional, deferred); enforced by avoid-certify-question"
+      "prefer": "question for ruling and send for ruling (Chapter Twenty-Two section 4); the other moves are refer (hand the question to the family that owns it), transfer (move the whole matter), and stay (pause); certify and certification stay for the certification process and its outcomes (provisional, full, conditional, deferred); enforced by avoid-certify-question"
     },
     {
       "avoid": "pass / passes (bare noun: the pass, a pass, each pass)",
@@ -246,7 +246,7 @@
     },
     {
       "avoid": "designation / designations (bare noun: the designation, a final designation, corresponding designation, designation-only, for designation)",
-      "prefer": "say which designation: anti-constitutional-misconduct designation (or Chapter Twenty designation) for the Chapter Twenty outcome, backup designation for a named backup forum or record authority, emergency designation for the Chapter Twenty-Two emergency route, hostile designation for a hostile state or organization, or name what is designated; 'designation of ...', 'designation under ...', and qualified forms stay; 'final', 'corresponding', 'matching', 'additional', 'separate', and 'existing' do not say which kind; applies inside Chapter Twenty too; the abbreviations ACMD (anti-constitutional-misconduct designation) and ACM (anti-constitutional misconduct) are qualified forms when the file defines them in parentheses at first use; enforced by avoid-bare-designation"
+      "prefer": "say which designation: anti-constitutional-misconduct designation (or Subcore 19-A designation) for the Subcore 19-A outcome, backup designation for a named backup forum or record authority, emergency designation for the Chapter Twenty-One emergency route, hostile designation for a hostile state or organization, or name what is designated; 'designation of ...', 'designation under ...', and qualified forms stay; 'final', 'corresponding', 'matching', 'additional', 'separate', and 'existing' do not say which kind; applies inside Subcore 19-A too; the abbreviations ACMD (anti-constitutional-misconduct designation) and ACM (anti-constitutional misconduct) are qualified forms when the file defines them in parentheses at first use; enforced by avoid-bare-designation"
     },
     {
       "avoid": "condition / conditions (bare noun on a line that speaks of certification: the condition, with or without conditions, release from conditions)",
@@ -290,7 +290,7 @@
     },
     {
       "avoid": "two-tier constitutional and stakeholder governance",
-      "prefer": "the two governance layers: Constitutional Contract Layer and Stakeholder System Participation; reserve two-tier for the CJS-25.105 §8 definition contract"
+      "prefer": "the two governance layers: Constitutional Contract Layer and Stakeholder System Participation; reserve two-tier for the CJS-24.105 §8 definition contract"
     },
     {
       "avoid": "right / rights (generic Chapter Four baseline protection sense)",

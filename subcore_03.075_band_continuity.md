@@ -63,7 +63,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (19.000 §3.1) (*a gatekeeper check asks the record custodian; the Adoption Charter is where an adopter names that custodian and the office to ask*);
   - [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*record custody and opening authority*); and
-  - [Chapter Twenty-Three §12.2](core_23.000_amendment_ratification.md#122-adoption-document) (29.000 §12.2) (*the adoption document records the act of adoption and is a different document*).
+  - [Chapter Twenty-Two §12.2](core_22.000_amendment_ratification.md#122-adoption-document) (29.000 §12.2) (*the adoption document records the act of adoption and is a different document*).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record),
@@ -111,7 +111,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary failure:**
     - offering an Adoption Charter as proof of adoption, of certification, or that the Adoption Transition is complete; or
     - publishing a named sentient's contact details in place of an office or role contact.
-  - **Secondary failure:** an Adoption Charter that is unpublished, unfindable, dead, or stale (not confirmed within the Adoption Charter review interval of [Chapter Twenty-Three §12.4 Adoption Transition Record and Adoption Charter](core_23.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)); a named custodian or contact that does not answer inside the check-answer window; entries that contradict a Charter Role Map; a level of trust extended without published reasons; or a departure from technical advice without written reasons.
+  - **Secondary failure:** an Adoption Charter that is unpublished, unfindable, dead, or stale (not confirmed within the Adoption Charter review interval of [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)); a named custodian or contact that does not answer inside the check-answer window; entries that contradict a Charter Role Map; a level of trust extended without published reasons; or a departure from technical advice without written reasons.
   - **Tertiary failure:** using the level of trust extended to refuse a lawful gatekeeper check, or to widen disclosure beyond [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 
 ---
@@ -184,7 +184,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*);
   - [**CS-4.350**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*);
   - [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); and
-  - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (22.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
+  - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (21.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
 - Read with:
   - [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition),
   - [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter),
@@ -886,7 +886,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Canonical owner: [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) (S9-B) (*institution class, institutional evaluation, forum roles, record, cascade from system certifications, and reopening*).
 - Cluster component: none. This entry stands beside the [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) topic group and does not join it.
-- Downstream: [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*an Institution's certification point*); [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (23.000 §3.3) (*institutional mandate and duty-compliance components*).
+- Downstream: [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*an Institution's certification point*); [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3) (*institutional mandate and duty-compliance components*).
 - Read with:
   - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record),
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification),
@@ -1038,7 +1038,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
 - Cluster component: none.
 - Read with:
   - [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier), and
@@ -1080,7 +1080,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (22.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
+- Canonical owner: [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (21.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
 - Cluster component: none.
 - Read with:
   - [Stay](subcore_03.070_band_accountability.md#stay), and
@@ -1165,7 +1165,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
 - Cluster component: none.
 - Read with:
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
@@ -1482,7 +1482,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Canonical owner: [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*outcomes, certification interval, and reopening*); read with [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class-scaled assurance and recertification*) and [CS-4.345 §10](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*recertification, regression testing, and certification defects*).
 - Cluster component: none. This entry stands beside the [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) topic group and does not join it.
-- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision of certification and recertification records*).
+- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision of certification and recertification records*).
 - Read with:
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification),
   - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record),
@@ -1682,7 +1682,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); read with [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (S8-F §4.3.4) (*tier windows in a certification pass*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); read with [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (S8-F §4.3.4) (*tier windows in a certification pass*).
 - Cluster component: none.
 - Read with:
   - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass),
@@ -1701,7 +1701,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Out of scope:**
     - the notice interval before go-live, which scales to class and to what affected sentients need;
     - the certification interval, which sets how often a certification is renewed; or
-    - the targets and bounds themselves, which Chapter Twenty-Three owns —
+    - the targets and bounds themselves, which Chapter Twenty-Two owns —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Interim Protection](subcore_03.075_band_continuity.md#interim-protection).
   - The use of tier windows in a certification pass is stated in [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows); the tiers, targets, and bounds are stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
@@ -1711,12 +1711,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Primary assessment:** Evaluate whether:
     1. a certification matter is placed in the tier that matches the class; and
-    2. an overrun is reviewed as Chapter Twenty-Three requires.
+    2. an overrun is reviewed as Chapter Twenty-Two requires.
 <a id="tier-window-c"></a>
 - **What must hold**
   - **Primary failure:**
     - automation or a screen that extends a tier window or an intake target; or
-    - an overrun that is not reviewed as Chapter Twenty-Three requires.
+    - an overrun that is not reviewed as Chapter Twenty-Two requires.
 
 ---
 
@@ -1727,7 +1727,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (22.000) (*interim protection while a matter is pending*).
+- Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (21.000) (*interim protection while a matter is pending*).
 - Cluster component: none.
 - Read with:
   - [Stay](subcore_03.070_band_accountability.md#stay), and
@@ -1852,7 +1852,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision*);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision*);
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*survival-essential access floor where certification gates delivery or continued operation*);
   - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) and
   - [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
@@ -1974,7 +1974,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (*outcomes, reopening, and non-evasion*), and
   - [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (*Standing-Record bridge*).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
-- Downstream: [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision and reopening*).
+- Downstream: [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision and reopening*).
 - Read with:
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification),
   - [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record),
@@ -2070,7 +2070,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) and
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification);
@@ -2145,7 +2145,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) and
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification);
@@ -3161,7 +3161,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (tradeoff principles).
-- Owner floor: [Chapter Twenty-One §5](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
+- Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
   - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden),
@@ -3672,7 +3672,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - documented;
   - subject to [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) and independent review; and
   - reversible or restorable where feasible under [Reversibility](subcore_03.075_band_continuity.md#reversibility).
-- **Owner floor:** implements [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- **Owner floor:** implements [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 - **Floor protection:** does not authorize pretextual, sustained, or indefinite invocation that bypasses:
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
@@ -3708,7 +3708,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and
   - [Contestability](subcore_03.070_band_accountability.md#contestability). Owner floor:
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1).
+  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
 
 </details>
 
@@ -3762,7 +3762,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
   - [Reversibility](subcore_03.075_band_continuity.md#reversibility). Owner floor:
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1).
+  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
 
 </details>
 
@@ -3818,7 +3818,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
   - [Reversibility](subcore_03.075_band_continuity.md#reversibility). Owner floor:
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1).
+  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
 
 </details>
 
@@ -3842,7 +3842,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - identifies affected stakeholders where feasible;
     - records deferred participation or access;
     - restores or reopens stakeholder-participation pathways on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); and
-    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <a id="stakeholder-emergency-and-contingency-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
@@ -3869,7 +3869,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1);
+  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1);
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
   - [Necessity](subcore_03.070_band_accountability.md#necessity);
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
@@ -3895,7 +3895,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - is documented;
     - is independently reviewable;
     - is reversible or restorable where feasible;
-    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
+    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
     - where the same facts touch the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer), also applies [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency).
 <a id="emergency-pre-deliberation-action-binding-collective-choice-c"></a>
 - **What must hold**
@@ -3904,7 +3904,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - sustained or inadequately reviewed pre-deliberation power;
     - emergency action used to bypass [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) or the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer); or
     - pre-deliberation action offered as final stakeholder authorization without the required restoration, review, and reopening pathway.
-  - Owner floor: [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -4669,7 +4669,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Business Creation](subcore_03.090_band_participation.md#business-creation),
   - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action).
-- Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Twenty-One](core_21.000_governance.md) (27.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter. The mechanics of forming, staffing, supervising, and dissolving Institutions live in [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (formation), [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) (staffing), [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervision), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) (dissolution), not in this entry.
+- Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Twenty](core_20.000_governance.md) (27.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter. The mechanics of forming, staffing, supervising, and dissolving Institutions live in [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (formation), [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) (staffing), [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervision), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) (dissolution), not in this entry.
 
 </details>
 
@@ -4755,11 +4755,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - the **record-opening authority** and **record custodian** for [Standing Records](subcore_03.070_band_accountability.md#standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](subcore_03.075_band_continuity.md#chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
     - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](subcore_03.075_band_continuity.md#charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
 
-    Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter): one document covers both. It supports institutional creation under [System Creation](subcore_03.090_band_participation.md#system-creation) and [Business Creation](subcore_03.090_band_participation.md#business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters). Adopt, amend, and supervise mechanics route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend) and [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise) under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
+    Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter): one document covers both. It supports institutional creation under [System Creation](subcore_03.090_band_participation.md#system-creation) and [Business Creation](subcore_03.090_band_participation.md#business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters). Adopt, amend, and supervise mechanics route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend) and [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
   - **Out of scope:**
     - an [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), which gathers the System Charters of an Institution that runs more than one System and states why it runs them;
     - a [Constitutional Charter](subcore_03.075_band_continuity.md#constitutional-charter), the founding document of a political community; or
-    - the operative [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) decision sequence, weighting model, or rights-collision record duties themselves — those live in the published governance / participation rules the System Charter points to, under [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - the operative [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) decision sequence, weighting model, or rights-collision record duties themselves — those live in the published governance / participation rules the System Charter points to, under [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <a id="system-charter-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -4793,7 +4793,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream:
   - [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*when an Institutional Charter is required, what it states, and how it changes*);
   - [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*the Institutional Charter names or points to the record-opening authority and record custodian for Standing Records concerning its chartered scope*);
-  - [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (23.000 §3.3) (*institutional mandate and supervised-scope disputes*);
+  - [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3) (*institutional mandate and supervised-scope disputes*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); institutional publication of binding-governance and weighting rules under
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
@@ -4856,14 +4856,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
-- Downstream: [Chapter Twenty-One §3.1 Mechanism Families, Auditability, and Pluralism](core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1) (*the treaty, compact, or Constitutional Charter mechanism family*).
+- Downstream: [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1) (*the treaty, compact, or Constitutional Charter mechanism family*).
 - Read with:
   - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism),
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Institution](subcore_03.075_band_continuity.md#institution),
   - [System Charter](subcore_03.075_band_continuity.md#system-charter), and
   - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter).
-- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](subcore_03.075_band_continuity.md#system-charter) or an [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which a body adopts this Constitution ([Chapter Twenty-Three §12 Ratification and Adoption](core_23.000_amendment_ratification.md#12-ratification-and-adoption) (29.000 §12)).
+- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](subcore_03.075_band_continuity.md#system-charter) or an [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which a body adopts this Constitution ([Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) (29.000 §12)).
 
 </details>
 
@@ -4872,7 +4872,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **Constitutional Charter** is the founding document by which a political community authorizes those who govern it. It answers "by what right does this body govern?" A System Charter or Institutional Charter answers a different question: "what does this system or institution say it does?"*
 
 - **What it is**
-  - **In scope:** The document by which a political community is founded, or its governing authority is authorized, adopted with recorded assent under the treaty, compact, or Constitutional Charter family of [Chapter Twenty-One §3.1 Mechanism Families, Auditability, and Pluralism](core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism). A treaty or compact that does the same work between member bodies is read the same way.
+  - **In scope:** The document by which a political community is founded, or its governing authority is authorized, adopted with recorded assent under the treaty, compact, or Constitutional Charter family of [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism). A treaty or compact that does the same work between member bodies is read the same way.
   - **Out of scope:**
     - a [System Charter](subcore_03.075_band_continuity.md#system-charter), an [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), or an [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter);
     - the document by which a body adopts this Constitution; or
@@ -4908,8 +4908,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (*certification seats and the record of them*);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*),
-  - **CI-21.205 §5** (*Authorized Roles and Accountability Chains*), and
-  - **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*), and
+  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#system-boundaries-integrity-and-exit).
 - Read with:
   - [System Charter](subcore_03.075_band_continuity.md#system-charter),
@@ -4925,7 +4925,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Auditability](subcore_03.085_band_oversight.md#auditability), and
   - [Contestability](subcore_03.070_band_accountability.md#contestability).
-- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*), not in this entry. The mechanics of keeping the map current live in [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
+- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*), not in this entry. The mechanics of keeping the map current live in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
 
 </details>
 
@@ -4941,7 +4941,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - each deputy or substitute who may act in the seat, including for an absent, excluded, captured, or conflicted holder, and the independent route when no qualified substitute is available; and
     - the version, the effective date, and the change history.
   - **Out of scope:**
-    - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*);
+    - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*);
     - an organization chart, staff directory, or list of titles that places no seat;
     - the standards for qualifying a steward, which the map records the results of but does not set; and
     - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight and Chapter Sixteen, so the map does not choose them.
@@ -4979,7 +4979,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) (*what a System Charter or Institutional Charter may point to, and the duty that each pointer resolve*);
-  - [Chapter Twenty-One §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_21.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (27.000 §6.3) (*the Charter Pointer rule for binding stakeholder choice*);
+  - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (27.000 §6.3) (*the Charter Pointer rule for binding stakeholder choice*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CF-16.415 §7** (*Institutional and Local Registrars*) (*the completeness check that each pointer resolves*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#system-boundaries-integrity-and-exit).
@@ -5318,7 +5318,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Interaction pointers:
   - [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
   - [Article XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); and
-  - [Chapter Twenty-Five](core_25.000_incorporation.md) (31.000) (*adopter-jurisdiction discipline and Chapter Twenty-Eight non-regression*).
+  - [Chapter Twenty-Four](core_24.000_incorporation.md) (31.000) (*adopter-jurisdiction discipline and Chapter Twenty-Eight non-regression*).
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](subcore_03.075_band_continuity.md#community-anchored-continuity-indigenous-language-culture-and-heritage) (*joint invocation across indigenous continuity, language / culture / heritage, natural-systems standing, and intergenerational responsibility*).
 - Read with:
@@ -5350,7 +5350,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); and
     - capability-functional — triggered by material implication of community continuity, not by a category label.
 
-    Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Five](core_25.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
+    Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Four](core_24.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
   - **Out of scope:**
     - individual nondiscrimination claims alone;
     - deciding historical land title in this Constitution, historical territorial adjudication, or restitution mandates; and
@@ -5370,14 +5370,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     Routing and read-with:
     - Route territorial-continuity questions:
       - to **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
-      - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Five](core_25.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
-    - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty-Two non-regression](core_22.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
+      - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Four](core_24.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
+    - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty-One non-regression](core_21.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
     - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
     - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) tests; using this entry or [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents;
-  - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty-Two non-regression](core_22.000_non_regression.md); [Chapter Twenty-Five §4 Safeguards](core_25.000_incorporation.md#4-safeguards) safeguards and [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect));
+  - **Primary failure:** narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) tests; using this entry or [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents;
+  - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty-One non-regression](core_21.000_non_regression.md); [Chapter Twenty-Four §4 Safeguards](core_24.000_incorporation.md#4-safeguards) safeguards and [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect));
   - **Tertiary failure:** misreading the boundary of this entry, including:
     - category-label framings substituting for capability-functional evaluation; and
     - reading this entry as adjudicating historical territorial claims, creating a restitution mandate, or narrowing [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) ecosystem-integrity floors.
@@ -6636,7 +6636,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (periodic revalidation / misalignment detection).
-- Owner floor: [Chapter Twenty-One §5](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
+- Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways);
@@ -6645,7 +6645,7 @@ See **Anti-Segmentation Principle**.
   - [System Capture](subcore_03.075_band_continuity.md#system-capture),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), and Subcores 3-A to 3-C (traceability, observability, verification) as referenced in
-  - [Chapter Twenty-One §5](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
+  - [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
 
 </details>
 
@@ -7091,7 +7091,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Oversight measurement family (*Trustworthiness as constitutional measurement*); Principles: [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
-- Implementation owner: [CJS-25.110 §3](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*).
+- Implementation owner: [CJS-24.110 §3](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*).
 - Read with:
   - [Trust](subcore_03.075_band_continuity.md#trust),
   - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness),

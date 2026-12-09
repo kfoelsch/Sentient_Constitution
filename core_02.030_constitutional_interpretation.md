@@ -43,9 +43,9 @@ Chapter Two, Part D is the constitutional owner of **constitutional interpretati
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — interpretive backdrop for the integrated-value framework; [material stake](core_00.000_preamble.md#material-stake) scaling where materially relevant.
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) (*source-layer status*);
-  - [Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) (25.000)(*custody, editions, adoption framing* — not a second conflict-order home);
-  - [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (22.000)and
-  - [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#chapter-twenty-four-expansion-supremacy-and-external-legal-orders) (24.000)(*non-regression and adopter hierarchy gates under
+  - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)(*custody, editions, adoption framing* — not a second conflict-order home);
+  - [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)and
+  - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (23.000)(*non-regression and adopter hierarchy gates under
   - [§14.4 Constitutional Meaning Conflict Resolution](#144-constitutional-meaning-conflict-resolution)*).
 - Read with: [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) for institutional interpretation safeguards (not a substitute for this section).
 - Read with: [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) — the seat-architecture floor that the anti-bypass list in [§14.1 Constitutional No-Bypass Principle](#141-constitutional-no-bypass-principle) protects (not restated here).
@@ -378,7 +378,7 @@ This subsection is the **single canonical procedure** for resolving interpretive
   - within the binding constitutional source (the integrated `core_*` text); and
   - at the incorporation layer, where incorporated texts are chosen by [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect).
 - Source-layer status is identified under the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) in Chapter Three.
-- [Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) supplies custody, edition pinning, and adoption framing. It does **not** restate this procedure.
+- [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) supplies custody, edition pinning, and adoption framing. It does **not** restate this procedure.
 - For **Constitutional Collisions in operation** — not textual layer precedence — apply **[§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)**.
 
 **Operative sequence.** Apply the following **in this order**:
@@ -410,7 +410,7 @@ This hierarchy is an interpretive rule of last resort. It applies only to a genu
 <a id="1443-incorporation-layer"></a>
 ##### 14.4.3 Incorporation Layer
 
-After the constitutional reading under **§14.4.1** (*Integrated Reading*) and **§14.4.2** (*Last-Resort Internal Hierarchy*), apply the **designated obligations** in adopted implementation text — the named how-to duties the adoption actually brought into force. Apply them only inside **valid adoption and incorporation scope** under **[Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge)** (who holds the official records, which edition is pinned, and how adoption is framed).
+After the constitutional reading under **§14.4.1** (*Integrated Reading*) and **§14.4.2** (*Last-Resort Internal Hierarchy*), apply the **designated obligations** in adopted implementation text — the named how-to duties the adoption actually brought into force. Apply them only inside **valid adoption and incorporation scope** under **[Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)** (who holds the official records, which edition is pinned, and how adoption is framed).
 
 The rules below choose among incorporated texts by [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect), the same standard the **ambiguity** rule in **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** uses. They never choose by [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness).
 
@@ -419,12 +419,12 @@ The rules below choose among incorporated texts by [Fullest Protective Effect](s
   - Choose among alternatives that remain coherent with the constitutional reading produced under the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
   - It is **not** [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness).
 - **Clearly adopted baseline:** Where **edition identifiers or custody records** for incorporated artifacts are missing, contradictory, or materially unreliable:
-  - the **clearly adopted baseline** with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs until validity is restored under **Chapters Twenty-Two and Twenty-Seven**;
-  - **Clearly adopted baseline** means the **adoption-traceable** incorporated edition or **baseline** the adoption chain **clearly supports** when records are unreliable (custody discipline and **anti-drift** under [Chapter Twenty-Five](core_25.000_incorporation.md));
+  - the **clearly adopted baseline** with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs until validity is restored under **Chapters Twenty-One and Twenty-Seven**;
+  - **Clearly adopted baseline** means the **adoption-traceable** incorporated edition or **baseline** the adoption chain **clearly supports** when records are unreliable (custody discipline and **anti-drift** under [Chapter Twenty-Four](core_24.000_incorporation.md));
   - this is **not** substantive constitutional ambiguity resolution by [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness).
 - **Cross-file Fullest Protective Effect:** Where two or more adopted implementation files set different standards for the same meaningfully scoped risk, the clearly adopted rule with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) controls, consistent with the two rules above.
   - Source-layer status remains under the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
-  - Custody, editions, and adoption framing remain under **[Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge)**.
+  - Custody, editions, and adoption framing remain under **[Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)**.
   - The same rule applies when a cited profile and a cited implementation label seem to conflict for that risk.
 
 <a id="1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations"></a>
@@ -444,7 +444,7 @@ This subsection explains what happens when **more than one incorporated implemen
 - **Parts of one cluster:** You cannot comply with a single operational cluster in incorporated joint-structure text by meeting only part of it.
 - **Dependent cluster definitions:** Definitions in a Dependent cluster must be met together. See **[Chapter Three §4.1 Joint Invocation and Satisfaction](core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction)**.
 
-**When this subsection applies.** Within the valid scope of adoption and incorporation under **[Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge)**, these rules apply in either case:
+**When this subsection applies.** Within the valid scope of adoption and incorporation under **[Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)**, these rules apply in either case:
 
 1. **The same facts call for more than one file:** The applicable files may concern systems, institutions, forums, or joint structure. The adoption scope and the files' topic routing determine which files apply to the facts. You cannot simply choose the file that is easiest to satisfy.
 2. **The adoption document brings the joint-structure set into force:** It applies designated joint-structure implementation text to the adopter: the **CJS** folder and any other joint-structure files listed in the adoption chain.

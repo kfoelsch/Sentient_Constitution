@@ -61,7 +61,7 @@ class ImplementationProseTests(unittest.TestCase):
                 self.assertEqual(kinds(f"## 5. S\n\n{label}\n"), [(3, "where-label")])
 
     def test_sets_out_pointer_fails_but_self_description_and_rules_pass(self):
-        self.assertEqual(kinds("## 5. S\n\n- [Chapter Twenty-One §6.1](core_21.000_g.md#61) sets out how this works in practice.\n"),
+        self.assertEqual(kinds("## 5. S\n\n- [Chapter Twenty §6.1](core_20.000_g.md#61) sets out how this works in practice.\n"),
                          [(3, "sets-out")])
         self.assertEqual(kinds("## 5. S\n\nThis subsection sets out how forums handle risk:\n"), [])
         self.assertEqual(kinds("## 5. S\n\n[Subcore 8-A](subcore_08.010_x.md#a) sets out how classes are set, and it may not narrow this Article.\n"), [])

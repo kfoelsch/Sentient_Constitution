@@ -1,11 +1,11 @@
-<a id="subcore-21-d-sortition-integrity"></a>
-# SUBCORE 21-D: SORTITION INTEGRITY
+<a id="subcore-20-d-sortition-integrity"></a>
+# SUBCORE 20-D: SORTITION INTEGRITY
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-D**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.1.2 (*Sortition Integrity and Anti-Capture Use*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 20-D**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.1.2 (*Sortition Integrity and Anti-Capture Use*).
 >
-> **Upstream:** [Chapter Twenty-One §3.1.2 Sortition Integrity and Anti-Capture Use](core_21.000_governance.md#312-sortition-integrity-and-anti-capture-use).
+> **Upstream:** [Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use).
 > **Downstream:** **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*); [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 
 </details>
@@ -16,9 +16,9 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 21-D is the constitutional owner of the **standard detail of sortition integrity**: the bodies sortition may serve and the capture routes it guards against, the full list of integrity rules a sortition mechanism must publish, the operational safeguards that implementation text must cover, and the added rules for lot drawn from an elected pool. [Chapter Twenty-One §3.1.2 Sortition Integrity and Anti-Capture Use](core_21.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Bodies must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
+Subcore 20-D is the constitutional owner of the **standard detail of sortition integrity**: the bodies sortition may serve and the capture routes it guards against, the full list of integrity rules a sortition mechanism must publish, the operational safeguards that implementation text must cover, and the added rules for lot drawn from an elected pool. [Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Bodies must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
 
-*In plain terms: Chapter Twenty-One says when sortition may be used and that it must be fair and open. This file lists exactly what a fair, open lottery must publish and protect.*
+*In plain terms: Chapter Twenty says when sortition may be used and that it must be fair and open. This file lists exactly what a fair, open lottery must publish and protect.*
 
 ### 2. Why Sortition Rules Are the Same for Every Adopter
 
@@ -98,7 +98,7 @@ Operational safeguards for sortition integrity belong in designated implementati
 
 *In plain terms: when voters elect local members and a lottery among those members fills regional or national seats, the lottery must be fair to every place and group, and the members it picks must still answer for what they do.*
 
-A mechanism that fills the seats of a wider body by lot from the elected members of smaller bodies meets [§3 Anti-Capture Uses](#3-anti-capture-uses), [§4 Published Integrity Rules](#4-published-integrity-rules), and [§5 Operational Safeguards](#5-operational-safeguards), and the rules below. The elections that form the pool remain subject to [Chapter Twenty-One §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) in full, including the selection-funding boundaries. The rules are these:
+A mechanism that fills the seats of a wider body by lot from the elected members of smaller bodies meets [§3 Anti-Capture Uses](#3-anti-capture-uses), [§4 Published Integrity Rules](#4-published-integrity-rules), and [§5 Operational Safeguards](#5-operational-safeguards), and the rules below. The elections that form the pool remain subject to [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) in full, including the selection-funding boundaries. The rules are these:
 
 - **The pool:** Only sentients elected to the smaller bodies are in the pool, drawn while they hold that seat or at the end of the term they were elected to. Candidates who stood and were not elected are not in the pool.
 - **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
@@ -107,12 +107,12 @@ A mechanism that fills the seats of a wider body by lot from the elected members
 - **Answering for the term:** Drawn members do not face re-election to the wider body, so the mechanism provides all of these:
   - each member's vote on every [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) is recorded in its Act Record;
   - each member's conduct is reviewed at the end of the term, by a seat independent of the wider body, and the review is published; and
-  - removal for cause is available under [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+  - removal for cause is available under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
 - **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](subcore_03.070_band_accountability.md#interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
 
 ---
 
-**Previous file:** [subcore_21.030_voting_entitlement.md](subcore_21.030_voting_entitlement.md)
+**Previous file:** [subcore_20.030_voting_entitlement.md](subcore_20.030_voting_entitlement.md)
 
-**Next file:** [subcore_21.050_role_holders_interpretive_bodies.md](subcore_21.050_role_holders_interpretive_bodies.md)
+**Next file:** [subcore_20.050_role_holders_interpretive_bodies.md](subcore_20.050_role_holders_interpretive_bodies.md)

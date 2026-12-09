@@ -3,11 +3,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This page is a **reader handbook**. These briefs are **not** the Constitution itself and **cannot change** numbered `core_*` files. They do not add duties, new legal types, or a second morals stack that sorts readers into types. Reading a brief is not [adopting this Constitution](../../../core_23.000_amendment_ratification.md#12-ratification-and-adoption), not bringing it into a body's own rules ([Chapter Twenty-Five §5](../../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority)), and not an official record of verified help or harm.
+> This page is a **reader handbook**. These briefs are **not** the Constitution itself and **cannot change** numbered `core_*` files. They do not add duties, new legal types, or a second morals stack that sorts readers into types. Reading a brief is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption), not bringing it into a body's own rules ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)), and not an official record of verified help or harm.
 >
 > **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../../../README.md)). This corpus is **pre-release**. Pin the current edition; do not treat heading ids as frozen across later cuts.
 >
-> **Pre-release.** Does **not** override local, national, or international law ([Chapter Twenty-Four §7](../../../core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). Core text controls: if a brief and a numbered `core_*` file disagree, the `core_*` file wins.
+> **Pre-release.** Does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). Core text controls: if a brief and a numbered `core_*` file disagree, the `core_*` file wins.
 >
 > Public door: [`../../../README.md`](../../../README.md). Using or adopting it: [`../../../START_HERE.md`](../../../START_HERE.md). Fit map: [`../FIT_SITUATIONS.md`](../FIT_SITUATIONS.md). Lived-situation sitting (separate; sitters do not use these briefs as an answer key): [`../../../evaluation/lived_situations/`](../../../evaluation/lived_situations).
 
@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Preamble §1](../../../core_00.000_preamble.md#constitutional-tetrad) (*Constitutional Tetrad*; [material stake](../../../core_00.000_preamble.md#material-stake)); [Chapter Twenty-Five §5](../../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (*model constitution; who may adopt*); [Chapter Twenty-Four §7](../../../core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law) (*non-displacement of applicable external law*).
+- Upstream: [Preamble §1](../../../core_00.000_preamble.md#constitutional-tetrad) (*Constitutional Tetrad*; [material stake](../../../core_00.000_preamble.md#material-stake)); [Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (*model constitution; who may adopt*); [Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law) (*non-displacement of applicable external law*).
 - Downstream: [Purpose and role](#purpose-and-role); [What this is not](#what-this-is-not); [Roster](#roster); [These situations are not a niche](#these-situations-are-not-a-niche); [Do not use in these briefs](#do-not-use-in-these-briefs).
 - Read with: [`../../../README.md`](../../../README.md) (public door); [`../../../START_HERE.md`](../../../START_HERE.md) (adopters and operators); [`../ANNOUNCEMENT.md`](../ANNOUNCEMENT.md); [`../FIT_SITUATIONS.md`](../FIT_SITUATIONS.md); [`../../../evaluation/lived_situations/README.md`](../../../evaluation/lived_situations/README.md) (*scene source; separate sitting*).
 
@@ -41,7 +41,7 @@ The roster names **pages for situations**. It does not create legal types, trust
 These briefs are **not**:
 
 - The Constitution itself, or text written into a body's own rules
-- [Adopting this Constitution](../../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) or [bringing it into a body's own rules](../../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority)
+- [Adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) or [bringing it into a body's own rules](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)
 - A claim that this Constitution overrides applicable law, or that a hospital, platform, lab, or host product has adopted it
 - An official record of verified help or harm, a Chapter Eight check, or a finding that anyone was supported or denied in the world
 - A second morals stack that sorts readers into types
@@ -63,6 +63,7 @@ Lived-situation pages (basic protections, voice, care):
 | E05 | Disability or extra support needs, including neurodivergence | [E05_disability.md](E05_disability.md) |
 | E06 | Age-related challenges, or when help starts taking over decisions | [E06_age_related_challenges.md](E06_age_related_challenges.md) |
 | E14 | A mental-health diagnosis, or when care is used to take over your say | [E14_mental_health.md](E14_mental_health.md) |
+| E19 | At risk of violence, coercive control, or surviving abuse | [E19_at_risk_of_violence_and_survivors.md](E19_at_risk_of_violence_and_survivors.md) |
 | E07 | An AI or machine mind treated as a tool or product | [E07_synthetic_sentient.md](E07_synthetic_sentient.md) |
 
 Establishment roles (why a shop, a book, or an operator would support it):

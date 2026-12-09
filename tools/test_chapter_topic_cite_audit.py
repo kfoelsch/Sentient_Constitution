@@ -19,10 +19,10 @@ class ChapterTopicTests(unittest.TestCase):
         self.assertEqual(lines(text), [2, 3, 4])
 
     def test_special_enforcement_and_other_numbers_pass(self):
-        text = ("- freezing money under [Chapter Twenty](core_20.000_special_enforcement.md#x) after a misconduct finding.\n"
+        text = ("- governance legitimacy under [Chapter Twenty](core_20.000_governance.md#x) after a misconduct finding.\n"
                 "- misconduct designation under Chapter Fourteen.\n"
                 "- non-regression under Chapter Twenty-Two covers a weakened protection.\n"
-                "- Chapter Twenty sets the force ladder.\n")
+                "- Chapter Twenty sets governance legitimacy.\n")
         self.assertEqual(lines(text), [])
 
     def test_old_standing_and_forum_numbers_fail(self):
@@ -40,7 +40,7 @@ class ChapterTopicTests(unittest.TestCase):
         self.assertEqual(lines(text), [])
 
     def test_owner_file_is_not_read(self):
-        self.assertEqual(lines("Chapter Twenty: designation of steps.\n", "core_20.000_special_enforcement.md"), [])
+        self.assertEqual(lines("Chapter Twenty: designation of steps.\n", "core_20.000_governance.md"), [])
 
 
 if __name__ == "__main__":

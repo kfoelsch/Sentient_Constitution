@@ -1,9 +1,9 @@
-# CJS-25.110: Specific Joint Interlocks and Shared Abstractions
+# CJS-24.110: Specific Joint Interlocks and Shared Abstractions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Five](../core_25.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-25.110** (*Specific joint interlocks and shared abstractions*), including **CJS-25.110 §1**, **CJS-25.110 §3**, **CJS-25.110 §4**, and **CJS-25.110 §5**.
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Four](../core_24.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1**, **CJS-24.110 §3**, **CJS-24.110 §4**, and **CJS-24.110 §5**.
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) or the [joint-structure reader guide](cjs_reader_guide.md). Most readers reach a section in this file from a citation rather than reading the family front to back.
 
@@ -15,17 +15,17 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Five](../core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) (25.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream:
-  - [CJS-25.110 §1](#cjs-25110-1-hybrid-delegated-authority-delegated-binding-bodies) (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
-  - [CJS-25.110 §3](#cjs-25110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-Implementation Trust Integrity (Joint Operation Model)*);
-  - [CJS-25.110 §4](#cjs-25110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*);
-  - [CJS-25.110 §5](#cjs-25110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing) (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*);
+  - [CJS-24.110 §1](#cjs-24110-1-hybrid-delegated-authority-delegated-binding-bodies) (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
+  - [CJS-24.110 §3](#cjs-24110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-Implementation Trust Integrity (Joint Operation Model)*);
+  - [CJS-24.110 §4](#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*);
+  - [CJS-24.110 §5](#cjs-24110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing) (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*);
   - [CJS-6.105 §9](cjs_06.105_support_hosting_classification.md#cjs-6105-9-boundary-between-support-roles-and-merits-decisions) (*Boundary between Support Roles and Merits Decisions*) through
   - [CJS-6.105 §11](cjs_06.105_support_hosting_classification.md#cjs-6105-11-classification-alignment-for-supervised-scope) (*Classification Alignment for Supervised Scope*).
 - Read with:
-  - **CJS-25.110** (*Specific joint interlocks and shared abstractions*);
+  - **CJS-24.110** (*Specific joint interlocks and shared abstractions*);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*);
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
@@ -59,10 +59,10 @@
 
 <br>
 
-Core home: 25
-This file is the joint-structure implementation home for **CJS-25.110** (*Specific joint interlocks and shared abstractions*), including **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-25.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*), and **CJS-25.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
+Core home: 24
+This file is the joint-structure implementation home for **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*), and **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
 
-*In plain terms: this is the joint-structure adopted implementation text in [Corpus](../subcore_03.080_band_integrative.md#corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Twenty-One](../core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*
+*In plain terms: this is the joint-structure adopted implementation text in [Corpus](../subcore_03.080_band_integrative.md#corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Twenty](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*
 
 ## Purpose, Role, and Scope
 
@@ -70,11 +70,11 @@ This file is the joint-structure implementation home for **CJS-25.110** (*Specif
 
 **Role:** This file states joint interlocks for delegated authority, trust integrity, class-scaled staffing, and shared procedural terms. The domain layers retain their local operative rules.
 
-**Layer:** This file is **CJS**, the joint-structure adopted implementation text named in [Chapter One §11 Adopted Implementation Corpus](../core_01.000_constitutional_map.md#11-adopted-implementation-corpus). Constitutional term meaning stays in [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). Which chapter or adopted corpus owns a domain stays in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). [Authority Stack and Internal Hierarchy](../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) is unchanged. Adopted under [Chapter Twenty-Five](../core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge), this text implements the Constitution; it does not narrow it.
+**Layer:** This file is **CJS**, the joint-structure adopted implementation text named in [Chapter One §11 Adopted Implementation Corpus](../core_01.000_constitutional_map.md#11-adopted-implementation-corpus). Constitutional term meaning stays in [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). Which chapter or adopted corpus owns a domain stays in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). [Authority Stack and Internal Hierarchy](../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) is unchanged. Adopted under [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge), this text implements the Constitution; it does not narrow it.
 
 When more than one adopted corpus applies to the same facts, use the default reading stack in [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (*Combined Satisfaction of Jointly Applicable Incorporated Obligations*): **CJS → CS → CI → CF**. The [Fullest Protective Effect](../subcore_03.080_band_integrative.md#fullest-protective-effect) rule among jointly applicable incorporated obligations: [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer).
 
-**CJS-25.110** (*Specific joint interlocks*) states the joint interlocks. Local operative rules remain in the adopted corpus that owns the domain:
+**CJS-24.110** (*Specific joint interlocks*) states the joint interlocks. Local operative rules remain in the adopted corpus that owns the domain:
 
 - [**CS**](../corpus_systems.md) — [System](../subcore_03.075_band_continuity.md#system) classification and stewardship
 - [**CI**](../corpus_institutions.md) — institutional formation, [Governance](../subcore_03.070_band_accountability.md#governance), oversight, and dissolution
@@ -84,23 +84,23 @@ The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_im
 
 | Interlock | What it covers |
 |---|---|
-| [**CJS-25.110 §1**](#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies) (*Hybrid delegated authority*) | Who sits on delegated binding bodies, and how attachment durations are published |
-| [**CJS-25.110 §3**](#cjs-25110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*) | A trust claim fails if any file in the same chain still blocks observation, verification, or challenge |
-| [**CJS-25.110 §4**](#cjs-25110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-scaled lane staffing*) | High-impact lanes need enough qualified sentients, backup, and spread of knowledge |
-| [**CJS-25.110 §5**](#cjs-25110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing) (*Shared procedural abstractions*) | Shared baseline words for delegated bodies, lawful independent forums, backup routing, and representative treatment |
+| [**CJS-24.110 §1**](#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies) (*Hybrid delegated authority*) | Who sits on delegated binding bodies, and how attachment durations are published |
+| [**CJS-24.110 §3**](#cjs-24110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*) | A trust claim fails if any file in the same chain still blocks observation, verification, or challenge |
+| [**CJS-24.110 §4**](#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-scaled lane staffing*) | High-impact lanes need enough qualified sentients, backup, and spread of knowledge |
+| [**CJS-24.110 §5**](#cjs-24110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing) (*Shared procedural abstractions*) | Shared baseline words for delegated bodies, lawful independent forums, backup routing, and representative treatment |
 | [**CJS-6.105 §9**](cjs_06.105_support_hosting_classification.md#cjs-6105-9-boundary-between-support-roles-and-merits-decisions)–[**CJS-6.105 §11**](cjs_06.105_support_hosting_classification.md#cjs-6105-11-classification-alignment-for-supervised-scope) (*Support, hosting, classification*) | Support roles must not decide merits; hosting a forum does not control it; published class must match how the system is run |
 
-## CJS-25.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)
+## CJS-24.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)
 <a id="cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies"></a>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [CJS-25.110 §1.1 Composition Minimum](#cjs-25110-11-composition-minimum); [CJS-25.110 §1.2 Attachment Publication](#cjs-25110-12-attachment-publication).
+- Downstream: [CJS-24.110 §1.1 Composition Minimum](#cjs-24110-11-composition-minimum); [CJS-24.110 §1.2 Attachment Publication](#cjs-24110-12-attachment-publication).
 - Read with:
-  - **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
-  - **CJS-25.110 §1.1** (*Composition minimum*);
-  - **CJS-25.110 §1.2** (*Attachment publication*);
+  - **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
+  - **CJS-24.110 §1.1** (*Composition minimum*);
+  - **CJS-24.110 §1.2** (*Attachment publication*);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
 - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
 - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Topic router*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
@@ -109,14 +109,14 @@ The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_im
 
 <br>
 
-*In plain terms: this package covers hybrid decision bodies for institutions and forums in two steps — **CJS-25.110 §1.1** (*Composition minimum*) says who must be on the body; **CJS-25.110 §1.2** (*Attachment publication*) says what the published rules must spell out about how long members serve. Both steps must be satisfied.*
+*In plain terms: this package covers hybrid decision bodies for institutions and forums in two steps — **CJS-24.110 §1.1** (*Composition minimum*) says who must be on the body; **CJS-24.110 §1.2** (*Attachment publication*) says what the published rules must spell out about how long members serve. Both steps must be satisfied.*
 
-A hybrid design that names home and rotating roles but omits **CJS-25.110 §1.2** (*Attachment publication*) publication mechanics does not satisfy **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*). Naming the mix is not enough; the published term rules have to be there too.
+A hybrid design that names home and rotating roles but omits **CJS-24.110 §1.2** (*Attachment publication*) publication mechanics does not satisfy **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*). Naming the mix is not enough; the published term rules have to be there too.
 
-- [CJS-25.110 §1.1](#cjs-25110-11-composition-minimum) (*Composition minimum*)
-- [CJS-25.110 §1.2](#cjs-25110-12-attachment-publication) (*Attachment publication*)
+- [CJS-24.110 §1.1](#cjs-24110-11-composition-minimum) (*Composition minimum*)
+- [CJS-24.110 §1.2](#cjs-24110-12-attachment-publication) (*Attachment publication*)
 
-### CJS-25.110 §1.1 Composition Minimum
+### CJS-24.110 §1.1 Composition Minimum
 
 *In plain terms: a group that makes binding decisions cannot be all long-serving insiders or all newcomers. It must mix stable "home" members with rotating members — and home members must usually be the minority when the group decides together.*
 
@@ -144,11 +144,11 @@ For forums, apply [CF-16.450 §5 Activation Triggers](../corpus_forum/cf_16.450_
 
 **When institution and forum rules both apply.** Where **CI** and **CF** both speak to the same body, the clearly adopted rule with the [Fullest Protective Effect](../subcore_03.080_band_integrative.md#fullest-protective-effect) governs.
 
-### CJS-25.110 §1.2 Attachment Publication
+### CJS-24.110 §1.2 Attachment Publication
 
-*In plain terms: once the hybrid mix is required (**CJS-25.110 §1.1** (*Composition minimum*)), the published rules must spell out how long rotating members serve, how home-member terms work, and who may not change those durations in secret.*
+*In plain terms: once the hybrid mix is required (**CJS-24.110 §1.1** (*Composition minimum*)), the published rules must spell out how long rotating members serve, how home-member terms work, and who may not change those durations in secret.*
 
-Where **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*) applies, the document must publish:
+Where **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*) applies, the document must publish:
 
 - a bounded formula for rotating attachment that rotating authorities can understand before service;
 - no undefined discretion over how long rotating attachment lasts;
@@ -157,13 +157,13 @@ Where **CJS-25.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)
 
 In everyday reading: publish how long rotating members serve, how home-member terms work, and that those lengths are not changed in secret. Sample formulas are illustrations unless a **primary owner** makes them mandatory. Home-based term rules do not need to copy rotating attachment rules.
 
-## CJS-25.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model)
+## CJS-24.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model)
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*);
+  - **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*);
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4) (*combined satisfaction*);
   - [Chapter Two §14.4.3](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3) (*cross-file Fullest Protective Effect rule*);
   - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*).
@@ -181,7 +181,7 @@ The meanings of **Trust**, **Trustworthiness**, and **Trust Degradation and Misl
 
 A trustworthiness claim is non-compliant if one implementation file gives reassuring signals while another implementation file in the same chain leaves unresolved problems that defeat observable, verifiable, or contestable reliance.
 
-For implementation routing, **Class A**, **Class B**, and **Class C** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** (*System Impact Classifications*) and **[CS-21.305 — Critical system stewardship](../corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** for class-scaled trustworthiness assurance. **Class L** and **Class P** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** (*System Impact Classifications*) criteria and limits, apply **Chapter Eight §4** (*Whole-System Certification Evaluation*) evaluation discipline at proportionate depth (**Class L**, mandatory) or as encouraged practice while validly **Class P**. For Class P, certification becomes mandatory on reclassification to Class L or higher or when the operator voluntarily asserts constitutional compliance, under [Subcore 8-B §2 Why System Alignment Certification Exists](../subcore_08.020_system_alignment_certification_evaluation.md#2-why-system-alignment-certification-exists). Systems may not evade obligations where material external effects exist.
+For implementation routing, **Class A**, **Class B**, and **Class C** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** (*System Impact Classifications*) and **[CS-20.305 — Critical system stewardship](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** for class-scaled trustworthiness assurance. **Class L** and **Class P** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** (*System Impact Classifications*) criteria and limits, apply **Chapter Eight §4** (*Whole-System Certification Evaluation*) evaluation discipline at proportionate depth (**Class L**, mandatory) or as encouraged practice while validly **Class P**. For Class P, certification becomes mandatory on reclassification to Class L or higher or when the operator voluntarily asserts constitutional compliance, under [Subcore 8-B §2 Why System Alignment Certification Exists](../subcore_08.020_system_alignment_certification_evaluation.md#2-why-system-alignment-certification-exists). Systems may not evade obligations where material external effects exist.
 
 Where trust depends on multiple systems, institutions, dependencies, or implementation layers, institutions must maintain a published and auditable map that identifies:
 
@@ -201,17 +201,17 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*)
 - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*)
 
-## CJS-25.110 §4 Class-Scaled Lane Staffing and Competency Redundancy
+## CJS-24.110 §4 Class-Scaled Lane Staffing and Competency Redundancy
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §16.6 Portable Competence](../core_02.040_stewardship_capacity_principles.md#166-portable-competence) (2.040 §16.6) (*the principle this subsection carries out*).
-- Read with: **CJS-25.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
+- Read with: **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
 - Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in
   - **CJS-0.105 §1** (*Topic router*); primary owners
   - **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*),
-  - **CI-21.205** (*Appointment, Competency, Rotation, and Removal*),
+  - **CI-20.205** (*Appointment, Competency, Rotation, and Removal*),
   - **CI-4.215** (*Resource Stewardship and Incentive Integrity*),
   - **CI-16.210** (*Cross-Institution Coordination and Escalation*).
 
@@ -221,7 +221,7 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 
 *In plain terms: high-impact roles cannot depend on one sentient. For materially binding constitutional lanes — especially under higher-risk system classes — institutions need enough qualified sentients, documented backup and succession, and real spread of knowledge so the lane stays competent without becoming fragile or captured.*
 
-This rule covers roles with materially binding effect where [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) or **CS-21.305 — Critical system stewardship** scales the burden. Router topic: **CJS-R18** in **CJS-0.105 §1** (*Cross-File Routing*).
+This rule covers roles with materially binding effect where [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) or **CS-20.305 — Critical system stewardship** scales the burden. Router topic: **CJS-R18** in **CJS-0.105 §1** (*Cross-File Routing*).
 
 Before using role, role-holder, stewardship, operator, accountable-role, or lane terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*), [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*), and any controlling standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [§4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
 
@@ -239,14 +239,14 @@ Staffing must be real, not just numerical. Responsibility cannot be spread so th
 
 Apply [Chapter Two §16.6 Portable Competence](../core_02.040_stewardship_capacity_principles.md#166-portable-competence) to that coverage: an alternate counts only if it would not fail for the same reason as the steward it covers, and succession and handoffs must be exercised, with gaps recorded and corrected. A second copy of an AI system with the same flaw is not coverage. Cross-training does not authorize a sentient to check its own earlier work, bypass a competency bar, or obtain evidence beyond its lawful access. Rotation remains a tool, not a duty to move every steward through every role.
 
-The constitutional requirements for authorized roles, competency, and succession are in [Chapter Twenty-One §7 Authorized Roles, Competency Development, and Contribution](../core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution). Domain detail remains in **CI-6.205** (*Institutional design, separation of powers, and authority custody*), **CI-21.205** (*Appointment, competency, rotation, and removal*), **CI-4.215** (*Resource stewardship and incentive integrity*), **CI-16.210** (*Cross-institution coordination and escalation*), and [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-21.305 — Critical system stewardship**.
+The constitutional requirements for authorized roles, competency, and succession are in [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](../core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution). Domain detail remains in **CI-6.205** (*Institutional design, separation of powers, and authority custody*), **CI-20.205** (*Appointment, competency, rotation, and removal*), **CI-4.215** (*Resource stewardship and incentive integrity*), **CI-16.210** (*Cross-institution coordination and escalation*), and [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-20.305 — Critical system stewardship**.
 
-## CJS-25.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing
+## CJS-24.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-25.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
+- Read with: **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
 - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
 - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Topic router*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
 - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
@@ -256,7 +256,7 @@ The constitutional requirements for authorized roles, competency, and succession
 
 <br>
 
-*In plain terms: institutions and forums use different local rulebooks, but they need the same baseline words for delegated bodies, lawful independent forums, backup routing when a lead forum cannot act in time, and representative procedures that still preserve individual contest rights. **CJS-25.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) states those shared terms; **CI** and **CF** state the full operative detail.*
+*In plain terms: institutions and forums use different local rulebooks, but they need the same baseline words for delegated bodies, lawful independent forums, backup routing when a lead forum cannot act in time, and representative procedures that still preserve individual contest rights. **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) states those shared terms; **CI** and **CF** state the full operative detail.*
 
 These shared **CJS** terms apply wherever the following owner files apply, as routed in **CJS-0.105 §1** (*Cross-File Routing*):
 

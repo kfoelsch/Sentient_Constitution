@@ -1,8 +1,8 @@
-# CHAPTER TWENTY-ONE: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP
+# CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty-One**, the **Constitutional Contract Layer** — constitutional legitimacy and stewardship requirements for governing authority, distinct from **Stakeholder System Participation** in already-authorized systems ([Preamble](core_00.000_preamble.md#preamble--foundational-requirements)). Amendment and adoption validity controls continue in [Chapters Twenty-Eight through Thirty](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty**, the **Constitutional Contract Layer** — constitutional legitimacy and stewardship requirements for governing authority, distinct from **Stakeholder System Participation** in already-authorized systems ([Preamble](core_00.000_preamble.md#preamble--foundational-requirements)). Amendment and adoption validity controls continue in [Chapters Twenty-Eight through Thirty](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
@@ -12,7 +12,7 @@
 > Where this lives (navigation):
 > - **Constitutional owner:** this chapter defines legitimacy and stewardship requirements for governing authority.
 > - **Implementation owner:** designated implementation layers provide procedural oversight mechanics, staffing design, operational controls, and designated institutional mechanics.
-> - **Attached subcore files:** [Subcore 21-A](subcore_21.010_governance_disclosure.md#subcore-21-a-governance-disclosure) (*Governance Disclosure*) holds the minimum contents of the governance report every institution publishes. [Subcore 21-B](subcore_21.020_selection_funding.md#subcore-21-b-selection-funding) (*Selection Funding*) holds the standard detail of the selection-funding boundaries: the disclosure register, the protected-identity route, the anti-circumvention rules, and the default caps, limits, public-support design, and outcome-review measures. [Subcore 21-C](subcore_21.030_voting_entitlement.md#subcore-21-c-voting-entitlement) (*Voting Entitlement*) holds the full rules of governance-voting entitlement that Chapter Twenty-Seven §6.1 states in one line each: entitlement and its suspension, the separation from stakeholder voice, the bar on age rules, joining the electorate and counting the residence period, the political-equality floor, and the rules for withholding and restoring durable political voice. [Subcore 21-D](subcore_21.040_sortition_integrity.md#subcore-21-d-sortition-integrity) (*Sortition Integrity*) holds the standard detail of sortition: the uses it may serve, the integrity rules a mechanism must publish, and the operational safeguards. [Subcore 21-E](subcore_21.050_role_holders_interpretive_bodies.md#subcore-21-e-role-holders-and-interpretive-bodies) (*Role Holders and Interpretive Bodies*) holds the published rules for role holders (qualification, succession, rotation, removal, and post-service limits) and the composition controls for bodies that interpret the Constitution. [Subcore 21-F](subcore_21.060_binding_collective_choice.md#subcore-21-f-binding-collective-choice) (*Binding Collective Choice*) holds the full rules behind §6.2 and §6.3: what is published in advance, how outcomes are verified, the binding gate, method neutrality, the decision-resolution requirements, the Charter Pointer rule, and related rules elsewhere.
+> - **Attached subcore files:** [Subcore 20-A](subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) (*Governance Disclosure*) holds the minimum contents of the governance report every institution publishes. [Subcore 20-B](subcore_20.020_selection_funding.md#subcore-20-b-selection-funding) (*Selection Funding*) holds the standard detail of the selection-funding boundaries: the disclosure register, the protected-identity route, the anti-circumvention rules, and the default caps, limits, public-support design, and outcome-review measures. [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*) holds the full rules of governance-voting entitlement that Chapter Twenty-Seven §6.1 states in one line each: entitlement and its suspension, the separation from stakeholder voice, the bar on age rules, joining the electorate and counting the residence period, the political-equality floor, and the rules for withholding and restoring durable political voice. [Subcore 20-D](subcore_20.040_sortition_integrity.md#subcore-20-d-sortition-integrity) (*Sortition Integrity*) holds the standard detail of sortition: the uses it may serve, the integrity rules a mechanism must publish, and the operational safeguards. [Subcore 20-E](subcore_20.050_role_holders_interpretive_bodies.md#subcore-20-e-role-holders-and-interpretive-bodies) (*Role Holders and Interpretive Bodies*) holds the published rules for role holders (qualification, succession, rotation, removal, and post-service limits) and the composition controls for bodies that interpret the Constitution. [Subcore 20-F](subcore_20.060_binding_collective_choice.md#subcore-20-f-binding-collective-choice) (*Binding Collective Choice*) holds the full rules behind §6.2 and §6.3: what is published in advance, how outcomes are verified, the binding gate, method neutrality, the decision-resolution requirements, the Charter Pointer rule, and related rules elsewhere.
 > - **Anti-relocation rule:** constitutional legitimacy thresholds remain here; workflow detail belongs to owner layers.
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line uses the same layout as Chapter Four: it appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Where a subsection opens with lead-in sentences before a list (for example, **§§ 3.1–3.2** after the mechanism-family lead-in, section 5 before its **Chapter Three** stewardship-definition index list, and section 5.1 before its equality-floor list), the gloss sits immediately before the list or the block it most closely tracks. Reader-facing gloss only.
@@ -21,7 +21,7 @@
 
 <br>
 
-Chapter Twenty-One is the constitutional owner of **constitutional-contract legitimacy, stewardship direction, concentration, and democratic checks**.
+Chapter Twenty is the constitutional owner of **constitutional-contract legitimacy, stewardship direction, concentration, and democratic checks**.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -36,13 +36,13 @@ Chapter Twenty-One is the constitutional owner of **constitutional-contract legi
 
 *In plain terms: this chapter states the constitutional contract for governing power — what must be true for rule-making to count as legitimate and stewardship to count as constitutional. The minimum bar lives here; most operating detail lives in implementation layers.*
 
-**Purpose:** Chapter Twenty-One states the Constitutional Contract Layer. It defines who may govern, what permits governing power, and what stewardship character must be maintained.
+**Purpose:** Chapter Twenty states the Constitutional Contract Layer. It defines who may govern, what permits governing power, and what stewardship character must be maintained.
 
 **Role:** The chapter sets constitutional requirements for governing authority itself, not full operating detail:
 
 - It takes the integrated constraint stack in [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) and the [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floor as fixed.
 - **Sections 3 to 7** carry its stewardship and collective-choice requirements.
-- Amendment and adoption validity continue in [Chapters Twenty-Eight through Thirty](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity).
+- Amendment and adoption validity continue in [Chapters Twenty-Eight through Thirty](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity).
 
 **Chapter scope:** The chapter sets constitutional requirements, not full operating detail. It leaves:
 
@@ -93,14 +93,14 @@ Every system of rules rests on someone's authority to make them. If that authori
 - Subsections: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*Mechanism Families, Auditability, and Pluralism*); [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*Eligibility, Contested Selection, and Democratic Minimums*); [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*Recall-Class Pathways and Mid-Cycle Transfer Guardrails*).
 - Downstream: Integrity, strategy, voting, and role obligations under
   - [§§ 4–7](#4-ethical-culture-and-integrity-federated-scale); adoption and ratification under
-  - [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (23.000) legitimacy, participation, and contestability in Chapter Four — especially
+  - [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000) legitimacy, participation, and contestability in Chapter Four — especially
   - [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
   - [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), and the expression, assembly, and procedural-fairness articles keyed in the operative text below.
 - Read with: designated **corpus** hooks named in this section:
-  - **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)**;
+  - **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**;
   - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*);
-  - [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*); and
+  - [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*); and
   - [CI-4.215](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity) (*Resource stewardship and incentive integrity*).
 </details>
 
@@ -127,7 +127,7 @@ Recognized mechanism families fall into three groups:
   - **treaty, compact, or Constitutional Charter** adoption with recorded assent.
 - **Combinations:**
   - hybrid or ordered designs that satisfy **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions; and
-  - **lot drawn from an elected pool**, in which the seats of a wider body are filled by lot from the elected members of smaller bodies, under [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool). A design of elected local assemblies with regional and national assemblies drawn by lot from local members is the recommended model for a polity's assemblies, set out in [CI-21.205 §8](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-8-reference-design-tiered-assemblies) (*Reference Design: Tiered Assemblies*). No adopter is required to use it.
+  - **lot drawn from an elected pool**, in which the seats of a wider body are filled by lot from the elected members of smaller bodies, under [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool). A design of elected local assemblies with regional and national assemblies drawn by lot from local members is the recommended model for a polity's assemblies, set out in [CI-20.205 §8](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-8-reference-design-tiered-assemblies) (*Reference Design: Tiered Assemblies*). No adopter is required to use it.
 
 <a id="312-sortition-integrity-and-anti-capture-use"></a>
 
@@ -137,17 +137,17 @@ Recognized mechanism families fall into three groups:
 
 Sortition is governed by these rules:
 
-- **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The bodies it may serve and the capture routes it guards against are listed in [Subcore 21-D §3 Anti-Capture Uses](subcore_21.040_sortition_integrity.md#3-anti-capture-uses).
+- **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The bodies it may serve and the capture routes it guards against are listed in [Subcore 20-D §3 Anti-Capture Uses](subcore_20.040_sortition_integrity.md#3-anti-capture-uses).
 - **Required use for Independent Bodies:** The decision-makers of every Independent Body are drawn by lot from the candidates who pass its competency gate, under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- **Integrity requirement:** A sortition mechanism that exercises or materially shapes **governing authority** must publish auditable rules for how members are selected, excluded, replaced, supported, briefed, and protected, and contest routes for selection failure, manipulation, capture, or procedural distortion. The full list is in [Subcore 21-D §4 Published Integrity Rules](subcore_21.040_sortition_integrity.md#4-published-integrity-rules).
-  - Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**Article XVI-A**](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest. For a standing assembly drawn from an elected pool, the bar applies to [**interested parties**](subcore_03.070_band_accountability.md#interested-party), and contact from members of the authorizing community in their own capacity is allowed when logged in the open briefing record, as [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) sets out.
+- **Integrity requirement:** A sortition mechanism that exercises or materially shapes **governing authority** must publish auditable rules for how members are selected, excluded, replaced, supported, briefed, and protected, and contest routes for selection failure, manipulation, capture, or procedural distortion. The full list is in [Subcore 20-D §4 Published Integrity Rules](subcore_20.040_sortition_integrity.md#4-published-integrity-rules).
+  - Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**Article XVI-A**](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest. For a standing assembly drawn from an elected pool, the bar applies to [**interested parties**](subcore_03.070_band_accountability.md#interested-party), and contact from members of the authorizing community in their own capacity is allowed when logged in the open briefing record, as [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) sets out.
 - **No legitimacy laundering:** A civic lottery, citizens' assembly, or randomly selected panel must not be used as legitimacy theater for decisions when an interested authority controls, in a way that defeats meaningful deliberation, contestability, or the participation gates of **Article XIV-A** (*Stakeholder System Participation and Representation*) and **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*):
   - the agenda;
   - the evidence record;
   - facilitator control;
   - the implementation response; or
   - acceptance criteria.
-- **Operational safeguards:** Operational safeguards for sortition integrity belong in designated implementation text, listed for this subsection. The safeguards they must cover are listed in [Subcore 21-D §5 Operational Safeguards](subcore_21.040_sortition_integrity.md#5-operational-safeguards).
+- **Operational safeguards:** Operational safeguards for sortition integrity belong in designated implementation text, listed for this subsection. The safeguards they must cover are listed in [Subcore 20-D §5 Operational Safeguards](subcore_20.040_sortition_integrity.md#5-operational-safeguards).
 
 <a id="313-auditability-publication-and-non-usurpation"></a>
 
@@ -160,7 +160,7 @@ The active mechanism must be open to verification, and nothing short of it count
   - renewal or reauthorization cadence; and
   - material limits on delegated power.
   Auditability must be proportionate to the classification under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and to **material impact** under Chapter Three ([*Material*](subcore_03.085_band_oversight.md#material), [*Dependency*](subcore_03.075_band_continuity.md#dependency), [*Stakeholder*](subcore_03.090_band_participation.md#stakeholder)).
-- **Non-Usurpation:** Governing bodies may not treat silence, usage alone, or **marketing alignment** as substitute authorization. Deliberate adoption remains governed by [**Chapter twenty-three §12** (*Ratification and Adoption*)](core_23.000_amendment_ratification.md#12-ratification-and-adoption).
+- **Non-Usurpation:** Governing bodies may not treat silence, usage alone, or **marketing alignment** as substitute authorization. Deliberate adoption remains governed by [**Chapter twenty-two §12** (*Ratification and Adoption*)](core_22.000_amendment_ratification.md#12-ratification-and-adoption).
 
 <a id="314-contestation-correction-and-pluralism"></a>
 
@@ -204,8 +204,8 @@ Age is not a qualification for governing or for critical stewardship:
 
 - **Eligibility without age requirements:**
     - Roles that exercise **governing authority** under this chapter must not impose a **calendar age** or a **life-stage ceiling** as an eligibility condition.
-    - The same prohibition applies to roles under **Critical System Stewardship** as defined in **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)**.
-    - **Competency**, **succession readiness**, and **fitness** standards remain governed by **Chapter Twenty-Seven**, section **6** (*Authorized Roles, Competency Development, and Contribution*), **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)**, designated implementation text, and the institutional family (e.g. appointment and role-pathway mechanics under **[CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and related sections) as applicable.
+    - The same prohibition applies to roles under **Critical System Stewardship** as defined in **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**.
+    - **Competency**, **succession readiness**, and **fitness** standards remain governed by **Chapter Twenty-Seven**, section **6** (*Authorized Roles, Competency Development, and Contribution*), **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, designated implementation text, and the institutional family (e.g. appointment and role-pathway mechanics under **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and related sections) as applicable.
     - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](subcore_03.090_band_participation.md#substantive-fairness), [**Proportionality**](subcore_03.070_band_accountability.md#proportionality), and [**Necessity**](subcore_03.070_band_accountability.md#necessity) in Chapter Three, and not used as **proxies** for age-based exclusion.
 
 <a id="323-contested-selection-opposition-protection-and-peaceful-succession"></a>
@@ -234,22 +234,22 @@ Money given or spent to influence a selection is limited by these rules:
 - **What the boundaries are and where they apply:**
     - **Money is not speech:** Under [**Article XI-B**](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*), giving or spending to influence a selection is conduct, not expression. Contributions to campaigns, candidates, nominees, and appointers can and should be limited, and the limits below are not limits on expression. The purpose is that a selection reflects the authorizing community, not the money behind a candidate.
     - **Scope:** These boundaries apply where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment. They do not apply to sortition, which has its own integrity requirement above, or to the ratification votes of member bodies in federated or treaty designs.
-    - **Mechanism-neutral:** These boundaries require a contribution cap but do not require a candidate spending limit or public financing. An adopter may set a spending limit for candidates and nominees; if it does, the limit must be viewpoint-neutral and high enough for a challenger to compete. A design in which undisclosed or ineligible funding can decide a selection fails the **contested selection** check above. Where external law forbids a boundary, the adopter applies it as far as that law allows and publishes the gap, as [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law) provides.
+    - **Mechanism-neutral:** These boundaries require a contribution cap but do not require a candidate spending limit or public financing. An adopter may set a spending limit for candidates and nominees; if it does, the limit must be viewpoint-neutral and high enough for a challenger to compete. A design in which undisclosed or ineligible funding can decide a selection fails the **contested selection** check above. Where external law forbids a boundary, the adopter applies it as far as that law allows and publishes the gap, as [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law) provides.
     - **Opposition protection:** These rules must not be used to deter the organizing, communication, and dissent protected by **opposition protection** above.
 - **Who may give:**
     - **Eligible sources:** Only sentients who belong to the authorizing community, giving from their own resources, may give money or in-kind support. Institutions (including companies, unions, associations, and funds) and systems may not.
     - **Outside the authorizing community:** No money, in-kind support, or organized campaign activity may come from outside the authorizing community, whether directly, through a third party, or through any other intermediary.
-    - **Anti-circumvention:** Directed or reimbursed gifts, bundling, gifts in another's name, soft loans, and in-kind support all count toward these limits, as [Subcore 21-B §4 Anti-Circumvention](subcore_21.020_selection_funding.md#4-anti-circumvention) sets out.
+    - **Anti-circumvention:** Directed or reimbursed gifts, bundling, gifts in another's name, soft loans, and in-kind support all count toward these limits, as [Subcore 20-B §4 Anti-Circumvention](subcore_20.020_selection_funding.md#4-anti-circumvention) sets out.
 - **How much may be given and spent:**
-    - **Caps:** Every adopter must cap what one donor may give in a selection cycle, counting gifts from related donors and accounts together, and must publish the cap and its reasons. The default cap, and the rules for setting a different one, are in [Subcore 21-B §5 Contribution Caps](subcore_21.020_selection_funding.md#5-contribution-caps).
-    - **Third-party spending:** Anyone other than a candidate or nominee who spends to influence a selection must register, identify themselves, report sources and spending, stay within a published limit, and not coordinate with a candidate, nominee, or appointer. Their funders are bound by the eligible-source rules and the cap. The default limit is in [Subcore 21-B §6 Third-Party Spending Limits](subcore_21.020_selection_funding.md#6-third-party-spending-limits).
-    - **Public support (optional):** An adopter may, but need not, offer public support to candidates. If it does, its access rules must not lock in established candidates or parties. A default design is in [Subcore 21-B §7 Public Support Default Design](subcore_21.020_selection_funding.md#7-public-support-default-design).
+    - **Caps:** Every adopter must cap what one donor may give in a selection cycle, counting gifts from related donors and accounts together, and must publish the cap and its reasons. The default cap, and the rules for setting a different one, are in [Subcore 20-B §5 Contribution Caps](subcore_20.020_selection_funding.md#5-contribution-caps).
+    - **Third-party spending:** Anyone other than a candidate or nominee who spends to influence a selection must register, identify themselves, report sources and spending, stay within a published limit, and not coordinate with a candidate, nominee, or appointer. Their funders are bound by the eligible-source rules and the cap. The default limit is in [Subcore 20-B §6 Third-Party Spending Limits](subcore_20.020_selection_funding.md#6-third-party-spending-limits).
+    - **Public support (optional):** An adopter may, but need not, offer public support to candidates. If it does, its access rules must not lock in established candidates or parties. A default design is in [Subcore 20-B §7 Public Support Default Design](subcore_20.020_selection_funding.md#7-public-support-default-design).
 - **Openness and conflicts:**
-    - **Disclosure:** Material money, in-kind support, or organized campaigning by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) for a candidate, nominee, or appointer must be disclosed publicly before the selection is decided, in time for the authorizing community to weigh it. [Subcore 21-B §3 Disclosure Register and Protected-Identity Route](subcore_21.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) explains how gifts are listed publicly, and how a donor who could face retaliation can keep their name private while the amount stays public.
+    - **Disclosure:** Material money, in-kind support, or organized campaigning by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) for a candidate, nominee, or appointer must be disclosed publicly before the selection is decided, in time for the authorizing community to weigh it. [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) explains how gifts are listed publicly, and how a donor who could face retaliation can keep their name private while the amount stays public.
     - **Dependency:** Support that creates material dependency between the selected sentient and the supporter is a conflict under **Article XV-A** (*Non-Capture Structure*). It must be disclosed, and the selected sentient must recuse from matters in which the supporter has a material stake.
 - **Enforcement and review:**
     - **Enforcement:** Compliance must be audited by a body structurally separate from the candidates and appointers, which is an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum or an equivalent independent check. It may order correction, clawback of ineligible funds, and disqualification where a violation is material. Violations route as integrity triggers under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and **CJS-3.110 §6** (*integrity assurance and resilience operations*).
-    - **Outcome review:** At each periodic revalidation under [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed, and revise them where they fall short. The measures it must publish are in [Subcore 21-B §8 Outcome Review Measures](subcore_21.020_selection_funding.md#8-outcome-review-measures).
+    - **Outcome review:** At each periodic revalidation under [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the adopter must test whether these boundaries reduce capture, not only whether they are followed, and revise them where they fall short. The measures it must publish are in [Subcore 20-B §8 Outcome Review Measures](subcore_20.020_selection_funding.md#8-outcome-review-measures).
 
 <a id="325-forum-appointment-independence-requirement"></a>
 
@@ -260,7 +260,7 @@ Forums judge the very authorities that govern, so those authorities must not get
 - Every forum family is an **Independent Body** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent): [**Sentient**](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [**Institutional**](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [**Environment**](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [**Constitutional**](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) forums, and [**Technical Forum Domains**](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Their members are drawn by lot from the sentients who pass a published competency gate, under *Appointment by sortition* in that section. The Electoral Office runs the draw under [Subcore 7-A §7 Public Draws](subcore_07.010_electoral_office.md#7-public-draws), and the governing authority has no part in it.
 - Where a forum's qualified pool is too thin to draw from, as may happen in a specialized Technical Forum Domain, *Other methods* in that section allows **published**, **contested**, **rotatable** appointment for that seat, with the reason published, and every other requirement still applies.
 - Failure to appoint or fund forum benches to the [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) remedy-system durability minimum is a legitimacy and remedy failure, not a gap that implementation may leave open.
-- Who qualifies for these seats, how members rotate, and how they can be removed is set out in [Subcore 21-E — Role Holders and Interpretive Bodies](subcore_21.050_role_holders_interpretive_bodies.md#subcore-21-e-role-holders-and-interpretive-bodies). Staffing depth, periodic review, and each institution's role map are in [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*). Neither may narrow this requirement.
+- Who qualifies for these seats, how members rotate, and how they can be removed is set out in [Subcore 20-E — Role Holders and Interpretive Bodies](subcore_20.050_role_holders_interpretive_bodies.md#subcore-20-e-role-holders-and-interpretive-bodies). Staffing depth, periodic review, and each institution's role map are in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*). Neither may narrow this requirement.
 
 #### 3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails
 
@@ -294,8 +294,8 @@ Forums judge the very authorities that govern, so those authorities must not get
     - **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*) where internal role process applies.
 
     A recall must not stand in for removal for cause or discipline of one role holder where that conduct belongs in:
-    - the removal pathway of [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
-    - **[CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); or
+    - the removal pathway of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
+    - **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); or
     - other incorporated procedure.
 - **Anti-serial abuse and stability:** Recall must not become a tool for structured harassment or permanent campaigning.
     - Mechanisms must include **cooling** or **anti-serial** rules proportionate to **material impact** and to the system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
@@ -444,7 +444,7 @@ These institutions are bounded:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-authorization-and-legitimacy-of-governing-authority) documented legitimacy mechanism; [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) stewardship alignment for collective decisions.
-- Downstream: Subsections [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); adoption documents, supremacy, and non-regression in [Chapters Twenty-Eight through Thirty](core_22.000_non_regression.md) as summarized in the **Cross-reference (Chapter Twenty-Seven)** note at the end of this section.
+- Downstream: Subsections [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); adoption documents, supremacy, and non-regression in [Chapters Twenty-Eight through Thirty](core_21.000_non_regression.md) as summarized in the **Cross-reference (Chapter Twenty-Seven)** note at the end of this section.
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), especially [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) and related subarticles cited in §6.
 </details>
 
@@ -476,22 +476,22 @@ Where an adopter's legitimacy mechanism includes collective voting or an analogo
 
 *In plain terms: eligible sentients get a real vote when the rules say they do — and on the big questions (who governs and how), each voice counts equally. Weighting by impact can apply inside an already-authorized system for many decisions, but not as a trick to dilute the foundational vote. Calendar age and substrate class cannot be used to weight those foundational choices. A sentient votes after a residence period of one year, one sentient has one vote however many places it runs in, and creating voters to swing a vote is a violation by whoever does it. A standing lock may pause ordinary voting on a gated pathway, but standing games cannot permanently silence someone; the gravest misconduct may withhold foundational voice until restitution is actually complete — not as vague retaliation.*
 
-This subsection implements **Chapter Four**, **Article X-B** (*Governance Participation and Voting Entitlement*). Its full rules are in [Subcore 21-C](subcore_21.030_voting_entitlement.md#subcore-21-c-voting-entitlement) (*Voting Entitlement*). Every sentient is guaranteed the following:
+This subsection implements **Chapter Four**, **Article X-B** (*Governance Participation and Voting Entitlement*). Its full rules are in [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*). Every sentient is guaranteed the following:
 
 - **Who may vote:** the entitlement and what may and may not limit it:
-    - **Entitlement:** a sentient who meets published, contestable eligibility criteria votes in governance and in comparable binding collective choice, and only a standing lock on the **governance-voting** pathway may suspend or limit that vote ([Subcore 21-C §3 Governance-Voting Entitlement](subcore_21.030_voting_entitlement.md#3-governance-voting-entitlement)).
-    - **Stakeholder voice is separate:** stake-weighted stakeholder voice inside an authorized system is not governance voting, and a lock on one does not by itself strip the other ([Subcore 21-C §4 Stakeholder Voice Is Separate](subcore_21.030_voting_entitlement.md#4-stakeholder-voice-is-separate)).
-    - **No age disqualification:** calendar age or life stage alone never disqualifies, and competency, capacity, or role-fitness requirements must not operate as disguised age discrimination ([Subcore 21-C §5 No Age Disqualification](subcore_21.030_voting_entitlement.md#5-no-age-disqualification)).
+    - **Entitlement:** a sentient who meets published, contestable eligibility criteria votes in governance and in comparable binding collective choice, and only a standing lock on the **governance-voting** pathway may suspend or limit that vote ([Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement)).
+    - **Stakeholder voice is separate:** stake-weighted stakeholder voice inside an authorized system is not governance voting, and a lock on one does not by itself strip the other ([Subcore 20-C §4 Stakeholder Voice Is Separate](subcore_20.030_voting_entitlement.md#4-stakeholder-voice-is-separate)).
+    - **No age disqualification:** calendar age or life stage alone never disqualifies, and competency, capacity, or role-fitness requirements must not operate as disguised age discrimination ([Subcore 20-C §5 No Age Disqualification](subcore_20.030_voting_entitlement.md#5-no-age-disqualification)).
 - **Joining the electorate:** how a sentient enters the electorate, the same way for everyone:
-    - **Residence period:** a sentient enters the electorate for **governance voting**, including **Foundational Constitutional Choice**, after a **residence period** of one continuous year. It is the same for every sentient, whatever its age, substrate, or origin, an adopter may not lengthen or shorten it, and it delays no other right: the sentient is protected under the Chapter Four Rights Floor from the start ([Subcore 21-C §6 Joining the Electorate](subcore_21.030_voting_entitlement.md#6-joining-the-electorate)).
+    - **Residence period:** a sentient enters the electorate for **governance voting**, including **Foundational Constitutional Choice**, after a **residence period** of one continuous year. It is the same for every sentient, whatever its age, substrate, or origin, an adopter may not lengthen or shorten it, and it delays no other right: the sentient is protected under the Chapter Four Rights Floor from the start ([Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate)).
     - **One subject, one vote:** each distinct subject holds one vote, and running in more than one place or acting through branches does not add votes.
     - **Protection first:** an entity whose sentience status or subject count is still being decided is protected under the Chapter Four Rights Floor from the start, and enters the electorate when its status and count are settled and its residence period is complete.
     - **No creating voters:** creating sentients, or inducing branches to elect to be distinct, to change the outcome of a vote is non-compliant conduct by the creator, and the created sentients keep their own entitlement.
 - **Equal and lasting voice:** how much each vote weighs, and how long it can be withheld:
-    - **Political-equality floor:** in **Foundational Constitutional Choice** (who holds governing authority, under what legitimacy mechanism, with what scope and durable terms), each sentient has equal participation weight ([Subcore 21-C §7 Political-Equality Floor](subcore_21.030_voting_entitlement.md#7-political-equality-floor)):
+    - **Political-equality floor:** in **Foundational Constitutional Choice** (who holds governing authority, under what legitimacy mechanism, with what scope and durable terms), each sentient has equal participation weight ([Subcore 20-C §7 Political-Equality Floor](subcore_20.030_voting_entitlement.md#7-political-equality-floor)):
         - **Weighting only inside authorized governance:** weighting by impact, dependency, or standing applies only within governance already authorized, never to the foundational authorization itself; and
         - **Barred factors:** calendar age, substrate class, and lineage are never weighting factors.
-    - **Durable political voice:** a standing lock may suspend ordinary governance-voting entitlement but must never be used to take away political voice for good ([Subcore 21-C §8 Durable Political-Voice Floor and Restoration](subcore_21.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration)):
+    - **Durable political voice:** a standing lock may suspend ordinary governance-voting entitlement but must never be used to take away political voice for good ([Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration)):
         - **The only ground for withholding:** only a final designation of anti-constitutional misconduct for a **Violation Axis slot 7, 8, or 9** finding under **Chapter Fourteen** withholds durable political voice, and only until restitution is complete;
         - **Good-faith inability:** a sentient who is genuinely working to make restitution does not stay without a voice merely because it cannot yet finish. Poverty, disability, exile, loss of substrate, or uncertainty about how much is owed is never, on its own, a reason to keep voice withheld while that good-faith effort continues;
         - **Partial restoration:** where full restitution cannot be made despite good-faith effort, the procedure under **Chapter Sixteen** may set partial or conditional milestones instead, and meeting them may restore voice;
@@ -511,7 +511,7 @@ This subsection implements **Chapter Four**, **Article X-B** (*Governance Partic
 
 *In plain terms: rules must be clear before the fact, records **must be open to verification**, high-stakes choices need legitimacy gates — and many voting methods are allowed if **participants** can understand them and push back.*
 
-This subsection sets the requirements for the outcome records, gates, and methods of governance mechanisms. Their full text is in [Subcore 21-F §3 Records, Gates, and Method Neutrality](subcore_21.060_binding_collective_choice.md#3-records-gates-and-method-neutrality). Every sentient is guaranteed the following:
+This subsection sets the requirements for the outcome records, gates, and methods of governance mechanisms. Their full text is in [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality). Every sentient is guaranteed the following:
 
 - **Rules in advance:** the scope of the decision, the electorate or weighting model, and the quorum or threshold logic are published before the decision.
 - **Verifiable outcomes:** outcome records support independent verification in proportion to impact, and a material integrity defect triggers review.
@@ -538,15 +538,15 @@ This subsection sets the requirements for the outcome records, gates, and method
 
 *In plain terms: serious collective decisions need a real process — hear **affected** **parties** out first, bring in independent eyes when stakes are high, publish how weighting works, handle rights conflicts openly, treat "emergency" as narrow and temporary, and leave the door open when reality diverges from the plan.*
 
-Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must meet these requirements. Their full text, and the Chapter Three definitions that specify them, are in [Subcore 21-F §4 Decision-Resolution Requirements for Binding Stakeholder Choice](subcore_21.060_binding_collective_choice.md#4-decision-resolution-requirements-for-binding-stakeholder-choice):
+Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must meet these requirements. Their full text, and the Chapter Three definitions that specify them, are in [Subcore 20-F §4 Decision-Resolution Requirements for Binding Stakeholder Choice](subcore_20.060_binding_collective_choice.md#4-decision-resolution-requirements-for-binding-stakeholder-choice):
 
 - **Structured process:** deliberation starts locally, options are evaluated in more than one way, and the decision can be reopened when results diverge from the plan.
 - **Limited weighting:** stakeholder representation and weight stay within published limits.
 - **Open rights collisions:** a conflict between rights is resolved and recorded openly, under **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
 - **Narrow emergencies:** acting before deliberation is allowed only as a narrow, temporary exception, read with [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
-- **Charter Pointer:** a System Charter or Institutional Charter points to these published process rules rather than repeating them ([Subcore 21-F §5 Charter Pointer Rule](subcore_21.060_binding_collective_choice.md#5-charter-pointer-rule)).
+- **Charter Pointer:** a System Charter or Institutional Charter points to these published process rules rather than repeating them ([Subcore 20-F §5 Charter Pointer Rule](subcore_20.060_binding_collective_choice.md#5-charter-pointer-rule)).
 
-How these rules meet other chapters and implementation text is set out in [Subcore 21-F §6 Related Rules Elsewhere](subcore_21.060_binding_collective_choice.md#6-related-rules-elsewhere).
+How these rules meet other chapters and implementation text is set out in [Subcore 20-F §6 Related Rules Elsewhere](subcore_20.060_binding_collective_choice.md#6-related-rules-elsewhere).
 
 ### 7. Authorized Roles, Competency Development, and Contribution
 <details>
@@ -556,11 +556,11 @@ How these rules meet other chapters and implementation text is set out in [Subco
 - Downstream: Role integrity and due-process requirements in
   - [Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements); **corpus** design and lane hooks in
   - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**,
-  - [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), and
-  - [CJS-25.110](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-specific-joint-interlocks-and-shared-abstractions) (*Specific joint interlocks and shared abstractions*) as cited below.
+  - [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), and
+  - [CJS-24.110](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-specific-joint-interlocks-and-shared-abstractions) (*Specific joint interlocks and shared abstractions*) as cited below.
 - Read with:
-  - **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** and **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and
-  - **CI-21.205** (*Appointment, competency, rotation, and removal*) /
+  - **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** and **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and
+  - **CI-20.205** (*Appointment, competency, rotation, and removal*) /
   - **CI-4.215** (*Resource stewardship and incentive integrity*) /
   - **CI-16.210** (*Cross-institution coordination and escalation*) in the implementation corpus, where this chapter's rules cite them;
   - [Chapter Two §16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1) (*the same duties bind every kind of steward; adopted implementation text may add logging, attribution, and capability limits, but never a softer internal code*);
@@ -596,12 +596,12 @@ Adopters must maintain documented, auditable, and challengeable role definitions
 - set participation terms; or
 - release evidence.
 
-The seat types and boundaries are fixed in **CI-21.205 §6** (*Seat catalog*), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
+The seat types and boundaries are fixed in **CI-20.205 §6** (*Seat catalog*), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
 
 Staffing and backup scale with the class of the system, through class-scaled lane staffing and competency-redundancy interlocks:
 
-- **What they combine:** the system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, with the lane design under **[CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); and
-- **Where they are applied:** through **CJS-25.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*) and its routed owner hooks.
+- **What they combine:** the system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, with the lane design under **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); and
+- **Where they are applied:** through **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*) and its routed owner hooks.
 
 <a id="72-development-pathways-and-incentives"></a>
 
@@ -613,7 +613,7 @@ Qualified sentients must have non-arbitrary stewardship-development pathways int
 
 #### 7.3 Real Authority, Not Symbols
 
-Titles or advisory forums do not satisfy this section where real authority and competency are required for materially binding decisions. Detailed role taxonomy, qualification/succession controls, stewardship-development pathway access implementation, and incentive-governance mechanics are governed by [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) and **CI-4.215** (*Resource stewardship and incentive integrity*).
+Titles or advisory forums do not satisfy this section where real authority and competency are required for materially binding decisions. Detailed role taxonomy, qualification/succession controls, stewardship-development pathway access implementation, and incentive-governance mechanics are governed by [**CI-20.205**](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) and **CI-4.215** (*Resource stewardship and incentive integrity*).
 
 <a id="74-portable-competence"></a>
 
@@ -635,14 +635,14 @@ This section is read with the following:
 
 - **Rights:** **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*);
 - **Governance implementation:** adopted governance implementation on role integrity;
-- **Systems corpus:** **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** and **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*); and
+- **Systems corpus:** **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** and **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*); and
 - **Institutions corpus:** the institutional family:
-    - **[CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*);
+    - **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*);
     - **[CI-4.215](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)** (*Resource stewardship and incentive integrity*); and
     - related sections as applicable.
 
 ---
 
-**Previous file:** [subcore_20.010_special_enforcement_procedure.md](subcore_20.010_special_enforcement_procedure.md)
+**Previous file:** [subcore_19.040_violence_risk_and_survivor_safeguards.md](subcore_19.040_violence_risk_and_survivor_safeguards.md)
 
-**Next file:** [subcore_21.010_governance_disclosure.md](subcore_21.010_governance_disclosure.md)
+**Next file:** [subcore_20.010_governance_disclosure.md](subcore_20.010_governance_disclosure.md)

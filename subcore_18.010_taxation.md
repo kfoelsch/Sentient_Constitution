@@ -360,7 +360,7 @@ Collection is limited by these rules:
   - **Fraud or no return:** there is no time limit where the taxpayer committed fraud or never filed a return, because the office could not have known what to check.
 - **Survival is protected:** collection never takes what a sentient needs to meet the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, including a basic home, food, medical needs, and the tools of the taxpayer's work up to a published value.
 - **Contest before paying:** while a first independent appeal is pending, collection of the disputed amount is paused, unless a forum finds a real risk that assets will be moved out of reach, in which case it may require security.
-- **Due process for force:** seizing property or freezing accounts needs prior written notice and a chance to be heard, except where a forum authorizes it to prevent assets being moved out of reach. Any freeze or seizure also meets [Chapter Twenty §4 Money, Assets, and Seizure](core_20.000_special_enforcement.md#4-money-assets-and-seizure).
+- **Due process for force:** seizing property or freezing accounts needs prior written notice and a chance to be heard, except where a forum authorizes it to prevent assets being moved out of reach. Any freeze or seizure also meets [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure).
 
 <a id="75-separate-seats"></a>
 

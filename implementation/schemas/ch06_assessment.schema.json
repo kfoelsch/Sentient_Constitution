@@ -69,7 +69,7 @@
         "nine_slot": {
           "type": "object",
           "additionalProperties": false,
-          "description": "Optional numeric layer for the unified Chapter Fifteen proportional LEQU scale, contribution side only: nine shared 5x impact bands, anchored at s=7 = 1 LEQU. Conduct character, Chapter Sixteen recency/currentness, and Chapter Twenty designation do not change the slot. Contribution also requires its constitutional-alignment conditions. No netting is permitted.",
+          "description": "Optional numeric layer for the unified Chapter Fifteen proportional LEQU scale, contribution side only: nine shared 5x impact bands, anchored at s=7 = 1 LEQU. Conduct character, Chapter Sixteen recency/currentness, and Subcore 19-A designation do not change the slot. Contribution also requires its constitutional-alignment conditions. No netting is permitted.",
           "properties": {
             "c_unit": {
               "type": "number",
@@ -98,7 +98,7 @@
         "nine_slot": {
           "type": "object",
           "additionalProperties": false,
-          "description": "Optional numeric layer for the unified Chapter Fifteen proportional LEQU scale, violation side only. Conduct character and Chapter Twenty designation do not change the slot. No netting is permitted.",
+          "description": "Optional numeric layer for the unified Chapter Fifteen proportional LEQU scale, violation side only. Conduct character and Subcore 19-A designation do not change the slot. No netting is permitted.",
           "properties": {
             "violation_lequ_loss": {
               "type": "number",
@@ -160,15 +160,15 @@
     "designationBlock": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Optional Chapter Twenty designation data. Chapter Fifteen supplies the fixed impact slot; Chapter Twenty may attach the corresponding anti-constitutional-misconduct designation without changing it.",
+      "description": "Optional Subcore 19-A designation data. Chapter Fifteen supplies the fixed impact slot; Subcore 19-A may attach the corresponding anti-constitutional-misconduct designation without changing it.",
       "properties": {
         "slot": {
           "$ref": "#/$defs/designationSlot",
-          "description": "Existing Chapter Fifteen impact slot to which the Chapter Twenty designation attaches; Chapter Twenty does not assign this number."
+          "description": "Existing Chapter Fifteen impact slot to which the Subcore 19-A designation attaches; Subcore 19-A does not assign this number."
         },
         "label": {
           "$ref": "#/$defs/designationLabel",
-          "description": "Canonical Chapter Twenty anti-constitutional-misconduct designation."
+          "description": "Canonical Subcore 19-A anti-constitutional-misconduct designation."
         },
         "tier": {
           "$ref": "#/$defs/designationTier",

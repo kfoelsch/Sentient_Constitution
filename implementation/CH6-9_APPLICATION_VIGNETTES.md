@@ -1,4 +1,4 @@
-# Chapters Fourteen–Twenty-Two application vignettes (relocated)
+# Chapters Fourteen–Twenty-One application vignettes (relocated)
 
 **Status:** Retired from `implementation/` — content is now operative corpus illustration in **[`corpus_joint_structure/cjs_14.105_application_vignettes.md`](../corpus_joint_structure/cjs_14.105_application_vignettes.md)**.
 

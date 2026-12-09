@@ -1,17 +1,17 @@
-# CHAPTER TWENTY-THREE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY
+# CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty-Three**: amendment, ratification, and procedural validity (Procedural Tests 2–4). **Chapter Twenty-Eight** is in [`core_22.000_non_regression.md`](core_22.000_non_regression.md). **Chapter Thirty** is in [`core_24.000_expansion_supremacy.md`](core_24.000_expansion_supremacy.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty-Two**: amendment, ratification, and procedural validity (Procedural Tests 2–4). **Chapter Twenty-Eight** is in [`core_21.000_non_regression.md`](core_21.000_non_regression.md). **Chapter Thirty** is in [`core_23.000_expansion_supremacy.md`](core_23.000_expansion_supremacy.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-Three lives and what stays here</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-Two lives and what stays here</span></strong></summary>
 
 > Where this lives (navigation):
 > - **Constitutional owner:** amendment and adoption procedure; Procedural Tests 2–4; review triggers; provisional effect; invalid-change handling; referral of serious bad-faith conduct; ratification documents; amendment procedure requirements.
-> - **Substantive non-regression:** **Chapter Twenty-Two**. **Supremacy** and **external legal orders:** **Chapter Twenty-Four**.
+> - **Substantive non-regression:** **Chapter Twenty-One**. **Supremacy** and **external legal orders:** **Chapter Twenty-Three**.
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Reader-facing gloss only.
 
@@ -21,9 +21,9 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (22.000) Substantive Test 1 and non-regression.
-  - [Chapter Twenty-Four](core_24.000_expansion_supremacy.md#chapter-twenty-four-expansion-supremacy-and-external-legal-orders) (24.000) supremacy and the external-order interface.
-  - [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) (21.000) legitimacy context for collective change.
+  - [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000) Substantive Test 1 and non-regression.
+  - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (23.000) supremacy and the external-order interface.
+  - [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) legitimacy context for collective change.
 - Subsections: [§§ 3–12](#3-amendment-procedure-requirements) amendment procedure, procedural and custody validity suite (Procedural Tests 2–4), and ratification.
 - Downstream:
   - Adoption documents and edition custody tie to the Chapter Three definition of [*Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L).
@@ -34,18 +34,18 @@
 
 <br>
 
-Chapter Twenty-Three is the constitutional owner of **procedural and custody validity** for amendment and adoption (Procedural Tests 2 through 4), review triggers, provisional effect, invalid-change handling, referral of serious bad-faith conduct, ratification documents, and amendment procedure requirements.
+Chapter Twenty-Two is the constitutional owner of **procedural and custody validity** for amendment and adoption (Procedural Tests 2 through 4), review triggers, provisional effect, invalid-change handling, referral of serious bad-faith conduct, ratification documents, and amendment procedure requirements.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: a change can be substantively fine and still fail because of how it was made. This chapter is the procedural and paperwork spine for legitimate change, and it holds amendments to a procedure that is real: a published proposal, a clear chain of authority and custody that proves the text is the real one, and a contest path that works, so that independent reviewers and the public can challenge the change. A rights-affecting update must not snap irreversibly into place before those guardrails have actually run. Ticking procedural boxes cannot save a change that fails the substance check or the publication, custody, or contestability tests.*
 
-**Purpose:** This Constitution, including its [subcore](subcore_03.080_band_integrative.md#subcore), and the implementation text in its [Corpus](subcore_03.080_band_integrative.md#corpus) may be amended to improve protection, clarity, binding effect, or institutional fitness under changing conditions. All three are amended by the one procedure in **section 3**. Every amendment is subject to **Chapter Twenty-Two** (non-regression), **Chapter Twenty-Four** (supremacy and external-order interface), and the validity conditions in this chapter.
+**Purpose:** This Constitution, including its [subcore](subcore_03.080_band_integrative.md#subcore), and the implementation text in its [Corpus](subcore_03.080_band_integrative.md#corpus) may be amended to improve protection, clarity, binding effect, or institutional fitness under changing conditions. All three are amended by the one procedure in **section 3**. Every amendment is subject to **Chapter Twenty-One** (non-regression), **Chapter Twenty-Three** (supremacy and external-order interface), and the validity conditions in this chapter.
 
 **Role:** The chapter is the procedural half of change validity. It covers whether a change was made the right way, and what happens when it was not:
 
 - **How a change is made:** the one procedure by which a change is proposed, heard, answered, decided, and recorded (**section 3**).
-- **How closely a change is examined:** changes that affect rights get a harder review (**section 4**), whoever proposes a change must justify it in public (**section 5**), and a change that fails **Chapter Twenty-Two** or any procedural test is invalid even if every step was followed (*Validity floor* below).
+- **How closely a change is examined:** changes that affect rights get a harder review (**section 4**), whoever proposes a change must justify it in public (**section 5**), and a change that fails **Chapter Twenty-One** or any procedural test is invalid even if every step was followed (*Validity floor* below).
 - **The three procedural tests:** each asks a different question about how the change was made.
   - **Procedural Test 2:** was the proposal properly published, with enough detail and time for **affected** **parties** to respond? (**section 6**)
   - **Procedural Test 3:** can anyone tell which text is authoritative, who approved it, and when it took effect? (**section 7**)
@@ -54,7 +54,7 @@ Chapter Twenty-Three is the constitutional owner of **procedural and custody val
 - **How a body adopts:** how a body adopts this Constitution (**section 12**).
 
 <a id="validity-floor"></a>
-**Validity floor:** This chapter states minimum constitutional **procedural and custody** validity conditions for amendment and adoption actions, together with **Chapter Twenty-Two** substantive conditions. Any amendment that fails **Chapter Twenty-Two** or any procedural test in **sections 6 through 8** of this chapter is invalid regardless of procedural completion, and is handled under **section 11**.
+**Validity floor:** This chapter states minimum constitutional **procedural and custody** validity conditions for amendment and adoption actions, together with **Chapter Twenty-One** substantive conditions. Any amendment that fails **Chapter Twenty-One** or any procedural test in **sections 6 through 8** of this chapter is invalid regardless of procedural completion, and is handled under **section 11**.
 
 **Chapter scope:** The chapter covers:
 
@@ -62,15 +62,15 @@ Chapter Twenty-Three is the constitutional owner of **procedural and custody val
 - heightened review and the burden of justification (**section 4** and **section 5**), and the validity floor (*Validity floor* above);
 - Procedural Tests 2 to 4 (**section 6** to **section 8**);
 - review triggers, the provisional effect rule, continuity of supremacy and challenge rights during amendment, invalid-change handling, and the referral of serious bad-faith conduct (**section 9** to **section 11**);
-- ratification and adoption (**section 12**), where a body binds itself to this Constitution only by adopting through this chapter (**Chapter Twenty-Four section 7**).
+- ratification and adoption (**section 12**), where a body binds itself to this Constitution only by adopting through this chapter (**Chapter Twenty-Three section 7**).
 
 The chapter leaves:
 
 - numeric Contribution and Violation slots to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), which measures serious bad-faith conduct and assigns any numeric slot;
 - anti-constitutional-misconduct designations to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which decides any anti-constitutional-misconduct designation;
 - the consequences of that conduct to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which applies them;
-- substantive non-regression to [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity), which states Substantive Test 1 (procedural steps cannot save a change that fails it, *Validity floor* above); and
-- custody, editions, and operative effect to [Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge).
+- substantive non-regression to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), which states Substantive Test 1 (procedural steps cannot save a change that fails it, *Validity floor* above); and
+- custody, editions, and operative effect to [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge).
 
 When amendment or adoption conduct shows serious bad faith, this chapter opens a referral record and sends it on (**section 11**). This chapter does not label, rank, or sanction the conduct itself.
 
@@ -150,11 +150,11 @@ Every such change follows this chapter in full, including heightened review unde
   - [§4](#4-heightened-review-for-rights-affecting-changes) heightened review;
   - [§6](#6-procedural-test-2--procedural-validity-and-publication-integrity) Procedural Test 2 and [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (stewards' duty to those the system affects);
-  - [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (22.000 §4)Substantive Test 1 and who decides it.
+  - [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (21.000 §4)Substantive Test 1 and who decides it.
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect; [§3.3](#33-recorded-effectiveness) recorded effectiveness.
 - Read with:
   - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) for materially high-impact changes;
-  - [Chapter Twenty-One §6.1](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)and [§6.2](core_21.000_governance.md#62-records-gates-and-method-neutrality) (27.000 §6.2) electorate and records;
+  - [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)and [§6.2](core_20.000_governance.md#62-records-gates-and-method-neutrality) (27.000 §6.2) electorate and records;
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)Tier C outer bound;
   - [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names);
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) for protected petition and public comment on the Forum Case Record.
@@ -174,22 +174,22 @@ Any sentient, group, or body may put a proposed change on the Forum Case Record.
 ##### 3.2.2 Hearing Gate
 
 The **Constitutional Forum** takes up a proposal for determination when it has any one of these:
-- sign-off by at least 1% of the electorate for governance voting under [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility), counted for the community that adopted the text the change would alter;
+- sign-off by at least 1% of the electorate for governance voting under [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility), counted for the community that adopted the text the change would alter;
 - a vote in favor by a majority of the members then seated of any forum, taken in a recorded decision of that forum;
 - a recorded decision in favor by a majority of the stewards then holding the role in one Class A, Class B, or Class C system or institution, made under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests); or
-- the body that holds [governing authority](core_21.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism) and entered on the Forum Case Record.
+- the body that holds [governing authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism) and entered on the Forum Case Record.
 
 ##### 3.2.3 Counting Sign-Off
 
-Sign-off is counted from the electorate record published under [Chapter Twenty-One §6.2 Records, Gates, and Method Neutrality](core_21.000_governance.md#62-records-gates-and-method-neutrality), by a party independent of the proposers.
-- Each distinct subject signs once, as with one subject, one vote under **Chapter Twenty-One §6.1** (*Entitlement and Eligibility*).
+Sign-off is counted from the electorate record published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), by a party independent of the proposers.
+- Each distinct subject signs once, as with one subject, one vote under **Chapter Twenty §6.1** (*Entitlement and Eligibility*).
 - Creating sentients, or inducing branches to elect to be distinct, in order to reach the share is non-compliant conduct by the creator.
 - Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 ##### 3.2.4 Counting a Forum or Steward Majority
 
 The vote or decision is recorded on the Forum Case Record, with dissent recorded.
-- Each distinct subject counts once toward a majority, as with one subject, one vote under **Chapter Twenty-One §6.1** (*Entitlement and Eligibility*).
+- Each distinct subject counts once toward a majority, as with one subject, one vote under **Chapter Twenty §6.1** (*Entitlement and Eligibility*).
 - Creating, appointing, or seating members or stewards in order to form a majority is non-compliant conduct by whoever does it.
 - A **Constitutional Forum** panel that voted to bring a proposal to hearing does not decide it. The determination is made by a panel with no overlapping decision-makers, drawn from the constitutional-review reserve roster maintained under **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 
@@ -203,11 +203,11 @@ Any sentient may respond to a proposal on the Forum Case Record. The window for 
 
 ##### 3.2.6 Determination
 
-When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) and publishes its determination with reasons under **Article XXXI-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXXI-B** (*Challenge Rights and Independent Review*).
+When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) and publishes its determination with reasons under **Article XXXI-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXXI-B** (*Challenge Rights and Independent Review*).
 
 ##### 3.2.7 Corrections
 
-A proposer may mark a proposal as a correction of a protection. The justification required by **section 5** must then show the error in the form that [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) requires. The hearing gate and the amendment comment window are the same as for any other proposal. The determination states whether the proposal is found to be a correction and which findings support that.
+A proposer may mark a proposal as a correction of a protection. The justification required by **section 5** must then show the error in the form that [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) requires. The hearing gate and the amendment comment window are the same as for any other proposal. The determination states whether the proposal is found to be a correction and which findings support that.
 
 <a id="33-recorded-effectiveness"></a>
 #### 3.3 Recorded Effectiveness
@@ -223,13 +223,13 @@ A proposer may mark a proposal as a correction of a protection. The justificatio
 
 *In plain terms: effect follows what is honestly recorded on a stated date or event — secret patches or silent scope expansions do not count as valid constitutional amendments for supremacy purposes.*
 
-Amendments take effect only on a stated effective date or event recorded in the adoption chain. For implementation text, the adoption chain also records the new edition identifier under [Chapter Twenty-Five §3 Custody, Editions, and Operative Effect](core_25.000_incorporation.md#3-custody-editions-and-operative-effect); until both are recorded there, an adopter stays bound by the edition it holds. Amendments that are undisclosed to affected stakeholders in material scope, or that bypass recorded procedure, do not satisfy constitutional amendment requirements for supremacy purposes.
+Amendments take effect only on a stated effective date or event recorded in the adoption chain. For implementation text, the adoption chain also records the new edition identifier under [Chapter Twenty-Four §3 Custody, Editions, and Operative Effect](core_24.000_incorporation.md#3-custody-editions-and-operative-effect); until both are recorded there, an adopter stays bound by the edition it holds. Amendments that are undisclosed to affected stakeholders in material scope, or that bypass recorded procedure, do not satisfy constitutional amendment requirements for supremacy purposes.
 
 ### 4. Heightened Review for Rights-Affecting Changes
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Three](#chapter-twenty-three-amendment-ratification-and-procedural-validity) validity stack; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor.
+- Upstream: [Chapter Twenty-Two](#chapter-twenty-two-amendment-ratification-and-procedural-validity) validity stack; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor.
 - Downstream: [§5](#5-burden-of-justification-and-public-traceability) public justification; [§9](#9-review-triggers) automatic triggers list.
 - Read with: [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) family for materially rights-affecting process design.
 </details>
@@ -246,20 +246,20 @@ Any proposed amendment that materially affects Chapter Four Rights Floors, adjud
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) heightened review gate.
 - Downstream: [§6](#6-procedural-test-2--procedural-validity-and-publication-integrity) Procedural Test 2 publication elements; [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability of definitions to results referenced in operative text.
-- Read with: [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (22.000)non-regression compatibility as required justification content; [Subcore 7-B §4.7](subcore_07.020_public_policy_office.md#47-proposed-amendments) (*Proposed Amendments*) independent evaluation of a proposed amendment by the **Public Policy Office**.
+- Read with: [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression compatibility as required justification content; [Subcore 7-B §4.7](subcore_07.020_public_policy_office.md#47-proposed-amendments) (*Proposed Amendments*) independent evaluation of a proposed amendment by the **Public Policy Office**.
 </details>
 
 <br>
 
 *In plain terms: proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision.*
 
-Proposed amendments must provide publicly auditable justification, including expected effects, affected populations, foreseeable risks, and compatibility with **Chapter Twenty-Two** non-regression constraints. Unsupported claims of necessity or feasibility are insufficient.
+Proposed amendments must provide publicly auditable justification, including expected effects, affected populations, foreseeable risks, and compatibility with **Chapter Twenty-One** non-regression constraints. Unsupported claims of necessity or feasibility are insufficient.
 
 The proposer's claims are tested independently, not taken on trust:
 
 - **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1](subcore_07.020_public_policy_office.md#41-the-materiality-threshold) (*The Materiality Threshold*), or whose evaluation is asked for under Subcore 7-B §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Subcore 7-B §4.7](subcore_07.020_public_policy_office.md#47-proposed-amendments) (*Proposed Amendments*) before the adoption decision. The proposer's justification serves as the sponsor's impact statement under Subcore 7-B §5.2 (*The Sponsor's Impact Statement*).
 - **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-publication-integrity).
-- **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty-Two** or this chapter.
+- **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty-One** or this chapter.
 
 
 <a id="6-procedural-test-2--procedural-validity-and-publication-integrity"></a>
@@ -364,7 +364,7 @@ Rights-affecting amendments and authority-structure amendments do not take irrev
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§10](#10-provisional-effect-rule) provisional effect.
-- Downstream: [Chapter Twenty-Four §5](core_24.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms) (24.000 §5) supremacy relative to other binding norms.
+- Downstream: [Chapter Twenty-Three §5](core_23.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms) (23.000 §5) supremacy relative to other binding norms.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) anti-evasion on temporary suspension of supremacy or audit.
 </details>
 
@@ -380,7 +380,7 @@ No amendment process may suspend constitutional supremacy, auditability, challen
 
 - Upstream: [§1](#validity-floor)–[§10](#10-provisional-effect-rule) validity and timing rules.
 - Subsections: [§11.1](#111-effect-of-an-invalidity-finding)–[§11.3](#113-serious-misconduct-referral).
-- Downstream: Referral-style obligations in the operative text route per [Chapter Twenty-Two §7](core_22.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (22.000 §7)(*Work This Chapter Leaves to Other Chapters*).
+- Downstream: Referral-style obligations in the operative text route per [Chapter Twenty-One §7](core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (21.000 §7)(*Work This Chapter Leaves to Other Chapters*).
 - Read with: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)forum-family and jurisdiction routing where invalidity determinations implicate forum role.
 </details>
 
@@ -395,7 +395,7 @@ This section sets what an invalidity finding does (§11.1 *Effect of an Invalidi
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§1](#validity-floor) validity floor; [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (22.000 §4)Substantive Test 1 determination.
+- Upstream: [§1](#validity-floor) validity floor; [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (21.000 §4)Substantive Test 1 determination.
 - Downstream: [§11.2](#112-remediation-plan) remediation plan.
 </details>
 
@@ -403,7 +403,7 @@ This section sets what an invalidity finding does (§11.1 *Effect of an Invalidi
 
 *In plain terms: a change found invalid stops counting as constitutional law from the moment of that finding, and the decision says what it touched and what has to be put right.*
 
-Where a change is found invalid, including by the **Constitutional Forum**'s determination under [**Chapter twenty-two §4**](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*), it is treated as non-operative for constitutional supremacy purposes from the point of determination.
+Where a change is found invalid, including by the **Constitutional Forum**'s determination under [**Chapter twenty-one §4**](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*), it is treated as non-operative for constitutional supremacy purposes from the point of determination.
 
 Decision records must identify scope, affected acts, remediation obligations, and required restoration steps for materially affected parties.
 
@@ -455,7 +455,7 @@ The referral record goes to the chapters that measure, integrate, and designate 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody validity; [Chapter Twenty-Four §5.1](core_24.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (24.000 §5.1)internal hierarchy for adopters.
+- Upstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody validity; [Chapter Twenty-Three §5.1](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (23.000 §5.1)internal hierarchy for adopters.
 - Subsections: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Downstream: [§3](#3-amendment-procedure-requirements) notice and recorded effectiveness.
 - Read with: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification referenced in §12.1; [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) (S3-L).
@@ -471,7 +471,7 @@ The referral record goes to the chapters that measure, integrate, and designate 
 
 - Upstream: [§12](#12-ratification-and-adoption) ratification frame.
 - Downstream: [§12.2](#122-adoption-document) document requirements; [§12.3](#123-joining-by-additional-parties) joining rules.
-- Read with: [Chapter Twenty-One §3](core_21.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (21.000 §3)documented legitimacy mechanism alongside deliberate adoption; [Chapter Twenty-Five §5 Adoption Framing and Scope of Authority](core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (25.000 §5)(*who may adopt* — a steward bound by valid adoption is not themselves a qualifying adopter).
+- Read with: [Chapter Twenty §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (20.000 §3)documented legitimacy mechanism alongside deliberate adoption; [Chapter Twenty-Four §5 Adoption Framing and Scope of Authority](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (24.000 §5)(*who may adopt* — a steward bound by valid adoption is not themselves a qualifying adopter).
 </details>
 
 <br>
@@ -482,12 +482,12 @@ This Constitution binds a steward, organization, federation of bodies, or jurisd
 
 - **Auditable to scale:** auditability must meet a standard proportionate to system class, material impact, and dependency under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
 - **No shield without obligations:** informal, partial, or undisclosed adoption is insufficient to claim constitutional protections as a shield while denying corresponding obligations.
-- **When a steward is bound:** a steward is bound when a qualifying adopter records a valid adoption document under this section and [Chapter Twenty-Five §5 Adoption Framing and Scope of Authority](core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority). Listing a steward as a party bound by adoption does not make that steward themselves a qualifying adopter.
+- **When a steward is bound:** a steward is bound when a qualifying adopter records a valid adoption document under this section and [Chapter Twenty-Four §5 Adoption Framing and Scope of Authority](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority). Listing a steward as a party bound by adoption does not make that steward themselves a qualifying adopter.
 - **Jurisdictions and polities:** when the adopter is a jurisdiction or polity, the recorded mechanism must include a published affected-sentient participation check, such as:
   - a contested election;
   - sortition;
   - federated ratification; or
-  - another path that complies with [Chapter Twenty-One §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums).
+  - another path that complies with [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums).
 
   A silent board resolution, an undisclosed executive document, or "we kind of follow it" practice is not enough for a polity to claim constitutional adoption.
 - **Other adopters:** organizations, system operators, and system-developer consortia adopt through the deliberate, documented, and auditable path without that polity participation check.
@@ -578,6 +578,6 @@ The following rules apply to both documents:
 
 ---
 
-**Previous file:** [subcore_22.010_non_regression_determinations.md](subcore_22.010_non_regression_determinations.md)
+**Previous file:** [subcore_21.010_non_regression_determinations.md](subcore_21.010_non_regression_determinations.md)
 
-**Next file:** [core_24.000_expansion_supremacy.md](core_24.000_expansion_supremacy.md)
+**Next file:** [core_23.000_expansion_supremacy.md](core_23.000_expansion_supremacy.md)

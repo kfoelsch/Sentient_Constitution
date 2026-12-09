@@ -35,8 +35,8 @@ class IdResolverTests(unittest.TestCase):
             "corpus_joint_structure/cjs_03.125_accountability_operations.md",
         )
         self.assertEqual(
-            ids["CS-21.305"]["file"],
-            "corpus_systems/cs_21.305_critical_system_stewardship.md",
+            ids["CS-20.305"]["file"],
+            "corpus_systems/cs_20.305_critical_system_stewardship.md",
         )
         self.assertEqual(
             ids["CI-16.210"]["file"],

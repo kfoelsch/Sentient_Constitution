@@ -16,7 +16,7 @@ four duties — participation, oversight, accountability, and timeliness — sca
 
 ### 8. Key Practical Process Pipelines
 
-Chapters Eight through Twenty-Two apply Chapter Six's separation-of-duties requirement in one chain: certify systems and institutions, measure help and harm on two separate tracks, apply real effects and remedy, and prevent a forum from being the sole final home for a claim against itself. The chain keeps constitutional duties real in daily life.
+Chapters Eight through Twenty-One apply Chapter Six's separation-of-duties requirement in one chain: certify systems and institutions, measure help and harm on two separate tracks, apply real effects and remedy, and prevent a forum from being the sole final home for a claim against itself. The chain keeps constitutional duties real in daily life.
 
 [Source](../../core_01.000_constitutional_map.md#8-key-practical-process-pipelines)
 

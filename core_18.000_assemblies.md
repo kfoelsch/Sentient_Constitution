@@ -1,4 +1,4 @@
-<a id="chapter-twenty-four-assemblies"></a>
+<a id="chapter-twenty-three-assemblies"></a>
 # CHAPTER EIGHTEEN: ASSEMBLIES
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
@@ -15,7 +15,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) (21.000) (*how governing authority is authorized and how assembly members are selected*); [CI-21.205 §8 Reference Design: Tiered Assemblies](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-8-reference-design-tiered-assemblies) (*the tiered local, regional, and national design*).
+- Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*how governing authority is authorized and how assembly members are selected*); [CI-20.205 §8 Reference Design: Tiered Assemblies](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-8-reference-design-tiered-assemblies) (*the tiered local, regional, and national design*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§2](#2-why-assemblies-exist);
@@ -41,9 +41,9 @@ Chapter Eighteen is the constitutional owner of **what an assembly of a polity d
 
 **Purpose:** Chapter Eighteen sets the role, powers, procedure, and limits of the assemblies through which a polity adopter exercises governing authority.
 
-**Role:** [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
+**Role:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
-**Chapter scope:** The chapter applies to every assembly that holds governing authority for a polity adopter, whatever its selection method. Where the adopter uses the tiered reference design of [CI-21.205 §8 Reference Design: Tiered Assemblies](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-8-reference-design-tiered-assemblies), the tier rules of section 4 apply as written. An adopter with another structure applies them to its own levels of government. The chapter covers:
+**Chapter scope:** The chapter applies to every assembly that holds governing authority for a polity adopter, whatever its selection method. Where the adopter uses the tiered reference design of [CI-20.205 §8 Reference Design: Tiered Assemblies](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-8-reference-design-tiered-assemblies), the tier rules of section 4 apply as written. An adopter with another structure applies them to its own levels of government. The chapter covers:
 
 - what assemblies decide (**section 3**);
 - how work is divided between local, regional, and national tiers (**section 4**);
@@ -89,7 +89,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 - **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, and with what exemptions and credits, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). No tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4. Every tax meets [Subcore 18-A — Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
 - **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
-- **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-Three §12 Ratification and Adoption](core_23.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
+- **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
 - **Declares, confirms, and revokes emergencies:** under section 8.
 
 An assembly does **not**:
@@ -122,13 +122,13 @@ Every assembly decides by these rules:
 - **Recorded votes:** every member's vote on every [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) is recorded in its Act Record.
 - **Majorities:** a general rule, a budget, and the choice or removal of an executive pass by a majority of members. These need two-thirds of members:
   - any act that limits a right;
-  - any assent under [Chapter Twenty-Three §12 Ratification and Adoption](core_23.000_amendment_ratification.md#12-ratification-and-adoption);
+  - any assent under [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption);
   - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8;
   - a change to the election method or the draw rules, which takes effect only for future terms; and
   - acting on a matter outside the tier's published list under section 4.
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
-- **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
+- **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
 
 <a id="6-executives"></a>
 ### 6. Executives
@@ -153,7 +153,7 @@ A community referendum follows these rules:
 - **Petition:** a referendum goes on the ballot of a tier when sentients making up 2% of that tier's population request it.
 - **Forum screening:** before it goes on the ballot, a **Constitutional** forum screens it. The question must be consistent with this Constitution and must fall within the tier's matters under section 4. The forum publishes its reasons, and a refusal may be contested.
 - **Fair question:** the forum may require the wording to be clear and neutral.
-- **Voting:** the vote follows the rules of [Subcore 21-F — Binding Collective Choice](subcore_21.060_binding_collective_choice.md#subcore-21-f-binding-collective-choice).
+- **Voting:** the vote follows the rules of [Subcore 20-F — Binding Collective Choice](subcore_20.060_binding_collective_choice.md#subcore-20-f-binding-collective-choice).
 - **Binding result:** a referendum binds when a majority of those voting support it and the votes in support are at least one third of the tier's electorate. Otherwise it is advisory.
 - **Changing a binding result:** the assembly may amend or repeal a binding referendum result only by two-thirds of its members.
 
@@ -178,7 +178,7 @@ This section adds typed emergencies to the discipline every emergency already ca
 | System attack or autonomous-system failure | Cyberattack, a high-autonomy system acting outside its bounds, mass system compromise | Tier where the system sits; national if it crosses regions | Isolate or shut down systems; suspend a system's autonomy; preserve evidence; require operator disclosure | Tier 1 |
 | Natural disaster | Earthquake, flood, wildfire, storm, volcanic eruption | Lowest affected tier; a higher tier joins when asked or when the lower tier's capacity is exceeded | Evacuation orders; requisition shelter, transport, and supplies with compensation; emergency procurement entered in the Act Record; caps on price gouging; mutual aid | Tier 2 |
 | Public health emergency | Epidemic, pandemic, contamination of food or water | Tier matching the spread | Individual isolation or quarantine with prompt review; allocation of medical supplies; temporary closure of named venues | Tier 2 |
-| Critical infrastructure failure | Grid collapse, water system failure, communications outage, failure of a critical system | Tier where the system sits | Direct operators to restore service; priority allocation of power, water, or bandwidth; temporary stewardship of the failed system under [CS-21.305](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship) (*Critical System Stewardship*) | Tier 2 |
+| Critical infrastructure failure | Grid collapse, water system failure, communications outage, failure of a critical system | Tier where the system sits | Direct operators to restore service; priority allocation of power, water, or bandwidth; temporary stewardship of the failed system under [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*) | Tier 2 |
 | Ecological or slow-onset crisis | Drought, crop failure, toxic release, ecosystem collapse | Tier matching the affected area | Equitable rationing of water or food; limits on extraction or emissions; relocation support | Tier 2 |
 | Economic or supply collapse | Payment-system failure, hyperinflation, shortage of essential goods | Tier matching the affected market | Rationing of essentials; temporary price limits; continuity of payments and benefits | Tier 2 |
 | Mass displacement | Large arrival or flight of sentients after disaster, war, or invasion | Tier receiving or losing the population | Emergency reception and shelter; requisition housing with compensation; coordination across tiers | Tier 2 |
@@ -212,7 +212,7 @@ This section adds typed emergencies to the discipline every emergency already ca
 
 Every assembly is bound by these limits:
 
-- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty-Two](core_22.000_non_regression.md#chapter-twenty-two-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*).
+- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*).
 - **No self-extension:** an assembly may not extend its own term or the terms of its members.
 - **No pay rise for itself:** members' pay follows section 10. A change to it takes effect only for the next term of the seats it covers.
 - **Reviewable:** any assembly act may be challenged in a forum for inconsistency with this Constitution.

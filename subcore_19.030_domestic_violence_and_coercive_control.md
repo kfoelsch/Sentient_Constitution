@@ -1,0 +1,116 @@
+# SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL
+
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` and `subcore_*` files read as one text. It contains **Subcore 19-C** under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) — binding constitutional safeguards for domestic violence, intimate-partner abuse, household abuse, and relational coercive control. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Article VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Family, Care, and Developing Sentients*);
+  - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+  - [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
+  - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
+- Read with:
+  - [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*, including separation limits);
+  - [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation of Gated-Pathway Effects*);
+  - [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*);
+  - [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*);
+  - [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Downstream: [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*) and [CJS-3.130 §17](corpus_joint_structure/cjs_03.130_continuity_operations.md#dependency-based-coercion-and-reputation-lock-pathway-integrity) (*Dependency-based coercion and reputation-lock pathway integrity*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) · [O](subcore_03.090_band_participation.md#coercion-and-manipulation) · [M](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-c)
+- [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
+- [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) · [O](subcore_03.070_band_accountability.md#standing-lock) · [M](subcore_03.070_band_accountability.md#standing-lock-a) · [A](subcore_03.070_band_accountability.md#standing-lock-a) · [C](subcore_03.070_band_accountability.md#standing-lock-c)
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+
+</details>
+
+<br>
+
+**Subcore 19-C** is the constitutional owner of **binding enforcement and protective safeguards for domestic violence, intimate-partner abuse, household abuse, and relational coercive control**.
+
+### 1. Purpose, Role, and Scope
+
+*In plain terms: domestic violence and coercive control rarely look like one isolated event. They work through repeated threats, violence, isolation, and control over housing, money, care, credentials, or accounts. This subcore lets forums see that pattern, order fast protective separation, protect household essentials and safe exit, and enforce outcomes without hiding abuse behind family privacy or formal labels.*
+
+**Purpose:** **Subcore 19-C** sets the binding constitutional enforcement and protective floor for domestic violence, intimate-partner abuse, household abuse, and relational coercive control.
+
+**Role:** This subcore connects:
+
+- the Rights Floor:
+  - **Article VIII** (*Family, Care, and Developing Sentients*);
+  - **Article X-A** (*Agency and Freedom from Manipulation*); and
+  - **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
+- separation locks under **Chapter Twelve §4.1** (*Definition and Attachment*);
+- general enforcement under **Chapter Nineteen** (*Enforcement*) and special enforcement under **Subcore 19-A** (*Special Enforcement*); and
+- institutional crisis routing under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
+
+**Scope:** This subcore applies wherever physical violence, credible threat of violence, or relational coercive control occurs inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+
+### 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor
+
+*In plain terms: abuse at home uses everyday dependencies — money, shelter, children, accounts, and privacy — to trap sentients. Treating each incident in isolation misses the pattern and leaves the harmed sentient stuck.*
+
+Domestic violence and coercive control combine physical threat with structural dependency. An abuser can block exit or reporting without a single catastrophic incident by cutting off housing, income, devices, credentials, care support, or contact with others. Lawful family and household privacy under **Article VIII** (*Family, Care, and Developing Sentients*) protects voluntary intimate life; it is never a shield that makes coercion or violence illegible to forums or enforcers.
+
+**Grounded in:**
+
+- Preamble: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**).
+- Chapter Two principles: [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency).
+- Chapter Four Articles:
+  - **Article VIII** (*Family, Care, and Developing Sentients*);
+  - **Article X-A** (*Agency and Freedom from Manipulation*); and
+  - **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
+
+### 3. Pattern Recognition and Bounded Cross-Pathway Review
+
+*In plain terms: forums must be able to see a pattern of abuse across settings instead of treating each act as a disconnected minor incident — without turning anyone's records into a public profile.*
+
+Forums handling domestic violence and coercive control evaluate patterns as a whole under these rules:
+
+- **Pattern as a material fact:** Forums and investigators must evaluate repeated lower-severity violations, threats, isolation, stalking, reproductive or care leverage, and dependency sabotage together as a coercive-control pattern rather than only as isolated incidents.
+- **No formal-label gate:** Access to protective orders, separation locks, or emergency support must not depend on holding a formal marriage, co-tenancy, employment, or family-status label.
+- **Bounded cross-pathway review exception:** In a protective-order, separation-lock, or coercive-control proceeding, the forum may view relevant cross-pathway Standing Records and integration records strictly for that proceeding, under recusal rules and [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) clocks.
+  - This bounded exception implements **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation of Gated-Pathway Effects*).
+  - It does not authorize public profiling, general screening, or disclosure outside the proceeding.
+
+### 4. Emergency Protection, Separation Locks, and Safe Exit
+
+*In plain terms: when someone is in danger at home, protection cannot wait for a long hearing. Enforcers can separate the abuser from the harmed sentient right away, protect housing and money needed to live, and keep evidence from being wiped.*
+
+When credible risk of domestic violence or coercive control is shown, protective enforcement applies these floors:
+
+- **Interim protective separation:** Where credible evidence shows imminent risk of domestic violence or coercive control, a forum may issue an immediate protective separation order or interim separation lock under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) barring contact, proximity, or shared-account access.
+  - Any interim restriction remains subject to prompt review under **Article XXIX-B** (*Restriction Floors*) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- **No forced mediation or reconciliation:** No forum, institution, or enforcer may require a sentient alleging domestic violence or coercive control to enter mediation, joint counseling, or direct confrontation with the party posing the risk.
+- **Safe exit and dependency unblocking:** Protective enforcement must protect:
+  - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
+  - independent access to their own credentials, devices, and **Type Y** / **Type I** data (**Subcore 4-A** (*Data Types*)); and
+  - household essentials during any asset freeze under [Subcore 19-A §4](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure) (*Money, Assets, and Seizure*).
+- **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+
+### 5. Enforcement, Escalation, and Institutional Routing
+
+*In plain terms: protective orders must be carried out on time and without excuses. Where violence is foreseeable, special enforcement rules apply so intervention stays safe and leaves as little trauma as possible.*
+
+Carrying out protective outcomes connects general enforcement, special enforcement, and institutional support:
+
+- **Timely enforcement without stalling:** Protective separation orders, emergency support directives, and dependency-unblocking orders are binding outcomes under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*). Refusal, selective non-enforcement, or stalling by an enforcer or institution is reviewable non-performance under **Chapter Nineteen §6** (*Refusal, Stalling, and Evasion*).
+- **Routing foreseeable violence to special enforcement:** Any enforcement step where physical violence is reasonably foreseeable routes to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*), applying de-escalation first, minimal trauma, and force only as a last resort.
+- **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
+
+---
+
+**Previous file:** [subcore_19.020_special_enforcement_procedure.md](subcore_19.020_special_enforcement_procedure.md)
+
+**Next file:** [subcore_19.040_violence_risk_and_survivor_safeguards.md](subcore_19.040_violence_risk_and_survivor_safeguards.md)

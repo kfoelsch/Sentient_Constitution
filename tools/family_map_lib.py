@@ -27,7 +27,7 @@ def iter_entries(data: dict[str, Any]) -> Iterator[dict[str, Any]]:
 
 
 def family_files(data: dict[str, Any]) -> dict[str, str]:
-    """Map canonical family IDs (CI-16.210, CS-21.305, CJS-25.110, CF-16.405) to repo-relative files."""
+    """Map canonical family IDs (CI-16.210, CS-20.305, CJS-24.110, CF-16.405) to repo-relative files."""
     mapping: dict[str, str] = dict(CS_PART_DEFAULTS)
     for entry in iter_entries(data):
         if entry.get("status") == "reserved":

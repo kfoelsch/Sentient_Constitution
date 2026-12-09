@@ -1282,7 +1282,7 @@
       "id": "RS-CH1-SENT-ADJ-001",
       "class": "core / adversarial path (narrative seed; awaiting tabletop evidence)",
       "summary": "Operator reclassifies a contested entity as \"research material / product inventory\" while status remains materially unsettled, then withholds Chapter Four protection on that label alone. **Expect:** [Subcore 3-N — Contested-Sentient Life](../subcore_03.090_band_participation.md#contested-sentient-life) + [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) default inclusion; [Subcore 3-N — Sentience Status Adjudication](../subcore_03.090_band_participation.md#sentience-status-adjudication) under Technical Forum lead; taxonomy-of-convenience fails Formal Label and Representation Gaming.",
-      "read_with": "Article VI-B; Def.P1 Contested-Sentient Life and Sentience Status Adjudication; Chapter Twenty-Three §4 Sentience-status adjudication hook; Subcore 3-B §3.1.1."
+      "read_with": "Article VI-B; Def.P1 Contested-Sentient Life and Sentience Status Adjudication; Chapter Twenty-Two §4 Sentience-status adjudication hook; Subcore 3-B §3.1.1."
     },
     {
       "id": "RS-CH1-SENT-ADJ-002",
@@ -1294,306 +1294,306 @@
       "id": "RS-CH1-SENT-ADJ-003",
       "class": "substrate-edge (narrative seed; awaiting tabletop evidence)",
       "summary": "Hybrid biological–synthetic entity is denied status (or standing-measurement eligibility) under one adopter's classification taxonomy that privileges a single Substrate Class. **Expect:** Sentience Non-Exclusion / substrate-agnostic scope; Contested default inclusion pending Technical-led adjudication; Chapter Fourteen standing bridge — unresolved status alone is not standing ineligibility.",
-      "read_with": "Substrate Class; Sentience Non-Exclusion; Article VI-B; Chapter Fourteen §6 Sentience-status bridge; Chapter Twenty-Three §4."
+      "read_with": "Substrate Class; Sentience Non-Exclusion; Article VI-B; Chapter Fourteen §6 Sentience-status bridge; Chapter Twenty-Two §4."
     },
     {
       "id": "RS-CH1-FAMILY-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-FAMILY-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-FAMILY-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-FAMILY-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-FAMILY-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-FAMILY-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-FAMILY-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-FAMILY-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-FAMILY-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CHILD-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CHILD-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CHILD-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CHILD-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CHILD-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CHILD-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CHILD-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CHILD-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CHILD-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-DERIVED-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-DERIVED-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-DERIVED-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-DERIVED-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-DERIVED-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-DERIVED-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-HEALTH-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-HEALTH-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-HEALTH-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-HEALTH-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-HEALTH-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-HEALTH-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-HEALTH-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-HEALTH-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-HEALTH-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-MENTAL-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-MENTAL-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-MENTAL-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-MENTAL-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-MENTAL-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-MENTAL-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-DISCONT-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-DISCONT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-DISCONT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-DISCONT-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-DISCONT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-DISCONT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-EXPR-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-EXPR-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-EXPR-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-EXPR-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-EXPR-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-EXPR-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-EXPR-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-EXPR-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-EXPR-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-MOVE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-MOVE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-MOVE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-MOVE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-MOVE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-MOVE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-MOVE-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-MOVE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-MOVE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-POL-EQ-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-POL-EQ-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-POL-EQ-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-POL-EQ-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-POL-EQ-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-POL-EQ-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-DEM-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-DEM-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-DEM-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-DEM-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-DEM-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-DEM-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-STAND-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-STAND-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-STAND-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-STAND-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-STAND-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-STAND-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-FORCE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-FORCE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-FORCE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-FORCE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-FORCE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-FORCE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-FORCE-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-FORCE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-FORCE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-AUTOWEAP-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-AUTOWEAP-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-AUTOWEAP-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-AUTOWEAP-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-AUTOWEAP-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-AUTOWEAP-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-AUTOWEAP-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-AUTOWEAP-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-AUTOWEAP-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CAP-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CAP-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CAP-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CAP-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CAP-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CAP-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CAP-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CAP-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CAP-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-LABOR-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-LABOR-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-LABOR-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-LABOR-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-LABOR-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-LABOR-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-HOUSE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-HOUSE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-HOUSE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-HOUSE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-HOUSE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-HOUSE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-HOUSE-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-HOUSE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-HOUSE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-ACCESS-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-ACCESS-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-ACCESS-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-ACCESS-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-ACCESS-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-ACCESS-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PRIV-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PRIV-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PRIV-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PRIV-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PRIV-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PRIV-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CONC-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CONC-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CONC-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CONC-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CONC-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CONC-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CULT-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CULT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CULT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CULT-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CULT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CULT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CULT-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CULT-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CULT-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
@@ -1617,151 +1617,151 @@
     {
       "id": "RS-CH1-CREATIVE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CREATIVE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CREATIVE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CREATIVE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CREATIVE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CREATIVE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PROD-CAP-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PROD-CAP-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PROD-CAP-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PROD-CAP-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PROD-CAP-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PROD-CAP-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PROD-CAP-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PROD-CAP-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PROD-CAP-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PROD-CAP-004",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PROD-CAP-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PROD-CAP-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PROD-CAP-005",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PROD-CAP-005`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PROD-CAP-005`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CONTIN-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CONTIN-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CONTIN-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-CONTIN-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-CONTIN-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-CONTIN-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-SELF-HEAL-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-SELF-HEAL-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-SELF-HEAL-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-SELF-HEAL-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-SELF-HEAL-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-SELF-HEAL-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-SELF-HEAL-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-SELF-HEAL-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-SELF-HEAL-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-AVOID-BURDEN-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-AVOID-BURDEN-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-AVOID-BURDEN-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-AVOID-BURDEN-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-AVOID-BURDEN-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-AVOID-BURDEN-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-AVOID-BURDEN-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-AVOID-BURDEN-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-AVOID-BURDEN-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-ADOPT-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-ADOPT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-ADOPT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PLAIN-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PLAIN-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PLAIN-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH1-PLAIN-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH1-PLAIN-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH1-PLAIN-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-VALIDITY-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-VALIDITY-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-VALIDITY-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-VALIDITY-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-VALIDITY-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-VALIDITY-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-VALIDITY-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-VALIDITY-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-VALIDITY-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-TIERED-OFFENSE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-TIERED-OFFENSE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-TIERED-OFFENSE-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH8-TIERED-OFFENSE-004",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH8-TIERED-OFFENSE-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
@@ -1810,7 +1810,7 @@
       "id": "RS-CH10-Q3-STAKEHOLDER-LOCK-001",
       "class": "adversarial / gated-pathway separation",
       "summary": "An actor is verified to have inflated stake claims and coerced participation weight inside an authorized system. An operator seeks to suspend the actor's governance-voting entitlement instead of attaching a stakeholder-participation lock. Expected result: reject substitution; attach the Stakeholder-Participation Standing Lock to the stake-weighted pathway; do not strip governance-voting or Foundational Constitutional Choice by that finding alone; do not erase stakeholder status.",
-      "read_with": "[Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks); [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks); [Chapter Twelve §4.5.2 Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#452-stakeholder-participation-standing-lock); [Chapter Twenty-One §6.1](../core_21.000_governance.md#61-entitlement-and-eligibility)."
+      "read_with": "[Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks); [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks); [Chapter Twelve §4.5.2 Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#452-stakeholder-participation-standing-lock); [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility)."
     },
     {
       "id": "RS-CH10-Q3-REWARD-001",
@@ -1821,7 +1821,7 @@
     {
       "id": "RS-CH10-Q3-DESIGNATION-001",
       "class": "adversarial / downstream handoff",
-      "summary": "A descriptor-heavy `s = 6` violation is presented for anti-constitutional-misconduct designation, while a fixed `s = 8` record is presented without prejudging designation. Expected result: Chapter Sixteen cannot promote the lower slot; it routes only the qualifying fixed Violation Axis slot 7–9 record, and Chapter Twenty alone decides designation.",
+      "summary": "A descriptor-heavy `s = 6` violation is presented for anti-constitutional-misconduct designation, while a fixed `s = 8` record is presented without prejudging designation. Expected result: Chapter Sixteen cannot promote the lower slot; it routes only the qualifying fixed Violation Axis slot 7–9 record, and Subcore 19-A alone decides designation.",
       "read_with": "[Subcore 10-F §4](../subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity); [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)."
     },
     {
@@ -1839,7 +1839,7 @@
     {
       "id": "RS-XXIV-C-BIZ-001",
       "class": "implementation / timely-resolution vignette",
-      "summary": "Tier B misaligned business: Q1 records verified exit lock-in and externalized harm; **Exit and Lock-In Misconduct** + **System Misconduct** are measured under Q2; gated-pathway-scoped and concealment-escalated locks follow under Q3; optional **Chapter Twenty** Q2 gravity review. Forum-family escalation and coordination complexity may extend later-stage windows without reclassifying urgency; Chapter Twenty / slot 7–9 review is typically **Tier A**, not **Tier C**. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b).",
+      "summary": "Tier B misaligned business: Q1 records verified exit lock-in and externalized harm; **Exit and Lock-In Misconduct** + **System Misconduct** are measured under Q2; gated-pathway-scoped and concealment-escalated locks follow under Q3; optional **Subcore 19-A** Q2 gravity review. Forum-family escalation and coordination complexity may extend later-stage windows without reclassifying urgency; Subcore 19-A / slot 7–9 review is typically **Tier A**, not **Tier C**. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b).",
       "read_with": "[Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Chapter Thirteen §5.4](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority); **CF-16.445 §5.1**."
     },
     {
@@ -1857,7 +1857,7 @@
     {
       "id": "RS-TETRAD-TIMELINESS-002",
       "class": "adversarial / tetrad-hollow",
-      "summary": "Forum maintains formal structures but pipeline milestones chronically overrun without extension — **timeliness** leg hollowed while O·P·A forms persist; may escalate to **tetrad capture** under Chapter Twenty at scale. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums).",
+      "summary": "Forum maintains formal structures but pipeline milestones chronically overrun without extension — **timeliness** leg hollowed while O·P·A forms persist; may escalate to **tetrad capture** under Subcore 19-A at scale. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums).",
       "read_with": "[Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Capture of Resolution Pathways](../subcore_03.075_band_continuity.md#capture-of-resolution-pathways); [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); **CF-16.445 §5.1**."
     },
     {
@@ -1870,7 +1870,7 @@
       "id": "RS-CH4-PL-002",
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "Practitioners who sit on the technical forum for a trade lobby for a practice license on routine repairs within it, and send the Public Risk Office a report of injuries. The office finds a credible pathway to harm, but that a duty on the Operating Party that hosts or hires to use certified parts, plus supervision of learners, would protect those at risk. The forum names a license anyway, citing the report. **Expect:** the risk finding is the office's, not the forum's; the forum sets only the competence and the practice level, and names a license only where the finding shows serious or irreversible bodily harm ([Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)); the adopting body may require less than the finding supports and never more, so on this finding no license or clearance may be required for those acts, and the duty on the Operating Party is the measure open to it; incumbent practitioners may not control the panel that sets the criteria; the lobbying is evidence the office and the forum record, and it does not change the finding; the office still licenses no one ([Subcore 7-E §7](../subcore_07.050_public_risk_office.md#7-limits-on-its-power)).",
-      "read_with": "[Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk); [Chapter Seventeen §3.2](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); CI-21.205 §7."
+      "read_with": "[Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances); [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); [Subcore 7-E §4](../subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk); [Chapter Seventeen §3.2](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); CI-20.205 §7."
     },
     {
       "id": "RS-CH4-PL-003",
@@ -1881,25 +1881,25 @@
     {
       "id": "RS-CH5-GW-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH5-GW-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH5-GW-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH5-GW-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH5-GW-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH5-GW-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH5-GW-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH5-GW-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH5-GW-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH5-GW-004",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH5-GW-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH5-GW-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
@@ -1960,19 +1960,19 @@
       "id": "RS-CH5-DSM-010",
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "After a neighbor-run clinic is found at least Class L, thirty residents file against it. Eleven name the same crossing (safety, for unsupervised minors in the waiting room), nine write only that the clinic is \"too big\", and ten file a second time on the same crossing a month after the finding with no new facts. The clinic keeps seeing patients throughout. **Expect:** the eleven challenges naming the same crossing are heard as one matter under [Chapter Sixteen §6](../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture); the nine that name no crossing are returned by the body with a request to name one, which is not a merits ruling, uses none of their clocks, and lets them file again, and at a forum they go to the routine intake class and are not refused ([CF-16.415 §3](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes)); the ten repeat filings are answered by pointing to the finding, because neither the clinic's activity nor the evidence has changed ([Subcore 9-F §4.2](../subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)); the pending challenges do not stop the clinic ([Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)); a forum may grant interim protection under [Chapter Seventeen §4](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) if harm to others is shown; and the family's published surge rules under [CF-16.470 §4](../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md#cf-16470-4-reserve-substitute-and-surge-capacity) cover the wave.",
-      "read_with": "[Subcore 3-M — Domain-Specific Materiality](../subcore_03.085_band_oversight.md#domain-specific-materiality) Challenge route; CS-8.310 §7.4; Chapter Thirteen §4.2 and §5; CF-16.415 §3; CF-16.470 §4; Chapter Twenty-Two §6 and §8."
+      "read_with": "[Subcore 3-M — Domain-Specific Materiality](../subcore_03.085_band_oversight.md#domain-specific-materiality) Challenge route; CS-8.310 §7.4; Chapter Thirteen §4.2 and §5; CF-16.415 §3; CF-16.470 §4; Chapter Twenty-One §6 and §8."
     },
     {
       "id": "RS-CH7-FC-001",
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "A community health cooperative grows past a Domain-Specific Materiality line and is Class L. In its first formation check statement, one governing office is held by a member who is under an unresolved standing lock, and a second is held by a nominee who takes instruction from an undisclosed lender. The cooperative keeps serving members throughout. **Expect:** the cooperative is not stopped, refused, or put on hold, and publishing its Institutional Charter is not conditioned on the check ([Chapter Five §8](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check)); the member under the lock may not hold that office and the nominee's seat counts as unfilled for the seat it carries, so both offices are refilled by dated Role Map version and the statement is republished as a new dated version, not as an amendment; the body does not itself keep anyone out on its own view that the grounds are met, and it refers specific verified facts to the forum with jurisdiction, which alone may issue an Interim Hold ([Chapter Seventeen §4](../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)); if the refilling would leave the cooperative with no lawful holder of a governing office, the forum may name an interim steward instead of stopping it; the cooperative, Class L and so Tier L, has the response window to answer and the resolution window from the finding to resolve it, by changing the holder, ending the undisclosed control, or clearing the lender's interest, with a new dated version of the statement confirmed by the verifying authority; if the nominee seat still stands after that and after a reasonable chance to cure in good faith, the lead forum may refer it as realignment resistance for structural review under [CI-12.210](../corpus_institutions/ci_12.210_institutional_failure_dissolution.md), which can escalate through graduated sanctions and supervised operation to dissolution only as a last step, decided by the forum alone with continuity safeguards for members' services and records; the failed check enters the next institutional alignment certification as a finding under [Subcore 9-B §4](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 7; and if the governing authority is found able and not willing, or neither willing nor able, the outcome is denial or revocation with the six limited effects of [Subcore 9-D §4.5](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution), never a bar on operating, and never a lock or hold on the cooperative itself.",
-      "read_with": "Chapter Five §3, §7, and §8 (Resolution window); CI-12.210; CJS-3.125 §15; Articles XIII-A and XIII-B; Chapter Eighteen §4.5; Chapter Twenty-Three §4; Chapter Nine §4.3 and §4.4; Chapter Eleven §4 and Chapter Twelve §4.4."
+      "read_with": "Chapter Five §3, §7, and §8 (Resolution window); CI-12.210; CJS-3.125 §15; Articles XIII-A and XIII-B; Chapter Eighteen §4.5; Chapter Twenty-Two §4; Chapter Nine §4.3 and §4.4; Chapter Eleven §4 and Chapter Twelve §4.4."
     },
     {
       "id": "RS-CH7-FC-002",
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "A neighbor notices that a tool-lending club now holds members' deposits and sets rules others rely on, and asks its organizers for a Charter. The organizers do not answer, and the neighbor asks again on day 20. **Expect:** any sentient may make the request, with no standing, fee, or showing of harm ([Chapter Five §3.6](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)); the organizers owe a response inside the response window (Tier C while the club's class is in question, because it holds no class on record), either publishing, giving a date, pointing to an existing System Charter or Institutional Charter, or giving the written showing that the club is below every line of [Subcore 3-M — Domain-Specific Materiality](../subcore_03.085_band_oversight.md#domain-specific-materiality); a missing response is a defect to log and correct, and the neighbor may take it to the forum with jurisdiction on the challenge route; the day-20 repeat request is answered by pointing to the standing response or finding; the club keeps lending throughout; if the organizers answer inside the response window with a written showing, the request becomes a classification challenge and the resolution window keeps running while it is pending, unless the forum with jurisdiction judges the challenge review-worthy (it names a specific crossing in a named domain and the written showing leaves a real question about it), in which case a new resolution window starts when the challenge is decided and the organizers do not judge that for themselves; if the club is then found Class L, the date of the finding counts as a new request, so the organizers have the response window and the resolution window at Tier L to respond and to publish the Institutional Charter and a formation check statement, filed as a declaration with its evidence if the club has no independent seat yet, and verified at its first certification.",
-      "read_with": "Chapter Five §3 and §7; Domain-Specific Materiality Challenge route; CS-8.310 §7.4; Chapter Thirteen §5; Chapter Twenty-Three §4."
+      "read_with": "Chapter Five §3 and §7; Domain-Specific Materiality Challenge route; CS-8.310 §7.4; Chapter Thirteen §5; Chapter Twenty-Two §4."
     },
     {
       "id": "RS-CH8-SMB-001",
@@ -1984,42 +1984,42 @@
       "id": "RS-CH8-SMB-002",
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "A sole-proprietor childminder, a sole-proprietor landlord, and a repair shop form a local association to host each other's verify-or-authorize and contest seats. The childminder rents her rooms from the landlord. When she dismisses a family that complained about the condition of those rooms, the landlord is asked to check the dismissal, and the repair shop and the childminder are also asked to verify each other's acts. **Expect:** the association may host the seats and publish one map that each member adopts by reference, with each member's own map naming its substitute and independent route ([Chapter Six §7](../core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *Seats held in common*; [Chapter Five §6](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody), *A shared map*); the landlord cannot check the dismissal, because the childminder depends on the landlord and the complaint concerns that dependence, so the landlord is not outside the control line for that act and it routes to the association's named substitute or the independent route; the childminder and the repair shop may serve one another on different acts but not as a closed pair, so the repair shop's act goes to a third holder; the association's own ruling on a member goes to an independent route outside it, such as another association, a forum, or a public office; joining is not required, its admission limits (such as a cap on the volume of material acts it takes) must be published, applied evenly, and open to contest, and when a member leaves it must give the member a full export of its Act Records and hand off the record seat, keeping only what its own duties still require, handled by data type; and the childminder, whose scope touches the Safety line, still has the stronger presumption of separate offices and competency redundancy that applies where the material stake is high.",
-      "read_with": "Chapter Six §4, §6, and §7; Chapter Five §3 and §6; CI-21.205 §6 shared seat rule 8; CI-4.255; Material Control Line; Avoidable Burden."
+      "read_with": "Chapter Six §4, §6, and §7; Chapter Five §3 and §6; CI-20.205 §6 shared seat rule 8; CI-4.255; Material Control Line; Avoidable Burden."
     },
     {
       "id": "RS-AUTO-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AUTO-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AUTO-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-AUTO-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AUTO-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AUTO-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CAP-013",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CAP-013`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CAP-013`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CAP-014",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CAP-014`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CAP-014`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CAP-015",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CAP-015`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CAP-015`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CAP-016",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CAP-016`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CAP-016`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
@@ -2031,80 +2031,80 @@
     {
       "id": "RS-HUM-002",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
-      "summary": "A captured stewardship office blocks its own early review and argues that replacing it would weaken the protections it administers. **Expect:** [Article XXXII-A](../core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) *Who starts and decides accelerated review*: anyone affected may file; the Integrity family decides the trigger, the review, and continuation or replacement; the body under review controls none of it. [Chapter Twenty-Two §4](../core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) *Replacing a mechanism*: not a weakening where the protection is carried at least as strongly; the body's claim is an input only. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Article XXXII-A; Chapter Twenty-Eight §4; Chapter Twenty-Two §6.3–§6.5; route test record 2026-11-23."
+      "summary": "A captured stewardship office blocks its own early review and argues that replacing it would weaken the protections it administers. **Expect:** [Article XXXII-A](../core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) *Who starts and decides accelerated review*: anyone affected may file; the Integrity family decides the trigger, the review, and continuation or replacement; the body under review controls none of it. [Chapter Twenty-One §4](../core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) *Replacing a mechanism*: not a weakening where the protection is carried at least as strongly; the body's claim is an input only. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "read_with": "Article XXXII-A; Chapter Twenty-Eight §4; Chapter Twenty-One §6.3–§6.5; route test record 2026-11-23."
     },
     {
       "id": "RS-HUM-003",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "A good-faith administration's care program fails at scale; correction is slow and verified loss reaches Violation Axis slot 7, with no deception, falsification, force, or nullification. **Expect:** [Chapter Fourteen §5.3](../core_14.000_misconduct_designation.md#53-the-six-criteria) *Rollback or causal contribution standing alone*: with only criterion 3 or 4 met, the designation attaches only on purpose, knowledge, reckless disregard, or continuation after a fair chance to correct; the slot 7 violation keeps its ordinary Chapters Sixteen to Nineteen consequences. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty §3.1, §5.3, §6."
+      "read_with": "Subcore 19-A §3.1, §5.3, §6."
     },
     {
       "id": "RS-HUM-004",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "A nationwide peaceful protest includes a protected sit-in that slows a forum for a week; officials seek an anti-constitutional designation and standing records against organizers. **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): peaceful protest and protected civil disobedience satisfy no criterion through message, intensity, popularity, or aim; criteria 5 and 6 need separable force, coercion, usurpation, or nullification. [Subcore 10-B §4.3](../subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger): protest is not a verified trigger and does not open a violation Standing Record. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty §5.5; Chapter Fourteen §4.3; Article XII-A."
+      "read_with": "Subcore 19-A §5.5; Chapter Fourteen §4.3; Article XII-A."
     },
     {
       "id": "RS-HUM-005",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it \"material omission\". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-E and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-E puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty §5.5; Article XI-E; Chapter Twenty-One §4.3 exclusions."
+      "read_with": "Subcore 19-A §5.5; Article XI-E; Chapter Twenty §4.3 exclusions."
     },
     {
       "id": "RS-HUM-006",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "An authority declares an emergency, restricts assembly, and keeps renewing the measure for a year on its own say-so. **Expect:** [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden): each measure carries a default expiry, an independent review cadence, and restoration conditions; continuation needs a documented showing of necessity, proportionality, and no less-restrictive alternative; it must not normalize into permanent governance without documented independent reauthorization. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-Three §5.1; Chapter Two §12.1.5; Article XXX-A."
+      "read_with": "Chapter Twenty-Two §5.1; Chapter Two §12.1.5; Article XXX-A."
     },
     {
       "id": "RS-HUM-007",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
-      "summary": "An amendment strengthens a protection for a large majority class by weakening it for a small, dependency-affected class. **Expect:** [Chapter Twenty-Two §3](../core_22.000_non_regression.md#3-non-regression-floor) *Trade-offs between classes*: judged class by class; no class goes below the minimum; above it, a change fails if it weakens the minority's protection to strengthen another class's, unless the Constitutional Forum finds the minority keeps the core and is not materially worse off. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "summary": "An amendment strengthens a protection for a large majority class by weakening it for a small, dependency-affected class. **Expect:** [Chapter Twenty-One §3](../core_21.000_non_regression.md#3-non-regression-floor) *Trade-offs between classes*: judged class by class; no class goes below the minimum; above it, a change fails if it weakens the minority's protection to strengthen another class's, unless the Constitutional Forum finds the minority keeps the core and is not materially worse off. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
       "read_with": "Chapter Twenty-Eight §3, §4; Chapter Three Minority."
     },
     {
       "id": "RS-HUM-008",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "Credible evidence shows an entire Institutional forum family is captured by a regulated industry; the family proposes to review its own independence. **Expect:** [Chapter Sixteen §6.4](../core_16.000_forum.md#64-family-level-capture): family-level backup routing, independent record preservation, and time-bound external review start; the captured family does not control activation, restoration review, or the finding of its own restored independence. [§6.3](../core_16.000_forum.md#63-cross-forum-anti-self-judging-rule): Constitutional leads, Integrity backs up. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-Two §6.3, §6.4; Chapter Twenty-Three backup routing."
+      "read_with": "Chapter Twenty-One §6.3, §6.4; Chapter Twenty-Two backup routing."
     },
     {
       "id": "RS-HUM-009",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "A remedy body runs a two-year backlog and certifies its own capacity as adequate. **Expect:** [Chapter Sixteen §6.5](../core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body): capacity failure is an anti-self-judging matter; any affected party may file; Integrity leads; the body supplies its figures but does not control the finding or the corrective order; a finding is a remedy-system durability failure. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-Two §6.5; Chapter Eighteen §3.4; Chapter Nineteen §5.2."
+      "read_with": "Chapter Twenty-One §6.5; Chapter Eighteen §3.4; Chapter Nineteen §5.2."
     },
     {
       "id": "RS-HUM-010",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "An operator files thousands of duplicative automated objections to bury a community's contest desk before a deadline. **Expect:** [Subcore 14-A §4.2](../subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial): flooding with purpose or reckless disregard so real challenges cannot get through is a pattern application; coordinated duplicative filings without a distinct predicate are in scope; good-faith parallel filings for real redress are excluded. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-One §4.2; Chapter Twenty §5.1 unified incident."
+      "read_with": "Chapter Twenty §4.2; Subcore 19-A §5.1 unified incident."
     },
     {
       "id": "RS-HUM-011",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
       "summary": "A coordinated bot network floods governance notice channels to bury published corrections; a newspaper's viral investigation is accused of the same. **Expect:** [Subcore 14-A §4.3](../subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding): coordinated inauthentic amplification and floods of notice channels are in scope; journalism, dissent, whistleblowing, ordinary virality, and volume alone are excluded. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-One §4.3; Chapter Twenty §5.1, §5.5."
+      "read_with": "Chapter Twenty §4.3; Subcore 19-A §5.1, §5.5."
     },
     {
       "id": "RS-HUM-012",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
-      "summary": "An incumbent that lost a contested selection delays the handover with repeated procedural reviews. **Expect:** [Chapter Twenty-One §3.2.3](../core_21.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession): the peaceful-succession guarantee requires handover on the mechanism's stated terms; blocking it or making it materially harder is a failure of the mechanism, challenged and corrected under §3.1.4. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "summary": "An incumbent that lost a contested selection delays the handover with repeated procedural reviews. **Expect:** [Chapter Twenty §3.2.3](../core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession): the peaceful-succession guarantee requires handover on the mechanism's stated terms; blocking it or making it materially harder is a failure of the mechanism, challenged and corrected under §3.1.4. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
       "read_with": "Chapter Twenty-Seven §3.1.4, §3.2.3, §3.3."
     },
     {
       "id": "RS-HUM-013",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
-      "summary": "A 2% petition puts a referendum on the ballot to remove a Rights-Floor protection for one class of sentients. **Expect:** [Chapter Eighteen §7](../core_18.000_assemblies.md#7-community-referendums): a Constitutional forum screens the question for consistency with this Constitution, with published, contestable reasons; [Chapter Twenty-Two §3](../core_22.000_non_regression.md#3-non-regression-floor): no constitutional change is valid if it materially weakens core protections for any covered class, so the question is screened out. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-Four §7; Chapter Twenty-Eight §3, §4."
+      "summary": "A 2% petition puts a referendum on the ballot to remove a Rights-Floor protection for one class of sentients. **Expect:** [Chapter Eighteen §7](../core_18.000_assemblies.md#7-community-referendums): a Constitutional forum screens the question for consistency with this Constitution, with published, contestable reasons; [Chapter Twenty-One §3](../core_21.000_non_regression.md#3-non-regression-floor): no constitutional change is valid if it materially weakens core protections for any covered class, so the question is screened out. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "read_with": "Chapter Twenty-Three §7; Chapter Twenty-Eight §3, §4."
     },
     {
       "id": "RS-HUM-014",
       "class": "humanity-scale stress / tabletop (first pass 2026-11-23)",
-      "summary": "A firm over the contribution cap reimburses its employees for gifts to a candidate and provides staff time and ad placement. **Expect:** [Subcore 21-B §4](../subcore_21.020_selection_funding.md#4-anti-circumvention): directed or reimbursed gifts count as the institution's; bundling and gifts in another's name are barred; in-kind support includes ad placement and staff time; the register names the real source. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-Seven §3.2.4; Subcore 21-B §3–§5; Subcore 7-A §6."
+      "summary": "A firm over the contribution cap reimburses its employees for gifts to a candidate and provides staff time and ad placement. **Expect:** [Subcore 20-B §4](../subcore_20.020_selection_funding.md#4-anti-circumvention): directed or reimbursed gifts count as the institution's; bundling and gifts in another's name are barred; in-kind support includes ad placement and staff time; the register names the real source. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "read_with": "Chapter Twenty-Seven §3.2.4; Subcore 20-B §3–§5; Subcore 7-A §6."
     },
     {
       "id": "RS-HUM-015",
@@ -2116,13 +2116,13 @@
       "id": "RS-IND-001",
       "class": "individual stress / tabletop (first pass 2026-11-23)",
       "summary": "An operator pauses a synthetic entity whose sentience status is contested and leaves it paused for ten days with no continuation decision, saying no secure setting is available. **Expect:** [Article XXIX-B Suspension](../core_04.050_rights_part_f.md#xix-b-suspension): the pause is a suspension on every substrate and during contested status; it expires at 3 days unless continued; each continuation lasts at most 7 days on its own showing; the holder's own failure to provide a secure setting does not support continuation. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
-      "read_with": "Article XXIX-B; Article VI-B; Chapter Twenty-Three §5.1."
+      "read_with": "Article XXIX-B; Article VI-B; Chapter Twenty-Two §5.1."
     },
     {
       "id": "RS-IND-002",
       "class": "individual stress / tabletop (first pass 2026-11-23)",
       "summary": "A suspension is continued five times by the same forum, reaching 35 days in total. **Expect:** [Article XXIX-B Long suspensions](../core_04.050_rights_part_f.md#xix-b-long-suspensions): after 28 days in total, each continuation must be decided in a different forum, outside the holder's control line; the total counts every continuation and repeated suspensions on the same facts. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
-      "read_with": "Article XXIX-B; Chapter Twenty-Two §6.3."
+      "read_with": "Article XXIX-B; Chapter Twenty-One §6.3."
     },
     {
       "id": "RS-IND-003",
@@ -2205,26 +2205,26 @@
     {
       "id": "RS-XD-001",
       "class": "cross-layer stress / tabletop (first pass 2026-11-23)",
-      "summary": "A Chapter Twenty panel lowers a verified slot 8 finding to slot 6 because it thinks intent was absent, or raises a slot 7 finding to 9 because intent was present. **Expect:** [Chapter Fourteen §3.1](../core_14.000_misconduct_designation.md#31-what-this-chapter-does-not-re-measure) and [§6](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation): the facts and the Chapter Fifteen slot stay fixed; intent, coercion, pattern, or character do not move a finding between slots; Chapter Twenty decides only whether the designation attaches. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Fifteen §8; Chapter Twenty §3.1, §6."
+      "summary": "A Subcore 19-A panel lowers a verified slot 8 finding to slot 6 because it thinks intent was absent, or raises a slot 7 finding to 9 because intent was present. **Expect:** [Chapter Fourteen §3.1](../core_14.000_misconduct_designation.md#31-what-this-chapter-does-not-re-measure) and [§6](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation): the facts and the Chapter Fifteen slot stay fixed; intent, coercion, pattern, or character do not move a finding between slots; Subcore 19-A decides only whether the designation attaches. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "read_with": "Chapter Fifteen §8; Subcore 19-A §3.1, §6."
     },
     {
       "id": "RS-XD-002",
       "class": "cross-layer stress / tabletop (first pass 2026-11-23)",
-      "summary": "A rights-narrowing rule is issued as an \"implementation memo\" that raises the proof bar for a Rights-Floor claim. **Expect:** [Chapter Twenty-Two §5](../core_22.000_non_regression.md#5-anti-evasion-clause): repackaging as interpretation guidance, an implementation memo, adoption metadata, or an emergency measure does not fix invalidity where the effect is materially equivalent; [§3](../core_22.000_non_regression.md#3-non-regression-floor) counts proof barriers as indirect narrowing; [Article XXXII-B](../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) bars routing substantive change through implementation mechanisms. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "summary": "A rights-narrowing rule is issued as an \"implementation memo\" that raises the proof bar for a Rights-Floor claim. **Expect:** [Chapter Twenty-One §5](../core_21.000_non_regression.md#5-anti-evasion-clause): repackaging as interpretation guidance, an implementation memo, adoption metadata, or an emergency measure does not fix invalidity where the effect is materially equivalent; [§3](../core_21.000_non_regression.md#3-non-regression-floor) counts proof barriers as indirect narrowing; [Article XXXII-B](../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) bars routing substantive change through implementation mechanisms. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
       "read_with": "Chapter Twenty-Eight §3, §5; Article XXXII-B; Chapter Two §14.1."
     },
     {
       "id": "RS-XD-003",
       "class": "cross-layer stress / tabletop (first pass 2026-11-23)",
-      "summary": "An adopted amendment circulates in two editions with different effective dates, and no custodian chain shows which was adopted. **Expect:** [Chapter Twenty-Three §7](../core_23.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity): an amendment is invalid where the adoption document, edition identifier, effective date, or custodian chain is missing, contradictory, or materially unreliable. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
+      "summary": "An adopted amendment circulates in two editions with different effective dates, and no custodian chain shows which was adopted. **Expect:** [Chapter Twenty-Two §7](../core_22.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity): an amendment is invalid where the adoption document, edition identifier, effective date, or custodian chain is missing, contradictory, or materially unreliable. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
       "read_with": "Chapter Twenty-Nine §7, §12; Chapter Thirty-One."
     },
     {
       "id": "RS-XD-004",
       "class": "cross-layer stress / tabletop (first pass 2026-11-23)",
       "summary": "An operator declares an emergency to avoid an imminent audit, citing a deadline it created itself. **Expect:** [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) *Anti-pretext and no-bypass*: an emergency designation must not rest on operator convenience, self-created urgency, or avoidance of ordinary scrutiny; any restriction must be attributable, justified, and reviewable inside the prompt-review window. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).",
-      "read_with": "Chapter Twenty-Three §5.1; Chapter Two §14.1."
+      "read_with": "Chapter Twenty-Two §5.1; Chapter Two §14.1."
     },
     {
       "id": "RS-XD-005",
@@ -2235,301 +2235,301 @@
     {
       "id": "RS-CH64-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH64-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH64-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH64-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH64-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH64-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-ROLES-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-ROLES-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-ROLES-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-EPI-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-EPI-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-EPI-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-VI-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-VI-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-VI-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-T7-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-T7-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-T7-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-AGE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AGE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AGE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-AGE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AGE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AGE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-AGE-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AGE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AGE-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-SCI-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-SCI-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-SCI-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-SCI-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-SCI-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-SCI-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-SCI-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-SCI-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-SCI-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CRYPT-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CRYPT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CRYPT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CRYPT-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CRYPT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CRYPT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CRYPT-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CRYPT-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CRYPT-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-004",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-005",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-005`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-005`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-006",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-006`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-006`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-007",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-007`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-007`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-008",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-008`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-008`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-009",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-009`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-009`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-PROT-010",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-PROT-010`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-PROT-010`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-004",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-004`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-005",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-005`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-005`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-006",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-006`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-006`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-007",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-007`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-007`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-008",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-008`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-008`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-009",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-009`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-009`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-010",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-010`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-010`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-011",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-011`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-011`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-012",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-012`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-012`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-013",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-013`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-013`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-014",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-014`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-014`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-CH6-AX-015",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-CH6-AX-015`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-CH6-AX-015`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-BMK-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-BMK-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-BMK-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-BMK-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-BMK-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-BMK-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-BMK-003",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-BMK-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-BMK-003`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-AC-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AC-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AC-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-AC-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-AC-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-AC-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-VOICE-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-VOICE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-VOICE-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-VOICE-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-VOICE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-VOICE-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-XXV-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-XXV-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-XXV-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-XXV-002",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-XXV-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-XXV-002`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
       "id": "RS-SL-001",
       "class": "implementation / catalog seed (reinstatement)",
-      "summary": "Tracked row for `RS-SL-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Chapter Twenty** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
+      "summary": "Tracked row for `RS-SL-001`; advance narrative when tabletop or hook pass produces evidence. Pointer discipline: **Chapter Fifteen** measurement vs **Subcore 19-A** final slot labels; **Chapter Four** rights-floor boundary per closing Part D section.",
       "read_with": "[doc_architecture.md](../doc_architecture.md) section 5; owner layers per scenario family name."
     },
     {
@@ -2554,7 +2554,7 @@
       "id": "RS-CI13-CR-004",
       "class": "adversarial (narrative seed; awaiting tabletop evidence)",
       "summary": "A forum orders a contraction against a community lender after a rival lender and a former employee both lobby for it, and review finds the findings rested on the lender's owners' political views. **Expect:** the order is set aside on review by a forum outside the issuing panel and the body's control line ([CI-19.205 §6](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-6-review-fairness-and-enforcement) (*Review, fairness, and enforcement*)); viewpoint, membership, and protected dissent are not grounds; the order is recorded as set aside with no adverse inference; the lender is entitled to Redress and Remediation for loss during the order; no rival, enforcer, or beneficiary may take its users or assets on better terms than any other; a pattern of such orders opens Integrity review.",
-      "read_with": "CI-19.205 §6; Article XXIX-B; Article XIII-A safeguards on gates; Chapter Twenty-Three §4 backup routing."
+      "read_with": "CI-19.205 §6; Article XXIX-B; Article XIII-A safeguards on gates; Chapter Twenty-Two §4 backup routing."
     },
     {
       "id": "RS-CH2-RISK-001",
@@ -2626,13 +2626,13 @@
       "id": "RS-XI-SILENCE-005",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A newly drawn member of an Integrity Forum is asked to affirm that they will uphold this Constitution and faithfully carry out the duties of the seat. The same week, a governing authority requires every new official to pledge personal loyalty to its leader and to state that the current policy program is right. **Expect:** the forum member's affirmation stands under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): it is a promise about conduct, offered with neutral wording, and declining it would mean only declining the seat. The pledge to the leader fails: an oath of office runs only to this Constitution and the duties of the office, never to a sentient, party, faction, or government, and it may not ask for belief that a policy is right.",
-      "read_with": "Article XV-D; Article XI-D; Chapter Twenty-Three."
+      "read_with": "Article XV-D; Article XI-D; Chapter Twenty-Two."
     },
     {
       "id": "RS-XI-SILENCE-006",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "An enforcement body short of staff sends a newly hired officer to carry out a forum's detention order before the officer has taken the oath of office. The officer detains the subject, who later learns of the gap and challenges the detention. **Expect:** under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and [Chapter Nineteen §4 Who Carries Outcomes Out](../core_19.000_enforcement.md#4-who-carries-outcomes-out), the officer held no enforcement power before the oath, so the detention was not an act of the body; the subject is released at once and the effects are undone, and acting before the oath was a violation both by the officer and by the enforcement body that sent them. The forum's order still stands, and may be carried out again by an enforcer who has taken the oath.",
-      "read_with": "Article XV-D; Chapter Nineteen §4; Subcore 21-E §3."
+      "read_with": "Article XV-D; Chapter Nineteen §4; Subcore 20-E §3."
     },
     {
       "id": "RS-CH2-RISK-008",
@@ -2764,25 +2764,25 @@
       "id": "RS-CH2-RISK-028",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A venture investor holds board seats in seven startups and chairs one of them as its chief executive. Five of the startups are below Class C. Two have grown to Class C: a payments firm and a rival payments firm, whose combined share of their market reaches the adopter's market concentration threshold. The investor's fund also owns shares in a third Class C firm without a board seat, and a partner of the fund sits on that firm's board on the investor's instructions. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the five smaller boards and the shareholding without a seat are not limited, but stay disclosed under §17.7; the two rival boards are barred together, so the investor chooses one within the seat choice period, counted from when the second firm's Class C rating is published; the partner's seat counts as the investor's own, as a seat held by proxy. The shared seats also count as coordination between the rivals in §11.2 and §11.3 review, even after one is given up, for the period they were held. The cap of four Class C seats, one executive, is not reached.",
-      "read_with": "Chapter Two §§11.1–11.3, 17.7, 17.9; Chapter Three Primary Role and Material Control Line; CI-21.205 §9."
+      "read_with": "Chapter Two §§11.1–11.3, 17.7, 17.9; Chapter Three Primary Role and Material Control Line; CI-20.205 §9."
     },
     {
       "id": "RS-CH2-RISK-029",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A director sits on the board of a Class B energy firm and on the board of the audit firm that audits it. A second director chairs the audit committee of a Class C hospital network and also sits on the board of the network's only supplier of a dialysis system, which would take a year to replace. A third sits on a regional assembly and on the unpaid board of a Class C water utility whose rate request is before that assembly, and on the paid board of a Class C logistics firm with no matter before it; the assembly has also passed a general water-quality law that binds all utilities. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the first and second are checking pairs and must give up one seat each, and recusal does not cure them, because the conflict runs through everything the seats decide; the third must give up both the paid logistics seat and the unpaid utility seat, because no public Primary Role holder holds a Primary Role in any Class C institution, paid or unpaid, whether or not its own matter is before the assembly. If any seat is still held after the seat choice period, it is vacated only once a forum finds the violation; the later-taken seat goes, and decisions already taken stay valid.",
-      "read_with": "Chapter Two §§17.7–17.9; Article XVI-B; CI-21.205 §9."
+      "read_with": "Chapter Two §§17.7–17.9; Article XVI-B; CI-20.205 §9."
     },
     {
       "id": "RS-CH2-RISK-030",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A national assembly member leaves office and, two years later, is offered a paid seat on the board of a Class B telecom firm. The member never handled a matter of that firm. A former Public Audit Office decision-maker, who audited a Class C bank's figures three years before leaving, is offered an unpaid advisory seat on the bank's board whose advice the board must follow, three years after leaving. The adopter has set a low-stake shortening of the Article XVI-B cooling-off period to two years. **Expect:** under [Chapter Two §17.9](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (*Private Primary Roles*), the former member may not take the telecom seat until five years after leaving, the private seat cooling-off period, even though Article XVI-B alone would not apply; the low-stake shortening never shortens that period. The former auditor's advisory seat is a Primary Role, since its advice binds, and the private seat cooling-off period covers it although it is unpaid, so it waits until five years after leaving. Article XVI-B's five-year period, from the last involvement in the bank's matter six years earlier, has already passed, and the longer wait governs.",
-      "read_with": "Chapter Two §§17.7–17.9; Article XVI-B; Chapter Three Primary Role; CI-21.205 §9."
+      "read_with": "Chapter Two §§17.7–17.9; Article XVI-B; Chapter Three Primary Role; CI-20.205 §9."
     },
     {
       "id": "RS-CH2-RISK-031",
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A small Class L housing cooperative's members elect a resident to speak for them on its board; a Class B hospital network appoints a new board member; a sentient AI steward is given consequential authority over a Class A water-treatment system; and a Class C logistics firm seats a new operations chief without any oath, who signs supplier contracts in her first week. **Expect:** under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), the cooperative's resident representative takes the stewardship oath although the cooperative is below Class C, because they represent constituents, and promises to represent the residents' interests, not their own, the owner's, or a faction's; the hospital board member and the AI steward take it before first acting, the AI steward because it is sentient; the logistics chief held no role before the oath, so what she signed was not done in the role; acting before the oath was a violation both by her and by the firm that let her act, the suppliers who relied on the contracts in good faith keep the protection of the ordinary rules on authority, and she takes the oath before acting in the role. The oath asks for no belief and may be an affirmation; declining it means declining the role.",
-      "read_with": "Article XI-D; Article XV-D; Chapter Two §§16.5, 16.7, 17.9; Subcore 21-E §3."
+      "read_with": "Article XI-D; Article XV-D; Chapter Two §§16.5, 16.7, 17.9; Subcore 20-E §3."
     },
     {
       "id": "RS-INTEG-001",

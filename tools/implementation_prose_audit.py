@@ -18,7 +18,7 @@ body keeps the rules. Two kinds of body text are navigation, not rules, and are 
   kept in", "is listed in", "is found in" ("Numeric tables live in CF-…").
 
 Allowed: a sentence that states a rule about the file, even while naming it. Custody ("are
-governed by CI-…", "go to implementation text under Chapter Twenty-Five"), routing ("goes first to
+governed by CI-…", "go to implementation text under Chapter Twenty-Four"), routing ("goes first to
 CF-…"), duties (must, may, shall, cannot, binds, applies), and a sentence that says which file holds
 the operative text or is the canonical owner ("Operative threshold-setting rules live in CJS-…")
 are rules, not pointers, and stay. So does a whole item labeled "Canonical owner:", which assigns

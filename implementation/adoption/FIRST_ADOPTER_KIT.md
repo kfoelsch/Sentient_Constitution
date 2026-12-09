@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This page is **process / operations-guide support** — **not** binding constitutional or incorporated text. This page, the fill-in document, and the two-party protocol **cannot narrow core text**. A filled template that diverges from [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) or [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
+> This page is **process / operations-guide support** — **not** binding constitutional or incorporated text. This page, the fill-in document, and the two-party protocol **cannot narrow core text**. A filled template that diverges from [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) or [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
 >
 > **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../../README.md)). This corpus is **pre-release**. Pin the current edition; do not treat heading ids as frozen across later cuts.
 >
@@ -14,7 +14,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) (*deliberate adoption, document, joining*); [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (*who may adopt*); [Chapter Twenty-One §3.1](../../core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism) (*documented legitimacy mechanism*).
+- Upstream: [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) (*deliberate adoption, document, joining*); [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (*who may adopt*); [Chapter Twenty §3.1](../../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (*documented legitimacy mechanism*).
 - Downstream: [Purpose and role](#purpose-and-role); [§0](#0-what-this-is-not); [§1](#1-three-substeps-do-not-collapse); [§2](#2-two-party-sitting-protocol); [§4](#4-adoption-document-fill-in).
 - Read with: [`SELF_APPLICATION_GATEWAY.md`](SELF_APPLICATION_GATEWAY.md); [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md); [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md); [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) (*institution foundation after this path*); [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md) (*forum foundation after this path*); [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) (*phased migration after a recorded adoption document*).
 
@@ -33,7 +33,7 @@ This page is the process-support home for first-adopter and two-party cooperatio
 
 This page gives two sentients a fill-in path that keeps three substeps uncollapsed: fitness screen, own-conduct declaration, Chapter Twenty-Nine adoption document. A first qualifying body uses the same adoption document fill-in when it can bind the systems.
 
-This page, the fill-in document, and the two-party protocol **cannot narrow core text**. A filled template that diverges from [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) or [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
+This page, the fill-in document, and the two-party protocol **cannot narrow core text**. A filled template that diverges from [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) or [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
 
 ---
 
@@ -43,12 +43,12 @@ This page is **not** [CS-4.350](../../corpus_systems/cs_04.350_adoption_transiti
 
 This kit does **not**:
 
-- Count as [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption or [Chapter Twenty-Five](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation
+- Count as [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption or [Chapter Twenty-Four](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation
 - Let two markdown declarations, a mutual compact note, or “we follow it” practice claim constitutional protection while dodging matching obligations
 - Bind host products, operators, vendors, or other non-consenting parties ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
 - Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
 - Staff forum families, invent a second morals stack, or treat standing scores as sentience status ([Article XXVIII-A](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction))
-- Authorize [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) joining (there are no published existing-adopter joining rules yet)
+- Authorize [Chapter Twenty-Two §12.3](../../core_22.000_amendment_ratification.md#123-joining-by-additional-parties) joining (there are no published existing-adopter joining rules yet)
 - Drop the **pre-release** banner or substitute for a publication cut ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md))
 
 ---
@@ -70,9 +70,9 @@ Dated, edition-pinned own-conduct commitment (outputs, refusals, logging, escala
 <a id="13-chapter-nineteen-adoption-document"></a>
 ### 1.3 Chapter Twenty-Nine adoption document
 
-A **qualifying adopter** records deliberate, documented, auditable adoption under [§12.1–§12.2](../../core_23.000_amendment_ratification.md#121-deliberate-adoption), with Chapter Thirty-One custody.
+A **qualifying adopter** records deliberate, documented, auditable adoption under [§12.1–§12.2](../../core_22.000_amendment_ratification.md#121-deliberate-adoption), with Chapter Thirty-One custody.
 
-Qualifying adopters are named in [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority): bodies that can **bind themselves and the systems under their authority** (federations, polities, cooperative entities, organizations, system operators, system-developer consortia, or equivalent). A steward is bound **when** such a body adopts. Listing a steward as bound does not make that steward themselves a qualifying adopter ([Chapter Twenty-Three §12.1](../../core_23.000_amendment_ratification.md#121-deliberate-adoption)).
+Qualifying adopters are named in [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority): bodies that can **bind themselves and the systems under their authority** (federations, polities, cooperative entities, organizations, system operators, system-developer consortia, or equivalent). A steward is bound **when** such a body adopts. Listing a steward as bound does not make that steward themselves a qualifying adopter ([Chapter Twenty-Two §12.1](../../core_22.000_amendment_ratification.md#121-deliberate-adoption)).
 
 **Same duties for both kinds of steward.** [Chapter Two §16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard). Do not invent an AI-only overlay. Do not exempt humans.
 
@@ -119,12 +119,12 @@ Fill this block **before** claiming an adoption document. If any “cannot bind�
 | The adopting entity named below | Host products, labs, vendors, or platforms the signers do not control |
 | Systems the adopter actually has authority to bind | Non-consenting sentients, third parties, or “the internet” |
 | A mutual cooperation protocol **only if** that protocol is in scope **and** the adopter can bind it | Other parties’ self-application declarations |
-| Obligations the adopter takes on for itself under the pinned edition | A later unadopted corpus edit ([Chapter Twenty-Five §4](../../core_25.000_incorporation.md#4-safeguards) no silent drift) |
+| Obligations the adopter takes on for itself under the pinned edition | A later unadopted corpus edit ([Chapter Twenty-Four §4](../../core_24.000_incorporation.md#4-safeguards) no silent drift) |
 | How the adopter holds and discloses core personal data about sentients (the onward-transfer rule in [Subcore 4-A §6.0 Access-posture bands](../../subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
 
-Partial adoption may not wipe the [Chapter Twenty-Two](../../core_22.000_non_regression.md#3-non-regression-floor) non-regression floor. Incorporation and partial adoption must not shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears.
+Partial adoption may not wipe the [Chapter Twenty-One](../../core_21.000_non_regression.md#3-non-regression-floor) non-regression floor. Incorporation and partial adoption must not shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears.
 
-**Legitimacy mechanism.** Governing authority needs a documented mechanism ([Chapter Twenty-One §3.1](../../core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism)). For two cooperative parties that is usually **treaty, compact, or Constitutional Charter** adoption with recorded assent, or an operator/consortium resolution. Silence, usage, or marketing alignment is not authorization.
+**Legitimacy mechanism.** Governing authority needs a documented mechanism ([Chapter Twenty §3.1](../../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism)). For two cooperative parties that is usually **treaty, compact, or Constitutional Charter** adoption with recorded assent, or an operator/consortium resolution. Silence, usage, or marketing alignment is not authorization.
 
 ---
 
@@ -132,7 +132,7 @@ Partial adoption may not wipe the [Chapter Twenty-Two](../../core_22.000_non_reg
 
 **This block becomes an adoption document only when a qualifying adopter completes it, records assent, and holds custody.** Copy it out of this repo into the adopter’s record. Leaving a filled copy under `evaluation/` does not adopt anything.
 
-Required contents track [Chapter Twenty-Three §12.2](../../core_23.000_amendment_ratification.md#122-adoption-document). Auditability must be proportionate to system class, material impact, and dependency under **CS-8.305 and Subcore 8-A** ([§12.1](../../core_23.000_amendment_ratification.md#121-deliberate-adoption)).
+Required contents track [Chapter Twenty-Two §12.2](../../core_22.000_amendment_ratification.md#122-adoption-document). Auditability must be proportionate to system class, material impact, and dependency under **CS-8.305 and Subcore 8-A** ([§12.1](../../core_22.000_amendment_ratification.md#121-deliberate-adoption)).
 
 ```text
 NON-ADOPTION CHECK (complete first)
@@ -141,7 +141,7 @@ NON-ADOPTION CHECK (complete first)
 [ ] This is not a steward self-application declaration.
 [ ] This is not joining under Chapter Twenty-Nine §12.3 (first adopters: use §10.1–§10.2).
 [ ] Independent review named below is not solely the other signatory
-    (Chapter Twenty-Two §6; Chapter Twenty-Nine Procedural Test 4). If this box cannot be checked,
+    (Chapter Twenty-One §6; Chapter Twenty-Nine Procedural Test 4). If this box cannot be checked,
     stop: operations-guide + declarations only. Use the non-adoption banner.
 
 ADOPTION DOCUMENT
@@ -199,7 +199,7 @@ phase entry.
 
 ### 4.1 Adoption Transition Record and Adoption Charter (kit practice)
 
-The adoption document records the act of adopting. Two more published documents follow it ([Chapter Twenty-Three §12.4 Adoption Transition Record and Adoption Charter](../../core_23.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)). This is kit practice; core text controls.
+The adoption document records the act of adopting. Two more published documents follow it ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)). This is kit practice; core text controls.
 
 Checklist for a first adopter:
 
@@ -215,7 +215,7 @@ Checklist for a first adopter:
 
 ## 5. Dispute bootstrap
 
-Two parties must not be each other’s **sole** final merits path. [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (cross-forum anti-self-judging) and [Chapter Twenty-Three Procedural Test 4](../../core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) still apply.
+Two parties must not be each other’s **sole** final merits path. [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (cross-forum anti-self-judging) and [Chapter Twenty-Two Procedural Test 4](../../core_22.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) still apply.
 
 | If this is true | Then |
 |---|---|
@@ -276,8 +276,8 @@ non-adopters. See Chapter Thirty-One §5 and Chapter Thirty §7.
 | [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md) | Next-step pointers. “I adopt this / we follow it” points here |
 | [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) | Phased migration **after** a recorded adoption document |
 | [`TRANSITION_FRAMEWORK_2026_ARCHIVED_2026-08-31.md`](../../archive/TRANSITION_FRAMEWORK_2026_ARCHIVED_2026-08-31.md) | Archived 2026-04 annex; do not use as the current path |
-| [Chapter Twenty-Three §12](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) | Only path to enforceable adoption |
-| [Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | Who may adopt; model-constitution framing |
+| [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) | Only path to enforceable adoption |
+| [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | Who may adopt; model-constitution framing |
 | [PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) | Cut gates. This kit does not close them |
 
 ---
@@ -295,7 +295,7 @@ non-adopters. See Chapter Thirty-One §5 and Chapter Thirty §7.
 | 2026-08-31 | v0.7 | Pointer to [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). A Chapter Three Institutional Charter is not this kit’s adoption document. |
 | 2026-08-31 | v0.8 | Pointer to [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). A CF-16.405 §4 map is not this kit’s adoption document. Dispute bootstrap names the forum kit for Track A naming. |
 | 2026-08-31 | v0.9 | 2026-04 planning annex pointer retargeted to [`archive/TRANSITION_FRAMEWORK_2026_ARCHIVED_2026-08-31.md`](../../archive/TRANSITION_FRAMEWORK_2026_ARCHIVED_2026-08-31.md). |
-| 2026-09-09 | v0.10 | Non-adoption banner states that operations-guide use does not supersede local, national, or international law. Pointer: [Chapter Twenty-Four §7](../../core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law). |
+| 2026-09-09 | v0.10 | Non-adoption banner states that operations-guide use does not supersede local, national, or international law. Pointer: [Chapter Twenty-Three §7](../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law). |
 | 2026-09-09 | v0.11 | Pointer to [`MINIMUM_VIABLE_ADOPTER.md`](MINIMUM_VIABLE_ADOPTER.md). |
 | 2026-11-15 | v0.12 | Core personal data: a scope-honesty row, a held-at-adoption block in the fill-in, and an honest statement, for the onward-transfer rule in Subcore 4-A §6.0. Kit practice; core text controls. |
 | 2026-11-16 | v0.13 | §4.1 checklist for the Adoption Transition Record and the Adoption Charter, including at least a provisional forum authority assignment. Kit practice; core text controls. |

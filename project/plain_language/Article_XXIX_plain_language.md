@@ -162,4 +162,4 @@ And if the property is a system with a credible sentience indicator or an open s
 - **Fallback paths, partial rollbacks, and reset procedures:** CI-6.275.
 - **How decisions are published and evidence is kept:** CI-8.215, Oversight, assurance, controls, and evidence, together with CI-6.275.
 - **How non-compliant property and systems are handled and how voluntary turnover programs run:** CI-6.275 §1 through CI-6.275 §3.
-- **Certification of systems:** Chapter Nine. **How standing is assessed:** Chapters Fifteen through Twenty-Three.
+- **Certification of systems:** Chapter Nine. **How standing is assessed:** Chapters Fifteen through Twenty-Two.

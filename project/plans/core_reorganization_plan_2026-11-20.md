@@ -78,7 +78,7 @@ That gives three tiers, and a three-way placement test for every sentence:
 **What the tier needs before any content moves:**
 
 - the [Chapter Five *Corpus*](../../subcore_03.080_band_integrative.md#corpus) entry and the *Corpus and Authority Stack* definitions;
-- [Preamble §9](../../core_01.000_constitutional_map.md#11-adopted-implementation-corpus), the owner register, and the [Chapter Twenty-Four §4.1](../../core_24.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) hierarchy;
+- [Preamble §9](../../core_01.000_constitutional_map.md#11-adopted-implementation-corpus), the owner register, and the [Chapter Twenty-Four §4.1](../../core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) hierarchy;
 - Chapter Thirty (amendment covers the subcore);
 - Chapter Thirty-One (the subcore needs no separate incorporation);
 - `README.md`;
@@ -141,7 +141,7 @@ These are listed in order of reading benefit:
 4. **Independent Bodies.** The general rules stay whole; the office texts go to the subcore when the chapter is created (step 3).
 5. **Corpus content promoted to the subcore** (sweep of all 77 corpus files, custodian's choice 2026-11-20: "Items 1-4"). These are constitutional taxonomies that the core relies on but that live only in the corpus. Each move leaves the procedures in the corpus.
    - **System classes → Subcore 8-A.** [CS-8.310](../../subcore_08.010_system_classification.md) §§8–13 (Class A/B/C/L/P) and [CS-8.305](../../corpus_systems/cs_08.305_system_classification_machinery.md) §§2–6 (dimensions, criticality factors, Dep-A–P dependency types, boundaries, domain taxonomy). About 115 links from 18 core files. CS-8.305 §7 (classification governance and challenge) stays in the corpus.
-   - **Stewardship criticality levels → Subcore 8-A.** [CS-21.305](../../corpus_systems/cs_21.305_critical_system_stewardship.md) §§2–3 (classification as steward; CSS-A/B/C). The steward obligations in §§4–20 stay in the corpus.
+   - **Stewardship criticality levels → Subcore 8-A.** [CS-21.305](../../corpus_systems/cs_20.305_critical_system_stewardship.md) §§2–3 (classification as steward; CSS-A/B/C). The steward obligations in §§4–20 stay in the corpus.
    - **Data types → Subcore 4-A.** [CS-4.310](../../subcore_04.070_data_types.md) §9 (Types E, G, O, H, I, N, S, Y, W, U, T; shared works; commercial grants) and [CS-4.305](../../corpus_systems/cs_04.305_information_types_and_handling.md) §§1–7 (determination, anti-circumvention, access-posture bands, separation and attribution, Type O baseline). About 160 links from 20 core files. CS-4.305 §8 (System Data Types Record governance) stays in the corpus.
    - **Functional separation lanes → a Chapter Six subcore file.** The lane categories in [CJS-3.125](../../corpus_joint_structure/cjs_03.125_accountability_operations.md) §11, which Chapter Six relies on.
    - **Not promoted:** the oDef library (CJS-3.105–3.140) stays in the CJS as the operational layer. Illustrations and vignettes (CS-8.320, CJS-14.105), forum operations, lifecycle, funding, adoption transition, and the domain institution files stay in the corpus. The CI-21.205 §§2 and 6 role criteria and Seat Catalog go with the office texts (step 5).

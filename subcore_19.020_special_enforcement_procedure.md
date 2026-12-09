@@ -1,11 +1,11 @@
 <a id="subcore-20-a-special-enforcement-procedure"></a>
-# SUBCORE 20-A: SPECIAL ENFORCEMENT PROCEDURE
+# SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 20-A**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Chapter Twenty-Six keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 19-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Chapter Twenty-Six keeps one line for each guarantee and links the full text here.
 >
-> **Upstream:** [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
+> **Upstream:** [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
 > **Downstream:** [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
 
 </details>
@@ -16,15 +16,15 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 20-A is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Chapter Twenty-Six and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Chapter Twenty-Six and the text here seem to differ, the reading more protective of the affected sentient controls.
 
-*In plain terms: Chapter Twenty says what a sentient is owed when money is taken or force is used. This file sets out, step by step, how that is done, so that it is done the same way everywhere.*
+*In plain terms: Subcore 19-A says what a sentient is owed when money is taken or force is used. This file sets out, step by step, how that is done, so that it is done the same way everywhere.*
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 
 *In plain terms: when money is taken or force is used, the details decide whether someone is hurt. Those details cannot be left for each adopter to loosen.*
 
-The guarantees in Chapter Twenty hold only if the steps that carry them out hold too. An adopter free to reorder the force ladder, shorten a freeze's end date, or let the body that used force review itself could empty each guarantee while keeping its words. Fixing the sequence, the limits, and the reviews in the Constitution means a sentient facing a freeze or force is protected the same way wherever they are, and anyone can tell when a step went beyond what was allowed.
+The guarantees in Subcore 19-A hold only if the steps that carry them out hold too. An adopter free to reorder the force ladder, shorten a freeze's end date, or let the body that used force review itself could empty each guarantee while keeping its words. Fixing the sequence, the limits, and the reviews in the Constitution means a sentient facing a freeze or force is protected the same way wherever they are, and anyone can tell when a step went beyond what was allowed.
 
 **Grounded in:**
 
@@ -76,7 +76,7 @@ A seizure respects the claims of others, profits no one who carries it out, and 
 
 - <a id="331-assets-used-for-violence-or-active-harm"></a>**Assets used for violence or active harm:** these are handled differently from other assets:
   - **What counts:** an asset that is being used, or is about to be used, for violence or other active harm, such as a weapon, a motor vehicle or drone used in an attack, a system running an attack, or funds paying for one.
-  - **Taken at once:** such an asset may be seized or disabled at once. The freeze-first rule in [§3.1 Freezes](#31-freezes), prior notice to third parties, and the protected minimum in [§3.2 The Protected Minimum](#32-the-protected-minimum) do not delay it. Where a life is in immediate danger, the step may come first and the [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) after, as [Chapter Twenty §3.1 Whether to Act](core_20.000_special_enforcement.md#enforcement-record) allows.
+  - **Taken at once:** such an asset may be seized or disabled at once. The freeze-first rule in [§3.1 Freezes](#31-freezes), prior notice to third parties, and the protected minimum in [§3.2 The Protected Minimum](#32-the-protected-minimum) do not delay it. Where a life is in immediate danger, the step may come first and the [Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) after, as [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record) allows.
   - **Claims heard after:** anyone who claims an interest is heard as soon as the harm has stopped.
   - **Return to those not involved:** an asset belonging to someone who took no part in the harm is returned, or its loss made good, once it is no longer needed to stop the harm.
   - **Never back to the user:** a weapon or other means of harm is never returned to the sentient that used it.
@@ -103,12 +103,12 @@ This section governs any use or threat of physical force, and any carrying out o
 <a id="41-who-may-use-force"></a>
 #### 4.1 Who May Use Force
 
-Only enforcement bodies authorized and trained for it may use force, and Chapter Twenty's floors bind every one of them. Where the authority comes from depends on the adopter:
+Only enforcement bodies authorized and trained for it may use force, and Subcore 19-A's floors bind every one of them. Where the authority comes from depends on the adopter:
 
-- **An adopter under another sovereign's law:** where the adopting body is subject to the law of a nation, state, or other external jurisdiction, force is used only by enforcement bodies that already hold that authority under that law. The issuing forum asks them to act, and the adopter arranges in advance how such requests will be made and met. Nothing in Chapter Twenty gives the adopter or its bodies a power to use force that the external law does not give.
-- **A sovereign adopter:** where the adopting body is not subject to an external jurisdiction, it may name and train its own enforcement body under Chapter Twenty, with the separation of duties in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), published rules on its use of force, and independent oversight of every use.
+- **An adopter under another sovereign's law:** where the adopting body is subject to the law of a nation, state, or other external jurisdiction, force is used only by enforcement bodies that already hold that authority under that law. The issuing forum asks them to act, and the adopter arranges in advance how such requests will be made and met. Nothing in Subcore 19-A gives the adopter or its bodies a power to use force that the external law does not give.
+- **A sovereign adopter:** where the adopting body is not subject to an external jurisdiction, it may name and train its own enforcement body under Subcore 19-A, with the separation of duties in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), published rules on its use of force, and independent oversight of every use.
 
-How this Constitution relates to external law is set out in [Chapter Twenty-Four §7 Relation to Applicable External Law](core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
+How this Constitution relates to external law is set out in [Chapter Twenty-Three §7 Relation to Applicable External Law](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
 
 <a id="42-before-force"></a>
 #### 4.2 Before Force
@@ -163,14 +163,14 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
 
 The ladder is climbed at one of two speeds, depending on whether the danger is happening now:
 
-- <a id="active-attack"></a>**Active attack:** where the sentient is attacking, or tries to take others with them, the enforcement body moves up as fast as the danger requires, including to tranquilizer darts and similar agents (force level 3) and, against an imminent threat of death or serious bodily injury, to force that risks death (force level 5). No Enforcement Record is needed first; it follows as soon as safety allows, as [Chapter Twenty §3.1 Whether to Act](core_20.000_special_enforcement.md#enforcement-record) provides.
-- <a id="standoff"></a>**Standoff:** where a forum has found that a sentient is an active safety threat and has ordered them to turn themselves in, and the sentient refuses but is not attacking, the issuing forum may authorize the standoff steps in an [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record). Its material facts include the forum's determination that the sentient is an active safety threat and its refusal to surrender. A report or allegation alone is not enough. Containment runs from the first step, so that the sentient cannot harm others meanwhile. A standoff becomes an active attack the moment the sentient attacks.
+- <a id="active-attack"></a>**Active attack:** where the sentient is attacking, or tries to take others with them, the enforcement body moves up as fast as the danger requires, including to tranquilizer darts and similar agents (force level 3) and, against an imminent threat of death or serious bodily injury, to force that risks death (force level 5). No Enforcement Record is needed first; it follows as soon as safety allows, as [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record) provides.
+- <a id="standoff"></a>**Standoff:** where a forum has found that a sentient is an active safety threat and has ordered them to turn themselves in, and the sentient refuses but is not attacking, the issuing forum may authorize the standoff steps in a [Subcore 19-A Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record). Its material facts include the forum's determination that the sentient is an active safety threat and its refusal to surrender. A report or allegation alone is not enough. Containment runs from the first step, so that the sentient cannot harm others meanwhile. A standoff becomes an active attack the moment the sentient attacks.
 
 In a standoff, the ladder moves up only on these terms:
 
 - **One Enforcement Record, standard steps:** a single Enforcement Record with reasons authorizes the ladder. After that, the enforcement body does not need a new Enforcement Record for each step. It goes up one step at a time. Before each new step, it tells the sentient what is coming, and it waits at least the prompt-review window of the matter's tier since the last step. Only when a life is in immediate danger may the forum skip a step or go straight to force.
-- **Review and challenge:** the issuing forum reviews the whole ladder at every prompt-review interval while it lasts. The sentient, or anyone on their behalf, may contest the Standing Record on which the [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) rests, under [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records); a step itself is not open to challenge.
-- **Holding and pausing:** the enforcement body does not move up a step while it is negotiating in good faith under [Chapter Twenty §3.2 How to Act](core_20.000_special_enforcement.md#negotiation-within-normal-limits) (*Negotiation within normal limits*), or while the next step would reach anyone other than the sentient ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)). It pauses the ladder and returns to the forum only when a material fact named in the [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) changes materially.
+- **Review and challenge:** the issuing forum reviews the whole ladder at every prompt-review interval while it lasts. The sentient, or anyone on their behalf, may contest the Standing Record on which the [Subcore 19-A Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) rests, under [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records); a step itself is not open to challenge.
+- **Holding and pausing:** the enforcement body does not move up a step while it is negotiating in good faith under [Subcore 19-A §3.2 How to Act](subcore_19.010_special_enforcement.md#negotiation-within-normal-limits) (*Negotiation within normal limits*), or while the next step would reach anyone other than the sentient ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)). It pauses the ladder and returns to the forum only when a material fact named in the [Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) changes materially.
 
 <a id="46-protecting-life-and-others"></a>
 #### 4.6 Protecting Life and Others
@@ -192,7 +192,7 @@ Not every use of the ladder ends in surrender. It ends in one of four ways, and 
 - **Care on surrender:** at the surrender point, medical treatment the sentient needs, and anything else urgent such as water, food, warmth, or medication, is given at once.
 - **Taken in by force:** once the sentient is taken in, the ladder ends and *Care on surrender* applies as if they had surrendered.
 - **Death:** where the sentient dies, whether by force that risks death or as an unintended result of force used to stop an active attack, the ladder ends, and [§4.8 When Someone Dies](#48-when-someone-dies) applies.
-- **Ended by the forum:** the ladder ends when the issuing forum withdraws the [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) after a material change, or when a forum hearing a contest of the Standing Record ends reliance on it.
+- **Ended by the forum:** the ladder ends when the issuing forum withdraws the [Subcore 19-A Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) after a material change, or when a forum hearing a contest of the Standing Record ends reliance on it.
 
 <a id="48-when-someone-dies"></a>
 #### 4.8 When Someone Dies
@@ -231,10 +231,10 @@ This section governs referrals under [Chapter Nineteen §8 Routing to Special En
 - **What it looks at:** design, incentives, funding and capacity, training, data, and the rules themselves, as well as the conduct of individuals. Its purpose is to find what to change so the failure stops, not to find someone to blame. Individual accountability continues on its own path.
 - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.
 - **Durability link:** a finding that remedy capacity is missing or failing is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) failure, and a capacity-failure claim may also be heard under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
-- **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-Three](core_23.000_amendment_ratification.md) as a proposal for change.
+- **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-Two](core_22.000_amendment_ratification.md) as a proposal for change.
 
 ---
 
-**Previous file:** [core_20.000_special_enforcement.md](core_20.000_special_enforcement.md)
+**Previous file:** [subcore_19.010_special_enforcement.md](subcore_19.010_special_enforcement.md)
 
-**Next file:** [core_21.000_governance.md](core_21.000_governance.md)
+**Next file:** [subcore_19.030_domestic_violence_and_coercive_control.md](subcore_19.030_domestic_violence_and_coercive_control.md)

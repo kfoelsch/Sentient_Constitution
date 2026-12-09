@@ -14,13 +14,13 @@ class SubcoreScopeTest(unittest.TestCase):
     def test_subcore_files_join_binding_scope(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "subcore_23.100_forum_intake.md").write_text("# x\n", encoding="utf-8")
+            (root / "subcore_22.100_forum_intake.md").write_text("# x\n", encoding="utf-8")
             (root / "notes_subcore.md").write_text("# y\n", encoding="utf-8")
-            self.assertEqual(corpus_paths.subcore_files(root), ["subcore_23.100_forum_intake.md"])
+            self.assertEqual(corpus_paths.subcore_files(root), ["subcore_22.100_forum_intake.md"])
             scope = corpus_paths.binding_corpus_scope(root)
-            self.assertIn("subcore_23.100_forum_intake.md", scope)
+            self.assertIn("subcore_22.100_forum_intake.md", scope)
             self.assertNotIn("notes_subcore.md", scope)
-            self.assertLess(scope.index(corpus_paths.CORE_FILES[-1]), scope.index("subcore_23.100_forum_intake.md"))
+            self.assertLess(scope.index(corpus_paths.CORE_FILES[-1]), scope.index("subcore_22.100_forum_intake.md"))
 
     def test_no_subcore_files_is_empty(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

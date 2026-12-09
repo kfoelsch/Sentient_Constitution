@@ -2,11 +2,11 @@
 """Flag a chapter cited by a number that no longer owns the topic named beside it (CHAPTER-TOPIC-01).
 
 Chapters were renumbered more than once, and prose cites such as "anti-constitutional
-misconduct under Chapter Twenty" outlived the move: misconduct designation is Chapter
-Fourteen, and Chapter Twenty is now Special Enforcement (move 1327). Move 1328 added the
+misconduct under Subcore 19-A" outlived the move: misconduct designation is Chapter
+Fourteen, and Subcore 19-A is now Special Enforcement (move 1327). Move 1328 added the
 older standing and forum numbers: "Chapter Fourteen" for Standing Records (Subcore 10-B),
-"Chapter Sixteen" for standing effects (Subcore 10-F), "Chapter Twenty-Two" for forums
-(Chapter Sixteen), and "Chapter Twenty-Three" for forum families (Chapter Seventeen). Each row of ``TOPICS``
+"Chapter Sixteen" for standing effects (Subcore 10-F), "Chapter Twenty-One" for forums
+(Chapter Sixteen), and "Chapter Twenty-Two" for forum families (Chapter Seventeen). Each row of ``TOPICS``
 names a chapter number, the topic words that belong to another chapter, and that chapter.
 A line that cites the number, names one of those topic words, and does not link the cited
 chapter's own file is flagged.
@@ -39,8 +39,8 @@ TOPICS = [
         "Chapter Twenty",
         re.compile(r"\b[Cc]hapter\s+(?:\*\*)?[Tt]wenty(?![-\w])"),
         re.compile(r"misconduct|\bACMD\b|designation", re.IGNORECASE),
-        None,
-        "core_20.000_special_enforcement.md",
+        re.compile(r"governance|legitimacy|voting|entitlement|stewardship", re.IGNORECASE),
+        "core_20.000_governance.md",
         "Chapter Fourteen (Anti-Constitutional Misconduct Designation)",
     ),
     (
@@ -63,16 +63,16 @@ TOPICS = [
         "Chapter Twenty-Two",
         re.compile(r"\b[Cc]hapters?\s+(?:\*\*)?Twenty-Two(?![-\w])"),
         re.compile(r"\bforums?\b|venue|primary stake|panel", re.IGNORECASE),
-        re.compile(r"non-regression|weakens? a protection|Until 20\d\d-|v0\.\d", re.IGNORECASE),
-        "core_22.000_non_regression.md",
+        re.compile(r"amendment|ratif|non-regression|weakens? a protection|Until 20\d\d-|v0\.\d", re.IGNORECASE),
+        "core_22.000_amendment_ratification.md",
         "Chapter Sixteen (Forums)",
     ),
     (
         "Chapter Twenty-Three",
         re.compile(r"\b[Cc]hapters?\s+(?:\*\*)?Twenty-Three(?![-\w])"),
         re.compile(r"forum famil|forum tiers?|Escalation and Questions for Ruling|Timely Resolution", re.IGNORECASE),
-        re.compile(r"amendment|ratif|Until 20\d\d-|v0\.\d", re.IGNORECASE),
-        "core_23.000_amendment_ratification.md",
+        re.compile(r"expansion|supremacy|external law|amendment|ratif|Until 20\d\d-|v0\.\d", re.IGNORECASE),
+        "core_23.000_expansion_supremacy.md",
         "Chapter Seventeen (Forum Families)",
     ),
 ]
