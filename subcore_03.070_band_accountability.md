@@ -571,7 +571,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - [Class Repair Window](subcore_03.070_band_accountability.md#class-repair-window) — answering and fixing a broken constitutional process on the clock of the responsible party's class.
 - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) — resolution within materiality-scaled windows.
 - [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) — binding substantive dispositions in those dispute-resolution pathways.
-- [Stay](subcore_03.070_band_accountability.md#stay) — temporary pause or reliance-limit orders pending further review.
+- [Freeze](subcore_03.070_band_accountability.md#freeze) — temporary pause or reliance-limit orders pending further review.
 - [Under Challenge](subcore_03.070_band_accountability.md#under-challenge) — the status an official record carries while a challenge to it is open; it keeps the official record in view and pauses nothing without an order.
 - [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) — a narrow, time-bound limit on one named sentient's use of one named authority, on specific verified facts.
 - [Enforcement Record](subcore_03.070_band_accountability.md#enforcement-record) — a forum's written authorization for a special-enforcement step, naming the material facts it rests on.
@@ -1084,7 +1084,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 <br>
 
-*In plain terms: a binding decision on the actual substance of a dispute — such as liability, rights, validity, or remedy. Routing, scheduling, monitoring, evidence preservation, and a Stay are procedural steps, not decisions on the merits.*
+*In plain terms: a binding decision on the actual substance of a dispute — such as liability, rights, validity, or remedy. Routing, scheduling, monitoring, evidence preservation, and a Freeze are procedural steps, not decisions on the merits.*
 
 - **What it is**
   - **In scope:** A binding decision that resolves a substantive issue in an adjudicative or equivalent dispute. It is different from an order about dispute-resolution pathways, sequencing, or procedural housekeeping.
@@ -1105,9 +1105,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - evidence preservation;
     - coordination;
     - sequencing; or
-    - other procedural housekeeping — including [Stays](subcore_03.070_band_accountability.md#stay).
+    - other procedural housekeeping — including [Freezes](subcore_03.070_band_accountability.md#freeze).
   - The final numeric Violation Axis slot is a Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified-scale measurement based on verified impact. [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) governs only the matching anti-constitutional-misconduct designation when a Subcore 10-D slot 7, 8, or 9 record qualifies. Neither outcome replaces ordinary forum authority to decide the merits or becomes a dispute-resolution pathway decision.
-  - **Out of scope:** procedural housekeeping, routing, scheduling, monitoring, evidence preservation, or a [Stay](subcore_03.070_band_accountability.md#stay) — none of which settle liability, entitlement, validity, mandate, remedy, or a comparable rights-affecting disposition.
+  - **Out of scope:** procedural housekeeping, routing, scheduling, monitoring, evidence preservation, or a [Freeze](subcore_03.070_band_accountability.md#freeze) — none of which settle liability, entitlement, validity, mandate, remedy, or a comparable rights-affecting disposition.
 <a id="merits-determination-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
@@ -1119,16 +1119,16 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - preserves the current position; or
     - coordinates review.
 
-    A [Stay](subcore_03.070_band_accountability.md#stay) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
+    A [Freeze](subcore_03.070_band_accountability.md#freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
 <a id="merits-determination-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant for support, oversight, forensic, investigative, or monitoring roles to issue binding merits outcomes without separate lawful authority. Those roles cannot pre-decide substantive issues assigned to a lawfully constituted merits forum, and routing, intake, or contest-integrity findings cannot be treated as final merits decisions. A merits label that does not actually resolve a substantive issue in the matter this Constitution governs is also non-compliant.
 
 ---
 
-<a id="stay"></a>
+<a id="freeze"></a>
 
-#### Stay
+#### Freeze
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1151,7 +1151,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 <br>
 
-*In plain terms: a temporary, documented pause or limit while further review or a required finding is completed. A Stay controls timing or sequence; it never decides the merits.*
+*In plain terms: a temporary, documented pause or limit while further review or a required finding is completed. A Freeze controls timing or sequence; it never decides the merits.*
 
 - **What it is**
   - **In scope:** A temporary order that pauses or limits a specific next step while further review or a required finding is completed. It may:
@@ -1161,34 +1161,34 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - hold a component question for later referral; or
     - postpone a certification or similar final outcome.
 
-    A Stay controls timing or sequence; it does not decide the main issue. Any binding decision on the main issue must be issued separately as a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) by a sentient or body with lawful authority to make it.
-  - **Out of scope:** informal delay, silence, or ordinary calendar pause not issued as a documented Stay.
-<a id="stay-a"></a>
+    A Freeze controls timing or sequence; it does not decide the main issue. Any binding decision on the main issue must be issued separately as a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) by a sentient or body with lawful authority to make it.
+  - **Out of scope:** informal delay, silence, or ordinary calendar pause not issued as a documented Freeze.
+<a id="freeze-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
     **Primary assessment:** Identify:
     - what is paused — action, reliance, finalization, or enforcement;
-    - the lawful authority issuing the Stay, the Stay's scope and duration or review trigger; and
+    - the lawful authority issuing the Freeze, the Freeze's scope and duration or review trigger; and
     - whether it is proportionate under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
 
-    A Stay may:
+    A Freeze may:
     - prevent foreseeable harm;
     - preserve evidence;
     - prevent irreversible dependence; or
     - allow required component review.
 
-    Separate a Stay from a final decision, informal delay, or silence treated as approval. When substantive issues are ready, issue a separate [Merits Determination](subcore_03.070_band_accountability.md#merits-determination); do not hide merits outcomes inside the Stay. Read [Contestability](subcore_03.070_band_accountability.md#contestability) and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) for challenge and review timing.
-<a id="stay-c"></a>
+    Separate a Freeze from a final decision, informal delay, or silence treated as approval. When substantive issues are ready, issue a separate [Merits Determination](subcore_03.070_band_accountability.md#merits-determination); do not hide merits outcomes inside the Freeze. Read [Contestability](subcore_03.070_band_accountability.md#contestability) and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) for challenge and review timing.
+<a id="freeze-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use informal delay or silence instead of a documented Stay when one is required;
-    - keep a Stay indefinite without a documented review trigger or review begun inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+    - use informal delay or silence instead of a documented Freeze when one is required;
+    - keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
     - block [Contestability](subcore_03.070_band_accountability.md#contestability) or required component review;
-    - treat a Stay as final approval or a merits decision;
-    - label a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) as a Stay;
+    - treat a Freeze as final approval or a merits decision;
+    - label a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) as a Freeze;
     - include merits outcomes without a separate merits ruling; or
-    - refuse to lift or narrow a Stay after review is complete or the stated grounds for the Stay no longer hold.
+    - refuse to lift or narrow a Freeze after review is complete or the stated grounds for the Freeze no longer hold.
 
     A pause in name only that does not actually stop or limit anything is also non-compliant.
 
@@ -1206,7 +1206,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Read with:
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
-  - [Stay](subcore_03.070_band_accountability.md#stay),
+  - [Freeze](subcore_03.070_band_accountability.md#freeze),
   - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity),
   - [Standing Record](subcore_03.070_band_accountability.md#standing-record), and
   - [Challenge Path](subcore_03.075_band_continuity.md#challenge-path).
@@ -1223,7 +1223,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - its prior versions stay in place; and
     - reliance on the challenged version pauses only where the [Contest Seat](subcore_03.070_band_accountability.md#contest-seat) or a forum so orders.
   - **Out of scope:**
-    - a [Stay](subcore_03.070_band_accountability.md#stay), which is the documented order that pauses or limits a next step, where the status pauses nothing by itself;
+    - a [Freeze](subcore_03.070_band_accountability.md#freeze), which is the documented order that pauses or limits a next step, where the status pauses nothing by itself;
     - the [Challenge Path](subcore_03.075_band_continuity.md#challenge-path), which is the published route a challenge travels, or the challenge itself, which [Contestability](subcore_03.070_band_accountability.md#contestability) governs; or
     - a finding that the official record is wrong, which only a decision on the challenge can reach —
     those sit under their own homes, not under this entry.
@@ -1265,7 +1265,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
-  - [Stay](subcore_03.070_band_accountability.md#stay),
+  - [Freeze](subcore_03.070_band_accountability.md#freeze),
   - [Standing Lock](subcore_03.070_band_accountability.md#standing-lock),
   - [Standing Record](subcore_03.070_band_accountability.md#standing-record),
   - [Merits Determination](subcore_03.070_band_accountability.md#merits-determination),
@@ -1293,7 +1293,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     An Interim Hold controls who may use one authority while the merits are decided. It never decides the merits.
   - **Out of scope:**
     - A [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), which attaches only to a verified violation finding.
-    - A [Stay](subcore_03.070_band_accountability.md#stay), which pauses an action, a reliance, or a step and is not aimed at a sentient's authority.
+    - A [Freeze](subcore_03.070_band_accountability.md#freeze), which pauses an action, a reliance, or a step and is not aimed at a sentient's authority.
     - An emergency measure under Chapter Twenty-Two §5.1 Emergency measures and continuation burden, taken by a containment seat.
     - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole body, and seizure of general property.
 <a id="interim-hold-a"></a>

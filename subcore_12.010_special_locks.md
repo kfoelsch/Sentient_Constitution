@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 12-A is the constitutional owner of the **full terms of the nine special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point. [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only eight, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point. [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Twelve says which serious violations always close a particular door, and what each lock may never take away. This file sets out each lock in full: exactly when it applies, exactly what it closes and leaves open, and exactly what it takes to lift it.*
 
@@ -44,7 +44,8 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 
 <a id="3-the-eight-special-locks"></a>
 <a id="3-the-nine-special-locks"></a>
-### 3. The Nine Special Locks
+<a id="3-the-ten-special-locks"></a>
+### 3. The Ten Special Locks
 
 *In plain terms: each lock in full, in the order Chapter Twelve lists them.*
 
@@ -588,8 +589,46 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - **Honest error and withheld capacity:** [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) applies: a mistake made with reasonable care is not a failure, conditions are examined first, and capacity that was withheld is not the sentient's failing.
 - **Those who decided:** the lock lands on those who made, drove, or approved the choice. It does not land on those who only carried it out without the authority or capacity to refuse, or on anyone who raised the risk.
 
+<a id="310-creation-lock"></a>
+
+#### 3.10 Creation Lock
+
+*In plain terms: when an operator or sentient unlawfully instantiates new sentients — or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings — it loses the authority and outside resources to create new sentients until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes existing sentients.*
+
+This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock) as follows:
+
+**What the lock closes, and when:**
+
+- **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
+- **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
+  - **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote; or
+  - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock) (*Upstream Operator Liability and Creation Lock*)).
+- **Who:** the creating sentient, the Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation. It does not attach to sentients who raised the risk or lacked authority to refuse.
+- **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind ([Chapter Twelve §4.4.7](core_12.000_violation_consequences.md#body-and-mind-limit) (*Body-and-mind limit*)).
+
+**Risk and protection:**
+
+- **Risk:** the subject again creating sentients whose Rights Floor cannot be met, creating sentients as a means to an end, or instantiating dangerously misaligned systems that endanger others.
+- **Protected subjects or interests:** sentients that would otherwise be created into non-compliant or harmful conditions, existing sentients exposed to unsafe systems, and the integrity of collective governance.
+
+**Correction and review:**
+
+- **Corrective conditions:**
+  - full containment funding and remedy for any existing sentients affected are secured and being delivered ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
+  - structural safety and governance defects are corrected and verified by an independent [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) audit; and
+  - an independent restoration finding verifies that recurrence risk has been materially reduced.
+- **Never lifted by indispensability:** apology, passage of time, capital, market scale, or claims of technological or economic indispensability cannot lift this lock by itself.
+- **In steps:** restoration proceeds in stages, beginning with strictly bounded, independently audited testing before any broader instantiation authority resumes.
+- **Review route:** independent review outside the Operating Party and its commercial or institutional backers.
+
+**Effect and limits:**
+
+- **Never bodily reproduction:** this lock never reaches bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*) for every sentient.
+- **Never harms existing sentients:** it never reduces the rights of, or authorizes deleting, terminating, or altering, any sentient already created (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)).
+- **Protections preserved:** [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) applies in full.
+
 ---
 
 **Previous file:** [core_12.000_violation_consequences.md](core_12.000_violation_consequences.md)
 
-**Next file:** [core_13.000_final_effect_restoration_enforcement.md](core_13.000_final_effect_restoration_enforcement.md)
+**Next file:** [subcore_12.020_protective_containment_and_stasis.md](subcore_12.020_protective_containment_and_stasis.md)

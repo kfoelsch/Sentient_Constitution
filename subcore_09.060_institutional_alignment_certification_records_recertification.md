@@ -259,7 +259,7 @@ An Institution that decides to take on new material authority must be recertifie
 - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
 - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
 - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the overrun is a forum defect and the request goes to another forum; if that forum misses too, the authority is cleared for the time being with interim protection, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). [§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority) states when silence does not clear.
-- **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a stay or interim protection.
+- **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a freeze or interim protection.
 - **Checked at first use:** the moment the authority is claimed or put into use, a verification at use confirms that its clearance is in force, covers what is claimed, and has its certification conditions met.
 
 **Refusal and acting early:**
@@ -430,7 +430,7 @@ This section is **Phase VI, Operate** for an Institution. It covers how affected
 In short, as Chapter Eight §5 Challenging a Certification states it:
 
 - **Real ways to challenge:** the Institutional Certification Record must state the contestability paths of [§5.2 Contestability Paths](#52-contestability-paths), enough to contest its content, scope, classification assumptions, evidence reliance, supervisory integrity, outcome, and continued reliance. The paths must work and be easy to use, and not be ceremonial.
-- **What a challenge can do:** it must be able to reopen review, [stay](subcore_03.070_band_accountability.md#stay) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
+- **What a challenge can do:** it must be able to reopen review, [freeze](subcore_03.070_band_accountability.md#freeze) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
 - **Scale:** these duties scale with institution class and material impact, and they do not go away because of how the Institution or its activity is labeled, where material impact is present.
 
 <a id="51-when-the-path-opens"></a>

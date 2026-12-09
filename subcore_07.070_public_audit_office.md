@@ -87,8 +87,8 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
 
 The office verifies these figures:
 
-- **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency, under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession);
-- **Emergency capacity reserves:** their balances, draws, and restoration;
+- **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under Chapter Seven §3 (*Emergency capacity and surge*) and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (where the Public Audit Office itself is surging, an independent backup auditor verifies its figures);
+- **Emergency capacity reserves:** their balances, draws, and restoration across all Independent Bodies and forums;
 - **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
 - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
 - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;

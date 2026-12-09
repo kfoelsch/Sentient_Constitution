@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **328** registry terms carry a source gloss.
+Coverage: **0** of **329** registry terms carry a source gloss.
 
 ## Start here
 
@@ -151,6 +151,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Forum Family, Technical | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#forum-family-technical) |
 | Foundational Constitutional Choice | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) |
 | Freedom (Bounded Agency) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#freedom-bounded-agency) |
+| Freeze | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#freeze) |
 | Fresh Review | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#fresh-review) |
 | Full Certification | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#full-certification) |
 | Fullest Protective Effect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#fullest-protective-effect) |
@@ -242,6 +243,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Openness Aspiration | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#openness-aspiration) |
 | Operating Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#operating-party) |
 | Operator | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#operator) |
+| Ordinary Participation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#ordinary-participation) |
 | Outcome-Resolution Source | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#outcome-resolution-source) |
 | Parent-System Relationship | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#parent-system-relationship) |
 | Participant Standing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#participant-standing) |
@@ -316,7 +318,6 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Standing Effect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-effect) |
 | Standing Lock | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-lock) |
 | Standing Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-record) |
-| Stay | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#stay) |
 | Stewardship | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship) |
 | Stewardship Defect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship-defect) |
 | Strategic Stewardship Obligation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#strategic-stewardship-obligation) |

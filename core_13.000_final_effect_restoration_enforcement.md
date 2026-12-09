@@ -357,6 +357,7 @@ The full rules are in [Subcore 13-A — §4 Remedy-System Durability and Parity]
 - **High-impact systems:** child protection, environmental enforcement, benefits administration, detention oversight, public-health response, and comparable systems have remedy systems able to take in, preserve, review, and enforce on time.
 - **Clear roles:** timing follows [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), Technical Forums set capacity and measurement standards without commanding remedy systems, and the primary-stakes forum family answers for performance.
 - **Hollow capacity is a violation:** designed backlog, inaccessible intake, chronic underfunding, dependence on one fragile office, chronic milestone failure, and under-appointment of the benches named in the subcore text violate this rule where they foreseeably nullify challenge or remedy.
+- **Public baseline and coordination office:** the [Subcore 7-L](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*Public Remedy and Restoration Office*) administers post-order remedy delivery, restitution escrow, reassessment intake and completion verification, and public parity reporting as the public baseline and fallback alongside domain-specific remedy systems — without adjudicating cases, lifting locks on its own, or exercising coercive force.
 - <a id="52-remedy-parity-funding-minimum"></a>**Remedy-parity funding minimum:** for each system class, capacity funded for remedy, restoration, and reassessment is no less than capacity funded for locks, enforcement, and safeguards on the same class; the ratio is published, a departure is reasoned and shown not to delay remedy, and a starting reserve is held when lock machinery is first stood up.
 
 <a id="53-cross-jurisdiction-continuity"></a>
@@ -388,6 +389,6 @@ Rights and standing consequences are real only when sentients can invoke them, v
 
 *Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Previous file:** [subcore_12.010_special_locks.md](subcore_12.010_special_locks.md)
+**Previous file:** [subcore_12.020_protective_containment_and_stasis.md](subcore_12.020_protective_containment_and_stasis.md)
 
 **Next file:** [subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)

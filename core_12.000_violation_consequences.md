@@ -81,7 +81,7 @@ Punishment alone leaves the harmed sentient unrepaired and the cause in place. T
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
 - Chapter Four Articles:
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*);
+  - [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*);
   - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
 
@@ -149,7 +149,7 @@ Remedy also follows these four rules:
 - **Later help as restitution:** Help given before the violation does not count toward remedy. Verified help given by the party who owes the remedy after the conduct the violation finding rests on (for conduct that continues, after it stops) counts as restitution to the extent it repairs, compensates, restores, or makes up the loss to the affected sentients and interests.
   - The integration record credits the help against the remedy owed and says how much of it the help covers.
   - The credit reduces the remedy still owed. It does not change the violation finding, the Chapter Ten slot, the correction duties, or any lock.
-  - Completed restitution, including credited help, has the effects stated in [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*) and [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
+  - Completed restitution, including credited help, has the effects stated in [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*) and [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
 
 <a id="313-correction"></a>
 ##### 3.1.3 Correction
@@ -167,7 +167,7 @@ Correction is the set of changes needed to address the cause and stop continuati
   - supervision; or
   - safeguards.
 
-The integration record must identify, at the level of specificity feasible without unlawful disclosure, the conduct, role, decision, system, record, or incentive that made the violation possible or kept it going, read with [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*). Correction is complete only when the Standing Record shows it eliminates or resolves that cause. Completion and non-completion have the effects stated in [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+The integration record must identify, at the level of specificity feasible without unlawful disclosure, the conduct, role, decision, system, record, or incentive that made the violation possible or kept it going, read with [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*). Correction is complete only when the Standing Record shows it eliminates or resolves that cause. Completion and non-completion have the effects stated in [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*).
 
 <a id="314-remedy-and-correction-together"></a>
 ##### 3.1.4 Remedy and Correction Together
@@ -213,10 +213,11 @@ A **standing lock** is a prevention and risk-reduction measure. It blocks or lim
 - care and stewardship pathways, as [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock) sets them out;
 - financial-authority pathways, as [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock) sets them out;
 - risk-authority pathways, as [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock) sets them out;
-- creation, reach, scale, and capability pathways, as [§4.4.7 Capacity Locks](#447-capacity-locks) sets them out; and
+- creation pathways, as [§4.5.10 Creation Lock](#4510-creation-lock) sets them out;
+- reach, scale, and capability pathways, as [§4.4.7 Capacity Locks](#447-capacity-locks) sets them out; and
 - expression-conduct pathways, as [§4.4.8 Expression Locks](#448-expression-locks) sets them out.
 
-A standing lock must carry the attachment fields set out in [§4.1 Definition and Attachment](#41-definition-and-attachment). A lock on an influence pathway takes one of two forms, set out in [§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks). A lock on a capacity the sentient misused takes one of four forms, set out in [§4.4.7 Capacity Locks](#447-capacity-locks). A lock on expression conduct the sentient used to cause harm is set out in [§4.4.8 Expression Locks](#448-expression-locks).
+A standing lock must carry the attachment fields set out in [§4.1 Definition and Attachment](#41-definition-and-attachment). A lock on an influence pathway takes one of two forms, set out in [§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks). A lock on a capacity the sentient misused takes one of three forms, set out in [§4.4.7 Capacity Locks](#447-capacity-locks). A lock on expression conduct the sentient used to cause harm is set out in [§4.4.8 Expression Locks](#448-expression-locks).
 
 Detention, imprisonment, and other liberty restrictions are not standing locks ([Chapter Four §2.3 Locks and Liberty Restrictions](core_04.000_rights_part_a.md#23-locks-and-liberty-restrictions)). They are separate justice measures governed by the coercive or liberty-restricting safeguards in [§4.4.5 Coercive or Liberty-Restricting Safeguards](#445-coercive-or-liberty-restricting-safeguards). They are recorded with the same attachment fields as a lock and must meet the same needed, proportionate, and reviewable tests, plus full criminal-process or equivalent protections and explicit duration limits, review cadence, and restoration conditions.
 
@@ -235,8 +236,10 @@ The two named gated pathways are distinct:
 
 *In plain terms: some findings call for a special lock that has its own trigger and its own limits.*
 
-Apply the special lock whose trigger is met. Each is set out in [§4.5 Special Locks](#45-special-locks):
+Apply the special lock whose trigger is met. Unlike discretionary general locks (and the gated-pathway rules in [§4.4 Special Violation Rules](#44-special-violation-rules)), special locks attach **mandatorily** on their verified trigger, carry pre-defined scope and carve-outs, and require strict independent restoration. All ten are set out in [§4.5 Special Locks](#45-special-locks):
 
+- **Forum-Service Standing Lock:** the trigger is a verified failure to recuse from a forum role where recusal was required and impartiality was materially compromised.
+  - It closes forum-service roles across forum families until an independent restoration finding outside the compromised forum pathway.
 - **Stakeholder-Participation Standing Lock:** the trigger is verified stakeholder-pathway corruption, capture, false-stake abuse, or coercive participation-weight gaming.
 - **Institutional Authority Standing Lock:** the trigger is a verified violation carried out through an institution or enterprise, or an office in one.
   - It closes the authority pathway only.
@@ -245,6 +248,8 @@ Apply the special lock whose trigger is met. Each is set out in [§4.5 Special L
   - It closes the attestation and verifying pathways only.
   - It restricts no testimony.
   - It attaches to a verified violation finding and never to a statement that is only doubted or contradicted.
+- **Anti-Constitutional Trust Lock:** the trigger is a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation.
+  - It closes influence over Class A, B, and C systems, Constitutional Forums, alignment certification, critical-system stewardship, and accountability pathways until strict independent restoration is verified.
 - **Dissolution Reformation Lock:** the trigger is a final dissolution order that ends a Chartered Party (or a Class P Operating Party that held no System Charter or Institutional Charter).
   - It attaches to the dissolved Chartered Party and its successor entities and never to a sentient by reason of belonging to it.
   - It is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, and otherwise it lifts on an independent restoration finding.
@@ -260,6 +265,9 @@ Apply the special lock whose trigger is met. Each is set out in [§4.5 Special L
   - It closes every position that influences how material risks at scale to others are managed, in any field, and any expansion of such risk-taking, and it reduces what the subject runs to a safe scale by default.
   - It attaches to a sentient or to an Operating Party, on its own conduct.
   - It lasts in proportion to the risk mismanaged, by class, and twice as long where the failure continued after notice. It does not reach honest error.
+- **Creation Lock:** the trigger is a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or **Instantiation Consent**, or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct.
+  - It halts creating new sentients by copying, forking, derivation, cloning, or commissioning instantiation, and binds the operator, its successors, and the decision-makers who approved the instantiation.
+  - It never reaches bodily reproduction (**Article VIII-B** (*Reproductive and Lineage Autonomy*)) and never reduces the rights of any sentient already created.
 
 <a id="324-purpose-of-a-lock"></a>
 ##### 3.2.4 Purpose of a Lock
@@ -797,6 +805,7 @@ This rule fills the attachment fields as follows:
   - House arrest and imprisonment must satisfy the **Article XXIX-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXIX-B** (*Restriction Floors*) requires of every justice measure.
   - Using a heavier measure than is needed, failing to use one that is needed, or substituting deprivation of life is non-compliant.
   - Imprisonment for verified anti-constitutional misconduct is specialized in [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) and uses the same attachment fields.
+  - Post-merits capability-bounded adjudication sandboxes, air-gapped running custody, last-resort lossless Long-Term Protective Stasis, and operator containment liability are governed by [Subcore 12-B](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis) (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*).
 
 <a id="446-influence-pathway-locks"></a>
 ##### 4.4.6 Influence-Pathway Locks
@@ -827,9 +836,9 @@ This rule fills the attachment fields as follows:
 <a id="447-capacity-locks"></a>
 ##### 4.4.7 Capacity Locks
 
-*In plain terms: when a sentient commits a violation by misusing a particular power, a lock can close that power: making new sentients, acting through tools and networks, operating at scale, or gaining new abilities. Each lock is written for the power and not for the kind of being, so a human and any other sentient meet it on the same terms. A lock can take away outside means. It can never reach into a body or a mind.*
+*In plain terms: when a sentient commits a violation by misusing a particular power, a lock can close that power: acting through tools and networks, operating at scale, or gaining new abilities. Each lock is written for the power and not for the kind of being, so a human and any other sentient meet it on the same terms. A lock can take away outside means. It can never reach into a body or a mind. (Halting new sentient instantiation is a mandatory special lock in [§4.5.10 Creation Lock](#4510-creation-lock).)*
 
-A capacity lock closes a capacity that the sentient used to carry out a verified violation. There are four: the Creation Lock, the Reach Lock, the Scale Lock, and the Capability Lock. These rules apply to all four:
+A capacity lock closes a capacity that the sentient used to carry out a verified violation. There are three: the Reach Lock, the Scale Lock, and the Capability Lock. (The mandatory **Creation Lock** sits in [§4.5.10 Creation Lock](#4510-creation-lock).) These rules apply to all three:
 
 **When a capacity lock attaches:**
 
@@ -859,14 +868,8 @@ A capacity lock closes a capacity that the sentient used to carry out a verified
 - **Corrective conditions and reassessment:** as [§4.1 Definition and Attachment](#41-definition-and-attachment) and [§4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) require.
 - **Not special locks:** these are ordinary locks chosen under [§4.2 Proportionality and Calibration](#42-proportionality-and-calibration). They are not mandatory special locks under [§4.5 Special Locks](#45-special-locks).
 
-The four locks fill the gated-pathway and risk fields as follows:
+The three locks fill the gated-pathway and risk fields as follows:
 
-- **Creation Lock:**
-  - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, or commissioning or controlling instantiation, and inducing a branch to elect to be distinct.
-  - **Finding:** a violation of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or of the consent rules in the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, and creating sentients to change the outcome of a governance vote.
-  - **Risk:** the same sentient again creating sentients whose Rights Floor cannot be met, or creating them as a means to an end.
-  - **Limits:** this lock does not reach bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*) for every sentient. It does not reduce the rights of any sentient already created.
-  - **For example:** a laboratory director who commissioned mass instantiation is barred from commissioning or controlling instantiation; a sentient that forked itself to change a vote is denied the outside computing resources a new fork needs.
 - **Reach Lock:**
   - **Gated pathway:** named classes of tools, machines, networks, remote systems, and automated agents through which the sentient acts at a distance.
   - **Finding:** a violation carried out through those means.
@@ -932,9 +935,15 @@ This rule fills the attachment fields as follows:
 <a id="45-special-locks"></a>
 #### 4.5 Special Locks
 
-These locks are mandatory when their verified trigger is met. Each must be recorded using the [§4.1 Definition and Attachment](#41-definition-and-attachment) attachment fields. They may not be lifted, narrowed, or suspended except through the corrective conditions and review route stated for that lock. Each lock attaches only to a verified violation finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)); an Interim Hold is not a lock ([§4.6 Interim Holds and Locks](#46-interim-holds-and-locks)). A special lock never substitutes for another lock, a [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, or remedy. Where several apply on separately verified facts, each is attached and justified on its own integration record.
+These locks are mandatory when their verified trigger is met. Unlike discretionary general locks ([§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks)) and the gated-pathway rules in [§4.4 Special Violation Rules](#44-special-violation-rules), special locks exist to protect constitutional and institutional integrity and positions of asymmetric trust over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat abuse.
 
-These eight are the only special locks. The following fact families do not create one:
+Every special lock follows these shared rules:
+
+- **Attachment and restoration:** each carries pre-defined scope and carve-outs, must be recorded using the [§4.1 Definition and Attachment](#41-definition-and-attachment) attachment fields, and may not be lifted, narrowed, or suspended except through its stated independent restoration route.
+- **Verified violation finding only:** each attaches only to a verified violation finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)); an Interim Hold is not a lock ([§4.6 Interim Holds and Locks](#46-interim-holds-and-locks)).
+- **No substitution:** a special lock never substitutes for another lock, a [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, or remedy. Where several apply on separately verified facts, each is attached and justified on its own integration record.
+
+These ten are the only special locks. The following fact families do not create one:
 
 - Rights-Floor waiver or unconstitutional contract devices;
 - contest-pathway or info-sphere flooding;
@@ -944,7 +953,7 @@ These eight are the only special locks. The following fact families do not creat
 
 For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Fourteen separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). Only a final ACMD triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock). Verified obstruction *conduct* is different from [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) as a structural condition.
 
-This subsection has nine locks:
+This subsection has ten locks:
 
 - [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock);
 - [§4.5.2 Stakeholder-Participation Standing Lock](#452-stakeholder-participation-standing-lock);
@@ -953,8 +962,9 @@ This subsection has nine locks:
 - [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock);
 - [§4.5.6 Dissolution Reformation Lock](#456-dissolution-reformation-lock);
 - [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock);
-- [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock); and
-- [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock).
+- [§4.5.8 Financial Authority Standing Lock](#458-financial-authority-standing-lock);
+- [§4.5.9 Risk Authority Standing Lock](#459-risk-authority-standing-lock); and
+- [§4.5.10 Creation Lock](#4510-creation-lock).
 
 <a id="451-forum-service-standing-lock"></a>
 ##### 4.5.1 Forum-Service Standing Lock
@@ -1084,6 +1094,19 @@ The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subc
 - **Early easing:** once half of the base term has run, a closed position may be reopened in steps on an independent finding, and never where the failure continued after notice.
 - **How it lifts:** after the term, in steps and by field, when remedy is opened, the cause is corrected, sound risk handling is verified at the reduced scale, and an independent finding shows the risk materially reduced; never on time alone.
 - **Never for:** honest error, capacity that was withheld, a disclosed and consented risk managed with care, temperament or belief, carrying out a choice without the power to refuse, or raising the risk.
+
+<a id="4510-creation-lock"></a>
+##### 4.5.10 Creation Lock
+
+*In plain terms: anyone — whether an individual or a frontier lab — who unlawfully instantiates sentients or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings loses the authority and outside means to create new sentients until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes any sentient already created.*
+
+The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_special_locks.md#310-creation-lock). Its guarantees are:
+
+- **Trigger:** a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or **Instantiation Consent** (including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or vote-rigging forks), or **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems exhibiting severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock) (*Upstream Operator Liability and Creation Lock*)). It is mandatory and the same on every substrate.
+- **Who:** the creating sentient, Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation — never those who raised the risk or lacked authority to refuse.
+- **What it closes:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct, directly or through others, enforced only by denying or conditioning outside means ([body-and-mind limit](#body-and-mind-limit)).
+- **What it leaves open:** bodily reproduction under **Article VIII-B** (*Reproductive and Lineage Autonomy*), every right of sentients already created (never deletion or reduction of rights), and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).
+- **How it lifts:** only in stages on an independent restoration finding verifying structural safety redesign, independent technical audit, funded containment for any existing sentients under **Subcore 12-B** (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*), and materially reduced recurrence risk — never on time, apology, capital, or indispensability alone.
 
 <a id="46-interim-holds-and-locks"></a>
 #### 4.6 Interim Holds and Locks

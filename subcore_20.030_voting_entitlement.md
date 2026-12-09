@@ -58,7 +58,7 @@ Who may vote decides who governs. If adopters could each choose when residence s
 **Sentients** are entitled to participate in **governance voting** on these terms:
 
 - **When the entitlement applies:** when published eligibility criteria are met and no applicable [standing lock](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) blocks the **governance-voting** pathway.
-- **Contestable criteria:** eligibility criteria remain contestable under **Article XXVIII-A** (*Standing Distinction*) and **Article XXVIII-C** (*Contribution, Competency Bars, and Gated-Pathway Eligibility*), together with any designated incorporated criteria. Those criteria may not narrow constitutional limits.
+- **Contestable criteria:** eligibility criteria remain contestable under **Article XXVIII-A** (*Standing Distinction*) and **Article XXVIII-E** (*Contribution, Competency Bars, and Gated-Pathway Eligibility*), together with any designated incorporated criteria. Those criteria may not narrow constitutional limits.
 - **Other binding collective choice:** the same entitlement applies to comparable legitimacy-mechanism **binding collective choice** procedures. Such procedures must be conducted under the adopter's **documented legitimacy mechanism** ([Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)).
 - **Suspension or limitation:** suspension or limitation of that participation requires an applicable standing lock on the **governance-voting** pathway, recorded under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 
@@ -150,7 +150,7 @@ This floor guards against disenfranchisement. A standing lock on the **governanc
   - (a) an individualized predicate under [**Procedural Fairness**](subcore_03.090_band_participation.md#procedural-fairness);
   - (b) [**Necessity**](subcore_03.070_band_accountability.md#necessity) and [**Proportionality**](subcore_03.070_band_accountability.md#proportionality) under Chapter Two;
   - (c) narrow tailoring to the specific misconduct category; and
-  - (d) restoration pathways that are real rather than merely formal, consistent with **Article XXVIII-D** (*Violations and Standing Locks*) restoration-or-requalification discipline.
+  - (d) restoration pathways that are real rather than merely formal, consistent with **Article XXVIII-F** (*Violations and Standing Locks*) restoration-or-requalification discipline.
 - Broad-misconduct categories swept into disqualification scope, or lock patterns that track [**Protected Characteristics**](subcore_03.090_band_participation.md#protected-characteristics) or their material proxies, are non-compliant.
 - Cross-reference: **Chapter Four, **Article XXVIII** (*Standing and Participation Status*)**; **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final ACMD** on qualifying **Violation Axis slot 7, 8, or 9** findings and safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause.
 

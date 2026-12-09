@@ -251,7 +251,7 @@ This section applies [Transparency](subcore_03.085_band_oversight.md#transparenc
 
 - A System Certification Record must be attributable, reconstructable, and independently reviewable under Subcores 3-A to 3-C, [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [Record Integrity](subcore_03.070_band_accountability.md#record-integrity);
 - It must identify:
-  - who issued, adopted, referred, sent for ruling, [stayed](subcore_03.070_band_accountability.md#stay), or reviewed each material component;
+  - who issued, adopted, referred, sent for ruling, [stayed](subcore_03.070_band_accountability.md#freeze), or reviewed each material component;
   - what evidence was materially relied on; and
   - what changed between Record Versions, who made each change, under what authority, and at whose request, and, for a new System Certification Record, what has changed since the completed System Certification Record it follows;
 - Audit scope must be enough to test whether the recorded outcome follows from the recorded evidence and assumptions; and
@@ -403,7 +403,7 @@ A recertification is **clean** when it meets requirements 2 and 3.
 > | **How it is earned** | Granted with a certification outcome | Required number of consecutive clean provisional recertifications (at least one), no current misalignment, and no indicator of impending misalignment |
 > | **Certification interval** | Provisional interval, shorter than the full certification interval for the same system class | The system-class-scaled interval; still time-bound |
 > | **If a recertification fails** | Consequences under Chapter Eight §4 apply; next certification is provisional and the clean count restarts at zero | Consequences under Chapter Eight §4 apply; next certification is provisional and the clean count restarts at zero |
-> | **If an indicator of impending misalignment shows** | Stays provisional; the count does not advance | Steps down to provisional |
+> | **If an indicator of impending misalignment shows** | Freezes provisional; the count does not advance | Steps down to provisional |
 
 </details>
 
@@ -534,7 +534,7 @@ Affected parties must have real ways to challenge the System Certification Recor
 - Contest mechanisms must be functional and accessible, not ceremonial;
 - A challenge must be able to:
   - reopen review;
-  - [stay](subcore_03.070_band_accountability.md#stay) or limit reliance where material error or integrity risk is credibly shown; and
+  - [freeze](subcore_03.070_band_accountability.md#freeze) or limit reliance where material error or integrity risk is credibly shown; and
   - route to the forum family with lawful jurisdiction over the challenged point;
 - Contestability obligations scale with system class and material impact; and
 - They do not disappear because a system is labeled experimental, internal, personal, isolated, or technical-only, where material impact is present.

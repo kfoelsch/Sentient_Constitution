@@ -937,7 +937,7 @@ The formation check is kept in proportion to what it protects:
   - **CI-12.210** (*Institutional failure and dissolution*);
   - **CI-19.205** (*Institutional accountability and sanctions*);
   - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
-- Read with: [Interim Hold](subcore_03.070_band_accountability.md#interim-hold); [Stay](subcore_03.070_band_accountability.md#stay); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Read with: [Interim Hold](subcore_03.070_band_accountability.md#interim-hold); [Freeze](subcore_03.070_band_accountability.md#freeze); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
 
 <br>
@@ -1040,7 +1040,7 @@ If a failure is still not resolved when the resolution window ends:
 A holder who receives an adverse standing finding is protected as follows:
 
 - A holder sees any adverse standing finding and the evidence for it, may answer it, and may contest it through the contest seat before it takes effect, except where urgent protection is needed. A holder under a lock or an Interim Hold contests it by the route that lock or hold states.
-- Removing, moving, or refusing a holder who made a protected report or refused an unlawful or unconstitutional instruction is presumed retaliatory, and a forum may [Stay](subcore_03.070_band_accountability.md#stay) the action while the review is pending. The formation check may not be used to remove dissenters, reporters, or worker organizers.
+- Removing, moving, or refusing a holder who made a protected report or refused an unlawful or unconstitutional instruction is presumed retaliatory, and a forum may [Freeze](subcore_03.070_band_accountability.md#freeze) the action while the review is pending. The formation check may not be used to remove dissenters, reporters, or worker organizers.
 
 <a id="9-amendment-review-and-scope-misalignment"></a>
 ### 9. Amendment, Review, and Scope Misalignment

@@ -3,7 +3,7 @@
   "effective_date": "2026-11-25",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
-  "article_count": 168,
+  "article_count": 174,
   "articles": [
     {
       "title": "Article I: Environmental Survival",
@@ -1145,7 +1145,7 @@
       "title": "Article XXVIII-A: Standing Distinction",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxviii-a-standing-distinction",
-      "line": 164,
+      "line": 167,
       "plain_terms": "Participant Standing, Standing Records, Competency Clearances, and Standing Locks govern eligibility for gated roles and privileges, record verified contributions and harms, and enforce narrow, risk-based locks when needed — nothing more. They never replace your inherent worth, basic rights, sentience status, or say as an affected stakeholder. Having no Standing Record is normal and cannot be held against you, and standing effects cannot be stitched into a profile or public ranking.",
       "href": "../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction"
     },
@@ -1153,47 +1153,63 @@
       "title": "Article XXVIII-B: Contestability and Proportional Restriction Limits",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxviii-b-contestability-and-proportional-restriction-limits",
-      "line": 200,
+      "line": 203,
       "plain_terms": "these rules apply to every standing decision, whether it opens a role or closes one. Only verified Standing Records count — allegations and intake labels are not standing verdicts. Every Standing Record and decision must be open to real challenge, and no single authority or hidden algorithm may decide standing on its own. Any restriction must come with reasons, fit what was verified, and stay no broader than process or safety needs. Standing alone must never cut off survival essentials or constitutionally required audit, challenge, and remedy.",
       "href": "../../core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits"
     },
     {
-      "title": "Article XXVIII-C: Contribution, Competency Bars, and Gated-Pathway Eligibility",
+      "title": "Article XXVIII-C: Standing Forums and Record Supervision",
+      "file": "core_04.050_rights_part_f.md",
+      "anchor": "article-xxviii-c-standing-forums-and-record-supervision",
+      "line": 255,
+      "plain_terms": "independent forums supervise challenges to Standing Records — they can fix, freeze, or set aside a bad record, issue temporary holds, direct investigations, delegate technical questions, and refer issues to other forum families. Filing a case is never a standing verdict by itself.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxviii-c-standing-forums-and-record-supervision"
+    },
+    {
+      "title": "Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions",
+      "file": "core_04.050_rights_part_f.md",
+      "anchor": "article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions",
+      "line": 295,
+      "plain_terms": "standing locks come only from verified violations. Whenever access on a gated pathway is restricted, limited for capacity reasons, or temporarily held while a case is open, you get clear reasons, a time limit where feasible, a real way to challenge and reverse it, and limits that stay no broader than safety or fair process require.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions"
+    },
+    {
+      "title": "Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxi-c-good-standing-responsibility-and-continuous-audit",
-      "line": 277,
+      "line": 333,
       "plain_terms": "this is how gated pathways open. Ordinary participation, including the governance vote, stays open under published, contestable eligibility rules based on present evidence — not brand, scale, or past reputation. A trust-sensitive role opens when verified competence, experience, and help meet its published **competency bar**, producing a **competency clearance**. Informal and community experience counts on the same terms as formal experience. Help is recorded on its own track and never cancels verified harm; a clearance does not lift a standing lock.",
       "href": "../../core_04.050_rights_part_f.md#article-xxi-c-good-standing-responsibility-and-continuous-audit"
     },
     {
-      "title": "Article XXVIII-D: Violations and Standing Locks",
+      "title": "Article XXVIII-F: Violations and Standing Locks",
       "file": "core_04.050_rights_part_f.md",
-      "anchor": "article-xxviii-d-violations-and-standing-locks",
-      "line": 333,
-      "plain_terms": "this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-E** (*Voting and Special Locks*).",
-      "href": "../../core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks"
+      "anchor": "article-xxviii-f-violations-and-standing-locks",
+      "line": 394,
+      "plain_terms": "this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-G** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-G** (*Voting and Special Locks*).",
+      "href": "../../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks"
     },
     {
-      "title": "Article XXVIII-E: Voting and Special Locks",
+      "title": "Article XXVIII-G: Voting and Special Locks",
       "file": "core_04.050_rights_part_f.md",
-      "anchor": "article-xxviii-e-voting-and-special-locks",
-      "line": 378,
-      "plain_terms": "some locks carry extra rules on top of [Article XXVIII-D](../../core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.",
-      "href": "../../core_04.050_rights_part_f.md#article-xxviii-e-voting-and-special-locks"
+      "anchor": "article-xxviii-g-voting-and-special-locks",
+      "line": 438,
+      "plain_terms": "some locks carry extra rules on top of [Article XXVIII-F](../../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** carries those mandatory rules.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks"
     },
     {
-      "title": "Article XXVIII-F: Integration Records, Disclosure Boundaries, and Anti-Aggregation",
+      "title": "Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation",
       "file": "core_04.050_rights_part_f.md",
-      "anchor": "article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation",
-      "line": 429,
+      "anchor": "article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation",
+      "line": 485,
       "plain_terms": "the standing system may assemble an internal integration record so it can work out which gated roles or privileges are open, limited, or locked — side by side, never blended into a score. Gatekeepers only learn whether an effect applies to the specific gated pathway they control, may not pass that answer on, and may not force you to show your Standing Record. Only named oversight proceedings may inspect cross-pathway records, and severe-violation notices can never be turned into a profile, rank, or screening product.",
-      "href": "../../core_04.050_rights_part_f.md#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation"
+      "href": "../../core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation"
     },
     {
       "title": "Article XXIX: Justice After Verified Violation",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxix-justice-after-verified-violation",
-      "line": 467,
+      "line": 523,
       "plain_terms": "**Article XXIX** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).",
       "href": "../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation"
     },
@@ -1201,7 +1217,7 @@
       "title": "Article XXIX-A: Justice Objective and Scope",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxix-a-justice-objective-and-scope",
-      "line": 507,
+      "line": 572,
       "plain_terms": "justice works through **violation**, **correction**, and **prevention**. Address what went wrong, fix what was broken and what caused it, and keep it from happening again — not inflict suffering for its own sake.",
       "href": "../../core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope"
     },
@@ -1209,15 +1225,47 @@
       "title": "Article XXIX-B: Restriction Floors",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxix-b-restriction-floors",
-      "line": 543,
-      "plain_terms": "this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Twelve**.",
+      "line": 608,
+      "plain_terms": "this is the floor under every serious restriction. A serious restriction needs a proven safety need, a fair path to repair, rehabilitation where feasible, and evidence anyone can audit — aimed only at the sentient, institution, or Operating Party responsible, with a clock, a review, equal dignity, and a real way back. Restraint of movement, custody conditions, involuntary suspension, and the ban on deprivation of life sit in **Articles XXIX-C to XXIX-F**.",
       "href": "../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors"
+    },
+    {
+      "title": "Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment",
+      "file": "core_04.050_rights_part_f.md",
+      "anchor": "article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment",
+      "line": 680,
+      "plain_terms": "when someone is violent or poses a serious danger to others, restraint must follow a lightest-first ladder — locks and supervision first, then house arrest (never with or near anyone harmed), and imprisonment only as a last resort when house arrest cannot protect others.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment"
+    },
+    {
+      "title": "Article XXIX-D: Conditions of Custody and Restriction",
+      "file": "core_04.050_rights_part_f.md",
+      "anchor": "article-xxix-d-conditions-of-custody-and-restriction",
+      "line": 720,
+      "plain_terms": "being in custody, house arrest, or containment never strips a sentient of healthcare or system maintenance, counsel, speech and redress, family contact, education, or re-entry planning — and never permits sensory deprivation, unreviewed solitary confinement, or altering a synthetic or hybrid sentient's mind or memory.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction"
+    },
+    {
+      "title": "Article XXIX-E: Suspension",
+      "file": "core_04.050_rights_part_f.md",
+      "anchor": "article-xxix-e-suspension",
+      "line": 763,
+      "plain_terms": "forcibly stopping a sentient's experience or decision-making — whether by sedation, induced coma, or pausing a synthetic or hybrid sentient — is a liberty restriction allowed only as a temporary bridge when secure awake or running custody cannot prevent serious harm, under strict Tier A independent review clocks and a suspension escalation point.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxix-e-suspension"
+    },
+    {
+      "title": "Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure",
+      "file": "core_04.050_rights_part_f.md",
+      "anchor": "article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure",
+      "line": 811,
+      "plain_terms": "killing or irreversibly terminating a sentient is never permitted as a penalty, sanction, or public-safety measure — protective restraint is the outer limit.",
+      "href": "../../core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure"
     },
     {
       "title": "Article XXX: Timely Retrospective Review and Restorative Alignment",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxx-timely-retrospective-review-and-restorative-alignment",
-      "line": 663,
+      "line": 836,
       "plain_terms": "**Article XXX** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXIX** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.",
       "href": "../../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment"
     },
@@ -1225,7 +1273,7 @@
       "title": "Article XXX-A: Retrospective Review and Disclosure",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxx-a-retrospective-review-and-disclosure",
-      "line": 728,
+      "line": 901,
       "plain_terms": "after the emergency, look back honestly and publish what you find — with only narrow, time-limited confidentiality.",
       "href": "../../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure"
     },
@@ -1233,7 +1281,7 @@
       "title": "Article XXX-B: Rights-Collision Procedure and Restorative Alignment",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxx-b-rights-collision-procedure-and-restorative-alignment",
-      "line": 764,
+      "line": 937,
       "plain_terms": "rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Twelve** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Fourteen** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.",
       "href": "../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment"
     },
@@ -1241,7 +1289,7 @@
       "title": "Article XXX-C: Timely Resolution and Anti-Delay Floor",
       "file": "core_04.050_rights_part_f.md",
       "anchor": "article-xxx-c-timely-resolution-and-anti-delay-floor",
-      "line": 801,
+      "line": 974,
       "plain_terms": "constitutional problem resolution is a coordination and restoration system — quick, efficient, and just — not a warehouse where harm sits for years. Material disputes must move on bounded clocks through intake, verification, standing measurement, integration, and remedy. Moving quickly is not an excuse to skip fact-checking, punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.",
       "href": "../../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
     },

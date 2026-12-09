@@ -13,7 +13,7 @@
 - Upstream:
   - [Article VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Family, Care, and Developing Sentients*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
-  - [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
+  - [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
 - Read with:
   - [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*, including separation limits);
@@ -50,7 +50,7 @@
 - the Rights Floor:
   - **Article VIII** (*Family, Care, and Developing Sentients*);
   - **Article X-A** (*Agency and Freedom from Manipulation*); and
-  - **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
+  - **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
 - separation locks under **Chapter Twelve §4.1** (*Definition and Attachment*);
 - general enforcement under **Chapter Nineteen** (*Enforcement*) and special enforcement under **Subcore 19-A** (*Special Enforcement*); and
 - institutional crisis routing under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
@@ -70,7 +70,7 @@ Domestic violence and coercive control combine physical threat with structural d
 - Chapter Four Articles:
   - **Article VIII** (*Family, Care, and Developing Sentients*);
   - **Article X-A** (*Agency and Freedom from Manipulation*); and
-  - **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
+  - **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
 
 ### 3. Pattern Recognition and Bounded Cross-Pathway Review
 
@@ -81,7 +81,7 @@ Forums handling domestic violence and coercive control evaluate patterns as a wh
 - **Pattern as a material fact:** Forums and investigators must evaluate repeated lower-severity violations, threats, isolation, stalking, reproductive or care leverage, and dependency sabotage together as a coercive-control pattern rather than only as isolated incidents.
 - **No formal-label gate:** Access to protective orders, separation locks, or emergency support must not depend on holding a formal marriage, co-tenancy, employment, or family-status label.
 - **Bounded cross-pathway review exception:** In a protective-order, separation-lock, or coercive-control proceeding, the forum may view relevant cross-pathway Standing Records and integration records strictly for that proceeding, under recusal rules and [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) clocks.
-  - This bounded exception implements **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation of Gated-Pathway Effects*).
+  - This bounded exception implements **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation of Gated-Pathway Effects*).
   - It does not authorize public profiling, general screening, or disclosure outside the proceeding.
 
 ### 4. Emergency Protection, Separation Locks, and Safe Exit

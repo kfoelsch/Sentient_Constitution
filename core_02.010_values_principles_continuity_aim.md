@@ -281,7 +281,7 @@ Systems must preserve productive capacity and, where feasible, expand it when do
 
 **That obligation:**
 
-- **Stays within:**
+- **Freezes within:**
   - the hard limits in [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth): Safety and Truth are never traded away for any other goal;
   - Trust;
   - Freedom;
@@ -358,7 +358,7 @@ Efficiency can drive broadly shared improvement, but only inside constitutional 
 **When an efficiency claim counts:**
 
 - **Traces to:** real constitutional outcomes.
-- **Stays consistent with:**
+- **Freezes consistent with:**
   - Safety;
   - Truth;
   - the Chapter Four Rights Floor;

@@ -161,4 +161,4 @@ The office keeps its work open, scores its own accuracy, and answers to independ
 
 **Previous file:** [subcore_07.100_public_research_evaluation_office.md](subcore_07.100_public_research_evaluation_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.120_public_remedy_and_restoration_office.md](subcore_07.120_public_remedy_and_restoration_office.md)

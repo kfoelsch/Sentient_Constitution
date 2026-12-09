@@ -118,7 +118,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 
 1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
 2. **Protected floors:** the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*), and the funding of forums.
-3. **Emergency capacity reserves:** the reserves of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*).
+3. **Emergency capacity reserves:** the reserves of Chapter Seven §3 (*Emergency capacity and surge*) and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*).
 4. **Debt service:** interest and repayment due on public debt.
 5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
 
