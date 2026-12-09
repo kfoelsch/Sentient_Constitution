@@ -239,8 +239,8 @@ RIGHTS_FAMILIES = {
     "equality/access": ["VI", "VII", "VIII", "IX"],
     "agency/participation": ["X", "XI", "XII", "XIV", "XV", "XVI"],
     "systems/trust/audit": ["XVII", "XVIII", "XIX", "XX", "XXII", "XXI"],
-    "standing/interpretation": ["XXIV", "XXVI", "XXVIII", "XXIX", "XXX"],
-    "justice/emergency/transition": ["XXV", "XXXI", "XXXII", "XXXIII"],
+    "standing/interpretation": ["XXIV", "XXVI", "XXVIII", "XXIX", "XXXI"],
+    "justice/emergency/transition": ["XXV", "XXX", "XXXII", "XXXIII"],
 }
 
 PRINCIPLE_RULES = [
@@ -518,7 +518,7 @@ def is_measurement_dependent(article: Article) -> bool:
     if any(term in text for terms in MEASUREMENT_FAMILIES.values() for term in terms):
         return True
     return article.article_id.split("-")[0] in {
-        "I", "III", "IV", "V", "VI", "XVII", "XVIII", "XXIV", "XXVIII", "XXXI"
+        "I", "III", "IV", "V", "VI", "XVII", "XVIII", "XXIV", "XXVIII", "XXX"
     }
 
 

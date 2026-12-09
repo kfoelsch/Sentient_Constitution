@@ -146,7 +146,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - failure off-ramps and re-baselining; and
     - remediation scoped to the Adoption Transition.
   - **Out of scope:**
-    - a system's step-up to a higher-impact class, which is governed by **Article XXI-C** (*Step-Up to Higher-Obligation Regimes*) and not by this entry;
+    - a system's step-up to a higher-impact class, which is governed by **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and not by this entry;
     - a go-live of a new system or a material expansion, which is governed by [Go-Live](subcore_03.075_band_continuity.md#go-live);
     - mode or state changes in continuity operations, ordinary migration between vendors or formats, and a change of authority between operators; and
     - labor displacement and individual career change —
@@ -1812,7 +1812,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - pressured or uninformed exit framed as voluntary discontinuation;
     - illusory or pressured consent framed as voluntary discontinuation;
     - discontinuation offered, routed, or operationalized as a substitute for required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Articles III-A** (*Survival*), **III-B** (*Bodily-Maintenance and Healthcare Access*), and **VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
-    - conflating this entry with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure), third-party termination, or **Article XXV-B** (*Restriction Floors*) prohibited measures;
+    - conflating this entry with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure), third-party termination, or **Article XXIX-B** (*Restriction Floors*) prohibited measures;
     - relabelling an involuntary outcome as voluntary to route around **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
 
 ---
@@ -1910,7 +1910,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - supplies **oversight** and **accountability** verification;
     - preserves **participation** and **contestability** through forum-supervised review;
     - serves **Flourishing** (primary) and **Continuity**; and
-    - must remain **timely** under Timely Resolution and **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
+    - must remain **timely** under Timely Resolution and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
   - **Out of scope:**
     - vendor attestation;
     - internal sign-off;
@@ -1932,7 +1932,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     4. certification or continued reliance does not foreclose:
        - survival-essential access;
        - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors where materially implicated; or
-       - challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), **Article XXIV-B** (*Contestability and Proportional Restriction Limits*), or applicable incorporated procedure; and
+       - challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*), or applicable incorporated procedure; and
     5. any feed into [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
 <a id="system-alignment-certification-constitutional-c"></a>
 - **What must hold**
@@ -2679,7 +2679,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Distinguish genuine recovery from masking. Recovery is not Self-Healing within the meaning of this Constitution when it:
-    - suppresses, overwrites, delays, or obscures evidence needed for root-cause analysis under **Article XXIX** (*Root Cause Analysis and Adaptive Response*); or
+    - suppresses, overwrites, delays, or obscures evidence needed for root-cause analysis under **Article XXI** (*Root Cause Analysis and Adaptive Response*); or
     - silently narrows Rights-Floor guarantees.
     That kind of recovery is:
     - epistemic degradation under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); and
@@ -2703,7 +2703,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - silently narrows the Chapter Four Rights Floor;
     - expands authority beyond the pre-fault envelope;
     - bypasses [Contestability](subcore_03.070_band_accountability.md#contestability) or audit channels; or
-    - operationally closes a defective condition without an open root-cause obligation under **Article XXIX** (*Root Cause Analysis and Adaptive Response*).
+    - operationally closes a defective condition without an open root-cause obligation under **Article XXI** (*Root Cause Analysis and Adaptive Response*).
   - **Secondary failure:** treating Self-Healing as:
     - a substitute for governance; or
     - justification to reduce [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), or stewardship obligations under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment).
@@ -3697,7 +3697,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXXI** (*Timely Retrospective Review and Restorative Alignment*)](core_04.060_rights_part_g.md#article-xxxi-timely-retrospective-review-and-restorative-alignment)); [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
+- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity.md#emergency-and-contingency-cluster).
 - Read with:
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency),
@@ -3806,7 +3806,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXXI** (*Timely Retrospective Review and Restorative Alignment*)](core_04.060_rights_part_g.md#article-xxxi-timely-retrospective-review-and-restorative-alignment)); [Preamble — Stakeholder System Participation](core_00.000_preamble.md#preamble--foundational-requirements) (emergency within SSP layer).
+- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [Preamble — Stakeholder System Participation](core_00.000_preamble.md#preamble--foundational-requirements) (emergency within SSP layer).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity.md#emergency-and-contingency-cluster).
 - Read with:
   - [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency),
@@ -4400,7 +4400,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) and
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection));
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XXX](core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+  - [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - Cluster component: [Systemic Effects and Capture](subcore_03.075_band_continuity.md#systemic-effects-and-capture).
 - Read with:
   - [System Capture](subcore_03.075_band_continuity.md#system-capture),
@@ -4430,7 +4430,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - keeping plural, structurally independent detection and review paths ([Chapter Two §19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection));
     - disclosing beneficial control and influence routes in an [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible form;
     - keeping [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) from letting rewards buy the referee; and
-    - keeping contest and independent review real, including the interpretive-body floors in [Article XXX](core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+    - keeping contest and independent review real, including the interpretive-body floors in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
   - **Out of scope:**
     - detecting or labeling capture that has already taken hold — that is [System Capture](subcore_03.075_band_continuity.md#system-capture);
     - after-the-fact correction once capture is verified — that is [Chapter Two §19.4 Misalignment Correction and Capture Response](core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) and [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty);
@@ -5099,7 +5099,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Article XXVI](core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.
+  - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.
 
 </details>
 
@@ -5128,7 +5128,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - apply Burden of Justification and Constraint requirements to any justified limitation.
   - **Secondary measure:** [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Consent](subcore_03.090_band_participation.md#consent), and [Contestability](subcore_03.070_band_accountability.md#contestability) — co-measures that show whether foreclosure has become material.
 
-    **Secondary assessment:** When evaluating the primary trace, apply [Article XXVI](core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.
+    **Secondary assessment:** When evaluating the primary trace, apply [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.
 <a id="systemic-lock-in-c"></a>
 - **What must hold**
   - **Primary failure:** creating or maintaining lock-in as defined above.
@@ -5225,10 +5225,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Downstream: Principles:
   - [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (survival / shelter continuity);
-  - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (**Article XXVI** (*Interoperability, Portability, and Exit Integrity*) read-together noted in **O** line);
+  - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (**Article XXIV** (*Interoperability, Portability, and Exit Integrity*) read-together noted in **O** line);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (**Dependency** scaling).
-- Owner floor: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Protection against arbitrary eviction* protection. Cross-references: [Article XXVI](core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) interoperability / portability / exit-integrity (distinct but read-together), [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship.
+- Owner floor: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Protection against arbitrary eviction* protection. Cross-references: [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) interoperability / portability / exit-integrity (distinct but read-together), [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship.
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (now consolidated with Safe Conditions and Rest/Leisure and Rest in the Section 3.5 Labor and Economic Floor cluster).
 - Read with:
   - [Essential-Environment Non-Commodification](subcore_03.075_band_continuity.md#essential-environment-non-commodification),
@@ -5282,7 +5282,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary failure:** eviction, displacement, or ending of an essential shelter or operating-environment relationship without a concrete, case-specific reason, meaningful notice, and a real chance to contest.
   - **Secondary failure:**
     - ending occupancy contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); or
-    - treating this entry as overridden by [Article XXVI](core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) mechanics without resolving the collision under [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+    - treating this entry as overridden by [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) mechanics without resolving the collision under [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
 
 ---
 
@@ -5316,8 +5316,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*territorial / ecosystem-integrity precondition*); and
   - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*nondiscrimination and language / culture / heritage protection*).
 - Interaction pointers:
-  - [Article XXVII-B](core_04.050_rights_part_f.md#article-xxvii-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
-  - [Article XXVII-C](core_04.050_rights_part_f.md#article-xxvii-c-non-statelessness) (*Non-Statelessness*); and
+  - [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
+  - [Article XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); and
   - [Chapter Twenty-Five](core_25.000_incorporation.md) (31.000) (*adopter-jurisdiction discipline and Chapter Twenty-Eight non-regression*).
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](subcore_03.075_band_continuity.md#community-anchored-continuity-indigenous-language-culture-and-heritage) (*joint invocation across indigenous continuity, language / culture / heritage, natural-systems standing, and intergenerational responsibility*).
@@ -6215,7 +6215,7 @@ See **Anti-Segmentation Principle**.
   - [Dependency](#dependency),
   - [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (2.040 §16), and
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) and
-  - [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+  - [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
 </details>
 
@@ -6305,7 +6305,7 @@ See **Anti-Segmentation Principle**.
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity),
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim, and
-  - [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+  - [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
 </details>
 
@@ -6330,7 +6330,7 @@ See **Anti-Segmentation Principle**.
     - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
     - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) —
 
-    and is presented in **sentient-understandable** form where this chapter and **Chapter Four** assign comprehension or transparency duties, read with [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+    and is presented in **sentient-understandable** form where this chapter and **Chapter Four** assign comprehension or transparency duties, read with [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
   - **Out of scope:**
     - community understanding of how shared systems operate — that sits under [Distributed Understanding](subcore_03.075_band_continuity.md#distributed-understanding);
     - the duty of materially influential actors to govern strategy, incentives, and long-horizon consequences — that sits under [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation); or
@@ -6379,8 +6379,8 @@ See **Anti-Segmentation Principle**.
 - Downstream: Principles:
   - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
   - [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration) (2.040 §15.3);
-  - [Article XXVI](core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
-  - [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+  - [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*);
+  - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Distributed Understanding](subcore_03.075_band_continuity.md#distributed-understanding) and
@@ -6410,11 +6410,11 @@ See **Anti-Segmentation Principle**.
     - **open** operational and governance processes; and
     - interoperable **systems** that support inspection, independent verification, repair, and [Contestability](subcore_03.070_band_accountability.md#contestability).
   - **In scope — grounding:** The aspiration serves the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs and the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), as the alternative to opaque lock-in by default.
-  - **In scope — presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability), read with [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+  - **In scope — presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability), read with [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
   - **Out of scope:**
     - ranking openness above [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), justified confidentiality, or security constraints — those limits control, as [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) states;
     - proportionate understanding keyed to [Materiality](subcore_03.085_band_oversight.md#materiality) and [Dependency](subcore_03.075_band_continuity.md#dependency) — that sits under [Distributed Understanding](subcore_03.075_band_continuity.md#distributed-understanding); or
-    - disclosure and interoperability duties as such — those sit under [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XXVI** (*Interoperability, Portability, and Exit Integrity*) —
+    - disclosure and interoperability duties as such — those sit under [Transparency](subcore_03.085_band_oversight.md#transparency) and **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) —
     those sit under their own homes.
 <a id="openness-aspiration-constitutional-a"></a>
 - **How to measure and assess**
@@ -6689,7 +6689,7 @@ See **Anti-Segmentation Principle**.
   - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*self-ownership of mind*);
   - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*likeness, experiential data, and publication rights*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*agency and freedom from manipulation*);
-  - [Article XXIII-A](core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
+  - [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
 - Read with: Apply
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
@@ -6729,7 +6729,7 @@ See **Anti-Segmentation Principle**.
 - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
 - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
 - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
-- [Article XXIII-A](core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+- [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 
 *Measurements (family routing):* Measured under the Participation measurement family (*Privacy and data stewardship*). Find the concrete measures on the member definitions below.
 

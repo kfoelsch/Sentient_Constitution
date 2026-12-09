@@ -92,9 +92,9 @@ Without a shared scale, the same harm could be called minor in one place and gra
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:
-  - [Article XXIV-A](core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction) (*Standing Distinction*);
-  - [Article XXV](core_04.050_rights_part_f.md#article-xxv-justice-after-verified-violation) (*Justice After Verified Violation*);
-  - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*);
+  - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Standing Distinction*);
+  - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*).
 
 ### 3. Question 2 — How Good or Bad Was It?
 <details>
@@ -291,7 +291,7 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 | --- | --- |
 | Diffusion (how responsibility is spread out: who played which causal role, held which authority or control, could foresee the harm, benefited, concealed it, or could have prevented it) | It is not part of **sentient scope**, and it does not permit blaming anyone for belonging to a group. |
 | Going along with a harm or failing to resist it | May support a finding of duty-based, aggravated, or collective-accountability character only when the link to that specific actor required by **Chapter Ten sections 6.1 and 6.3** is verified. |
-| A mistake made without knowledge, intent, recklessness, or negligence (an honest error) | Opens no actor-specific violation record. The harm is still recorded as an event and remedy is still owed. The root cause is analyzed under **Article XXIX** (*Root Cause Analysis and Adaptive Response*), and where the conditions an institution or system gave made the error likely, the violation record opens on that institution or system as structural enablement. See **Chapter Fourteen section 6.3** and [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect). |
+| A mistake made without knowledge, intent, recklessness, or negligence (an honest error) | Opens no actor-specific violation record. The harm is still recorded as an event and remedy is still owed. The root cause is analyzed under **Article XXI** (*Root Cause Analysis and Adaptive Response*), and where the conditions an institution or system gave made the error likely, the violation record opens on that institution or system as structural enablement. See **Chapter Fourteen section 6.3** and [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect). |
 
 **Misaligned rewards:**
 
@@ -462,7 +462,7 @@ The Chapter Four Rights Floor applies in full, with every Article the verified f
   - merge the two axes; or
   - make every listed source apply to every Standing Record.
 - Contribution and violation are still measured separately.
-- **Article XXV** (*Justice After Verified Violation*) consequences stay outside Question 2.
+- **Article XXIX** (*Justice After Verified Violation*) consequences stay outside Question 2.
 - Chapter Fourteen designation review stays separate from the impact slot assigned here.
 
 ### 8. Unified Proportional LEQU Scale — Contribution and Violation Axes

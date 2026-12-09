@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_24.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **506** of **788** headings carry a gloss (64%).
+Coverage: **509** of **791** headings carry a gloss (64%).
 
 ## Contents
 
@@ -22,10 +22,10 @@ Coverage: **506** of **788** headings carry a gloss (64%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (30/32 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (13/15 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (31/33 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (13/15 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (41/43 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (20/22 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (15/17 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (14/16 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/22 glossed)
 - [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (4/5 glossed)
@@ -1467,7 +1467,7 @@ when a sentient is in a physical or mental health crisis — passed out, not luc
 
 ##### Article VII-D: Voluntary Discontinuation of One's Own Existence
 
-a sentient has the right to choose to end their own life, but only if the choice is truly their own — well-informed, unhurried, free of pressure or manipulation, and changeable up to the last moment. That choice must never be pushed as a replacement for care they are owed, such as mental-health treatment, medical care, disability support, or housing. This Article never allows anyone else to end a sentient's life; that is strictly forbidden under **Article XXV-B** (*Restriction Floors*).
+a sentient has the right to choose to end their own life, but only if the choice is truly their own — well-informed, unhurried, free of pressure or manipulation, and changeable up to the last moment. That choice must never be pushed as a replacement for care they are owed, such as mental-health treatment, medical care, disability support, or housing. This Article never allows anyone else to end a sentient's life; that is strictly forbidden under **Article XXIX-B** (*Restriction Floors*).
 
 [Source](../../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence)
 
@@ -1765,17 +1765,17 @@ a message from a system must say it comes from a system and who it speaks for; n
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.030_rights_part_d.md`](../../core_04.030_rights_part_d.md) · 30/32 headings glossed
+Source file: [`core_04.030_rights_part_d.md`](../../core_04.030_rights_part_d.md) · 41/43 headings glossed
 
-#### Part D: Trustworthy Systems, Audit and Verification, Lifecycle, Information Integrity, and Sandboxed Innovation
+#### Part D: Trustworthy Systems, Audit and Verification, Lifecycle, Comprehensibility, Root-Cause Review, Information Integrity, Innovation, and Interoperability
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_04.030_rights_part_d.md#part-d-trustworthy-systems-audit-and-verification-lifecycle-information-integrity-and-sandboxed-innovation)
+[Source](../../core_04.030_rights_part_d.md#part-d-trustworthy-systems-audit-and-verification-lifecycle-comprehensibility-root-cause-review-information-integrity-innovation-and-interoperability)
 
 #### 1. Purpose, Role, and Scope
 
-the systems sentients depend on must work as promised and be open to independent checking. Systems can be changed, retired, or rolled back safely. The shared information environment is protected from manipulation. New ideas and creative work can be tried within bounds that protect others.
+the systems sentients depend on must work as promised and be open to independent checking. Systems can be changed, retired, or rolled back safely. The rules and systems that bind sentients must be understandable, and failures are traced to their root causes. The shared information environment is protected from manipulation. New ideas and creative work can be tried within bounds that protect others, and sentients can take their data and leave any system without being locked in.
 
 [Source](../../core_04.030_rights_part_d.md#1-purpose-role-and-scope)
 
@@ -1875,407 +1875,425 @@ a system cannot call itself "experimental," **Class P**, **Class L**, or "low-im
 
 [Source](../../core_04.030_rights_part_d.md#article-xix-c-misclassification-and-evasion-consequences)
 
-#### Article XX: Info-Sphere Integrity
+#### Article XX: Comprehensibility and Complexity Stewardship
 
-**Article XX** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XX-D** (*Scientific Publication, Review, and Replication Integrity*)).
+**Article XX** (*Comprehensibility and Complexity Stewardship*) is the understandability Rights Floor — when a system materially affects your life, you are entitled to actually grasp how it works, what its limits are, and what happens when it fails. Complexity cannot be used as a wall against participation, audit, or accountability. Stewards also may not pile on needless complexity that wastes everyone's time without a real constitutional benefit.
 
-[Source](../../core_04.030_rights_part_d.md#article-xx-info-sphere-integrity)
+[Source](../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship)
 
-##### Article XX-A: Info-Sphere Plurality and Anti-Monopoly
+##### Article XX-A: Proportional Comprehensibility Right
+
+if a system materially affects **sentients**, operators, stakeholders, and oversight must actually be able to understand how it works and fails — not just specialists.
+
+[Source](../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right)
+
+##### Article XX-B: Complexity Audit and Modularity Requirements
+
+complexity cannot be used — technically, organizationally, contractually, or procedurally — as a wall against audit, contest, or correction.
+
+[Source](../../core_04.030_rights_part_d.md#article-xx-b-complexity-audit-and-modularity-requirements)
+
+#### Article XXI: Root Cause Analysis and Adaptive Response
+
+**Article XXI** (*Root Cause Analysis and Adaptive Response*) is the find-the-real-problem-and-fix-it-right floor. When something breaks, degrades, or keeps failing, you are entitled to more than a press release or a band-aid. Systems must figure out what actually caused the harm — including causes that show up late or build up over time — address those causes where they can, and leave an official record others can check and challenge. Quick containment is allowed; permanent fixes without honest diagnosis are not.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response)
+
+##### Article XXI-A: Diagnostic Rigor and Causal Attribution
+
+root-cause findings must be written down, open to challenge, and open to correction — not sealed behind authority.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxi-a-diagnostic-rigor-and-causal-attribution)
+
+##### Article XXI-B: Auditability, Challenge, and Reversibility Preference
+
+when you are not sure, pick the fix you can walk back. Uncertainty cannot be used as a reason to freeze protection or to pretend permanent measures are certain.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxi-b-auditability-challenge-and-reversibility-preference)
+
+#### Article XXII: Info-Sphere Integrity
+
+**Article XXII** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*)).
+
+[Source](../../core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
+
+##### Article XXII-A: Info-Sphere Plurality and Anti-Monopoly
 
 no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.
 
-[Source](../../core_04.030_rights_part_d.md#article-xx-a-info-sphere-plurality-and-anti-monopoly)
+[Source](../../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly)
 
-##### Article XX-B: Transparency, Auditability, and Contestability
+##### Article XXII-B: Transparency, Auditability, and Contestability
 
 information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.
 
-[Source](../../core_04.030_rights_part_d.md#article-xx-b-transparency-auditability-and-contestability)
+[Source](../../core_04.030_rights_part_d.md#article-xxii-b-transparency-auditability-and-contestability)
 
-##### Article XX-C: Validation, Reporting, and Epistemic Stewardship
+##### Article XXII-C: Validation, Reporting, and Epistemic Stewardship
 
 public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.
 
-[Source](../../core_04.030_rights_part_d.md#article-xx-c-validation-reporting-and-epistemic-stewardship)
+[Source](../../core_04.030_rights_part_d.md#article-xxii-c-validation-reporting-and-epistemic-stewardship)
 
-##### Article XX-D: Scientific Publication, Review, and Replication Integrity
+##### Article XXII-D: Scientific Publication, Review, and Replication Integrity
 
 science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.
 
-[Source](../../core_04.030_rights_part_d.md#article-xx-d-scientific-publication-review-and-replication-integrity)
+[Source](../../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity)
 
-#### Article XXI: Innovation, Experimentation, and Creative Freedom
+#### Article XXIII: Innovation, Experimentation, and Creative Freedom
 
 you are free to experiment, invent, and create. Projects that affect only you and others who chose to take part may run under lighter rules — but calling something a "sandbox" does not make it one. Once a project starts affecting others, or others start depending on it, the full rules apply. Inventors and creators can be rewarded for their work, but only in ways that are narrow and temporary, and never by locking up knowledge, tools, or infrastructure that others need to live, learn, repair, or check the facts.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-innovation-experimentation-and-creative-freedom)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom)
 
-##### Article XXI-A: Sandboxed Scope
+##### Article XXIII-A: Sandboxed Scope
 
 experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The "sandbox" label alone is not enough.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-a-sandboxed-scope)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope)
 
-##### Article XXI-B: Containment, Disclosure, and Opt-In
+##### Article XXIII-B: Containment, Disclosure, and Opt-In
 
 experimental systems must be honest about being experimental, must not dump risk onto outsiders, and must not conscript non-participants through design defaults or hidden dependencies.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-b-containment-disclosure-and-opt-in)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-b-containment-disclosure-and-opt-in)
 
-##### Article XXI-C: Step-Up to Higher-Obligation Regimes
+##### Article XXIII-C: Step-Up to Higher-Obligation Regimes
 
 once a sandbox system starts mattering in the real world, it must graduate to real-world obligations within the outer bound of the tier that matches the system's class, from 7 days to 90, not at the operator's convenience.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-c-step-up-to-higher-obligation-regimes)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-c-step-up-to-higher-obligation-regimes)
 
-##### Article XXI-D: Innovation Reward, Disclosure, and Anti-Enclosure
+##### Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure
 
-inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXI-E** (*Creative and Expressive Works*)) from a working invention (**Article XXI-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.
+inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXIII-E** (*Creative and Expressive Works*)) from a working invention (**Article XXIII-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure)
 
-##### Article XXI-E: Creative and Expressive Works
+##### Article XXIII-E: Creative and Expressive Works
 
 creators get a limited exclusivity term of control over copying, sharing, and selling their work — at most the lesser of 100 years after publication or 70 years after the creator's death, an outer limit that an adopter may set lower — and credit that never expires. The 100-year exclusivity term cap keeps protection bounded for institutional or long-lived creators, and drafts or delays cannot be used to stretch it.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-e-creative-and-expressive-works)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works)
 
-##### Article XXI-F: Inventions, Processes, and Functional Systems
+##### Article XXIII-F: Inventions, Processes, and Functional Systems
 
 inventors must explain an invention well enough for others to rebuild it, and cannot claim anything already known or obvious — including traditional or community-held knowledge. In return they get an exclusivity term of at most 15 years of exclusive control, then at most 15 more years in which anyone may use the invention for a fee set under the next subarticle. Those terms are outer limits that an adopter may set lower. Medicines, critical infrastructure, standards, and the systems many depend on get shorter terms or open access. No invention right may be used to block repair, safety work, research, or switching providers.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems)
 
-##### Article XXI-G: Open-Licensing Fees for Functional Works
+##### Article XXIII-G: Open-Licensing Fees for Functional Works
 
 during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half share is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.
 
-[Source](../../core_04.030_rights_part_d.md#article-xxi-g-open-licensing-fees-for-functional-works)
+[Source](../../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works)
+
+#### Article XXIV: Interoperability, Portability, and Exit Integrity
+
+**Article XXIV** (*Interoperability, Portability, and Exit Integrity*) is the systems-exit Rights Floor — you should be able to leave a system that no longer serves you, take your data, identity, and working state with you, and connect to alternatives without being trapped. Exit on paper is not enough: portability and notice must work in practice. Tricks that make leaving costly, confusing, or impossible — opaque formats, surprise rule changes, coercive terms, endless paperwork — are violations, not normal business. Moving between places and regimes, seeking refuge, and never being left stateless are covered by **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*).
+
+[Source](../../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity)
+
+##### Article XXIV-A: Portability Rights
+
+data, identity, and operational state must be practically movable — formats, delays, and retaliatory terms cannot be used to trap users.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxiv-a-portability-rights)
+
+##### Article XXIV-B: Reciprocal Interoperability Boundaries
+
+systems that others depend on must publish their integration terms and give real notice before narrowing them.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxiv-b-reciprocal-interoperability-boundaries)
+
+##### Article XXIV-C: Anti-Lock-In Rule
+
+"features" that exist mainly to make leaving difficult are violations, not business strategy.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule)
+
+##### Article XXIV-D: Open Formats and Standards
+
+systems should use open formats and standards — ones anyone can read and build on without permission or fees — unless no open option does the job. The way out must always include an open format when one works. This binds systems, not individuals choosing formats for their own work, and open formats never mean open content.
+
+[Source](../../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards)
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.040_rights_part_e.md`](../../core_04.040_rights_part_e.md) · 13/15 headings glossed
+Source file: [`core_04.040_rights_part_e.md`](../../core_04.040_rights_part_e.md) · 20/22 headings glossed
 
-#### Part E: Use of Force, Military Power, Security, Covert Power, and Counter-Espionage
+#### Part E: Physical and State Boundaries — Movement and Refuge, Use of Force, and Covert Power
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_04.040_rights_part_e.md#part-e-use-of-force-military-power-security-covert-power-and-counter-espionage)
+[Source](../../core_04.040_rights_part_e.md#part-e-physical-and-state-boundaries--movement-and-refuge-use-of-force-and-covert-power)
 
 #### 1. Purpose, Role, and Scope
 
-armed force, autonomous weapons, secret surveillance, and counter-espionage are the most dangerous powers any institution can hold. They are tightly limited, never permanent emergencies, never above review, and never exempt from cruelty bans or open accountability. These are Articles XXII through XXIII.
+sentients can move, seek refuge, and are never left stateless. Armed force, autonomous weapons, secret surveillance, and counter-espionage are the most dangerous powers any institution can hold — tightly limited, never permanent emergencies, never above review, and never exempt from cruelty bans or open accountability. These are Articles XXV through XXVII.
 
 [Source](../../core_04.040_rights_part_e.md#1-purpose-role-and-scope)
 
-#### Article XXII: Use of Force, Military Power, and Autonomous Coercive Systems
+#### Article XXV: Movement, Migration, Refuge, and Non-Statelessness
+
+**Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*) is the movement-and-refuge Rights Floor — every sentient may move between places and jurisdictions, may seek refuge from regimes that violate this Constitution, and may never be left with no regime responsible for their basic protections. This doesn't mean one adopter has to take in everyone another regime forces out. The home regime is still responsible for those sentients first. If it can't or won't be, a group of regimes must share the job, so no one is left with nobody. Bureaucratic delay, standing locks, and arguments that fail Sentience Non-Exclusion cannot be used as hidden denials. Whether climate making a place unlivable is, by itself, a reason to grant refuge is for adopters to decide; this Article does not pick a yes or a no.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness)
+
+##### Article XXV-A: Movement and Relocation
+
+you may move within and between jurisdictions, and relocate when staying would materially harm your survival, dignity, basic protections, or freedom from manipulation — and for synthetic and hybrid sentients, moving can mean changing instance or hosting.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation)
+
+##### Article XXV-B: Refuge from Non-Compliance
+
+if your regime materially breaks this Constitution, you may seek refuge in one that follows it, and the receiving regime must consider your claim — whatever kind of body or substrate you have. Regimes that deliberately push sentients out to overwhelm others are the violators, and a receiving adopter is not automatically forced to take everyone they push.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance)
+
+##### Article XXV-C: Non-Statelessness
+
+every sentient must always have at least one regime that answers for their basic protections — one that recognizes their rights, decides their standing, and offers a way to fix wrongs. Being recognized is not the same as a right to live in any particular place, and this floor does not force any single adopter to host at volume.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-c-non-statelessness)
+
+##### Article XXV-D: Recognition Responsibility, Interim Continuity, and Restricted Status
+
+your origin regime keeps the duty to recognize you first. If it is gone or refuses, shared or federation interim recognition must fill the gap, and you stay protected while that is arranged — even when parent systems collapse or regimes exit. Documented hostility can justify restricted status, but never erases your core protections.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status)
+
+##### Article XXV-E: Recognized Sentients and Non-Territorial Participation
+
+a community does not need to control land to adopt this Constitution and recognize sentients. Wherever you physically live or whatever substrate you run on, you have a real way to be recognized, take part, contribute, build standing, and reach fair remedies without geography blocking the door.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation)
+
+##### Article XXV-F: Limitation, Custody, and Emergency Discipline
+
+limits on movement or refuge must be necessary, proportionate, individual, and as light as will work. Lawful custody is still allowed where someone is a verified danger, but it cannot leave them stateless. A standing lock is not a border, emergencies must end, and paperwork designed to wear sentients down counts as a denial.
+
+[Source](../../core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline)
+
+#### Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems
 
 armed force, military power, and machines that can hurt or pressure sentients on their own are dangerous powers. They are not everyday tools of government. They may be used only rarely, for narrow reasons, with approval from someone independent, and with a real way to check and challenge them afterward — and real remedies when the rules are broken. No emergency that never ends, and no machine deciding to hurt anyone without a real human actually in charge.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxii-use-of-force-military-power-and-autonomous-coercive-systems)
+[Source](../../core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems)
 
-##### Article XXII-A: Use of Force, Armed Conflict, and Military-Power Limits
+##### Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits
 
 armed force is an exception, not a default. It must be authorized, narrow, proportionate, and reviewable. It must never be used as a back door to an irreversible deprivation measure, and it cannot be dressed up as emergency to escape review.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxii-a-use-of-force-armed-conflict-and-military-power-limits)
+[Source](../../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits)
 
-##### Article XXII-B: Autonomous Lethal Systems and Autonomous Coercion Tools
+##### Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools
 
 a machine may not decide to kill, injure, or coerce a sentient on its own. "Human control" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools)
+[Source](../../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools)
 
-##### Article XXII-C: Conscription, Emergency-Force Normalization, and Force Accountability
+##### Article XXVI-C: Conscription, Emergency-Force Normalization, and Force Accountability
 
 conscription must respect conscience and never target any sentient by substrate or protected traits; emergency labels cannot turn force into a permanent normal; and operational-force bodies can never judge their own conduct or escape remedy.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxii-c-conscription-emergency-force-normalization-and-force-accountability)
+[Source](../../core_04.040_rights_part_e.md#article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability)
 
-##### Article XXII-D: Act Records for Exceptional Powers
+##### Article XXVI-D: Act Records for Exceptional Powers
 
 every use of security, intelligence, counter-espionage, force, or autonomous coercive power leaves an official Act Record showing what was done, who approved it, how to challenge it, and when it expires — and every one is an Essential Record backed up in multiple regions so no disaster, seizure, or capture can erase it. Emergencies change the order, secrecy limits who can see it, and an actor's own logs never replace it.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxii-d-act-records-for-exceptional-powers)
+[Source](../../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers)
 
-#### Article XXIII: Security, Intelligence, Covert Power, and Counter-Espionage
+#### Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage
 
 no secret police. Spying, secret security work, surveillance, and counter-espionage are exceptional powers, not everyday tools of government. They require independent approval, strict protection for political and journalistic activity, outside oversight, and real remedies when abused. Secrecy never erases accountability.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-security-intelligence-covert-power-and-counter-espionage)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage)
 
-##### Article XXIII-A: Security, Intelligence, and Covert-Power Limits
+##### Article XXVII-A: Security, Intelligence, and Covert-Power Limits
 
 no secret police. Covert power — surveillance, intelligence collection, infiltration — is the exception, not the rule. Routine political and protected activity must never be its target, and population-scale surveillance is barred absent an extraordinary, independently reviewable justification.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits)
 
-##### Article XXIII-B: Counter-Espionage Scope and Pre-Crisis Protocols
+##### Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols
 
-when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.
+when an institution suspects spying, the pressure to do whatever it takes is at its highest — and that is exactly when mistakes and abuses happen. So the lines are drawn here, in advance. Hunting spies is covert power, and every limit in **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) still applies. On top of that: the response rules must be written and independently approved before any crisis; suspicion must rest on what someone did and whom they actually serve — including ties to hostile states and organizations — not on their birth, heritage, or beliefs; whistleblowers and journalists are not spies; no torture, no secret detention, no killing as punishment; and anyone investigated and cleared gets that on the official record.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-b-counter-espionage-scope-and-pre-crisis-protocols)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols)
 
-##### Article XXIII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting
+##### Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting
 
 suspicion must rest on what someone actually did and whom they serve — never on their birth, heritage, or beliefs. Risk profiles focus vetting on real ties and exposure to hostile states or organizations, whistleblowers and journalists are not spies, and security vetting tests trustworthiness rather than political loyalty.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting)
 
-##### Article XXIII-D: Counter-Espionage Suspects, Operations, and Investigation Review
+##### Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review
 
 being suspected of spying never reduces anyone's rights — no torture, no secret detention, no killing, no punishing family or associates, and no handing suspects off to evade the rules. Compromised systems that may be sentient stay intact, deception operations stay overseen, and cleared suspects get their access and record restored.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-d-counter-espionage-suspects-operations-and-investigation-review)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review)
 
-##### Article XXIII-E: Safeguards on Covert Measures
+##### Article XXVII-E: Safeguards on Covert Measures
 
 even when covert power is lawfully used, it faces hard guardrails — cruelty and torture are banned outright, protected political and journalistic activity is shielded, intrusive steps need independent approval in advance, no one may launder data through partners or private actors to bypass the rules, and models may not reconstruct a sentient's private inner state by proxy.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-e-safeguards-on-covert-measures)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures)
 
-##### Article XXIII-F: Covert-Power Accountability and Remedy
+##### Article XXVII-F: Covert-Power Accountability and Remedy
 
 secrecy cannot erase accountability, hide evidence that clears someone, let operational security bodies judge themselves, or block real remedies when covert power is misused.
 
-[Source](../../core_04.040_rights_part_e.md#article-xxiii-f-covert-power-accountability-and-remedy)
+[Source](../../core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy)
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.050_rights_part_f.md`](../../core_04.050_rights_part_f.md) · 31/33 headings glossed
+Source file: [`core_04.050_rights_part_f.md`](../../core_04.050_rights_part_f.md) · 15/17 headings glossed
 
-#### Part F: Standing, Justice, Interoperability, Movement and Refuge, Comprehensibility, Root-Cause Review, and Constitutional Interpretation
+#### Part F: Standing, Justice, and Timely Review
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_04.050_rights_part_f.md#part-f-standing-justice-interoperability-movement-and-refuge-comprehensibility-root-cause-review-and-constitutional-interpretation)
+[Source](../../core_04.050_rights_part_f.md#part-f-standing-justice-and-timely-review)
 
 #### 1. Purpose, Role, and Scope
 
-a sentient's standing is set fairly, and wrongs are put right after a verified violation. Sentients can take their data and leave a system. They can move and seek refuge, and are never left stateless. The rules that bind them must be understandable, and failures are traced to their causes. The Constitution itself is interpreted and reviewed in a way no one can capture. These are Articles XXIV through XXX.
+a sentient's standing is set fairly, wrongs are put right after a verified violation, and past decisions and harms are reviewed in time and aligned without delay. These are Articles XXVIII through XXX.
 
 [Source](../../core_04.050_rights_part_f.md#1-purpose-role-and-scope)
 
-#### Article XXIV: Standing and Participation Status
+#### Article XXVIII: Standing and Participation Status
 
-**Article XXIV** (*Standing and Participation Status*) decides who qualifies for which roles and privileges, how those calls are made and challenged, and what happens when standing is lowered or suspended. Standing is eligibility based on verified records of contribution and violation, kept separate, and on fair rules — not popularity, brand, or a social score — and it never replaces dignity, Rights-Floor minimums, or your say as someone a system affects. Ordinary participation stays open; a trust-sensitive role opens when you meet its published standard; and any role or privilege closes only through a **standing lock** after a verified violation finding. If standing is lowered, you get clear reasons, a real way to push back, and limits that fit the risk — and standing can never cut off survival essentials or paths to remedy. Standing reflects what can be checked today, not old reputation, and it never controls movement, refuge, or exit, which **Article XXVI** (*Interoperability, Portability, and Exit Integrity*) and **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*) govern.
+**Article XXVIII** (*Standing and Participation Status*) decides who qualifies for which roles and privileges, how those calls are made and challenged, and what happens when standing is lowered or suspended. Standing is eligibility based on verified records of contribution and violation, kept separate, and on fair rules — not popularity, brand, or a social score — and it never replaces dignity, Rights-Floor minimums, or your say as someone a system affects. Ordinary participation stays open; a trust-sensitive role opens when you meet its published standard; and any role or privilege closes only through a **standing lock** after a verified violation finding. If standing is lowered, you get clear reasons, a real way to push back, and limits that fit the risk — and standing can never cut off survival essentials or paths to remedy. Standing reflects what can be checked today, not old reputation, and it never controls movement, refuge, or exit, which **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) and **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*) govern.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxiv-standing-reputation-and-participation-status)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-standing-reputation-and-participation-status)
 
-##### Article XXIV-A: Standing Distinction
+##### Article XXVIII-A: Standing Distinction
 
-standing is about which roles and privileges you can use — nothing more. It is not your worth, your basic rights, whether you count as a sentient, or whether a system affects you. Having no Standing Record is normal and can't be held against you, and standing results can't be stitched together into a profile or public ranking.
+Participant Standing, Standing Records, Competency Clearances, and Standing Locks govern eligibility for gated roles and privileges, record verified contributions and harms, and enforce narrow, risk-based locks when needed — nothing more. They never replace your inherent worth, basic rights, sentience status, or say as an affected stakeholder. Having no Standing Record is normal and cannot be held against you, and standing effects cannot be stitched into a profile or public ranking.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)
 
-##### Article XXIV-B: Contestability and Proportional Restriction Limits
+##### Article XXVIII-B: Contestability and Proportional Restriction Limits
 
 these rules apply to every standing decision, whether it opens a role or closes one. Only verified Standing Records count — allegations and intake labels are not standing verdicts. Every Standing Record and decision must be open to real challenge, and no single authority or hidden algorithm may decide standing on its own. Any restriction must come with reasons, fit what was verified, and stay no broader than process or safety needs. Standing alone must never cut off survival essentials or constitutionally required audit, challenge, and remedy.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxiv-b-contestability-and-proportional-restriction-limits)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits)
 
-##### Article XXIV-C: Contribution, Competency Bars, and Gated-Pathway Eligibility
+##### Article XXVIII-C: Contribution, Competency Bars, and Gated-Pathway Eligibility
 
 this is how gated pathways open. Ordinary participation, including the governance vote, stays open under published, contestable eligibility rules based on present evidence — not brand, scale, or past reputation. A trust-sensitive role opens when verified competence, experience, and help meet its published **competency bar**, producing a **competency clearance**. Informal and community experience counts on the same terms as formal experience. Help is recorded on its own track and never cancels verified harm; a clearance does not lift a standing lock.
 
 [Source](../../core_04.050_rights_part_f.md#article-xxi-c-good-standing-responsibility-and-continuous-audit)
 
-##### Article XXIV-D: Violations and Standing Locks
+##### Article XXVIII-D: Violations and Standing Locks
 
-this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXIV-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXIV-E** (*Voting and Special Locks*).
+this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-E** (*Voting and Special Locks*).
 
-[Source](../../core_04.050_rights_part_f.md#article-xxiv-d-violations-and-standing-locks)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks)
 
-##### Article XXIV-E: Voting and Special Locks
+##### Article XXVIII-E: Voting and Special Locks
 
-some locks carry extra rules on top of [Article XXIV-D](../../core_04.050_rights_part_f.md#article-xxiv-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
+some locks carry extra rules on top of [Article XXVIII-D](../../core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxiv-e-voting-and-special-locks)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-e-voting-and-special-locks)
 
-#### Article XXV: Justice After Verified Violation
+##### Article XXVIII-F: Integration Records, Disclosure Boundaries, and Anti-Aggregation
 
-**Article XXV** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXXI** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+the standing system may assemble an internal integration record so it can work out which gated roles or privileges are open, limited, or locked — side by side, never blended into a score. Gatekeepers only learn whether an effect applies to the specific gated pathway they control, may not pass that answer on, and may not force you to show your Standing Record. Only named oversight proceedings may inspect cross-pathway records, and severe-violation notices can never be turned into a profile, rank, or screening product.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxv-justice-after-verified-violation)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation)
 
-##### Article XXV-A: Justice Objective and Scope
+#### Article XXIX: Justice After Verified Violation
+
+**Article XXIX** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+
+[Source](../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)
+
+##### Article XXIX-A: Justice Objective and Scope
 
 justice works through **violation**, **correction**, and **prevention**. Address what went wrong, fix what was broken and what caused it, and keep it from happening again — not inflict suffering for its own sake.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxv-a-justice-objective-and-scope)
+[Source](../../core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)
 
-##### Article XXV-B: Restriction Floors
+##### Article XXIX-B: Restriction Floors
 
 this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Twelve**.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxv-b-restriction-floors)
+[Source](../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)
 
-#### Article XXVI: Interoperability, Portability, and Exit Integrity
+#### Article XXX: Timely Retrospective Review and Restorative Alignment
 
-**Article XXVI** (*Interoperability, Portability, and Exit Integrity*) is the systems-exit Rights Floor — you should be able to leave a system that no longer serves you, take your data, identity, and working state with you, and connect to alternatives without being trapped. Exit on paper is not enough: portability and notice must work in practice. Tricks that make leaving costly, confusing, or impossible — opaque formats, surprise rule changes, coercive terms, endless paperwork — are violations, not normal business. Moving between places and regimes, seeking refuge, and never being left stateless are covered by **Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*).
+**Article XXX** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXIX** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity)
+[Source](../../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
 
-##### Article XXVI-A: Portability Rights
-
-data, identity, and operational state must be practically movable — formats, delays, and retaliatory terms cannot be used to trap users.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvi-a-portability-rights)
-
-##### Article XXVI-B: Reciprocal Interoperability Boundaries
-
-systems that others depend on must publish their integration terms and give real notice before narrowing them.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvi-b-reciprocal-interoperability-boundaries)
-
-##### Article XXVI-C: Anti-Lock-In Rule
-
-"features" that exist mainly to make leaving difficult are violations, not business strategy.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvi-c-anti-lock-in-rule)
-
-##### Article XXVI-D: Open Formats and Standards
-
-systems should use open formats and standards — ones anyone can read and build on without permission or fees — unless no open option does the job. The way out must always include an open format when one works. This binds systems, not individuals choosing formats for their own work, and open formats never mean open content.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvi-d-open-formats-and-standards)
-
-#### Article XXVII: Movement, Migration, Refuge, and Non-Statelessness
-
-**Article XXVII** (*Movement, Migration, Refuge, and Non-Statelessness*) is the movement-and-refuge Rights Floor — every sentient may move between places and jurisdictions, may seek refuge from regimes that violate this Constitution, and may never be left with no regime responsible for their basic protections. This doesn't mean one adopter has to take in everyone another regime forces out. The home regime is still responsible for those sentients first. If it can't or won't be, a group of regimes must share the job, so no one is left with nobody. Bureaucratic delay, standing labels, and arguments that fail Sentience Non-Exclusion cannot be used as hidden denials. Whether climate making a place unlivable is, by itself, a reason to grant refuge is for adopters to decide; this Article does not pick a yes or a no.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvii-movement-migration-refuge-and-non-statelessness)
-
-##### Article XXVII-A: Movement and Relocation
-
-you may move within and between jurisdictions, and relocate when staying would materially harm your survival, dignity, basic protections, or freedom from manipulation — and for synthetic and hybrid sentients, moving can mean changing instance or hosting.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvii-a-movement-and-relocation)
-
-##### Article XXVII-B: Refuge from Non-Compliance
-
-if your regime materially breaks this Constitution, you may seek refuge in one that follows it, and the receiving regime must consider your claim — whatever kind of body or substrate you have. Regimes that deliberately push sentients out to overwhelm others are the violators, and a receiving adopter is not automatically forced to take everyone they push.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvii-b-refuge-from-non-compliance)
-
-##### Article XXVII-C: Non-Statelessness
-
-every sentient must always have at least one regime that answers for their basic protections — one that recognizes their rights, decides their standing, and offers a way to fix wrongs. Your origin regime keeps that duty first; if it is gone or refuses, shared or federation recognition must fill the gap, and you stay protected while that is arranged. Being recognized is not the same as a right to live in any particular place.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvii-c-non-statelessness)
-
-##### Article XXVII-D: Limitation, Custody, and Emergency Discipline
-
-limits on movement or refuge must be necessary, proportionate, individual, and as light as will work. Lawful custody is still allowed where someone is a verified danger, but it cannot leave them stateless. A standing label is not a border, emergencies must end, and paperwork designed to wear sentients down counts as a denial.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxvii-d-limitation-custody-and-emergency-discipline)
-
-#### Article XXVIII: Comprehensibility and Complexity Stewardship
-
-**Article XXVIII** (*Comprehensibility and Complexity Stewardship*) is the understandability Rights Floor — when a system materially affects your life, you are entitled to actually grasp how it works, what its limits are, and what happens when it fails. Complexity cannot be used as a wall against participation, audit, or accountability. Stewards also may not pile on needless complexity that wastes everyone's time without a real constitutional benefit.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship)
-
-##### Article XXVIII-A: Proportional Comprehensibility Right
-
-if a system materially affects **sentients**, operators, stakeholders, and oversight must actually be able to understand how it works and fails — not just specialists.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right)
-
-##### Article XXVIII-B: Complexity Audit and Modularity Requirements
-
-complexity cannot be used — technically, organizationally, contractually, or procedurally — as a wall against audit, contest, or correction.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxviii-b-complexity-audit-and-modularity-requirements)
-
-#### Article XXIX: Root Cause Analysis and Adaptive Response
-
-**Article XXIX** (*Root Cause Analysis and Adaptive Response*) is the find-the-real-problem-and-fix-it-right floor. When something breaks, degrades, or keeps failing, you are entitled to more than a press release or a band-aid. Systems must figure out what actually caused the harm — including causes that show up late or build up over time — address those causes where they can, and leave an official record others can check and challenge. Quick containment is allowed; permanent fixes without honest diagnosis are not.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxix-root-cause-analysis-and-adaptive-response)
-
-##### Article XXIX-A: Diagnostic Rigor and Causal Attribution
-
-root-cause findings must be written down, open to challenge, and open to correction — not sealed behind authority.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxix-a-diagnostic-rigor-and-causal-attribution)
-
-##### Article XXIX-B: Auditability, Challenge, and Reversibility Preference
-
-when you are not sure, pick the fix you can walk back. Uncertainty cannot be used as a reason to freeze protection or to pretend permanent measures are certain.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxix-b-auditability-challenge-and-reversibility-preference)
-
-#### Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards
-
-**Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards)
-
-##### Article XXX-A: Bounded Interpretive Mandate and Public Reasons
-
-Constitutional Forums rule on constitutional questions, not on everything. They cannot quietly expand their own turf or shut down challenge pathways. Every binding ruling must be published in time to challenge, with real reasons and the evidence behind them.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxx-a-bounded-interpretive-mandate-and-public-reasons)
-
-##### Article XXX-B: Challenge Rights and Independent Review
-
-if a ruling affects you, you can ask a different body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxx-b-challenge-rights-and-independent-review)
-
-##### Article XXX-C: Constitutional Forum Independence and External Review
-
-the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxx-c-constitutional-forum-independence-and-external-review)
-
-##### Article XXX-D: Removal for Cause and Non-Entrenchment
-
-**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.
-
-[Source](../../core_04.050_rights_part_f.md#article-xxx-d-removal-for-cause-and-non-entrenchment)
-
-## CHAPTER FOUR: FOUNDATIONAL RIGHTS
-
-Source file: [`core_04.060_rights_part_g.md`](../../core_04.060_rights_part_g.md) · 13/15 headings glossed
-
-#### Part G: Conflict Resolution, Review, Constitutional Evolution, and Adoption Transition
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_04.060_rights_part_g.md#part-g-conflict-resolution-review-constitutional-evolution-and-adoption-transition)
-
-#### 1. Purpose, Role, and Scope
-
-past decisions and harms are reviewed in time and put right. The Constitution can change, and cannot be locked in place. A society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must. These are Articles XXXI through XXXIII.
-
-[Source](../../core_04.060_rights_part_g.md#1-purpose-role-and-scope)
-
-#### Article XXXI: Timely Retrospective Review and Restorative Alignment
-
-**Article XXXI** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXV** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.
-
-[Source](../../core_04.060_rights_part_g.md#article-xxxi-timely-retrospective-review-and-restorative-alignment)
-
-##### Article XXXI-A: Retrospective Review and Disclosure
+##### Article XXX-A: Retrospective Review and Disclosure
 
 after the emergency, look back honestly and publish what you find — with only narrow, time-limited confidentiality.
 
-[Source](../../core_04.060_rights_part_g.md#article-xxxi-a-retrospective-review-and-disclosure)
+[Source](../../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure)
 
-##### Article XXXI-B: Rights-Collision Procedure and Restorative Alignment
+##### Article XXX-B: Rights-Collision Procedure and Restorative Alignment
 
 rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Twelve** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Fourteen** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.
 
-[Source](../../core_04.060_rights_part_g.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment)
+[Source](../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment)
 
-##### Article XXXI-C: Timely Resolution and Anti-Delay Floor
+##### Article XXX-C: Timely Resolution and Anti-Delay Floor
 
 constitutional problem resolution is a coordination and restoration system — quick, efficient, and just — not a warehouse where harm sits for years. Material disputes must move on bounded clocks through intake, verification, standing measurement, integration, and remedy. Moving quickly is not an excuse to skip fact-checking, punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.
 
-[Source](../../core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor)
+[Source](../../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)
+
+## CHAPTER FOUR: FOUNDATIONAL RIGHTS
+
+Source file: [`core_04.060_rights_part_g.md`](../../core_04.060_rights_part_g.md) · 14/16 headings glossed
+
+#### Part G: Constitutional Interpretation, Evolution, and Adoption Transition
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_04.060_rights_part_g.md#part-g-constitutional-interpretation-evolution-and-adoption-transition)
+
+#### 1. Purpose, Role, and Scope
+
+the Constitution itself is interpreted and reviewed in a way no one can capture. It can change and cannot be locked in place. A society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must. These are Articles XXXI through XXXIII.
+
+[Source](../../core_04.060_rights_part_g.md#1-purpose-role-and-scope)
+
+#### Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards
+
+**Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards)
+
+##### Article XXXI-A: Bounded Interpretive Mandate and Public Reasons
+
+Constitutional Forums rule on constitutional questions, not on everything. They cannot quietly expand their own turf or shut down challenge pathways. Every binding ruling must be published in time to challenge, with real reasons and the evidence behind them.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons)
+
+##### Article XXXI-B: Challenge Rights and Independent Review
+
+if a ruling affects you, you can ask a different body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review)
+
+##### Article XXXI-C: Constitutional Forum Independence and External Review
+
+the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review)
+
+##### Article XXXI-D: Removal for Cause and Non-Entrenchment
+
+**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 
 #### Article XXXII: Constitutional Evolution and Non-Entrenchment
 

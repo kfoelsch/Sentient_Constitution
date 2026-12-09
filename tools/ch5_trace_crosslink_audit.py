@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Audit Chapter Three cross-link navigation metadata placement.
+"""Audit binding-corpus cross-link navigation metadata placement.
 
-This check enforces the Chapter Three authoring rule that navigation metadata such
-as ``Read with:`` and cluster ``**Read-with definitions.**`` lines belong inside
-a local ``Trace`` / ``<details>`` block rather than as standalone prose in the
-operative definition body.
+This check enforces the authoring rule that navigation metadata such as
+``Read with:``, labeled ``**Label:** Read with …`` pointers, and cluster
+``**Read-with definitions.**`` lines belong inside a local ``Trace`` /
+``<details>`` block rather than as standalone prose in the operative body.
 """
 
 from __future__ import annotations
@@ -14,9 +14,12 @@ import re
 import sys
 from pathlib import Path
 
-from ch5_paths import CH5_ALL
+from corpus_paths import binding_corpus_scope
 
-READ_WITH_LINE_RE = re.compile(r"^(- )?Read with:", re.IGNORECASE)
+READ_WITH_LINE_RE = re.compile(
+    r"^(?:[-*+]\s+)?(?:\*\*(?!Primary assessment|Secondary assessment|Tertiary assessment|Principle-layer interface|Cluster boundary)[^*]+?:\*\*\s+)?Read with(?::|\s+\[|\s+\*\*)",
+    re.IGNORECASE,
+)
 READ_WITH_DEFINITIONS_RE = re.compile(r"\*\*Read-with definitions\.\*\*", re.IGNORECASE)
 
 
@@ -41,7 +44,7 @@ def audit_file(path: Path) -> list[tuple[int, str, str]]:
         if in_fence:
             continue
 
-        if stripped == "<details>":
+        if stripped.startswith("<details"):
             in_details += 1
             continue
         if stripped == "</details>":
@@ -51,8 +54,8 @@ def audit_file(path: Path) -> list[tuple[int, str, str]]:
         if in_details:
             continue
 
-        if READ_WITH_LINE_RE.match(stripped):
-            violations.append((lineno, "Read with:", raw_line))
+        if not raw_line.startswith("  ") and READ_WITH_LINE_RE.match(stripped):
+            violations.append((lineno, "Read with", raw_line))
             continue
         if READ_WITH_DEFINITIONS_RE.search(stripped):
             violations.append((lineno, "Read-with definitions", raw_line))
@@ -65,11 +68,10 @@ def main() -> int:
     root = Path(args.root).resolve()
     all_violations: list[tuple[str, int, str, str]] = []
 
-    for rel in CH5_ALL:
+    for rel in binding_corpus_scope(root):
         path = root / rel
         if not path.is_file():
-            print(f"Missing required file: {path}", file=sys.stderr)
-            return 1
+            continue
         for lineno, kind, raw_line in audit_file(path):
             all_violations.append((rel, lineno, kind, raw_line))
 
@@ -82,7 +84,7 @@ def main() -> int:
             )
         return 1
 
-    print("PASS: Chapter Three cross-link metadata stays inside Trace/details blocks.")
+    print("PASS: Binding-corpus cross-link metadata stays inside Trace/details blocks.")
     return 0
 
 

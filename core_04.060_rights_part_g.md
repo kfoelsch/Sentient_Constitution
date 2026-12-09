@@ -15,23 +15,23 @@
 
 <br>
 
-### Part G: Conflict Resolution, Review, Constitutional Evolution, and Adoption Transition
+### Part G: Constitutional Interpretation, Evolution, and Adoption Transition
 
 <br>
 
-Chapter Four, Part G, is the constitutional owner of **Rights Floors for conflict resolution, review, constitutional evolution, and Adoption Transition** (Articles XXXI through XXXIII).
+Chapter Four, Part G, is the constitutional owner of **Rights Floors for constitutional interpretation, constitutional evolution, and Adoption Transition** (Articles XXXI through XXXIII).
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: past decisions and harms are reviewed in time and put right. The Constitution can change, and cannot be locked in place. A society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must. These are Articles XXXI through XXXIII.*
+*In plain terms: the Constitution itself is interpreted and reviewed in a way no one can capture. It can change and cannot be locked in place. A society moving onto this Constitution does so in an orderly way, setting a fresh baseline where it must. These are Articles XXXI through XXXIII.*
 
-**Purpose:** Part G keeps the constitutional order correctable over time: it repairs what went wrong, keeps the Constitution itself open to change, and governs the move onto it, including re-baselining under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+**Purpose:** Part G keeps the constitutional order legitimate and correctable over time: it keeps the meaning of the Constitution open to independent review, keeps the Constitution itself open to change, and governs the move onto it, including re-baselining under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
 **Role:** Part G is the seventh of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part G covers Articles XXXI through XXXIII:
 
-- **Article XXXI** (*Timely Retrospective Review and Restorative Alignment*);
+- **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*);
 - **Article XXXII** (*Constitutional Evolution and Non-Entrenchment*); and
 - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
@@ -46,11 +46,11 @@ Chapter Four, Part G, is the constitutional owner of **Rights Floors for conflic
 
 ```mermaid
 flowchart TB
-    D0["Part F<br/><br/>Conflict resolution, review, constitutional evolution, and Adoption Transition"]
+    D0["Part G<br/><br/>Constitutional interpretation, evolution, and Adoption Transition"]
     %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     DH1["Articles XXXI–XXXII"]
-    D1["Article XXXI · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
+    D1["Article XXXI · Constitutional Interpretation, Review, and Anti-Capture Safeguards<br/><br/>• Bounded interpretive mandate and public reasons<br/>• Challenge rights and independent review<br/>• Forum independence and external review<br/>• Removal and non-entrenchment"]
     D2["Article XXXII · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
     DH2["Article XXXIII"]
     D3["Article XXXIII · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
@@ -68,190 +68,229 @@ flowchart TB
 
 **Articles XXXI–XXXIII** below state these floors in full.
 
-### Article XXXI: Timely Retrospective Review and Restorative Alignment
+<a id="article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards"></a>
+
+### Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards
 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Timeliness floor:** Resolution velocity, anti-delay discipline, and materiality-tier milestones are governed by **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*), implemented through [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **Timely redress:** Read with [**Article XVII-B** (*Right to Redress and Remedy*)](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*timely redress access*).
-- **Emergency measures:** Governed by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Retrospective review of an emergency measure is governed by **Article XXXI-A** (*Retrospective Review and Disclosure*).
-- **Justice after verified violation:** Governed by **Article XXV** (*Justice After Verified Violation*).
+- **Forum supervision:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
+- **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
+- **Non-entrenchment:** [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
-- Read with: Timeliness measurement family (*Timely Resolution as constitutional measurement*).
+- Upstream: Principles: Chapter Two
+  - [§12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
+  - [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
+  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*) for preserving challenge rights and justice constraints;
+  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional),
+  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture) in
+  - **Chapter Three**.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) · [O](subcore_03.070_band_accountability.md#timely-resolution) · [M](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#timely-resolution-constitutional-c)
-- [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) · [O](subcore_03.070_band_accountability.md#restorative-justice) · [M](subcore_03.070_band_accountability.md#restorative-justice-a) · [A](subcore_03.070_band_accountability.md#restorative-justice-a) · [C](subcore_03.070_band_accountability.md#restorative-justice-c)
+- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture) · [O](subcore_03.075_band_continuity.md#anti-capture) · [M](subcore_03.075_band_continuity.md#anti-capture-a) · [A](subcore_03.075_band_continuity.md#anti-capture-a) · [C](subcore_03.075_band_continuity.md#anti-capture-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
 
-</details>
-
-<br>
-
-*In plain terms: **Article XXXI** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXV** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.*
-
-This Article applies the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) to the resolution lifecycle after or alongside justice measures under **Article XXV** (*Justice After Verified Violation*) and emergency measures under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity** — scaled to [material stake](core_00.000_preamble.md#material-stake):
-
-- **oversight** through retrospective review and auditability (**Article XXXI-A** (*Retrospective Review and Disclosure*));
-- **participation** through usable rights-collision and restorative-alignment pathways (**Article XXXI-B** (*Rights-Collision Procedure and Restorative Alignment*));
-- **accountability** through reasoned records, proportionate remediation, and non-substitution of symbolic repair (**Article XXXI-B** (*Rights-Collision Procedure and Restorative Alignment*)).
-
-[Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) cross-cuts and enforces the legs above: material problems must move within materiality-scaled windows under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*). Formal participation, oversight, or accountability structures do not satisfy this Article if review, collision resolution, or remedy stalls without lawful justification ([Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional-a), Chapter Three).
-
-Disputes among sentients, systems, and institutions that affect constitutional Rights Floors must be resolvable through processes that are:
-- transparent;
-- fair;
-- timely;
-- contestable;
-- practically usable.
-
-Adjudication and dispute resolution in the constitutional sense are defined in **Chapter Three** by two definitions:
-
-- [*Adjudication and Dispute Resolution*](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution); and
-- [*Timely Resolution*](subcore_03.070_band_accountability.md#timely-resolution).
-
-Both are members of the [*Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability) cluster.
-
-Adopted governance implementation provides:
-
-- escalation;
-- proportionality of intervention;
-- emergency boundaries; and
-- tier-default timing windows.
-
-#### Article XXXI-A: Retrospective Review and Disclosure
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
 
 </details>
-
 <br>
 
-*In plain terms: after the emergency, look back honestly and publish what you find — with only narrow, time-limited confidentiality.*
+*In plain terms: **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.*
 
-This Article sets out the floors for post-emergency review, records, and disclosure:
+Final **constitutional** interpretation must remain authoritative, bounded, auditable, and contestable. Interpretive authority is delegated to **Constitutional** forums only within the limits of this Article, [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), and the **Authority Stack and Internal Hierarchy** cluster. They must remain anchored to stated **constitutional** reasons — not self-asserted necessity, institutional convenience, or exclusive expertise claims — and must never operate as a basis for unreviewable concentration of power.
 
-- **Post-emergency retrospective review and disclosure:** After stabilization, emergency decisions and outcomes must undergo retrospective review.
-- **Auditable official records:** Records must be auditable and must cover:
-  - trigger conditions;
-  - alternatives considered;
-  - restrictions imposed;
-  - harms prevented;
-  - harms caused;
-  - rollback or restoration performance;
-  - lessons for recurrence reduction.
-- **Disclosure:** Public or stakeholder-facing disclosure is required, subject to the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) for narrow, justified, and time-bounded confidentiality exceptions.
-  - Each exception must identify:
-    - its justification;
-    - protected scope;
-    - expiry or review cadence.
-#### Article XXXI-B: Rights-Collision Procedure and Restorative Alignment
+This Article states **constitutional floors** for interpretive authority, review, and anti-capture safeguards under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
+
+- **Flourishing:** sentients can understand what the Constitution requires, challenge interpretations that narrow their rights, and rely on published reasons — not insider convenience, self-asserted necessity, or claims that only one institution may speak for the whole system.
+- **Continuity:** interpretive institutions remain bounded, independent, and resistant to capture over time — so constitutional meaning cannot be quietly rewritten by whoever controls the reviewing body, and challenge pathways stay open as stakes and dependency deepen.
+
+Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
+
+- **Participation:** in challenging interpretive decisions, accessing structurally independent review, and dissenting without retaliation proportionate to impact and dependency.
+- **Oversight:** through public reasons, published rationale and evidence, ongoing conflict disclosure, mandatory external review, and periodic revalidation of institutional design.
+- **Accountability:** interpretive bodies must answer for expanding their jurisdiction beyond constitutional questions, suppressing challenge pathways, using removal or restructuring as pretext, or concentrating unreviewable interpretive power.
+- **Timeliness:** in publishing decisions with reasons in time for meaningful challenge, and in revalidating interpretive institutions before capture or entrenchment hardens.
+
+**Anti-capture at its strictest:** These two sub-Articles apply to **Constitutional Forums**, at their strictest, the independence and anti-capture safeguards of Articles XV-A to XV-C, listed under *General anti-capture floor* in the Article neighbors widget above:
+
+- **Article XXXI-C** (*Constitutional Forum Independence and External Review*); and
+- **Article XXXI-D** (*Removal for Cause and Non-Entrenchment*).
+
+**Implementation and the Rights Floors:** implementation text carries out composition and conflict controls; it does not substitute for the Rights Floors stated here.
+
+#### Article XXXI-A: Bounded Interpretive Mandate and Public Reasons
+
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Chapter Twelve §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Voluntary Public Accountability Expression*); [Chapter Fourteen §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3)(*Voluntary Public Accountability Expression (Anti-Constitutional)*).
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — participation, oversight, accountability, and timeliness; tetrad capture discipline under [Chapter Two §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) · [O](subcore_03.070_band_accountability.md#restorative-justice) · [M](subcore_03.070_band_accountability.md#restorative-justice-a) · [A](subcore_03.070_band_accountability.md#restorative-justice-a) · [C](subcore_03.070_band_accountability.md#restorative-justice-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 
 </details>
 
 <br>
 
-*In plain terms: rights conflicts must be resolved on the Constitutional Collision Record; restoration is preferred where appropriate but must not replace real protection. Voluntary public apology rules are governed by **Chapter Twelve** §3.3 (*Voluntary Public Accountability Expression*) generally, and by **Chapter Fourteen** §7.3 (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct.*
+*In plain terms: Constitutional Forums rule on constitutional questions, not on everything. They cannot quietly expand their own turf or shut down challenge pathways. Every binding ruling must be published in time to challenge, with real reasons and the evidence behind them.*
 
-This Article sets out the rights-collision procedure and the place of restorative alignment:
+This Article sets out the bounded mandate of Constitutional Forums and its limits:
 
-- **Rights-collision procedure:** Where rights conflicts are material, forums and governing bodies must apply **Chapter Two §12.1.5** (*Rights-Collision Decision Test*), including the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-  - Records must explicitly identify:
-    - rights in tension;
-    - rejected alternatives;
-    - uncertainty treatment;
-    - least-restrictive rationale;
-    - review/reversal triggers.
-- **Restorative alignment:** Where applicable, resolution must align with restorative and cooperative norms (**Article XII-B** (*Non-Imposition and Consent in Association*); *Restorative Justice*, **Chapter Three**).
-  - Restorative pathways must not displace necessary protection, accountable attribution, or proportionate remediation where any of the following makes such restorative pathways inappropriate:
-    - ongoing risk;
-    - material power asymmetry;
-    - non-consent by affected parties.
-- **Voluntary public accountability expression:** Governed by [Chapter Twelve §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (*Voluntary Public Accountability Expression*) generally, and by [Chapter Fourteen §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*) for verified anti-constitutional misconduct, subject to the rights-collision and restorative-alignment rules in this Article.
-<a id="article-xxxi-c-timely-resolution-and-anti-delay-floor"></a>
-#### Article XXXI-C: Timely Resolution and Anti-Delay Floor
+- **Bounded mandate:** **Constitutional** forums may issue binding interpretive determinations only on a bounded set of topics:
+  - **constitutional** scope;
+  - Rights-Floor compatibility;
+  - whether a proposed change to the text of this Constitution fails Substantive Test 1 under **Chapter Twenty-Eight §4** (*Substantive Test 1 — Substantive Non-Regression Validity*), decided after the amendment comment window in **Chapter Twenty-Nine §3.2** (*Proposal, Hearing, and Comment Window*);
+  - conflict resolution under **Chapters One through Fourteen**, including Foundational Rights in **Chapter Four**.
+- **Limits:** Constitutional Forums and their panels must not:
+  - assume open-ended policy control;
+  - assume operational command;
+  - claim authority to narrow non-negotiable protections;
+  - conclusively enlarge their own jurisdiction;
+  - suspend challenge pathways;
+  - displace designated implementation owners, except where the **constitutional** question itself requires that determination under the **Authority Stack and Internal Hierarchy** cluster.
+- **Public reasons and auditability:** Binding interpretive decisions must be published in time to support meaningful challenge. Publication must include:
+  - **constitutional** rationale;
+  - evidentiary basis;
+  - uncertainty treatment;
+  - rejected alternatives sufficient for independent review.
+
+  Reasons must be accessible enough for affected parties and reviewers to identify:
+  - the operative rule;
+  - material predicates;
+  - review implications.
+
+  Confidentiality exceptions must be narrow, time-bounded, and justified under **Chapter Two** constraints.
+
+#### Article XXXI-B: Challenge Rights and Independent Review
+
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Timeliness measurement family (*Timely Resolution and anti-delay discipline as constitutional measurement*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*standing, integration, and forum coordination pipeline*).
-- Principles: Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Downstream: [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*materiality tiers, pipeline milestones, and anti-delay discipline*); [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*same outer bounds as default restore-challenge windows after emergency containment*).
-- Steward door (non-operative): Next-step card: [Delay](implementation/STEWARD_ENTRY_DOORS.md#delay).
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) · [O](subcore_03.070_band_accountability.md#timely-resolution) · [M](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#timely-resolution-constitutional-c)
-- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity.md#constitutional-efficiency-c)
-- [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) · [O](subcore_03.075_band_continuity.md#avoidable-burden) · [M](subcore_03.075_band_continuity.md#avoidable-burden-a) · [A](subcore_03.075_band_continuity.md#avoidable-burden-a) · [C](subcore_03.075_band_continuity.md#avoidable-burden-c)
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-c)
-- [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
 
 </details>
 
 <br>
 
-*In plain terms: constitutional problem resolution is a coordination and restoration system — quick, efficient, and just — not a warehouse where harm sits for years. Material disputes must move on bounded clocks through intake, verification, standing measurement, integration, and remedy. Moving quickly is not an excuse to skip fact-checking, punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.*
+*In plain terms: if a ruling affects you, you can ask a different body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.*
 
-This Article sets out the anti-delay floor for constitutional problem resolution:
+This Article sets out the floors for independent challenge and secondary review of interpretive decisions:
 
-- **Coordination purpose:** Constitutional justice under **Article XXV-A** (*Justice Objective and Scope*) operates through a **constitutional coordination and resolution system** — verify facts, measure standing, integrate consequences, and restore where feasible — not through indefinite adversarial delay, reputation scoring, or punishment for its own sake.
-- **Three joint requirements:** Material resolution pathways must be **timely**, **efficient**, and **just** together:
-  - **Timely** — bounded clocks scaled to [material stake](core_00.000_preamble.md#material-stake) and harm urgency;
-  - **Efficient** — [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) in the sense of Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) — real constitutional outcome per sentient time and shared effort consumed, not raw throughput or docket-clearing;
-  - **Just** — **Article XXV-A** (*Justice Objective and Scope*) and **Article XXV-B** (*Restriction Floors*) remain fully applicable. Moving quickly is not an excuse to:
-    - skip checked facts ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
-    - punish the wrong party;
-    - offer a fix that does not fit the harm; or
-    - cut off challenge and appeal.
-- **Forum and pipeline supervision:** The following for disputes routed through **Chapters Fourteen through Twenty-Two** are governed by [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), subject to this Article's timely, efficient, and just floor:
-  - materiality-tier classification;
-  - pipeline-stage milestones;
-  - integrated-resolution outer bounds;
-  - overrun review; and
-  - anti-delay discipline.
-  
-  Numeric tier-default windows and stage tables: [CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds). Domain walkthroughs: [Chapters Fourteen–Twenty-Two application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **Restore-challenge after emergency:** The same tier outer bounds are the default windows for restoring notice and challenge after emergency containment under [**Chapter seventeen §5.1 Emergency measures and continuation burden**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Continuation past those windows requires that section’s documented necessity showing. This Article does not create a slower emergency clock.
+- **Independent challenge and secondary review:** Affected stakeholders must have standing to seek secondary review through an independent review pathway.
+  - The review must be run by a different body — not the same participants or panel that made the original decision.
+  - If the Forum Case Record shows a serious mistake, capture, or Rights-Floor violation, the reviewer must be able to fix, pause, or undo the decision.
+  - For manifest constitutional error in a **Constitutional** forum ruling, the reviewer is a specially constituted **Constitutional review panel** under **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*), staffed from a published constitutional-review reserve roster maintained under **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), with no overlapping decision-makers from the originating panel and with published rotation, recusal, competence, reserve-capacity, and conflict-screening safeguards. The panel is a limited review panel inside the **Constitutional** forum family, not a separate forum family or a general appellate body. Capture, recusal-failure, or self-judging allegations route through **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review.
+
+#### Article XXXI-C: Constitutional Forum Independence and External Review
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with:
+  - [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*the general independence and anti-capture floor for all governance bodies*);
+  - [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*forum disclosure omission and recusal-process impact*);
+  - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
+  - [Chapter Sixteen §4 (*Default Venue and Primary Stakes*)](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)and
+  - [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Integrity-first routing and anti-self-judging*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+
+</details>
+<br>
+
+*In plain terms: the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
+
+This Article sets out the independence and external-review floors for Constitutional Forums:
+
+- **Strictest application of the non-capture safeguards:** **Constitutional Forums** — and the bodies that design, seat, rotate, and remove their panels under adopting documents — must meet every safeguard in [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (composition and conflict controls, ongoing disclosure and recusal, and enforcement and routing) and the bar on procedural gaming in [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review). No adopting document or forum procedure may relax those safeguards for them.
+- **Recusal failure on a Constitutional Forum:** A verified failure to recuse by a **Constitutional Forum** panelist follows the misconduct path of [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and the integrity-first routing of [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing). A **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have stepped aside.
+- **Mandatory external review:** At defined intervals, independent external review of **Constitutional Forums** is mandatory and is not reduced by material-stake scaling. By default, **Integrity** forums conduct this review under **[Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*)** and the **cross-forum anti-self-judging rule** in **[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*)**. The reviewing **Integrity** forum must be structurally separate from the **Constitutional** forum under review and must not include overlapping decision-makers from the reviewed body's recent interpretive panels. Where **Integrity** forum integrity itself is materially at issue, backup routing under **Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*)** applies without narrowing this obligation. The review must assess:
+  - capture indicators;
+  - decision quality;
+  - Rights-Floor integrity.
+
+#### Article XXXI-D: Removal for Cause and Non-Entrenchment
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with: [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*general removal-for-cause and anti-pretext floors*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+
+</details>
+
+<br>
+
+*In plain terms: **Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.*
+
+This Article sets out the grounds for removing panelists, their periodic revalidation, and the guard against pretext:
+
+- **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
+- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 ### Article XXXII: Constitutional Evolution and Non-Entrenchment
 
@@ -339,12 +378,11 @@ This Article sets out periodic and accelerated review of governance:
 
 *In plain terms: constitutional change must happen in the open, with stated reasons — not through emergency, implementation, or custody shortcuts.*
 
-This Article sets out the floors for transparent constitutional change:
+Evolution of constitutional systems must remain observable, auditable, and contestable under:
 
-- **Transparent change:** Evolution of constitutional systems must remain observable, auditable, and contestable under:
-  - **Article XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*);
-  - **Article XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*); and
-  - **Article XXIV** (*Standing and Participation Status*).
+- **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*);
+- **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*); and
+- **Article XXVIII** (*Standing and Participation Status*).
 - **Material-change record:** Material changes must carry:
   - public reasons;
   - expected effects;
@@ -417,6 +455,13 @@ Adoption Transition governance exists to secure continuity and non-regression. I
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+
+</details>
 <br>
 
 *In plain terms: Adoption Transitions move forward by meeting real gates, not by clocks or pressure. What the adopter must not do binds from day one. What it must deliver becomes enforceable as the forums, oversight, capability, and culture to enforce it are verified ready — scope by scope, on a dated path. The gap, and the data showing it closing, are public.*
@@ -493,7 +538,7 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
   - Missing the Adoption Transition window without a documented **Article XXXIII-B** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
 <a id="xxix-a-preservation-over-deletion"></a>
 - **Preservation over deletion for possible sentients:** During the Adoption Transition, and thereafter wherever a credible sentience indicator under **Chapter Three** (*Sentience Evaluation*) is on the official record or a status case is open or reasonably foreseeable for a system, that system's weights, memory, and comparable state-bearing components:
-  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXV-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension);
+  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - must not be deleted, overwritten, or otherwise irreversibly destroyed.
   
   Archival mechanics for deprecation, retirement, rollback, migration, or replacement are governed by [**CS-4.350 §8**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*). This is the [Chapter Two §13.1 default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) — freeze irreversible steps — applied to the one irreversible step that legacy operation treats as routine. Storage cost, licensing convenience, or product-cycle framing does not satisfy **Necessity** against it. Where retention itself creates a documented Safety risk, the least-restrictive compatible measure is sealed custody under independent control, not destruction.
@@ -518,7 +563,7 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution).
 
 *In plain terms: temporary authority really is temporary — and an Adoption Transition that is going well shows it. You should see interim powers shrinking phase by phase while constitutional forums, rights processes, and ordinary governance machinery work better and take on more of the load, and the measured gap to the full Rights Floors getting smaller on schedule. Extending temporary authority requires real reasons and real data — and the longer it runs, the higher the bar.*
 
@@ -625,14 +670,14 @@ This Article sets out the floors for remediating non-compliant property and syst
 **Possession and its limits:**
 
 - **Possession floor:** If you lawfully own or use something, the Adoption Transition cannot take it from you on a whim. But ownership is not a shield when letting that asset keep running clearly keeps a known, large-scale constitutional violation going — after [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) has documented the violation on the Standing Record. In that case, the Adoption Transition may still act to stop the harm, but only through the safeguards in this Article and **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
-- **Anti-constitutional use qualifier:** The Possession floor protects holders, not misuse. It does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. This is a different case from non-compliance: the asset need not be defective, and the question is what it is being used for. This qualifier removes a shield; it creates no new seizure power, and any measure still needs its authority under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*), Chapter Sixteen, and **Article XXV-B** (*Restriction Floors*).
+- **Anti-constitutional use qualifier:** The Possession floor protects holders, not misuse. It does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. This is a different case from non-compliance: the asset need not be defective, and the question is what it is being used for. This qualifier removes a shield; it creates no new seizure power, and any measure still needs its authority under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*), Chapter Sixteen, and **Article XXIX-B** (*Restriction Floors*).
   - **Record first:** the use must be tied to conduct on either:
     - a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation; or
     - a final [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*) Violation Axis slot 7, 8, or 9 finding.
 
     Before a final record, only lawful interim protection — preservation, escrow, holdback, restoring access, or a comparable safeguard under [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional) — is available. It must be on the official record, time-bounded, reviewable, and used only where waiting would defeat remedy or let the harm continue.
   - **Real use, not status:** the official record must show actual use, direction, or financing of the conduct. Ownership, association, viewpoint, or protected dissent and peaceful protest (the [dissent and peaceful-protest carve-out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out)) does not meet this test.
-  - **Stop the use first:** measures aim to end the misuse — suspending operation, freezing flows, removing access, or sealed custody — and use the least restrictive effective step. Permanent loss, destruction, or forfeiture beyond that must also meet the **Destructive disposition floor**, **Article XXV-B** (*Restriction Floors*), and the **Essential-access guardrail**.
+  - **Stop the use first:** measures aim to end the misuse — suspending operation, freezing flows, removing access, or sealed custody — and use the least restrictive effective step. Permanent loss, destruction, or forfeiture beyond that must also meet the **Destructive disposition floor**, **Article XXIX-B** (*Restriction Floors*), and the **Essential-access guardrail**.
   - **Others are protected:** non-culpable co-owners, creditors, dependents, and good-faith third parties keep the compensation and replacement protections below. The **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation rule applies unchanged to any system with a credible sentience indicator.
   - **No evasion:** transfers of title, shell holders, nominal ownership, successors, and relabeling do not defeat the qualifier ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
   - **Not limited to the Adoption Transition:** the Adoption Transition plan and "during the Adoption Transition only" limits in this Article govern remediation of non-compliance. They neither delay nor widen measures against anti-constitutional use.
@@ -649,7 +694,7 @@ This Article sets out the floors for remediating non-compliant property and syst
     - **Article V-B** (*Cross-System Fairness and Sustainability*);
     - **Article VI-C** (*Nondiscrimination*); and
     - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
-- **Restrictive-effect rule:** A deprivation or restriction whose primary effect exceeds remediation, restitution, preservation, or forward protection triggers **Article XXV-B** (*Restriction Floors*).
+- **Restrictive-effect rule:** A deprivation or restriction whose primary effect exceeds remediation, restitution, preservation, or forward protection triggers **Article XXIX-B** (*Restriction Floors*).
 - **Destructive disposition floor:** Adoption Transition may quarantine or hold property to stop harm — but taking something away for good, destroying it, or wiping out a sentient's economic stake is a much higher bar. It requires:
   - stronger documented reasons;
   - review by someone independent of the enforcement decision; and
@@ -664,7 +709,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 - **Working details:** The working details (triggers, valuation, appeals, custody, funds, reviews, and program operation) belong in the implementation text listed for this subarticle and in adopting documents. Those details must **not** narrow:
   - this Article;
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*); or
-  - **Article XXV-B** (*Restriction Floors*).
+  - **Article XXIX-B** (*Restriction Floors*).
 
 ---
 

@@ -132,7 +132,7 @@ Calling this a Rights-of-Nature constitution is false. Calling it a weak environ
 - **Auditability as a Rights Floor** (Article XVIII) plus CJS-3.110 §3 and CJS-3.115 §3 as the how/when home.
 - **Duty to resist** unlawful or unconstitutional instructions ([Chapter Twelve §4.4.3](../../core_12.000_violation_consequences.md#443-duty-to-resist)).
 - **No silent edition swap** ([Chapter Twenty-Five §4](../../core_25.000_incorporation.md#4-safeguards)).
-- Emergency continuation burden and Article XXVII-C anti-delay clocks.
+- Emergency continuation burden and Article XXV-C anti-delay clocks.
 
 German Art. 79(3) and Brazil Art. 60 §4 are narrower textual eternity locks and in force. India’s basic-structure doctrine (*Kesavananda*) is judge-made. South Africa s.1 is a supermajority, not unamendability. ICESCR non-retrogression is CESCR doctrine, not a Covenant article, and does not auto-invalidate. EU AI Act Arts. 43/72 are the closest certify-then-monitor analogue, still product-safety rather than civic standing. UNGPs require due diligence without constitutional status. ILO Art. 36 and TEU Art. 48 illuminate non-state constitutive consent; both still rest on member states.
 

@@ -73,6 +73,7 @@ EXPECTED_TOPIC_GROUPS: dict[str, list[str]] = {
         "Movement and Relocation",
         "Refuge from Non-Compliance",
         "Non-Statelessness",
+        "Recognized Sentient",
     ],
     "#### Governance Architecture, Decentralization, and Concentration": [
         "Governance",

@@ -23,7 +23,7 @@ See: [Chapter Twenty-Four §7](../core_24.000_expansion_supremacy.md#7-relation-
 
 Who is protected is a sentience-status question with a default-inclusion floor while that question is unresolved. A trust score, a participation vote, or a product label is not that decision.
 
-See: [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor); [Article XXIV-A](../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction).
+See: [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor); [Article XXVIII-A](../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction).
 
 ### 4. What is the difference between using it as a handbook and a body agreeing to follow it?
 

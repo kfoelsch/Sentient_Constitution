@@ -289,7 +289,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 
 | Field | Pointer |
 |---|---|
-| **Owner text** | [Article XXVIII-A](../core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right) |
+| **Owner text** | [Article XX-A](../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) |
 | **Next step** | Point at the existing card or the named home now. Do not send the reader on a scavenger hunt. |
 | **Next-step class** | `point_to_named_home_or_existing_card` |
 
@@ -336,7 +336,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 
 | Field | Pointer |
 |---|---|
-| **Owner text** | [Article XXXI-C](../core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) |
+| **Owner text** | [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) |
 | **Next step** | Apply the Chapter Twenty-Three §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window. |
 | **Next-step class** | `apply_tier_clock_then_existing_card` |
 
@@ -364,4 +364,4 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 
 **Status:** Process support — **not** binding. This index **cannot narrow core text**. Machine-readable file: [`steward_owner_clock_index.json`](steward_owner_clock_index.json) (schema: [`schemas/steward_owner_clock_index.schema.json`](schemas/steward_owner_clock_index.schema.json)). Pinned to the same corpus edition as these pointers.
 
-Numeric home for published tier outer bounds remains [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) / [Article XXXI-C](../core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor). Emergency restore-challenge **reuses** those bounds ([Chapter Seventeen §5.1 Emergency measures and continuation burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); it does not create a slower clock.
+Numeric home for published tier outer bounds remains [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) / [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor). Emergency restore-challenge **reuses** those bounds ([Chapter Seventeen §5.1 Emergency measures and continuation burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); it does not create a slower clock.

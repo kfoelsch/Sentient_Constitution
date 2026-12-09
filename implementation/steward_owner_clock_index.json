@@ -20,14 +20,14 @@
   },
   "clock_families": {
     "article_xxvi_c_tier_outer_bounds": {
-      "label": "Article XXXI-C / Chapter Twenty-Three §5 tier outer bounds",
+      "label": "Article XXX-C / Chapter Twenty-Three §5 tier outer bounds",
       "numeric_home": {
         "label": "Chapter Seventeen §5",
         "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
       },
       "rights_floor": {
-        "label": "Article XXXI-C",
-        "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+        "label": "Article XXX-C",
+        "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
       },
       "emergency_reuse": {
         "label": "Chapter Seventeen §5.1 restore-challenge windows",
@@ -242,8 +242,8 @@
             "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
           },
           {
-            "label": "Article XXXI-C",
-            "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+            "label": "Article XXX-C",
+            "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
           }
         ]
       },
@@ -495,8 +495,8 @@
           "href": "core_02.030_constitutional_interpretation.md#143-ambiguity-resolution"
         },
         {
-          "label": "Article XXX",
-          "href": "core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards"
+          "label": "Article XXXI",
+          "href": "core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards"
         }
       ],
       "conflict_rule": "Value and rights collisions in operation use §6, not an invented article-to-article override. Interpreters must not resolve ambiguity by Abstract Strictness or by contracting Chapter Four except where Chapter Two expressly permits.",
@@ -521,8 +521,8 @@
       "fact_pattern": "An affected sentient or a tired steward cannot find the home. Specialist-only surfaces or hop count are being used as the next step.",
       "owners": [
         {
-          "label": "Article XXVIII-A",
-          "href": "core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right"
+          "label": "Article XX-A",
+          "href": "core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right"
         },
         {
           "label": "Chapter Two §15.1 Distributed Understanding",
@@ -625,8 +625,8 @@
       "fact_pattern": "A dispute, correction, or repair is still pending while harm continues. Operators add process, hop count, or more adopted implementation text reading, or treat a met throughput target as timely.",
       "owners": [
         {
-          "label": "Article XXXI-C",
-          "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+          "label": "Article XXX-C",
+          "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
         },
         {
           "label": "Chapter Seventeen §5",
@@ -649,8 +649,8 @@
             "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
           },
           {
-            "label": "Article XXXI-C",
-            "href": "core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor"
+            "label": "Article XXX-C",
+            "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
           }
         ]
       },

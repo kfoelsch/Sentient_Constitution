@@ -40,7 +40,7 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
   - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
 - Chapter Four Articles:
-  - [Article XXIV-C](core_04.050_rights_part_f.md#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+  - [Article XXVIII-C](core_04.050_rights_part_f.md#article-xxviii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 <a id="3-currentness-calculation"></a>
 ### 3. Currentness Calculation
@@ -233,7 +233,7 @@ The integration record must say, in plain view, for each clearance result:
   - The license or clearance is checked the moment it is claimed or an act under it is performed: that it is in force and covers the act.
   - A learner may act under a supervisor who holds the license or clearance.
   - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
-  - A decision runs on the [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+  - A decision runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
   - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it (*Reviewed regularly* above). The review results are published.
 
 **Safeguards:**

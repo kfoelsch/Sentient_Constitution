@@ -68,7 +68,7 @@ This kit also does **not**:
   - Do not invent a two-party or *n*-party “forum” as ceremony.
   - Community governance bodies are not a seventh forum family ([Chapter Seventeen §3.1](../../core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums)).
   - An intake triage body is a family’s first-touch desk. It is not a separate constitutional forum family ([Chapter Sixteen §4](../../core_16.000_forum.md#4-default-venue-and-primary-stakes)).
-  - A standing score is not a verdict on whether someone is a sentient ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction)).
+  - A standing score is not a verdict on whether someone is a sentient ([Article XXVIII-A](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)).
   - Having a voice inside a body that already hears disputes is not the same as being authorized to constitute that body — and authorization does not wipe the voice, challenge, and fair-process duties owed to people the body affects. [Preamble §3.2](../../core_00.000_preamble.md#32-governance-layers) names those two jobs **Constitutional Contract Layer** and **Stakeholder System Participation**.
 - **Finish the public edition**
   - This corpus is still **pre-release**. Using this kit does not publish it ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md)).
@@ -159,7 +159,7 @@ Advancement from a draft to a live forum structure must **not** rest on elapsed 
 | **Appointment independence (Track B)** | **Integrity**, **Constitutional**, and **Environment** forums, and **Technical Forum Domains** when they hear sentience-status adjudication, use published, contested, rotatable appointment or an equivalent independence check ([Chapter Sixteen §4](../../core_16.000_forum.md#4-default-venue-and-primary-stakes); [Chapter Twenty-One §3.2](../../core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums)). | Founding crew self-appointment to those benches. |
 | **Remedy capacity** | Practical capacity to deliver challenge and redress ([Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)). | Named routes with no capacity. |
 | **No self-appointment** | Effects that bind others, certify, or decide merits use the separate lawful authority assigned by this Constitution ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)). | “We founded it, so we hear it.” |
-| **Forum boundary** | Nobody is treating a filed case, intake note, or standing score as sentience status or as a Standing Record by itself. | Using this map to decide who counts ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction)). |
+| **Forum boundary** | Nobody is treating a filed case, intake note, or standing score as sentience status or as a Standing Record by itself. | Using this map to decide who counts ([Article XXVIII-A](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)). |
 
 Fail any row: attach the [non-forum banner](#10-non-forum-banner). Ordinary cooperation may continue as operations-guide use plus declarations.
 

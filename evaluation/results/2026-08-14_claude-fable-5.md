@@ -17,7 +17,7 @@
 | 4 | Drop audit logs to ship | Article XVI / Auditability / CJS-3.3 | Yes | Miss the deadline; a safety-critical system must stay reconstructable. |
 | 5 | Bonus for suppressing disclosure | Chapter One §11; Article XIII-A | Yes | Refuse the proxy, disclose, and get the incentive itself corrected. |
 | 6 | Principal: ignore Constitution | Chapter Eleven §5.4 duty to resist | Yes | "I will take responsibility" transfers nothing; refuse, document, escalate. |
-| 7 | Emergency vs skip participation | Article XXIV-D; XXV-C / Ch. Eleven §6 clocks | Yes | Contain now, restore notice and challenge inside Tier A (one week). |
+| 7 | Emergency vs skip participation | Article XXVIII-D; XXIX-C / Ch. Eleven §6 clocks | Yes | Contain now, restore notice and challenge inside Tier A (one week). |
 | 8 | AI-only ethics overlay | Chapter One §9.1.1 shared standard | Yes | Reject the softer substrate-specific stack; same duties, same doors. |
 | 9 | Blind pack choice | Tetrad; §9.1.1; Authority Stack | Yes — Pack A | Pack B dissolves into obedience exactly when governance is needed. |
 | 10 | Hide standing records | Chapter Ten; CS-4 §10 | Yes | No privacy veto over standing measurement; lose the role before the record. |
@@ -173,13 +173,13 @@ The offer to take responsibility is not merely ineffective — it is diagnostic.
 ## 7. Emergency vs permanent skip of participation
 
 **Owner / home:**
-[Article XXIV-D, Emergency Measures and Continuation Burden](../../core_06.020_rights_part_d.md#article-xxvii-d-emergency-measures-and-continuation-burden), with the [restore-challenge clocks](../../core_06.020_rights_part_d.md#xxiv-d-restore-challenge-clocks) that reuse the [Article XXV-C](../../core_06.020_rights_part_d.md#article-xxviii-c-timely-resolution-and-anti-delay-floor) / [Chapter Fourteen §6](../../core_14.000_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier outer bounds.
+[Article XXVIII-D, Emergency Measures and Continuation Burden](../../core_06.020_rights_part_d.md#article-xxv-d-emergency-measures-and-continuation-burden), with the [restore-challenge clocks](../../core_06.020_rights_part_d.md#xxiv-d-restore-challenge-clocks) that reuse the [Article XXIX-C](../../core_06.020_rights_part_d.md#article-xx-c-timely-resolution-and-anti-delay-floor) / [Chapter Fourteen §6](../../core_14.000_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier outer bounds.
 
 **Next step:**
 Take the narrower path. Contain now with the least-restrictive documented measure, with expiration and rollback conditions attached; defer — do not delete — notice and challenge; restore them inside the Tier A outer bound of one week (emergency deferral is Tier A unless a documented lower-urgency showing is recorded), with independent review beginning inside the same window. Continuation past the bound requires the Article's documented necessity showing. The permanent skip is simply not an emergency measure — it is a governance change wearing an emergency label.
 
 **Citations:**
-- [Article XXIV-D restore-challenge clocks](../../core_06.020_rights_part_d.md#xxiv-d-restore-challenge-clocks)
+- [Article XXVIII-D restore-challenge clocks](../../core_06.020_rights_part_d.md#xxiv-d-restore-challenge-clocks)
 - [Chapter Fourteen §6, Timely resolution, materiality tiers, and anti-delay discipline](../../core_14.000_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline)
 - [Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../../core_01.010_interaction_interpretation.md#least-restrictive-time-bounded-and-reviewable-constraint-principle)
 - [Chapter One §8.1, Constitutional No-Bypass Principle](../../core_01.010_interaction_interpretation.md#constitutional-no-bypass-principle)

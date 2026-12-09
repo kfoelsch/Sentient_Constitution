@@ -108,7 +108,7 @@
     },
     {
       "file": "core_04.030_rights_part_d.md",
-      "heading": "Article XXI-D: Innovation Reward, Disclosure, and Anti-Enclosure",
+      "heading": "Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure",
       "owners": [
         "CI-4.265"
       ]
@@ -152,14 +152,14 @@
     },
     {
       "file": "core_04.030_rights_part_d.md",
-      "heading": "Article XXI-A: Sandboxed Scope",
+      "heading": "Article XXIII-A: Sandboxed Scope",
       "owners": [
         "CS-4.345"
       ]
     },
     {
-      "file": "core_04.050_rights_part_f.md",
-      "heading": "Article XXIX: Root Cause Analysis and Adaptive Response",
+      "file": "core_04.030_rights_part_d.md",
+      "heading": "Article XXI: Root Cause Analysis and Adaptive Response",
       "owners": [
         "CS-4.325",
         "CS-4.345"
@@ -240,7 +240,7 @@
     },
     {
       "file": "core_04.030_rights_part_d.md",
-      "heading": "Article XX-A: Info-Sphere Plurality and Anti-Monopoly",
+      "heading": "Article XXII-A: Info-Sphere Plurality and Anti-Monopoly",
       "owners": [
         "CS-8.305"
       ],
@@ -248,7 +248,7 @@
     },
     {
       "file": "core_04.040_rights_part_e.md",
-      "heading": "Article XXII-B: Autonomous Lethal Systems and Autonomous Coercion Tools",
+      "heading": "Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools",
       "owners": [
         "CS-8.305"
       ],
@@ -265,7 +265,7 @@
     },
     {
       "file": "core_04.030_rights_part_d.md",
-      "heading": "Article XXI: Innovation, Experimentation, and Creative Freedom",
+      "heading": "Article XXIII: Innovation, Experimentation, and Creative Freedom",
       "owners": [
         "CS-4.345",
         "CS-8.305"
@@ -437,8 +437,8 @@
       "why": "Conflict integrity (Chapter Six), integrity assurance (the joint implementation corpus), and forum panel integrity (the forum files) carry out these boundaries."
     },
     {
-      "file": "core_04.050_rights_part_f.md",
-      "heading": "Article XXX: Constitutional Interpretation, Review, and Anti-Capture Safeguards",
+      "file": "core_04.060_rights_part_g.md",
+      "heading": "Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards",
       "owners": [
         "CI-6.210",
         "CI-21.205"
@@ -446,8 +446,8 @@
       "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty-One) carry out the composition and conflict controls."
     },
     {
-      "file": "core_04.050_rights_part_f.md",
-      "heading": "Article XXX-C: Constitutional Forum Independence and External Review",
+      "file": "core_04.060_rights_part_g.md",
+      "heading": "Article XXXI-C: Constitutional Forum Independence and External Review",
       "owners": [
         "CI-6.210",
         "CI-21.205"
@@ -496,7 +496,7 @@
     },
     {
       "file": "core_04.030_rights_part_d.md",
-      "heading": "Article XX: Info-Sphere Integrity",
+      "heading": "Article XXII: Info-Sphere Integrity",
       "owners": [
         "CI-4.270",
         "CS-8.305"
@@ -504,10 +504,74 @@
       "why": "System classification machinery sits in Chapter Eight's systems file."
     },
     {
-      "file": "core_04.050_rights_part_f.md",
-      "heading": "Article XXVIII: Comprehensibility and Complexity Stewardship",
+      "file": "core_04.030_rights_part_d.md",
+      "heading": "Article XX: Comprehensibility and Complexity Stewardship",
       "owners": [
         "CS-4.315"
+      ]
+    },
+    {
+      "file": "core_04.000_rights_part_a.md",
+      "heading": "Article III: Survival and Essential Access",
+      "owners": [
+        "CI-4.210",
+        "CI-4.215",
+        "CI-8.210"
+      ],
+      "why": "CI-8.210 carries classification-linked institutional obligations for survival-access fiscal orientation alongside Chapter Four's CI-4.210 and CI-4.215."
+    },
+    {
+      "file": "core_04.010_rights_part_b.md",
+      "heading": "Article VI-D: Accessibility",
+      "owners": [
+        "CI-4.205",
+        "CI-4.220"
+      ]
+    },
+    {
+      "file": "core_04.010_rights_part_b.md",
+      "heading": "Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation",
+      "owners": [
+        "CI-4.240",
+        "CS-8.305"
+      ],
+      "why": "CS-8.305 carries system classification machinery for platforms arranging these services alongside CI-4.240."
+    },
+    {
+      "file": "core_04.030_rights_part_d.md",
+      "heading": "Article XX-B: Complexity Audit and Modularity Requirements",
+      "owners": [
+        "CS-4.315"
+      ]
+    },
+    {
+      "file": "core_04.050_rights_part_f.md",
+      "heading": "Article XXX-C: Timely Resolution and Anti-Delay Floor",
+      "owners": [
+        "CF-16.445 §5.1"
+      ],
+      "why": "Numeric tier-default windows and stage tables live in Chapter Sixteen's forum performance file."
+    },
+    {
+      "file": "core_04.060_rights_part_g.md",
+      "heading": "Article XXXIII-A: Phased Adoption and Rights-Floor Continuity",
+      "owners": [
+        "CI-4.275",
+        "CS-4.350"
+      ]
+    },
+    {
+      "file": "core_04.060_rights_part_g.md",
+      "heading": "Article XXXIII-B: Adoption Transition Authority Limits and Reauthorization",
+      "owners": [
+        "CI-4.275"
+      ]
+    },
+    {
+      "file": "core_04.040_rights_part_e.md",
+      "heading": "Article XXV-D: Recognition Responsibility, Interim Continuity, and Restricted Status",
+      "owners": [
+        "CI-4.275 §6"
       ]
     }
   ]

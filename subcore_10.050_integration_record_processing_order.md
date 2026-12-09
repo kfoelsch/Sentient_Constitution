@@ -39,7 +39,7 @@ The guarantees of Chapter Ten depend on the order in which the steps run and on 
 - Chapter Two principles:
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:
-  - [Article XXIV-C](core_04.050_rights_part_f.md#article-xxiv-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+  - [Article XXVIII-C](core_04.050_rights_part_f.md#article-xxviii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 <a id="3-contents-of-the-standing-records-used"></a>
 ### 3. Contents of the Standing Records Used

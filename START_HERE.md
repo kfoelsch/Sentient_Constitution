@@ -73,7 +73,7 @@ Same list as [FIT_SITUATIONS.md §5](implementation/adoption/FIT_SITUATIONS.md#5
 - Two chat partners, or a markdown working group, claiming adoption or calling themselves the oversight body ([Chapter Two §16.4](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)).
 - Binding host products, vendors, or platforms the crew does not control.
 - An AI-only rulebook ([§16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)), or exempting humans from the costly cases ([§16.2](core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure)).
-- Treating a participation vote, token vote, or standing score as authorization, or as a finding about sentience ([Preamble §3.2](core_00.000_preamble.md#32-governance-layers); [Article XXIV-A](core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction)).
+- Treating a participation vote, token vote, or standing score as authorization, or as a finding about sentience ([Preamble §3.2](core_00.000_preamble.md#32-governance-layers); [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)).
 - Staffing Chapter Sixteen review forums from the cooperating crew and calling that independent review ([FORUM_FOUNDATION_KIT.md](implementation/adoption/FORUM_FOUNDATION_KIT.md)).
 
 If any "cannot bind" row in the first-adopter kit's [scope honesty](implementation/adoption/FIRST_ADOPTER_KIT.md#3-scope-honesty) block describes your situation, do not claim Chapter Twenty-Nine adoption.

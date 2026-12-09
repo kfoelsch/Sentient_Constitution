@@ -37,7 +37,7 @@ See: [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-sile
 - **Today:** “Read the corpus first” is the next step.
 - **With this Constitution:** Complexity and specialist-only surfaces must not be the way the path is closed.
 
-See: [Article XXVIII](../../../core_04.050_rights_part_f.md#article-xxviii-comprehensibility-and-complexity-stewardship); [Comprehensibility](../../STEWARD_ENTRY_DOORS.md#comprehensibility).
+See: [Article XX](../../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship); [Comprehensibility](../../STEWARD_ENTRY_DOORS.md#comprehensibility).
 
 ## What to open next
 

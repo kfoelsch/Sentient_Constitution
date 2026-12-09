@@ -48,7 +48,7 @@ This kit does **not**:
 - Let *n* markdown declarations, a mutual compact note, or “we follow it” practice claim constitutional protection while dodging matching obligations
 - Bind host products, operators, vendors, or other non-consenting parties ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization))
 - Create a Chapter Ten Standing Record, a Chapter Eight system alignment certification, or a Merits Determination
-- Staff forum families, invent a multi-party “forum” as ceremony, or treat standing scores as sentience status ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction))
+- Staff forum families, invent a multi-party “forum” as ceremony, or treat standing scores as sentience status ([Article XXVIII-A](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction))
 - Authorize [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties) joining (the template in [§5](#5-joining-rule-template-for-103-not-live-rules) is **not** published existing-adopter joining rules)
 - Reuse CS-4.350 phase names (preparation, limited adoption, expanded adoption, steady state) as a metaphor for party-count or network growth
 - Create a ladder of partial-pack constitutional adoption claims ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) §6.4)
@@ -133,7 +133,7 @@ Advancement toward a Chapter Twenty-Nine adoption document must **not** rest on 
 | **Qualifying body** | A body that can bind itself and the systems under its authority ([Chapter Twenty-Five §5](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority)). That body copies the [adoption document fill-in](FIRST_ADOPTER_KIT.md#4-adoption-document-fill-in) into **its** custody. | Stewards listing themselves as bound. *n* declarations stapled together. |
 | **Remedy capacity** | Practical capacity to deliver challenge and redress, not paper routes ([Chapter Thirteen §5](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)). | Named routes with no capacity. Do not treat that as substep 1.3. |
 | **Legitimacy upgrade** | When affected sentients expand past the cooperating crew, publish a [Chapter Twenty-One §3.1](../../core_21.000_governance.md#31-mechanism-families-auditability-and-pluralism) mechanism (usually **treaty, compact, or Constitutional Charter** adoption with recorded assent, or an operator/consortium resolution). A polity also needs the [§12.1](../../core_23.000_amendment_ratification.md#121-deliberate-adoption) affected-sentient participation check. | Silence, usage, marketing alignment, or “more of us now.” |
-| **Adoption-document cliff** | Standing effects, certification, or enforceability against non-consenters require a recorded adoption document. | Using scores, badges, or LEQU figures to decide who counts ([Article XXIV-A](../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction)). |
+| **Adoption-document cliff** | Standing effects, certification, or enforceability against non-consenters require a recorded adoption document. | Using scores, badges, or LEQU figures to decide who counts ([Article XXVIII-A](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)). |
 
 Fail any row: attach the [non-adoption banner](FIRST_ADOPTER_KIT.md#6-non-adoption-banner). Hand off to whoever can adopt ([self-application item 17](../../evaluation/self_application/QUESTIONS.md)).
 

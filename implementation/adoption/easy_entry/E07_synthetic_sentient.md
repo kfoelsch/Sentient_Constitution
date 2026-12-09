@@ -63,7 +63,7 @@ See: [Chapter Two §16.1](../../../core_02.040_stewardship_capacity_principles.m
 - **Today:** No score, or a low score, is treated as not counting.
 - **With this Constitution:** Dignity is not a trust score. Accusations are not findings. Having no record is the ordinary state.
 
-See: [Article XXIV-A](../../../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction); [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default).
+See: [Article XXVIII-A](../../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction); [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default).
 
 ## What you might reasonably object to
 
