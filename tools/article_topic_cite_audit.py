@@ -17,21 +17,28 @@ from corpus_paths import binding_corpus_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "PART-D-TOPIC-01"
-ROMANS = "XVIII|XIX|XXIII|XXII|XXI|XX"
+ROMANS = "XVIII|XIX|XXVII|XXVI|XXV|XXIV|XXIII|XXII|XXI|XX"
 ARTICLE_RE = re.compile(rf"\bArticles?\s+(?:\*\*)?({ROMANS})(?:-([A-Z]))?(?:\*\*)?(?![A-Za-z0-9_])")
 BARE_RE = re.compile(rf"(?<![A-Za-z0-9_])({ROMANS})(?:-([A-Z]))?(?![A-Za-z0-9_])")
 TOPICS = {
     "XVIII": re.compile(r"\baudit(?:ability|able|s)?\b|\bverification\b|duties to give facts", re.I),
     "XIX": re.compile(r"\blifecycle\b|\bdeployment\b|\brollback\b|\breversib\w*|environment separation|misclassification", re.I),
-    "XX": re.compile(r"info-sphere|\bepistemic\b|scientific publication|\breplication\b|\bplurality\b", re.I),
-    "XXI": re.compile(r"\binnovation\b|\bexperimentation\b|\bcreative\b|\bsandbox\w*\b|anti-enclosure|\binventions\b|step-up", re.I),
-    "XXII": re.compile(r"\bforce\b|\barmed\b|\bmilitary\b|\blethal\b|\bcoercion\b|\bcoercive\b|\bconscription\b|act records?", re.I),
-    "XXIII": re.compile(r"\bsecurity\b|\bintelligence\b|\bcovert\b|\bespionage\b|secret police|\bvetting\b", re.I),
+    "XX": re.compile(r"\bcomprehensib\w*|\bcomplexity\b|\bmodular(?:ity)?\b|anti-layering", re.I),
+    "XXI": re.compile(r"root[- ]cause|\bdiagnostic\b|causal attribution|adaptive response", re.I),
+    "XXII": re.compile(r"info-sphere|\bepistemic\b|scientific publication|\breplication\b|\bplurality\b", re.I),
+    "XXIII": re.compile(r"\binnovation\b|\bexperimentation\b|\bcreative\b|\bsandbox\w*\b|anti-enclosure|\binventions\b|step-up", re.I),
+    "XXIV": re.compile(r"\binteroperab\w*|\bportabilit\w*|anti-lock-in|exit integrity|open formats?", re.I),
+    "XXV": re.compile(r"\bmovement\b|\bmigration\b|\brefuge\b|non-statelessness", re.I),
+    "XXVI": re.compile(r"\bforce\b|\barmed\b|\bmilitary\b|\blethal\b|\bcoercion\b|\bcoercive\b|\bconscription\b|act records?", re.I),
+    "XXVII": re.compile(r"\bsecurity\b|\bintelligence\b|\bcovert\b|\bespionage\b|secret police|\bvetting\b", re.I),
 }
 LEGIT_PATTERNS = {
-    # Article XX-B expressly owns transparency, auditability, and contestability
+    # Article XXII-B expressly owns transparency, auditability, and contestability
     # within the Info-Sphere floor; those title words can overlap the audit Article.
-    "XX": re.compile(r"\bArticle\s+XX-B\b.*\b(?:transparency|contestability)\b", re.I),
+    "XXII": re.compile(r"\bArticle\s+XXII-B\b.*\b(?:transparency|contestability)\b", re.I),
+    # Article XX-B expressly owns complexity audit; Article XXI-B expressly owns auditability & reversibility preference.
+    "XX": re.compile(r"\bArticle\s+XX-B\b.*\bcomplexity\s+audit\b", re.I),
+    "XXI": re.compile(r"\bArticle\s+XXI-B\b.*\b(?:auditability|reversibility)\b", re.I),
 }
 
 

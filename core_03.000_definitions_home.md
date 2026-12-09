@@ -82,7 +82,7 @@ Three rules keep every defined term in one place:
   - [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle);
 - Chapter Four Articles:
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
+  - [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
 <a id="3-interdependent-definitions"></a>
 <a id="3-independent-definitions"></a>
@@ -499,6 +499,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Publication Truthfulness and Recklessness Floor](subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor)
 - [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable)
 - [Recertification](subcore_03.075_band_continuity.md#recertification)
+- [Recognized Sentient](subcore_03.090_band_participation.md#recognized-sentient)
 - [Record Custodian](subcore_03.070_band_accountability.md#record-custodian)
 - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity)
 - [Record Seat](subcore_03.070_band_accountability.md#record-seat)
@@ -725,7 +726,7 @@ A dependent cluster adds a head before its members. The head says when the clust
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
-  - [Article XXXI-B: Rights-Collision Procedure and Restorative Alignment](core_04.060_rights_part_g.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment), and
+  - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
@@ -895,7 +896,7 @@ See **Anti-Segmentation Principle**.
     - structural duties —
     the **Stakeholder System Participation** record discipline read together with:
     - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-    - **Article XXXI-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
   - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
     - rights in tension → the operative rule and triggering facts;
     - feasible alternatives → alternatives considered;
@@ -915,7 +916,7 @@ See **Anti-Segmentation Principle**.
     - accepted trade-offs;
     - uncertainty treatment; and
     - review or reversal triggers —
-    consistent with **Article XXXI-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXXI-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
 - **What must hold**
   - **Primary failure:**
     - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or

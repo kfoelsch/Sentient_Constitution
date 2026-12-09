@@ -128,7 +128,7 @@ The sub-rules below apply that cluster minimum to specific anti-concentration, d
   - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4);
   - [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
   - [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XXIII-A](../core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 </details>
 
 <br>
@@ -146,7 +146,7 @@ Adopters must define [Market Concentration Threshold](../subcore_03.070_band_acc
 - **Heightened scrutiny:** When concentration meaningfully touches any of the following, that article's tougher standards still apply — even when ordinary concentration thresholds have not been crossed:
   - [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*): existential risk and ecological recovery capacity;
   - [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*): whether systems can be relied on; and
-  - [Article XXIII-A](../core_04.040_rights_part_e.md#article-xxiii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*): limits on hidden or covert power.
+  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*): limits on hidden or covert power.
 
 <a id="market-concentration-threshold-activation"></a>
 Market-concentration threshold activation
@@ -182,7 +182,7 @@ Market-concentration threshold activation
   - [CJS-3.125 §11.1](#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable) (*Market concentration threshold-setting discipline (adopter-tunable)*);
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*);
   - [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) (labor mobility Rights Floor);
-  - [Article XXVI](../core_04.050_rights_part_f.md#article-xxvi-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
+  - [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*);
   - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4).
 </details>
 
@@ -194,7 +194,7 @@ When market-structuring arrangements violate the [Chapter Two §11 Market Struct
 
 - exclusionary dealing, predatory foreclosure, discriminatory access, or retaliatory dependency cutoff;
 - tying, bundling, ranking, reputation, identity, credentialing, or payment practices that defeat meaningful choice or market entry without **Necessity** and **Proportionality**;
-- coercive lock-in, interoperability suppression, data-portability suppression, interface capture, or switching-cost design that materially defeats exit (read with **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) and **Article XXVI** (*Interoperability, Portability, and Exit Integrity*));
+- coercive lock-in, interoperability suppression, data-portability suppression, interface capture, or switching-cost design that materially defeats exit (read with **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) and **Article XXIV** (*Interoperability, Portability, and Exit Integrity*));
 - labor-market or supplier monopsony, wage-fixing, excessive non-solicitation, or functionally equivalent mobility-restricting terms that suppress fair bargaining or productive mobility (labor-mobility categorical prohibitions: [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); misconduct routing: [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms));
 - killer acquisitions, serial acquisitions, federation, ownership, licensing, patent, capital-access, or contracting structures that materially reduce potential competition or preserve dominance by removing contestable entrants (read with [Chapter Two §11.3 Consolidation Ceiling](../core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling));
 - collusive coordination, information exchange, common control, interlocking governance, or settlement arrangements that suppress rivalry, bargaining alternatives, or independent accountability;

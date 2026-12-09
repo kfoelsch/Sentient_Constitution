@@ -98,7 +98,7 @@ A constitution that cannot change will fail, and one that can be changed quietly
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
 - Chapter Four Articles:
   - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*);
-  - [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
+  - [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*);
   - [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*);
   - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
 
@@ -203,7 +203,7 @@ Any sentient may respond to a proposal on the Forum Case Record. The window for 
 
 ##### 3.2.6 Determination
 
-When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) and publishes its determination with reasons under **Article XXX-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXX-B** (*Challenge Rights and Independent Review*).
+When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-Two §4](core_22.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) and publishes its determination with reasons under **Article XXXI-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXXI-B** (*Challenge Rights and Independent Review*).
 
 ##### 3.2.7 Corrections
 
@@ -311,7 +311,7 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
 - Downstream: [§9](#9-review-triggers) automatic heightened review; [§10](#10-provisional-effect-rule) irreversible effect timing.
-- Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXX](core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
+- Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
 </details>
 
 <br>
@@ -339,7 +339,7 @@ A proposed amendment is invalid unless the process that makes it meets [Contesta
 
 Heightened review is automatically triggered for amendments that materially affect any of the following:
 - rights (**Chapter Four**)
-- constitutional interpretation and review safeguards (**Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*))
+- constitutional interpretation and review safeguards (**Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*))
 - standing effects ([Chapter Thirteen §3 — *Final standing effect*](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect); read with the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — separate-axis measurement)
 - emergency powers
 - cross-jurisdiction enforcement pathways

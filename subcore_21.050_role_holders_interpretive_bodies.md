@@ -38,7 +38,7 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
     - [Continuity](core_00.000_preamble.md#continuity): succession coverage and rotation keep institutions working and uncaptured;
 - Chapter Four Articles:
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
-  - [Article XXX](core_04.050_rights_part_f.md#article-xxx-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+  - [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <a id="3-role-criteria-appointment-standards-and-removal-pathways"></a>
 
@@ -69,7 +69,7 @@ These rules implement the post-service conflicts in [**Article XVI-B**](core_04.
 
 *In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-Interpretive-body composition controls (**Article XXX** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
+Interpretive-body composition controls (**Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
 
 - Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
 - No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.

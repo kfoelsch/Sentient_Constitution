@@ -53,7 +53,7 @@ This page does **not**:
 
 - Change the §12 thresholds, the five-times progression, or `s` = 7 = 1 LEQU
 - Invent a species-bound, dollar, token, or runtime-hour metric that replaces LEQU
-- Net contribution against violation, or treat a slot as a dignity rank or sentience-status finding ([Article XXIV-A](../core_04.050_rights_part_f.md#article-xxiv-a-standing-distinction))
+- Net contribution against violation, or treat a slot as a dignity rank or sentience-status finding ([Article XXVIII-A](../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction))
 - Treat copies, forks, or extra saved-state checkpoints as extra lives, extra LEQU, or extra sentients ([Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor))
 - Require opening **model weights** as a Standing Record ([CS-21.305 §10](../corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action); [Subcore 10-B §6.1](../subcore_10.020_standing_assessment.md#61-minimum-record-contents))
 - Treat unbounded possible runtime as infinite LEQU (that would make every cutoff `s` = 9)

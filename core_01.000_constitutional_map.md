@@ -75,8 +75,8 @@ The Constitution spreads its work across many chapters, a subcore, and four adop
   - [§5.2.4 Complexity-as-Defeat Discipline](core_02.000_values_principles.md#524-complexity-as-defeat-discipline);
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
 - Chapter Four Articles:
-  - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*);
-  - [Article XXVIII-B](core_04.050_rights_part_f.md#article-xxviii-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*).
+  - [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*);
+  - [Article XX-B](core_04.030_rights_part_d.md#article-xx-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*).
 
 ### 3. How the Files Fit Together
 
@@ -125,7 +125,7 @@ The following points introduce the paths:
 - **Forum review** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope))
   - Ordinary disputes within already-authorized systems use the published [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight) challenge path first.
   - If that path remains contested, is missing or captured, or cannot grant relief, route the dispute by primary stake through supervised forums.
-  - Those forums support evidence, lawful transfer, and timely windows under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*).
+  - Those forums support evidence, lawful transfer, and timely windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
 ### 6. Principles, Definitions, and Rights
 
@@ -195,7 +195,7 @@ Chapter Four owns and produces the following:
   - dignity, agency, and participation;
   - challenge and remedy;
   - justice constraints;
-  - timeliness under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*); and
+  - timeliness under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); and
   - Adoption Transition rules.
   The four parts organize these protections for planet-first reading.
 - **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Twenty-Six, forums, governance, and amendment rules must respect and not narrow, bypass, or hollow through procedure or proxy metrics.
@@ -377,7 +377,7 @@ The full chain runs in the following order:
    - **Violation nature:** Open a **violation Standing Record** — a bounded, challengeable case file for verified harm and accountability failures — and classify **violation nature** on the Violation Axis. Help and harm never fold into one net score; linked Standing Records cross-reference but stay separate.
 4. **Apply standing effects on each track** ([Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)) — verified contribution may grant competency clearance and must support proportionate recognition and material rewards; verified violation may trigger standing locks, correction, and [remedy for those harmed](core_12.000_violation_consequences.md#31-remedy-and-correction).
 5. **Conduct anti-constitutional designation review** ([Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)) — if a highest-impact violation finding may also satisfy anti-constitutional criteria, Chapter Fourteen must decide whether the corresponding ACMD attaches. That ACMD does not change how serious Chapter Ten already found the harm to be. Ordinary Chapter Ten effects continue in parallel until a final ACMD triggers the Anti-Constitutional Trust Lock.
-6. **Route disputes and keep remedy timely** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)) — forums must supervise how cases move, which track handles them, and whether windows under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*) are met so remedy does not die in delay. Ordinary disputes follow [Dispute sequencing](core_16.000_forum.md#dispute-sequencing). Forums must also classify disputes into five [materiality tiers](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (A/B/C/L/P) mirroring the system classification alphabet — from survival-critical urgency through private/contained matters. Integrity-family default routing applies when final Chapter Fourteen designation is the primary stake.
+6. **Route disputes and keep remedy timely** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)) — forums must supervise how cases move, which track handles them, and whether windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) are met so remedy does not die in delay. Ordinary disputes follow [Dispute sequencing](core_16.000_forum.md#dispute-sequencing). Forums must also classify disputes into five [materiality tiers](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (A/B/C/L/P) mirroring the system classification alphabet — from survival-critical urgency through private/contained matters. Integrity-family default routing applies when final Chapter Fourteen designation is the primary stake.
 7. **Carry out outcomes** ([Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement)) — a final effect, lock, remedy, or forum order is carried out by a named party within its window, and is not dodged, delayed, or quietly dropped. Where the bound actor resists, special enforcement applies within its shared floors: seizure of money and assets with a protected minimum, a standard surrender-pressure ladder, a non-lethal-first force ladder, and root-cause evaluation so the same failure is not repeated.
 
 Each stage above links to its owner chapter, so the chain can be walked from here — including Chapter Eight’s potential verified inputs into standing measurement.
@@ -458,7 +458,7 @@ Each step below states what the chapter owns and what it produces, filling in th
   - the forum families and their shared standards;
   - escalation and questions for ruling;
   - how interim protection, including a narrow [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) on a named sentient's pathway, is routed, reviewed, and kept distinct from findings and standing locks;
-  - how windows under **Article XXXI-C** (*Timely Resolution and Anti-Delay Floor*) prevent matters from remaining unresolved until remedy no longer matters; and
+  - how windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) prevent matters from remaining unresolved until remedy no longer matters; and
   - how evidence and the sentients taking part are supported before, during, and after review.
 - **What it produces:** Forum families able to hear each class of matter, and resolution within the time that keeps remedy meaningful.
 

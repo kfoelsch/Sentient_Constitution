@@ -68,8 +68,8 @@ Capture, manipulation of evidence, and domination of markets or information recu
 - Chapter Four Articles:
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*);
-  - [Article XXV-A](core_04.050_rights_part_f.md#article-xxv-a-justice-objective-and-scope) (*Justice Objective and Scope*).
+  - [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*);
+  - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*).
 
 ### 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity
 <details>
@@ -158,7 +158,7 @@ The three subsections below apply the existing Chapter Fourteen sequence to cond
   - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*);
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor;
   - [Chapter Twelve §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (18.000 §4.4.3) (*Duty to Resist Unlawful or Unconstitutional Instructions*) for unconstitutional-instruction routing named in [§4.1.2](#412-unconstitutional-contract-term-conduct).
-- Downstream: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*); [Article XXV-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxv-a-justice-objective-and-scope) for review pathways that waiver devices must not defeat.
+- Downstream: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*); [Article XXIX-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) for review pathways that waiver devices must not defeat.
 - Topic routing (mandatory read-with): [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5) (*Question 3 gated-pathway lock routing for the same fact family — general locks only*).
 - Read with: [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity) (29.000) procedural-validity rules for adoption documents (contrast with ordinary association terms).
 
@@ -188,7 +188,7 @@ The following patterns are **anti-constitutional misconduct within this chapter�
 
 - Includes waiver, disclaimer, or relinquishment of:
   - **Chapter Four** Rights-Floor protections;
-  - interpretation, appeal, or review pathways under **Article XXV-A** (*Justice Objective and Scope*);
+  - interpretation, appeal, or review pathways under **Article XXIX-A** (*Justice Objective and Scope*);
   - constitutionally required **auditability** or **contestability**; or
   - **standing** needed to vindicate those protections.
 - Covered when the condition works to defeat, narrow, or discourage use of those protections and is not justified by **Necessity** and **Proportionality** (see **Chapter Two** and **Chapter Three**).
@@ -210,7 +210,7 @@ The following patterns are **anti-constitutional misconduct within this chapter�
 **Post-employment mobility-restriction conduct** means either of the following:
 
 - **Non-compete** or **no-poach** terms in employment, **operator**, **steward**, platform, or comparable arrangements — prohibited categorically in any form, scope, or duration, with **no operative effect** to restrict labor mobility.
-- **Excessive** **non-solicitation** or **functionally equivalent** post-association terms that purport to **foreclose** **contestable** **labor** **mobility** or to **chill** **standing**, **audit**, **contestability**, or **Article XXV-A** (*Justice Objective and Scope*) review in ways that **degrade** **Chapter Four** protections **without** **Necessity** and **Proportionality** under **Chapter Two** and **Chapter Three**.
+- **Excessive** **non-solicitation** or **functionally equivalent** post-association terms that purport to **foreclose** **contestable** **labor** **mobility** or to **chill** **standing**, **audit**, **contestability**, or **Article XXIX-A** (*Justice Objective and Scope*) review in ways that **degrade** **Chapter Four** protections **without** **Necessity** and **Proportionality** under **Chapter Two** and **Chapter Three**.
 
 **Retention** or **competitive** convenience **alone** is not a sufficient justification.
 
@@ -220,7 +220,7 @@ The following patterns are **anti-constitutional misconduct within this chapter�
 
 Provisions and conditions within [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct) are **never binding** and have **no operative effect**.
 
-- They do not defeat, narrow, or foreclose Rights-Floor protections, challenge or **standing** rights, audit or verification rights, or **Article XXV-A** (*Justice Objective and Scope*) pathways.
+- They do not defeat, narrow, or foreclose Rights-Floor protections, challenge or **standing** rights, audit or verification rights, or **Article XXIX-A** (*Justice Objective and Scope*) pathways.
 - **NDAs** and **confidentiality** terms are **void** and **without operative effect** to the extent they would **suppress** **disclosure** or **cooperation** necessary for **accountability** for **criminal** conduct (including **reporting** to **competent** **criminal** or **oversight** process) or for **anti-constitutional misconduct** within **this chapter’s** scope.
 - Actors must not treat them as lawful authority for selective compliance, evidence destruction, forum shopping, or reincorporation arbitrage.
 
@@ -731,7 +731,7 @@ Personal accountability for creating or enabling violations must remain:
 - contestable; and
 - proportionate
 
-under **Article XXV** (*Justice After Verified Violation*) and **Subcores 3-A to 3-C**.
+under **Article XXIX** (*Justice After Verified Violation*) and **Subcores 3-A to 3-C**.
 
 <a id="524-exclusions"></a>
 
@@ -946,7 +946,7 @@ A reward, protection, or normalization pathway within [§6.1 Reward, Protection,
 - accountable attribution; or
 - any other accountability pathway functionally equivalent to these.
 
-Where proportionate and lawful, disputed rewards must be subject to any of the following while preserving due process, third-party reliance limits, and **Article XXV** (*Justice After Verified Violation*) safeguards:
+Where proportionate and lawful, disputed rewards must be subject to any of the following while preserving due process, third-party reliance limits, and **Article XXIX** (*Justice After Verified Violation*) safeguards:
 - suspension;
 - separate holding;
 - clawback;
@@ -1196,7 +1196,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 - Upstream:
   - [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5) (*forum disclosure omission and recusal-process impact*);
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), the general floor;
-  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum recusal and enforcement routing*), which applies that floor;
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum recusal and enforcement routing*), which applies that floor;
   - **CF-16.410** (*panel formation, disclosure, recusal, and lawful bench constitution*).
 - Forum routing: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (22.000 §4) (*Integrity default lead*); [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6) (*cross-forum anti-self-judging rule*).
 - Read with:
@@ -1255,7 +1255,7 @@ Forum recusal failure and biased panel participation means either:
 
 ##### 6.3.2 Constitutional Forum Panels
 
-The pattern is especially heightened where the panelist sits on a **Constitutional Forum** under **Article XXX-C** (*Constitutional Forum Independence and External Review*), because the conduct can distort any of the following — not merely an ordinary merits dispute:
+The pattern is especially heightened where the panelist sits on a **Constitutional Forum** under **Article XXXI-C** (*Constitutional Forum Independence and External Review*), because the conduct can distort any of the following — not merely an ordinary merits dispute:
 - constitutional meaning;
 - validity review; or
 - a class-wide structural remedy, meaning one that changes how governance works for a whole class of actors or systems.
@@ -1282,7 +1282,7 @@ Evaluators assess these patterns as follows:
 
 [§6.3 Forum Recusal Failure and Biased Panel Participation](#63-forum-recusal-failure-and-biased-panel-participation) does **not**:
 - convert every recusal dispute into an Anti-Constitutional Misconduct Review matter; or
-- relocate panel-formation mechanics from **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **Chapter Sixteen**, or **Article XXX-C** (*Constitutional Forum Independence and External Review*).
+- relocate panel-formation mechanics from **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **Chapter Sixteen**, or **Article XXXI-C** (*Constitutional Forum Independence and External Review*).
 
 It routes evaluation of the named pattern into the existing ACMD criteria, due-process safeguards, and **Integrity**-first routing of this chapter and **Chapter Sixteen**.
 

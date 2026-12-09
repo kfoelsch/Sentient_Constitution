@@ -295,7 +295,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Downstream:
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
   - [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
-  - [Article XXII-B](core_04.040_rights_part_e.md#article-xxii-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
+  - [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*);
   - [Chapter Twenty-Three §4](core_23.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
 
@@ -372,7 +372,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - source protection;
     - investigation; or
     - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XXIII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;
@@ -612,11 +612,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
       - Material when: the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
       - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
-      - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XX** (*Info-Sphere Integrity*).
+      - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XXII** (*Info-Sphere Integrity*).
     - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
       - Material when: others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
       - Not material: reliance that others can drop without material loss.
-      - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXVI** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
+      - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
     - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
       - Material when: the activity impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity). Any one of these tests is enough:
         - the ecosystem would not return to its prior function unaided within the period set for that kind of ecosystem;
@@ -1794,7 +1794,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
     from good-faith observation and bounded interpretation, under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **What must hold**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-Two **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXII** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXIII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-Two **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
   - **Primary failure:** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;

@@ -329,7 +329,7 @@
     {
       "id": "PART-D-TOPIC-01",
       "legacy_ref": "Part D Article number beside another Article's topic",
-      "summary": "A cite to Article XVIII, XIX, XX, or XXI does not sit beside topic words owned by another of those Articles unless the line also names the cited Article's own topic. Topic rows live in tools/article_topic_cite_audit.py; the audit runs across the whole binding corpus with no baseline.",
+      "summary": "A cite to Article XVIII, XIX, XXII, or XXIII does not sit beside topic words owned by another of those Articles unless the line also names the cited Article's own topic. Topic rows live in tools/article_topic_cite_audit.py; the audit runs across the whole binding corpus with no baseline.",
       "make_target": "article-topic-cite-audit",
       "status": "blocking"
     },

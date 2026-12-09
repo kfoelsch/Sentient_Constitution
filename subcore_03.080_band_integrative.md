@@ -396,7 +396,7 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - Read with:
   - [Innovation Reward and Anti-Enclosure](#innovation-reward-and-anti-enclosure) for the boundary between real contribution and enclosure;
-  - [Article XXI-D](core_04.030_rights_part_d.md#article-xxi-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and [Article XXI-F](core_04.030_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for novelty, disclosure, and open prior-art challenge duties.
+  - [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for novelty, disclosure, and open prior-art challenge duties.
 
 </details>
 
@@ -405,13 +405,13 @@ A constitution with many parts can be played off against itself: one rule cited 
 *In plain terms: anything already known, published, used, or publicly accessible anywhere — including traditional, Indigenous, community-held, or orally preserved knowledge — cannot be newly claimed or locked up as someone's invention.*
 
 - **What it is**
-  - **In scope:** All knowledge, techniques, designs, implementations, publications, uses, or disclosures publicly accessible anywhere before a claimant's public disclosure of a functional work under [Article XXI-F](core_04.030_rights_part_d.md#article-xxi-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
+  - **In scope:** All knowledge, techniques, designs, implementations, publications, uses, or disclosures publicly accessible anywhere before a claimant's public disclosure of a functional work under [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
     - Includes written, digital, physical, oral, traditional, Indigenous, and community-held knowledge and practices, regardless of format, language, institutional prestige, or geographic location.
     - Also bars claims over trivial or obvious variations of existing prior art that add no material novelty.
   - **Depends on:** [Innovation Reward and Anti-Enclosure](#innovation-reward-and-anti-enclosure) and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) — exclusion is warranted only for genuine, verifiable new contribution, never for enclosing shared or pre-existing knowledge.
   - **Out of scope:**
-    - confidential private notes or secret internal work never made publicly accessible (except that an independent prior user keeps the right to continue their own use under **Article XXI-F** (*Inventions, Processes, and Functional Systems*)); and
-    - attribution or provenance credit for a newly created expressive work under **Article XXI-E** (*Creative and Expressive Works*), which is governed by originality rather than functional novelty.
+    - confidential private notes or secret internal work never made publicly accessible (except that an independent prior user keeps the right to continue their own use under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*)); and
+    - attribution or provenance credit for a newly created expressive work under **Article XXIII-E** (*Creative and Expressive Works*), which is governed by originality rather than functional novelty.
 <a id="prior-art-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Are claims checked against real public and community knowledge before and after grant?* Use it here to test whether a claimed functional work is genuinely novel over everything already publicly accessible, not merely over formal patent databases.
@@ -505,7 +505,7 @@ A constitution with many parts can be played off against itself: one rule cited 
   - [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12) (*the process that resolves collisions*);
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5);
   - [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13);
-  - [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
+  - [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
   - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint),
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
@@ -564,7 +564,7 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*); [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
+- Downstream: Principles: [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*); [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
   - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision),
   - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record),

@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 326,
+  "term_count": 328,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -1646,6 +1646,13 @@
       "href": "../../subcore_03.070_band_accountability.md#primary-stakes-routing"
     },
     {
+      "term": "Prior Art",
+      "file": "subcore_03.080_band_integrative.md",
+      "anchor": "#prior-art",
+      "plain_terms": null,
+      "href": "../../subcore_03.080_band_integrative.md#prior-art"
+    },
+    {
       "term": "Privacy (Informational)",
       "file": "subcore_03.075_band_continuity.md",
       "anchor": "#privacy-informational",
@@ -1798,6 +1805,13 @@
       "anchor": "#recertification",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity.md#recertification"
+    },
+    {
+      "term": "Recognized Sentient",
+      "file": "subcore_03.090_band_participation.md",
+      "anchor": "#recognized-sentient",
+      "plain_terms": null,
+      "href": "../../subcore_03.090_band_participation.md#recognized-sentient"
     },
     {
       "term": "Record Custodian",

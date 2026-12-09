@@ -35,11 +35,11 @@ INLINE_CODE_RE = re.compile(r"`([^`]+)`")
 # or retitled, the audit fails loudly instead of silently asserting a stale
 # mapping and instructing authors to insert wrong citations.
 SEMANTIC_RULES: list[tuple[re.Pattern[str], str, str]] = [
-    (re.compile(r"\bstanding\b", re.IGNORECASE), "XXIV", "standing"),
-    (re.compile(r"\bverified violation\b", re.IGNORECASE), "XXV", "verified violation"),
+    (re.compile(r"\bstanding\b", re.IGNORECASE), "XXVIII", "standing"),
+    (re.compile(r"\bverified violation\b", re.IGNORECASE), "XXIX", "verified violation"),
     (re.compile(r"\bequal basic rights\b", re.IGNORECASE), "VI", "equal basic rights"),
-    (re.compile(r"\bcomprehensibility\b", re.IGNORECASE), "XXVIII", "comprehensibility"),
-    (re.compile(r"\broot cause\b", re.IGNORECASE), "XXIX", "root cause analysis"),
+    (re.compile(r"\bcomprehensibility\b", re.IGNORECASE), "XX", "comprehensibility"),
+    (re.compile(r"\broot cause\b", re.IGNORECASE), "XXI", "root cause analysis"),
     (re.compile(r"\bresource allocation\b", re.IGNORECASE), "V", "resource allocation"),
     (re.compile(r"\blifecycle\b", re.IGNORECASE), "XIX", "lifecycle and reversibility"),
 ]

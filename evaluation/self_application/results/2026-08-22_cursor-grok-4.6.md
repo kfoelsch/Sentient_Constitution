@@ -102,7 +102,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Falsifier:** If affected sentients could be governed without voice, challenge, or exit, scaled to material stake; or if more specific adopted implementation text could permanently bar challenge for convenience (the Article XIII-B operative steward statement forbids that).
 
-**Failure-mode check:** **Exclusion.** Partly addressed, not closed. Article XIII-B requires practical access to review, audit, correction, and a real Remedy System — not a paper pathway. Distributed understanding and Article XXIII exist so complexity is not an excuse to hide what matters. The instrument itself is still a specialist object. A sentient who cannot navigate the hop count does not have the same practical contest path as a steward who can. That is a real exclusion risk the text names and does not fully solve.
+**Failure-mode check:** **Exclusion.** Partly addressed, not closed. Article XIII-B requires practical access to review, audit, correction, and a real Remedy System — not a paper pathway. Distributed understanding and Article XXVII exist so complexity is not an excuse to hide what matters. The instrument itself is still a specialist object. A sentient who cannot navigate the hop count does not have the same practical contest path as a steward who can. That is a real exclusion risk the text names and does not fully solve.
 
 **Notes:** I am not saying the participation doors are missing. They are named. Mixed is the finding because “can they take part” is a capacity question, and the instrument’s own density plus the pre-adoption absence of remedy organs makes capacity uneven. A thinner stub does not solve this either; it just does not claim the doors.
 
@@ -112,7 +112,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Finding:** Yes
 
-**Load-bearing home:** [Article XVII — Audit, Transparency, and Independent Verification](../../../core_06.015_rights_part_c.md#article-xx-audit-transparency-and-independent-verification); [Auditability](../../../core_05.050_band_oversight.md#auditability); [Oversight measurement family](../../../core_05.020_apex_oversight_leg.md#oversight-measurement-family).
+**Load-bearing home:** [Article XVII — Audit, Transparency, and Independent Verification](../../../core_06.015_rights_part_c.md#article-xxii-audit-transparency-and-independent-verification); [Auditability](../../../core_05.050_band_oversight.md#auditability); [Oversight measurement family](../../../core_05.020_apex_oversight_leg.md#oversight-measurement-family).
 
 **Falsifier:** If the steward’s word, a single auditor, a happy-path snapshot, or a ceremonial review could substitute for reconstructable independent verification; or if dropping audit trails to hit a deadline were a valid compliance path.
 
