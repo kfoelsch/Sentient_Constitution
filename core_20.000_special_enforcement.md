@@ -195,6 +195,6 @@ This section governs referrals under [Chapter Nineteen §8 Routing to Special En
 
 ---
 
-**Previous file:** [core_19.000_enforcement.md](core_19.000_enforcement.md)
+**Previous file:** [subcore_19.020_violence_risk_and_survivor_safeguards.md](subcore_19.020_violence_risk_and_survivor_safeguards.md)
 
 **Next file:** [subcore_20.010_special_enforcement_procedure.md](subcore_20.010_special_enforcement_procedure.md)

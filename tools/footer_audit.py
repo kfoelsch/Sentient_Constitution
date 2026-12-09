@@ -98,6 +98,8 @@ CORE_CHAIN = (
     "core_18.000_assemblies.md",
     "subcore_18.010_taxation.md",
     "core_19.000_enforcement.md",
+    "subcore_19.010_domestic_violence_and_coercive_control.md",
+    "subcore_19.020_violence_risk_and_survivor_safeguards.md",
     "core_20.000_special_enforcement.md",
     "subcore_20.010_special_enforcement_procedure.md",
     "core_21.000_governance.md",

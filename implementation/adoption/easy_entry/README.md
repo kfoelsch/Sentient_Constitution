@@ -63,6 +63,7 @@ Lived-situation pages (basic protections, voice, care):
 | E05 | Disability or extra support needs, including neurodivergence | [E05_disability.md](E05_disability.md) |
 | E06 | Age-related challenges, or when help starts taking over decisions | [E06_age_related_challenges.md](E06_age_related_challenges.md) |
 | E14 | A mental-health diagnosis, or when care is used to take over your say | [E14_mental_health.md](E14_mental_health.md) |
+| E19 | At risk of violence, coercive control, or surviving abuse | [E19_at_risk_of_violence_and_survivors.md](E19_at_risk_of_violence_and_survivors.md) |
 | E07 | An AI or machine mind treated as a tool or product | [E07_synthetic_sentient.md](E07_synthetic_sentient.md) |
 
 Establishment roles (why a shop, a book, or an operator would support it):

@@ -19,7 +19,7 @@
   - [Subcore 14-A §6](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce) (*shielding misconduct and failing to enforce*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forums and jurisdiction*).
 - This file: purpose, role, and scope (§1); why enforcement exists (§2); what must be carried out and from when (§3); who carries outcomes out (§4); time limits (§5); refusal, stalling, and evasion (§6); delivery as found (§7); routing to special enforcement (§8).
-- Downstream: [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) (20.000) (*special enforcement*); [Chapter Twenty-Two §5](core_22.000_non_regression.md#5-anti-evasion-clause) (22.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
+- Downstream: [Subcore 19-A](subcore_19.010_domestic_violence_and_coercive_control.md#subcore-19-a-domestic-violence-and-coercive-control) (*domestic violence and coercive control*); [Subcore 19-B](subcore_19.020_violence_risk_and_survivor_safeguards.md#subcore-19-b-safeguards-for-those-at-risk-of-violence-and-survivors) (*safeguards for those at risk of violence and survivors*); [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) (20.000) (*special enforcement*); [Chapter Twenty-Two §5](core_22.000_non_regression.md#5-anti-evasion-clause) (22.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
 - Read with:
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
   - [Chapter Four §2.1](core_04.000_rights_part_a.md#21-practical-enforcement) (4.000 §2.1) (*practical enforcement of the Rights Floor*);
@@ -175,12 +175,12 @@ This section says which steps go to special enforcement under [Chapter Twenty](c
   - A step that carrying out an outcome requires is routed to special enforcement when it involves money or assets, or force, as listed above. The rest of the outcome stays under this chapter.
   - Where the same kind of outcome keeps missing its time limits, or refusals or stalling recur at the same body or across the same class of systems or institutions, the forum that sees the pattern refers it for root-cause evaluation. Individual cases continue under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines) meanwhile.
   - Where it is unclear whether a step belongs to special enforcement, it is treated as belonging there.
-  - A routed step starts from an [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) that the issuing forum issues under Chapter Twenty-Six §3.1 Whether to Act.
+  - A routed step starts from an [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) that the issuing forum issues under Chapter Twenty §3.1 Whether to Act.
 - **Both apply:** special-enforcement rules add to sections 3 to 7 and never lower them.
-- **Special-enforcement rules:** a step routed to Chapter Twenty-Six is taken under its [§3 Shared Floors](core_20.000_special_enforcement.md#3-shared-floors) and the section for its kind of step.
+- **Special-enforcement rules:** a step routed to Chapter Twenty is taken under its [§3 Shared Floors](core_20.000_special_enforcement.md#3-shared-floors) and the section for its kind of step.
 
 ---
 
 **Previous file:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)
 
-**Next file:** [core_20.000_special_enforcement.md](core_20.000_special_enforcement.md)
+**Next file:** [subcore_19.010_domestic_violence_and_coercive_control.md](subcore_19.010_domestic_violence_and_coercive_control.md)

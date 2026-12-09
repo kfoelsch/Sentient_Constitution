@@ -1357,6 +1357,34 @@
       "pre_consolidation_original_file": "core_25.000_enforcement.md"
     },
     {
+      "old_id": "Subcore 19-A (new)",
+      "original_file": "subcore_19.010_domestic_violence_and_coercive_control.md",
+      "machine_id": "SUB-19010",
+      "display_id": "S19-A",
+      "layer": "SUBCORE",
+      "core_home": "19",
+      "title": "S19-A",
+      "destination_file": "subcore_19.010_domestic_violence_and_coercive_control.md",
+      "status": "active",
+      "machine_number": "19010",
+      "layer_digit": "0",
+      "ordinal_name": "S19-A"
+    },
+    {
+      "old_id": "Subcore 19-B (new)",
+      "original_file": "subcore_19.020_violence_risk_and_survivor_safeguards.md",
+      "machine_id": "SUB-19020",
+      "display_id": "S19-B",
+      "layer": "SUBCORE",
+      "core_home": "19",
+      "title": "S19-B",
+      "destination_file": "subcore_19.020_violence_risk_and_survivor_safeguards.md",
+      "status": "active",
+      "machine_number": "19020",
+      "layer_digit": "0",
+      "ordinal_name": "S19-B"
+    },
+    {
       "old_id": "Chapter 26 (new)",
       "original_file": "core_26.000_special_enforcement.md",
       "machine_id": "20000",

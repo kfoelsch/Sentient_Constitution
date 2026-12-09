@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-09T04:43:40+00:00",
+  "generated_at": "2026-12-09T05:26:39+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -682,26 +682,26 @@
       ]
     },
     "core_13.000_final_effect_restoration_enforcement.md": {
-      "total_lines": 387,
+      "total_lines": 393,
       "sections": [
-        {"header":"CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT","level":1,"line_start":1,"line_end":387,"anchor":null},
+        {"header":"CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT","level":1,"line_start":1,"line_end":393,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":49,"anchor":null},
         {"header":"2. Why Final Effects and Restoration Exist","level":3,"line_start":50,"line_end":74,"anchor":"#2-why-final-effects-and-restoration-exist"},
-        {"header":"3. Final Standing Effect","level":3,"line_start":75,"line_end":236,"anchor":null},
-        {"header":"3.1 Anti-Aggregation of Gated-Pathway Effects","level":4,"line_start":116,"line_end":156,"anchor":"#31-anti-aggregation-of-gated-pathway-effects"},
-        {"header":"3.2 Plain Statement of Effect and Burden","level":4,"line_start":157,"line_end":174,"anchor":"#32-plain-statement-of-effect-and-burden"},
-        {"header":"3.3 Public Notice of Violation Findings","level":4,"line_start":175,"line_end":211,"anchor":"#33-public-notice-of-violation-findings"},
-        {"header":"3.4 Gatekeeper Checks Across Adopters and Levels of Trust","level":4,"line_start":212,"line_end":236,"anchor":"#34-gatekeeper-checks-across-adopters-and-levels-of-trust"},
-        {"header":"4. Restoration and Reassessment","level":3,"line_start":237,"line_end":297,"anchor":"#4-restoration-and-reassessment"},
-        {"header":"4.1 Reassessment and Restoration Outcomes","level":4,"line_start":246,"line_end":264,"anchor":"#41-reassessment-and-restoration-outcomes"},
-        {"header":"4.2 Permanent Locks","level":4,"line_start":265,"line_end":282,"anchor":"#42-permanent-locks"},
-        {"header":"4.3 Rest State and Archival","level":4,"line_start":283,"line_end":297,"anchor":"#43-rest-state-and-archival"},
-        {"header":"5. Enforcement Realism and Remedy Systems","level":3,"line_start":298,"line_end":387,"anchor":"#5-enforcement-realism-and-remedy-systems"},
-        {"header":"5.1 Remediation Capacity and Funding","level":4,"line_start":326,"line_end":345,"anchor":"#51-remediation-capacity-and-funding"},
-        {"header":"5.2 Remedy-System Durability","level":4,"line_start":346,"line_end":356,"anchor":"#52-remedy-system-durability"},
-        {"header":"5.3 Cross-Jurisdiction Continuity","level":4,"line_start":357,"line_end":361,"anchor":"#53-cross-jurisdiction-continuity"},
-        {"header":"5.4 Anti-Evasion and Look-through Authority","level":4,"line_start":362,"line_end":372,"anchor":"#54-anti-evasion-and-look-through-authority"},
-        {"header":"5.5 Timely Implementation","level":4,"line_start":373,"line_end":387,"anchor":"#55-timely-implementation"}
+        {"header":"3. Final Standing Effect","level":3,"line_start":75,"line_end":242,"anchor":null},
+        {"header":"3.1 Anti-Aggregation of Gated-Pathway Effects","level":4,"line_start":116,"line_end":162,"anchor":"#31-anti-aggregation-of-gated-pathway-effects"},
+        {"header":"3.2 Plain Statement of Effect and Burden","level":4,"line_start":163,"line_end":180,"anchor":"#32-plain-statement-of-effect-and-burden"},
+        {"header":"3.3 Public Notice of Violation Findings","level":4,"line_start":181,"line_end":217,"anchor":"#33-public-notice-of-violation-findings"},
+        {"header":"3.4 Gatekeeper Checks Across Adopters and Levels of Trust","level":4,"line_start":218,"line_end":242,"anchor":"#34-gatekeeper-checks-across-adopters-and-levels-of-trust"},
+        {"header":"4. Restoration and Reassessment","level":3,"line_start":243,"line_end":303,"anchor":"#4-restoration-and-reassessment"},
+        {"header":"4.1 Reassessment and Restoration Outcomes","level":4,"line_start":252,"line_end":270,"anchor":"#41-reassessment-and-restoration-outcomes"},
+        {"header":"4.2 Permanent Locks","level":4,"line_start":271,"line_end":288,"anchor":"#42-permanent-locks"},
+        {"header":"4.3 Rest State and Archival","level":4,"line_start":289,"line_end":303,"anchor":"#43-rest-state-and-archival"},
+        {"header":"5. Enforcement Realism and Remedy Systems","level":3,"line_start":304,"line_end":393,"anchor":"#5-enforcement-realism-and-remedy-systems"},
+        {"header":"5.1 Remediation Capacity and Funding","level":4,"line_start":332,"line_end":351,"anchor":"#51-remediation-capacity-and-funding"},
+        {"header":"5.2 Remedy-System Durability","level":4,"line_start":352,"line_end":362,"anchor":"#52-remedy-system-durability"},
+        {"header":"5.3 Cross-Jurisdiction Continuity","level":4,"line_start":363,"line_end":367,"anchor":"#53-cross-jurisdiction-continuity"},
+        {"header":"5.4 Anti-Evasion and Look-through Authority","level":4,"line_start":368,"line_end":378,"anchor":"#54-anti-evasion-and-look-through-authority"},
+        {"header":"5.5 Timely Implementation","level":4,"line_start":379,"line_end":393,"anchor":"#55-timely-implementation"}
       ]
     },
     "core_14.000_misconduct_designation.md": {
@@ -2471,6 +2471,28 @@
         {"header":"8. Making and Changing Tax Rules","level":3,"line_start":378,"line_end":392,"anchor":"#8-making-and-changing-tax-rules"},
         {"header":"9. Taxpayer Rights","level":3,"line_start":393,"line_end":409,"anchor":"#9-taxpayer-rights"},
         {"header":"10. Outcome Review Measures","level":3,"line_start":410,"line_end":432,"anchor":"#10-outcome-review-measures"}
+      ]
+    },
+    "subcore_19.010_domestic_violence_and_coercive_control.md": {
+      "total_lines": 116,
+      "sections": [
+        {"header":"SUBCORE 19-A: DOMESTIC VIOLENCE AND COERCIVE CONTROL","level":1,"line_start":1,"line_end":116,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":42,"line_end":59,"anchor":null},
+        {"header":"2. Why Domestic Violence and Coercive Control Need a Dedicated Floor","level":3,"line_start":60,"line_end":74,"anchor":null},
+        {"header":"3. Pattern Recognition and Bounded Cross-Pathway Review","level":3,"line_start":75,"line_end":86,"anchor":null},
+        {"header":"4. Emergency Protection, Separation Locks, and Safe Exit","level":3,"line_start":87,"line_end":101,"anchor":null},
+        {"header":"5. Enforcement, Escalation, and Institutional Routing","level":3,"line_start":102,"line_end":116,"anchor":null}
+      ]
+    },
+    "subcore_19.020_violence_risk_and_survivor_safeguards.md": {
+      "total_lines": 103,
+      "sections": [
+        {"header":"SUBCORE 19-B: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":103,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":49,"anchor":null},
+        {"header":"2. Why At-Risk Sentients and Survivors Need Explicit Safeguards","level":3,"line_start":50,"line_end":64,"anchor":null},
+        {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":65,"line_end":74,"anchor":null},
+        {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":75,"line_end":87,"anchor":null},
+        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":88,"line_end":103,"anchor":null}
       ]
     },
     "subcore_20.010_special_enforcement_procedure.md": {
