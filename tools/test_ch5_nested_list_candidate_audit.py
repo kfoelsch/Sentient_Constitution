@@ -25,13 +25,13 @@ class NestedListCandidateTests(unittest.TestCase):
         return [item.line for item in scan_text(text, min_score=min_score)]
 
     def test_packed_semicolon_failure_is_flagged(self) -> None:
-        text = """#### Stay
+        text = """#### Freeze
 
 - **What it is**
   - **In scope:** A pause.
-<a id="stay-c"></a>
+<a id="freeze-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to use informal delay; keep a Stay indefinite; block contestability; treat a Stay as final approval; label a merits ruling as a Stay; or refuse to lift it.
+  - **Primary failure:** It is non-compliant to use informal delay; keep a Freeze indefinite; block contestability; treat a Freeze as final approval; label a merits ruling as a Freeze; or refuse to lift it.
 """
         hits = scan_text(text)
         self.assertEqual(self._lines(text), [7])
@@ -73,7 +73,7 @@ class NestedListCandidateTests(unittest.TestCase):
         self.assertEqual(scan_text(text), [])
 
     def test_skips_details_trace_lists(self) -> None:
-        text = """#### Stay
+        text = """#### Freeze
 
 <details>
 <summary>Trace</summary>
@@ -165,10 +165,10 @@ class NestedListCandidateTests(unittest.TestCase):
         self.assertEqual(scan_text(text), [])
 
     def test_min_score_filters(self) -> None:
-        text = """#### Stay
+        text = """#### Freeze
 
 - **What must hold**
-  - **Primary failure:** It is non-compliant to use informal delay; keep a Stay indefinite; block contestability; treat a Stay as final approval; label a merits ruling as a Stay; or refuse to lift it.
+  - **Primary failure:** It is non-compliant to use informal delay; keep a Freeze indefinite; block contestability; treat a Freeze as final approval; label a merits ruling as a Freeze; or refuse to lift it.
 """
         self.assertTrue(scan_text(text, min_score=8))
         self.assertEqual(scan_text(text, min_score=99), [])

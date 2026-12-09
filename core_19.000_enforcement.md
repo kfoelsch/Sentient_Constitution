@@ -96,7 +96,7 @@ This section says which outcomes must be carried out and from what moment they b
   - a forum order, including an interim or emergency measure ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); and
   - a certification outcome that requires a system or institution to act.
 - **From when:** an interim or emergency measure binds when it is issued. Any other outcome binds from the date it states, or, where it states none, from the date it becomes final.
-- **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend an outcome unless the forum hearing it orders a stay, with stated reasons and an end date.
+- **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend an outcome unless the forum hearing it orders a freeze, with stated reasons and an end date.
 
 <a id="4-who-carries-outcomes-out"></a>
 ### 4. Who Carries Outcomes Out

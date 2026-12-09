@@ -430,7 +430,7 @@ Default venue holds unless **section 6** transfers or consolidates.
 
 ##### 4.4.1 One Case Record, One Lead
 
-One Forum Case Record and one lead family ordinarily hear interdependent claims. Secondary issues may be certified, stayed, or resolved through issue preclusion as adopting documents provide, consistent with **Article XVII-A** (*Reliability and Trustworthiness Baseline*), **Article XVII-B** (*Right to Redress and Remedy*), and **Chapter Ten** joint-assessment and non-substitution discipline.
+One Forum Case Record and one lead family ordinarily hear interdependent claims. Secondary issues may be certified, frozen, or resolved through issue preclusion as adopting documents provide, consistent with **Article XVII-A** (*Reliability and Trustworthiness Baseline*), **Article XVII-B** (*Right to Redress and Remedy*), and **Chapter Ten** joint-assessment and non-substitution discipline.
 
 When one lead forum handles a mixed-stakes case, it must keep the **forum case record** clear enough that separate Chapter Ten contribution and violation measurements, any Chapter Ten designation, and Chapter Ten standing effects can still be audited separately and recorded in axis-pure Standing Records.
 

@@ -4,7 +4,7 @@
 Rule ID: GROUND-QUALIFIED-01
 
 In the corpus a *ground* is a stated reason that supports an outcome: a ground for
-denial or revocation, for a stay, for an Interim Hold, for reopening. Written bare
+denial or revocation, for a freeze, for an Interim Hold, for reopening. Written bare
 ("a ground", "the grounds", "that ground") the word leaves the reader to work out
 which outcome and whose reason is meant, and two grounds on one page are easy to
 mix up. The same trouble the bare "finding" had.

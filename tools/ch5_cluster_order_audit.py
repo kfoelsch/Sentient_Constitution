@@ -30,7 +30,7 @@ EXPECTED_TOPIC_GROUPS: dict[str, list[str]] = {
         "Class Repair Window",
         "Timely Resolution",
         "Merits Determination",
-        "Stay",
+        "Freeze",
         "Under Challenge",
         "Interim Hold",
         "Enforcement Record",

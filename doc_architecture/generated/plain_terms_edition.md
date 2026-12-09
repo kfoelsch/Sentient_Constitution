@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **509** of **791** headings carry a gloss (64%).
+Coverage: **510** of **788** headings carry a gloss (65%).
 
 ## Contents
 
@@ -24,7 +24,7 @@ Coverage: **509** of **791** headings carry a gloss (64%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (41/43 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (20/22 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (15/17 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (21/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (14/16 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/22 glossed)
@@ -33,14 +33,13 @@ Coverage: **509** of **791** headings carry a gloss (64%).
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
 - [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (5/6 glossed)
-- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (45/53 glossed)
+- [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (46/54 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
 - [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/27 glossed)
 - [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (10/15 glossed)
 - [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (8/9 glossed)
-- [SUBCORE 19-A: SPECIAL ENFORCEMENT](#subcore-19-a-special-enforcement) — `subcore_19.010_special_enforcement.md` (6/10 glossed)
 - [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (15/32 glossed)
 - [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-one-non-regression-and-substantive-amendment-validity) — `core_21.000_non_regression.md` (7/8 glossed)
 - [CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](#chapter-twenty-two-amendment-ratification-and-procedural-validity) — `core_22.000_amendment_ratification.md` (23/34 glossed)
@@ -2151,7 +2150,7 @@ secrecy cannot erase accountability, hide evidence that clears someone, let oper
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.050_rights_part_f.md`](../../core_04.050_rights_part_f.md) · 15/17 headings glossed
+Source file: [`core_04.050_rights_part_f.md`](../../core_04.050_rights_part_f.md) · 21/23 headings glossed
 
 #### Part F: Standing, Justice, and Timely Review
 
@@ -2183,29 +2182,41 @@ these rules apply to every standing decision, whether it opens a role or closes 
 
 [Source](../../core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits)
 
-##### Article XXVIII-C: Contribution, Competency Bars, and Gated-Pathway Eligibility
+##### Article XXVIII-C: Standing Forums and Record Supervision
+
+independent forums supervise challenges to Standing Records — they can fix, freeze, or set aside a bad record, issue temporary holds, direct investigations, delegate technical questions, and refer issues to other forum families. Filing a case is never a standing verdict by itself.
+
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-c-standing-forums-and-record-supervision)
+
+##### Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
+
+standing locks come only from verified violations. Whenever access on a gated pathway is restricted, limited for capacity reasons, or temporarily held while a case is open, you get clear reasons, a time limit where feasible, a real way to challenge and reverse it, and limits that stay no broader than safety or fair process require.
+
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions)
+
+##### Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility
 
 this is how gated pathways open. Ordinary participation, including the governance vote, stays open under published, contestable eligibility rules based on present evidence — not brand, scale, or past reputation. A trust-sensitive role opens when verified competence, experience, and help meet its published **competency bar**, producing a **competency clearance**. Informal and community experience counts on the same terms as formal experience. Help is recorded on its own track and never cancels verified harm; a clearance does not lift a standing lock.
 
 [Source](../../core_04.050_rights_part_f.md#article-xxi-c-good-standing-responsibility-and-continuous-audit)
 
-##### Article XXVIII-D: Violations and Standing Locks
+##### Article XXVIII-F: Violations and Standing Locks
 
-this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-E** (*Voting and Special Locks*).
+this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-G** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-G** (*Voting and Special Locks*).
 
-[Source](../../core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks)
 
-##### Article XXVIII-E: Voting and Special Locks
+##### Article XXVIII-G: Voting and Special Locks
 
-some locks carry extra rules on top of [Article XXVIII-D](../../core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.
+some locks carry extra rules on top of [Article XXVIII-F](../../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** carries those mandatory rules.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxviii-e-voting-and-special-locks)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks)
 
-##### Article XXVIII-F: Integration Records, Disclosure Boundaries, and Anti-Aggregation
+##### Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation
 
 the standing system may assemble an internal integration record so it can work out which gated roles or privileges are open, limited, or locked — side by side, never blended into a score. Gatekeepers only learn whether an effect applies to the specific gated pathway they control, may not pass that answer on, and may not force you to show your Standing Record. Only named oversight proceedings may inspect cross-pathway records, and severe-violation notices can never be turned into a profile, rank, or screening product.
 
-[Source](../../core_04.050_rights_part_f.md#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation)
+[Source](../../core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation)
 
 #### Article XXIX: Justice After Verified Violation
 
@@ -2221,9 +2232,33 @@ justice works through **violation**, **correction**, and **prevention**. Address
 
 ##### Article XXIX-B: Restriction Floors
 
-this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Twelve**.
+this is the floor under every serious restriction. A serious restriction needs a proven safety need, a fair path to repair, rehabilitation where feasible, and evidence anyone can audit — aimed only at the sentient, institution, or Operating Party responsible, with a clock, a review, equal dignity, and a real way back. Restraint of movement, custody conditions, involuntary suspension, and the ban on deprivation of life sit in **Articles XXIX-C to XXIX-F**.
 
 [Source](../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)
+
+##### Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment
+
+when someone is violent or poses a serious danger to others, restraint must follow a lightest-first ladder — locks and supervision first, then house arrest (never with or near anyone harmed), and imprisonment only as a last resort when house arrest cannot protect others.
+
+[Source](../../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment)
+
+##### Article XXIX-D: Conditions of Custody and Restriction
+
+being in custody, house arrest, or containment never strips a sentient of healthcare or system maintenance, counsel, speech and redress, family contact, education, or re-entry planning — and never permits sensory deprivation, unreviewed solitary confinement, or altering a synthetic or hybrid sentient's mind or memory.
+
+[Source](../../core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction)
+
+##### Article XXIX-E: Suspension
+
+forcibly stopping a sentient's experience or decision-making — whether by sedation, induced coma, or pausing a synthetic or hybrid sentient — is a liberty restriction allowed only as a temporary bridge when secure awake or running custody cannot prevent serious harm, under strict Tier A independent review clocks and a suspension escalation point.
+
+[Source](../../core_04.050_rights_part_f.md#article-xxix-e-suspension)
+
+##### Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure
+
+killing or irreversibly terminating a sentient is never permitted as a penalty, sanction, or public-safety measure — protective restraint is the outer limit.
+
+[Source](../../core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure)
 
 #### Article XXX: Timely Retrospective Review and Restorative Alignment
 
@@ -3027,7 +3062,7 @@ a competency bar is the published standard for a gated pathway. Competency clear
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
-Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 45/53 headings glossed
+Source file: [`core_12.000_violation_consequences.md`](../../core_12.000_violation_consequences.md) · 46/54 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3265,7 +3300,7 @@ an influence-pathway lock closes the routes used to shape a decision, either to 
 
 ###### 4.4.7 Capacity Locks
 
-when a sentient commits a violation by misusing a particular power, a lock can close that power: making new sentients, acting through tools and networks, operating at scale, or gaining new abilities. Each lock is written for the power and not for the kind of being, so a human and any other sentient meet it on the same terms. A lock can take away outside means. It can never reach into a body or a mind.
+when a sentient commits a violation by misusing a particular power, a lock can close that power: acting through tools and networks, operating at scale, or gaining new abilities. Each lock is written for the power and not for the kind of being, so a human and any other sentient meet it on the same terms. A lock can take away outside means. It can never reach into a body or a mind. (Halting new sentient instantiation is a mandatory special lock in [§4.5.10 Creation Lock](../../core_12.000_violation_consequences.md#4510-creation-lock).)
 
 [Source](../../core_12.000_violation_consequences.md#447-capacity-locks)
 
@@ -3334,6 +3369,12 @@ a sentient who took, hid, or misused money that was not theirs, or lied to get i
 a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.
 
 [Source](../../core_12.000_violation_consequences.md#459-risk-authority-standing-lock)
+
+###### 4.5.10 Creation Lock
+
+anyone — whether an individual or a frontier lab — who unlawfully instantiates sentients or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings loses the authority and outside means to create new sentients until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes any sentient already created.
+
+[Source](../../core_12.000_violation_consequences.md#4510-creation-lock)
 
 ##### 4.6 Interim Holds and Locks
 
@@ -4054,64 +4095,6 @@ an outcome is carried out exactly as decided. Carrying it out harder, wider, or 
 freezing or seizing money or property, anything that could turn violent, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcore 19-A. This section says which matters go there.
 
 [Source](../../core_19.000_enforcement.md#8-routing-to-special-enforcement)
-
-## SUBCORE 19-A: SPECIAL ENFORCEMENT
-
-Source file: [`subcore_19.010_special_enforcement.md`](../../subcore_19.010_special_enforcement.md) · 6/10 headings glossed
-
-#### 1. Purpose, Role, and Scope
-
-taking someone's money or property, or using force, can do lasting harm even when the outcome behind it is right. This chapter holds the extra rules for those steps, and for finding out why enforcement keeps failing so that the cause can be fixed. The aim is that enforcement leaves as little trauma behind as the outcome allows.
-
-[Source](../../subcore_19.010_special_enforcement.md#1-purpose-role-and-scope)
-
-#### 2. Why Special Enforcement Exists
-
-some outcomes can only be delivered by freezing or seizing money or property, or by using force. These steps keep sentients safe from someone who is still dangerous, protect the wellbeing of those who depend on an outcome, and recover what is owed so harm can be repaired. Because they are so strong, this chapter makes sure they are used with the most care, and that enforcement failures are fixed at their source.
-
-[Source](../../subcore_19.010_special_enforcement.md#2-why-special-enforcement-exists)
-
-#### 3. Shared Floors
-
-before anyone freezes or seizes money or property, or uses force, a forum must issue an Enforcement Record that says what may be done and the facts it rests on. The enforcement body must say why and choose the gentlest step that will work, and someone independent must be able to check it quickly. The sentients around the target are protected too, and harm done along the way is cared for.
-
-[Source](../../subcore_19.010_special_enforcement.md#3-shared-floors)
-
-##### 3.1 Whether to Act
-
-*(no plain-terms gloss in source)*
-
-[Source](../../subcore_19.010_special_enforcement.md#31-whether-to-act)
-
-##### 3.2 How to Act
-
-*(no plain-terms gloss in source)*
-
-[Source](../../subcore_19.010_special_enforcement.md#32-how-to-act)
-
-##### 3.3 Checks and Care
-
-*(no plain-terms gloss in source)*
-
-[Source](../../subcore_19.010_special_enforcement.md#33-checks-and-care)
-
-#### 4. Money, Assets, and Seizure
-
-money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.
-
-[Source](../../subcore_19.010_special_enforcement.md#4-money-assets-and-seizure)
-
-#### 5. Potential Violence and Force
-
-where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out an outcome. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.
-
-[Source](../../subcore_19.010_special_enforcement.md#5-potential-violence-and-force)
-
-#### 6. Root-Cause Evaluation
-
-when enforcement keeps failing in the same way, someone independent finds out why. They look at design, incentives, and capacity, not just at the individuals involved. What they find is published, and a plan to fix it gets deadlines.
-
-[Source](../../subcore_19.010_special_enforcement.md#6-root-cause-evaluation)
 
 ## CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP
 

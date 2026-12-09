@@ -455,6 +455,57 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 
 ---
 
+<a id="ordinary-participation"></a>
+
+#### Ordinary Participation
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+- Read with:
+  - [Participant Standing](subcore_03.070_band_accountability.md#participant-standing),
+  - [Competency Bar](subcore_03.070_band_accountability.md#competency-bar),
+  - [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance),
+  - [Standing Lock](subcore_03.070_band_accountability.md#standing-lock),
+  - [Stakeholder](subcore_03.090_band_participation.md#stakeholder),
+  - [Recognized Sentient](subcore_03.090_band_participation.md#recognized-sentient), and
+  - [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*).
+
+</details>
+
+<br>
+
+*In plain terms: everyday community and constitutional participation — including general community life, public speech, peaceful dissent, everyday commerce, stakeholder voice, dispute access, and the governance vote — that stays open by default without needing a competency test, clearance, or prior contribution record.*
+
+- **What it is**
+  - **In scope:** Everyday constitutional and community participation that remains open by default to every eligible sentient without requiring a [Competency Bar](subcore_03.070_band_accountability.md#competency-bar), a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance), or a prior Contribution Standing Record ([Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*)). It includes:
+    - general community life, public expression, deliberation, peaceful assembly and dissent, voluntary association, and everyday commerce or service use;
+    - **governance-voting** under published, universal eligibility rules ([Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*));
+    - **stakeholder-participation** as an affected party in a system's decisions ([Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)); and
+    - ordinary access to notice, verification, challenge, dispute resolution, and remedy — including ordinary dispute-sequencing routes before filing a Direct Case.
+  - **Restriction boundary:** Ordinary participation may not be closed by a Competency Bar, credential monopoly, social ranking, or the absence of a Standing Record. It may be narrowed or suspended only through:
+    - an active [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)); or
+    - a narrow, time-bounded **Interim Hold** or lawful protective restriction subject to [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*) and [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
+    No restriction on ordinary participation may cut off **Article III-A** (*Survival*) essentials or constitutionally protected access to challenge and remedy.
+  - **Out of scope:**
+    - **trust-sensitive or gated roles** — delegated institutional or governing authority, oversight or forum-panel seats, high-risk stewardship, or specialist functions that lawfully require a published Competency Bar and Competency Clearance under [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*);
+    - **[Interested Party](subcore_03.070_band_accountability.md#interested-party) status** — taking part in ordinary participation does not by itself make a sentient an Interested Party for recusal or conflict-of-interest purposes; and
+    - **physical territorial residency or hosting at volume** — ordinary participation in a virtual or federated community does not by itself create a right to physical residency or hosting where no local physical stake exists (see [Recognized Sentient](subcore_03.090_band_participation.md#recognized-sentient)).
+<a id="ordinary-participation-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Does everyday participation stay genuinely open by default without hidden gates, credential monopolies, or raised cost and delay?*
+  - **Primary assessment:** Check whether:
+    1. eligible sentients can engage in community life, stakeholder voice, dispute access, and **governance-voting** without presenting a Competency Clearance, reputation score, or prior Contribution Standing Record;
+    2. no adopting community or operator reclassifies ordinary participation as a trust-sensitive gated role or substantially raises its practical cost or delay (**Subcore 14-A**); and
+    3. every restriction on ordinary participation rests on a verified violation finding and active Standing Lock (or a narrow, time-bounded Interim Hold) with timely review under [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*).
+<a id="ordinary-participation-c"></a>
+- **What must hold**
+  - **Primary failure:** requiring a Competency Clearance, prior Contribution Standing Record, or reputation score for ordinary participation, or disguising ordinary participation as a trust-sensitive gated role to exclude sentients.
+  - **Secondary failure:** restricting ordinary participation without a verified violation finding and applicable Standing Lock (or narrow lawful Interim Hold), or using practical cost, delay, or opaque friction to block access.
+
+---
+
 <a id="personhood"></a>
 
 #### Personhood

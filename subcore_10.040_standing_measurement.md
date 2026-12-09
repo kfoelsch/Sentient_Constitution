@@ -274,16 +274,16 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 | --- | --- |
 | Avoidable delay in responding or escalating, where there was a duty to act and the capacity to do so | Recorded as a separate fact about conduct. Any extra loss the delay caused is counted in the LEQU estimate once. |
 | An independently verified injury to a forum's integrity (damage to the fairness of the forum) | Counted in the LEQU estimate exactly once. Dishonest omission, deliberately failing the recusal process, coercion, danger to liberty, and other conduct facts stay separate descriptors. |
-| **Obstruction of accountability** (verified interference with the machinery that lets anyone responsible be held answerable, such as evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths) | Stays a separately recorded conduct fact. Any extra loss it caused on the gated pathway is counted in the LEQU estimate once. |
+| **Obstruction of accountability** (verified interference with the machinery that lets anyone responsible be held answerable, such as evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths) | Freezes a separately recorded conduct fact. Any extra loss it caused on the gated pathway is counted in the LEQU estimate once. |
 
 **Conduct facts recorded apart from the size of the harm:**
 
 | **What you find** | **How to record it** |
 | --- | --- |
 | Deception, concealment, evasion, repeating the conduct after notice, reckless disregard, structural enablement (setting things up so harm is easy or likely), or abuse of a major dependency imbalance (exploiting someone who relies heavily on you) | Each stays a separately recorded conduct fact. |
-| Violence, coercion, manipulation, or danger to liberty | Stays separately recorded and may require stronger safeguards whatever the slot. |
-| Negligent, knowing, or reckless failure in handling a risk to others | Stays separately recorded and may require stronger safeguards whatever the slot. The danger itself is measured as [LEQU at risk](#lequ-at-risk). |
-| [Cruelty](subcore_03.070_band_accountability.md#cruelty) (verified suffering as an end in itself, or gratuitous or degrading harm beyond what was necessary and proportionate) | Stays a separately recorded conduct fact. It may require stronger safeguards and limits on degrading remedies under [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
+| Violence, coercion, manipulation, or danger to liberty | Freezes separately recorded and may require stronger safeguards whatever the slot. |
+| Negligent, knowing, or reckless failure in handling a risk to others | Freezes separately recorded and may require stronger safeguards whatever the slot. The danger itself is measured as [LEQU at risk](#lequ-at-risk). |
+| [Cruelty](subcore_03.070_band_accountability.md#cruelty) (verified suffering as an end in itself, or gratuitous or degrading harm beyond what was necessary and proportionate) | Freezes a separately recorded conduct fact. It may require stronger safeguards and limits on degrading remedies under [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Responsibility and attribution:**
 

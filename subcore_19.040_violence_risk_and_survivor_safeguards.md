@@ -13,7 +13,7 @@
 - Upstream:
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
   - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*);
-  - [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
+  - [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
 - Read with:
   - [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*);
@@ -60,7 +60,7 @@ Standard enforcement and Standing Record rules assume two parties who can safely
 - Chapter Four Articles:
   - **Article III-A** (*Survival*);
   - **Article VII-A** (*Self-Ownership of Body*); and
-  - **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
+  - **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
 
 ### 3. Immediate Safety and Interim Protection
 
@@ -79,7 +79,7 @@ From the moment a credible risk of violence is reported, these safety floors gov
 Every record custodian, forum, and enforcer must enforce these non-disclosure boundaries:
 
 - **Sealed location and contact data:** A survivor's or at-risk sentient's residential address, shelter location, workplace, routing endpoints, and contact details are protected under **Subcore 4-A** (*Data Types*) and must be sealed from the party posing the threat and from public filings.
-- **Standing Record and public-notice safety:** Under **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation, Plain Statement, and Public Notice*):
+- **Standing Record and public-notice safety:** Under **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation, Plain Statement, and Public Notice*):
   - gatekeeper checks and Standing Record access logs must never disclose a survivor's location, contact details, or protective-proceeding details;
   - public notices of severe verified violations never name the harmed sentient, protected reporter, or witness without informed, pressure-free, revocable consent; and
   - developing sentients' identities are always withheld from public notices.

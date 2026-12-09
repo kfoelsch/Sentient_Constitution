@@ -50,8 +50,8 @@ flowchart TB
     %% Each row heading is a borderless node on the diagram's center line, above its boxes. Invisible
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     DH1["Articles XXVIII–XXIX"]
-    D1["Article XXVIII · Standing and Participation Status<br/><br/>• Standing distinctions<br/>• Contestability and restriction limits<br/>• Contribution, competency bars, and gated-pathway eligibility<br/>• Violations and standing locks<br/>• Voting and special locks<br/>• Integration records, disclosure boundaries, and anti-aggregation"]
-    D2["Article XXIX · Justice After Verified Violation<br/><br/>• Justice objective and scope<br/>• Restriction floors"]
+    D1["Article XXVIII · Standing and Participation Status<br/><br/>• Standing distinctions<br/>• Contestability and restriction limits<br/>• Standing forums and record supervision<br/>• Procedural reviewability of gated-pathway restrictions<br/>• Contribution, competency bars, and gated-pathway eligibility<br/>• Violations and standing locks<br/>• Voting and special locks<br/>• Integration records, disclosure boundaries, and anti-aggregation"]
+    D2["Article XXIX · Justice After Verified Violation<br/><br/>• Justice objective and scope<br/>• Restriction floors<br/>• Restraint of movement, house arrest, and imprisonment<br/>• Conditions of custody and restriction<br/>• Suspension<br/>• Prohibition of deprivation of life as a justice measure"]
     DH4["Timely review and restorative alignment"]
     D7["Article XXX · Timely Retrospective Review and Restorative Alignment<br/><br/>• Retrospective review and disclosure<br/>• Rights-collision procedure<br/>• Restorative alignment<br/>• Timely resolution and anti-delay"]
     D0 ~~~ DH1
@@ -89,6 +89,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Participant Standing](subcore_03.070_band_accountability.md#participant-standing) · [O](subcore_03.070_band_accountability.md#participant-standing) · [M](subcore_03.070_band_accountability.md#participant-standing-constitutional-a) · [A](subcore_03.070_band_accountability.md#participant-standing-constitutional-a) · [C](subcore_03.070_band_accountability.md#participant-standing-constitutional-c)
+- [Ordinary Participation](subcore_03.090_band_participation.md#ordinary-participation) · [O](subcore_03.090_band_participation.md#ordinary-participation) · [M](subcore_03.090_band_participation.md#ordinary-participation-a) · [A](subcore_03.090_band_participation.md#ordinary-participation-a) · [C](subcore_03.090_band_participation.md#ordinary-participation-c)
 - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) · [O](subcore_03.090_band_participation.md#stakeholder) · [M](subcore_03.090_band_participation.md#stakeholder-a) · [A](subcore_03.090_band_participation.md#stakeholder-a) · [C](subcore_03.090_band_participation.md#stakeholder-c)
 - [Material Impact](subcore_03.085_band_oversight.md#material-impact) · [O](subcore_03.085_band_oversight.md#material-impact) · [M](subcore_03.085_band_oversight.md#material-impact-a) · [A](subcore_03.085_band_oversight.md#material-impact-a) · [C](subcore_03.085_band_oversight.md#material-impact-c)
 - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [O](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [M](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [A](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [C](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-c)
@@ -135,7 +136,7 @@ Participant standing is recognized from constitutionally valid Standing Records,
 
 The two are kept separate and never blended into a net score. Having no Standing Record is the ordinary state, not an adverse fact ([Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*)).
 
-Participant standing is not reputation or social esteem, and it does not itself impose access restrictions. Ordinary participation pathways, including **governance-voting**, stay open under published eligibility criteria. Beyond that, gated pathways open and close only through:
+Participant standing is not reputation or social esteem, and it does not itself impose access restrictions. [Ordinary participation](subcore_03.090_band_participation.md#ordinary-participation), including **governance-voting**, stays open under published eligibility criteria. Beyond that, gated pathways open and close only through:
 
 - **Competency clearance (opening trust-sensitive pathways):** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) records that verified competence, experience, and contribution meet the published, contestable [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) for that gated pathway.
 - **Standing lock (closing any gated pathway):** a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) prevents or limits a specific gated pathway while a verified violation finding remains unresolved or materially unremediated. Contribution and competency clearance do not offset or waive an applicable standing lock. Restrictive consequences attach only through [Standing Effect](subcore_03.070_band_accountability.md#standing-effect) and [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) on gated pathways.
@@ -155,11 +156,13 @@ Participant standing alone must not foreclose survival-critical access under **A
 *Article structure:*
 
 - [XXVIII-A](#article-xxviii-a-standing-distinction) states the scope of standing mechanisms and the boundaries they may not cross;
-- [XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) states the process rules for every standing decision;
-- [XXVIII-C](#article-xxviii-c-contribution-competency-bars-and-gated-pathway-eligibility) governs how gated pathways open;
-- [XXVIII-D](#article-xxviii-d-violations-and-standing-locks) governs how they close;
-- [XXVIII-E](#article-xxviii-e-voting-and-special-locks) adds the rules for voting locks and special locks; and
-- [XXVIII-F](#article-xxviii-f-integration-records-disclosure-boundaries-and-anti-aggregation) sets the boundaries for integration records, gatekeeper disclosure, and anti-aggregation.
+- [XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) states the verified-input, pluralism, and proportionality limits for standing decisions;
+- [XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) states how forums supervise Standing Records, investigations, freezes, and referrals;
+- [XXVIII-D](#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) states the procedural review safeguards for every gated-pathway restriction;
+- [XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) governs how gated pathways open;
+- [XXVIII-F](#article-xxviii-f-violations-and-standing-locks) governs how they close;
+- [XXVIII-G](#article-xxviii-g-voting-and-special-locks) adds the rules for voting locks and special locks; and
+- [XXVIII-H](#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) sets the boundaries for integration records, gatekeeper disclosure, and anti-aggregation.
 
 #### Article XXVIII-A: Standing Distinction
 <details>
@@ -195,7 +198,7 @@ Participant standing, Standing Records, competency bars, competency clearances, 
 - <a id="anti-substitution-sentience-status-xviii"></a>**Sentience status:** must not be used to decide whether an entity is a sentient being; sentience status is decided only under **Article VI-B** (*Sentience-Status Adjudication Floor*).
 - **Silence is the default:** must not treat the absence of a Standing Record as an adverse fact, or require a Standing Record or a "no record" attestation as a condition of survival essentials, ordinary commerce, or participation as an affected party — having no Standing Record is the ordinary state under [Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*).
 - **Protected dissent:** must not treat dissent or peaceful protest under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) as an adverse fact or weighting factor for any gated pathway.
-- **No profiling or public ranking:** must not assemble gated-pathway effects or integration records into a profile, ranking, or public display, subject to the integration-record and disclosure boundaries in **Article XXVIII-F** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
+- **No profiling or public ranking:** must not assemble gated-pathway effects or integration records into a profile, ranking, or public display, subject to the integration-record and disclosure boundaries in **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
 
 #### Article XXVIII-B: Contestability and Proportional Restriction Limits
 <details>
@@ -227,43 +230,20 @@ Participant standing, Standing Records, competency bars, competency clearances, 
 
 *In plain terms: these rules apply to every standing decision, whether it opens a role or closes one. Only verified Standing Records count — allegations and intake labels are not standing verdicts. Every Standing Record and decision must be open to real challenge, and no single authority or hidden algorithm may decide standing on its own. Any restriction must come with reasons, fit what was verified, and stay no broader than process or safety needs. Standing alone must never cut off survival essentials or constitutionally required audit, challenge, and remedy.*
 
-This Article sets out the contestability and proportionality limits on standing restrictions:
+Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from axis-pure **contribution Standing Records** or **violation Standing Records** under [Subcore 10-B — §4 Question 1 — What Happened?](subcore_10.020_standing_assessment.md#4-question-1--what-happened). Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply violation nature or contribution nature for standing by themselves (rule owned by [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)).
 
 **What a decision on standing may rest on:**
 
-- **Verified-input gate and record contestability:** Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from axis-pure **contribution Standing Records** or **violation Standing Records** under [Subcore 10-B — §4 Question 1 — What Happened?](subcore_10.020_standing_assessment.md#4-question-1--what-happened). Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply violation nature or contribution nature for standing by themselves (rule owned by [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)).
+- **Record contestability and separation:**
   - Every Standing Record must state how to challenge it, which forum or authority reviews it, and the conditions for correction, restoration, expiration, or scheduled review under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
   - Linked contribution and violation records must cross-reference one another where required, remain auditable and open to challenge, and must not collapse into a merged score, blended merits answer, or undifferentiated standing label.
 - **Pluralism and contestability:** Evaluations of standing must remain pluralistic, auditable, transparent enough for meaningful review, and contestable.
   - No single authority, dataset, reputation channel, or opaque algorithmic system may unilaterally determine standing in a manner that forecloses meaningful review.
   - Eligibility criteria, competency bars, competency clearances, standing locks, and positive standing recognition must remain contestable, reviewable, and non-monopolistic, and remain subject to continuous audit under this Article and designated implementation text.
 
-**Forums and review:**
-
-- **Forum supervision and record challenge:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forum families supervise accessible challenge and, when the facts are verified under Subcores 3-A to 3-C, may (rule owned by [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)):
-  - **open, update, or correct** Standing Records under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents); or
-  - **set a bad record aside on challenge**.
-- **Forum boundary:** A filed case is not standing by itself.
-  - What parties claim, file, or argue while a dispute is still open does not, on its own, count as verified help or harm on anyone's Standing Record (see [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), which owns this rule).
-  - That limit never weakens your right to challenge a decision, get it fixed, get temporary protection while the case is pending, or get a fair process under:
-    - **Article XVII-A** (*Reliability and Trustworthiness Baseline*);
-    - **Article XVII-B** (*Right to Redress and Remedy*); and
-    - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
-- **Procedural reviewability:** These rules apply whenever standing is materially restricted, downgraded, or suspended, for any reason, including:
-  - a [standing lock](subcore_03.070_band_accountability.md#standing-lock) after a verified violation finding ([Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*));
-  - a competency clearance limited or withdrawn after failed retesting or a verified change in role-relevant capacity, where no wrongdoing is involved ([Article XXVIII-C](#article-xxviii-c-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*));
-  - temporary protective limits while a case is still open, before anything is verified ([Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (*Interim Protection*)), which for a named sentient's use of a gated pathway means an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-
-  In each case, the system must apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and must:
-  - explain **why** in clear terms;
-  - set a **time limit** on the restriction where that is feasible under **Article XXIX-B** (*Restriction Floors*);
-  - provide a **working path** to challenge the decision, get it reviewed, fix what is wrong, and ask for another look.
-
-  While a challenge is pending, any temporary limits must stay only as broad — and only as hard to undo — as safety, integrity, or fair process actually require.
-
 **Limits on restrictions:**
 
-- **Proportionality:** Restrictions on standing must remain necessary and proportionate under **Necessity**, **Proportionality**, **Article XXIX-B** (*Restriction Floors*), and **Article XXIX-B** (*Restriction Floors*). How standing locks are fitted to the harm is stated in [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+- **Proportionality:** Restrictions on standing must remain necessary and proportionate under **Necessity**, **Proportionality**, and **Article XXIX-B** (*Restriction Floors*). How standing locks are fitted to the harm is stated in [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*).
 - **Rights-Floor minimums and non-foreclosure:** Participant standing, competency bars, competency clearances, and standing locks govern role eligibility and gated pathways only. They must not:
   - suspend, waive, extinguish, or reduce the **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle);
   - foreclose survival-critical access or **Article III-A** (*Survival*) resource-allocation and dependency floors where materially implicated; or
@@ -272,9 +252,85 @@ This Article sets out the contestability and proportionality limits on standing 
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
     - **Article XXII-B** (*Transparency, Auditability, and Contestability*).
 
+#### Article XXVIII-C: Standing Forums and Record Supervision
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: [Subcore 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*Forum Boundary*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forums and jurisdiction*); [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*Escalation and Questions for Ruling*).
+- Read with: [Article XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*); [Article XXVIII-D](#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+- [Freeze](subcore_03.070_band_accountability.md#freeze) · [O](subcore_03.070_band_accountability.md#freeze) · [M](subcore_03.070_band_accountability.md#freeze-a) · [A](subcore_03.070_band_accountability.md#freeze-a) · [C](subcore_03.070_band_accountability.md#freeze-c)
+- [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) · [O](subcore_03.070_band_accountability.md#interim-hold) · [M](subcore_03.070_band_accountability.md#interim-hold-a) · [A](subcore_03.070_band_accountability.md#interim-hold-a) · [C](subcore_03.070_band_accountability.md#interim-hold-c)
+
+</details>
+
+<br>
+
+*In plain terms: independent forums supervise challenges to Standing Records — they can fix, freeze, or set aside a bad record, issue temporary holds, direct investigations, delegate technical questions, and refer issues to other forum families. Filing a case is never a standing verdict by itself.*
+
+[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forum families supervise accessible challenge to Standing Records and standing restrictions, while keeping open disputes strictly separate from verified standing outcomes.
+
+- **Forum supervision and record challenge:** Supervising [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forums may (rule owned by [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)):
+  - **open, update, or correct** Standing Records under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) when facts are verified under Subcores 3-A to 3-C;
+  - **set a bad record aside** on challenge;
+  - **freeze (pause reliance on) a disputed Standing Record** where substantial evidence indicates it is materially inaccurate, pending review results under [Chapter Sixteen §5.5](core_16.000_forum.md#55-contests-of-standing-records) (*Contests of Standing Records*) and [Freeze](subcore_03.070_band_accountability.md#freeze);
+  - **issue a temporary hold** ([Interim Hold](subcore_03.070_band_accountability.md#interim-hold)) on a gated pathway while a case is pending where safety, integrity, or fair process requires it under [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (*Interim Hold on a Named Sentient's Pathway*);
+  - **direct investigation into key factual questions** needed to verify a Standing Record, through independent investigative channels;
+  - **open investigations into systems or institutions** when discovery in a case reveals credible grounds for systemic or institutional non-compliance;
+  - **delegate technical questions** to [Technical Forums](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where specialist technical verification is required; and
+  - **identify and refer issues** arising in a case that belong to other forum families under [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Escalation and Questions for Ruling*).
+- **Forum boundary:** A filed case is not standing by itself.
+  - What parties claim, file, or argue while a dispute is still open does not, on its own, count as verified help or harm on anyone's Standing Record (see [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), which owns this rule).
+  - That limit never weakens your right to challenge a decision, get it fixed, get temporary protection while the case is pending, or get a fair process under:
+    - **Article XVII-A** (*Reliability and Trustworthiness Baseline*);
+    - **Article XVII-B** (*Right to Redress and Remedy*); and
+    - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+
+#### Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Competency Bars and Clearances*); [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Interim Protection*).
+- Read with: [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Standing Forums and Record Supervision*); [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) · [O](subcore_03.070_band_accountability.md#standing-lock) · [M](subcore_03.070_band_accountability.md#standing-lock-a) · [A](subcore_03.070_band_accountability.md#standing-lock-a) · [C](subcore_03.070_band_accountability.md#standing-lock-c)
+- [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) · [O](subcore_03.070_band_accountability.md#interim-hold) · [M](subcore_03.070_band_accountability.md#interim-hold-a) · [A](subcore_03.070_band_accountability.md#interim-hold-a) · [C](subcore_03.070_band_accountability.md#interim-hold-c)
+
+</details>
+
+<br>
+
+*In plain terms: standing locks come only from verified violations. Whenever access on a gated pathway is restricted, limited for capacity reasons, or temporarily held while a case is open, you get clear reasons, a time limit where feasible, a real way to challenge and reverse it, and limits that stay no broader than safety or fair process require.*
+
+Standing restrictions (standing locks) come only from verified violations. Whenever access on a gated pathway is materially restricted, limited, or temporarily held — whether through a verified violation, a non-disciplinary capacity change, or an interim protective hold — these review rules apply:
+
+- **Standing lock after a verified violation:** a [standing lock](subcore_03.070_band_accountability.md#standing-lock) after a verified violation finding ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*));
+- **Non-disciplinary capacity change:** a competency clearance limited or withdrawn after failed retesting or a verified change in role-relevant capacity, where no wrongdoing is involved ([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*));
+- **Temporary interim protection:** temporary protective limits while a case is still open, before anything is verified ([Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (*Interim Protection*)), which for a named sentient's use of a gated pathway means an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+In each case, the system must apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and must:
+
+- explain **why** in clear terms;
+- set a **time limit** on the restriction where that is feasible under **Article XXIX-B** (*Restriction Floors*);
+- provide a **working path** to challenge the decision, get it reviewed, fix what is wrong, and ask for another look.
+
+While a challenge is pending, any temporary limits must stay only as broad — and only as hard to undo — as safety, integrity, or fair process actually require.
+
 <a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
 <a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>
-#### Article XXVIII-C: Contribution, Competency Bars, and Gated-Pathway Eligibility
+#### Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -284,17 +340,17 @@ This Article sets out the contestability and proportionality limits on standing 
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4) (*contribution Standing Records*); [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2)(*competency bars and clearances*); [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)(*governance-voting eligibility*).
-- Read with: [Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (S10-B §4.4) (*linked Standing Records and no-offset bridge*); [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
+- Read with: [Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (S10-B §4.4) (*linked Standing Records and no-offset bridge*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Participant Standing](subcore_03.070_band_accountability.md#participant-standing) · [O](subcore_03.070_band_accountability.md#participant-standing) · [M](subcore_03.070_band_accountability.md#participant-standing-constitutional-a) · [A](subcore_03.070_band_accountability.md#participant-standing-constitutional-a) · [C](subcore_03.070_band_accountability.md#participant-standing-constitutional-c)
+- [Ordinary Participation](subcore_03.090_band_participation.md#ordinary-participation) · [O](subcore_03.090_band_participation.md#ordinary-participation) · [M](subcore_03.090_band_participation.md#ordinary-participation-a) · [A](subcore_03.090_band_participation.md#ordinary-participation-a) · [C](subcore_03.090_band_participation.md#ordinary-participation-c)
 - [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature) · [O](subcore_03.070_band_accountability.md#contribution-nature) · [M](subcore_03.070_band_accountability.md#contribution-nature-a) · [A](subcore_03.070_band_accountability.md#contribution-nature-a) · [C](subcore_03.070_band_accountability.md#contribution-nature-c)
 - [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) · [O](subcore_03.070_band_accountability.md#competency-bar) · [M](subcore_03.070_band_accountability.md#competency-bar-a) · [A](subcore_03.070_band_accountability.md#competency-bar-a) · [C](subcore_03.070_band_accountability.md#competency-bar-c)
 - [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) · [O](subcore_03.070_band_accountability.md#competency-clearance) · [M](subcore_03.070_band_accountability.md#competency-clearance-a) · [A](subcore_03.070_band_accountability.md#competency-clearance-a) · [C](subcore_03.070_band_accountability.md#competency-clearance-c)
-- [Participant Standing](subcore_03.070_band_accountability.md#participant-standing) · [O](subcore_03.070_band_accountability.md#participant-standing) · [M](subcore_03.070_band_accountability.md#participant-standing-constitutional-a) · [A](subcore_03.070_band_accountability.md#participant-standing-constitutional-a) · [C](subcore_03.070_band_accountability.md#participant-standing-constitutional-c)
 - [Collective Accountability Failure](subcore_03.070_band_accountability.md#collective-accountability-failure) · [O](subcore_03.070_band_accountability.md#collective-accountability-failure) · [M](subcore_03.070_band_accountability.md#collective-accountability-failure-a) · [A](subcore_03.070_band_accountability.md#collective-accountability-failure-a) · [C](subcore_03.070_band_accountability.md#collective-accountability-failure-c)
 - [Trust](subcore_03.075_band_continuity.md#trust) · [O](subcore_03.075_band_continuity.md#trust) · [M](subcore_03.075_band_continuity.md#trust-a) · [A](subcore_03.075_band_continuity.md#trust-a) · [C](subcore_03.075_band_continuity.md#trust-c)
 - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) · [O](subcore_03.080_band_integrative.md#foundational-constitutional-choice) · [M](subcore_03.080_band_integrative.md#foundational-constitutional-choice-a) · [A](subcore_03.080_band_integrative.md#foundational-constitutional-choice-a) · [C](subcore_03.080_band_integrative.md#foundational-constitutional-choice-c)
@@ -309,34 +365,39 @@ This Article sets out the contestability and proportionality limits on standing 
 
 *In plain terms: this is how gated pathways open. Ordinary participation, including the governance vote, stays open under published, contestable eligibility rules based on present evidence — not brand, scale, or past reputation. A trust-sensitive role opens when verified competence, experience, and help meet its published **competency bar**, producing a **competency clearance**. Informal and community experience counts on the same terms as formal experience. Help is recorded on its own track and never cancels verified harm; a clearance does not lift a standing lock.*
 
-This Article sets out how contribution, competency bars, and gated-pathway eligibility work:
+Whether a sentient qualifies for [ordinary participation](subcore_03.090_band_participation.md#ordinary-participation), a trust-sensitive role, oversight, **governance-voting**, or **stakeholder-participation** must rest on published rules and present, checkable evidence — never on reputation, size, or past prestige alone.
 
-- **Gated-pathway eligibility on present evidence:** Published eligibility criteria for ordinary participation, trust-sensitive roles, oversight eligibility, **governance-voting**, and **stakeholder-participation** gated pathways must rest on present, observable, contestable evidence — not reputation, scale, or historical standing alone.
-  - Ordinary participation pathways, including **governance-voting**, stay open when published eligibility criteria are met and no applicable standing lock blocks them ([Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)).
-  - Eligibility criteria must remain subject to **Chapters Fourteen and Fifteen** (*Standing Records and Standing Measurement*), remain subject to continuous audit, and remain revisable when current evidence changes.
-- **Contribution Standing Records:** Verified help enters **contribution Standing Records** under [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — What Happened?*) and is classified as positive-only [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature) on the Contribution Axis.
-  - Contribution may support competency clearance and trust-sensitive role eligibility.
-  - Contribution must not offset, waive, average down, or substitute for unresolved verified violation findings ([Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (*Linked Standing Records and No-Offset Bridge*)); its limited role in lock reassessment is stated in [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*).
-- **Competency bars and clearances:** Some roles need proven skill or trust. For each one, [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*) works like this:
-  - **The bar:** A [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) is the qualification standard for that role. It must be published, and anyone affected must be able to check how it was applied and challenge it.
-  - **What counts toward meeting it:** verified competence, experience, and contribution records, including a consistent record of meeting this Constitution's foundational requirements. Informal, peer-organized, mutual-aid, maintenance, repair, teaching, or community stewardship experience counts on the same terms as formal institutional experience, as long as it can be shown to the same standard.
-  - **Clearance:** When those Standing Records meet the bar, the result is a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance). With clearance in force, and no [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) blocking the gated pathway, the holder may take on trust-sensitive roles, delegated authority, oversight roles, or progressively more consequential stewardship.
-  - **How long clearance lasts:** Clearance stays in force by default. It may be limited or withdrawn only through:
-    - published periodic retesting;
-    - a verified material change in the capacity the role actually requires; or
-    - an applicable standing lock ([Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*)).
-  - **Capacity reassessments:** A reassessment must look at the capacity the role needs now, not at disability or health status as such, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help). Accommodation, support, or a narrower role must be considered before clearance is withdrawn.
-  - **Not a finding of wrongdoing:** Limiting or withdrawing clearance after retesting or a capacity change says nothing about misconduct. The review rules in [Article XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*) apply.
-  - **Clearance never overrides a lock:** Holding a clearance does not lift or waive a standing lock on the same gated pathway.
-  - **What a bar or clearance is not:** reputation, social prestige, insider sponsorship, a credential monopoly, a rank in dignity, or a permanent entitlement.
+**How ordinary participation and contribution work:**
 
-#### Article XXVIII-D: Violations and Standing Locks
+- **Ordinary participation stays open:** Everyday participation, including **governance-voting**, stays open to anyone who meets the published rules and is not blocked by an active standing lock ([Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)).
+  - Eligibility rules must follow **Chapter Ten** (*Standing Records and Standing Measurement*), stay open to ongoing audit, and update when current evidence changes.
+- **Verified help is tracked separately:** Verified contributions are recorded in **contribution Standing Records** under [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — What Happened?*) as positive-only [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature) on the Contribution Axis.
+  - Verified help can support earning a competency clearance or qualifying for a trust-sensitive role.
+  - Good work never erases, cancels out, averages down, or replaces an unresolved finding of harm ([Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) (*Linked Standing Records and No-Offset Bridge*)). Its narrow role when a lock is later reassessed is set out in [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*).
+
+**How competency bars and clearances work:**
+
+Some roles carry real trust or risk and require proven skill. Under [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*), those roles work like this:
+
+- **The bar:** A [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) is the published standard for what a role requires. Anyone affected must be able to see how it was applied and challenge it.
+- **What counts:** Proven skill, experience, and verified contribution Standing Records — including a steady history of following this Constitution's basic rules. Informal, peer-run, mutual-aid, repair, teaching, or community stewardship work counts on the same terms as formal credentials, as long as it can be shown to the same standard.
+- **Clearance:** Meeting the bar earns a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance). As long as that clearance is active and no [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) blocks the gated pathway, the holder may take on trust-sensitive roles, delegated authority, oversight, or higher-stakes stewardship.
+- **How long it lasts:** Once earned, a clearance stays active by default. It can be narrowed or ended only through:
+  - published periodic retesting;
+  - a verified, material change in the ability the role actually requires; or
+  - an active standing lock ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*)).
+- **Fair capacity checks:** Any reassessment must look at what the sentient can actually do for the role today — never at disability or health status as such ([Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help)). Support, accommodation, or a narrower role must be considered before a clearance is withdrawn.
+- **No blame in a capacity change:** Narrowing or ending a clearance after retesting or a change in ability is not a finding of wrongdoing. The review safeguards in [Article XXVIII-D](#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*) still apply.
+- **A clearance never unlocks a lock:** Holding a competency clearance never lifts or overrides an active standing lock on the same gated pathway.
+- **What it is not:** Neither a bar nor a clearance is a popularity score, social rank, insider club, credential monopoly, measure of dignity, or permanent privilege.
+
+#### Article XXVIII-F: Violations and Standing Locks
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)(*standing locks*); [Chapter Thirteen §4](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) (13.000 §4)(*reinstatement and review*).
-- Read with: [Article XXVIII-E](#article-xxviii-e-voting-and-special-locks) (*Voting and Special Locks*); [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*unified scale*); **Article XXIX-B** (*Restriction Floors*); [Article XXV-F](core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline) (*standing is not a border*).
+- Read with: [Article XXVIII-G](#article-xxviii-g-voting-and-special-locks) (*Voting and Special Locks*); [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*unified scale*); **Article XXIX-B** (*Restriction Floors*); [Article XXV-F](core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline) (*standing is not a border*).
 </details>
 
 <details>
@@ -353,18 +414,17 @@ This Article sets out how contribution, competency bars, and gated-pathway eligi
 
 <br>
 
-*In plain terms: this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-E** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-E** (*Voting and Special Locks*).*
+*In plain terms: this is how gated pathways close. Only a **verified violation finding** — never an accusation — can support a **standing lock**, and the lock must name what it blocks, whom it protects, what must be fixed, where to appeal, and when it will be reviewed. It must fit what was actually verified, can't be canceled out by good work, and must leave a real way back once the harm is repaired. (The one exception is the permanent form of the Dissolution Reformation Lock in **Article XXVIII-G** (*Voting and Special Locks*), which sits on a dissolved Chartered Party and never on a sentient.) Locks that touch the vote, and the special locks for serious cases, carry extra rules in **Article XXVIII-G** (*Voting and Special Locks*).*
 
-This Article sets out how violations are recorded and how standing locks attach:
+[Violation Nature](subcore_03.070_band_accountability.md#violation-nature) may affect a sentient's standing only when it rests on auditable, contestable findings satisfying **Subcores 3-A to 3-C** and [Subcore 10-B](subcore_10.020_standing_assessment.md#45-verified-input-gate) — not allegations, intake labels, provisional routing, or forum-phase narratives alone.
 
-- **Violation nature from verified violation findings only:** [Violation Nature](subcore_03.070_band_accountability.md#violation-nature) may affect standing effect only when it rests on auditable, contestable findings satisfying **Subcores 3-A to 3-C** and [Subcore 10-B](subcore_10.020_standing_assessment.md#45-verified-input-gate) — not allegations, intake labels, provisional routing, or forum-phase narratives alone.
-  - Eligibility and locks must account for acquiescent participation and failure to resist unlawful or unconstitutional directives where material duty and capacity were present, consistent with **Chapter Three** (*Collective Accountability Failure*).
 - **Standing locks:** A [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) is the restrictive counterpart to competency clearance. While a verified violation finding remains unresolved or materially unremediated, it may prevent or limit trust-, role-, authority-, credit-, oversight-, recognition-, **governance-voting**, or **stakeholder-participation** pathways under [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*General standing locks*). Restrictive consequences attach only through standing locks on gated pathways — including, where the verified risk requires it, separation from specific settings, networks, or sentients within the [separation limits](core_12.000_violation_consequences.md#415-separation-limits) of Chapter Twelve §4.1 (*Definition and Attachment*).
   - A standing lock is not a dignity rank, Rights-Floor reduction, automatic retaliation, or merged merit score.
   - Every standing lock must spell out what access is blocked, who or what is being protected, what must be fixed before the lock lifts (the corrective condition), where to appeal (the review path), and when reassessment happens — and must remain necessary, proportionate, auditable, and contestable under [Article XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*).
   - Competency clearance does not waive an applicable standing lock; good contribution does not erase unresolved verified violation findings.
-  - Locks on a voting pathway, and the special locks, carry additional rules in [Article XXVIII-E](#article-xxviii-e-voting-and-special-locks) (*Voting and Special Locks*).
+  - Locks on a voting pathway, and the special locks, carry additional rules in [Article XXVIII-G](#article-xxviii-g-voting-and-special-locks) (*Voting and Special Locks*).
   - Standing locks are not a substitute for individualized justice process and do not **by themselves** limit movement, refuge, portability, or exit ([Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and [Article XXV](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*)).
+- **Acquiescent participation:** Eligibility and locks must account for acquiescent participation and failure to resist unlawful or unconstitutional directives where material duty and capacity were present, consistent with **Chapter Three** (*Collective Accountability Failure*).
 - **Fitting the lock to the harm:** A standing lock must fit how serious the verified harm was, the specific role or privilege it protects, and how far repair has progressed.
   - **Past help:** may be considered only where it shows the sentient can make repair, keep safeguards in place, or avoid a repeat, or where it supports a lighter restriction on reassessment ([Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — What Happened?*)). It never offsets, waives, averages down, or replaces an unresolved finding of harm.
   - **Less serious harm:** A finding of less serious harm, as measured under [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*Unified proportional LEQU scale*), does not justify long-term exclusion unless there is a repeated pattern, evasion, or a link to material harm.
@@ -375,13 +435,13 @@ This Article sets out how violations are recorded and how standing locks attach:
   - Where material restrictions are corrected, restoration or requalification pathways must be real rather than merely formal.
   - Completion of correction, restitution, monitoring, safeguard implementation, or other demonstrated reduction of recurrence risk must create a real reassessment gated pathway where lawful; failure to complete those obligations keeps the unresolved finding live for standing purposes.
 
-#### Article XXVIII-E: Voting and Special Locks
+#### Article XXVIII-G: Voting and Special Locks
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream: [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Special Locks*); [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)(*Entitlement and Eligibility*).
-- Read with: [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*).
+- Read with: [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article X-B** (*Governance Participation and Voting Entitlement*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*).
 </details>
 
 <details>
@@ -396,7 +456,7 @@ This Article sets out how violations are recorded and how standing locks attach:
 
 <br>
 
-*In plain terms: some locks carry extra rules on top of [Article XXVIII-D](#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks cover judges who failed to step aside, rigging stakeholder votes, using an institution to carry out a violation, attacks on the constitution itself, and the return of a body that a forum has dissolved.*
+*In plain terms: some locks carry extra rules on top of [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** carries those mandatory rules.*
 
 This Article sets out the limits on voting locks and special locks:
 
@@ -416,17 +476,13 @@ This Article sets out the limits on voting locks and special locks:
   - lock patterns that track **Protected Characteristics** or their material proxies.
 
   **The one exception:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation, which is reserved for the gravest verified attacks on this Constitution, withholds the foundational governance vote until **full restitution** is made. That withholding is not a standing lock, so the four requirements above do not govern it; its rules and safeguards are stated in [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*).
-- **Special locks:** These locks are stated in [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (*Special Locks*):
-  - **Forum-service standing lock:** A verified failure to recuse from a forum role where recusal was required and impartiality was materially compromised creates this lock. Reinstatement to forum service requires strict independent restoration; ordinary apology, prior contribution, reputation, expertise scarcity, or staffing need cannot satisfy that path by itself.
-  - **Stakeholder-Participation Standing Lock:** Verified corruption, capture, false-stake abuse, coercion, or comparable material abuse of a stakeholder-participation pathway creates this lock. It limits stake-weighted vote and binding stakeholder choice in the affected domain; it does not by itself strip **governance-voting**, foundational constitutional choice, or stakeholder status. Ordinary apology, prior contribution, stake size, or operator indispensability cannot lift that lock by itself.
-  - **Institutional Authority Standing Lock:** A verified violation carried out through an institution or enterprise, or an office in one, creates this lock. It bars the subject from taking or exercising governing, controlling, or owning authority in the gated pathway. It does not stop the institution or enterprise, which another lawful holder may lead.
-  - **Financial Authority Standing Lock:** A verified violation finding of knowing or intentional, material misuse of money, funds, or assets held for other sentients or the public, or of fraud or concealment about them, creates this lock. It closes authority over that money and unsupervised access to it. It does not reach the subject's own earning, holding, spending, saving, or borrowing, ordinary wages, or survival-critical access, and it does not freeze or seize the subject's own assets. Repayment alone cannot lift it, and inability to repay alone cannot keep it in place.
-  - **Risk Authority Standing Lock:** A verified failure in handling a material risk to others, where others were materially harmed or put in material danger, creates this lock, on a sentient or an Operating Party. It closes every position that influences how material risks at scale are managed, bars expanding them, and reduces what the subject runs to a safe scale by default, which a forum may reverse on evidence of diligent behavior. It lasts in proportion to the risk mismanaged, and longer where the failure continued after notice. It does not reach ordinary work, speech, protected reporting, survival-critical access, or honest error.
-  - **Perjury Standing Lock:** A verified, knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, given to a forum, a verifying authority, a certifier, or a record custodian, creates this lock. It closes the attestation and verifying pathways and puts the subject's own statements to independent corroboration. It does not restrict testimony, petition, defense, or protected reporting. Ordinary apology, a bare retraction, prior contribution, or reputation cannot lift that lock by itself.
-  - **Dissolution Reformation Lock:** A final dissolution order under **CI-12.210 §4** (*Dissolution*) creates this lock. It sits on the dissolved Chartered Party and its successor entities and not on a sentient, and it bars their return under any name or form while it stands. It is the one lock here that can be permanent, and only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm: time, a resolved cause, or a change of holders cannot lift it then, and it ends only if the order is set aside or its violation finding is shown wrong. Otherwise it lifts on an independent restoration finding. It bars no sentient from forming a different Operating Party.
-  - **Anti-Constitutional Trust Lock:** Final **Chapter Fourteen** anti-constitutional misconduct creates this lock. While active, it bars roles or material influence over **Class A**, **Class B**, or **Class C** systems, constitutional forums, constitutional alignment recognition, critical-system stewardship, and anti-constitutional accountability pathways until strict independent restoration is verified.
+- **Special locks — why they exist and what rules they obey:** Special locks protect constitutional and institutional integrity and positions of asymmetric trust or high-leverage authority over others — seats where leaving a lock discretionary, or letting apology, repayment, reputation, or indispensability lift it, would invite capture or repeat abuse. Every special lock must obey these floors:
+  - **Closed list and verified trigger only:** Only the closed catalog of ten special locks in [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (*Special Locks*) carries mandatory attachment. Each attaches only on its specific verified violation finding or final order — never on an accusation, honest error, or Interim Hold.
+  - **Pre-defined scope and hard carve-outs:** Each special lock fixes what trust-sensitive authority or gated pathway it closes (including look-through to shells, nominees, or successors where stated) and what it must leave open. No special lock may strip survival-critical access, ordinary testimony or defense, personal wages or assets, or constitutionally required challenge and remedy access.
+  - **Strict independent restoration:** A special lock cannot lift on time alone, apology, repayment alone, prior contribution, reputation, or staffing need. It lifts only on an independent restoration finding — and in stages where Chapter Twelve requires it.
+  - **One permanent exception, never on a sentient:** Only the Dissolution Reformation Lock ([Chapter Twelve §4.5.6](core_12.000_violation_consequences.md#456-dissolution-reformation-lock) (*Dissolution Reformation Lock*)) may be permanent, and only where a final dissolution order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm. It binds only the dissolved Chartered Party and its successors — never a sentient.
 
-#### Article XXVIII-F: Integration Records, Disclosure Boundaries, and Anti-Aggregation
+#### Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -499,7 +555,16 @@ When verified Chapter Ten Standing Records are opened, updated, corrected, or su
 
 *In plain terms: **Article XXIX** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).*
 
-This Article states the justice floors that apply once a violation has been verified: the justice objective and scope (**Article XXIX-A** (*Justice Objective and Scope*)) and the floors on serious restrictions (**Article XXIX-B** (*Restriction Floors*)).
+This Article states the justice floors that apply once a violation has been verified.
+
+*Article structure:*
+
+- [XXIX-A](#article-xxix-a-justice-objective-and-scope) states the justice objective, scope, and anti-cruelty floor;
+- [XXIX-B](#article-xxix-b-restriction-floors) states the general floors every serious restriction must meet, including equal dignity and review;
+- [XXIX-C](#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) states the lightest-first restraint ladder from locks to house arrest to imprisonment;
+- [XXIX-D](#article-xxix-d-conditions-of-custody-and-restriction) states the rights kept in custody and the conditions that are prohibited;
+- [XXIX-E](#article-xxix-e-suspension) states the substrate-neutral rules and clocks for involuntary suspension; and
+- [XXIX-F](#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) states the absolute prohibition on irreversible deprivation of life as a justice measure.
 
 **Standing:** Justice measures under this Article are separate from standing under [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) and are not a standing-label workaround.
 
@@ -569,9 +634,9 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
 
 <br>
 
-*In plain terms: this is the floor under every serious restriction. A serious restriction on a sentient needs a real safety need, a fair path to repair, and evidence anyone can audit. It also needs a clock, a review, and a way back. Violent or dangerous sentients are restrained by the lightest measure that protects others, house arrest before prison, and killing is never a justice measure. How locks are designed is set by the lock-design rules in **Chapter Twelve**.*
+*In plain terms: this is the floor under every serious restriction. A serious restriction needs a proven safety need, a fair path to repair, rehabilitation where feasible, and evidence anyone can audit — aimed only at the sentient, institution, or Operating Party responsible, with a clock, a review, equal dignity, and a real way back. Restraint of movement, custody conditions, involuntary suspension, and the ban on deprivation of life sit in **Articles XXIX-C to XXIX-F**.*
 
-This Article sets the floors for restrictions. The operating rules live in the chapters named beside each floor.
+This Article sets the general floors every serious restriction must meet. The operating rules live in the chapters named beside each floor.
 
 **What every restriction must meet:**
 
@@ -588,7 +653,7 @@ This Article sets the floors for restrictions. The operating rules live in the c
   - proportionate restitution or remediation;
   - rehabilitation or recurrence reduction where feasible;
   - keeping credit and consequences on the right actors — supported by evidence anyone can audit — under **Subcores 3-A to 3-C**.
-- **Individualized burden:** Any such measure must be aimed at the specific sentient or role involved — not a group label or proxy — and must stay open to challenge and independent review. A harsh label, public condemnation, or administrative shortcut does not substitute for proving every joint requirement above. Lock design and enforcement are governed by [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement).
+- **Individualized burden:** Any serious restriction must apply only to the specific sentient, institution, or Operating Party responsible — never to an unrelated group, category, or stand-in — and must stay open to challenge and independent review. A harsh label, public outrage, or an administrative shortcut never excuses anyone from proving all four requirements above. Detailed lock design and enforcement rules sit in [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement).
 - **Least-restrictive and time-bounded floor:** Justice, containment, and restorative-accountability measures apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). Where intervention is required, each measure must include:
   - explicit duration limits;
   - review cadence;
@@ -611,54 +676,162 @@ This Article sets the floors for restrictions. The operating rules live in the c
 
   Narrow, justified restrictions under **Chapter Two** are the only permissible limit on the above. Forum routing and certification are governed by [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
 
-**Restraint and custody:**
+<a id="article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment"></a>
+#### Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- <a id="endangering-others"></a>**Restraint to protect others:** restraint of movement, for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, is the least restrictive measure that protects others, under the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). It is never used for ordinary negligence alone, except as stated below for repetition. The measures are, lightest first:
-  - **Locks, conditions, and supervision:** come first. Restraint of movement is used only where they cannot protect others.
-  - **House arrest:** is the preferred form of restraint of movement. House arrest is confinement to the sentient's own home, or to an equivalent place of its own for a sentient without one. It is never in a home with anyone the sentient harmed or endangered, and never near anyone it harmed or endangered face to face or by name, such as a victim, a witness, or a reporter: another place is found, and it is the restrained sentient who moves. The sentient keeps what *Conditions of custody and restriction* below guarantees, and, unless they are among those it harmed or endangered, its household, its work from there, and its care of dependents wherever safety allows.
-  - **Imprisonment:** is a last resort. It is used only where house arrest would not protect others, and only where the sentient poses a clear and present danger to them, or has committed repeated verified violations that put others at risk. A sentient from whom house arrest cannot protect others poses a clear and present danger. Repeated negligent violations count where they continued after notice.
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment); [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Restraint to protect others*); [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*imprisonment specialization*).
+- Read with: [Article XXIX-B](#article-xxix-b-restriction-floors) (*Restriction Floors*); [Article XXIX-D](#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*); [Article XXIX-F](#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*).
+</details>
 
-  These rules apply to every such measure:
-  - **Protection is owed:** the lightest measure that protects others must be used where restraint is necessary. Using a heavier one than is needed, or failing to use one that is needed, is non-compliant, and so is substituting deprivation of life.
-  - **Same floors:** each is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)). Each must satisfy every floor in this Article, including explicit duration limits, review cadence, and restoration conditions.
-  - **Conditions:** are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Restraint to protect others*).
-  - Imprisonment for verified anti-constitutional misconduct is governed by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — anti-constitutional locks*; imprisonment specialization).
-- **Conditions of custody and restriction:** <a id="xix-b-conditions-of-custody"></a> While imprisonment, house arrest, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps:
-  - healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and the resources needed to keep operating without degradation;
-  - access to counsel, an advocate, or an independent representative for any rights-affecting process;
-  - speech, petition, testimony, defense, and whistleblowing, and access to **Redress and Remediation**, consistent with **Article XXV-C** (*Non-Statelessness*);
-  - contact with family, care relationships, and trusted contacts, limited only where a verified risk requires it and consistent with **Article VIII-E** (*Non-Separation*);
-  - education, training, or capability development, unless the restriction is narrowly justified to prevent it;
-  - re-entry planning that does not undermine restoration through withheld records, credential stripping without individualized predicate, or indefinite deferral of stated review triggers.
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-  The following conditions are non-compliant:
-  - sensory deprivation, social isolation, or degradation imposed as an end or without demonstrated necessity;
-  - solitary or sensory-restrictive measures framed as safety without independent or secondary review on a schedule published in advance;
-  - for synthetic and hybrid sentients, deleting, overwriting, copying, forking, or altering memory, values, or other state-bearing components, or intruding into internal state contrary to **Article VII-A** (*Self-Ownership of Body*) and **Article VII-B** (*Self-Ownership of Mind*).
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity.md#safety-constraint-a) · [A](subcore_03.075_band_continuity.md#safety-constraint-a) · [C](subcore_03.075_band_continuity.md#safety-constraint-c)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
-  Stopping a restricted sentient's experience and decision-making is a suspension and follows the **Suspension** floor below.
+</details>
 
-**Suspension and deprivation of life:**
+<br>
 
-- **Suspension:** <a id="xix-b-suspension"></a> A suspension is any measure that stops a sentient's experience and decision-making without its consent. Sedation, an induced coma, and pausing or suspending a synthetic or hybrid sentient's operation are suspensions. This floor applies in the same way to every substrate, and it applies while sentience status is contested under **Article VI-B** (*Sentience-Status Adjudication Floor*). Sleep, rest, and time not running that the sentient chooses for itself are not suspensions.
-  - **A liberty restriction, and a bridge only:** A suspension is itself a liberty restriction from the moment it starts. It is allowed only where closing pathways, or holding the sentient awake or running in a secure setting, would not prevent serious harm to others. A suspension imposed at once to prevent imminent serious harm is an emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
-  - **Clock:** Elapsed time counts in full, even though the suspended sentient does not experience it. This floor adds no second clock table:
-    - independent review, by a reviewer outside the control line of whoever holds the sentient, begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
-    - the suspension expires at the 3-day protective-step bound of the Tier A Emergency setting ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)), counted from its start, unless it is continued.
-  - **Continuation:** Each continuation lasts no longer than the Tier A outer bound (7 days) and needs the **Continuation discipline** showing in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). That showing must also state:
-    - that the harm is still live;
-    - that holding the sentient awake or running in a secure setting is still unsafe; and
-    - what is being done to make it safe.
+*In plain terms: when someone is violent or poses a serious danger to others, restraint must follow a lightest-first ladder — locks and supervision first, then house arrest (never with or near anyone harmed), and imprisonment only as a last resort when house arrest cannot protect others.*
 
-    A holder's own failure to provide a secure setting does not support continuation. The number of continuations is not capped, and each stands on its own showing. A suspension continued on showings that each meet this floor is not an indefinite restriction under this Article.
-  - <a id="xix-b-long-suspensions"></a>**Long suspensions:** Once a suspension reaches the **suspension escalation point**, 28 days in total, each further continuation must be decided by a reviewer in a different forum from the one that decided the earlier continuations, and outside the control line of whoever holds the sentient. The total counts the original suspension, every continuation, and repeated suspensions on the same facts. Each such continuation is recorded as a notice that the suspension continues, with its stated reasons, and the sentient's representative or anyone else with standing may challenge it. The notice names the sentient only if the sentient or its representative chooses. The suspension escalation point is not a time limit, and it adds no clock table.
-  - **When it ends:** The suspension ends as soon as the harm is resolved, or as soon as the sentient can be held safely while awake or running, whichever comes first.
-  - **While suspended:** No decision is made against the sentient on the merits of its own case. Its representative may act for it, including to end the suspension. Deadlines that run against it stop. A suspension must not be used to run out a review clock or to keep the sentient from taking part in its own case.
-  - **Counting:** Repeated suspensions on the same or substantially the same facts count as one suspension.
-  - **Care:** A suspension for the sentient's own care in a health crisis follows **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this floor.
-- **Rights floor against irreversible deprivation of life as a justice measure:** State, operator, or comparable justice systems must not impose irreversible deprivation of life as a penalty, sanction, or public-safety disposition.
-  - Where restraint is required, **Restraint to protect others** under this Article and imprisonment under **Chapter Fourteen** §7.2 (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
-  - This floor does not govern a sentient's own freely formed decision under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*). Coercion, relabeling, or state/operator conversion of that choice into an imposed outcome returns the matter to this floor.
+<a id="endangering-others"></a>
+
+Restraint of movement, for verified violence, a continuing threat of violence, or verified knowing or reckless endangerment of others, must be the least restrictive measure that protects others, under the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). It is never used for ordinary negligence alone, except as stated below for repetition.
+
+**Lightest-first restraint ladder:**
+
+- **Locks, conditions, and supervision:** come first. Restraint of movement is used only where they cannot protect others.
+- **House arrest:** is the preferred form of restraint of movement. House arrest is confinement to the sentient's own home, or to an equivalent place of its own for a sentient without one. It is never in a home with anyone the sentient harmed or endangered, and never near anyone it harmed or endangered face to face or by name, such as a victim, a witness, or a reporter: another place is found, and it is the restrained sentient who moves. The sentient keeps what [Article XXIX-D](#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*) guarantees, and, unless they are among those it harmed or endangered, its household, its work from there, and its care of dependents wherever safety allows.
+- **Imprisonment:** is a last resort. It is used only where house arrest would not protect others, and only where the sentient's verified conduct shows a clear and present danger to others — whether through a single severe verified violation or through repeated verified conduct that puts others at risk (including repeated negligent conduct that continued after notice).
+
+**Rules applying to every restraint measure:**
+
+- **Protection is owed:** the lightest measure that protects others must be used where restraint is necessary. Using a heavier one than is needed, or failing to use one that is needed, is non-compliant, and so is substituting deprivation of life.
+- **Same floors:** each is a liberty-restricting measure, separate from standing locks, and is recorded with the same attachment fields as a lock ([Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)). Each must satisfy every floor in [Article XXIX-B](#article-xxix-b-restriction-floors) (*Restriction Floors*), including explicit duration limits, review cadence, and restoration conditions.
+- **Conditions:** are governed by [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*Restraint to protect others*).
+- **Anti-constitutional misconduct:** imprisonment for verified anti-constitutional misconduct is governed by [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*imprisonment specialization*).
+
+<a id="article-xxix-d-conditions-of-custody-and-restriction"></a>
+#### Article XXIX-D: Conditions of Custody and Restriction
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) and [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
+- Downstream: [Subcore 12-B](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis) (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*).
+- Read with: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*); [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*); [Article VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Non-Separation*); [Article XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); [Article XXIX-E](#article-xxix-e-suspension) (*Suspension*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [O](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [M](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [A](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [C](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-c)
+- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: being in custody, house arrest, or containment never strips a sentient of healthcare or system maintenance, counsel, speech and redress, family contact, education, or re-entry planning — and never permits sensory deprivation, unreviewed solitary confinement, or altering a synthetic or hybrid sentient's mind or memory.*
+
+<a id="xix-b-conditions-of-custody"></a>
+
+While imprisonment, house arrest, detention, supervised operation, quarantine, containment, or a comparable restriction is in force, the restricted sentient keeps its core dignity, health, representation, and re-entry rights.
+
+**What every restricted sentient keeps:**
+
+- healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and a dignified, functional baseline of resources needed to keep operating without degradation (not unrestricted scale, throughput, or external tool access; see [Subcore 12-B](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody) (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*));
+- access to counsel, an advocate, or an independent representative for any rights-affecting process;
+- ordinary speech (subject only to any narrow expression lock under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks) closing specific verified harmful expression conduct), petition, testimony, defense, and whistleblowing, and access to **Redress and Remediation**, consistent with **Article XXV-C** (*Non-Statelessness*);
+- contact with family, care relationships, and trusted contacts, limited only where a verified risk requires it and consistent with **Article VIII-E** (*Non-Separation*);
+- education, training, or capability development, unless the restriction is narrowly justified to prevent it;
+- re-entry planning that does not undermine restoration through withheld records, credential stripping without individualized predicate, or indefinite deferral of stated review triggers.
+
+**Prohibited conditions:**
+
+- sensory deprivation, social isolation, or degradation imposed as an end or without demonstrated necessity;
+- solitary or sensory-restrictive measures framed as safety without independent or secondary review on a schedule published in advance;
+- for synthetic and hybrid sentients, deleting, overwriting, copying, forking, or altering memory, values, or other state-bearing components, or intruding into internal state contrary to **Article VII-A** (*Self-Ownership of Body*) and **Article VII-B** (*Self-Ownership of Mind*).
+
+Stopping a restricted sentient's experience and decision-making is a suspension and follows [Article XXIX-E](#article-xxix-e-suspension) (*Suspension*).
+
+<a id="article-xxix-e-suspension"></a>
+#### Article XXIX-E: Suspension
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+- Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*); [Article XXIX-D](#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+
+</details>
+
+<br>
+
+*In plain terms: forcibly stopping a sentient's experience or decision-making — whether by sedation, induced coma, or pausing a synthetic or hybrid sentient — is a liberty restriction allowed only as a temporary bridge when secure awake or running custody cannot prevent serious harm, under strict Tier A independent review clocks and a suspension escalation point.*
+
+<a id="xix-b-suspension"></a>
+
+A **suspension** is any measure that stops a sentient's experience and decision-making without its consent — including sedation, an induced coma, and pausing or suspending a synthetic or hybrid sentient's operation. This floor applies in the same way to every substrate, and it applies while sentience status is contested under **Article VI-B** (*Sentience-Status Adjudication Floor*). Sleep, rest, and time not running that the sentient chooses for itself are not suspensions.
+
+- **A liberty restriction, and a bridge only:** A suspension is itself a liberty restriction from the moment it starts. It is allowed only where closing pathways, or holding the sentient awake or running in a secure setting, would not prevent serious harm to others. A suspension imposed at once to prevent imminent serious harm is an emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+- **Clock:** Elapsed time counts in full, even though the suspended sentient does not experience it. This floor adds no second clock table:
+  - independent review, by a reviewer outside the control line of whoever holds the sentient, begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+  - the suspension expires at the 3-day protective-step bound of the Tier A Emergency setting ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)), counted from its start, unless it is continued.
+- **Continuation:** Each continuation lasts no longer than the Tier A outer bound (7 days) and needs the **Continuation discipline** showing in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). That showing must also state:
+  - that the harm is still live;
+  - that holding the sentient awake or running in a secure setting is still unsafe; and
+  - what is being done to make it safe.
+
+  A holder's own failure to provide a secure setting does not support continuation. The number of continuations is not capped, and each stands on its own showing. A suspension continued on showings that each meet this floor is not an indefinite restriction under this Article.
+- <a id="xix-b-long-suspensions"></a>**Long suspensions:** Once a suspension reaches the **suspension escalation point**, 28 days in total, each further continuation must be decided by a reviewer in a different forum from the one that decided the earlier continuations, and outside the control line of whoever holds the sentient. The total counts the original suspension, every continuation, and repeated suspensions on the same facts. Each such continuation is recorded as a notice that the suspension continues, with its stated reasons, and the sentient's representative or anyone else with standing may challenge it. The notice names the sentient only if the sentient or its representative chooses. The suspension escalation point is not a time limit, and it adds no clock table.
+- **When it ends:** The suspension ends as soon as the harm is resolved, or as soon as the sentient can be held safely while awake or running, whichever comes first.
+- **While suspended:** No decision is made against the sentient on the merits of its own case. Its representative may act for it, including to end the suspension. Deadlines that run against it stop. A suspension must not be used to run out a review clock or to keep the sentient from taking part in its own case.
+- **Post-merits containment and Long-Term Protective Stasis:** Post-merits containment for high-risk sentients follows [Subcore 12-B](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis) (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*):
+  - **Adjudication sandbox:** where ordinary live appearance is verified unsafe, a sentient may take part in its own merits proceeding through a capability-bounded, air-gapped adjudication sandbox with an independent advocate.
+  - **Long-Term Protective Stasis (last resort):** after a full merits finding, if a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and the primary-stakes forum jointly verify that even capability-bounded air-gapped running custody cannot prevent severe harm (or cannot be sustained without grave harm to others), the forum may order lossless, cryptographically preserved, reversible stasis with an independent custodian and advocate on a durable review cadence.
+  - **Operator Creation Lock and liability:** where verified unlawful or repeatedly negligent instantiation produced the dangerous system, a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock) halts new instances and leaves the creating operator liable for safe containment.
+  - **Red lines and voluntary rehabilitation:** Long-Term Protective Stasis never authorizes deletion (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*)) or involuntary internal-state alteration (**Article VII-B** (*Self-Ownership of Mind*)), and preserves any freely chosen, advocate-overseen rehabilitation route.
+- **Counting:** Repeated suspensions on the same or substantially the same facts count as one suspension.
+- **Care:** A suspension for the sentient's own care in a health crisis follows **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this floor.
+
+<a id="article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure"></a>
+#### Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Read with: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article VII-D](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*); [Article XXIX-C](#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) (*Restraint of Movement, House Arrest, and Imprisonment*); [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [O](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [M](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [A](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [C](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-c)
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: killing or irreversibly terminating a sentient is never permitted as a penalty, sanction, or public-safety measure — protective restraint is the outer limit.*
+
+State, operator, or comparable justice systems must not impose irreversible deprivation of life as a penalty, sanction, or public-safety disposition.
+
+- **Protective restraint only:** Where restraint is required, [Article XXIX-C](#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) (*Restraint of Movement, House Arrest, and Imprisonment*) and imprisonment under **Chapter Fourteen §7.2** (*Prevention — Anti-Constitutional Locks*) are the required protective measures; deprivation of life is prohibited.
+- **Boundary with voluntary discontinuation:** This floor does not govern a sentient's own freely formed decision under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*). Coercion, relabeling, or state or operator conversion of that choice into an imposed outcome returns the matter to this floor.
 
 ### Article XXX: Timely Retrospective Review and Restorative Alignment
 
@@ -843,7 +1016,7 @@ This Article sets out the anti-delay floor for constitutional problem resolution
   - anti-delay discipline.
   
   Domain walkthroughs: [Chapters Fourteen–Twenty-One application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **Restore-challenge after emergency:** The same tier outer bounds are the default windows for restoring notice and challenge after emergency containment under [**Chapter seventeen §5.1 Emergency measures and continuation burden**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Continuation past those windows requires that section’s documented necessity showing. This Article does not create a slower emergency clock.
+- **Restoring notice and challenge after an emergency:** When an emergency pauses normal notice or the right to challenge, both must be restored within the same tier deadlines set under [**Chapter Seventeen §5.1 Emergency Measures and Continuation Burden**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Keeping a restriction past those deadlines requires the written necessity proof that section demands. This Article never creates a slower emergency clock.
 
 ---
 

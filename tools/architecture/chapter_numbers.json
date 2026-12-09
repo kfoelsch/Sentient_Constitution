@@ -734,6 +734,20 @@
       "ordinal_name": "7-K"
     },
     {
+      "old_id": "Subcore 7-L",
+      "original_file": "subcore_07.120_public_remedy_and_restoration_office.md",
+      "machine_id": "SUB-07120",
+      "display_id": "S7-L",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-L",
+      "destination_file": "subcore_07.120_public_remedy_and_restoration_office.md",
+      "status": "active",
+      "machine_number": "07120",
+      "layer_digit": "0",
+      "ordinal_name": "7-L"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",
@@ -1149,6 +1163,20 @@
       "pre_consolidation_display_id": "S18-A",
       "pre_consolidation_old_id": "Chapter 18 §§4.5.1–4.5.8",
       "pre_consolidation_original_file": "core_18.000_violation_consequences.md"
+    },
+    {
+      "old_id": "Subcore 12-B",
+      "original_file": "subcore_12.020_protective_containment_and_stasis.md",
+      "machine_id": "SUB-12020",
+      "display_id": "S12-B",
+      "layer": "SUBCORE",
+      "core_home": "12",
+      "title": "12-B",
+      "destination_file": "subcore_12.020_protective_containment_and_stasis.md",
+      "status": "active",
+      "machine_number": "12020",
+      "layer_digit": "0",
+      "ordinal_name": "12-B"
     },
     {
       "old_id": "Chapter 11",

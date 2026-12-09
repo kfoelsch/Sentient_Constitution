@@ -94,7 +94,7 @@ Chapter Ten settle what happened and how much it mattered. Something still has t
   - [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do);
 - Chapter Four Articles:
   - [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*);
-  - [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-violations-and-standing-locks) (*Violations and Standing Locks*);
+  - [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*);
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*).
 
 <a id="3-chapter-ten-records-do-not-change"></a>

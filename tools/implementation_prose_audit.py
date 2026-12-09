@@ -21,7 +21,7 @@ Allowed: a sentence that states a rule about the file, even while naming it. Cus
 governed by CI-…", "go to implementation text under Chapter Twenty-Four"), routing ("goes first to
 CF-…"), duties (must, may, shall, cannot, binds, applies), and a sentence that says which file holds
 the operative text or is the canonical owner ("Operative threshold-setting rules live in CJS-…")
-are rules, not pointers, and stay. So does a whole item labeled "Canonical owner:", which assigns
+are rules, not pointers, and freeze. So does a whole item labeled "Canonical owner:", which assigns
 custody clause by clause.
 
 * **A where-label or "sets out" pointer (since move 1290):** a body label such as "Where the rules

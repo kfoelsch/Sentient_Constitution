@@ -203,7 +203,7 @@ Technical Forums supply the technical component findings for the System Certific
 
 - Lead official constitutional alignment certification and ongoing alignment validation, unless Chapter Sixteen assigns a different primary stake;
 - Use technical-forum standards where they materially apply; and
-- Refer, send for ruling, or [stay](subcore_03.070_band_accountability.md#stay) (pause) component questions that belong to other forum families, as [§3.2 Supervisory Sequence](#32-supervisory-sequence) requires.
+- Refer, send for ruling, or [freeze](subcore_03.070_band_accountability.md#freeze) (pause) component questions that belong to other forum families, as [§3.2 Supervisory Sequence](#32-supervisory-sequence) requires.
 
 <a id="314-environment-forums"></a>
 
@@ -302,7 +302,7 @@ The **contestability chain** is how affected parties can challenge a System Cert
 There are four paths, which [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) names for the System Certification Record. The paths are:
 
 1. **Published record challenge path:** Affected parties may challenge a System Certification Record's content, scope, classification assumptions, evidence reliance, outcome, reliance limits, or supervisory integrity. See [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification). For a system not yet operating, this step opens with the outcome (see [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens)).
-2. **Component forum path:** A challenge confined to one component finding goes to the forum family with jurisdiction over that component. The lead forum may [stay](subcore_03.070_band_accountability.md#stay) reliance on the challenged component while timely review is pending.
+2. **Component forum path:** A challenge confined to one component finding goes to the forum family with jurisdiction over that component. The lead forum may [freeze](subcore_03.070_band_accountability.md#freeze) reliance on the challenged component while timely review is pending.
 3. **Lead-integrity path:** A challenge about how the lead forum ran the process goes under the integrity and anti-self-judging rules of [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases). That includes:
    - capture;
    - hidden information;
@@ -496,7 +496,7 @@ flowchart TB
 - **Published, with the challenge path open:** the completed outcome has been accessibly published, and the published record challenge path under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) is open. Go-live follows the outcome. So the path opens when the outcome is published, in time for a challenge to be filed, and reliance stayed, before the system goes live;
 - **Notice interval elapsed:** the notice interval set on the System Certification Record, as explained below, has run;
 - **Certification conditions verified:** every certification condition required before go-live has been independently verified; and
-- **No bar from a stay or limit:** any applicable stay or reliance limit is satisfied.
+- **No bar from a freeze or limit:** any applicable stay or reliance limit is satisfied.
 
 A system that is Not Certified, including one whose certification is deferred or refused, may not go live.
 

@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 328,
+  "term_count": 329,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -946,6 +946,13 @@
       "href": "../../subcore_03.090_band_participation.md#freedom-bounded-agency"
     },
     {
+      "term": "Freeze",
+      "file": "subcore_03.070_band_accountability.md",
+      "anchor": "#freeze",
+      "plain_terms": null,
+      "href": "../../subcore_03.070_band_accountability.md#freeze"
+    },
+    {
       "term": "Fresh Review",
       "file": "subcore_03.075_band_continuity.md",
       "anchor": "#fresh-review",
@@ -1583,6 +1590,13 @@
       "href": "../../subcore_03.075_band_continuity.md#operator"
     },
     {
+      "term": "Ordinary Participation",
+      "file": "subcore_03.090_band_participation.md",
+      "anchor": "#ordinary-participation",
+      "plain_terms": null,
+      "href": "../../subcore_03.090_band_participation.md#ordinary-participation"
+    },
+    {
       "term": "Outcome-Resolution Source",
       "file": "subcore_03.070_band_accountability.md",
       "anchor": "#outcome-resolution-source",
@@ -2099,13 +2113,6 @@
       "anchor": "#standing-record-chapter-six",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability.md#standing-record"
-    },
-    {
-      "term": "Stay",
-      "file": "subcore_03.070_band_accountability.md",
-      "anchor": "#stay",
-      "plain_terms": null,
-      "href": "../../subcore_03.070_band_accountability.md#stay"
     },
     {
       "term": "Stewardship",

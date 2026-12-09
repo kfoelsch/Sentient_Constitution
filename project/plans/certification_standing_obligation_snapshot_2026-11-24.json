@@ -4492,7 +4492,7 @@
           "timely",
           "while"
         ],
-        "text": "The lead forum may stay reliance on the challenged component while timely review is pending., 3."
+        "text": "The lead forum may freeze reliance on the challenged component while timely review is pending., 3."
       },
       {
         "modality": "PERMISSION",
@@ -8784,7 +8784,7 @@
           "sending",
           "stay"
         ],
-        "text": "Referral, sending for ruling, and stay: The lead forum must refer, send for ruling, or stay any component question that belongs mainly to another forum family."
+        "text": "Referral, sending for ruling, and freeze: The lead forum must refer, send for ruling, or stay any component question that belongs mainly to another forum family."
       },
       {
         "modality": "DUTY",
@@ -11043,7 +11043,7 @@
           "status",
           "stay"
         ],
-        "text": "and an affected sentient may ask for a stay or interim protection., Refusal is narrow: not clearing is not by itself a denial or revocation of the status the Institution holds"
+        "text": "and an affected sentient may ask for a freeze or interim protection., Refusal is narrow: not clearing is not by itself a denial or revocation of the status the Institution holds"
       },
       {
         "modality": "PERMISSION",
@@ -12996,7 +12996,7 @@
           "stay",
           "wait"
         ],
-        "text": "and may ask for a stay or interim protection, which does not wait (\u00a73.2 Recertification for New Material Authority, Protection does not wait)."
+        "text": "and may ask for a freeze or interim protection, which does not wait (\u00a73.2 Recertification for New Material Authority, Protection does not wait)."
       },
       {
         "modality": "DUTY",
@@ -15823,7 +15823,7 @@
           "violence",
           "whatever"
         ],
-        "text": "Violence, coercion, manipulation, or danger to liberty: Stays separately recorded and may require stronger safeguards whatever the slot."
+        "text": "Violence, coercion, manipulation, or danger to liberty: Freezes separately recorded and may require stronger safeguards whatever the slot."
       },
       {
         "modality": "PERMISSION",

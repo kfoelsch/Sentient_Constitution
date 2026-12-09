@@ -305,7 +305,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** A requirement written into a certification outcome that the operator must meet or keep meeting: before go-live, throughout permitted operation, or as corrective work after authorization inside a bounded scope.
   - **Out of scope:**
     - [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits), which bound what others may rely on and are not requirements the operator meets;
-    - a [Stay](subcore_03.070_band_accountability.md#stay), which postpones or blocks an action or outcome; or
+    - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome; or
     - a recommendation with no consequence for the outcome —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification); [Full Certification](subcore_03.075_band_continuity.md#full-certification); [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record).
@@ -1083,7 +1083,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Canonical owner: [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (21.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
 - Cluster component: none.
 - Read with:
-  - [Stay](subcore_03.070_band_accountability.md#stay), and
+  - [Freeze](subcore_03.070_band_accountability.md#freeze), and
   - [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
 
 </details>
@@ -1096,9 +1096,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) is interim protection directed at one named sentient's exercise of one named authority, pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
   - **Out of scope:**
     - a final outcome or a determination of the merits; or
-    - a [Stay](subcore_03.070_band_accountability.md#stay), which postpones or blocks an action or outcome and is a separate measure —
+    - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome and is a separate measure —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Stay](subcore_03.070_band_accountability.md#stay); [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
+  - **Depends on:** [Freeze](subcore_03.070_band_accountability.md#freeze); [Interim Hold](subcore_03.070_band_accountability.md#interim-hold).
   - The grounds for interim protection, the review, and the coordination of simultaneous orders are stated in [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection); its use in a certification pass is stated in [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
 <a id="interim-protection-a"></a>
 - **How to measure and assess**
@@ -1551,7 +1551,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** A bound on reliance, stated on the System or Institutional Certification Record with a certification outcome or placed by an order while a challenge or review is pending. A provisional certification states them.
   - **Out of scope:**
     - a [Certification Condition](subcore_03.075_band_continuity.md#certification-condition), which is a requirement the operator meets, where a reliance limit bounds what others may rely on; or
-    - a [Stay](subcore_03.070_band_accountability.md#stay), which postpones or blocks an action or outcome —
+    - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification); [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record); [Certification Condition](subcore_03.075_band_continuity.md#certification-condition).
   - The System Certification Record entry is stated in [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits), the limits during a contest in [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain), and the bar on go-live in [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate); this entry is the Chapter Three meaning only.
@@ -1730,7 +1730,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (21.000) (*interim protection while a matter is pending*).
 - Cluster component: none.
 - Read with:
-  - [Stay](subcore_03.070_band_accountability.md#stay), and
+  - [Freeze](subcore_03.070_band_accountability.md#freeze), and
   - [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits).
 
 </details>
@@ -1740,12 +1740,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **urgent protection** is protection ordered without waiting for the review to finish. A stay, interim protection, or reliance limit may be ordered before the supervisory sequence ends, even before a withdrawal is decided. The sequence still runs, and the measure is entered on the System Certification Record.*
 
 - **What it is**
-  - **In scope:** A [Stay](subcore_03.070_band_accountability.md#stay), [Interim Protection](subcore_03.075_band_continuity.md#interim-protection), or [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits) measure ordered before the supervisory sequence finishes, to protect affected sentients while a certification matter is pending.
+  - **In scope:** A [Freeze](subcore_03.070_band_accountability.md#freeze), [Interim Protection](subcore_03.075_band_continuity.md#interim-protection), or [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits) measure ordered before the supervisory sequence finishes, to protect affected sentients while a certification matter is pending.
   - **Out of scope:**
     - the final outcome of the review; or
     - the reopening of an Institution's Systems, which stops neither the Institution nor any System —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Stay](subcore_03.070_band_accountability.md#stay); [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits).
+  - **Depends on:** [Freeze](subcore_03.070_band_accountability.md#freeze); [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits).
   - The rule is stated in [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
 <a id="urgent-protection-a"></a>
 - **How to measure and assess**
