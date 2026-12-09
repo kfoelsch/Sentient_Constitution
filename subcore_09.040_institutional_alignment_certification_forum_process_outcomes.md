@@ -86,14 +86,14 @@ Chapter Nine sets what an institution is evaluated on. The institution has every
 - Upstream:
   - [Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3);
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3), [§6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), and [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes);
-  - [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (23.000 §3.3);
-  - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6) (*cross-forum anti-self-judging rule*);
+  - [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3);
+  - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*cross-forum anti-self-judging rule*);
   - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record).
 - Downstream:
   - [§4](#4-certification-outcomes);
   - [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000).
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
 - Read with:
   - [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map);
   - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*);
@@ -163,12 +163,12 @@ A forum host, a certifying body, an Institutional Certification Record office, a
   - [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline);
   - [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (5.000 §8);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5);
-  - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (23.000 §4).
+  - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (22.000 §4).
 - Downstream: [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening); [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Read with:
   - **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*);
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*);
-  - **CI-21.205 §1** (*Shared Staffing and Competency Requirement*);
+  - **CI-20.205 §1** (*Shared Staffing and Competency Requirement*);
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 
 </details>

@@ -11,13 +11,13 @@
 
 No. Opening this repository, [START_HERE.md](../START_HERE.md), or a kit is not adoption. A qualifying body becomes bound only after a Chapter Twenty-Nine adoption document exists in **that body’s** custody.
 
-See: [Chapter Twenty-Three §12](../core_23.000_amendment_ratification.md#12-ratification-and-adoption); [Chapter Twenty-Five §5](../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
+See: [Chapter Twenty-Two §12](../core_22.000_amendment_ratification.md#12-ratification-and-adoption); [Chapter Twenty-Four §5](../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
 
 ### 2. Does it override my country’s laws?
 
 No. It does not supersede local, national, or international law. Where it is used inside an existing legal framework, its processes must stay consistent with that framework.
 
-See: [Chapter Twenty-Four §7](../core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
+See: [Chapter Twenty-Three §7](../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
 
 ### 3. Who counts, and who decides?
 

@@ -2,7 +2,7 @@
 
 **What this is:** A fitness screen plus an optional dated **self-application declaration** for an AI steward or a human operator. Same questions. Same No-burden. Same non-adoption banner.
 
-**What this is not:** Binding constitutional text. [Chapter Twenty-Three](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption. [Chapter Twenty-Five](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation. A Chapter Fourteen standing record. Chapter Eight certification. Authority over other parties.
+**What this is not:** Binding constitutional text. [Chapter Twenty-Two](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption. [Chapter Twenty-Four](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation. A Chapter Fourteen standing record. Chapter Eight certification. Authority over other parties.
 
 **Pack edition:** `self-application-gateway-2026-08-22`.  
 **Design:** [`../../implementation/adoption/SELF_APPLICATION_GATEWAY.md`](../../implementation/adoption/SELF_APPLICATION_GATEWAY.md).  

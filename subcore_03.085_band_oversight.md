@@ -297,7 +297,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
   - [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
   - [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*);
-  - [Chapter Twenty-Three §4](core_23.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
+  - [Chapter Twenty-Two §4](core_22.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
 
 </details>
 
@@ -646,7 +646,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
     Apply the nine questions together under these rules:
     - **One yes is enough:** An Operating Party is covered when any one question gets a yes. A no in one domain does not cancel a yes in another.
-    - **A practice license settles Safety:** a technical forum finding that names a practice license for an act (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety, so an Operating Party that performs a licensed act for others is at least Class L. A practice clearance does not by itself make one Class L: its class is decided here as for any Operating Party. Being Class L never requires a license or clearance.
+    - **A practice license settles Safety:** a technical forum finding that names a practice license for an act (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety, so an Operating Party that performs a licensed act for others is at least Class L. A practice clearance does not by itself make one Class L: its class is decided here as for any Operating Party. Being Class L never requires a license or clearance.
     - **Count related Operating Parties together:** Add up the activity of Operating Parties that are really one operation. This applies in two cases:
       - **Operating Parties run from one center of power:** Operating Parties are one operation when either of these is true:
         - the same sentients, office, or Operating Party can direct or override what each does (what it provides, to whom, on what terms, or whether it continues); or
@@ -658,7 +658,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - funding alone;
         - shared premises or vendors;
         - overlapping membership; and
-        - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice (**CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
+        - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
 
         A funder is part of the operation only if its funding gives it power to direct or override the activity.
       - **Operating Parties pressing on a stressed shared system:** where many Operating Parties draw on or load the same river, market, or network and it is already under strain, each Operating Party is judged by the part it adds to the total strain, not in isolation. An Operating Party that adds a meaningful part is material. An Operating Party that adds only a trivial part is not, even though the system as a whole is over its line.
@@ -1794,7 +1794,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
     from good-faith observation and bounded interpretation, under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **What must hold**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-Two **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-One **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
   - **Primary failure:** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;

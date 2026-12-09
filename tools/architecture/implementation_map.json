@@ -118,7 +118,7 @@
       "heading": "19.5.4 Proportionate Controls and Implementation Custody",
       "owners": [
         "CS-8.305",
-        "CS-21.305",
+        "CS-20.305",
         "CI-6.210",
         "CI-16.205"
       ],
@@ -138,17 +138,17 @@
       "file": "core_04.020_rights_part_c.md",
       "heading": "Article XIII-D: Practice Licenses and Practice Clearances",
       "owners": [
-        "CI-21.205 §7"
+        "CI-20.205 §7"
       ],
-      "why": "Practice licenses and clearances are carried out with appointment and competency rules in Chapter Twenty-One's file."
+      "why": "Practice licenses and clearances are carried out with appointment and competency rules in Chapter Twenty's file."
     },
     {
       "file": "subcore_11.010_recency_competency_clearance.md",
       "heading": "4.5 Practice Licenses and Practice Clearances",
       "owners": [
-        "CI-21.205 §7"
+        "CI-20.205 §7"
       ],
-      "why": "Practice licenses and clearances are carried out with appointment and competency rules in Chapter Twenty-One's file."
+      "why": "Practice licenses and clearances are carried out with appointment and competency rules in Chapter Twenty's file."
     },
     {
       "file": "core_04.030_rights_part_d.md",
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "file": "core_21.000_governance.md",
+      "file": "core_20.000_governance.md",
       "heading": "3.1.2 Sortition Integrity and Anti-Capture Use",
       "owners": [
         "CI-6.210"
@@ -209,19 +209,19 @@
       "file": "core_02.040_stewardship_capacity_principles.md",
       "heading": "16.6 Portable Competence",
       "owners": [
-        "CI-21.205 §1",
-        "CJS-25.110 §4",
-        "CS-21.305 §10"
+        "CI-20.205 §1",
+        "CJS-24.110 §4",
+        "CS-20.305 §10"
       ],
-      "why": "Staffing minimums, backup depth, and succession mechanics are carried out with Chapter Twenty-One's appointment and stewardship files and the joint staffing interlock."
+      "why": "Staffing minimums, backup depth, and succession mechanics are carried out with Chapter Twenty's appointment and stewardship files and the joint staffing interlock."
     },
     {
       "file": "core_02.050_governance_incentive_application.md",
       "heading": "19.1.4 Role-Depth and Material-Responsibility Pathways",
       "owners": [
-        "CS-21.305"
+        "CS-20.305"
       ],
-      "why": "Critical system stewardship is carried out in Chapter Twenty-One's systems file."
+      "why": "Critical system stewardship is carried out in Chapter Twenty's systems file."
     },
     {
       "file": "core_04.000_rights_part_a.md",
@@ -407,9 +407,9 @@
       "owners": [
         "CI-4.205",
         "CI-16.205",
-        "CI-21.205"
+        "CI-20.205"
       ],
-      "why": "Due-process procedure (Chapter Sixteen) and role, appointment, and accountability-chain rules (Chapter Twenty-One) carry out these floors."
+      "why": "Due-process procedure (Chapter Sixteen) and role, appointment, and accountability-chain rules (Chapter Twenty) carry out these floors."
     },
     {
       "file": "subcore_04.080_integrity_triggers_enforcement.md",
@@ -441,18 +441,18 @@
       "heading": "Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards",
       "owners": [
         "CI-6.210",
-        "CI-21.205"
+        "CI-20.205"
       ],
-      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty-One) carry out the composition and conflict controls."
+      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty) carry out the composition and conflict controls."
     },
     {
       "file": "core_04.060_rights_part_g.md",
       "heading": "Article XXXI-C: Constitutional Forum Independence and External Review",
       "owners": [
         "CI-6.210",
-        "CI-21.205"
+        "CI-20.205"
       ],
-      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty-One) carry out the composition and conflict controls."
+      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty) carry out the composition and conflict controls."
     },
     {
       "file": "subcore_09.020_institutional_alignment_certification_evaluation.md",
@@ -466,7 +466,7 @@
       "why": "Subcore files have no Core home of their own; these institutions files own the institutional duties the evaluations test."
     },
     {
-      "file": "subcore_21.060_binding_collective_choice.md",
+      "file": "subcore_20.060_binding_collective_choice.md",
       "heading": "5. Charter Pointer Rule",
       "owners": [
         "CI-4.205 §1",

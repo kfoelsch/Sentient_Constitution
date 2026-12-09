@@ -70,7 +70,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Systems-exit floor:** **Article XXIV** (*Interoperability, Portability, and Exit Integrity*).
-- **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+- **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
 
 </details>
 
@@ -208,7 +208,7 @@ A sentient facing a jurisdiction, federation, or adopter regime whose practice i
     - must not narrow the protected grounds above where origin-regime practice is materially non-compliant;
     - must not narrow **Article I-A** (*Environmental Preconditions and Ecological Integrity*);
     - must not extinguish **Movement and Relocation** under **Article XXV-A** (*Movement and Relocation*) where continued presence materially impairs survival, dignity, Rights-Floor access, or freedom from manipulation.
-  - Operational procedures for cross-regime recognition are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+  - Operational procedures for cross-regime recognition are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
 
 #### Article XXV-C: Non-Statelessness
 
@@ -297,7 +297,7 @@ When a sentient's recognition is at stake or a regime changes, the origin regime
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Recognition Responsibility, Interim Continuity, and Restricted Status*) for primary/backup recognition and restricted status; [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) and [Subcore 21-C](subcore_21.030_voting_entitlement.md#subcore-21-c-voting-entitlement) (*Voting Entitlement*) for franchise rules; [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*) for contribution standing and competency clearances; [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) for privacy and identity protection.
+- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Recognition Responsibility, Interim Continuity, and Restricted Status*) for primary/backup recognition and restricted status; [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*) for franchise rules; [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*) for contribution standing and competency clearances; [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) for privacy and identity protection.
 </details>
 
 <details>
@@ -324,7 +324,7 @@ A [Recognized Sentient](subcore_03.090_band_participation.md#recognized-sentient
   - access independent forums and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
 
   Physical borders, outside-state citizenship, lack of physical residency, or substrate may not be used to bar a sentient from seeking recognition, participating, or contributing in a virtual or non-territorial adopting community.
-- **Non-territorial participation vs. local territorial franchise:** Recognition secures baseline Rights-Floor standing, contribution pathways, and non-territorial community participation. Where an adopting regime also governs physical territory (such as land, local infrastructure, or physical residency), it may tie purely local territorial voting or physical hosting to local stake or residency under **Article X-B** (*Governance Participation and Voting Entitlement*) and [Subcore 21-C](subcore_21.030_voting_entitlement.md#subcore-21-c-voting-entitlement) (*Voting Entitlement*), without reducing a recognized sentient's baseline rights, contribution credit, or non-territorial participation.
+- **Non-territorial participation vs. local territorial franchise:** Recognition secures baseline Rights-Floor standing, contribution pathways, and non-territorial community participation. Where an adopting regime also governs physical territory (such as land, local infrastructure, or physical residency), it may tie purely local territorial voting or physical hosting to local stake or residency under **Article X-B** (*Governance Participation and Voting Entitlement*) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*), without reducing a recognized sentient's baseline rights, contribution credit, or non-territorial participation.
 
 **Cross-border safety and pluralism:**
 

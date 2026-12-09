@@ -158,9 +158,9 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
   - **CF-16.445 §5.1** (*Stage Targets and Outer Bounds*);
   - [Chapter Five §9 Amendment and Review](core_05.000_charters.md#9-amendment-review-and-scope-misalignment) (5.000 §9);
   - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns);
-  - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6) and [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §6);
+  - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §6);
   - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6).
-- Downstream: [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000).
+- Downstream: [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
 - Read with:
   - [Recertification](subcore_03.075_band_continuity.md#recertification);
   - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification);

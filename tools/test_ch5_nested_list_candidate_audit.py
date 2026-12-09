@@ -585,7 +585,7 @@ class NestedListCandidateTests(unittest.TestCase):
                     "--chapter",
                     "14",
                     "--file",
-                    "core_21.000_governance.md",
+                    "core_20.000_governance.md",
                     "--top",
                     "3",
                 ]
@@ -639,7 +639,7 @@ class NestedListCandidateTests(unittest.TestCase):
                     "--chapter",
                     "15",
                     "--file",
-                    "core_22.000_non_regression.md",
+                    "core_21.000_non_regression.md",
                     "--top",
                     "3",
                 ]

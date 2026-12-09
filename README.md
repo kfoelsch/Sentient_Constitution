@@ -93,7 +93,7 @@ You do not have to read everything. Pick the time you have; each path builds on 
 <details>
 <summary><strong><span style="color: #2563eb;">The Constitution itself: the Preamble and 24 numbered chapters</span></strong></summary>
 
-The Constitution is one document split into a Preamble and twenty-four chapters, numbered 1 through 25, with subcores attached to some chapters. You can read it in order, or jump to the part you need. This is the authoritative text.
+The Constitution is one document split into a Preamble and twenty-three chapters, numbered 1 through 25, with subcores attached to some chapters. You can read it in order, or jump to the part you need. This is the authoritative text.
 
 | Part | What it covers |
 |---|---|
@@ -113,17 +113,16 @@ The Constitution is one document split into a Preamble and twenty-four chapters,
 | **Chapter 12**: [Violation consequences](core_12.000_violation_consequences.md) · [Subcore 12-A special locks](subcore_12.010_special_locks.md) | Violation findings, remedies, and applicable locks |
 | **Chapter 13**: [Final effect, restoration, and enforcement](core_13.000_final_effect_restoration_enforcement.md) · [Subcore 13-A cross adopter checks remedy durability](subcore_13.010_cross_adopter_checks_remedy_durability.md) | Final effects, restoration, and enforcement limits |
 | **Chapter 14**: [ACMD framework](core_14.000_misconduct_designation.md) · [Subcore 14-A misconduct pattern applications](subcore_14.010_misconduct_pattern_applications.md) | ACMD criteria and named-pattern routing |
-| [Worked examples for Chapters 14–21](corpus_joint_structure/cjs_14.105_application_vignettes.md) | Illustrations of assessment and its consequences (these add no new rules) |
+| [Worked examples for Chapters 14–20](corpus_joint_structure/cjs_14.105_application_vignettes.md) | Illustrations of assessment and its consequences (these add no new rules) |
 | **Chapter 16**: [Forum](core_16.000_forum.md) · [Subcore 16-A forum intake default venue](subcore_16.010_forum_intake_default_venue.md) · [Subcore 16-B forum case seats contest routing](subcore_16.020_forum_case_seats_contest_routing.md) | Forum creation, intake, routing, and case review |
 | **Chapter 17**: [Forum families, escalation, and timely support](core_17.000_forum_families_escalation_timeliness_support.md) | Forum families, escalation, deadlines, and participation support |
 | **Chapter 18**: [Assemblies](core_18.000_assemblies.md) · [Subcore 18-A taxation](subcore_18.010_taxation.md) | Local, regional, and national assemblies |
-| **Chapter 19**: [Enforcement](core_19.000_enforcement.md) · [Subcore 19-A domestic violence and coercive control](subcore_19.010_domestic_violence_and_coercive_control.md) · [Subcore 19-B violence-risk and survivor safeguards](subcore_19.020_violence_risk_and_survivor_safeguards.md) | Enforcement of constitutional outcomes, domestic violence, coercive control, and survivor safeguards |
-| **Chapter 20**: [Special enforcement](core_20.000_special_enforcement.md) · [Subcore 20-A special enforcement procedure](subcore_20.010_special_enforcement_procedure.md) | Additional safeguards for special enforcement |
-| **Chapter 21**: [Governance](core_21.000_governance.md) · [Subcore 21-A governance disclosure](subcore_21.010_governance_disclosure.md) · [Subcore 21-B selection funding](subcore_21.020_selection_funding.md) · [Subcore 21-C voting entitlement](subcore_21.030_voting_entitlement.md) · [Subcore 21-D sortition integrity](subcore_21.040_sortition_integrity.md) · [Subcore 21-E role holders interpretive bodies](subcore_21.050_role_holders_interpretive_bodies.md) · [Subcore 21-F binding collective choice](subcore_21.060_binding_collective_choice.md) | Who may govern and how collective authority is checked |
-| **Chapter 22**: [Non-regression](core_22.000_non_regression.md) · [Subcore 22-A non regression determinations](subcore_22.010_non_regression_determinations.md) | Protection against regression |
-| **Chapter 23**: [Amendment and ratification](core_23.000_amendment_ratification.md) | How amendments and ratification proceed |
-| **Chapter 24**: [Expansion and supremacy](core_24.000_expansion_supremacy.md) | The Constitution’s relation to other binding norms |
-| **Chapter 25**: [Incorporation](core_25.000_incorporation.md) | How an adopting organization incorporates the Constitution |
+| **Chapter 19**: [Enforcement](core_19.000_enforcement.md) · [Subcore 19-A special enforcement](subcore_19.010_special_enforcement.md) · [Subcore 19-B special enforcement procedure](subcore_19.020_special_enforcement_procedure.md) · [Subcore 19-C domestic violence and coercive control](subcore_19.030_domestic_violence_and_coercive_control.md) · [Subcore 19-D violence-risk and survivor safeguards](subcore_19.040_violence_risk_and_survivor_safeguards.md) | Enforcement of constitutional outcomes, special enforcement, domestic violence, coercive control, and survivor safeguards |
+| **Chapter 20**: [Governance](core_20.000_governance.md) · [Subcore 20-A governance disclosure](subcore_20.010_governance_disclosure.md) · [Subcore 20-B selection funding](subcore_20.020_selection_funding.md) · [Subcore 20-C voting entitlement](subcore_20.030_voting_entitlement.md) · [Subcore 20-D sortition integrity](subcore_20.040_sortition_integrity.md) · [Subcore 20-E role holders interpretive bodies](subcore_20.050_role_holders_interpretive_bodies.md) · [Subcore 20-F binding collective choice](subcore_20.060_binding_collective_choice.md) | Who may govern and how collective authority is checked |
+| **Chapter 21**: [Non-regression](core_21.000_non_regression.md) · [Subcore 21-A non regression determinations](subcore_21.010_non_regression_determinations.md) | Protection against regression |
+| **Chapter 22**: [Amendment and ratification](core_22.000_amendment_ratification.md) | How amendments and ratification proceed |
+| **Chapter 23**: [Expansion and supremacy](core_23.000_expansion_supremacy.md) | The Constitution’s relation to other binding norms |
+| **Chapter 24**: [Incorporation](core_24.000_incorporation.md) | How an adopting organization incorporates the Constitution |
 
 <a id="chapter-three-files"></a>
 **All Chapter 3 files:**
@@ -158,8 +157,8 @@ The Constitution says *what* must happen and *why*. These four collections spell
 **Not yet.** This is a pre-release draft ([edition details ↑](#edition)). Here is what that means in practice:
 
 - **Reading it binds no one.** Opening this repository, or any page in it, is not adoption.
-- **It takes effect only by choice.** It applies to an organization only after that organization formally adopts it under [Chapter Twenty-Three](core_23.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Five](core_25.000_incorporation.md).
-- **It does not override the law.** It does not replace local, national, or international law ([Chapter Twenty-Four](core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
+- **It takes effect only by choice.** It applies to an organization only after that organization formally adopts it under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Four](core_24.000_incorporation.md).
+- **It does not override the law.** It does not replace local, national, or international law ([Chapter Twenty-Three](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
 
 <a id="binding-vs-support"></a>
 <details>
@@ -167,7 +166,7 @@ The Constitution says *what* must happen and *why*. These four collections spell
 
 | Material | What it is | Status |
 |---|---|---|
-| **The Constitution text**: the Preamble and Chapters 1–25 (the `core_*` files; [list ↑](#the-full-text)) | The authoritative text | The most mature part |
+| **The Constitution text**: the Preamble and Chapters 1–24 (the `core_*` files; [list ↑](#the-full-text)) | The authoritative text | The most mature part |
 | **The subcore**: the `subcore_*` files, each attached to one chapter ([list ↑](#the-full-text)) | The full detail of rules that must be the same everywhere, kept out of the chapters so they stay readable | Part of the Constitution text: binds exactly as its chapter does, and changes only by amendment. A cite that begins "Chapter Ten" points to fixed guarantee text, and one that begins "Subcore 8-E" to standardized detail; both have the same force |
 | **Implementation details**: the `corpus_*` files and folders ([list ↑](#implementation-files)) | Step-by-step detail on *how* to carry out what the Constitution requires | Binding only inside an organization that has adopted it; still being developed |
 | **Everything else**: this page, guides, overviews, summaries, and translations | Help for readers | Never binding, and cannot change the meaning of the Constitution |
@@ -195,12 +194,12 @@ If any of these disagree, **the Constitution text wins**.
 
 The numbered `core_*` files state **why** and **what**. The implementation files state **how** — taxonomies, protocols, institutions, forum operations, and joint interlocks. They **apply** Chapter Three terms; they do not redefine them or invent parallel rights. Designated obligations in these files are **binding implementation text incorporated by reference** under valid adoption. They do **not** create a second constitutional source.
 
-- [corpus_joint_structure.md](corpus_joint_structure.md): cross-implementation joint structure (CJS-25.110 interlocks, CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*) operational cluster library, CJS-0.105 §1 topic router)
-- [corpus_systems.md](corpus_systems.md): systems implementation (Subcore 4-A information types, CS-8.305 and Subcore 8-A system classification, CS-21.305 critical stewardship, named protocols)
+- [corpus_joint_structure.md](corpus_joint_structure.md): cross-implementation joint structure (CJS-24.110 interlocks, CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*) operational cluster library, CJS-0.105 §1 topic router)
+- [corpus_systems.md](corpus_systems.md): systems implementation (Subcore 4-A information types, CS-8.305 and Subcore 8-A system classification, CS-20.305 critical stewardship, named protocols)
 - [corpus_institutions.md](corpus_institutions.md): institutional governance, oversight, proportionality-scaled formation, sanctions and dissolution
 - [corpus_forum.md](corpus_forum.md): forum operations (panel formation, recusal, review lanes, continuity, emergency adjudication)
 
-Operative enforcement within any adopter depends on valid adoption under Chapter Twenty-Nine (ratification) and Chapter Thirty-One (incorporation and custody). Substantive content stands as stated regardless of adoption; "this Constitution lacks jurisdiction" addresses enforcement against non-adopters, not a rebuttal of substantive claims. See [Chapter Twenty-Five §5](core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
+Operative enforcement within any adopter depends on valid adoption under Chapter Twenty-Nine (ratification) and Chapter Thirty-One (incorporation and custody). Substantive content stands as stated regardless of adoption; "this Constitution lacks jurisdiction" addresses enforcement against non-adopters, not a rebuttal of substantive claims. See [Chapter Twenty-Four §5](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
 
 **Conflict order:** Sentient Constitution meaning controls. Use the Authority Stack and Internal Hierarchy, the [Chapter One owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), and [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) to distinguish source-layer status, substantive owner routing, constraint kind, and last-resort interpretive hierarchy. Incorporated and process layers must satisfy, not narrow, [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint).
 
@@ -211,7 +210,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - Data types and data-handling rules: [Subcore 4-A](subcore_04.070_data_types.md)
 - The kinds of integrity failure, how they are enforced, and gifts, conflicts of interest, and funding changes: [Subcore 4-B](subcore_04.080_integrity_triggers_enforcement.md)
 - Who keeps the voter roll, runs and audits votes, keeps the campaign-funding register, and runs public draws: [Subcore 7-A](subcore_07.010_electoral_office.md)
-- Who decides whether a change weakens a protection, and when a replacement or a correction is not a weakening: [Subcore 22-A](subcore_22.010_non_regression_determinations.md)
+- Who decides whether a change weakens a protection, and when a replacement or a correction is not a weakening: [Subcore 21-A](subcore_21.010_non_regression_determinations.md)
 - Who evaluates what a proposed policy will do, before and after it is decided: [Subcore 7-B](subcore_07.020_public_policy_office.md)
 - Who publishes the Long-Term Outlook, reviews stewardship plans, and runs the Stewardship Fund: [Subcore 7-C](subcore_07.030_public_stewardship_office.md)
 - Who holds each seat in a system certification, what each forum family contributes, and the default order of review: [Subcore 8-C](subcore_08.030_certification_seats_forum_roles_sequence.md)
@@ -225,14 +224,14 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - Lock checks across adopters, and how remedy systems are kept funded: [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 - The eight-step processing order for standing decisions, and what the integration record shows: [Subcore 10-E](subcore_10.050_integration_record_processing_order.md)
 - How contribution fades over time, and the full rules for competency bars and clearances: [Subcore 11-A](subcore_11.010_recency_competency_clearance.md)
-- The force ladder, freezes and seizure, and the death-review steps: [Subcore 20-A](subcore_20.010_special_enforcement_procedure.md)
+- The force ladder, freezes and seizure, and the death-review steps: [Subcore 19-B](subcore_19.020_special_enforcement_procedure.md)
 - What every tax must pass, good and barred tax designs, tax enforcement, and taxpayer rights: [Subcore 18-A](subcore_18.010_taxation.md)
-- What every institution's governance report must contain: [Subcore 21-A](subcore_21.010_governance_disclosure.md)
-- The disclosure register, default caps and limits, and outcome-review measures for selection funding: [Subcore 21-B](subcore_21.020_selection_funding.md)
-- How the voting residence period is counted, the political-equality floor, and restoring a withheld vote: [Subcore 21-C](subcore_21.030_voting_entitlement.md)
-- What a sortition (lottery) mechanism must publish and protect: [Subcore 21-D](subcore_21.040_sortition_integrity.md)
-- Who may hold an institution's roles, how they are removed, post-service limits, and how interpretive bodies are composed: [Subcore 21-E](subcore_21.050_role_holders_interpretive_bodies.md)
-- What must be published before a binding vote, how results are checked, and the process for binding stakeholder choices: [Subcore 21-F](subcore_21.060_binding_collective_choice.md)
+- What every institution's governance report must contain: [Subcore 20-A](subcore_20.010_governance_disclosure.md)
+- The disclosure register, default caps and limits, and outcome-review measures for selection funding: [Subcore 20-B](subcore_20.020_selection_funding.md)
+- How the voting residence period is counted, the political-equality floor, and restoring a withheld vote: [Subcore 20-C](subcore_20.030_voting_entitlement.md)
+- What a sortition (lottery) mechanism must publish and protect: [Subcore 20-D](subcore_20.040_sortition_integrity.md)
+- Who may hold an institution's roles, how they are removed, post-service limits, and how interpretive bodies are composed: [Subcore 20-E](subcore_20.050_role_holders_interpretive_bodies.md)
+- What must be published before a binding vote, how results are checked, and the process for binding stakeholder choices: [Subcore 20-F](subcore_20.060_binding_collective_choice.md)
 - Which forum hears a case first (intake desk and default venue table): [Subcore 16-A](subcore_16.010_forum_intake_default_venue.md)
 - Who sits on a forum case, and where each kind of challenge goes: [Subcore 16-B](subcore_16.020_forum_case_seats_contest_routing.md)
 - Functional independence, the four seats, Materially Binding Act Records, prohibited combinations, substitutes, and wrong-seat routing: Chapter Six; the required lanes: [Subcore 6-A](subcore_06.010_constitutional_lanes.md)
@@ -240,7 +239,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - Auditing and independent verification: Article XVIII is the floor; Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability) is the property; [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) is how and when; Chapter Eight is one large process that uses that stack
 - Duty to resist unlawful or unconstitutional instructions: [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)
 - Remedy systems and enforcement realism: Chapter Nineteen §5; implementation in CI-19.210
-- Relation to local, national, and international law: [Chapter Twenty-Four §7](core_24.000_expansion_supremacy.md#7-relation-to-applicable-external-law)
+- Relation to local, national, and international law: [Chapter Twenty-Three §7](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)
 
 ### Editor and Operator Resources
 
@@ -257,7 +256,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - AI lookup CLI (locators point, source binds): [ai_corpus/AI_NAVIGATION_GUIDE.md](ai_corpus/AI_NAVIGATION_GUIDE.md), `python3 tools/corpus_lookup.py`, and [AGENTS.md](AGENTS.md)
 - Generated reader files (non-binding): [plain-terms edition](doc_architecture/generated/plain_terms_edition.md), [Rights Floor wall sheet](doc_architecture/generated/rights_floor_sheet.md) via `make reader-accessibility`, [human definition lookup](doc_architecture/generated/human_definition_lookup.md)
 
-Edition bumps happen only on a deliberate corpus publication cut. Custody and binding scope: [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) and [Chapter Twenty-Five](core_25.000_incorporation.md).
+Edition bumps happen only on a deliberate corpus publication cut. Custody and binding scope: [Chapter Three *Corpus*](subcore_03.080_band_integrative.md#corpus) and [Chapter Twenty-Four](core_24.000_incorporation.md).
 
 </details>
 

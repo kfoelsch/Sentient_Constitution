@@ -1,12 +1,12 @@
-<a id="subcore-21-e-role-holders-and-interpretive-bodies"></a>
-# SUBCORE 21-E: ROLE HOLDERS AND INTERPRETIVE BODIES
+<a id="subcore-20-e-role-holders-and-interpretive-bodies"></a>
+# SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-E**. Until 2026-11-21 its text was implementation text in the institutions corpus: §3 was **CI-21.205 §2** (*Role Criteria, Appointment Standards, and Removal Pathways*) and §4 was **CI-21.205 §4** (*Interpretive-Body Composition Controls*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 20-E**. Until 2026-11-21 its text was implementation text in the institutions corpus: §3 was **CI-20.205 §2** (*Role Criteria, Appointment Standards, and Removal Pathways*) and §4 was **CI-20.205 §4** (*Interpretive-Body Composition Controls*).
 >
-> **Upstream:** [Chapter Twenty-One §3.2.5 Forum Appointment Independence Requirement](core_21.000_governance.md#325-forum-appointment-independence-requirement) and [Chapter Twenty-One §7 Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution).
-> **Downstream:** [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), which keeps the staffing minimum, periodic review, role maps, seat catalog, and practice license rules.
+> **Upstream:** [Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement) and [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+> **Downstream:** [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), which keeps the staffing minimum, periodic review, role maps, seat catalog, and practice license rules.
 
 </details>
 
@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 21-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**. Staffing depth, periodic review, each institution's role map, the seat catalog, and practice licenses stay in [CI-21.205](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**. Staffing depth, periodic review, each institution's role map, the seat catalog, and practice licenses stay in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 
 *In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
 
@@ -79,6 +79,6 @@ Interpretive-body composition controls (**Article XXXI** (*Constitutional Interp
 
 ---
 
-**Previous file:** [subcore_21.040_sortition_integrity.md](subcore_21.040_sortition_integrity.md)
+**Previous file:** [subcore_20.040_sortition_integrity.md](subcore_20.040_sortition_integrity.md)
 
-**Next file:** [subcore_21.060_binding_collective_choice.md](subcore_21.060_binding_collective_choice.md)
+**Next file:** [subcore_20.060_binding_collective_choice.md](subcore_20.060_binding_collective_choice.md)

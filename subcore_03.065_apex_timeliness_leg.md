@@ -135,7 +135,7 @@ Leaf definitions under this leg inherit this leg's scope unless they expressly n
 
 - Downstream: Timeliness measurement family — link-only rollup; per-term layers live on leaf definitions — see [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and [Timeliness](#timeliness-constitutional) (link-only leg-head rollup).
 - Read with: [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) — Timeliness also runs through the other three Tetrad legs; those legs must happen in time to be useful.
-- Read with: [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5).
+- Read with: [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5).
 
 </details>
 

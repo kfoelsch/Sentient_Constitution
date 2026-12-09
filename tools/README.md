@@ -67,7 +67,7 @@ Chapter Three and CJS-3.105, CJS-3.110, CJS-3.115, CJS-3.120, CJS-3.125, CJS-3.1
 | Subcore 10-D nested-list readability candidates (advisory) | `make ch12-nested-list-candidates` |
 | Chapter Sixteen nested-list readability candidates (advisory) | `make ch13-nested-list-candidates` |
 | Chapter Fourteen nested-list readability candidates (advisory) | `make ch14-nested-list-candidates` |
-| Chapter Twenty-Two nested-list readability candidates (advisory) | `make ch15-nested-list-candidates` |
+| Chapter Twenty-One nested-list readability candidates (advisory) | `make ch15-nested-list-candidates` |
 | Chapter Twenty-Seven nested-list readability candidates (advisory) | `make ch16-nested-list-candidates` |
 | Chapter Two O/M/A/C functional ordering | `make ch1-dac-order-audit` |
 | Readability estimates | `make readability-audit` |

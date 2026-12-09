@@ -56,22 +56,27 @@
       "status": "present"
     },
     {
-      "file": "core_04.015_rights_part_c.md",
+      "file": "core_04.020_rights_part_c.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_04.020_rights_part_d.md",
+      "file": "core_04.030_rights_part_d.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_04.030_rights_part_e.md",
+      "file": "core_04.040_rights_part_e.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_04.040_rights_part_f.md",
+      "file": "core_04.050_rights_part_f.md",
+      "label": "core",
+      "status": "present"
+    },
+    {
+      "file": "core_04.060_rights_part_g.md",
       "label": "core",
       "status": "present"
     },
@@ -146,32 +151,27 @@
       "status": "present"
     },
     {
-      "file": "core_20.000_special_enforcement.md",
+      "file": "core_20.000_governance.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_21.000_governance.md",
+      "file": "core_21.000_non_regression.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_22.000_non_regression.md",
+      "file": "core_22.000_amendment_ratification.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_23.000_amendment_ratification.md",
+      "file": "core_23.000_expansion_supremacy.md",
       "label": "core",
       "status": "present"
     },
     {
-      "file": "core_24.000_expansion_supremacy.md",
-      "label": "core",
-      "status": "present"
-    },
-    {
-      "file": "core_25.000_incorporation.md",
+      "file": "core_24.000_incorporation.md",
       "label": "core",
       "status": "present"
     },
@@ -345,18 +345,18 @@
     {
       "id": "CJS-R17",
       "topic": "Cross-implementation trust integrity (joint operation model)",
-      "primary_owner": "**CJS-25.110 \u00a73 \u2014 Cross-implementation trust integrity**",
+      "primary_owner": "**CJS-24.110 \u00a73 \u2014 Cross-implementation trust integrity**",
       "primary_attach": [
-        "CJS-25.110 \u00a73"
+        "CJS-24.110 \u00a73"
       ]
     },
     {
       "id": "CJS-R18",
       "topic": "Class-scaled lane staffing and competency redundancy for materially binding stewardship",
-      "primary_owner": "[**CI-6.205**](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md), **CI-21.205**, **CI-4.215**, **CI-16.210**",
+      "primary_owner": "[**CI-6.205**](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md), **CI-20.205**, **CI-4.215**, **CI-16.210**",
       "primary_attach": [
         "CI-6.205",
-        "CI-21.205",
+        "CI-20.205",
         "CI-4.215",
         "CI-16.210"
       ]
@@ -396,9 +396,9 @@
     {
       "id": "CJS-R23",
       "topic": "Seat types, local role maps, and wrong-seat routing",
-      "primary_owner": "[**CI-21.205**](../corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md) (*CI-21.205 \u00a76 seat catalog \u2014 the nine seat types, their operational boundaries, and the wrong-seat rule; CI-21.205 \u00a75 role maps instantiate them*)",
+      "primary_owner": "[**CI-20.205**](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) (*CI-20.205 \u00a76 seat catalog \u2014 the nine seat types, their operational boundaries, and the wrong-seat rule; CI-20.205 \u00a75 role maps instantiate them*)",
       "primary_attach": [
-        "CI-21.205"
+        "CI-20.205"
       ]
     }
   ],
@@ -438,10 +438,10 @@
     {
       "id": "CJS-R18",
       "topic": "Class-scaled lane staffing and competency redundancy for materially binding stewardship",
-      "primary_owner": "[**CI-6.205**](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md), **CI-21.205**, **CI-4.215**, **CI-16.210**",
+      "primary_owner": "[**CI-6.205**](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md), **CI-20.205**, **CI-4.215**, **CI-16.210**",
       "primary_attach": [
         "CI-6.205",
-        "CI-21.205",
+        "CI-20.205",
         "CI-4.215",
         "CI-16.210"
       ]
@@ -465,9 +465,9 @@
     {
       "id": "CJS-R23",
       "topic": "Seat types, local role maps, and wrong-seat routing",
-      "primary_owner": "[**CI-21.205**](../corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md) (*CI-21.205 \u00a76 seat catalog \u2014 the nine seat types, their operational boundaries, and the wrong-seat rule; CI-21.205 \u00a75 role maps instantiate them*)",
+      "primary_owner": "[**CI-20.205**](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) (*CI-20.205 \u00a76 seat catalog \u2014 the nine seat types, their operational boundaries, and the wrong-seat rule; CI-20.205 \u00a75 role maps instantiate them*)",
       "primary_attach": [
-        "CI-21.205"
+        "CI-20.205"
       ]
     }
   ]

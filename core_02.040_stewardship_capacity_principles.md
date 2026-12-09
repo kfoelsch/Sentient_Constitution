@@ -52,7 +52,7 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
 - Downstream: [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency), which depends on consequential stewardship, distributed understanding, meaningful participation, and repair capacity remaining real under material dependency.
 - Downstream: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*one especially large audit process under oversight — not the sole auditing home*); [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*standing effect — trust-, role-, and recognition-eligibility — implements this subsection as its principle-layer foundation*).
 - Downstream:
-  - [Chapter Sixteen §1 — Purpose, Role, and Scope](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) [§4 — Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) (22.000 §4), and [Chapter Seventeen §3 — Forum family definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum families carry the participation and oversight architecture for contestable challenge, remediation sequencing, root-cause learning, and proactive governance aligned with this section*);
+  - [Chapter Sixteen §1 — Purpose, Role, and Scope](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) [§4 — Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4), and [Chapter Seventeen §3 — Forum family definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum families carry the participation and oversight architecture for contestable challenge, remediation sequencing, root-cause learning, and proactive governance aligned with this section*);
   - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*), [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*), and [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) for adopted forum operations.
 - Downstream: Shapes the rights surface for education, Stakeholder System Participation, transparency, comprehensibility, audit and verification, and role-depth pathways into material responsibility.
   - Especially
@@ -65,7 +65,7 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
     - [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity),
     - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), and
     - [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
-  - Read with: [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) (21.000 §7)and **[CS-21.305 — Critical system stewardship](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-critical-system-stewardship)** for operative role pathways and stewardship-development pathways.
+  - Read with: [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** for operative role pathways and stewardship-development pathways.
 - Subsections (reading order):
   - [§15.1 Distributed understanding](#151-distributed-understanding) (community facet of competence at scale) ·
   - [§15.2 Institutional development](#152-institutional-development) (organizational facet) ·
@@ -189,7 +189,7 @@ Stewardship is the first line, not the only one. Three different questions have 
   - When the Stakeholder System Participation challenge path stays contested, is missing or captured, or cannot grant relief, the matter goes to the independent **forum families** under [Chapter Sixteen §4 — Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) and [Chapter Seventeen §3 — Forum family definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), routed by primary stake.
   - This is where sentients get a real way to challenge a decision, a clear repair order, or a way to learn from a repeating pattern.
   - Where the primary stake is the meaning or validity of constitutional text, or action beyond lawful authority, the lead family is the [Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
-- **Who may govern at all — [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) ([Chapter Twenty-One](core_21.000_governance.md)):**
+- **Who may govern at all — [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) ([Chapter Twenty](core_20.000_governance.md)):**
   - Whether governing authority itself is legitimate — who may govern, by what legitimacy mechanism, and under what scope and durable terms — is a separate question from Stakeholder System Participation and forum review.
   - A participation vote, a challenge-path outcome, or a trust score does not confer governing authority.
   - Constitutional authorization does not erase the duties owed under Stakeholder System Participation.
@@ -447,7 +447,7 @@ The openness aspiration links the two facets of **Pillar 3**. The full definitio
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (inspection and independent verification), **accountability** leg (
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action): answerability traced to the act), and **timeliness** leg (no avoidable delay);
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
-- Downstream: [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*default logging contract*); [CF-16.445 §5.2 Publication Timeliness](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-52-publication-timeliness) (*forum records and delayed-publication markers*); [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
+- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract*); [CF-16.445 §5.2 Publication Timeliness](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-52-publication-timeliness) (*forum records and delayed-publication markers*); [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 </details>
 
 <details>
@@ -919,8 +919,8 @@ The rest of this section covers the role itself.
 - Downstream:
   - [§16.2 Alignment under Pressure](#162-alignment-under-pressure);
   - [§16.3 Logging the Role, Not the Steward](#163-logging-the-role-not-the-steward);
-  - [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) (21.000 §7)
-  - [Chapter Twenty-Five](core_25.000_incorporation.md) (25.000)(*adopted implementation text implements; it does not replace*);
+  - [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)
+  - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000)(*adopted implementation text implements; it does not replace*);
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application).
 </details>
 
@@ -1059,7 +1059,7 @@ Those are failed tests for any steward.
   - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary);
   - [§12.2.3 Privacy](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination);
   - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
-- Downstream: [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*default logging contract for mixed human/AI action — not a Standing-Record substitute*); [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) [Chapter Thirteen §3.2](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) (13.000 §3.2)
+- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed human/AI action — not a Standing-Record substitute*); [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) [Chapter Thirteen §3.2](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) (13.000 §3.2)
 </details>
 
 <details>
@@ -1101,7 +1101,7 @@ Those are failed tests for any steward.
 
 *In plain terms: audit follows the work of the role, not the steward as an individual. You are told what will be logged before you take the role. Outside the role, ordinary privacy holds. The log is not a Standing Record.*
 
-**Role-scoped audit:** What must be logged is the work of the role, not the steward as an individual: the decision taken, the disclosure made or withheld, the instruction followed or refused, and who authorized it, for human and AI stewards alike. [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) holds the log contract. Three principles govern it:
+**Role-scoped audit:** What must be logged is the work of the role, not the steward as an individual: the decision taken, the disclosure made or withheld, the instruction followed or refused, and who authorized it, for human and AI stewards alike. [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) holds the log contract. Three principles govern it:
 
 - **Scope follows the role:**
   - Before taking up a role, a steward must be told which of the role's actions will be logged and to whom the log is inspectable.
@@ -1262,7 +1262,7 @@ The burden this duty places on a steward who carries consequential authority is 
   - [5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
 - Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy); [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) — contest pathways stay open while resisting.
 - Steward door (non-operative): Next-step card: [Unlawful instruction](implementation/STEWARD_ENTRY_DOORS.md#unlawful-instruction).
-- Downstream: [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4)(*Duty to resist — violation rule and standing effects*); [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of the refusal*).
+- Downstream: [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4)(*Duty to resist — violation rule and standing effects*); [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of the refusal*).
 </details>
 
 <details>
@@ -1320,7 +1320,7 @@ flowchart TB
     subgraph STEPS["Resist in good faith, in proportion"]
         direction LR
         REF["1. Refuse<br/><br/>• Decline the conduct"]
-        DOC["2. Document<br/><br/>• Minimum record of the refusal<br/>(CS-21.305 §10 Inspectable action)"]
+        DOC["2. Document<br/><br/>• Minimum record of the refusal<br/>(CS-20.305 §10 Inspectable action)"]
         ESC["3. Escalate<br/><br/>• Protected-reporting and<br/>forum pathways where applicable"]
     end
     OPEN["Contest pathways stay open<br/><br/>• Resisting does not close them"]
@@ -1337,7 +1337,7 @@ flowchart TB
     style OPEN fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
-[Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (*Duty to Resist*) applies this duty to standing effects, and [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*Inspectable, attributable action*) sets the minimum record of a refusal.
+[Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (*Duty to Resist*) applies this duty to standing effects, and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action*) sets the minimum record of a refusal.
 
 <br>
 
@@ -1360,10 +1360,10 @@ flowchart TB
   - [§16.5 Duty to Resist](#165-duty-to-resist);
   - [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
 - Downstream:
-  - [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) (21.000 §7)(*no single point of sentient-level failure*);
-  - [CJS-25.110 §4](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*);
-  - [CI-21.205 §1](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-1-shared-staffing-and-competency-requirement) (*Shared Staffing and Competency Requirement*);
-  - [CS-21.305 §10](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-10-competency-succession-inspectable-action-and-oversight-effectiveness) (*Competency, Succession, Inspectable Action, and Oversight Effectiveness*).
+  - [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)(*no single point of sentient-level failure*);
+  - [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*);
+  - [CI-20.205 §1](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement) (*Shared Staffing and Competency Requirement*);
+  - [CS-20.305 §10](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness) (*Competency, Succession, Inspectable Action, and Oversight Effectiveness*).
 </details>
 
 <details>
@@ -1404,9 +1404,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Shared Staffing and Competency Requirement](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-1-shared-staffing-and-competency-requirement)
-- [Class-Scaled Lane Staffing and Competency Redundancy](corpus_joint_structure/cjs_25.110_specific_joint_interlocks.md#cjs-25110-4-class-scaled-lane-staffing-and-competency-redundancy)
-- [Competency, Succession, Inspectable Action, and Oversight Effectiveness](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-10-competency-succession-inspectable-action-and-oversight-effectiveness)
+- [Shared Staffing and Competency Requirement](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement)
+- [Class-Scaled Lane Staffing and Competency Redundancy](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy)
+- [Competency, Succession, Inspectable Action, and Oversight Effectiveness](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness)
 
 </details>
 <br>
@@ -1428,7 +1428,7 @@ Competence in a consequential role belongs to the role and to the communities th
 - **Specialization and burden:** [§15 Scope](#15-scope-priority-and-limits) stands: this does not require rotating everyone through every role or override justified specialization. The effort is sized to [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden). A small or informal group can meet it through a few trusted sentients covering for each other, without institutional apparatus.
 - **Every steward:** The same duty binds human and AI stewards under [§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard).
 
-Staffing minimums, backup depth, and succession mechanics live in [Chapter Twenty-One §7 — Authorized Roles, Competency Development, and Contribution](core_21.000_governance.md#7-authorized-roles-competency-development-and-contribution) and the implementation text listed for this subsection. This subsection states the principle they carry out.
+Staffing minimums, backup depth, and succession mechanics live in [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) and the implementation text listed for this subsection. This subsection states the principle they carry out.
 
 #### 16.7 Duty to Represent Stakeholder Interests
 <details>
@@ -1443,7 +1443,7 @@ Staffing minimums, backup depth, and succession mechanics live in [Chapter Twent
   - [§16.2 Alignment under Pressure](#162-alignment-under-pressure) and [§16.5 Duty to Resist](#165-duty-to-resist) (*what a steward refuses and how*);
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application);
   - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) — representation pathways for each materially affected class.
-- Downstream: [Chapter Twenty-Three §3.2 Proposal, Hearing, and Comment Window](core_23.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (23.000 §3.2)(*a majority of the stewards of a Class A, B, or C system or institution may bring a change to hearing*); [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*a verified failure is recorded*).
+- Downstream: [Chapter Twenty-Two §3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (22.000 §3.2)(*a majority of the stewards of a Class A, B, or C system or institution may bring a change to hearing*); [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*a verified failure is recorded*).
 </details>
 
 <details>
@@ -1470,7 +1470,7 @@ A steward must act, within the role, for the interests of the stakeholders of th
 - **What it asks:** A steward must:
   - weigh stakeholder interests in each decision that materially affects them, and show in the Act Record how they were weighed;
   - keep a route by which stakeholders can raise concerns, and hear, record, and answer them; and
-  - where the steward judges that the rules governing the system materially harm its stakeholders, use the open routes this Constitution provides to ask for a change, including [Chapter Twenty-Three §3.2](core_23.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*) and the escalation steps of [§16.5 Duty to Resist](#165-duty-to-resist).
+  - where the steward judges that the rules governing the system materially harm its stakeholders, use the open routes this Constitution provides to ask for a change, including [Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*) and the escalation steps of [§16.5 Duty to Resist](#165-duty-to-resist).
 - **What it does not ask:** The duty is not a duty to obey stakeholders, and a steward does not become a stakeholder's agent. It never overrides [Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), or a Chapter Four Rights Floor, and it cannot be cited to justify setting any of them aside.
 - **No narrowing:** An operator's or owner's instruction, a contract, or adopted implementation text may add to this duty. None may narrow it or replace it with a softer internal code ([§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard)).
 - **Every steward:** The duty binds human operators and AI stewards alike, under [§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard).

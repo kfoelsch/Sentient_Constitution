@@ -109,7 +109,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard), and
   - [§16.2 Alignment under Pressure](core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure);
   - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (18.000 §4.4) (*Duty to resist — violation rule and standing effects*);
-  - [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of a refusal*).
+  - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of a refusal*).
 - Read with:
   - [Stewardship](subcore_03.075_band_continuity.md#stewardship),
   - [Good Faith](subcore_03.070_band_accountability.md#good-faith),
@@ -613,7 +613,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Due Process](subcore_03.070_band_accountability.md#due-process), and
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
 - Read with: [Chapter Two §15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action) (2.040 §15.4) (*the principle that the act makes its own Act Record*).
-- Read with: [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*default logging contract for mixed crews; not a Standing-Record substitute*).
+- Read with: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed crews; not a Standing-Record substitute*).
 
 </details>
 
@@ -659,7 +659,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Transparency](subcore_03.085_band_oversight.md#transparency),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
-- Read with: [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*default logging contract for mixed crews; internals are not a standing-measurement exemption*).
+- Read with: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed crews; internals are not a standing-measurement exemption*).
 
 </details>
 
@@ -698,8 +698,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3);
   - [Subcore 10-B §6.4 Versioning](subcore_10.020_standing_assessment.md#64-versioning) (S10-B §6.4) and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5); and
-  - [Chapter Twenty-Three §7 Procedural Test 3](core_23.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity) (29.000 §7) (*the records of a proposed amendment*).
+  - [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5); and
+  - [Chapter Twenty-Two §7 Procedural Test 3](core_22.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity) (29.000 §7) (*the records of a proposed amendment*).
 - Read with:
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity),
@@ -762,7 +762,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Chapter Twenty-Three §6 Procedural Test 2](core_23.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (29.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](core_23.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-Two §6 Procedural Test 2](core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (29.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Timing, Response, and No Veto](subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*an evaluation published before the decision*); and
   - any other process that decides a proposed [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) after a public response.
 - Read with:
@@ -781,7 +781,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - **What it is**
   - **In scope:** The requirement that a proposal for a materially binding act, where the process that decides it is open to response from the public or from the sentients it affects, is published so that they can understand it and answer it before the decision. It has five parts:
-    - **Complete:** the publication states the exact text or terms proposed, the scope of the proposal, the provisions or rules it changes, who is likely to be affected and how, its expected effects, and the route to respond and to contest it. The owning process may add elements (for an amendment, the justification in [Chapter Twenty-Three §5 Burden of Justification and Public Traceability](core_23.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
+    - **Complete:** the publication states the exact text or terms proposed, the scope of the proposal, the provisions or rules it changes, who is likely to be affected and how, its expected effects, and the route to respond and to contest it. The owning process may add elements (for an amendment, the justification in [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
     - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
     - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
     - **On the official record path:** it is published on the official record path the decision will rest on, and kept under [Record Integrity](subcore_03.070_band_accountability.md#record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
@@ -819,7 +819,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
   - [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity) (*being able to answer a proposal before it is decided*), and
   - [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A §4.1).
-- Downstream: [Chapter Twenty-Three §8 Procedural Test 4](core_23.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (29.000 §8) (*a proposed amendment*).
+- Downstream: [Chapter Twenty-Two §8 Procedural Test 4](core_22.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (29.000 §8) (*a proposed amendment*).
 
 </details>
 
@@ -967,7 +967,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (23.000 §5) (*class repair window*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (22.000 §5) (*class repair window*).
 - Upstream: [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) (*applies the timeliness leg to the repair of constitutional processes*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 - Cluster component: none.
 - Read with:
@@ -1016,9 +1016,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Upstream: [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) (*implements timeliness leg for resolution pathways*).
 - Downstream: Timeliness measurement family (*Timely Resolution as constitutional measurement*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) (
   - [core_04.060_rights_part_g.md](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor));
-  - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*materiality tiers and pipeline milestones*); **Article XVII-B** (*Right to Redress and Remedy*);
+  - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*materiality tiers and pipeline milestones*); **Article XVII-B** (*Right to Redress and Remedy*);
   - [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (19.000 §5.2) (*remedy-organ durability*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum intake and routing*).
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum intake and routing*).
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability).
 - Read with:
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
@@ -1070,13 +1070,13 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
+- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
 - Read with:
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), the
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric Violation Axis slot assignment from verified impact*),
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
+  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
   - [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and
   - [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
 
@@ -1135,7 +1135,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Downstream:
   - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*supervisory sequence, component referral, and reliance limits during contest*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*transfer, certification, and interim relief*);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*transfer, certification, and interim relief*);
   - [**CF-16.420**](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) and
   - **CF-16.465** (*Standard records, forms, and evidence artifacts*).
 - Read with:
@@ -1202,7 +1202,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (S10-B §8.3) (*the status, what it keeps, and what only an order changes*); read with [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) (S10-B §6.1) (*review status*).
-- Downstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5) (*a challenge raised on a Standing Record before any filing*).
+- Downstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5) (*a challenge raised on a Standing Record before any filing*).
 - Read with:
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
@@ -1255,7 +1255,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (23.000 §4).
+- Canonical owner: [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (22.000 §4).
 - Downstream:
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
@@ -1263,7 +1263,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
   - [**Article XXVIII-B** (*Contestability and Proportional Restriction Limits*)](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits);
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
-  - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+  - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
   - [Stay](subcore_03.070_band_accountability.md#stay),
   - [Standing Lock](subcore_03.070_band_accountability.md#standing-lock),
@@ -1294,7 +1294,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **Out of scope:**
     - A [Standing Lock](subcore_03.070_band_accountability.md#standing-lock), which attaches only to a verified violation finding.
     - A [Stay](subcore_03.070_band_accountability.md#stay), which pauses an action, a reliance, or a step and is not aimed at a sentient's authority.
-    - An emergency measure under Chapter Twenty-Three §5.1 Emergency measures and continuation burden, taken by a containment seat.
+    - An emergency measure under Chapter Twenty-Two §5.1 Emergency measures and continuation burden, taken by a containment seat.
     - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole body, and seizure of general property.
 <a id="interim-hold-a"></a>
 - **How to measure and assess**
@@ -1331,8 +1331,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Twenty §3.1 Whether to Act](core_20.000_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Enforcement Record*).
-- Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) (25.000 §8).
+- Canonical owner: [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Enforcement Record*).
+- Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) (24.000 §8).
 - Cluster component: none.
 - Read with:
   - [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record),
@@ -1359,10 +1359,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **Out of scope:**
     - the outcome and findings it carries out, which the merits decision sets;
     - an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), which limits an authority while facts are still being verified; and
-    - the floors for each step, which [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) states —
+    - the floors for each step, which [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states —
     those sit under their own homes, not under this entry.
   - A challenge goes to the Standing Record it rests on, under [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step.
-  - The rule is stated in [Chapter Twenty §3.1 Whether to Act](core_20.000_special_enforcement.md#enforcement-record); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record); this entry is the Chapter Three meaning only.
 <a id="enforcement-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
@@ -1625,7 +1625,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
   - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), **Article XVII-B** (*Right to Redress and Remedy*), and
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*primary-stakes forum supervision*).
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*primary-stakes forum supervision*).
 
 </details>
 
@@ -1746,7 +1746,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Downstream: Principles:
   - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / rights-collision read-with, including
   - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) and
-  - [**Chapter seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (23.000 §5.1) (*Emergency Measures and Continuation Burden*));
+  - [**Chapter seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1) (*Emergency Measures and Continuation Burden*));
   - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -2067,7 +2067,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation Lanes*);
-  - **CI-21.205 §6** (*Seat catalog*);
+  - **CI-20.205 §6** (*Seat catalog*);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
@@ -2124,9 +2124,9 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) for post-service and prospective-role conflicts;
-  - [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (27.000 §3.2.4) (*Selection-Funding Boundaries*);
+  - [Chapter Twenty §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries) (27.000 §3.2.4) (*Selection-Funding Boundaries*);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
+  - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
   - **CJS-3.110 §6** (*integrity assurance and resilience operations*); and
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
@@ -2355,7 +2355,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation Lanes*);
-  - **CI-21.205 §6** (*Seat catalog*);
+  - **CI-20.205 §6** (*Seat catalog*);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
@@ -2415,7 +2415,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); and
-  - **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
@@ -2462,7 +2462,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); and
-  - **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat),
@@ -2562,7 +2562,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); and
-  - **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat),
@@ -2655,8 +2655,8 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Chapter Sixteen Forums and Jurisdiction](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000); and
-  - **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - [Chapter Sixteen Forums and Jurisdiction](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000); and
+  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat),
@@ -2755,7 +2755,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3);
   - [Chapter Six §1 Purpose, Role, and Scope](core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through
   - [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Twenty-Seven process-specific acts; and
-  - **CI-21.205 §6** (*seat catalog*).
+  - **CI-20.205 §6** (*seat catalog*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
@@ -2808,7 +2808,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
   - [§5 Wrong-Seat Routing](core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and
   - [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Twenty-Seven process-specific records;
-  - **CI-21.205 §6** (*seat catalog*); and
+  - **CI-20.205 §6** (*seat catalog*); and
   - [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -3604,15 +3604,15 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (22.000 §4); read with [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (23.000 §4).
+- Owner: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4).
 - Read with:
   - [Primary-Stakes Routing](subcore_03.070_band_accountability.md#primary-stakes-routing),
   - [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record),
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
   - [Merits Determination](subcore_03.070_band_accountability.md#merits-determination),
   - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Chapter Twenty-Five](core_25.000_incorporation.md) (31.000) and
-  - [Chapter Twenty-Four](core_24.000_expansion_supremacy.md) (30.000) (*adopter enforceability and external legal authority, not defined here*).
+  - [Chapter Twenty-Four](core_24.000_incorporation.md) (31.000) and
+  - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md) (30.000) (*adopter enforceability and external legal authority, not defined here*).
 
 </details>
 
@@ -3630,8 +3630,8 @@ See **Anti-Segmentation Principle**.
     - a forum's skill, capacity, or independence;
     - who may file or contest a matter;
     - intra-family docket assignment and scheduling;
-    - when this Constitution is enforceable against an adopter or a non-adopter ([Chapter Twenty-Five](core_25.000_incorporation.md)); and
-    - the lawful authority of an external legal system or regulator over a matter or an adopter ([Chapter Twenty-Four](core_24.000_expansion_supremacy.md)).
+    - when this Constitution is enforceable against an adopter or a non-adopter ([Chapter Twenty-Four](core_24.000_incorporation.md)); and
+    - the lawful authority of an external legal system or regulator over a matter or an adopter ([Chapter Twenty-Three](core_23.000_expansion_supremacy.md)).
 <a id="jurisdiction-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
@@ -3652,10 +3652,10 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Owner:
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (22.000 §4); read with
-  - [Chapter Sixteen §4.4](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (22.000 §4.4),
-  - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (22.000 §6), and
-  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (23.000 §4).
+  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with
+  - [Chapter Sixteen §4.4](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (21.000 §4.4),
+  - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6), and
+  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4).
 
 </details>
 
@@ -3665,7 +3665,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** The rule that sends a matter to the forum family responsible for its main legal, remedial, safeguard, constitutional, or practical stake. The case caption, party preference, administrative convenience, and tactical framing do not control.
-  - **Out of scope:** ordinary intra-family docket assignment, clerk scheduling, or secondary-component referral when primary-stakes assignment under Chapter Twenty-Two is not in dispute.
+  - **Out of scope:** ordinary intra-family docket assignment, clerk scheduling, or secondary-component referral when primary-stakes assignment under Chapter Twenty-One is not in dispute.
 <a id="primary-stakes-routing-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved while remedy still matters?*
@@ -3685,7 +3685,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.1](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (23.000 §3.1); read with [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) primary-stakes routing.
+- Owner: [Chapter Seventeen §3.1](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (22.000 §3.1); read with [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) primary-stakes routing.
 
 </details>
 
@@ -3714,7 +3714,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.2](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (23.000 §3.2).
+- Owner: [Chapter Seventeen §3.2](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (22.000 §3.2).
 
 </details>
 
@@ -3749,7 +3749,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (23.000 §3.3); read with [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) supervised-scope language.
+- Owner: [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3); read with [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) supervised-scope language.
 
 </details>
 
@@ -3778,7 +3778,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.4](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (23.000 §3.4); read with [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions).
+- Owner: [Chapter Seventeen §3.4](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (22.000 §3.4); read with [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions).
 
 </details>
 
@@ -3807,7 +3807,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (23.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Seventeen §4.
+- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (22.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Seventeen §4.
 
 </details>
 
@@ -3827,7 +3827,7 @@ See **Anti-Segmentation Principle**.
     - Subcore 10-D impact measurement;
     - a corresponding Chapter Fourteen anti-constitutional-misconduct designation; or
     - Rights-Floor enforcement.
-  - It includes the alignment rulings and coordinated records described in Chapter Twenty-Three §3.5 (*Integrity Forums*).
+  - It includes the alignment rulings and coordinated records described in Chapter Seventeen §3.5 (*Integrity Forums*).
   - **Out of scope:**
     - Constitutional questions for ruling on structural validity or class-wide remedy; or
     - independent-family lead when Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires anti-self-judging backup because the main accusation is that the same family is biased, captured, conflicted, or concealing material facts.
@@ -3851,7 +3851,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.6](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (23.000 §3.6); read with [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
+- Owner: [Chapter Seventeen §3.6](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (22.000 §3.6); read with [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
 
 </details>
 
@@ -3889,7 +3889,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5); read with [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (22.000 §4) (*intake triage and primary-stakes routing*) and [Subcore 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*).
+- Owner: [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5); read with [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4) (*intake triage and primary-stakes routing*) and [Subcore 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*).
 - Read with:
   - [Standing Record](subcore_03.070_band_accountability.md#standing-record),
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
@@ -3957,7 +3957,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (22.000 §5.1); read with [Chapter Sixteen §4.3 Default Venue](core_16.000_forum.md#43-default-venue) (22.000 §4.3) (*routing by primary stake*).
+- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (21.000 §5.1); read with [Chapter Sixteen §4.3 Default Venue](core_16.000_forum.md#43-default-venue) (21.000 §4.3) (*routing by primary stake*).
 - Read with:
   - [Review Case](subcore_03.070_band_accountability.md#review-case),
   - [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record),
@@ -3993,7 +3993,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (22.000 §5.1); read with [Chapter Sixteen §5.4 Contests of Certification Records](core_16.000_forum.md#54-contests-of-certification-records) (22.000 §5.4), [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records) (22.000 §5.5), and [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (22.000 §5.6).
+- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (21.000 §5.1); read with [Chapter Sixteen §5.4 Contests of Certification Records](core_16.000_forum.md#54-contests-of-certification-records) (21.000 §5.4), [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records) (21.000 §5.5), and [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (21.000 §5.6).
 - Read with:
   - [Direct Case](subcore_03.070_band_accountability.md#direct-case),
   - [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record),
@@ -4030,7 +4030,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (22.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (21.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive),
   - [Essential Record](subcore_03.070_band_accountability.md#essential-record),
@@ -4065,7 +4065,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (22.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (21.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library),
   - [Essential Record](subcore_03.070_band_accountability.md#essential-record),
@@ -4100,7 +4100,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (22.000 §5.7) and [Chapter Twenty-Five §3.2 Custody Chain](core_25.000_incorporation.md#32-custody-chain); read with [CF-16.465 §7.1 Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (21.000 §5.7) and [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain); read with [CF-16.465 §7.1 Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
 - Read with:
   - [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library),
   - [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive),
@@ -4116,7 +4116,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** A non-routine [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive), whose loss the constitutional order could not repair, as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) lists.
     - Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record.
-    - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Five §3.2 Custody Chain](core_25.000_incorporation.md#32-custody-chain) are also Essential Records.
+    - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain) are also Essential Records.
     - A [Standing Record](subcore_03.070_band_accountability.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
     - The record of each [Major Influencer](subcore_03.070_band_accountability.md#major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
     - Every Act Record for exceptional powers under [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
@@ -4183,8 +4183,8 @@ See **Anti-Segmentation Principle**.
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
   - [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6),
   - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2), and
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) where materially implicated.
-- Downstream: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*binding chain map for the Chapters Fourteen through Twenty-Two pipeline*).
+  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) where materially implicated.
+- Downstream: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*binding chain map for the Chapters Fourteen through Twenty-One pipeline*).
 
 </details>
 
@@ -4230,7 +4230,7 @@ Where admission scope is met, this cluster is the shared home for the Chapter Th
 - [Single Catastrophic Incident](subcore_03.070_band_accountability.md#single-catastrophic-incident);
 - [Sustained High-Gravity Pattern](subcore_03.070_band_accountability.md#sustained-high-gravity-pattern).
 
-**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Twenty-One. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
+**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Twenty. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 See **Anti-Segmentation Principle**.
 
@@ -4465,7 +4465,7 @@ See **Anti-Segmentation Principle**.
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution). For a Subcore 10-D Violation Axis slot 7, 8, or 9,
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
+  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
 
 </details>
 
@@ -5022,7 +5022,7 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: numeric slot assignment remains with the
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8), controlled only by verified impact.
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000), especially its
+  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A), especially its
   - [Chapter Fourteen §3](core_14.000_misconduct_designation.md#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (20.000 §3),
   - [criteria set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale),
   - [designation analysis](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation), and

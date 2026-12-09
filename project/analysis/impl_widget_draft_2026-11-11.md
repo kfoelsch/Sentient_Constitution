@@ -4,7 +4,7 @@
 
 ## 1. What the dry run showed
 
-The pilot added a collapsed **Implementation (non-operative)** widget, or an inline line, to 11 units (seven in Chapter 23, four Articles in Chapter 6), on a scratch copy of the corpus.
+The pilot added a collapsed **Implementation (non-operative)** widget, or an inline line, to 11 units (seven in Chapter 22, four Articles in Chapter 6), on a scratch copy of the corpus.
 
 - **Existing widget audits already accept it.** `widget-top-placement-audit`, `trace-dac-widget-order-audit`, `nav-widget-spacer-audit`, `file-top-placement-audit`, `trace-routing-prose-audit`, `in-paragraph-link-audit` and `corpus-markdown-audit` all pass, with and without a `<br>` after the widget. A widget placed above Trace is caught by `widget-top-placement-audit`.
 - **Spacing needs a decision.** Where a unit has a D/A/C widget (Article VI-C does), the shape that passes today is Trace, D/A/C, `<br>`, Implementation, `<br>`: two spacers. The tidier shape, with the Implementation widget between D/A/C and one shared `<br>`, fails `nav-widget-spacer-audit`, which requires the `<br>` to follow D/A/C directly. Adopting the tidier shape means amending that audit.
@@ -40,7 +40,7 @@ Table row: `| NAV-IMPL-WIDGET-01 | Implementation widget and inline line | `make
 {
   "_comment": "NAV-IMPL-WIDGET-01. Each unit names the implementation files that own its detail.",
   "units": [
-    {"file": "core_23.000_forum.md", "heading": "3. Transfer, consolidation, and coordination — continuity and anti-capture",
+    {"file": "core_22.000_forum.md", "heading": "3. Transfer, consolidation, and coordination — continuity and anti-capture",
       "owners": ["CF-23.415", "CF-23.425", "CF-23.450", "CF-23.455"]},
     {"file": "core_06.010_rights_part_b.md", "heading": "Article VI-C: Nondiscrimination",
       "owners": ["CI-6.205", "CI-6.220", "CI-6.260"]},
@@ -66,9 +66,9 @@ Table row: `| NAV-IMPL-WIDGET-01 | Implementation widget and inline line | `make
 | Article VI-C: Nondiscrimination | collapsed widget | CI-6.205, CI-6.220, CI-6.260 |
 | Article XX-D: Innovation Reward, Disclosure, and Anti-Enclosure | inline line | CI-6.265 |
 
-Chapter 25 §2 and §6.1 are separate units: §6 holds the timing rules and §6.1 the emergency measures. The three Chapter 6 single-owner Articles test the inline form. Article VI-C is the Chapter 6 test of the widget form. Together the pilot gives a home to seven of the twelve files no core file names: CI-6.225, CI-6.235, CI-6.260, CI-6.265, CF-23.450, CF-23.455 and CF-23.460. The other five (CI-6.230, CI-6.245, CI-6.250, CS-6.355 and CJS-25.105) need the decisions in `impl_link_proposals_2026-11-11.md` first.
+Chapter 24 §2 and §6.1 are separate units: §6 holds the timing rules and §6.1 the emergency measures. The three Chapter 6 single-owner Articles test the inline form. Article VI-C is the Chapter 6 test of the widget form. Together the pilot gives a home to seven of the twelve files no core file names: CI-6.225, CI-6.235, CI-6.260, CI-6.265, CF-23.450, CF-23.455 and CF-23.460. The other five (CI-6.230, CI-6.245, CI-6.250, CS-6.355 and CJS-24.105) need the decisions in `impl_link_proposals_2026-11-11.md` first.
 
-### Markup, widget form (Chapter 23 §5)
+### Markup, widget form (Chapter 22 §5)
 
 ```markdown
 <details>
@@ -95,7 +95,7 @@ Implementation: [CI-6.235](corpus_institutions/ci_04.235_collective_public_healt
 2. **New audit:** `implementation-widget-audit`, registered in `audit_registry.json` and `audit_scope_registry.json` (corpus scope), with a unit test.
 3. **Spacer audit:** either accept the two-spacer shape, or amend `nav-widget-spacer-audit` to allow the Implementation widget between D/A/C and the `<br>`.
 4. **Headings:** give the seven implementation files above an ID in their first heading, or label them by title in the widget.
-5. **Chapter 23 Trace:** its file-level Downstream list already names CF-23.405, 15.415 and 15.420. Decide whether those stay (the widget is per section, so they can).
+5. **Chapter 22 Trace:** its file-level Downstream list already names CF-23.405, 15.415 and 15.420. Decide whether those stay (the widget is per section, so they can).
 6. **Worked examples:** the single-entry case. If the inline line replaces my Trace bullet, `examples_link_audit.py` changes to look for the inline line.
 7. **Move log, generated indexes, `make audit-report`.**
 

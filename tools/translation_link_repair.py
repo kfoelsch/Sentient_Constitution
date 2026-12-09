@@ -66,7 +66,7 @@ FRAGMENT_ALIASES = {
         "chapter-eleven-standing-effects-and-integration": "chapter-twelve-standing-effects-and-integration",
     },
     "core_16.000_forum.md": {
-        "chapter-thirteen-forums-and-jurisdiction": "chapter-twenty-two-forums-and-jurisdiction",
+        "chapter-thirteen-forums-and-jurisdiction": "chapter-twenty-one-forums-and-jurisdiction",
         "5-escalation-and-certification": "5-escalation-and-questions-for-ruling",
     },
     "cf_16.415_routing_operations_transfer_certification_representative_treatment.md": {

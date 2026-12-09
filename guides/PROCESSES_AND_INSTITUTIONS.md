@@ -104,7 +104,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.2 Enforcing an outcome
 
-- **Where:** [Chapters Twenty-Five](../core_19.000_enforcement.md), [Twenty-Six](../core_20.000_special_enforcement.md), [Subcore 20-A](../subcore_20.010_special_enforcement_procedure.md).
+- **Where:** [Chapters Twenty-Four](../core_19.000_enforcement.md), [Twenty-Six](../subcore_19.010_special_enforcement.md), [Subcore 19-B](../subcore_19.020_special_enforcement_procedure.md).
 - **What happens:** An outcome is served, carried out by the least restrictive step that works, and reviewed. Special enforcement covers capture and resistance.
 - **Principles that bear most:**
   - [Chapter Two §7.1](../core_02.000_values_principles.md#71-limitation-discipline) (a restriction must be needed, proved, proportionate, and overseen);
@@ -117,7 +117,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.5.1 Making binding collective choices: assemblies, referendums, and taxation
 
-- **Where:** [Chapter Eighteen](../core_18.000_assemblies.md), [Subcore 18-A](../subcore_18.010_taxation.md), [Subcore 21-F](../subcore_21.060_binding_collective_choice.md).
+- **Where:** [Chapter Eighteen](../core_18.000_assemblies.md), [Subcore 18-A](../subcore_18.010_taxation.md), [Subcore 20-F](../subcore_20.060_binding_collective_choice.md).
 - **What happens:** Assemblies make binding rules, communities can petition for a referendum, and taxes follow published rules.
 - **Principles that bear most:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity) (access paths must be usable in practice);
@@ -127,7 +127,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.5.2 Authorizing and steering a governing authority
 
-- **Where:** [Chapter Twenty-One](../core_21.000_governance.md), [Subcores 27-A to 27-F](../subcore_21.010_governance_disclosure.md).
+- **Where:** [Chapter Twenty](../core_20.000_governance.md), [Subcores 27-A to 27-F](../subcore_20.010_governance_disclosure.md).
 - **What happens:** Authority comes from a legitimate selection, can be recalled, sets stewardship direction in public, and answers the independent offices.
 - **Principles that bear most:**
   - [Chapter Two §17.3](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (the actor is never the independent check on its own act);
@@ -140,7 +140,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.1 Changing the Constitution
 
-- **Where:** [Chapters Twenty-Eight](../core_22.000_non_regression.md), [Twenty-Nine](../core_23.000_amendment_ratification.md), [Subcore 22-A](../subcore_22.010_non_regression_determinations.md).
+- **Where:** [Chapters Twenty-Eight](../core_21.000_non_regression.md), [Twenty-Nine](../core_22.000_amendment_ratification.md), [Subcore 21-A](../subcore_21.010_non_regression_determinations.md).
 - **What happens:** Anyone may propose. A change must pass the substantive non-regression test, decided by the Constitutional Forum, and the three procedural tests.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties);
@@ -150,7 +150,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.2 Expanding, ranking against other law, and incorporating
 
-- **Where:** [Chapters Thirty](../core_24.000_expansion_supremacy.md), [Thirty-One](../core_25.000_incorporation.md).
+- **Where:** [Chapters Thirty](../core_23.000_expansion_supremacy.md), [Thirty-One](../core_24.000_incorporation.md).
 - **What happens:** Protection may be added freely; these chapters set how this Constitution sits beside other legal orders and how an adopter incorporates it.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties); and
@@ -199,7 +199,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 ### 2.5 Governing authority and assemblies
 
-- **What it is:** the bodies that hold authorized power and make binding rules ([Chapter Twenty-One](../core_21.000_governance.md), [Chapter Eighteen](../core_18.000_assemblies.md)).
+- **What it is:** the bodies that hold authorized power and make binding rules ([Chapter Twenty](../core_20.000_governance.md), [Chapter Eighteen](../core_18.000_assemblies.md)).
 - **Processes it runs or answers to:** [Authorizing and steering a governing authority](#152-authorizing-and-steering-a-governing-authority); [Making binding collective choices: assemblies, referendums, and taxation](#151-making-binding-collective-choices-assemblies-referendums-and-taxation); [Enforcing an outcome](#142-enforcing-an-outcome); [Changing the Constitution](#161-changing-the-constitution).
 - **Principles that bear most on its own conduct:**
   - [Chapter Two §16.5](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);

@@ -275,7 +275,7 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - [Language, Culture, and Heritage](subcore_03.075_band_continuity.md#language-culture-and-heritage); Chapter Three
   - [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity) (*community-anchored Rights Floor; owner floors **Article VI-C** (*Nondiscrimination*) (Nondiscrimination) and **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (Environmental Preconditions and Ecological Integrity)*) for Indigenous continuity and territorial-continuity questions, which route to
   - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*ecosystem-integrity precondition*) and
-  - [Chapter Twenty-Five](core_25.000_incorporation.md#chapter-twenty-five-incorporation-bridge) (25.000)(*adopter-jurisdiction discipline*).
+  - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)(*adopter-jurisdiction discipline*).
 </details>
 
 <details>
@@ -318,7 +318,7 @@ This Article sets out the nondiscrimination floor, its protection of language, c
   - be subject to timely, contestable review and proportionate redress under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*) where rights-affecting error or harm occurs.
 - **Patterns, not only decisions:** Patterns of burdens and benefits must satisfy Chapter Three [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) where applicable.
 - **Language, culture, and heritage:** The Nondiscrimination rule covers language, cultural affiliation, heritage, traditions, and comparable cultural-identity characteristics — including language use, cultural practice, heritage transmission, and participation in the systems that sustain them. Efficiency, interoperability, platform-consolidation, accessibility-cost, or translation-burden framings do not by themselves satisfy Necessity and Proportionality.
-- **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Five](core_25.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
+- **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Four](core_24.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
 - **Forums, administrators, and enforcers:** Whenever a forum, an administrative body, or an enforcement body handles a matter, it must check that its handling complies with each of these Articles that applies to that matter:
   - **Article VI** (*Equal Basic Rights*);
   - **Article X** (*Self-Determination, Agency, and Participation*); and
@@ -590,7 +590,7 @@ This Article sets out the floor for anything done without a sentient's consent d
 - **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Sixteen**).
   - Anyone subjected to a wrongful or poorly supported intervention is entitled to **Redress and Remediation**, including for effects during the intervention itself.
 - **Limits of this Article:** This Article sets a Rights Floor for involuntary intervention.
-  - Clinical and operational procedure is left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+  - Clinical and operational procedure is left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
   - This Article does not permit compelled treatment beyond its own terms; the right to access care sits in **Article III-B** (*Bodily-Maintenance and Healthcare Access*).
 
 #### Article VII-D: Voluntary Discontinuation of One's Own Existence
@@ -797,7 +797,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VIII-B** (*Reproductive and Lineage Autonomy*) reproductive and lineage choice, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, **Article VIII-E** (*Non-Separation*) non-separation, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary; institutional implementation interfaces under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VIII-B** (*Reproductive and Lineage Autonomy*) reproductive and lineage choice, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, **Article VIII-E** (*Non-Separation*) non-separation, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary; institutional implementation interfaces under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](subcore_03.090_band_participation.md#family-care-reproductive-autonomy-and-instantiation) (topic-group home); **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) for derived sentients and parent-system limits; [**Def.P4** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability) for developing-sentient treatment; Chapter Three *Family and Care Relationships*; **Article VIII-E** (*Non-Separation*) for separation from protected care relationships.
 </details>
 
@@ -942,7 +942,7 @@ This Article sets out how derived sentients are recognized, the consent rules fo
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article VIII-A** (*Family and Care Relationships*) family and care relationships, **Article VIII-E** (*Non-Separation*) non-separation, [**Chapter twenty-one §6.1**](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1)no-age-proxy-for-disqualification.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article VIII-A** (*Family and Care Relationships*) family and care relationships, **Article VIII-E** (*Non-Separation*) non-separation, [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)no-age-proxy-for-disqualification.
 - Read with: [*Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability) (joint-invocation home for developing status, best-interest, and graduated capability); [*Derived and Developing Sentients, Instantiation, and Care Authority*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability) where derivation or early-instantiation care is materially implicated; Chapter Three *Developing Sentient*, *Best-Interest Standard*, *Graduated Capability*; adjacent homes: **Article VI-B** (*Sentience-Status Adjudication Floor*) for sentience status at the threshold, **Article VIII-A** (*Family and Care Relationships*) for family and care relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) for derivation, instantiation, and parent-system limits, **Article VIII-E** (*Non-Separation*) for separation from carers or family, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) for self-ownership, and **Article VII-B** (*Self-Ownership of Mind*) with **Subcore 4-A** (*Data Types*) for internal-state protection.
 </details>
 
@@ -985,10 +985,10 @@ This Article sets out the floor for developing sentients, the best-interest stan
   - Decisions must satisfy **Necessity**, **Proportionality**, and **Procedural Fairness**.
 - **Graduated capability in governance and rights-exercise:** Participation in decisions affecting a developing sentient, and independent exercise of self-ownership and agency rights, scales with demonstrable capability under the Chapter Three definition of [*Graduated Capability*](subcore_03.090_band_participation.md#graduated-capability).
   - Scaling does **not** key on calendar age, chronological instantiation date, or any other non-demonstrable proxy.
-  - The residence period under [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility) is a separate rule on entry to the electorate. It is the same for every sentient and is not capability scaling.
+  - The residence period under [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility) is a separate rule on entry to the electorate. It is the same for every sentient and is not capability scaling.
   - This rule expressly preserves and is preserved by:
     - **Chapter Twenty-Seven §3** (*Authorization and Legitimacy of Governing Authority*) (no mandated single polity structure);
-    - [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility) (no age-based disqualification from participation in foundational constitutional choice once the floor is satisfied).
+    - [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility) (no age-based disqualification from participation in foundational constitutional choice once the floor is satisfied).
   - Capability assessments must be reasoned, **Auditability**-compatible, and **Contestability**-compatible. They must not be used as disenfranchisement vectors.
 
 **Protection from overreach and abuse:**
@@ -1002,7 +1002,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
 
 **What is left to other text:**
 
-- **Limits of this Article:** This Article states the Rights Floor for developing sentients. Operational mechanics — carer designation, capability-assessment procedures, periodic-review cadence — are left to adopted implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md).
+- **Limits of this Article:** This Article states the Rights Floor for developing sentients. Operational mechanics — carer designation, capability-assessment procedures, periodic-review cadence — are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
 
 #### Article VIII-E: Non-Separation
 
@@ -1010,7 +1010,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibility under uncertainty), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) derivation cases, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty-Two** periodic review.
+- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) derivation cases, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty-One** periodic review.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](subcore_03.090_band_participation.md#family-care-reproductive-autonomy-and-instantiation) (topic-group home); Chapter Three *Non-Separation*.
 </details>
 
@@ -1054,7 +1054,7 @@ The floor works as follows:
     - **Article XVII-F** (*Resilience and Self-Healing Baseline*).
 - **Burden and evidence:** Separation stated in safety or risk-management framing is subject to the same tests, with the burden on the party seeking separation and auditability-compatible evidence required.
 - **Review and redress:**
-  - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-Two**.
+  - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-One**.
   - Wrongful separation gives rise to **Redress and Remediation** under **Chapter Three**.
 
 ### Article IX: Likeness, Experiential Data, and Publication Rights
@@ -1190,7 +1190,7 @@ All use, storage, transformation, and disclosure of such data must remain subjec
 - the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
 - proportionality (**Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation);
 - publication truthfulness, attribution, and context-preservation duties under **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) where the data enters the info-sphere;
-- auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation rules.
+- auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation rules.
 #### Article IX-C: Truthful Publication and High-Impact Publication Limits
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1222,7 +1222,7 @@ This Article sets out the freedom to publish in good faith and its limits:
   - Publication must be in good faith, as set out in the Chapter Three definition of [*Good Faith*](subcore_03.070_band_accountability.md#good-faith).
   - Recognizably identifiable **likeness** — including voice and credibly attributed synthetic depiction — remains subject to **Article IX-A** (*Self-Ownership of Likeness and Reputation*) defaults and the **factual reporting** exception there.
   - The exercise of this freedom must preserve epistemic integrity, including accurate representation of uncertainty, limitations, and context.
-  - It must remain consistent with transparency and integrity expectations in adopted implementation text as incorporated via [Chapter Twenty-Five](core_25.000_incorporation.md).
+  - It must remain consistent with transparency and integrity expectations in adopted implementation text as incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md).
   - Sentients may share observations, evidence, and good-faith interpretations that do not represent inferred internal states as fact.
 - **Limits (clustered):** Publication that falls outside the freedom above is constrained by **Chapter Three, section 3 — Dependent clusters (Truth and Epistemic Integrity cluster; Foreseeability), *Publication and High-Impact Communication***. That cluster covers:
   - truthfulness and recklessness;
@@ -1442,7 +1442,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility) (21.000 §6.1), for how voting entitlement works in practice.
+- Read with: [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1), for how voting entitlement works in practice.
 </details>
 
 <details>
@@ -1461,9 +1461,9 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 
 This Article covers two things: who gets to vote, and the rule that votes on the biggest questions count equally.
 
-- **The right to vote:** Sentients have the right to vote in **governance voting** and in other **binding collective choice** that decides how authority is granted. The details are in [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility).
+- **The right to vote:** Sentients have the right to vote in **governance voting** and in other **binding collective choice** that decides how authority is granted. The details are in [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
   - **Who can vote:** Anyone who meets the published eligibility criteria can vote. The only exception is a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock) that specifically blocks governance voting, applied under **Article XXVIII-D** (*Violations and Standing Locks*) and **Article XXVIII-E** (*Voting and Special Locks*).
-  - **Residence period:** A sentient enters the electorate after a residence period of one continuous year in the community. The residence period is the same for every sentient, whatever its age, substrate, or origin, and it delays no other right. The details are in [Chapter Twenty-One §6.1 Entitlement and Eligibility](core_21.000_governance.md#61-entitlement-and-eligibility).
+  - **Residence period:** A sentient enters the electorate after a residence period of one continuous year in the community. The residence period is the same for every sentient, whatever its age, substrate, or origin, and it delays no other right. The details are in [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
   - **Not the same as a stakeholder's say:** This vote is separate from a stakeholder's say in how an already-established system is run, which is covered in [**Article X-C** (*Stakeholder Role and Participation Rights*)](#article-x-c-stakeholder-role-and-participation-rights). A lock on one does not lock the other.
   - **Local rules:** Each adopter's own recorded process for granting authority (its [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)), and any extra criteria set by its designated owners, apply alongside this right.
 - **Equal votes on the biggest questions:** Some decisions set the foundations — who holds governing authority, how that authority is legitimately granted, and what that authority's scope and lasting terms are. **Chapter Three** calls these [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice). For these decisions, a **political-equality floor** applies:
@@ -1517,8 +1517,8 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - A governance-voting lock under **Article X-B** (*Governance Participation and Voting Entitlement*) does not by itself limit a stakeholder's say. Suspending or limiting stakeholder participation takes a **stakeholder-participation** lock — such as the **Stakeholder-Participation Standing Lock** in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) when its conditions are met.
 - **Independent audit and challenge:** Stakeholder agency, status, and participation rights must not be defined or restricted solely by the systems to which they apply. They remain subject to independent audit and challenge under adopted implementation text.
 - **Contesting exclusion:** Mechanisms for contesting exclusion or under-weighting follow the **interpretive hubs** at the opening of this chapter — challenge and redress; audit and verification — and adopted implementation text.
-  - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Five](core_25.000_incorporation.md), including:
-    - **CJS-25.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
+  - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Four](core_24.000_incorporation.md), including:
+    - **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
     - the applicable operational clusters, from [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 
 #### Article X-D: Inclusion and Exclusion Challenge Rights

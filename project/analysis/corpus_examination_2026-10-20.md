@@ -12,7 +12,7 @@ I would continue toward publication. I would not yet describe the corpus as a de
 
 ## Scope and limits of this examination
 
-This is a first cross-corpus examination, not a line-by-line review of the whole repository. I directly examined selected operative passages across the Preamble; Chapter One Parts A–C; Chapter Five's Material Control Line definition; Chapter Six's environmental, sentience-status, standing, and derived-sentient provisions; Chapter Seven; Chapter Eight; Chapter Ten; Chapters Twelve–Sixteen; Chapter Seventeen's timing provisions; Chapters Twenty-One, Fifteen, and Seventeen; and selected implementation sources below. Some passages were sampled rather than read in full.
+This is a first cross-corpus examination, not a line-by-line review of the whole repository. I directly examined selected operative passages across the Preamble; Chapter One Parts A–C; Chapter Five's Material Control Line definition; Chapter Six's environmental, sentience-status, standing, and derived-sentient provisions; Chapter Seven; Chapter Eight; Chapter Ten; Chapters Twelve–Sixteen; Chapter Seventeen's timing provisions; Chapters Twenty, Fifteen, and Seventeen; and selected implementation sources below. Some passages were sampled rather than read in full.
 
 Implementation reading included CF-13.405 formation and family inventory, CJS-18.110 §4 staffing, CS-9.305 and CS-9.310 Class P routing, CS-6.350 transition gates, CI-11.205 remedy capacity, the first-adopter kit, minimum-viable-adopter profiles, the LEQU calibration reference, public entry material, and evaluation instructions and result inventories. I also consulted the publication spec, vision, TODO, and MEMLOG as planning records, not binding meaning. I used source hydration for Material Control Line; locator gloss was not used as authority.
 
@@ -66,7 +66,7 @@ Sentience status does not come from a certification badge or standing score. Aff
 
 Those distinctions make the proposal more adaptable, although the explanation needs to make them easier to retain.
 
-**Sources:** [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor); [Preamble §3.3](../../core_00.000_preamble.md#33-governance-layers); [Chapter Twenty-One §§1.1 and 4.1](../../core_21.000_governance.md#21-mechanism-families-auditability-and-pluralism).
+**Sources:** [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor); [Preamble §3.3](../../core_00.000_preamble.md#33-governance-layers); [Chapter Twenty §§1.1 and 4.1](../../core_20.000_governance.md#21-mechanism-families-auditability-and-pluralism).
 
 ## Improvements in priority order
 
@@ -108,7 +108,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 ### Priority 4 — Test the strongest powers against hostile administration
 
-**Observed text:** Serious misconduct can lead to restrictions, conditional imprisonment, and withholding foundational political voice until restitution, subject to important safeguards. Chapter Twenty-One includes protections for good-faith inability and conditional restoration. Chapter Twenty-Three invalidates weakening protections, including by indirect means.
+**Observed text:** Serious misconduct can lead to restrictions, conditional imprisonment, and withholding foundational political voice until restitution, subject to important safeguards. Chapter Twenty includes protections for good-faith inability and conditional restoration. Chapter Twenty-Two invalidates weakening protections, including by indirect means.
 
 **Judgment:** These are the provisions with the greatest potential cost if misapplied. My concern is not that protections are absent. It is whether a challenger can activate them when incumbents manipulate evidence, valuation, staffing, or the meaning of regression. I am particularly cautious about political voice depending on a restitution process administered by institutions the subject may need to challenge.
 
@@ -116,7 +116,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 **Completion evidence:** The protected subjects have a usable route under adversarial conditions; a simulation result must be labeled as such. If a value choice remains, present it to the steward rather than treating it as copyediting.
 
-**Sources:** [Chapter Twenty-One §4.1](../../core_21.000_governance.md#51-entitlement-and-eligibility); [Chapter Fourteen §§5–5.2](../../core_14.000_misconduct_designation.md#4-due-process-safeguards-remedy-and-prevention); [Chapter Twenty-Two §§1–3](../../core_22.000_non_regression.md#2-non-regression-floor).
+**Sources:** [Chapter Twenty §4.1](../../core_20.000_governance.md#51-entitlement-and-eligibility); [Chapter Fourteen §§5–5.2](../../core_14.000_misconduct_designation.md#4-due-process-safeguards-remedy-and-prevention); [Chapter Twenty-One §§1–3](../../core_21.000_non_regression.md#2-non-regression-floor).
 
 ### Priority 5 — Repair semantic drift between core and implementation
 
@@ -124,7 +124,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 The core controls. The omission is still a practical defect because readers acting from the implementation layer may infer a stricter rule. CI-11.205's express pointer to the core helps but does not make the restatement complete. This is an alignment issue to fix, not a conclusion that core should remove or expand the exception.
 
-**Confirmed reference defect:** [Chapter Twenty-One §1.1](../../core_21.000_governance.md#21-mechanism-families-auditability-and-pluralism), under Non-Usurpation, says deliberate adoption remains governed by “Chapter Thirty (Ratification and Adoption).” The actual adoption provisions are [Chapter Twenty-Nine §11](../../core_30.000_amendment_ratification.md#11-ratification-and-adoption); Chapter Thirty is the incorporation bridge. The core correction remains for the steward to approve.
+**Confirmed reference defect:** [Chapter Twenty §1.1](../../core_20.000_governance.md#21-mechanism-families-auditability-and-pluralism), under Non-Usurpation, says deliberate adoption remains governed by “Chapter Thirty (Ratification and Adoption).” The actual adoption provisions are [Chapter Twenty-Nine §11](../../core_30.000_amendment_ratification.md#11-ratification-and-adoption); Chapter Thirty is the incorporation bridge. The core correction remains for the steward to approve.
 
 **Work needed:** Compare conditional rules across source and summaries: exceptions, default classifications, burdens, emergency powers, deadlines, and restoration. Link and anatomy checks cannot establish that paraphrases preserve all conditions. Prefer precise pointers over restating a rule incompletely.
 

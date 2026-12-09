@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
 > **Downstream:** adopted implementation text that sets the outlook template, the risk-register fields, the plan and report templates, the form of the strategic-development list, the fund's share of public spending, the incentive and grant rules, and the submission procedure.
 
@@ -26,7 +26,7 @@
 
 **Role:** Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewardship guidance**, the **strategic-development list**, **stewardship plans and progress reports**, the **Stewardship Fund**, and **future-generations submissions**. Where it sits:
 
-- [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) puts the duty of stewardship on those who govern. This office informs that duty and holds public bodies to account for planning against it; it does not take it over.
+- [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) puts the duty of stewardship on those who govern. This office informs that duty and holds public bodies to account for planning against it; it does not take it over.
 - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) evaluates one proposal at a time. This office looks across all policy and over a longer horizon. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation.
 - Official statistics come from the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), and this office relies on them.
 - The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) watches present risks to others, and risks that may arrive or need action within the first outlook horizon. This office keeps longer-term risks in its Long-Term Risk Register. A risk in both registers is linked in each, and a risk that moves from one horizon to the other is passed on with its history, as Subcore 7-E §8 (*Working with the Other Offices*) states.
@@ -61,8 +61,8 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): wellbeing is pursued for those who come later as well as those here now;
     - [Continuity](core_00.000_preamble.md#continuity): risks to survival, ecology, and productive capacity are seen early enough to act on;
-- Chapter Twenty-One:
-  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation);
+- Chapter Twenty:
+  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation);
 - Chapter Two:
   - [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests): representing those a system or institution affects includes planning for their future;
 - Chapter Four Articles:
@@ -78,9 +78,9 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 
 The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full:
 
-- **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under the role rules of [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under the role rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Long, staggered terms:** members serve one **stewardship term**, which is eight years, not renewable, staggered so that no single selection cycle replaces a majority.
-- **No removal for advice:** a member may be removed only for a published cause under Subcore 21-E §3 (*Independence and Placement*). The content of the office's outlook, guidance, or submissions is never a cause.
+- **No removal for advice:** a member may be removed only for a published cause under Subcore 20-E §3 (*Independence and Placement*). The content of the office's outlook, guidance, or submissions is never a cause.
 - **Competencies:** the gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems, and at least one seat is held by a sentient under the age the adopter sets for its youth seat.
 - **Funding:** the office's running costs come under *Protected funding* in Chapter Seven §3 (*What Makes a Body Independent*), through a published floor that may not be cut in response to the office's advice. The Stewardship Fund is a separate budget under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
@@ -145,9 +145,9 @@ The office turns the outlook into guidance, and the governing authority answers 
 
 - **Guidance:** with each Yearly Stewardship Report, the office publishes or updates its stewardship guidance: the long-term priorities it judges most important and the options for meeting them. Guidance binds no one.
 - **Strategic-development list:** with the guidance, the office publishes the strategic-development list: the technologies and industries whose development the outlook shows will serve the Flourishing or Continuity aim and that markets will not develop enough without help. It is the only list a tax incentive may support under [Subcore 18-A — §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives), which sets what each entry states and how it is reviewed and withdrawn.
-- **Response:** the governing authority's published strategy under [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons. The response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
+- **Response:** the governing authority's published strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons. The response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
 - **Progress assessment:** each Yearly Stewardship Report assesses how far the governing authority's strategy, and the plans and reports of the previous cycle, are meeting the long-term risks in the register.
-- **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Twenty-One §3.1.4 Contestation, Correction, and Pluralism](core_21.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
+- **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
 
 <a id="7-stewardship-plans-and-progress-reports"></a>
 
@@ -184,7 +184,7 @@ Each stewardship plan answers the outlook for the body's own area and the sentie
 - any other planning the body judges important to the sentients it represents;
 - how the stakeholders it represents were heard in making the plan, through the routes [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
 - the indicators by which progress will be judged; and
-- for a public body, how the plan fits the governing authority's strategy under [Chapter Twenty-One §5 Strategy, Stewardship Direction, and Ecosystem Value](core_21.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+- for a public body, how the plan fits the governing authority's strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 
 <a id="73-the-yearly-planning-cycle"></a>
 
@@ -233,7 +233,7 @@ The office reviews and publishes what it receives, but the plan stays the body's
 
 Each review ends with an **alignment rating** on a five-point ladder, so that readers can see at a glance how well a body is planning for the sentients it affects, and so that a poor plan has a consequence that someone other than the office decides.
 
-- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Twenty-One §3.1.4 Contestation, Correction, and Pluralism](core_21.000_governance.md#314-contestation-correction-and-pluralism).
+- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 - **The ladder:**
     - **5, fully aligned:** deals with every relevant risk and priority, with realistic steps, resources, and indicators, and progress is on track;
     - **4, largely aligned:** minor gaps or delays, each with a credible plan to close it;
@@ -258,7 +258,7 @@ Each review ends with an **alignment rating** on a five-point ladder, so that re
 
 A missing plan or report is never hidden. The office publishes every missing or late plan or report as such and rates it 1 under §7.5 (*Alignment Rating and Forum Contest*), and it has a further consequence:
 
-- **For a public body:** it is a procedural failure that may be challenged under [Chapter Twenty-One §3.1.4 Contestation, Correction, and Pluralism](core_21.000_governance.md#314-contestation-correction-and-pluralism).
+- **For a public body:** it is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 - **For any other body:** it is a missing item in its System Charter or Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
 
 <a id="77-carried-in-the-system-charter-or-institutional-charter"></a>
@@ -430,7 +430,7 @@ The office coordinates with other bodies but directs none of them:
 - **Inside the office:** it plans and runs its own work, including the Stewardship Fund's programs.
 - An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
 - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. The one exception is the strategic-development list, which limits what a tax incentive may support under [Subcore 18-A — §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives). It requires no one to offer an incentive.
-- More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty-One §3.1.4 Contestation, Correction, and Pluralism](core_21.000_governance.md#314-contestation-correction-and-pluralism).
+- More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 
 <a id="12-records-accuracy-and-challenge"></a>
 

@@ -258,15 +258,15 @@
     },
     {
       "id": "CH14-NEST-CANDIDATE",
-      "legacy_ref": "Chapter Twenty nested list readability candidates",
-      "summary": "Advisory ranking of packed Chapter Twenty labeled designation, safeguard, and named-pattern bullets that would scan better as nested children. Not a regression gate.",
+      "legacy_ref": "Subcore 19-A nested list readability candidates",
+      "summary": "Advisory ranking of packed Subcore 19-A labeled designation, safeguard, and named-pattern bullets that would scan better as nested children. Not a regression gate.",
       "make_target": "ch14-nested-list-candidates",
       "status": "advisory"
     },
     {
       "id": "CH15-NEST-CANDIDATE",
-      "legacy_ref": "Chapter Twenty-Two nested list readability candidates",
-      "summary": "Advisory ranking of packed Chapter Twenty-Two labeled routing, forum-family, escalation, and support bullets that would scan better as nested children. Not a regression gate.",
+      "legacy_ref": "Chapter Twenty-One nested list readability candidates",
+      "summary": "Advisory ranking of packed Chapter Twenty-One labeled routing, forum-family, escalation, and support bullets that would scan better as nested children. Not a regression gate.",
       "make_target": "ch15-nested-list-candidates",
       "status": "advisory"
     },
@@ -322,7 +322,7 @@
     {
       "id": "CHAPTER-TOPIC-01",
       "legacy_ref": "Stale chapter number beside its topic",
-      "summary": "A chapter is not cited by a number that no longer owns the topic beside it: 'Chapter Twenty' next to misconduct, ACMD, or designation wording is flagged (designation is Chapter Fourteen; Chapter Twenty is Special Enforcement) unless the line links the Chapter Twenty file. New stale-number pairs are added as rows of TOPICS in tools/chapter_topic_cite_audit.py.",
+      "summary": "A chapter is not cited by a number that no longer owns the topic beside it: 'Subcore 19-A' next to misconduct, ACMD, or designation wording is flagged (designation is Chapter Fourteen; Subcore 19-A is Special Enforcement) unless the line links the Subcore 19-A file. New stale-number pairs are added as rows of TOPICS in tools/chapter_topic_cite_audit.py.",
       "make_target": "chapter-topic-cite-audit",
       "status": "blocking"
     },
@@ -476,7 +476,7 @@
     {
       "id": "NAV-IMPL-SECTION-01",
       "legacy_ref": "implementation link lands on the section that carries the unit out",
-      "summary": "An owner in implementation_map.json may name a section ('CI-21.205 §7'); its row then shows that section's title and links that section's heading. When a unit's Trace cites exactly one section of an owner the registry lists whole, the registry must name that section.",
+      "summary": "An owner in implementation_map.json may name a section ('CI-20.205 §7'); its row then shows that section's title and links that section's heading. When a unit's Trace cites exactly one section of an owner the registry lists whole, the registry must name that section.",
       "make_target": "implementation-widget-audit",
       "status": "blocking"
     },
@@ -651,7 +651,7 @@
     {
       "id": "CRITERION-NAMED-01",
       "legacy_ref": "criterion wording",
-      "summary": "A numbered anti-constitutional-misconduct criterion carries the name of every criterion it cites, in a parenthetical right after the number: \"criterion 3 (*Material rollback effect*)\", \"criteria 1 and 2 (*Willful deceptive intent* and *Knowing falsification or suppression*)\", and a range such as \"criteria 1–4\" names each of the four. The names are the ones Chapter Twenty §5.3 gives. A list introduction that ends in a colon and is followed by the numbered definition lines is accepted, and the audit fails if §3.3 stops giving one of the six names. There is no baseline; `python3 tools/criterion_named_audit.py --fix` inserts the names.",
+      "summary": "A numbered anti-constitutional-misconduct criterion carries the name of every criterion it cites, in a parenthetical right after the number: \"criterion 3 (*Material rollback effect*)\", \"criteria 1 and 2 (*Willful deceptive intent* and *Knowing falsification or suppression*)\", and a range such as \"criteria 1–4\" names each of the four. The names are the ones Subcore 19-A §5.3 gives. A list introduction that ends in a colon and is followed by the numbered definition lines is accepted, and the audit fails if §3.3 stops giving one of the six names. There is no baseline; `python3 tools/criterion_named_audit.py --fix` inserts the names.",
       "make_target": "criterion-named-audit",
       "status": "blocking"
     }

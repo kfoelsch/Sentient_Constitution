@@ -84,7 +84,7 @@ Six recommendations are at the end.
 | Review after adoption | UK post-implementation reviews | **Stronger.** Every evaluated policy gets a review date, five years at most by default |
 | Accuracy reporting | OBR forecast evaluation; CBO record of its projections | **Equal.** Yearly accuracy report |
 | Open models | OpenFisca, PolicyEngine, EUROMOD | **Stronger than official practice.** Runnable open models and reproducible evaluations |
-| Emergency measures | Rarely covered | **Stronger.** Tied to the Chapter Twenty-Three continuation burden |
+| Emergency measures | Rarely covered | **Stronger.** Tied to the Chapter Twenty-Two continuation burden |
 | Access to information | OECD principle; OBR and Canadian Parliamentary Budget Officer powers in law | **Missing.** No right to data, models, or explanations from public bodies |
 | Amendments | CBO estimates major amendments | **Missing.** No rule for proposals changed after evaluation |
 | Sponsor's own analysis | Regulatory Scrutiny Board, Regulatory Policy Committee, Normenkontrollrat | **Missing.** The office does all the analysis; sponsors need not show theirs |

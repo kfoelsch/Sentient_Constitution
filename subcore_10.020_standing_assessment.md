@@ -23,7 +23,7 @@
   - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*three-question frame and Question 1 records*);
   - [Subcore 10-D — Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2 measurement*);
   - [Subcore 10-F — Standing Effects and Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects and integration*);
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) (*designation only for qualifying Violation Axis slot 7–9*).
+  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*designation only for qualifying Violation Axis slot 7–9*).
 - Subsections in this file:
   - [§3](#3-the-three-questions) (*three-question frame and scope*);
   - [§4](#4-question-1--what-happened) (*Question 1 — verified facts and records*);
@@ -33,8 +33,8 @@
   - [§8](#8-handling-a-standing-record) (*handling a Standing Record*);
 - Downstream:
   - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2 — LEQU baseline, measurement dimensions, route descriptors, slot grammar, constitutional inputs, the LEQU scale, standard contribution measures, illustrations, and the hand-off to Question 3*);
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (20.000) (*designation only — does not reopen Question 2 measurement*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (22.000) (*forum supervision and routing*);
+  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*designation only — does not reopen Question 2 measurement*);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision and routing*);
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*justice constraints*);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*timely resolution*).
 - Read with: [*Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
@@ -492,7 +492,7 @@ The fields are listed in full in [Subcore 10-A §4.1 Fields Every Standing Recor
 
 Attributable-action evidence relates to the Standing Record as follows:
 
-- For personnel/agents exercising Critical System Stewardship or material operational authority, reconstructable attributable-action evidence is specified in **[CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action)** as the default logging contract for mixed crews.
+- For personnel/agents exercising Critical System Stewardship or material operational authority, reconstructable attributable-action evidence is specified in **[CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action)** as the default logging contract for mixed crews.
 - That evidence may feed this Standing Record.
 - It does not replace this Standing Record.
 - A Standing Record does not include an AI model's weights (the numbers inside the model) or its private reasoning. The one exception is when nothing else is left to show who or what was responsible.
@@ -640,11 +640,11 @@ Those tools must keep the fields required by **section 6.1** separately visible 
   - [Subcore 6-A — **Subcore 6-A §1** *Constitutional Lanes and Functional Separation*](subcore_06.010_constitutional_lanes.md#1-constitutional-lanes-and-functional-separation) (*the five lanes the record duties are placed in; separation of duties*);
   - **CI-6.205 §2** (*Functional separation lanes — published lane map, the fallback when a System Charter or Institutional Charter is silent*);
   - **CI-6.205 §3** (*authority chain and delegation controls*);
-  - **CI-21.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*) — the four record seats as seat types 1–4, with the wrong-seat rule;
+  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*) — the four record seats as seat types 1–4, with the wrong-seat rule;
   - **CF-16.435 §7** (*no self-investigation*) and
   - **CF-16.435 §9** (*Records, Referrals, and Backup Routes*) for verified-finding handoff;
   - [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §6) (*anti-self-judging backup*);
-  - [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) (*who authorized; the log is not the Standing Record*);
+  - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*who authorized; the log is not the Standing Record*);
   - [Chapter Two §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*halt, refuse, document, escalate*).
 - Downstream: [§8](#8-handling-a-standing-record) (*what the holders do with a Standing Record once custody is settled*); [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (*Question 2 measures only Standing Records entered under this section and §8*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects trace to an attributed record*).
 
@@ -683,7 +683,7 @@ Every opening, correction, expiry, or supersession of a Standing Record is autho
 
 - **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them ([Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody); **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*)).
 - **Forums:** Forums act as record-opening authorities on the terms in **section 4.7**; a forum that verified a Standing Record does not hear the contest of that Standing Record, which goes to secondary review under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and **CF-16.420** (*Appeal, secondary review, and exhaustion pathways*).
-- **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) applies. Where neither a System Charter, an Institutional Charter, nor a forum designation reaches the Standing Record, [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) applies, and the adopting document under [Chapter Twenty-Three](core_23.000_amendment_ratification.md) or the published rules of the body that operates the standing pipeline must then name one.
+- **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) applies. Where neither a System Charter, an Institutional Charter, nor a forum designation reaches the Standing Record, [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) applies, and the adopting document under [Chapter Twenty-Two](core_22.000_amendment_ratification.md) or the published rules of the body that operates the standing pipeline must then name one.
 - **Provisional entries:** An entry made without a named authority is marked **provisional**: it preserves evidence and notice under **section 4.2**, but it supplies no verified input under **section 6.1** and no Chapter Ten effect until a named authority confirms it, corrects it, or sets it aside.
 
 <a id="73-record-custodian"></a>
@@ -708,7 +708,7 @@ The following may not act as record-opening authority or record custodian for a 
 
 Beyond that exclusion:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-21.305 §10 inspectable attributable action](corpus_systems/cs_21.305_critical_system_stewardship.md#cs-21305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
+- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
   - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under **CF-16.435 §7** (*No Self-Investigation*), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
 - **Defaults:** Where none is named, the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) is the default record-opening authority and the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)) is the default custodian.
 - **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
@@ -860,8 +860,8 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
   - [Good Faith](subcore_03.070_band_accountability.md#good-faith) (*candour presumption, not accuracy*);
   - [Contestability](subcore_03.070_band_accountability.md#contestability) and
   - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
-  - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (22.000 §5) (*contests of Standing Records once they reach a forum*);
-  - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (23.000 §5) (*tier windows that custody may not extend*) and
+  - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5) (*contests of Standing Records once they reach a forum*);
+  - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*tier windows that custody may not extend*) and
   - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
   - **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) (*Essential Records and where their physical backups are held*).

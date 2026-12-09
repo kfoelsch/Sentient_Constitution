@@ -2,7 +2,7 @@
 
 **What this is:** An invite for **two sentients** who want to use the Sentient Constitution as a shared cooperation framework. Design: [`../../implementation/adoption/FIRST_ADOPTER_KIT.md`](../../implementation/adoption/FIRST_ADOPTER_KIT.md).
 
-**What this is not:** Binding constitutional text. [Chapter Twenty-Three](../../core_23.000_amendment_ratification.md#12-ratification-and-adoption) adoption. [Chapter Twenty-Five](../../core_25.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation. A Chapter Fourteen standing record. Chapter Eight certification. Authority over other parties. A publication cut.
+**What this is not:** Binding constitutional text. [Chapter Twenty-Two](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption. [Chapter Twenty-Four](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation. A Chapter Fourteen standing record. Chapter Eight certification. Authority over other parties. A publication cut.
 
 **Corpus edition pin:** `SC-Corpus-2026.11.25` (pre-release). Both parties must pin the same edition.
 
@@ -30,7 +30,7 @@ from evaluation/two_party/results/_TEMPLATE.md using OPTION_A_COMPARE.md.
 4. If a **qualifying body** can bind the systems, that body copies the fill-in adoption document from the kit into **its** custody. Do not store a filled adoption document here as if evaluation adopted anything.
 5. If they cannot bind those systems, or cannot name independent review that is not the other party, attach the kit’s non-adoption banner and stop.
 
-A compare sheet is not standing measurement. Two declarations are not joining under [Chapter Twenty-Three §12.3](../../core_23.000_amendment_ratification.md#123-joining-by-additional-parties).
+A compare sheet is not standing measurement. Two declarations are not joining under [Chapter Twenty-Two §12.3](../../core_22.000_amendment_ratification.md#123-joining-by-additional-parties).
 
 **More than two parties:** use [`../../implementation/adoption/COOPERATION_SCALING_KIT.md`](../../implementation/adoption/COOPERATION_SCALING_KIT.md). This folder stays two-party. Do not add a third results file here and call it joining. Do not treat the scaling kit’s joining-rule template as published §10.3 rules.
 

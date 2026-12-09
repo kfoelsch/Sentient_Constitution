@@ -258,7 +258,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 - **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
   - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking. They include:
-    - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty-One §3.2.4](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
+    - the caps, eligible-source rules, and third-party spending limits in [Chapter Twenty §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*); and
     - the gift and funding floors of [Article XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](#article-xvi-c-funding-integrity) (*Funding Integrity*).
   - **Guardrails:** Such a limit must be viewpoint-neutral, must apply the same way to every candidate, cause, and party, and must not be used to silence opposition or dissent. Disclosure duties and caps may not be set so low that a sentient of ordinary means cannot take part.
 - **Expression is not a shield for conduct:** Expression is protected as expression. But when speech, a publication, a design, or a policy is the way any of these is carried out, it is judged on what it states, calls for, or does:
@@ -278,7 +278,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - **Article XI-E** (*Press and Journalistic Activity*); and
   - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*).
 
-  Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Five](core_25.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
+  Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Four](core_24.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
 - **Conflicts with other Articles:** This floor may conflict with:
   - cooperation and consent — **Article XII-B** (*Non-Imposition and Consent in Association*);
   - stakeholder participation — **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*);
@@ -660,7 +660,7 @@ This Article sets out the floors for non-imposition and consent in association:
   - Where leaving an association also means leaving a system, **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) applies.
 - **No surrender of rights through general terms:** No system, institution, or association may require a sentient to give up or waive a right as part of its general terms of service, user agreement, membership rules, or similar standard terms, or as the price of using it or belonging to it.
   - Agreeing to those terms, by clicking "I agree" or by joining, does not count as giving up a right. A sentient who licenses or shares something of their own, such as their work, data, or likeness, must agree to that separately and knowingly under **Chapter Three** (*Consent*). That agreement cannot be folded into the terms they accept to get access or to join.
-  - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Four §6.2](core_24.000_expansion_supremacy.md#62-preserved-internal-review-pathways) (*Preserved Internal Review Pathways*) and may be anti-constitutional misconduct under [Subcore 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (*Rights-Floor Waivers and Unconstitutional Contract Terms*).
+  - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Three §6.2](core_23.000_expansion_supremacy.md#62-preserved-internal-review-pathways) (*Preserved Internal Review Pathways*) and may be anti-constitutional misconduct under [Subcore 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (*Rights-Floor Waivers and Unconstitutional Contract Terms*).
 
 #### Article XII-C: Collective Harm Boundary and Enforcement Interface
 <details>
@@ -972,7 +972,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), these stakeholder rights apply to it:
     - **Article X-C** (*Stakeholder Role and Participation Rights*); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*).
-- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and the dissolution route are left to implementation text under [Chapter Twenty-Five](core_25.000_incorporation.md) incorporation discipline.
+- **Implementation:** Registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption, fiscal treatment, liability, securities regulation, and the dissolution route are left to implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
 
   No implementation text may be read to narrow this right beyond:
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
@@ -1050,7 +1050,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards;
   - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) for the competence and the practice level; and
   - [Subcore 7-E §4 Watching and Assessing Risk](subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (S7-E §4) for the risk finding.
-- Downstream: **CI-21.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
+- Downstream: **CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
 </details>
 
 <details>
@@ -1063,7 +1063,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-7-practice-license-practice-clearance-and-joint-professional-practice).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-7-practice-license-practice-clearance-and-joint-professional-practice).
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 
@@ -1139,7 +1139,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** governing bodies must answer for token participation, missing representation, or due-process failures that defeat meaningful agency.
 - **Timeliness:** in remedy when participation, representation, or due-process rights are contested.
 
-**Foundational voting preserved:** The domain layer this Article addresses is not a substitute for equal-weight rules at the authorization layer (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility)).
+**Foundational voting preserved:** The domain layer this Article addresses is not a substitute for equal-weight rules at the authorization layer (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility)).
 
 #### Article XIV-A: Stakeholder System Participation and Representation
 <details>
@@ -1224,7 +1224,7 @@ This Article sets out the scope of participation weighting, the constraints on i
 
 - **Scope:** layered with **Article X-B** (*Governance Participation and Voting Entitlement*). The weighting rules in this Article:
   - **apply** where **[Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)** is the governing rule — materially rights-affecting decisions *within* the **[Governance](subcore_03.070_band_accountability.md#governance)** **structures, rules, allocation of authority, and processes** already authorized for the **relevant system, institution, or bounded decision domain**;
-  - do **not** authorize impact-, dependency-, or stake-proportional **vote weights** for **[Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty-one §6.1 Entitlement and eligibility**](core_21.000_governance.md#61-entitlement-and-eligibility)).
+  - do **not** authorize impact-, dependency-, or stake-proportional **vote weights** for **[Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility)).
 - **Weighted participation constraints:** Participation weighting may account for:
   - impact;
   - dependency;
@@ -1263,7 +1263,7 @@ This Article sets out the scope of participation weighting, the constraints on i
 
 - [Transparency, Participation, and Accessible Challenge and Service Pathways](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
 - [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -1359,7 +1359,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
   - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), and, for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), which govern appointment pathways, rotation controls, and conflict and recusal procedures.
+  - [**CI-20.205**](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), and, for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), which govern appointment pathways, rotation controls, and conflict and recusal procedures.
 </details>
 
 <details>
@@ -1448,7 +1448,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [**CI-21.205**](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [**CI-20.205**](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -1483,7 +1483,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out) (19.000 §4);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7);
   - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
-  - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+  - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
   - [Article XI-D](#article-xi-d-right-of-silence) (*Right of Silence*), whose *No oaths of belief* provision makes these oaths the only permitted constitutional oaths, apart from an oath or affirmation to tell the truth when giving facts; and
   - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
@@ -1518,7 +1518,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 - **Conduct, not belief:** it is a promise about conduct in office, not a statement of belief, opinion, or identity.
 - **Wording:** the sentient may choose an affirmation free of any religious or belief content, and their own words for any added ceremony.
 - **To whom:** it pledges loyalty to this Constitution and the duties of the office or role only, never to a sentient, owner, party, faction, or government.
-- **No belief required:** it asks for no belief that this Constitution, or any policy, is right, and never bars criticizing this Constitution, dissenting, or proposing an amendment under [Chapter Twenty-Three](core_23.000_amendment_ratification.md#chapter-twenty-three-amendment-ratification-and-procedural-validity).
+- **No belief required:** it asks for no belief that this Constitution, or any policy, is right, and never bars criticizing this Constitution, dissenting, or proposing an amendment under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity).
 - **Declining:** a sentient who declines the oath declines the office or role, with no other penalty.
 - **Breaking it:** whether an officeholder or steward kept it is judged by their conduct, under the rules for that office or role, never by inquiry into their beliefs.
 
@@ -1539,7 +1539,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-[**Article XV**](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) sets how the covered bodies are built, run, and staffed; this Article guards them from outside pressure. [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection.
+[**Article XV**](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) sets how the covered bodies are built, run, and staffed; this Article guards them from outside pressure. [**Chapter Twenty §3.2.4**](core_20.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection.
 
 </details>
 
@@ -1598,7 +1598,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
 - **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
 - **Systems and information:** See [**Article XVII-E**](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XXII**](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
-- **Selection funding:** [**Chapter Twenty-One §3.2.4**](core_21.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
+- **Selection funding:** [**Chapter Twenty §3.2.4**](core_20.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
 
 </details>
 
@@ -1617,7 +1617,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*), and
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
-  - [Chapter Twenty-One §3.2](core_21.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (21.000 §3.2)(*Eligibility, Contested Selection, and Democratic Minimums*).
+  - [Chapter Twenty §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (20.000 §3.2)(*Eligibility, Contested Selection, and Democratic Minimums*).
 - Read with, for enforcement (concealed influence contact, offers of benefit, and fabricated voices are integrity triggers):
   - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
   - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), including no self-judging;
@@ -1676,8 +1676,8 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 **Special cases:**
 
 - **Sortition bodies:** Selected members of a sortition body get the strictest level of these floors.
-  - **Private contact barred:** Private contact with them about the matter is barred except through the open briefing record, as [Chapter Twenty-One §3.1.2 Sortition Integrity and Anti-Capture Use](core_21.000_governance.md#312-sortition-integrity-and-anti-capture-use) requires.
-  - **Lot drawn from an elected pool:** In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**. A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 21-D §6 Lot Drawn from an Elected Pool](subcore_21.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)).
+  - **Private contact barred:** Private contact with them about the matter is barred except through the open briefing record, as [Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use) requires.
+  - **Lot drawn from an elected pool:** In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**. A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)).
 - **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
 
 #### Article XVI-B: Conflicts of Interest, Gifts, and Benefits
@@ -1688,7 +1688,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 - Upstream: Principles: Chapter Two [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 - Read with:
   - [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
-  - [Subcore 21-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_21.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for post-service rules and clearance steps;
+  - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for post-service rules and clearance steps;
   - [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); and
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), for offers made during influence contact and for post-service roles.
 </details>

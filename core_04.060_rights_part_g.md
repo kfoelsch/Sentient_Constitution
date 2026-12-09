@@ -117,7 +117,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -250,7 +250,7 @@ This Article sets out the floors for independent challenge and secondary review 
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_21.205_appointment_competency_rotation_removal.md#ci-21205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -478,7 +478,7 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
     - political pressure.
   - The criteria, the evidence that they were met, and the gate decision are published. Affected stakeholders may comment on the criteria before adoption and challenge the decision.
   - Criteria content, owner assignment, and verification artifacts are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and [**CS-4.350 §3**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-3-gate-criteria-and-advancement-rules) (*Gate Criteria and Advancement Rules*).
-- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) will settle ([Chapter Twenty-Three §12.4 Adoption Transition Record and Adoption Charter](core_23.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
+- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) will settle ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
   - **Final gate:** The adopter does not pass the gate into the steady-state phase, and that phase does not begin, until the Adoption Charter is published with the provisional entries confirmed or replaced.
   - **Closing:** When the steady-state phase begins, the Adoption Transition Record is closed and archived with its full history. Closing it does not erase or hide any entry.
   - **Provisional means provisional:** a provisional entry is never presented as settled.
@@ -626,7 +626,7 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 - **Material baseline reset:** A material baseline reset updates Adoption Transition milestones, risk assumptions, ownership, and operating plans when gates fail or the Adoption Transition stalls. It requires constitutionally valid authority and documented public reasons. It must preserve **Rights-Floor minimums** and must not substitute for the rules for lawfully changing the Constitution. It may move dates, owners, and resources. It may not lower the target floor, replace the starting measure with a more favorable one, or erase recorded gaps; a starting measure may be corrected only for documented measurement error, with the original retained and the correction published.
 - **Verification-health precondition:** Resetting or continuing on a revised Adoption Transition baseline is non-compliant where either of these is structurally unreliable:
   - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); or
-  - the standing pipeline under [Chapters Fourteen through Twenty-Two](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
+  - the standing pipeline under [Chapters Fourteen through Twenty-One](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
 
   The indicators are listed in the implementation text for this subarticle (the Rights-Floor attainment ledger, and failure handling, off-ramps, and re-baselining). Where either is unreliable, repair of verification and measurement machinery takes priority over cosmetic replanning.
 - **Public traceability:** Material Adoption Transition decisions, delays, reversals, and baseline-reset determinations must remain auditable with rationale and risk implications.

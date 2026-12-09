@@ -50,7 +50,7 @@ This section sets out how a gatekeeper check crosses from one adopter to another
 
 **The gatekeeper check and the levels of trust:**
 
-- **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) ([Chapter Twenty-Three §12.4 Adoption Transition Record and Adoption Charter](core_23.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
+- **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
 - **Levels of trust:** Each adopter decides the level of trust it extends to each other adopter. The default is the public level. The levels of trust are:
   - **Public level:** the adopter reads the other's public notices under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) and answers lock checks under the lock floor below, and nothing more. It sends and receives no other gatekeeper checks.
   - **Notice level:** the public level, plus recognition of the other adopter's decision packages under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls), so that a lock or remedy can be recognized and acted on.
@@ -126,7 +126,7 @@ The following violate this rule where they foreseeably nullify challenge or reme
 - dependence on a single fragile office; or
 - chronic milestone failure.
 
-Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum benches, or of **Technical Forum Domains** benches that hear sentience-status adjudication, is a durability failure under this section, read with [Chapter Twenty-One §3.2.5 Forum Appointment Independence Requirement](core_21.000_governance.md#325-forum-appointment-independence-requirement).
+Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum benches, or of **Technical Forum Domains** benches that hear sentience-status adjudication, is a durability failure under this section, read with [Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **Remedy-parity funding minimum.** For each system class an adopter administers:
@@ -134,7 +134,7 @@ Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum
 - **The minimum:** the capacity funded for remedy, restoration, and reassessment must be no less than the capacity funded for lock administration, enforcement, and safeguard imposition on the same class.
 - **Public figures:** the ratio must be published with the [§3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire figures.
 - **Departing from parity:** an adopter that departs from parity must:
-  - record the reasons under [Chapter Twenty-One §5.1 Stewardship Direction](core_21.000_governance.md#51-stewardship-direction); and
+  - record the reasons under [Chapter Twenty §5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction); and
   - show, on the integration record, that remedy commencement and restoration review are nonetheless meeting their tier windows.
 - **Parity and the tripwire stay separate:**
   - budget parity does not excuse a tripped [§3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire; and

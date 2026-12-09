@@ -1,11 +1,11 @@
-<a id="subcore-21-a-governance-disclosure"></a>
-# SUBCORE 21-A: GOVERNANCE DISCLOSURE
+<a id="subcore-20-a-governance-disclosure"></a>
+# SUBCORE 20-A: GOVERNANCE DISCLOSURE
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 20-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
 >
-> **Upstream:** [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship), the chapter this file is attached to.
+> **Upstream:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), the chapter this file is attached to.
 > **Downstream:** [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*); [Governance Disclosure Template](implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md).
 
 </details>
@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 21-A is the constitutional owner of the **governance disclosure report**: the standard report every institution publishes on a fixed schedule, and the fields it must contain at minimum. How often an institution publishes, and in what format, stay in the institutions corpus.
+Subcore 20-A is the constitutional owner of the **governance disclosure report**: the standard report every institution publishes on a fixed schedule, and the fields it must contain at minimum. How often an institution publishes, and in what format, stay in the institutions corpus.
 
 *In plain terms: every institution publishes the same kind of governance report, so anyone can compare one institution with another and with its own past reports.*
 
@@ -60,6 +60,6 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 
 ---
 
-**Previous file:** [core_21.000_governance.md](core_21.000_governance.md)
+**Previous file:** [core_20.000_governance.md](core_20.000_governance.md)
 
-**Next file:** [subcore_21.020_selection_funding.md](subcore_21.020_selection_funding.md)
+**Next file:** [subcore_20.020_selection_funding.md](subcore_20.020_selection_funding.md)

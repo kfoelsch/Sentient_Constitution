@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Nineteen** — how the outcomes that the standing pipeline and the forums produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement), which adds special-enforcement rules, and [Chapter Twenty-One](core_21.000_governance.md#chapter-twenty-one-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries outcomes out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Nineteen** — how the outcomes that the standing pipeline and the forums produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which adds special-enforcement rules, and [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries outcomes out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** how an outcome becomes real: who carries it out, when, and what stops it from being dodged, delayed, or quietly dropped.
 > - **Anti-relocation rule:** this chapter does not restate how outcomes are reached or who rules on disputes. The chapters that produce outcomes keep their rules, and [§1](#1-purpose-role-and-scope) states what this chapter covers and leaves.
@@ -19,7 +19,7 @@
   - [Subcore 14-A §6](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce) (*shielding misconduct and failing to enforce*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forums and jurisdiction*).
 - This file: purpose, role, and scope (§1); why enforcement exists (§2); what must be carried out and from when (§3); who carries outcomes out (§4); time limits (§5); refusal, stalling, and evasion (§6); delivery as found (§7); routing to special enforcement (§8).
-- Downstream: [Subcore 19-A](subcore_19.010_domestic_violence_and_coercive_control.md#subcore-19-a-domestic-violence-and-coercive-control) (*domestic violence and coercive control*); [Subcore 19-B](subcore_19.020_violence_risk_and_survivor_safeguards.md#subcore-19-b-safeguards-for-those-at-risk-of-violence-and-survivors) (*safeguards for those at risk of violence and survivors*); [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) (20.000) (*special enforcement*); [Chapter Twenty-Two §5](core_22.000_non_regression.md#5-anti-evasion-clause) (22.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
+- Downstream: [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*domestic violence and coercive control*); [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*safeguards for those at risk of violence and survivors*); [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (S19-A) (*special enforcement*); [Chapter Twenty-One §5](core_21.000_non_regression.md#5-anti-evasion-clause) (21.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
 - Read with:
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
   - [Chapter Four §2.1](core_04.000_rights_part_a.md#21-practical-enforcement) (4.000 §2.1) (*practical enforcement of the Rights Floor*);
@@ -50,13 +50,13 @@ Chapter Nineteen is the constitutional owner of **how outcomes are carried out**
 - what counts as an outcome that must be carried out, and from what moment;
 - time limits for carrying out, and what follows when they are missed;
 - refusal, stalling, and non-compliance, including by the institution that is meant to carry the outcome out;
-- evasion by cost, delay, borders, restructuring, or a change of formal identity, read together with the [Chapter Twenty-Two §5 Anti-Evasion Clause](core_22.000_non_regression.md#5-anti-evasion-clause); and
+- evasion by cost, delay, borders, restructuring, or a change of formal identity, read together with the [Chapter Twenty-One §5 Anti-Evasion Clause](core_21.000_non_regression.md#5-anti-evasion-clause); and
 - limits on the carrying out itself, so that an outcome is delivered as found and no further; and
 - routing to special enforcement for money and seizure, potential violence, and root-cause evaluation.
 
 How outcomes are reached stays with the chapters that produce them. Staffing, funding, backlog, and procedure stay with adopted implementation text.
 
-No enforcement text has moved here from Chapters Eighteen, Nineteen, or Twenty-Two: the sections below cite those rules where they stand. Money and seizure, potential violence, and root-cause evaluation are routed to [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) under [§8 Routing to Special Enforcement](#8-routing-to-special-enforcement).
+No enforcement text has moved here from Chapters Eighteen, Nineteen, or Twenty-Two: the sections below cite those rules where they stand. Money and seizure, potential violence, and root-cause evaluation are routed to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) under [§8 Routing to Special Enforcement](#8-routing-to-special-enforcement).
 
 <a id="2-why-enforcement-exists"></a>
 ### 2. Why Enforcement Exists
@@ -145,7 +145,7 @@ This section gathers the rules that stop an outcome from being refused, stalled,
 - **Non-performance by anyone:** refusing or stalling an outcome is non-performance under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines), whoever does it, including the institution meant to carry the outcome out. Where an enforcement, oversight, or referral authority does it knowingly, recklessly, corruptly, selectively, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
 - **Cost and insolvency:** expense, insolvency, restructuring, or asset transfer does not by itself defeat a verified obligation, and successors inherit proportionate duties ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)).
 - **Borders:** obligations stay actionable across boundaries wherever applicable law permits ([Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)).
-- **Change of form or identity:** forums look through formal structure to functional control ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)), read with [Chapter Twenty-Two §5 Anti-Evasion Clause](core_22.000_non_regression.md#5-anti-evasion-clause), which this chapter does not narrow.
+- **Change of form or identity:** forums look through formal structure to functional control ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)), read with [Chapter Twenty-One §5 Anti-Evasion Clause](core_21.000_non_regression.md#5-anti-evasion-clause), which this chapter does not narrow.
 - **Capacity to deliver:** adopters keep the capacity to deliver outcomes, including remedy parity ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)).
 
 <a id="7-delivered-as-found-and-no-further"></a>
@@ -157,15 +157,15 @@ This section sets the limits on carrying an outcome out.
 
 - **No wider than the outcome:** carrying an outcome out may not reach further, last longer, or cost the bound actor more than the outcome requires.
 - **No reach into body or mind:** no outcome is carried out by intruding into a body or a mind, the limit [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) and the Care and Stewardship Lock already set for those locks. A suspension or a health-crisis intervention follows its own floor under **Article XXIX-B** (*Restriction Floors*) or **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*), not this section.
-- <a id="mal-enforcement"></a>**Mal-enforcement can be challenged:** carrying an outcome out further, longer, or more harshly than it requires, or outside the limits this chapter and [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement) set on how it is carried out, is mal-enforcement. The bound actor, or any sentient affected, may challenge it before the forum that issued the outcome, and mal-enforcement found on that challenge is remedied under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on the same terms as any other harm.
+- <a id="mal-enforcement"></a>**Mal-enforcement can be challenged:** carrying an outcome out further, longer, or more harshly than it requires, or outside the limits this chapter and [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) set on how it is carried out, is mal-enforcement. The bound actor, or any sentient affected, may challenge it before the forum that issued the outcome, and mal-enforcement found on that challenge is remedied under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on the same terms as any other harm.
 - **The outcome ends when it ends:** when an outcome is complete, or a lock ends or is lifted, carrying it out stops at once, and the Forum Case Record says so ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)).
 
 <a id="8-routing-to-special-enforcement"></a>
 ### 8. Routing to Special Enforcement
 
-*In plain terms: freezing or seizing money or property, anything that could turn violent, and fixing the root causes of enforcement failure need rules of their own. They sit in Chapter Twenty. This section says which matters go there.*
+*In plain terms: freezing or seizing money or property, anything that could turn violent, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcore 19-A. This section says which matters go there.*
 
-This section says which steps go to special enforcement under [Chapter Twenty](core_20.000_special_enforcement.md#chapter-twenty-special-enforcement).
+This section says which steps go to special enforcement under [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement).
 
 - **What special enforcement covers:**
   - freezing, seizing, taking, or recovering money, funds, or other assets;
@@ -175,12 +175,12 @@ This section says which steps go to special enforcement under [Chapter Twenty](c
   - A step that carrying out an outcome requires is routed to special enforcement when it involves money or assets, or force, as listed above. The rest of the outcome stays under this chapter.
   - Where the same kind of outcome keeps missing its time limits, or refusals or stalling recur at the same body or across the same class of systems or institutions, the forum that sees the pattern refers it for root-cause evaluation. Individual cases continue under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines) meanwhile.
   - Where it is unclear whether a step belongs to special enforcement, it is treated as belonging there.
-  - A routed step starts from an [Enforcement Record](core_20.000_special_enforcement.md#enforcement-record) that the issuing forum issues under Chapter Twenty §3.1 Whether to Act.
+  - A routed step starts from an [Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) that the issuing forum issues under Subcore 19-A §3.1 Whether to Act.
 - **Both apply:** special-enforcement rules add to sections 3 to 7 and never lower them.
-- **Special-enforcement rules:** a step routed to Chapter Twenty is taken under its [§3 Shared Floors](core_20.000_special_enforcement.md#3-shared-floors) and the section for its kind of step.
+- **Special-enforcement rules:** a step routed to Subcore 19-A is taken under its [§3 Shared Floors](subcore_19.010_special_enforcement.md#3-shared-floors) and the section for its kind of step.
 
 ---
 
 **Previous file:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)
 
-**Next file:** [subcore_19.010_domestic_violence_and_coercive_control.md](subcore_19.010_domestic_violence_and_coercive_control.md)
+**Next file:** [subcore_19.010_special_enforcement.md](subcore_19.010_special_enforcement.md)

@@ -54,7 +54,7 @@ Run:
     make ch18-nested-list-candidates
     make ch19-nested-list-candidates
     make ch20-nested-list-candidates
-    python3 tools/ch5_nested_list_candidate_audit.py --root . --chapter 20
+    python3 tools/ch5_nested_list_candidate_audit.py --root . --Subcore 19-A
     python3 tools/ch5_nested_list_candidate_audit.py --root . --file subcore_03.070_band_accountability.md
 """
 
@@ -135,15 +135,15 @@ CH15_PARTS: tuple[str, ...] = (
     "core_17.000_forum_families_escalation_timeliness_support.md",
 )
 
-CH16_PARTS: tuple[str, ...] = ("core_21.000_governance.md",)
+CH16_PARTS: tuple[str, ...] = ("core_20.000_governance.md",)
 
-CH17_PARTS: tuple[str, ...] = ("core_22.000_non_regression.md",)
+CH17_PARTS: tuple[str, ...] = ("core_21.000_non_regression.md",)
 
-CH18_PARTS: tuple[str, ...] = ("core_24.000_expansion_supremacy.md",)
+CH18_PARTS: tuple[str, ...] = ("core_23.000_expansion_supremacy.md",)
 
-CH19_PARTS: tuple[str, ...] = ("core_23.000_amendment_ratification.md",)
+CH19_PARTS: tuple[str, ...] = ("core_22.000_amendment_ratification.md",)
 
-CH20_PARTS: tuple[str, ...] = ("core_25.000_incorporation.md",)
+CH20_PARTS: tuple[str, ...] = ("core_24.000_incorporation.md",)
 
 SUPPORTED_CHAPTERS: tuple[int, ...] = tuple(range(21))
 WORDS_ONLY_SKIP_CHAPTERS: frozenset[int] = frozenset(

@@ -38,12 +38,11 @@ CORE_FILES = (
     "core_17.000_forum_families_escalation_timeliness_support.md",
     "core_18.000_assemblies.md",
     "core_19.000_enforcement.md",
-    "core_20.000_special_enforcement.md",
-    "core_21.000_governance.md",
-    "core_22.000_non_regression.md",
-    "core_23.000_amendment_ratification.md",
-    "core_24.000_expansion_supremacy.md",
-    "core_25.000_incorporation.md",
+    "core_20.000_governance.md",
+    "core_21.000_non_regression.md",
+    "core_22.000_amendment_ratification.md",
+    "core_23.000_expansion_supremacy.md",
+    "core_24.000_incorporation.md",
 )
 
 ADOPTED_IMPLEMENTATION_WRAPPERS = (
