@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Tests for the long-bullet-list review tool."""
 import unittest
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
 from find_long_bullet_lists import find_lists
 
 
@@ -24,6 +29,28 @@ class LongBulletListsTests(unittest.TestCase):
 
     def test_mixed_markers_and_custom_minimum(self):
         self.assertEqual(find_lists('- A\n* B\n+ C\n', 3)[0].count, 3)
+
+
+    def test_audit_focus_scans_all_and_only_fails_for_focus(self):
+        script = Path(__file__).with_name('find_long_bullet_lists.py')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'subcore_01.010_clean.md').write_text('- one\n')
+            (root / 'subcore_01.020_long.md').write_text(''.join(f'- item {n}\n' for n in range(5)))
+            env = dict(os.environ)
+            env.pop('LONG_LIST_FOCUS', None)
+            command = [sys.executable, str(script), '--root', str(root), '--audit']
+            result = subprocess.run(command + ['--focus', 'subcore_01.010_clean.md'], capture_output=True, text=True, env=env)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn('scanned 2 corpus files (1 total findings)', result.stdout)
+            result = subprocess.run(command + ['--focus', 'subcore_01.020_long.md'], capture_output=True, text=True, env=env)
+            self.assertEqual(result.returncode, 1)
+            self.assertIn('subcore_01.020_long.md:1: 5 bullets', result.stdout)
+            env['LONG_LIST_FOCUS'] = 'subcore_01.020_long.md'
+            self.assertEqual(subprocess.run(command, capture_output=True, text=True, env=env).returncode, 1)
+            env.pop('LONG_LIST_FOCUS')
+            self.assertEqual(subprocess.run(command + ['--focus', 'missing.md'], capture_output=True, text=True, env=env).returncode, 2)
+            self.assertEqual(subprocess.run(command, capture_output=True, text=True, env=env).returncode, 0)
 
 
 if __name__ == '__main__':

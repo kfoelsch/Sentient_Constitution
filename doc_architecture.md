@@ -2966,4 +2966,6 @@ Committed on `work`.
 
 **One thousand four hundred and seventy-fourth move (Subcore 4-A: group data-type lists; 2026-12-10; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: organize the long lists in Subcore 4-A using categories and subbullets). Grouped existing items in [Subcore 4-A](subcore_04.070_data_types.md), preserving their wording and the force of the enclosing rules. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and seventy-fifth move (Long-list audit with optional focus; 2026-12-10; advisory audit and focused failure; uncommitted).** Decision (custodian, asked in session: add the long-list script to audits with a way to ignore findings outside the active file). **Effect on an audit rule:** adds LONG-LIST-01 to the regression audit as a corpus-wide advisory. An explicitly supplied `LONG_LIST_FOCUS` names one binding-corpus file whose long lists make the audit fail; all corpus files are still scanned. No editor filename is inferred. Updated the finder and its tests, Makefile, audit registries, and [tools/README.md](tools/README.md). No constitutional duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)

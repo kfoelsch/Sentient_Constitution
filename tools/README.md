@@ -161,4 +161,4 @@ The example spec in `tools/section_migration_specs/chapter_two_2026_11_26.json` 
 
 ### Find long bullet lists
 
-Run `python3 tools/find_long_bullet_lists.py subcore_04.070_data_types.md` to identify unordered lists with at least five sibling bullets. Nested lists are counted separately. Omit the path to scan the binding corpus, or pass `--minimum` to choose another threshold. This is an advisory review tool; it does not change files.
+Run `python3 tools/find_long_bullet_lists.py subcore_04.070_data_types.md` to identify unordered lists with at least five sibling bullets. Nested lists are counted separately. Omit the path to scan the binding corpus, or pass `--minimum` to choose another threshold. This is an advisory review tool; it does not change files. `make long-bullet-list-audit` scans the entire binding corpus and reports an advisory total. To fail only on findings in the file you are working on, run `LONG_LIST_FOCUS=subcore_04.070_data_types.md make long-bullet-list-audit` (or set the same variable when running `make audit-report`). The audit still scans the entire corpus. The editor does not supply the active filename automatically.

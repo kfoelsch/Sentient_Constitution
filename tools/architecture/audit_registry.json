@@ -1149,6 +1149,17 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "long-bullet-list-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false,
+      "note": "LONG-LIST-01: advisory across the full corpus; LONG_LIST_FOCUS makes the named corpus file blocking"
+    },
+    "long-bullet-list-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

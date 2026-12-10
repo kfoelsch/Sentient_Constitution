@@ -8,6 +8,7 @@ a long list is not necessarily a defect and the command does not change files.
 from __future__ import annotations
 
 import argparse
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -89,12 +90,27 @@ def main() -> int:
     parser.add_argument('paths', nargs='*', type=Path, help='Markdown files (default: the full binding corpus)')
     parser.add_argument('--minimum', type=int, default=5, help='Minimum sibling bullets (default: 5)')
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--audit', action='store_true', help='Scan the full corpus and summarize findings')
+    parser.add_argument('--focus', type=Path, help='With --audit, report and fail on findings in this corpus file')
     args = parser.parse_args()
     if args.minimum < 1:
         parser.error('--minimum must be at least 1')
     root = args.root.resolve()
-    paths = args.paths or [root / name for name in binding_corpus_scope(root) if (root / name).is_file()]
+    if args.audit and args.paths:
+        parser.error('--audit scans the full corpus; do not supply paths')
+    if args.focus and not args.audit:
+        parser.error('--focus requires --audit')
+    focus_value = args.focus or (os.environ.get('LONG_LIST_FOCUS') if args.audit else None)
+    corpus = [root / name for name in binding_corpus_scope(root) if (root / name).is_file()]
+    focus = None
+    if focus_value:
+        focus = Path(focus_value)
+        focus = (focus if focus.is_absolute() else root / focus).resolve()
+        if focus not in corpus:
+            parser.error('focus must name an existing file in the binding corpus')
+    paths = corpus if args.audit else (args.paths or corpus)
     total = 0
+    focus_findings = []
     for path in paths:
         path = path if path.is_absolute() else root / path
         try:
@@ -102,10 +118,23 @@ def main() -> int:
         except ValueError:
             label = str(path)
         for run in find_lists(path.read_text(encoding='utf-8'), args.minimum):
-            print(f'{label}:{run.start}: {run.count} bullets (indent {run.indent}) — {run.heading}')
+            result = f'{label}:{run.start}: {run.count} bullets (indent {run.indent}) — {run.heading}'
             total += 1
-    print(f'{total} list(s) with at least {args.minimum} sibling bullets.')
+            if focus is not None and path.resolve() == focus:
+                focus_findings.append(result)
+            if not args.audit:
+                print(result)
+    if args.audit and focus is not None:
+        for result in focus_findings:
+            print(result)
+        print(f"{'FAIL' if focus_findings else 'PASS'}: LONG-LIST-01: {len(focus_findings)} list(s) in {focus.relative_to(root)}; scanned {len(corpus)} corpus files ({total} total findings).")
+        return 1 if focus_findings else 0
+    if args.audit:
+        print(f'ADVISORY: LONG-LIST-01: {total} list(s) with at least {args.minimum} sibling bullets across {len(corpus)} corpus files.')
+    else:
+        print(f'{total} list(s) with at least {args.minimum} sibling bullets.')
     return 0
+
 
 
 if __name__ == '__main__':
