@@ -399,8 +399,8 @@ Operational transparency and structured logging requirements
 - Read with: **Article VII-B** (*Self-Ownership of Mind*)
 - Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, for:
   - **Type O**, **Type G**, and access-posture bands;
-  - [Subcore 4-A §6.3 Transparency levels and audit access](../subcore_04.070_data_types.md#63-transparency-levels-and-audit-access); and
-  - [Subcore 4-A §8](../subcore_04.070_data_types.md#8-type-o-baseline-for-class-abc-systems).
+  - [Subcore 4-A §8.2 Transparency levels and audit access](../subcore_04.070_data_types.md#82-transparency-levels-and-audit-access); and
+  - [Subcore 4-A §10](../subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems).
 - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>

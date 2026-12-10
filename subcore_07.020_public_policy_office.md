@@ -311,7 +311,7 @@ The office creates and publishes **open decision-making models**: the models, da
 
 - **What is published:**
     - every model the office uses to estimate a policy's effects, costs, and distribution, with its code, documentation, and assumptions;
-    - the input data, as Type O data under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §10 Data Classifications](subcore_04.070_data_types.md#10-data-classifications); and
+    - the input data, as Type O data under [Subcore 4-A §12.3 Type O](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications); and
     - plain-language guides, and a simple public way to run the main models without programming skills.
 - **Open to all:**
     - everything is published under an open license that lets anyone use, copy, change, and share it, for any lawful purpose, without fee;

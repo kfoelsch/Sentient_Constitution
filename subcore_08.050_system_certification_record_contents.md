@@ -95,7 +95,7 @@ The System Certification Record must identify, at minimum, the [System Data Type
 - the separation and cross-domain-linkage controls relied on;
 - the handling, retention, lifecycle, and infrastructure-assurance posture;
 - enough attribution capability to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-- the most recent scheduled data-type re-evaluation, under **[Subcore 4-A §6.2](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)**:
+- the most recent scheduled data-type re-evaluation, under **[Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)**:
   - its date or cycle identifier;
   - its cadence (scaled to system class and impact); and
   - any material retypes;

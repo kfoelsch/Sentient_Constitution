@@ -740,7 +740,7 @@ Operators must not use software or firmware updates, authentication or account-a
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Read with: [Article XXIV-A](core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) (*Portability Rights*).
-- Read with: **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**, especially [Subcore 4-A §9.2](subcore_04.070_data_types.md#92-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*); the System Data Types Record is kept under [CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
+- Read with: **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**, especially [Subcore 4-A §11.2](subcore_04.070_data_types.md#112-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*); the System Data Types Record is kept under [CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 - Read with: **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) and **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 - Read with: [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — data ownership and other sentients' shares in the same data.
 - Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) — records that deletion must not defeat.
@@ -765,8 +765,8 @@ Operators must not use software or firmware updates, authentication or account-a
 This Article sets out the floors for product data handling, collection notice, deletion, and network dependency:
 
 - **Data handling:** Operators must classify and handle data under this Article as [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) requires, including:
-  - the notice and deletion rules in [Subcore 4-A §9.3 collection notice and deletion](subcore_04.070_data_types.md#93-collection-notice-and-deletion); and
-  - the continuity-critical export rules in [Subcore 4-A §9.2 continuity-critical collection and exportability](subcore_04.070_data_types.md#92-continuity-critical-collection-and-exportability).
+  - the notice and deletion rules in [Subcore 4-A §11.3 collection notice and deletion](subcore_04.070_data_types.md#113-collection-notice-and-deletion); and
+  - the continuity-critical export rules in [Subcore 4-A §11.2 continuity-critical collection and exportability](subcore_04.070_data_types.md#112-continuity-critical-collection-and-exportability).
 - **Data collection notice:** Producers and operators of any product, device, or service that collects, infers, or transmits data about sentients must tell them, before collection begins and in a form they can find and understand:
   - what data is collected or inferred;
   - the purpose of each kind of data;

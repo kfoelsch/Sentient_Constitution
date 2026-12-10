@@ -1046,8 +1046,8 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-IND-013
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
-- **Summary:** An app sells users' location histories to a broker under a consent screen, and later passes them to a buyer in an insolvency sale. **Expect:** [Subcore 4-A onward transfer of Type H and Type I data](../subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data): no sale, trade, or acquisition for resale or compilation of core personal data, whatever the consent; it does not pass as a business asset in a sale or insolvency. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
-- **Read with:** Subcore 4-A §6.0, §10.5; Chapter Nineteen §3.3.
+- **Summary:** An app sells users' location histories to a broker under a consent screen, and later passes them to a buyer in an insolvency sale. **Expect:** [Subcore 4-A onward transfer of Type H and Type I data](../subcore_04.070_data_types.md#66-onward-transfer-of-type-h-and-type-i-data): no sale, trade, or acquisition for resale or compilation of core personal data, whatever the consent; it does not pass as a business asset in a sale or insolvency. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
+- **Read with:** Subcore 4-A §6.6, §12.5; Chapter Nineteen §3.3.
 
 ### Scenario ID: RS-IND-014
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
