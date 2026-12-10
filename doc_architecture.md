@@ -2982,4 +2982,6 @@ Committed on `work`.
 
 **One thousand four hundred and eighty-second move (Personal-data type redesign: implementation plan; 2026-12-10; planning only; uncommitted).** Decision (custodian, asked in session: draft a full plan for the Type H and Type I redesign). Added [the implementation plan](project/plans/personal_data_type_redesign_plan_2026-12-10.md), covering unresolved policy choices, duty preservation, migration, case tests, and validation. No constitutional duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and eighty-third move (Personal-data redesign: map existing duties and consumers; 2026-12-10; planning only; uncommitted).** Decision (custodian, asked in session: continue the approved Type H/I redesign). Expanded [the implementation plan](project/plans/personal_data_type_redesign_plan_2026-12-10.md) with a source-to-destination inventory covering the existing H/I duties, creator and grant records, privacy definitions, certification, oversight, adoption kits, scenarios, and generated references. The inventory identifies the transfer, audit, attribution, and succession boundaries to reconcile before editing binding text. No constitutional duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
