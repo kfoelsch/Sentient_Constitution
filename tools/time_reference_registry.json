@@ -245,6 +245,10 @@
     {
       "name": "practice review interval",
       "owner": "Subcore 11-A §4.5"
+    },
+    {
+      "name": "historical-access period",
+      "owner": "Subcore 4-A §6.6.4"
     }
   ],
   "scaled_windows": [

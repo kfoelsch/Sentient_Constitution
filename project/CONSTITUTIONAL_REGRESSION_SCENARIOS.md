@@ -296,8 +296,16 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-IND-025 | 7E | draft |
 | RS-IND-026 | 7E | draft |
 | RS-IND-027 | 7E | draft |
+| RS-IND-028 | 7E | draft |
+| RS-IND-029 | 7E | draft |
+| RS-IND-030 | 7E | draft |
+| RS-IND-031 | 7E | draft |
+| RS-IND-032 | 7E | draft |
+| RS-IND-033 | 7E | draft |
+| RS-IND-034 | 7E | draft |
+| RS-IND-035 | 7E | draft |
 
-**Matrix row count:** 264 (pass=166, draft=98, fail=0).
+**Matrix row count:** 272 (pass=166, draft=106, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1635,6 +1643,46 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** individual data-type migration / draft tabletop case
 - **Summary:** An adopter previously published contact information that an independent actor outside its reach collects for a broker. **Expect:** Public availability does not remove Type I protection for bound holders; the rule cannot itself reach an outside actor or recall information already released. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
 - **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-028
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A writer sells a good-faith biography of a living sentient that names its published works and public role, without the subject’s consent. **Expect:** Non-intrusive information may be published in context and the work sold; the sale does not authorize a separate personal-data dossier or brokerage. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-029
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A biographer wants to publish a living subject’s private medical history without consent. **Expect:** The ordinary biography route does not authorize intrusive medical details; informed consent or other constitutionally adequate authority and applicable safeguards are required. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-030
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A historical archive holds a medical letter about a sentient whose death was reliably established 51 years ago; the letter also names a living correspondent. **Expect:** The historical-access period has ended for the deceased; sensitive disclosure requires proportionate documented review, the living correspondent retains their own protections, and applicable Type N protection remains. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-031
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A researcher requests posthumous personal material 49 years after a reliably established death. **Expect:** The historical-access period has not ended; earlier research can proceed only on applicable consent or other constitutionally adequate authority and safeguards. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-032
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** An archivist has a record of a sentient who disappeared more than 50 years ago but has no reliable evidence of death or its date. **Expect:** Elapsed time since disappearance does not prove the historical-access period has ended; use another applicable authority or seek a determination. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-033
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** An archive seeks to sell its collection of identifiable historical personal records to a broker 60 years after the subjects died. **Expect:** Historical use does not authorize sale of the data as a dataset or brokerage; Type I and its anti-sale and anti-brokerage floor remain. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-034
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A history book quotes an authorized non-intrusive personal fact; a publisher sells the book and extracts the fact into a separate profiling product. **Expect:** The lawful work may be sold, but its distribution does not authorize extracting information for brokerage or unrelated profiling. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
+
+### Scenario ID: RS-IND-035
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A deceased sentient’s dated wishes prohibit releasing an intimate letter, and a researcher seeks it after the historical-access period. **Expect:** The custodian must review sensitive disclosure, honor applicable documented wishes, and preserve any Type N and other sentients’ protections; elapsed time alone does not mandate release. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
 
 
 ## 6) Scoring and evaluation
