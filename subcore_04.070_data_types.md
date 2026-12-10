@@ -271,13 +271,17 @@ When a system uses typed data for security, intelligence, restricting eligibilit
 
 This rule applies to **core personal data**: the Type I contact and location information and persistent device and advertising identifiers named in [§12.5 Type I: Identity and Attribution Data](#125-type-i-identity-and-attribution-data), and the Type H purchase, payment, browsing, search, reading, viewing, listening, location, movement, contact-list, social-graph, and device and app histories, and the inferences, scores, classifications, and audience segments derived from them, named in [§12.4 Type H: Historical, Relational, Transactional, and Participation Data](#124-type-h-historical-relational-transactional-and-participation-data). It applies wherever the data came from, including public records, directories, scraping, and earlier publication ([§3 Determination of Classification](#3-determination-of-classification), [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
 
-**What a holder may not do:**
+##### 6.6.1 What a holder may not do
+
+The following prohibitions apply:
 
 - **No sale or trade:** No holder may sell, license, trade, or exchange core personal data for money, services, or any other value. [§12.13.1 What Can Be Granted](#12131-what-can-be-granted) already keeps it out of a commercial grant. This rule closes every other route to sale.
 - **No acquisition for resale or compilation:** No system may acquire, collect, or hold core personal data about sentients in order to sell, license, or disclose it onward, or to compile it into a stock or profile for others to use. That is data brokerage, and it is barred whatever the source of the data.
 - **No transfer as an asset:** Core personal data does not pass as a business asset. A merger, acquisition, reorganization, sale of a business, or insolvency sale does not move it to the successor or buyer. A successor may keep what it needs to keep serving a sentient who stays with it, after notice and a fair chance to leave and have the data deleted. Everything else is deleted or returned to the sentient. A successor that takes data without this takes it under every limit that bound the seller.
 
-**Disclosure, consent, and sharing:**
+##### 6.6.2 Disclosure, consent, and sharing
+
+The following rules govern disclosure, consent, and sharing:
 
 - **Disclosure and consent:**
   - **Disclosure to serve the sentient:** A holder may disclose core personal data to another party only as far as needed to serve the sentient, at the sentient's direction or with consent that meets the [shared consent-integrity standard](#64-shared-consent-integrity), and for a purpose named when it is given. A courier receives the delivery address. A payment processor receives payment details. The recipient:
@@ -299,7 +303,9 @@ This rule applies to **core personal data**: the Type I contact and location inf
       - it expires; and
       - it is never the only ground for denying Rights-Floor access, and access to the shared set is never sold.
 
-**What the rule reaches:**
+##### 6.6.3 What the rule reaches
+
+The following rules set what this rule reaches:
 
 - **No workaround:** Intermediaries, affiliates, subsidiaries, and data that has been de-identified but can be re-identified do not escape this rule ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle)).
 - **Aggregates:** Statistics and counts with no identified sentient or persistent identifier behind them are not core personal data, and this rule does not bar them. Data that can be re-identified is not an aggregate.

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-10T04:44:42+00:00",
+  "generated_at": "2026-12-10T07:08:00+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -1867,7 +1867,7 @@
     [130,null,"6. Access-posture bands"],
     [130,null,"6.1 Band-level rules"],
     [130,null,"6.2 Protective storage, transmission, and key custody"],
-    [130,null,"6.6 Onward transfer of Type H and Type I data"],
+    [130,null,"6.6.3 What the rule reaches"],
     [130,null,"8. Cross-Domain Governance Principles"],
     [131,"#3-integrity-trigger-categories","3. Integrity Trigger Categories"],
     [131,"#4-what-a-trigger-sets-off","4. What a Trigger Sets Off"],
