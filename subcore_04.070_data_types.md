@@ -131,7 +131,10 @@ If pieces of data can be rebuilt, transformed, or combined into something more s
 
 Data-handling protections under this Subcore apply not only to immediate and direct system effects. They also apply to delayed, cumulative, and indirect impacts arising through system interactions and dependency chains.
 
-Where systems create or contribute to material risk to sentients, including through transitive dependencies, those risks fall within the scope of these protections. Systems must **not** externalize risk or harm across time, populations, or system boundaries. That prohibition includes layered or indirect dependencies. Those dependencies must not bypass, defer, or dilute the protections and constraints established in Sentient Constitution Chapters Two through Four.
+Where systems create or contribute to material risk to sentients, including through transitive dependencies, those risks fall within the scope of these protections.
+
+- Systems must **not** externalize risk or harm across time, populations, or system boundaries. That prohibition includes layered or indirect dependencies.
+- Those dependencies must not bypass, defer, or dilute the protections and constraints established in Sentient Constitution Chapters Two through Four.
 
 ### 5. Anti-Circumvention and Integrity of Classification
 
