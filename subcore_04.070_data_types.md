@@ -243,6 +243,7 @@ Where access, use, or disclosure depends on consent, systems must treat consent 
 - revocable where technically feasible
 
 Systems must **not**:
+- use **dark patterns**, such as buried terms or a pressured checkbox, to coerce, manipulate, or deceive a sentient into giving consent
 - **infer consent from behavior**
 - assume consent through participation in unrelated systems
 - transfer or repurpose consented data without **explicit reauthorization**
