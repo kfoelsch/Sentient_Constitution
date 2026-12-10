@@ -253,7 +253,7 @@ Systems must **not**:
 When a system uses typed data for security, intelligence, restricting eligibility, or a covert investigation, it must keep records of that use that can be reviewed. They must show:
 - **Models:** what role any models play
 - **Authorization:** what authorizes the use
-- **Protected activities:** what safeguards protect constitutionally protected activities
+- **Safeguards:** measures for activities the Constitution protects
 - **Data controls:** any required controls to minimize or isolate data, allow challenges, or delete data, under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
 
 **Type H and Type I anti-capture limits.** In addition to the restricted-by-default band rules, systems managing **Type H** or **Type I** data must **not**:

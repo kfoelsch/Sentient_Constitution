@@ -2972,4 +2972,6 @@ Committed on `work`.
 
 **One thousand four hundred and seventy-seventh move (Subcore 4-A: explain security and intelligence records in plain language; 2026-12-10; wording only, no change in meaning; uncommitted).** Decision (custodian, asked in session: rewrite the record-keeping passage for average readers). In [Subcore 4-A §6.5](subcore_04.070_data_types.md#65-security-and-intelligence-use), explain the records concerning model use, authorization, protected activities, and required data controls in everyday language, retaining the existing scope and citations. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and seventy-eighth move (Subcore 4-A: smooth protected-activities wording; 2026-12-10; wording only, no change in meaning; uncommitted).** Decision (custodian, asked in session: fix the awkward repetition in the protected-activities bullet). In [Subcore 4-A §6.5](subcore_04.070_data_types.md#65-security-and-intelligence-use), describe the safeguards as measures for activities the Constitution protects. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
