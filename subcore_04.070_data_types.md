@@ -141,15 +141,19 @@ Where systems create or contribute to material risk to sentients, including thro
 *In plain terms: you may not break, relabel, split, outsource, or pipeline data just to escape its type — and you may not use typing itself to block participation, hide risk, or shut down audit. Keep the strongest applicable protections, and document any de-anonymization.*
 
 Data classification under this Subcore is binding across all systems, processes, and transformations. **No system may:**
-- **shift** data between classifications without maintaining the protections required by the **most restrictive applicable** classification
-- **fragment, transform, aggregate, or re-label** data to avoid classification while preserving equivalent functional access or effect
-- **structure** data pipelines, processing stages, or system boundaries to bypass applicable classification requirements
-- **distribute** processing across multiple systems, stages, agents, or time-separated operations to achieve outcomes that would be prohibited if performed within a single system
-- **rely** on intermediate systems, agents, or third parties to perform actions that would be prohibited if performed directly
-- **de-anonymize** anonymized data except under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), with such actions **fully documented and auditable**
-- **license, assign, or place under any commercial grant** data that is not a work eligible under [§10.13.1](#10131-what-can-be-granted) (*What Can Be Granted*), or use a grant to escape the audit, accessibility, or disclosure duties of any type
-- **use** classification to **evade** constitutional requirements, **justify unnecessary** restriction of participation or access, **conceal** systemic risk or harm, or **create artificial barriers** to audit, verification, or accountability
-- **treat** restricted source data (including **Type H**, **Type I**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §7 (*Type O Baseline for Class A/B/C Systems*) and [§10 Data Classifications](#10-data-classifications)
+- **Classification and transformation:**
+  - **shift** data between classifications without maintaining the protections required by the **most restrictive applicable** classification
+  - **fragment, transform, aggregate, or re-label** data to avoid classification while preserving equivalent functional access or effect
+- **Pipelines and indirect action:**
+  - **structure** data pipelines, processing stages, or system boundaries to bypass applicable classification requirements
+  - **distribute** processing across multiple systems, stages, agents, or time-separated operations to achieve outcomes that would be prohibited if performed within a single system
+  - **rely** on intermediate systems, agents, or third parties to perform actions that would be prohibited if performed directly
+- **De-anonymization and commercial grants:**
+  - **de-anonymize** anonymized data except under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), with such actions **fully documented and auditable**
+  - **license, assign, or place under any commercial grant** data that is not a work eligible under [§10.13.1](#10131-what-can-be-granted) (*What Can Be Granted*), or use a grant to escape the audit, accessibility, or disclosure duties of any type
+- **Misuse of classification and Type O:**
+  - **use** classification to **evade** constitutional requirements, **justify unnecessary** restriction of participation or access, **conceal** systemic risk or harm, or **create artificial barriers** to audit, verification, or accountability
+  - **treat** restricted source data (including **Type H**, **Type I**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §7 (*Type O Baseline for Class A/B/C Systems*) and [§10 Data Classifications](#10-data-classifications)
 
 ### 6. Cross-Domain Governance Principles
 

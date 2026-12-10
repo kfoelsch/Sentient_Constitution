@@ -2948,4 +2948,6 @@ Committed on `work`.
 
 **One thousand four hundred and sixty-fifth move (Subcore 4-A: list dependency protections; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: put bullets in the material-risk and dependency passage). In [subcore_04.070_data_types.md](subcore_04.070_data_types.md), separate the prohibition on externalizing risk and the restriction on layered or indirect dependencies into bullets. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and sixty-sixth move (Subcore 4-A: group classification anti-circumvention prohibitions; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: use categories and subbullets for the long list). In [subcore_04.070_data_types.md](subcore_04.070_data_types.md), group the existing prohibitions under classification and transformation, pipelines and indirect action, de-anonymization and commercial grants, and misuse of classification and Type O. The existing text and order remain intact. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
