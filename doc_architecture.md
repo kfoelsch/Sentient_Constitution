@@ -2960,4 +2960,6 @@ Committed on `work`.
 
 **One thousand four hundred and seventy-first move (Subcore 4-A: explain privacy disciplines in plain language; 2026-12-09; wording and layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: rewrite the privacy passage for average readers). In [Subcore 4-A](subcore_04.070_data_types.md), explain necessity, proportionality, minimization, and consent or adequate authority in a short list grounded in Chapter Two §12.2.3, while retaining the links and the relationship to the privacy provisions for each type. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and seventy-second move (Subcore 4-A: group protective storage and key-custody lists; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: organize the long lists in §6.2 using categories and subbullets). In [Subcore 4-A](subcore_04.070_data_types.md), group the existing requirements and key-related limits under descriptive labels while keeping the owner-copy limit and existing wording. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)

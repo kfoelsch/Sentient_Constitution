@@ -206,18 +206,22 @@ Where more than one type applies, the **most-restrictive** applicable protection
 *In plain terms: restricted data stays encrypted wherever it is kept and while it travels between systems or components, is opened only inside the part of the system that needs it, and its keys go only to that part. The owner can still keep a plain copy of their own, and audit, export, and lawful-override routes keep working.*
 
 Systems holding data in the **restricted by default** or **non-accessible by default** band must:
-- keep it **encrypted in storage**, including backups, caches, logs, swap, and crash dumps
-- keep it **encrypted in transit** between systems or components
-- **decrypt it only** inside the process or component that needs it for the justified purpose, and hold plaintext in memory no longer than that purpose requires, with memory isolation or protection proportionate to system class under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)
-- **limit encryption keys** to the processes that need direct access to the data, enforced by the platform layer (operating system, hypervisor, runtime, or hardware) and kept separate from the data they protect
-- keep **audit, export, and lawful-override** paths working through logged, authorized use of keys, not through bypass or undisclosed key escrow
-- keep **each adopter's own** encryption keys and data stack, so that across adopters keys are not shared with, escrowed with, or made reachable by another adopter or a federation, and data moves between adopters only as answers under [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) or, at the joint level, by a transfer re-encrypted under a key plan agreed before the transfer
+- **Storage and transmission:**
+  - keep it **encrypted in storage**, including backups, caches, logs, swap, and crash dumps
+  - keep it **encrypted in transit** between systems or components
+- **Decryption and key access:**
+  - **decrypt it only** inside the process or component that needs it for the justified purpose, and hold plaintext in memory no longer than that purpose requires, with memory isolation or protection proportionate to system class under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)
+  - **limit encryption keys** to the processes that need direct access to the data, enforced by the platform layer (operating system, hypervisor, runtime, or hardware) and kept separate from the data they protect
+- **Audit, export, and adopter separation:**
+  - keep **audit, export, and lawful-override** paths working through logged, authorized use of keys, not through bypass or undisclosed key escrow
+  - keep **each adopter's own** encryption keys and data stack, so that across adopters keys are not shared with, escrowed with, or made reachable by another adopter or a federation, and data moves between adopters only as answers under [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) or, at the joint level, by a transfer re-encrypted under a key plan agreed before the transfer
 
 These requirements have four limits:
 - **Owner's own copy:** It does not require encrypting a copy the data's owner chooses to keep under their own control — the creator for **Type Y**, the sentient the data concerns for **Type H**, **Type I**, and **Type N**. That choice must meet the [shared consent-integrity standard](#64-shared-consent-integrity), must not come from defaults or pressure, and cannot remove another party's protection in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)). **Type S** has no owner exception.
-- **Keys are protected material:** Keys and other cryptographic material that protect this data are handled as **Type S** under [§12.7](#127-type-s-safety-security-and-restricted-investigation-data) (*Type S: Safety, Security, and Restricted Investigation Data*) where that entry applies.
-- **No lock-out:** Encryption, key rotation, and key loss must not defeat export under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability) or access-control integrity under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access).
-- **Key destruction and deletion:** Destroying the only keys to encrypted data counts as deletion only when it is irreversible and no copy of the keys survives. **Article II-E** (*Data Handling and Network Dependency*) still applies: hiding data is not deletion.
+- **Keys, access, and deletion:**
+  - **Keys are protected material:** Keys and other cryptographic material that protect this data are handled as **Type S** under [§12.7](#127-type-s-safety-security-and-restricted-investigation-data) (*Type S: Safety, Security, and Restricted Investigation Data*) where that entry applies.
+  - **No lock-out:** Encryption, key rotation, and key loss must not defeat export under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability) or access-control integrity under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access).
+  - **Key destruction and deletion:** Destroying the only keys to encrypted data counts as deletion only when it is irreversible and no copy of the keys survives. **Article II-E** (*Data Handling and Network Dependency*) still applies: hiding data is not deletion.
 
 #### 6.3 Shared anti-abuse limits
 Across all types, systems must **not**:
