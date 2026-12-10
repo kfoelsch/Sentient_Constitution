@@ -2964,4 +2964,6 @@ Committed on `work`.
 
 **One thousand four hundred and seventy-third move (Long bullet-list finder; 2026-12-09; advisory tooling; uncommitted).** Decision (custodian, asked in session: write a script to catch lists with at least five bullets and test it on Subcore 4-A). Added [find_long_bullet_lists.py](tools/find_long_bullet_lists.py), its tests, and usage in [tools/README.md](tools/README.md). The read-only tool reports unordered sibling lists of five or more bullets, counts nested lists separately, and scans the binding corpus by default. It adds no blocking audit or corpus duty. Uncommitted.
 
+**One thousand four hundred and seventy-fourth move (Subcore 4-A: group data-type lists; 2026-12-10; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: organize the long lists in Subcore 4-A using categories and subbullets). Grouped existing items in [Subcore 4-A](subcore_04.070_data_types.md), preserving their wording and the force of the enclosing rules. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
