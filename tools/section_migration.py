@@ -16,6 +16,7 @@ from pathlib import Path
 from local_markdown_fragment_audit import github_slug
 
 HEAD = re.compile(r'^(#{3,6}) (\d+(?:\.\d+)*)(\.?) (.+?)\s*$')
+BOLD_HEAD = re.compile(r'^(\*\*)(\d+(?:\.\d+)+)(\.) (.+?)(\.?)\*\*\s*$')
 ANCHOR = re.compile(r'^<a id="([^"]+)"></a>\s*$')
 LINK = re.compile(r'\[((?:[^\[\]]|\[[^\]]*\])*)\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
 SKIP = ('translations/', 'project/translation_drafts/', 'archive/', 'evidence/',
@@ -26,6 +27,15 @@ SKIP = ('translations/', 'project/translation_drafts/', 'archive/', 'evidence/',
 def make_plan(root: Path, spec: dict) -> tuple[dict[str, str], dict]:
     files = spec['chapter_files']
     mapping = spec['sections']
+
+    def mapped_number(num: str) -> tuple[str, dict]:
+        # A specific subsection mapping overrides its parent; descendants follow it.
+        candidates = [key for key in mapping if num == key or num.startswith(key + '.')]
+        if not candidates:
+            return num, {}
+        key = max(candidates, key=lambda value: len(value.split('.')))
+        rule = mapping[key]
+        return str(rule.get('number', key)) + num[len(key):], rule
     moves = spec.get('moves', [])
     original = {f: (root / f).read_text(encoding='utf-8') for f in files}
     line_dest: dict[tuple[str, int], str] = {}
@@ -55,13 +65,17 @@ def make_plan(root: Path, spec: dict) -> tuple[dict[str, str], dict]:
                 fence = not fence
             if fence:
                 continue
-            h = HEAD.match(line.rstrip('\r\n'))
-            if not h:
+            raw_heading = line.rstrip('\r\n')
+            h = HEAD.match(raw_heading)
+            bold = BOLD_HEAD.match(raw_heading) if not h else None
+            if not h and not bold:
                 continue
-            level, num, dot, title = h.groups()
-            top, *suffix = num.split('.')
-            rule = mapping.get(top, {})
-            newnum = '.'.join([str(rule.get('number', top)), *suffix])
+            if h:
+                level, num, dot, title = h.groups()
+                ending = ''
+            else:
+                level, num, dot, title, ending = bold.groups()
+            newnum, rule = mapped_number(num)
             newfile = line_dest.get((file, i), file)
             if rule.get('file') and newfile != rule['file']:
                 raise ValueError(f'heading {file}:{i+1} does not reach mapped file {rule["file"]}')
@@ -72,8 +86,19 @@ def make_plan(root: Path, spec: dict) -> tuple[dict[str, str], dict]:
             if key in targets:
                 raise ValueError(f'duplicate heading anchor {key}')
             targets[key] = entry
-            headings[file, i] = f'{level} {newnum}{dot} {title}' + ('\n' if line.endswith('\n') else '')
+            if bold and rule.get('heading_level') and num in mapping:
+                heading_level = int(rule['heading_level'])
+                if heading_level < 3 or heading_level > 6:
+                    raise ValueError('heading_level must be between 3 and 6')
+                replacement = f'{"#" * heading_level} {newnum}{dot} {title}'
+            elif bold:
+                replacement = f'**{newnum}{dot} {title}{ending}**'
+            else:
+                replacement = f'{level} {newnum}{dot} {title}'
+            headings[file, i] = replacement + ('\n' if line.endswith('\n') else '')
             j = i - 1
+            while j >= 0 and not lines[j].strip():
+                j -= 1
             while j >= 0 and ANCHOR.match(lines[j].rstrip('\r\n')):
                 aid = ANCHOR.match(lines[j].rstrip('\r\n')).group(1)
                 # Explicit aliases need an unambiguous numeric prefix or a spec override.
@@ -88,6 +113,8 @@ def make_plan(root: Path, spec: dict) -> tuple[dict[str, str], dict]:
                     newaid = newprefix + aid[len(oldprefix):] if aid.startswith(oldprefix + '-') else aid
                 targets[file, aid] = (newfile, newaid, num, newnum)
                 j -= 1
+                while j >= 0 and not lines[j].strip():
+                    j -= 1
 
     tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', '*.md'], cwd=root).decode().split('\0')
     tracked = [p for p in tracked if p and not p.startswith(SKIP)]
@@ -130,9 +157,8 @@ def make_plan(root: Path, spec: dict) -> tuple[dict[str, str], dict]:
                 def relabel(n):
                     val = n.group(2)
                     if val == oldnum or oldnum.startswith(val + '.'):
-                        oldtop, *tail = val.split('.')
-                        newtop = newnum.split('.')[0]
-                        return n.group(1) + '.'.join([newtop, *tail])
+                        mapped, _ = mapped_number(val)
+                        return n.group(1) + mapped
                     return n.group(0)
                 label = re.sub(r'(§\s*)(\d+(?:\.\d+)*)', relabel, label)
                 if newtarget != target or label != m.group(1):

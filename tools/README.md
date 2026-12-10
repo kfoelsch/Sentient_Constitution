@@ -142,7 +142,7 @@ For **current** article numbers and titles, use `make reference-audit` or read C
 python3 tools/section_migration.py --root . --spec /tmp/section-move.json --report /tmp/section-move-report.json
 ```
 
-A spec lists all part files of the chapter, the top-level section numbers to change, and any blocks to relocate. `start`, `end`, and `before` must each be an exact, unique line; the end line is excluded from the moved block. For example:
+A spec lists all part files of the chapter, the section or subsection numbers to change (the longest matching number takes precedence), and any blocks to relocate. `start`, `end`, and `before` must each be an exact, unique line; the end line is excluded from the moved block. For example:
 
 ```json
 {
@@ -153,7 +153,7 @@ A spec lists all part files of the chapter, the top-level section numbers to cha
 }
 ```
 
-The tool inventories numbered headings and adjacent explicit anchors by source file, rewrites resolvable Markdown links and matching §-prefixed section-number labels, and relocates the specified block. It reports unlinked citations and ranges in chapter files or lines matching `review_pattern`, plus unresolved local links inside moved blocks. Optional `aliases` maps `file#old-anchor` to a new anchor where a heading's adjacent explicit anchor cannot be derived. Translations, translation drafts, archived and dated evidence, and generated indexes are excluded. After reviewing the plan, `--write` applies it only when tracked files are clean.
+A subsection rule may set `heading_level` (3–6) to promote a bold numbered subsection to a Markdown heading. The tool inventories numbered Markdown headings and bold numbered subsection headings, plus explicit anchors separated from them only by blank lines by source file, rewrites resolvable Markdown links and matching §-prefixed section-number labels, and relocates the specified block. It reports unlinked citations and ranges in chapter files or lines matching `review_pattern`, plus unresolved local links inside moved blocks. Optional `aliases` maps `file#old-anchor` to a new anchor where a heading's adjacent explicit anchor cannot be derived. Translations, translation drafts, archived and dated evidence, and generated indexes are excluded. After reviewing the plan, `--write` applies it only when tracked files are clean.
 
 The report is a review queue, not proof of completeness. Check bare numbered link labels, unlinked references, non-Markdown data and tool constants, other anchor aliases, section ranges, Mermaid diagrams, reader maps, and front doors manually; regenerate derived files and run the applicable audits. The section-label audit does not check citation sources under `implementation/` or `evaluation/`. Compare operative text before and after with an appropriate obligation inventory or inverse mapping. Run the focused tool checks with `python3 tools/test_section_migration.py`.
 

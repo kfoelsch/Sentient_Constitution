@@ -41,6 +41,30 @@ class SectionMigrationTests(unittest.TestCase):
             self.assertIn('id="3-custom"', outputs['a.md'])
             self.assertIn('(a.md#3-custom)', outputs['reader.md'])
 
+    def test_bold_subsections_blank_line_anchors_and_specific_mappings(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(['git', 'init', '-q', str(root)], check=True)
+            (root / 'a.md').write_text(
+                '<a id="61-proportional-access-and-handling"></a>\n\n'
+                '**6.1. Proportional access and handling.**\n\n'
+                '<a id="62-reclassification-and-lifecycle-governance"></a>\n\n'
+                '**6.2. Reclassification and lifecycle governance.**\n', encoding='utf-8')
+            (root / 'reader.md').write_text(
+                '[§6.1 Proportional access and handling](a.md#61-proportional-access-and-handling)\n'
+                '[§6.2 Reclassification and lifecycle governance](a.md#62-reclassification-and-lifecycle-governance)\n', encoding='utf-8')
+            subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+            spec = {'chapter_files': ['a.md'], 'sections': {
+                '6': {'number': '8'}, '6.1': {'number': '7', 'heading_level': 3}, '6.2': {'number': '8.1'}}}
+            outputs, report = make_plan(root, spec)
+            self.assertIn('### 7. Proportional access and handling', outputs['a.md'])
+            self.assertIn('id="7-proportional-access-and-handling"', outputs['a.md'])
+            self.assertIn('**8.1. Reclassification and lifecycle governance.**', outputs['a.md'])
+            self.assertIn('id="81-reclassification-and-lifecycle-governance"', outputs['a.md'])
+            self.assertIn('[§7 Proportional access and handling](a.md#7-proportional-access-and-handling)', outputs['reader.md'])
+            self.assertIn('[§8.1 Reclassification and lifecycle governance](a.md#81-reclassification-and-lifecycle-governance)', outputs['reader.md'])
+            self.assertEqual(report['counts']['anchors'], 2)
+
     def test_write_refuses_dirty_tracked_tree(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
