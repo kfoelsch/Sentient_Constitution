@@ -190,7 +190,14 @@ The following rules apply to each access-posture band:
 - **Public by creator release:** Openness exists only by the creator's choice and only for viewing. The creator's withdrawal or deletion request is **not** a restriction subject to [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access), and systems must carry it out under [§12.9](#129-type-w-works-published) (*Type W: Works, Published*).
 - **Licensed or assigned:** Commercial use by a licensee or rights-holder is lawful only within a grant recorded and made under [§12.13](#1213-commercial-grants) (*Commercial Grants*). A grant binds the creator for its term, but never reaches the creator's reserved rights, and never lets data other than eligible works be sold or licensed through these types.
 
-**Privacy discipline in the restricted and non-accessible bands.** [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) applies most directly to the **restricted by default** and **non-accessible by default** bands. Its disciplines are [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), minimization, and [Consent](subcore_03.090_band_participation.md#consent) or other adequate authority. Band rules carry out those disciplines. They do not replace the [privacy homes](#privacy-link) named on each type.
+**Privacy in the restricted and non-accessible bands.** The privacy rules in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) apply most directly to data in the **restricted by default** and **non-accessible by default** bands. For information covered by those rules, systems must:
+
+- collect and keep no more than is [necessary](subcore_03.070_band_accountability.md#necessity) for a constitutionally valid purpose
+- keep the intrusion [proportionate](subcore_03.070_band_accountability.md#proportionality) to the constitutional interest served
+- minimize collection, retention, and access to what that purpose needs
+- obtain informed [consent](subcore_03.090_band_participation.md#consent) or another constitutionally adequate authority where required
+
+The band rules put these protections into practice. They do not replace the [privacy provisions](#privacy-link) named for each type.
 
 Where more than one type applies, the **most-restrictive** applicable protections govern ([§3 Determination of Classification](#3-determination-of-classification)). Band membership does **not** displace **Type O** publication duties or **Type E** survival-coordination duties.
 
