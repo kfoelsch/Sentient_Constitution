@@ -269,7 +269,16 @@ When a system uses typed data for security, intelligence, restricting eligibilit
 
 *In plain terms: your address, phone number, purchase history, and activity trail may be passed on only to serve you, and whoever receives them may not keep them, pass them on, or sell them. No one may sell this data, buy it for resale, or build a stock of it about sentients for others to use, and your consent cannot waive that. It does not pass to a buyer when a business is sold or goes under. The rule cannot reach actors outside the adopters or take back data already released, so the lasting protection is keeping a public contact point apart from private ones, and systems must support that.*
 
-This rule applies to **core personal data**: the Type I contact and location information and persistent device and advertising identifiers named in [§12.5 Type I: Identity and Attribution Data](#125-type-i-identity-and-attribution-data), and the Type H purchase, payment, browsing, search, reading, viewing, listening, location, movement, contact-list, social-graph, and device and app histories, and the inferences, scores, classifications, and audience segments derived from them, named in [§12.4 Type H: Historical, Relational, Transactional, and Participation Data](#124-type-h-historical-relational-transactional-and-participation-data). It applies wherever the data came from, including public records, directories, scraping, and earlier publication ([§3 Determination of Classification](#3-determination-of-classification), [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
+This rule applies to **core personal data**:
+
+- **Type I:** contact and location information and persistent device and advertising identifiers named in [§12.5 Type I: Identity and Attribution Data](#125-type-i-identity-and-attribution-data).
+- **Type H:** the following histories, and the inferences, scores, classifications, and audience segments derived from them, named in [§12.4 Type H: Historical, Relational, Transactional, and Participation Data](#124-type-h-historical-relational-transactional-and-participation-data):
+  - purchase and payment histories;
+  - browsing, search, reading, viewing, and listening histories;
+  - location, movement, contact-list, and social-graph histories; and
+  - device and app histories.
+
+The rule applies wherever the data came from, including public records, directories, scraping, and earlier publication ([§3 Determination of Classification](#3-determination-of-classification), [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
 
 ##### 6.6.1 What a holder may not do
 

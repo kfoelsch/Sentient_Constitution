@@ -2978,4 +2978,6 @@ Committed on `work`.
 
 **One thousand four hundred and eightieth move (Subcore 4-A: divide onward-transfer rule into subsections; 2026-12-10; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: reorganize §6.6 using subsections). In [Subcore 4-A §6.6](subcore_04.070_data_types.md#66-onward-transfer-of-type-h-and-type-i-data), retain the scope introduction and promote the existing topic labels to §§6.6.1–6.6.3 for prohibited conduct, disclosure and consent, and the reach of the rule. Added short list introductions; existing rules remain in order. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and eighty-first move (Subcore 4-A: list core personal data in the onward-transfer scope; 2026-12-10; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: add bullets to the core-personal-data scope paragraph). In [Subcore 4-A §6.6](subcore_04.070_data_types.md#66-onward-transfer-of-type-h-and-type-i-data), separate the Type I and Type H categories and group the Type H histories into subbullets, retaining the derived information and source-independent scope. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
