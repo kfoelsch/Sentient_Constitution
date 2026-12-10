@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-10T01:04:25+00:00",
+  "generated_at": "2026-12-10T01:10:59+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -458,9 +458,9 @@
       ]
     },
     "core_04.060_rights_part_g.md": {
-      "total_lines": 867,
+      "total_lines": 858,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":867,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":858,"anchor":null},
         {"header":"Part G: Constitutional Interpretation, Evolution, and Adoption Transition","level":3,"line_start":18,"line_end":23,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":72,"anchor":null},
         {"header":"Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards","level":3,"line_start":73,"line_end":298,"anchor":"#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards"},
@@ -471,15 +471,15 @@
         {"header":"Article XXXII: Constitutional Evolution and Non-Entrenchment","level":3,"line_start":299,"line_end":401,"anchor":null},
         {"header":"Article XXXII-A: Non-Entrenchment and Revisability","level":4,"line_start":322,"line_end":363,"anchor":null},
         {"header":"Article XXXII-B: Periodic Revalidation and Transparent Change","level":4,"line_start":364,"line_end":401,"anchor":null},
-        {"header":"Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining","level":3,"line_start":402,"line_end":867,"anchor":null},
-        {"header":"Article XXXIII-A: Phased Adoption and Rights-Floor Continuity","level":4,"line_start":493,"line_end":541,"anchor":"#article-xxxiii-a-phased-adoption-and-rightsfloor-minimums-continuity"},
-        {"header":"Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness","level":4,"line_start":542,"line_end":587,"anchor":"#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness"},
-        {"header":"Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement","level":4,"line_start":588,"line_end":631,"anchor":"#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement"},
-        {"header":"Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception","level":4,"line_start":632,"line_end":671,"anchor":"#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception"},
-        {"header":"Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization","level":4,"line_start":672,"line_end":712,"anchor":"#incentive-alignment-adoption-transition-carve-out"},
-        {"header":"Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability","level":4,"line_start":713,"line_end":759,"anchor":null},
-        {"header":"Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives","level":4,"line_start":760,"line_end":826,"anchor":"#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives"},
-        {"header":"Article XXXIII-H: Anti-Constitutional Use of Property and Resources","level":4,"line_start":827,"line_end":867,"anchor":"#article-xxxiii-h-anti-constitutional-use-of-property-and-resources"}
+        {"header":"Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining","level":3,"line_start":402,"line_end":858,"anchor":null},
+        {"header":"Article XXXIII-A: Phased Adoption and Rights-Floor Continuity","level":4,"line_start":484,"line_end":532,"anchor":"#article-xxxiii-a-phased-adoption-and-rightsfloor-minimums-continuity"},
+        {"header":"Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness","level":4,"line_start":533,"line_end":578,"anchor":"#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness"},
+        {"header":"Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement","level":4,"line_start":579,"line_end":622,"anchor":"#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement"},
+        {"header":"Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception","level":4,"line_start":623,"line_end":662,"anchor":"#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception"},
+        {"header":"Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization","level":4,"line_start":663,"line_end":703,"anchor":"#incentive-alignment-adoption-transition-carve-out"},
+        {"header":"Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability","level":4,"line_start":704,"line_end":750,"anchor":null},
+        {"header":"Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives","level":4,"line_start":751,"line_end":817,"anchor":"#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives"},
+        {"header":"Article XXXIII-H: Anti-Constitutional Use of Property and Resources","level":4,"line_start":818,"line_end":858,"anchor":"#article-xxxiii-h-anti-constitutional-use-of-property-and-resources"}
       ]
     },
     "core_05.000_charters.md": {
