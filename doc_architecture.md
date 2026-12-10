@@ -2974,4 +2974,6 @@ Committed on `work`.
 
 **One thousand four hundred and seventy-eighth move (Subcore 4-A: smooth protected-activities wording; 2026-12-10; wording only, no change in meaning; uncommitted).** Decision (custodian, asked in session: fix the awkward repetition in the protected-activities bullet). In [Subcore 4-A §6.5](subcore_04.070_data_types.md#65-security-and-intelligence-use), describe the safeguards as measures for activities the Constitution protects. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and seventy-ninth move (Subcore 4-A: record authorized and actual scope of data use; 2026-12-10; new record requirement; uncommitted).** Decision (custodian, asked in session: require the scope comparison for all uses covered by §6.5). **Effect on a rule:** expands the reviewable records required by [Subcore 4-A §6.5](subcore_04.070_data_types.md#65-security-and-intelligence-use) for data used for security, intelligence, restricting eligibility, or covert investigation: they must show what data the operation was authorized to use, the authorization limits, and what data it actually used so reviewers can compare them. This applies across §6.5, not only to the exceptional powers covered by **Article XXVI-D** (*Act Records for Exceptional Powers*). Uncommitted.
+
 **Next file:** [README.md](README.md)

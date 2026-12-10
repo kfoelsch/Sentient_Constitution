@@ -252,7 +252,9 @@ Systems must **not**:
 
 When a system uses typed data for security, intelligence, restricting eligibility, or a covert investigation, it must keep records of that use that can be reviewed. They must show:
 - **Models:** what role any models play
-- **Authorization:** what authorizes the use
+- **Authorization and scope:**
+  - what authorizes the use
+  - what data the operation was authorized to use, the limits of that authorization, and what data it actually used, so reviewers can compare the two
 - **Safeguards:** measures for activities the Constitution protects
 - **Data controls:** any required controls to minimize or isolate data, allow challenges, or delete data, under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
 
