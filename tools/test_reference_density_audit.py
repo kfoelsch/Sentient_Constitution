@@ -72,6 +72,18 @@ class ReferenceDensityTests(unittest.TestCase):
         refs = sentence_refs("See Chapter Two §7.1, Subcore 10-D §3.2, and CI-4.240 for the rule.")
         self.assertEqual(len(refs), 3)
 
+    def test_distinct_sections_of_one_corpus_id_count_separately(self) -> None:
+        line = ("Structured audit access must remain effective under "
+                "**CJS-3.110 §3 (*Oversight*) and CJS-3.115 §3** (*Audit process*) "
+                "and **CJS-3.110 §4** (*Transparency*).")
+        self.assertEqual(len(sentence_refs(line)), 3)
+        self.assertEqual(len(scan_text("core_x.md", line)), 1)
+
+    def test_repeated_same_corpus_section_counts_once(self) -> None:
+        line = "See **CJS-3.110 §3** and CJS-3.110 §3 alongside **CJS-3.115 §3**."
+        self.assertEqual(len(sentence_refs(line)), 2)
+        self.assertEqual(scan_text("core_x.md", line), [])
+
     def test_slash_pair_is_one_cite(self) -> None:
         self.assertEqual(len(sentence_refs("under **Article VII-A / VII-B** (*Self-Ownership*)")), 1)
 
