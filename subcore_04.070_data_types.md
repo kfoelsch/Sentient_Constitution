@@ -250,11 +250,11 @@ Systems must **not**:
 
 #### 6.5 Security and intelligence use
 
-Where typed data is used for security, intelligence, eligibility restriction, or covert-investigation purposes, systems must keep reviewable records of:
-- **model role**, where models are used
-- **authorization basis**
-- **protected-activity safeguards**
-- any **minimization, isolation, challenge, or deletion** controls required by **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
+When a system uses typed data for security, intelligence, restricting eligibility, or a covert investigation, it must keep records of that use that can be reviewed. They must show:
+- **Models:** what role any models play
+- **Authorization:** what authorizes the use
+- **Protected activities:** what safeguards protect constitutionally protected activities
+- **Data controls:** any required controls to minimize or isolate data, allow challenges, or delete data, under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
 
 **Type H and Type I anti-capture limits.** In addition to the restricted-by-default band rules, systems managing **Type H** or **Type I** data must **not**:
 - **centralize** that data in a manner that creates systemic control or dependency
