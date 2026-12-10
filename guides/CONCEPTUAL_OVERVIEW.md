@@ -651,8 +651,8 @@ flowchart TB
         end
         subgraph TypeRow2["Restricted or protected by default"]
             direction LR
-            H["Type H<br/><br/>Historical, relational,<br/>transactional, and participation data"]
-            I["Type I<br/><br/>Identity and attribution data"]
+            H["Type H<br/><br/>Non-personal system<br/>and operational history"]
+            I["Type I<br/><br/>Personal data about an<br/>identifiable sentient"]
             S["Type S<br/><br/>Safety, security, and restricted<br/>investigation data; time-bound"]
             N["Type N<br/><br/>Neurocognitive and internal data<br/>Non-accessible by default"]
         end

@@ -898,8 +898,8 @@ Availability, observability, prior publication, platform possession, or technica
 - Environmental and survival-coordination (**Type E**).
 - Confidential business and functional information (**Type F**).
 - Governance and operational source (**Type G**).
-- Historical, relational, and participation (**Type H**).
-- Identity and attribution (**Type I**).
+- Non-personal system and operational history (**Type H**).
+- Personal information about an identified or reasonably identifiable sentient (**Type I**).
 - Neurocognitive and internal (**Type N**).
 - Open public oversight disclosure (**Type O**).
 - Safety, security, and restricted investigation (**Type S**).

@@ -1667,28 +1667,28 @@
       "snippet": "- challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Art"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::b10cedfa2f75",
-      "snippet": "- **Data types:** Covered work is [**Type H**](subcore_04.070_data_types.md#124-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A)"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::b169bdbf1bc8",
-      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#125-type-i-identity-and-attribution-data) (Subcore "
-    },
-    {
       "key": "subcore_03.075_band_continuity.md::ba860a4c5c98",
       "snippet": "- **Canonical owner:** process, record contents, supervisory sequence, contestability chain, and the Standing-Record bridge are stated in [Subcore 8-B](subcore_"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::bbf1d5851ce6",
-      "snippet": "- **Data types:** Logs, measurements, and monitoring records that reach sentients are at least [**Type H**](subcore_04.070_data_types.md#124-type-h-historical-r"
+      "key": "subcore_03.075_band_continuity.md::bc09504fabf1",
+      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A). Depiction "
     },
     {
       "key": "subcore_03.075_band_continuity.md::cfbc361971f4",
       "snippet": "- **Owner floor:** implements [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, "
     },
     {
+      "key": "subcore_03.075_band_continuity.md::dec40143b2ad",
+      "snippet": "- **Data types:** Covered interaction-derived information is [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) where it concerns"
+    },
+    {
       "key": "subcore_03.075_band_continuity.md::e3a9db7100f6",
       "snippet": "- **Owner floor:** implements [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preco"
+    },
+    {
+      "key": "subcore_03.075_band_continuity.md::fcc8a60cdee0",
+      "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) where the"
     },
     {
       "key": "subcore_03.075_band_continuity.md::fe0cbea43b53",
@@ -1775,12 +1775,12 @@
       "snippet": "- Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecyc"
     },
     {
-      "key": "subcore_03.090_band_participation.md::7068441d2869",
-      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](subcore_04.070_data_types.md#125-type-i-identity-and-a"
-    },
-    {
       "key": "subcore_03.090_band_participation.md::88ed707ba169",
       "snippet": "- **Out of scope:** ordinary calendar time, informal \"years of life\" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The ["
+    },
+    {
+      "key": "subcore_03.090_band_participation.md::ac769ba73643",
+      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data)"
     },
     {
       "key": "subcore_03.090_band_participation.md::b356e13419a5",
@@ -1871,6 +1871,10 @@
       "snippet": "This must work for sentients as they are now, including those who cannot easily answer or get through a long process ([Chapter Two §3.1.5 Present Capability and"
     },
     {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::34c3b8599ccf",
+      "snippet": "- [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data und"
+    },
+    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::46592f0c4a7a",
       "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#127-type-s-safety-security-a"
     },
@@ -1885,10 +1889,6 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::66dfed1cd230",
       "snippet": "- that safety and health information can be used by sentients with different sensory, cognitive, and language needs, and reaches them when they are deciding, no"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::6f868ac4293d",
-      "snippet": "- [Subcore 4-A — **Type H**](subcore_04.070_data_types.md#124-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A) for experiential "
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::751662c4c735",
@@ -1907,8 +1907,8 @@
       "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §3.5]"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::bc97804fbf16",
-      "snippet": "- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-identity-and-attribution-data) (Subcore 4-A)"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::98a84e302ec6",
+      "snippet": "- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) for health, bio"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",

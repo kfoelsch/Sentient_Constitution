@@ -5843,7 +5843,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - depiction of a sentient in documentary, reporting, or comparable factual framing;
     - synthetic or generated depiction held out as authentic; and
     - voice and comparable identity-bearing modalities where a sentient remains reasonably identifiable.
-  - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#125-type-i-identity-and-attribution-data) (Subcore 4-A). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data).
+  - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data).
   - **Out of scope:**
     - non-identifiable generic imagery or anonymized depiction that cannot reasonably identify a sentient;
     - coincidental resemblance that is not presented as, and would not reasonably be taken to be, a particular sentient;
@@ -5976,7 +5976,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - experiential-data discipline under **Article IX-B** (*Experiential and Derived Data Rights*);
     - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational); and
     - [Creative Work Attribution](subcore_03.075_band_continuity.md#creative-work-attribution).
-  - **Data types:** Covered work is [**Type H**](subcore_04.070_data_types.md#124-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A) as participation- or interaction-derived data, and [**Type I**](subcore_04.070_data_types.md#125-type-i-identity-and-attribution-data) where it is identifiable to the sentient who produced it. Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
+  - **Data types:** Covered interaction-derived information is [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) where it concerns an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](subcore_04.070_data_types.md#124-type-h-non-personal-system-and-operational-history). Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) consent and attribution duties do not apply; or
     - ordinary operational aggregates that are not traced to specific sentients — for example:
@@ -6768,7 +6768,7 @@ See **Anti-Segmentation Principle**.
 - **Admission scope:** privacy matters that materially implicate more than one article-level locus in the members list, or where informational handling, internal-state protection, or surveillance-boundary analysis is materially interdependent. Outside that cluster's scope, individual definitions may operate alone.
 - **Scope:** where admission scope is met, the canonical O/M/A/C home for **Privacy (Informational)**, **Protected Internal-State Boundary**, **Identity Data Protection**, and **Surveillance Boundary**, and the peer-level joint-invocation home for distributed privacy coverage across Chapter Four articles under [§4.1 Joint Invocation and Satisfaction](core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
 - **Operational alignment:** data handling must align with **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*), which is the systems-layer rulebook for this cluster (see the [privacy paragraph](subcore_04.070_data_types.md#privacy-owner-link) in its purpose and scope).
-  - The restricted and non-accessible types name their privacy homes in the [Subcore 4-A privacy link](subcore_04.070_data_types.md#privacy-link): **Type H** and **Type I** for personal, relational, behavioral, likeness, and metadata information; **Type N** for internal states; **Type S** for protected-party data during justified investigations; and **Type Y** for a creator's private and shared works, whose protections carry into **Type W**, **Type U**, and **Type T**.
+  - The restricted and non-accessible types name their privacy homes in the [Subcore 4-A privacy link](subcore_04.070_data_types.md#privacy-link): **Type I** for personal, relational, behavioral, likeness, and metadata information, with **Type H** for non-personal system history; **Type N** for internal states; **Type S** for protected-party data during justified investigations; and **Type Y** for a creator's private and shared works, whose protections carry into **Type W**, **Type U**, and **Type T**.
   - Proportional safeguards apply to all [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data types, and personal content inside open or audit-accessible material keeps its protective type.
 - **Anti-bypass:** privacy analysis must not be separated across articles or definitions, or from internal-state-boundary or surveillance-boundary assessment, where that satisfies one standard while evading another materially implicated discipline (see [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)). No member's standard is loosened by importing a laxer standard from another member (same section, *No relaxation by read-across*).
 
@@ -6804,9 +6804,9 @@ See **Anti-Segmentation Principle**.
 
     against collection, inference, exposure, retention, transfer, or use that materially impairs dignity, agency, safety, consent, or Rights-Floor access without adequate authority and safeguards.
   - **Data types:** Each category above is typed under [Subcore 4-A §12](subcore_04.070_data_types.md#12-data-classifications) (*Data Classifications*). Where more than one type fits, the most protective governs ([Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*)):
-    - personal — **Type I** where it identifies a sentient; otherwise **Type H**;
-    - relational and metadata — **Type H**;
-    - experiential and behavioral — **Type H**; also **Type N** where it can reconstruct or infer internal states;
+    - personal — **Type I** where it concerns an identified or reasonably identifiable sentient;
+    - relational and metadata — **Type I** where personal; non-personal system history may be **Type H**;
+    - experiential and behavioral — **Type I** where personal; also **Type N** where it can reconstruct or infer internal states;
     - likeness — **Type I**;
     - internal-state-adjacent — **Type N**;
     - comparable — typed by functional effect under [Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*).
@@ -6902,7 +6902,7 @@ See **Anti-Segmentation Principle**.
 ##### Identity Data Protection
 
 - **What it is**
-  - **In scope:** The restriction on using identity and attribution data (**Type I**), and activity or relational records (**Type H**) once linked to an identity, to expose or reconstruct internal and cognitive data (**Type N**), including by inferring internal states from identity-linked signals.
+  - **In scope:** The restriction on using personal identity, attribution, activity, or relational information (**Type I**), or non-personal system history (**Type H**) in a way that links it to an identity, to expose or reconstruct internal and cognitive data (**Type N**), including by inferring internal states from identity-linked signals.
   - **Core constraint:** no system may use identity-linked data to infer internal states without **explicit consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
   - **Out of scope:** ordinary identity or credential use that does not link to, infer, or reconstruct Type N internal states.
 <a id="identity-data-protection-a"></a>
@@ -6929,7 +6929,7 @@ See **Anti-Segmentation Principle**.
     - privacy;
     - internal state; or
     - Rights-Floor access.
-  - **Data types:** Logs, measurements, and monitoring records that reach sentients are at least [**Type H**](subcore_04.070_data_types.md#124-type-h-historical-relational-transactional-and-participation-data) (Subcore 4-A); identity-linked monitoring is also [**Type I**](subcore_04.070_data_types.md#125-type-i-identity-and-attribution-data); monitoring that infers or reconstructs internal states is [**Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data). Security monitoring and investigation material is [**Type S**](subcore_04.070_data_types.md#127-type-s-safety-security-and-restricted-investigation-data) while restricted, and its personal components keep their **H**, **I**, or **N** type when that restriction ends. Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
+  - **Data types:** Logs, measurements, and monitoring information are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) where they concern an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](subcore_04.070_data_types.md#124-type-h-non-personal-system-and-operational-history); monitoring that infers or reconstructs internal states is [**Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data). Security monitoring and investigation material is [**Type S**](subcore_04.070_data_types.md#127-type-s-safety-security-and-restricted-investigation-data) while restricted, and its personal components keep their **I** or **N** type, and non-personal system history keeps its **H** type, when that restriction ends. Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
   - **Out of scope:**
     - ordinary measurement, security logging, or evidence gathering that does not chill, coerce, manipulate, expose, reconstruct, or control agency, privacy, or internal state; and
     - ordinary operational aggregates not traced to specific sentients, such as:

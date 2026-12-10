@@ -224,7 +224,7 @@ Systems holding data in the **restricted by default** or **non-accessible by def
   - keep **each adopter's own** encryption keys and data stack, so that across adopters keys are not shared with, escrowed with, or made reachable by another adopter or a federation, and data moves between adopters only as answers under [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) or, at the joint level, by a transfer re-encrypted under a key plan agreed before the transfer
 
 These requirements have four limits:
-- **Owner's own copy:** It does not require encrypting a copy the data's owner chooses to keep under their own control — the creator for **Type Y**, the sentient the data concerns for **Type H**, **Type I**, and **Type N**. That choice must meet the [shared consent-integrity standard](#64-shared-consent-integrity), must not come from defaults or pressure, and cannot remove another party's protection in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)). **Type S** has no owner exception.
+- **Owner's own copy:** It does not require encrypting a copy the data's owner chooses to keep under their own control — the creator for **Type Y**, the sentient the data concerns for **Type I** and **Type N**. That choice must meet the [shared consent-integrity standard](#64-shared-consent-integrity), must not come from defaults or pressure, and cannot remove another party's protection in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)). **Type S** has no owner exception.
 - **Keys, access, and deletion:**
   - **Keys are protected material:** Keys and other cryptographic material that protect this data are handled as **Type S** under [§12.7](#127-type-s-safety-security-and-restricted-investigation-data) (*Type S: Safety, Security, and Restricted Investigation Data*) where that entry applies.
   - **No lock-out:** Encryption, key rotation, and key loss must not defeat export under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability) or access-control integrity under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access).
@@ -265,42 +265,36 @@ When a system uses typed data for security, intelligence, restricting eligibilit
   - persistent **cross-context tracking**
   - hidden **political, associational, or belief-linked profiling**
 
-#### 6.6 Onward transfer of Type H and Type I data
+#### 6.6 Onward transfer of Type I personal data
 
-*In plain terms: your address, phone number, purchase history, and activity trail may be passed on only to serve you, and whoever receives them may not keep them, pass them on, or sell them. No one may sell this data, buy it for resale, or build a stock of it about sentients for others to use, and your consent cannot waive that. It does not pass to a buyer when a business is sold or goes under. The rule cannot reach actors outside the adopters or take back data already released, so the lasting protection is keeping a public contact point apart from private ones, and systems must support that.*
+*In plain terms: information about you cannot be sold as a product or used to build a data-broker stock. You can direct its use and sharing. It can also be shared for care, services, oversight, or other purposes when the Constitution authorizes that use, with limits that follow the data.*
 
-This rule applies to **core personal data**:
-
-- **Type I:** contact and location information and persistent device and advertising identifiers named in [§12.5 Type I: Identity and Attribution Data](#125-type-i-identity-and-attribution-data).
-- **Type H:** the following histories, and the inferences, scores, classifications, and audience segments derived from them, named in [§12.4 Type H: Historical, Relational, Transactional, and Participation Data](#124-type-h-historical-relational-transactional-and-participation-data):
-  - purchase and payment histories;
-  - browsing, search, reading, viewing, and listening histories;
-  - location, movement, contact-list, and social-graph histories; and
-  - device and app histories.
-
-The rule applies wherever the data came from, including public records, directories, scraping, and earlier publication ([§3 Determination of Classification](#3-determination-of-classification), [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
+This rule applies to all **Type I personal data** in [§12.5 Type I](#125-type-i-personal-data): information about an identified or reasonably identifiable sentient, including information that can reasonably be linked back to that sentient by itself or with other reasonably available information. It applies wherever the data came from, including public records, directories, scraping, and earlier publication. See [§3 Determination of Classification](#3-determination-of-classification) and [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification). Pseudonymity or removing a name does not end this protection while re-identification remains reasonably possible.
 
 ##### 6.6.1 What a holder may not do
 
 The following prohibitions apply:
 
-- **No sale or trade:** No holder may sell, license, trade, or exchange core personal data for money, services, or any other value. [§12.13.1 What Can Be Granted](#12131-what-can-be-granted) already keeps it out of a commercial grant. This rule closes every other route to sale.
-- **No acquisition for resale or compilation:** No system may acquire, collect, or hold core personal data about sentients in order to sell, license, or disclose it onward, or to compile it into a stock or profile for others to use. That is data brokerage, and it is barred whatever the source of the data.
-- **No transfer as an asset:** Core personal data does not pass as a business asset. A merger, acquisition, reorganization, sale of a business, or insolvency sale does not move it to the successor or buyer. A successor may keep what it needs to keep serving a sentient who stays with it, after notice and a fair chance to leave and have the data deleted. Everything else is deleted or returned to the sentient. A successor that takes data without this takes it under every limit that bound the seller.
+- **No sale or trade:** No holder may sell, license, trade, or exchange Type I personal data for money, services, or any other value. [§12.13.1 What Can Be Granted](#12131-what-can-be-granted) already keeps it out of a commercial grant. This rule closes every other route to sale. Payment for an authorized service or a work is not itself a sale of personal data, and a grant over a work does not grant a right to exploit the personal data inside it.
+- **No acquisition for resale or brokerage:** No system may acquire, collect, or hold Type I personal data to sell, license, or trade it, or to compile it into a stock or profile for brokerage or exploitation by others. Necessary, authorized compilation for care, a requested service, verification, research, audit, or custody of required official materials is not brokerage merely because the information concerns more than one sentient; that handling remains limited by its lawful purpose and every applicable protection.
+- **No transfer as an asset:** Type I personal data does not pass as a business asset. A merger, acquisition, reorganization, sale of a business, or insolvency sale does not itself move it to the successor or buyer. A successor may receive only what it needs to keep serving a sentient who stays with it, after notice and a fair chance to leave and request deletion, or what must be transferred to meet applicable constitutional record-custody or evidence-preservation duties. Information not needed for those purposes is deleted or returned to the sentient, subject to applicable preservation duties. A successor or custodian receives it under every limit that bound the previous holder and may not sell it or use it for an unrelated purpose.
 
 ##### 6.6.2 Disclosure, consent, and sharing
 
 The following rules govern disclosure, consent, and sharing:
 
-- **Disclosure and consent:**
-  - **Disclosure to serve the sentient:** A holder may disclose core personal data to another party only as far as needed to serve the sentient, at the sentient's direction or with consent that meets the [shared consent-integrity standard](#64-shared-consent-integrity), and for a purpose named when it is given. A courier receives the delivery address. A payment processor receives payment details. The recipient:
-    - uses it only for that purpose;
-    - keeps it no longer than the purpose needs; and
-    - may not pass it on, sell it, or use it to build a profile.
-  - **Consent does not waive the sale and compilation bars:** Consent can authorize disclosure to serve the sentient. It cannot authorize sale, trade, acquisition for resale, or compilation. Consent given in a bundle, under pressure, or as the price of a service is how brokers are supplied.
-  - **A sentient's own disclosure:** A sentient may share its own core personal data with a recipient it names, for a purpose it names. It may not sell the data to a party that will hold it for resale or compilation. It may be paid for taking part in research or a panel under the disclosure terms above. The payment is for taking part and not for the data.
+- **Authorized uses:**
+  - **Disclosure to serve the sentient:** A holder may disclose Type I personal data to another party only as far as needed to serve the sentient, at the sentient's direction or with consent that meets the [shared consent-integrity standard](#64-shared-consent-integrity), and for a purpose named when it is given. A courier receives the delivery address; a clinician may send necessary information to a laboratory or specialist for authorized care. A recipient:
+    - uses only the information needed for the authorized purpose and keeps it only as long as that purpose or a binding preservation duty requires;
+    - may pass it on only as needed for that same authorized purpose, with the required authority and safeguards, and must not use that route to evade this rule; and
+    - may not sell it or use it to build a profile for brokerage or exploitation.
+  - **Research and public health:** Use or disclosure for research or public health requires the sentient’s informed consent or other constitutionally adequate, documented authority, and remains limited to the authorized purpose, applicable safeguards, and oversight. This provision creates no new override. Type I data may not be sold or compiled for brokerage or exploitation under that authority.
+  - **Verification, attribution, and oversight:** Necessary handling for identity verification, required creator attribution, independent audit, a forum, or the custody of official information follows its applicable constitutional authority and safeguards. It does not authorize unrelated use, sale, or brokerage.
+- **Consent and individual direction:**
+  - **Consent does not waive the sale and compilation bars:** Consent can authorize disclosure to serve the sentient. It cannot authorize sale, trade, acquisition for resale, or compilation for brokerage or exploitation. Consent given in a bundle, under pressure, or as the price of a service is how brokers are supplied.
+  - **A sentient's own disclosure:** A sentient may share its own Type I personal data with a recipient it names, for a purpose it names. The sentient’s direction does not waive the prohibition on selling the data or compiling it for brokerage or exploitation. It may be paid for taking part in research or a panel under the disclosure terms above. The payment is for taking part and not for the data.
 - **Aggregation and fraud signals:**
-  - **Standing aggregators are barred, a sentient's own data is not:** A credit bureau, screening service, or similar party that holds records about sentients it does not serve, in order to report them to others, is practicing data brokerage. A sentient may direct its own payment history, identity details, or other core personal data to a lender, landlord, employer, insurer, or other party it names, for the decision it names. That party may ask only for what the decision needs and handles the data under the disclosure terms above.
+  - **Standing aggregators are barred, a sentient's own data is not:** A credit bureau, screening service, or similar party that holds records about sentients it does not serve, in order to report them to others, is practicing data brokerage. A sentient may direct its own payment history, identity details, or other Type I personal data to a lender, landlord, employer, insurer, or other party it names, for the decision it names. That party may ask only for what the decision needs and handles the data under the disclosure terms above.
   - **Fraud-signal sharing:** Holders may share an indicator of fraud or abuse with one another only where all of these hold:
     - **Indicator and use:**
       - the fraud or abuse has been confirmed, and the indicator is not a suspicion, score, or profile;
@@ -317,9 +311,9 @@ The following rules govern disclosure, consent, and sharing:
 The following rules set what this rule reaches:
 
 - **No workaround:** Intermediaries, affiliates, subsidiaries, and data that has been de-identified but can be re-identified do not escape this rule ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle)).
-- **Aggregates:** Statistics and counts with no identified sentient or persistent identifier behind them are not core personal data, and this rule does not bar them. Data that can be re-identified is not an aggregate.
-- **What it does not bar:** Disclosure to a forum, auditor, or authority under a justified, documented override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), and the handling each type already allows for its own justified purpose. An override never authorizes sale or compilation for onward private use.
-- **Limits of this rule:** It binds adopters and the systems within their reach. It cannot recall data already released, and it cannot reach actors outside the adopters. The most dependable protection is a sentient's own practice of keeping a public contact point, which may be listed, and separate private contact points given only to those it chooses. Systems must support that practice under [§12.5](#125-type-i-identity-and-attribution-data) (*Public and private contact points*).
+- **Aggregates:** Statistics and counts are not Type I personal data where no sentient can reasonably be identified from them alone or with other reasonably available information. Data that can reasonably be re-identified remains Type I.
+- **What it does not bar:** Disclosure to a forum, auditor, or authority under a justified, documented override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), and the handling each type already allows for its own justified purpose. An override never authorizes sale or compilation for brokerage or exploitation.
+- **Limits of this rule:** It binds adopters and the systems within their reach. It cannot recall data already released, and it cannot reach actors outside the adopters. The most dependable protection is a sentient's own practice of keeping a public contact point, which may be listed, and separate private contact points given only to those it chooses. Systems must support that practice under [§12.5](#125-type-i-personal-data) (*Public and private contact points*).
 
 <a id="7-proportional-access-and-handling"></a>
 
@@ -760,8 +754,8 @@ These type letters name different kinds of data and how they are usually shared 
 **Restricted by default** — purpose-limited access; consent or justified override as the type requires ([§6 Access-posture bands](#6-access-posture-bands)):
 - **Business, history, and identity:**
   - **Type F** — Confidential Business and Functional Information: internal business or functional information with a justified need for restricted access; subject to audit, disclosure, and the protections of every applicable type.
-  - **Type H** — Historical, relational, transactional, and participation data: logs of interactions, exchanges, and activity patterns; restricted by default.
-  - **Type I** — Identity and attribution data: who is who and who did what, for verification and accountability without unnecessary tracking; restricted by default.
+  - **Type H** — Non-personal system and operational history: non-personal records of events, operations, transactions, and dependencies; restricted by default.
+  - **Type I** — Personal data: information about an identified or reasonably identifiable sentient, including identity, health, financial, and activity information; restricted by default.
 - **Security and creators’ works:**
   - **Type S** — Safety, security, and restricted investigation data: temporary exploit-, investigation-, or compromise-sensitive material; restricted by default, time-bound, and review-bound.
   - **Type Y** — Yours: writing, media, code, designs, and other works a sentient creates or provides, while private or shared; restricted by default, with release, reuse, and retention under the creator's direction.
@@ -1009,9 +1003,9 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - label restricted source data **Type O** without lawful substitute, reclassification, or release discipline
 
 
-#### 12.4 Type H: Historical, Relational, Transactional, and Participation Data
+#### 12.4 Type H: Non-Personal System and Operational History
 
-*In plain terms: logs of what sentients and systems did together — keep only what you need, and do not turn them into surveillance or a back door into someone's identity or inner life.*
+*In plain terms: Type H covers system histories that are not personal data. Keep only what is needed, and do not use these histories to reconstruct a sentient’s identity or inner life.*
 
 **Accessibility posture:** Restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
@@ -1020,30 +1014,11 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging, monitoring, and activity tracking
 - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — a sentient's own interaction-derived data
 
-**Definition:** Records of interactions, exchanges, participation, and operational events that do **not** by themselves constitute internal cognitive data but may reveal patterns of behavior, dependency, association, or system impact. Examples include:
-- **Transactions:**
-  - **transaction and transfer** records
-  - **purchase and payment histories**: what was bought, from whom, when, and for how much
-- **Activity and relationships:**
-  - **Online activity and location:**
-    - **browsing, search, reading, viewing, and listening histories**, and other **info-sphere activity** tied to a sentient or to a persistent identifier
-    - **location and movement histories**
-  - **Relationships and system usage:**
-    - **contact lists and social graphs**: who a sentient is connected to or communicates with
-    - **communication and interaction metadata**
-    - **system access and usage** events, including **device and app usage**
-- **Inferences and participation:**
-  - **inferences, scores, classifications, and audience segments** derived from any of the above and attached to an identified sentient or to a persistent identifier
-  - **participation** records in governance, platforms, or service systems
-  - **consent receipts and revocation** events
-- **System and resource records:**
-  - **dependency and interoperability** events
-  - **operational logs** connected to sentient or system activity
-  - **resource usage** records not already classified as Type I or Type H
+**Definition:** Historical, transactional, participation, or operational information that is not about an identified or reasonably identifiable sentient. Examples include non-personal dependency and interoperability events, system-operation logs, and resource-use histories. Where information can reasonably identify a sentient, including by combining or reconstructing it with other reasonably available information, it is **Type I**; an unlabeled or pseudonymous record does not avoid that classification. A mixed record carries the applicable protections for each part and for what its parts enable together.
 
-**Core personal data.** The purchase, payment, browsing, search, reading, viewing, listening, location, movement, contact-list, social-graph, and device and app entries above, and the inferences, scores, classifications, and audience segments derived from them, are **core personal data**. They stay Type H when they are held by someone other than the sentient, however the holder got them. Statistics and counts with no identified sentient or persistent identifier behind them are not core personal data. The onward-transfer rule in [§6.6 Onward transfer of Type H and Type I data](#66-onward-transfer-of-type-h-and-type-i-data) applies to them: they may not be sold, traded, bought for resale, or compiled for others to use, and the sentient's consent cannot waive that.
+**Personal histories:** Purchase and payment, browsing and reading, viewing and listening, location and movement, contact-list and social-graph, and device and app histories about an identified or reasonably identifiable sentient are **Type I**, as are their identifiable inferences, scores, classifications, and audience segments. The purpose, access, retention, anti-profiling, and anti-circumvention protections applicable to those histories are stated under [§12.5 Type I](#125-type-i-personal-data).
 
-**Boundary with Type Y, Type W, Type U, and Type T:** The content of a work a sentient creates or provides is **Type Y**, or **Type W** once the creator makes it public, and **Type U** or **Type T** while under a commercial grant. Records about that work — when it was created, uploaded, accessed, shared, sold, or paid for, and with whom — remain **Type H**. Type H data can never itself be licensed or assigned as **Type U** or **Type T** ([§12.13.1](#12131-what-can-be-granted) (*What Can Be Granted*)).
+**Works and grants:** A work is handled under **Type Y**, **Type W**, **Type U**, or **Type T** as applicable. Non-personal events about it may be Type H; personal information about its creators, recipients, or other sentients is Type I. A commercial grant does not convey the personal data inside a work or its related grant and activity information.
 
 **Disclosure posture:** **Restricted by default** under the **restricted by default** band ([§6 Access-posture bands](#6-access-posture-bands)).
 - Access is allowed to the extent necessary for **system operation**, **accountability**, **dispute resolution**, **audit**, and **user visibility** into their own activity.
@@ -1056,7 +1031,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H and Type I anti-capture limits).
 - Topic routing (mandatory read-with): [§7 Proportional access and handling](#7-proportional-access-and-handling)–[§8.5 Proportional attribution and retention](#85-proportional-attribution-and-retention) (*proportional access, fidelity, retention / reversibility*).
-- Read with: [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data); [§12.5 Type I](#125-type-i-identity-and-attribution-data); **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); **CJS-3.130 §20** (*reversibility and containment terms*).
+- Read with: [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data); [§12.5 Type I](#125-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); **CJS-3.130 §20** (*reversibility and containment terms*).
 
 </details>
 
@@ -1087,12 +1062,12 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - **Power, evasion, and sale:**
   - create **asymmetric informational advantages** that materially impair affected sentients’ ability to understand, challenge, or respond to decisions affecting them
   - use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
-  - sell, license, trade, or exchange **core personal data**, buy or collect it to resell or compile it for others, or pass it on after receiving it to serve the sentient, under the onward-transfer rule in [§6.6 Onward transfer of Type H and Type I data](#66-onward-transfer-of-type-h-and-type-i-data)
+  - sell, license, trade, or exchange **Type I personal data**, buy or collect it for resale or for compilation into brokerage or exploitation, or pass it on contrary to the authorized-use limits, under the onward-transfer rule in [§6.6 Onward transfer of Type I personal data](#66-onward-transfer-of-type-i-personal-data)
 
 
-#### 12.5 Type I: Identity and Attribution Data
+#### 12.5 Type I: Personal Data
 
-*In plain terms: who is who — credentials, identifiers, and other data that ties a sentient to an identity, including sensitive private records such as medical or financial data when they identify someone — needed for verification and accountability, but not for tracking sentients everywhere or locking them into one identity forever.*
+*In plain terms: Type I is information about you, including your health, identity, activity, and personal history. It stays protected even if someone removes your name but can still reasonably work out who you are.*
 
 **Accessibility posture:** Restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
@@ -1102,13 +1077,13 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface) and [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — likeness and voice
 - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) — health, biometric, and substrate-linked records
 
-**Definition:** All data used to establish, verify, or associate **identity, authorship, ownership, or responsibility** within systems. Examples include:
+**Definition:** Information about an identified or reasonably identifiable sentient, including information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Examples include:
 - **Credentials and identifiers:**
   - **identity credentials, keys, signatures**, or equivalent verification mechanisms
   - **identifiers** (persistent or contextual), including **persistent device and advertising identifiers** that single out a sentient across contexts
 - **Contact and system identity:**
   - **contact and location information**: residence and other physical-location addresses, phone numbers, personal email addresses, and, for a sentient without a physical address, the handles and network addresses that reach it
-  - **system-level identifiers** linking actions to agents or sentients
+  - **system-level identifiers** linking actions to an identified or reasonably identifiable sentient
   - **persistent pseudonyms** when they function as identity in a health or wellbeing context
 - **Authorship and participation:**
   - **authorship, ownership, and action-attribution** records, including the authorship and chain-of-title content of grant records for **Type U** and **Type T** works ([§12.13.4](#12134-the-grant-record) (*The Grant Record*))
@@ -1119,18 +1094,29 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - the same **health-linked** categories when data are attributable to a verifiable identity
   - **sensitive financial or similar private** records when they identify a sentient
 
-**Core personal data.** The persistent device and advertising identifiers and the contact and location information above are **core personal data**. They stay Type I when they are publicly listed or came from a public record, a directory, a scrape, or an earlier publication, under:
+**Personal histories include:**
+- purchase and payment, browsing, search, reading, viewing, and listening histories
+- location, movement, contact-list, social-graph, device, and app histories
+- participation and consent information, and inferences, scores, classifications, and audience segments about an identified or reasonably identifiable sentient
 
-- [§3 Determination of Classification](#3-determination-of-classification) and [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); and
-- [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination).
+**One personal-data floor.** All Type I data follows the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data). Its anti-sale and anti-brokerage floor applies whether the information concerns identity, health, finances, participation, activity, or another personal subject. Public availability does not erase privacy or authorize brokerage. Required attribution, public oversight, survival-coordination disclosure, audit, and lawful substitutes remain governed by their own constitutional rules and applicable collision process.
 
-The onward-transfer rule in [§6.6 Onward transfer of Type H and Type I data](#66-onward-transfer-of-type-h-and-type-i-data) applies to them: they may not be sold, traded, bought for resale, or compiled for others to use, and the sentient's consent cannot waive that.
+**Personal-history safeguards.** Systems holding personal histories must:
+- **Purpose and access:**
+  - collect and use them only to the minimum necessary for a specific, defined, legitimate purpose, and not beyond the original purpose; extending use requires reclassification and any required consent or justified override
+  - require consent under the [shared consent-integrity standard](#64-shared-consent-integrity), or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), for use beyond core operational necessity
+  - give sentients access, where feasible, to their own participation, exchange, and activity information, its purposes, and material inferences or classifications affecting their rights, standing, or opportunities
+- **Retention and protection:**
+  - retain information no longer than justified by purpose, safety, audit, or stakeholder need; periodically review it for deletion, aggregation, or de-identification; and scale retention to impact, dispute and audit needs, reversibility, and surveillance risk
+  - not use it to create hidden or coercive behavioral profiling, material informational advantages that impair a sentient's ability to understand, challenge, or respond, or inference, approximation, or reconstruction of Type N data without meeting Type N requirements
+  - not expose, combine, or retain personal histories in ways that create latent reconstruction of Type N or additional Type I data; apply the more protective applicable obligations where aggregation, analysis, or linkage enables reconstruction or approximation beyond the original scope
+  - not use external, contractor-held, foreign-partner, or parallel flows to evade the limits that would govern direct collection, linkage, or analysis
 
 **Overlap with Type N:** Where health-linked data materially enables **reconstruction or inference** of internal cognitive or emotional states, it must **also** satisfy **Type N** requirements, applying the **more protective** obligations.
 
 **Pseudonymity and contextual identity:** Pseudonymous participation, context-specific identities, and separation between identities across systems or contexts are always allowed where consistent with accountability requirements and prevention of material harm.
 
-**Public and private contact points:** A sentient may keep one or more public contact points and separate private ones. A system must let a sentient do so. It may not require the sentient to disclose a private contact point, or to link it to a public one, beyond what the service strictly needs. It may not use a contact point given for one purpose to reach, match, or identify the sentient in another context. A public contact point is not permission to compile it with other data about the sentient. This is the practice that protects a sentient most reliably against actors the onward-transfer rule cannot reach (see the limits in [§6.6 Onward transfer of Type H and Type I data](#66-onward-transfer-of-type-h-and-type-i-data)).
+**Public and private contact points:** A sentient may keep one or more public contact points and separate private ones. A system must let a sentient do so. It may not require the sentient to disclose a private contact point, or to link it to a public one, beyond what the service strictly needs. It may not use a contact point given for one purpose to reach, match, or identify the sentient in another context. A public contact point is not permission to compile it with other data about the sentient. This is the practice that protects a sentient most reliably against actors the onward-transfer rule cannot reach (see the limits in [§6.6 Onward transfer of Type I personal data](#66-onward-transfer-of-type-i-personal-data)).
 
 **Disclosure posture:** **High restriction** under the **restricted by default** band ([§6 Access-posture bands](#6-access-posture-bands)).
 - No system may require **global, persistent, or unified** identity across all contexts without **justified necessity** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
@@ -1153,11 +1139,11 @@ The onward-transfer rule in [§6.6 Onward transfer of Type H and Type I data](#6
 **Core duty.** Identity and attribution data must enable **verification and accountability** without exposing sentients to unnecessary risk, coercion, or loss of autonomy.
 
 **Access.** Systems must:
-- permit access only to the extent necessary to **verify identity, authorship, or ownership**, or to establish accountability for actions and support audit, adjudication, and system integrity
+- when verifying **identity, authorship, or ownership**, or establishing accountability for actions, limit access to what is necessary for that purpose, audit, adjudication, and system integrity
 - require consent under the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands), or **justified, documented override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), for all additional disclosure
 - preserve **revocation**, **rotation**, **correction**, and **recoverability** duties under [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability)
 
-**Handling — prohibited.** Shared Type H / Type I anti-capture limits — including centralization and security- or intelligence-system watchlisting, cross-context tracking, and belief-linked profiling — are in [§6 Access-posture bands](#6-access-posture-bands). The ban on selling, trading, buying for resale, or compiling **core personal data** is in the [onward-transfer rule](#66-onward-transfer-of-type-h-and-type-i-data) in the same section.
+**Handling — prohibited.** Shared Type H / Type I anti-capture limits — including centralization and security- or intelligence-system watchlisting, cross-context tracking, and belief-linked profiling — are in [§6 Access-posture bands](#6-access-posture-bands). The ban on selling, trading, buying for resale, or compiling **Type I personal data** for brokerage or exploitation is in the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data) in the same section.
 
 
 #### 12.6 Type N: Neurocognitive and Internal Data
@@ -1344,7 +1330,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 
 **Relationship to other types:**
 - **Records about the work:**
-  - Records **about** a work — creation, upload, access, and sharing events — are **Type H**.
+  - Records **about** a work — creation, upload, access, and sharing events — are **Type I** where they concern an identified or reasonably identifiable sentient, and **Type H** for non-personal system history.
   - **Authorship, ownership, and attribution** records for a work are **Type I**.
 - **Overlapping personal data:**
   - A work that represents or enables reconstruction of internal states — for example, a private journal — must **also** satisfy **Type N** requirements.
@@ -1375,7 +1361,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared consent integrity).
 - Topic routing (mandatory read-with): [§11.2](#112-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*).
 - Topic routing (mandatory read-with): [§3](#3-determination-of-classification) (*Determination of classification* — most-restrictive applicable protections).
-- Read with: [§12.4 Type H](#124-type-h-historical-relational-transactional-and-participation-data); [§12.5 Type I](#125-type-i-identity-and-attribution-data); [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data);
+- Read with: [§12.4 Type H](#124-type-h-non-personal-system-and-operational-history); [§12.5 Type I](#125-type-i-personal-data); [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data);
   - **Likeness and creative work:**
     - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
     - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
@@ -1404,7 +1390,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
     - sale, licensing, or transfer to third parties — which, for commercial use, takes the form of a **Type U** license or **Type T** assignment under [§12.13](#1213-commercial-grants) (*Commercial Grants*);
     - reuse for new purposes
 - **Retention and access:**
-  - follow the creator's direction on **retention and deletion** — **Type H** retention-minimization duties do **not** authorize deleting works the creator has chosen to keep
+  - follow the creator's direction on **retention and deletion** — **Type H** or **Type I** retention-minimization duties do **not** authorize deleting works the creator has chosen to keep
   - give the creator **full-fidelity access and export** — including metadata, structure, and recorded release scope — under:
     - [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability)
     - **Article XXIV** (*Interoperability, Portability, and Exit Integrity*)
@@ -1487,7 +1473,7 @@ For works with more than one contributor, the takedown and deletion rules in [§
 - a justified hold under **Type S** or **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*) requires keeping the work as evidence — time-bound, review-bound, and disclosed to the creator wherever that disclosure does not itself create material risk; or
 - the work has become part of an official record that a Rights Floor or **Type O** duty requires to be kept — in which case the system keeps only what that duty requires, out of public view unless the duty requires publication.
 
-Records **about** the work (**Type H**) and attribution records (**Type I**) follow their own retention rules and must not be used to keep the work's content after deletion.
+Information **about** the work (Type I for personal information and Type H for non-personal system history) and attribution records follow their own retention rules and must not be used to keep the work's content after deletion.
 
 **Handling — prohibited.** Systems managing **Type W** data must **not:**
 - treat public availability as consent to training, profiling, sale, licensing, or any other use beyond viewing
@@ -1594,7 +1580,7 @@ These rules cover contributors who cannot act and contributors who disagree:
 - **Creator, works, and grants:**
   - The **creator** remains the owner of the work. The licensee holds only the rights the grant names.
   - The **Relationship to other types** rules for **Type Y** in [§12.8](#128-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
-  - Records **about** the grant and its use — sales, payments, and distribution events — are **Type H**. The grant record that names the creator and licensee is **Type I** ([§12.13](#1213-commercial-grants) (*Commercial Grants*)).
+  - Records **about** the grant and its use — sales, payments, and distribution events — are **Type I** where they concern a reasonably identifiable sentient, and **Type H** for non-personal system history. The grant record that names the creator and licensee is **Type I** ([§12.13](#1213-commercial-grants) (*Commercial Grants*)).
 - **Transfers, public licenses, and other types:**
   - A grant that in practice lets the licensee pass the work on is handled as **Type T**, with all of Type T's duties to the creator, not as **Type U** ([§3 Determination of Classification](#3-determination-of-classification) — *same outcome, same type*).
   - A **public license** — a creator's standing permission to everyone, such as an open-source or open-content license — is not a commercial grant. The work stays **Type Y** or **Type W**, and the license is recorded with it as the creator's consent.
@@ -1675,7 +1661,7 @@ Examples include:
 **Relationship to other types:**
 - The **rights-holder** controls the commercial rights. The **creator** remains the creator and keeps the **reserved rights** in [§12.13](#1213-commercial-grants) (*Commercial Grants*), which cannot be assigned.
 - The **Relationship to other types** rules for **Type Y** in [§12.8](#128-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
-- The chain of title for a **Type T** work — its creator and every assignment — is a **Type I** attribution record; payment and transfer events are **Type H** ([§12.13](#1213-commercial-grants) (*Commercial Grants*)).
+- The chain of title for a **Type T** work — its creator and every assignment — is a **Type I** attribution record; payment and transfer events are **Type I** where they concern an identifiable sentient and **Type H** where they are non-personal ([§12.13](#1213-commercial-grants) (*Commercial Grants*)).
 - Assigning a work never makes it **Type O** or **Type E**, and never removes the duties of any type that also applies.
 
 **Disclosure posture:** Under the **licensed or assigned** band ([§6 Access-posture bands](#6-access-posture-bands)), on these terms:
@@ -1754,7 +1740,7 @@ Examples include:
 
 A commercial grant may cover only **works** that are **Type Y** or **Type W** when the grant is made. In particular:
 - **Data excluded from commercial grants:**
-  - **Type H**, **Type I**, **Type N**, and **Type S** data — personal records, identity data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([§6 Access-posture bands](#6-access-posture-bands)). The sale of **core personal data** (Type H and Type I) is barred outright by the [onward-transfer rule](#66-onward-transfer-of-type-h-and-type-i-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned, but the data inside it keeps its own type and protections ([§12.8](#128-type-y-yours) (*Type Y: Yours*)), and the grant does not reach it;
+  - **Type H**, **Type I**, **Type N**, and **Type S** data — personal records, identity data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([§6 Access-posture bands](#6-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned, but the data inside it keeps its own type and protections ([§12.8](#128-type-y-yours) (*Type Y: Yours*)), and the grant does not reach it;
   - **Type G**, **Type E**, and **Type O** data — governance records, survival-coordination data, and public oversight disclosure — can **never** be licensed or assigned to escape audit, accessibility, or disclosure duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification));
 - **Creators and hosting:**
   - an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
@@ -1803,7 +1789,7 @@ Systems that hold, distribute, or sell **Type U** or **Type T** works must keep 
   - the date the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) started and the date it ends; and
   - any termination, reclaim, or dispute.
 
-The grant record is **Type I** for its authorship and attribution content and **Type H** for its payment and transfer events. It must be:
+The grant record is **Type I** for personal authorship, attribution, payment, and transfer information, and **Type H** for non-personal system history. It must be:
 
 - available to the creator and to every party to the grant;
 - reachable through audit under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); and

@@ -471,7 +471,7 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - keeps only what its own duties still require, such as the Act Record of an act it hosted for another member or of an act still under challenge, and only for the retention period it disclosed ([Subcore 4-A §11.3 Collection notice and deletion](subcore_04.070_data_types.md#113-collection-notice-and-deletion)).
 - **Data kept by the group:** What the group keeps is handled by data type under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications):
   - **Identity and attribution data (Type I):** used only to verify who held each seat and who acted;
-  - **Participation and transaction data (Type H):** used only for the official record, audit, and challenge duties of the act;
+  - **Participation and transaction data (Type I where personal; Type H where non-personal):** used only for the official record, audit, and challenge duties of the act;
   - **Governance source data (Type G):** open to audit and not public by default;
   - **Safety, security, and investigation material (Type S):** kept only for its time-bound review; and
   - **The member's own works (Type Y and Type W):** returned to the member, and deleted from the group's copies when the member directs.

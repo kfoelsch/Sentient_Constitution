@@ -4,7 +4,7 @@
 
 ## 1. Objective and recommendation
 
-Give personal information one consistent classification and a common protection against data brokerage, while preserving legitimate care, sentient-directed sharing, verification, audit, required records, and constitutionally authorized uses. The current distinction is hard to follow: selected Type H histories and selected Type I identifiers are core personal data under [Subcore 4-A §6.6](../../subcore_04.070_data_types.md#66-onward-transfer-of-type-h-and-type-i-data), while identifiable medical data is Type I but is not in that list.
+Give personal information one consistent classification and a common protection against data brokerage, while preserving legitimate care, sentient-directed sharing, verification, audit, required records, and constitutionally authorized uses. The current distinction is hard to follow: selected Type H histories and selected Type I identifiers are core personal data under [Subcore 4-A §6.6](../../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data), while identifiable medical data is Type I but is not in that list.
 
 **Recommended design for decision:** keep the existing twelve letters and make Type I the personal-data type. Narrow Type H to non-personal historical and operational information. Apply one Type I anti-sale and anti-brokerage floor to all Type I information; make authorized disclosure, custody, and continuity routes explicit. Other types remain applicable to the same information where their conditions are met. Twelve is a proposed design, not a proven minimum: whether work-release and grant states need separate types is outside this move.
 

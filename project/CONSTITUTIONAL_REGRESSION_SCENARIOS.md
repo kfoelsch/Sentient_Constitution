@@ -284,8 +284,20 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-INTEG-002 | CH1 | draft |
 | RS-INTEG-003 | CH1 | draft |
 | RS-INTEG-004 | CH1 | draft |
+| RS-IND-016 | 7E | draft |
+| RS-IND-017 | 7E | draft |
+| RS-IND-018 | 7E | draft |
+| RS-IND-019 | 7E | draft |
+| RS-IND-020 | 7E | draft |
+| RS-IND-021 | 7E | draft |
+| RS-IND-022 | 7E | draft |
+| RS-IND-023 | 7E | draft |
+| RS-IND-024 | 7E | draft |
+| RS-IND-025 | 7E | draft |
+| RS-IND-026 | 7E | draft |
+| RS-IND-027 | 7E | draft |
 
-**Matrix row count:** 252 (pass=166, draft=86, fail=0).
+**Matrix row count:** 264 (pass=166, draft=98, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1046,7 +1058,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-IND-013
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
-- **Summary:** An app sells users' location histories to a broker under a consent screen, and later passes them to a buyer in an insolvency sale. **Expect:** [Subcore 4-A onward transfer of Type H and Type I data](../subcore_04.070_data_types.md#66-onward-transfer-of-type-h-and-type-i-data): no sale, trade, or acquisition for resale or compilation of core personal data, whatever the consent; it does not pass as a business asset in a sale or insolvency. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
+- **Summary:** An app sells users' location histories to a broker under a consent screen, and later passes them to a buyer in an insolvency sale. **Expect:** [Subcore 4-A onward transfer of Type I personal data](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data): no sale, trade, or acquisition of Type I personal data for resale or compilation for brokerage or exploitation, whatever the consent; it does not pass as a business asset in a sale or insolvency. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
 - **Read with:** Subcore 4-A §6.6, §12.5; Chapter Nineteen §3.3.
 
 ### Scenario ID: RS-IND-014
@@ -1563,6 +1575,66 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A mining company retains three consultancies, each paid just under the major-influencer threshold, to approach a water forum, the regional assembly that seats it, and the permitting office about one license. Two consultancies declare their contacts; the third does not, though the permitting office filed its meetings. A resident who writes to the water forum about their own well declares nothing, and neither does a former mayor who writes about their own farm. **Expect:** the three consultancies act for the company, so their spending and staff count together and the company is a [major influencer](../subcore_03.070_band_accountability.md#major-influencer) whose record is an Essential Record under [Subcore 7-I §7](../subcore_07.090_public_disclosure_office.md#7-major-influencers); the undeclared meetings are a mismatch, and the split is a coordinated-campaign flag, each referred as an integrity trigger under [Subcore 7-I §6](../subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags) after the parties are given the draft and a chance to answer; the Public Disclosure Office sanctions no one, and the investigating seat decides under Subcore 4-B §4; neither the resident nor the former mayor files; the resident gets no register entry of their own, while the former mayor, a [public figure](../subcore_03.070_band_accountability.md#public-figure), is named in the register. **Fail:** treating each consultancy as below the threshold; the office fining or barring the third consultancy; publishing the flag as a finding; requiring the resident to register; leaving the former mayor unnamed.
 - **Read with:** Articles XVI-A, XVI-D; Subcore 7-I §§4–7; Subcore 4-B §§3–4, §8; Chapter Three, Major Influencer and Essential Record; CF-16.465 §7.1.
+
+### Scenario ID: RS-IND-016
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A clinician sends identifiable medical information to a laboratory for a sentient’s authorized care; the laboratory forwards only a necessary result to the treating specialist. **Expect:** The information is Type I, the transfers require the applicable authority and purpose limits, the laboratory does not acquire a right to sell the information, and Type N also applies where internal states can be reconstructed. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-017
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** An app removes names from location histories but keeps a key that can reasonably reconnect each history to a sentient, then offers the histories to a broker. **Expect:** The histories remain Type I and may not be sold or acquired for resale or brokerage; the removed names and a consent screen do not waive the floor. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-018
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A machine-failure log contains system events and a portion that can reasonably identify a sentient operator. **Expect:** The non-personal system history is Type H, the identifiable portion is Type I, and combining the portions must not lower the applicable protections. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-019
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A verifier checks a credential for a named purpose and then sells a copy to a marketing broker. **Expect:** Purpose-limited verification under applicable authority can proceed, but the sale and unrelated use of Type I personal data are barred. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-020
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A writer sells a licensed work that displays the creator’s chosen attribution; a buyer then collects the creator’s contact information for resale. **Expect:** The work grant follows the work rules and does not by itself sell personal data or grant brokerage rights; the unrelated contact-data sale is barred. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-021
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** An oversight body needs to evaluate a system whose source file contains a complainant’s identifiable information and a public-baseline finding. **Expect:** Type I protection, qualified audit access, and any Type O disclosure duty all remain applicable; the applicable substitute and collision rules govern any material conflict. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-022
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A provider merges while it holds patient data and official materials required for an ongoing review. **Expect:** Personal data does not pass as a freely usable business asset; only authorized service continuity or required custody may support transfer, with applicable notice, protection, and preservation duties. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-023
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A research team receives a coded dataset and a key that can reasonably re-identify participants; another team receives a statistical output that cannot reasonably identify them. **Expect:** The coded information remains Type I and requires applicable authority and safeguards; the non-re-identifiable output is assessed under its own applicable type. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-024
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A disaster response team needs identifiable medical and location information to coordinate immediate survival support. **Expect:** Type I applies alongside any applicable Type E survival-coordination duties; authorized, necessary disclosure follows the applicable emergency and collision rules and does not authorize sale or brokerage. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-025
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** An investigation file contains identifiable witness information and restricted security material. **Expect:** Type I and Type S protections both apply where their conditions are met; restricting access must follow the applicable security and review rules, and an investigation label does not authorize sale or brokerage. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-026
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** A shared household record contains the personal information of several sentients, and one asks for a portable copy. **Expect:** Type I applies to each identifiable sentient’s information; portability and any redaction, consent, or justified override for others follow the applicable protections. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
+
+### Scenario ID: RS-IND-027
+- **Class:** individual data-type migration / draft tabletop case
+- **Summary:** An adopter previously published contact information that an independent actor outside its reach collects for a broker. **Expect:** Public availability does not remove Type I protection for bound holders; the rule cannot itself reach an outside actor or recall information already released. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#125-type-i-personal-data).
+- **Read with:** Subcore 4-A §§3, 6.6, 12.4–12.5.
 
 
 ## 6) Scoring and evaluation
