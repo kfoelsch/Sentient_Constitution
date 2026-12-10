@@ -110,7 +110,7 @@ On that base, three processes carry most of the weight:
 What "pre-release" means
 
 - Edition SC-Corpus-2026.11.25. Section links may change in later cuts.
-- The core text (the Preamble and Chapters One through Thirty-One, with
+- The core text (the Preamble and Chapters One through Twenty-Four, with
   their subcore files) is the binding source and the most complete part.
 - The operational text around it (companion implementation files,
   steward doors, adoption kits) is still a work in progress. If they
@@ -122,13 +122,13 @@ What it is not
 - It is not law. It binds no one who has not adopted it.
 - Reading it, forking it, or saying "we follow it" is not adoption.
   Adoption happens only when a body that can bind its own systems
-  records a formal adoption document under Chapter Twenty-Nine.
+  records a formal adoption document under Chapter Twenty-Two.
 - It does not supersede local, national, or international law.
   Adoption binds only the adopting body, and only as far as that
   body already has lawful authority to bind itself. Where the
   Constitution is used inside an existing legal framework, its
   processes and participation must stay consistent with that
-  framework. (Chapter Thirty)
+  framework. (Chapter Twenty-Three)
 - It does not bind vendors, platforms, or anyone else who did not
   agree to it.
 
@@ -144,7 +144,7 @@ them now than after anyone adopts this.
   makes many real, separate sentients and looks after them for a
   year has made that many voters. We think that is the right answer
   and we expect it to be challenged. (Chapter Three, "Sentient";
-  Chapter Twenty-Seven §6.1)
+  Chapter Twenty §6.1)
 - Pausing and correcting AI that may be sentient. A harmful system
   can always be stopped, and a claim of sentience does not keep it
   running. A full stop of a possibly sentient system is treated like
@@ -199,7 +199,7 @@ Any shorter version must still say **pre-release**, **not adoption**, **does not
 | Say | Do not say |
 |---|---|
 | **Pre-release.** Edition `SC-Corpus-2026.11.25`; section links may change. | “This is the launch.” “This is the publication cut.” |
-| **Model constitution.** It may guide now. It binds a body only after that body records a Chapter Twenty-Nine adoption document ([Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)). | “We launched it as law.” “Our org / city / protocol has adopted it” — unless that adoption document exists. |
+| **Model constitution.** It may guide now. It binds a body only after that body records a Chapter Twenty-Two adoption document ([Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)). | “We launched it as law.” “Our org / city / protocol has adopted it” — unless that adoption document exists. |
 | **Does not supersede applicable law.** Publication is not a claim of supremacy over local, national, or international law. Adoption binds only the adopting body, within its lawful authority and recorded scope ([Chapter Twenty-Three §7](../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). Where used inside an external legal framework, processes and participation must stay consistent with that framework. | “This Constitution now overrides city / national / treaty law.” “Using it as an operations guide displaces our regulator.” |
 | **Core text controls.** If an operational file and a numbered `core_*` file disagree, the `core_*` file wins. Companion files spell out how to carry out what the core already requires; they may not change what those terms mean, shrink those duties, or invent a second set of rights ([Chapter Twenty-Four](../../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)). | “The whole corpus is ready to implement.” “The companion files are unofficial.” |
 | **Operations-guide use** is the near-term invitation ([FIT §2](FIT_SITUATIONS.md#2-two-modes)). Attach the [non-adoption banner](FIRST_ADOPTER_KIT.md#6-non-adoption-banner) to any shared file that is not a completed adoption document. | “We follow it” as a marketing line ([FIT §5](FIT_SITUATIONS.md#5-honest-non-fits)). |
@@ -293,6 +293,6 @@ If `docs/index.md` and `README.md` diverge, **`README.md` wins**.
 | 2026-11-16 | v0.9 | "Open questions" gains two entries (custodian decision: "implement your suggestions"): pausing and correcting AI that may be sentient (the unsettled part is whether safety work that changes a possibly sentient system may continue while its status is disputed), and records that follow no one versus records that must not be escaped (cross-adopter lookup of standing effects). §2 row cites updated. No entry for comprehensibility: the "Why it is this thorough" paragraph covers it. Still not adoption; still does not drop **pre-release**. |
 | 2026-11-18 | v0.10 | The copy gains a second pointer under "Start": the whole Constitution in brief, a new section of the big-picture overview with one short entry per chapter after the Preamble (custodian decision: a non-binding short entry text, built into the existing entry paths, not duplicating the Preamble). Still not adoption; still does not drop **pre-release**. |
 | 2026-11-18 | v0.11 | The "pausing and correcting AI" open question no longer calls reversible change unsettled: while status is disputed, change needs the entity's consent or a forum safety order with its prior state preserved (custodian decision, Article VI-B *Change while status is contested*). Still not adoption; still does not drop **pre-release**. |
-| 2026-11-18 | v0.12 | The contestability line now cites Chapters Twenty-One and Twenty-Two: the forum chapter's second part became its own Chapter Twenty-Two, and a new Chapter Twenty-Four (special enforcement) was added, so the core now runs to Chapter Thirty (custodian decision). Still not adoption; still does not drop **pre-release**. |
+| 2026-11-18 | v0.12 | The contestability line now cites Chapters Twenty-One and Twenty-Two: the forum chapter's second part became its own Chapter Twenty-Two, and a new Chapter Twenty-Four (special enforcement) was added, so the core now runs to Chapter Twenty-Three (custodian decision). Still not adoption; still does not drop **pre-release**. |
 | 2026-11-18 | v0.13 | The "records that follow no one" open question now names the lock floor (custodian decision, 673rd move): any adopter's gatekeeper may ask any adopter with a published Adoption Charter or Adoption Transition Record whether a lock applies to its own gated pathway, whatever the level of trust; slots, contribution and everything else still follow the levels of trust. Still not adoption; still does not drop **pre-release**. |
-| 2026-11-23 | v0.14 | A new Chapter Twenty-Three (assemblies) now follows the forum chapters, so the core runs to Chapter Thirty-One and every chapter after Chapter Twenty-Two moves up by one (custodian decision). Still not adoption; still does not drop **pre-release**. |
+| 2026-11-23 | v0.14 | A new Chapter Twenty-Three (assemblies) now follows the forum chapters, so the core runs to Chapter Twenty-Four and every chapter after Chapter Twenty-Two moves up by one (custodian decision). Still not adoption; still does not drop **pre-release**. |

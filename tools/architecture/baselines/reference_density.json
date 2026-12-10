@@ -587,10 +587,6 @@
       "snippet": "Read **CI-16.205** (*Procedure integrity, contestability, and secondary review*), **CI-8.210** (*Classification-linked institutional obligations*), **CI-16.210*"
     },
     {
-      "key": "corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md::02fa2d83eee4",
-      "snippet": "- [**Article I-A**](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecologic"
-    },
-    {
       "key": "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::b2f7bd82b6df",
       "snippet": "- **claim-record format** — the standard record layout for proportionality analysis under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity "
     },
@@ -603,16 +599,8 @@
       "snippet": "- **CI-4.270 §7** — ombuds, escalation, and technical forum referral: dispute review, **CI-16.210** (*Cross-institution coordination and escalation*) escalation"
     },
     {
-      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::0b6731dfbb15",
-      "snippet": "Apply **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) **Property-custody and incentive-separation control chain** for the shared f"
-    },
-    {
       "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::1c5f721304ae",
       "snippet": "**Anti-pretext safeguards:** Institutions must maintain safeguards against **discriminatory**, **pretextual**, or **selective** enforcement under **Articles VI-"
-    },
-    {
-      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::44633cf92dca",
-      "snippet": "**Constitutional home:** **Chapter Four**, **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), with **Article XXXIII-B** (*Adoption Transition"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::08ee1230b35d",
@@ -717,10 +705,6 @@
     {
       "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::67cbe221732a",
       "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*Syst"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::a6770d6a024b",
-      "snippet": "Where retention itself creates a documented Safety risk, the compatible measure is sealed custody under independent control (**CS-4.350 §8** (*Preservation duri"
     },
     {
       "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::db28a68923b3",
@@ -1143,10 +1127,6 @@
       "snippet": "Class scaling stays in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) and **CS-20.305 — Critical system stewards"
     },
     {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::0c2adf907a57",
-      "snippet": "Procedural emergency controls, conflict resolution, proportionality, continuation burden, and review of restrictions and emergency measures remain governed by ["
-    },
-    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::0ce1d96ef8dd",
       "snippet": "Normative recovery floors — detection, containment, safe-failure preference, non-masking, Rights-Floor continuity, autonomy scaling, and root-cause closure — ar"
     },
@@ -1231,8 +1211,8 @@
       "snippet": "The prohibition on claiming reduced lifecycle or sandbox obligations while exerting undisclosed or material external impact, and the consequence chain under **A"
     },
     {
-      "key": "corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md::6a22262f8b19",
-      "snippet": "It implements Sentient Constitution Chapter Four, **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) for phased adoption and **Article XXXIII-"
+      "key": "corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md::356779859b67",
+      "snippet": "- continuity requirements linked to **Articles XXII** (*Info-Sphere Integrity*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::287fea205980",

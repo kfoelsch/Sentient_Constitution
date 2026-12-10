@@ -16,7 +16,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Chapter Twenty-Six and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Subcore 19-A and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Subcore 19-A says what a sentient is owed when money is taken or force is used. This file sets out, step by step, how that is done, so that it is done the same way everywhere.*
 

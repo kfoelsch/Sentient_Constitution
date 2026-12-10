@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-A**. It was added on 2026-11-23 and holds detail that was in Chapter Twenty-Eight §3, §4, §6, and §7 until then.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-A**. It was added on 2026-11-23 and holds detail that was in Chapter Twenty-One §3, §4, §6, and §7 until then.
 >
 > **Upstream:** [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), which keeps the non-regression floor, Substantive Test 1, and the anti-evasion clause whole, and one line for each rule in this file.
 > **Downstream:** [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (*Procedural Tests 2 to 4, provisional effect, and invalid-change handling*).
@@ -22,7 +22,7 @@
 
 **Purpose:** Subcore 21-A makes sure that the question whether a change weakens a protection is answered in public, by a forum, on stated rules, and never by the label a proposer or an affected body puts on the change.
 
-**Role:** Subcore 21-A is the constitutional owner of **how a non-regression determination is made**: how a change that helps one class and costs another is judged, who decides whether a change fails Substantive Test 1, when replacing a mechanism or correcting a protection is not a weakening, the protective steps available while a change is in doubt, and the work Chapter Twenty-Eight leaves to other chapters. [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) keeps the floor, the test, and the anti-evasion clause, and states each rule here in one line.
+**Role:** Subcore 21-A is the constitutional owner of **how a non-regression determination is made**: how a change that helps one class and costs another is judged, who decides whether a change fails Substantive Test 1, when replacing a mechanism or correcting a protection is not a weakening, the protective steps available while a change is in doubt, and the work Chapter Twenty-One leaves to other chapters. [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) keeps the floor, the test, and the anti-evasion clause, and states each rule here in one line.
 
 **Out of scope:** This file does not add to what counts as a protection, which stays with Chapter Twenty-One §3 (*Non-Regression Floor*) and §4 (*Substantive Test 1 — Substantive Non-Regression Validity*), and it does not set the procedure for proposing or ratifying a change, which stays with Chapter Twenty-Two.
 
@@ -113,7 +113,7 @@ While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000
 
 *In plain terms: Chapter Twenty-One does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, and Chapter Fourteen only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
 
-Under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation), Chapter Twenty-Eight and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
+Under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation), Chapter Twenty-One and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
 - **Final offense classification:**
   - Chapter Ten for the Violation Axis slot; and
   - Chapter Fourteen for the anti-constitutional-misconduct designation;
@@ -140,7 +140,7 @@ Future additions that touch offense-flavored, sanction-flavored, or classificati
 > - **general contribution and violation measurement** (Contribution Axis / Violation Axis) — **Subcore 10-D** in [Subcore 10-D — subcore_10.040_standing_measurement.md](subcore_10.040_standing_measurement.md); **standing effects and integration** — [Subcore 10-F — subcore_10.060_standing_integration.md](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
 > - **numeric Contribution and Violation Axis slots** — the **Subcore 10-D §8 unified scale**, with separate Standing Records and Violation slots controlled only by verified impact; and the corresponding **anti-constitutional-misconduct designation (ACMD)** for a qualifying Violation Axis slot 7, 8, or 9 — **Chapter Fourteen** in [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
 > - **forum-operational workflow and adjudicative procedure** — **Chapter Sixteen** and [corpus_forum.md](corpus_forum.md);
-> - **procedural and custody validity** for amendment, ratification, and adoption — **Chapter Twenty-Nine** in [`core_22.000_amendment_ratification.md`](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity); and
+> - **procedural and custody validity** for amendment, ratification, and adoption — **Chapter Twenty-Two** in [`core_22.000_amendment_ratification.md`](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity); and
 > - **detailed institutional procedure, staffing mechanics, and cross-implementation joint structural integration** for review execution — designated implementation text and owner chapters named in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 >
 > Owner layers must not be read as relocating constitutional validity standards out of **Chapters Twenty-One and Twenty-Two**, Contribution Axis / Violation Axis measurement authority out of the **Chapter Ten §8 unified scale**, or ACMD authority out of **Chapter Fourteen**. Chapter Fourteen does not assign the numeric slot. For a non-operative architecture walkthrough, see [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md).

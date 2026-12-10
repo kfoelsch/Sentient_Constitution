@@ -53,7 +53,7 @@ The main interface and drafting homes are **CJS-0.110** (*Scope, purpose, and bo
 >
 > **Compatibility entrypoint:** this root file is the stable navigation wrapper for the joint-structure implementation file. Substantive CJS text lives in the `corpus_joint_structure/` subfiles. Broad references to `corpus_joint_structure.md` continue to mean the joint-structure implementation file as a whole.
 >
-> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_joint_structure.md` is incorporated under Sentient Constitution Chapter Thirty-One. This wrapper is an index.
+> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_joint_structure.md` is incorporated under Sentient Constitution Chapter Twenty-Four. This wrapper is an index.
 
 </details>
 

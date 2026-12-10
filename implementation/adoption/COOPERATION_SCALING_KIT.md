@@ -22,7 +22,7 @@
 
 <br>
 
-This page is the process-support home for scaling low-count cooperation toward a Chapter Twenty-Nine adoption document.
+This page is the process-support home for scaling low-count cooperation toward a Chapter Twenty-Two adoption document.
 
 *In plain terms: more parties can share this edition as an operations guide, and they get named cliffs before anyone claims adoption — not a new constitutional status, and not CS-4.350 phase names for network growth.*
 
@@ -31,7 +31,7 @@ This page is the process-support home for scaling low-count cooperation toward a
 
 *In plain terms: this page names the three scaling axes, an n-party sitting, handoff gates, and a joining-rule template that is not live §10.3 rules.*
 
-This page scales low-count operations-guide cooperation toward a real Chapter Twenty-Nine adoption document without inventing a new adoption status. It names the three scaling axes, gives an *n*-party sitting protocol, states handoff gates (cliffs, not a ramp), and ships a **labeled-not-live** [§12.3](../../core_22.000_amendment_ratification.md#123-joining-by-additional-parties) joining-rule template.
+This page scales low-count operations-guide cooperation toward a real Chapter Twenty-Two adoption document without inventing a new adoption status. It names the three scaling axes, gives an *n*-party sitting protocol, states handoff gates (cliffs, not a ramp), and ships a **labeled-not-live** [§12.3](../../core_22.000_amendment_ratification.md#123-joining-by-additional-parties) joining-rule template.
 
 This page, the *n*-party protocol, the handoff gates, and the joining-rule template **cannot narrow core text**. A filled template that diverges from [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) or [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) is not a compliance path.
 
@@ -39,7 +39,7 @@ This page, the *n*-party protocol, the handoff gates, and the joining-rule templ
 
 ## 0. What this is not
 
-This page is **not** [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope). CS-4.350 sequences migration **after** a recorded Chapter Twenty-Nine adoption document. Two-party sitting and the first adoption document fill-in remain in [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md). For more than two parties, start here; do not open a second self-application sitting type. Founding an institution: [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). A Chapter Three Institutional Charter is not this kit’s joining-rule template and not CS-4.350 phase entry. Founding a forum family: [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). A CF-16.405 §4 map is not this kit’s joining-rule template.
+This page is **not** [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope). CS-4.350 sequences migration **after** a recorded Chapter Twenty-Two adoption document. Two-party sitting and the first adoption document fill-in remain in [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md). For more than two parties, start here; do not open a second self-application sitting type. Founding an institution: [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). A Chapter Three Institutional Charter is not this kit’s joining-rule template and not CS-4.350 phase entry. Founding a forum family: [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). A CF-16.405 §4 map is not this kit’s joining-rule template.
 
 This kit does **not**:
 
@@ -75,7 +75,7 @@ own-conduct declarations if Yes or Mixed (still not adoption)
         ↓
          handoff gates (section 4) — fail any cliff → stay here
                     ↓ pass
-     qualifying body records a Chapter Twenty-Nine adoption document
+     qualifying body records a Chapter Twenty-Two adoption document
                     ↓
      CS-4.350 phases for the systems under that adoption document
      (not a metaphor for “more parties joined”)
@@ -98,9 +98,9 @@ Relatively objective questions: is this Constitution a net-positive cooperation 
 Dated, edition-pinned own-conduct commitment (outputs, refusals, logging, escalation).
 
 <a id="23-chapter-nineteen-adoption-document"></a>
-### 2.3 Chapter Twenty-Nine adoption document
+### 2.3 Chapter Twenty-Two adoption document
 
-A **qualifying adopter** records deliberate, documented, auditable adoption under [§12.1–§12.2](../../core_22.000_amendment_ratification.md#121-deliberate-adoption), with Chapter Thirty-One custody.
+A **qualifying adopter** records deliberate, documented, auditable adoption under [§12.1–§12.2](../../core_22.000_amendment_ratification.md#121-deliberate-adoption), with Chapter Twenty-Four custody.
 
 ---
 
@@ -123,7 +123,7 @@ Do not invent a multi-party forum as ceremony. Do not staff a forum family from 
 
 ## 4. Handoff gates (cliffs, not a slope)
 
-Advancement toward a Chapter Twenty-Nine adoption document must **not** rest on elapsed time, convenience, or headcount alone. That is the same discipline [Article XXXIII-A](../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) already uses for phase gates. Party count is not a legitimacy mechanism.
+Advancement toward a Chapter Twenty-Two adoption document must **not** rest on elapsed time, convenience, or headcount alone. That is the same discipline [Article XXXIII-A](../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) already uses for phase gates. Party count is not a legitimacy mechanism.
 
 **Constitutional Tetrad.** Participation upgrades when more sentients are affected. Oversight stays independent of the cooperating crew. Accountability still needs a body that can bind systems. Timeliness uses these gates, not “we have cooperated long enough.”
 
@@ -142,7 +142,7 @@ HANDOFF CHECK (complete before claiming an adoption document)
 [ ] Independent review is not solely the cooperating parties.
 [ ] A qualifying body can bind the systems named in scope.
 [ ] Remedy capacity is practical, not paper-only.
-[ ] If affected sentients expanded past this crew, a Chapter Twenty-Seven §3.1
+[ ] If affected sentients expanded past this crew, a Chapter Twenty §3.1
     legitimacy mechanism is published (polity: also §10.1 participation check).
 [ ] Nobody is treating standing scores, certification, or LEQU as who-counts.
 [ ] This is §10.1–§10.2, not §10.3 joining.
@@ -163,8 +163,8 @@ If any box is unchecked, stop. Operations-guide + declarations only.
 ```text
 NOT-LIVE BANNER
 This block is a process-support template.
-It is not published joining rules under Chapter Twenty-Nine §12.3.
-It is not a Chapter Twenty-Nine adoption document.
+It is not published joining rules under Chapter Twenty-Two §12.3.
+It is not a Chapter Twenty-Two adoption document.
 First adopters use §10.1–§10.2, not this block.
 
 JOINING-RULE SET (complete only after a recorded §10.1–§10.2 adoption document)
@@ -176,13 +176,13 @@ Effective date of these rules:
 Who may apply to join (qualifying-adopter classes):
 Assent record required (who, how, where it lives):
 Independent review path that is not solely the publishing adopter
-    or the applicant (Chapter Twenty-One §6; Chapter Twenty-Nine Procedural Test 4):
+    or the applicant (Chapter Twenty-One §6; Chapter Twenty-Two Procedural Test 4):
 
-Non-regression (Chapter Twenty-Eight): joining must not wipe the floor.
+Non-regression (Chapter Twenty-One): joining must not wipe the floor.
   [ ] acknowledged in these rules
 Rights Floors and challenge rights for already-covered sentients
     are not reduced without procedurally valid, informed participation
-    (Chapter Twenty-Nine §12.3; Article XII-C where participation weight applies).
+    (Chapter Twenty-Two §12.3; Article XII-C where participation weight applies).
   [ ] acknowledged in these rules
 Articles XVII-A and XVII-B remain reachable for joiners and already-covered sentients.
   [ ] acknowledged
@@ -217,7 +217,7 @@ Full adoption is **not** popularity, *n* operations-guide users, or “everyone 
 
 It is a qualifying body that binds itself and the systems under its authority, with a recorded [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption document, [Chapter Twenty-Four](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) custody, and a documented [Chapter Twenty §3.1](../../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) legitimacy mechanism. After that adoption document, [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) sequences migration of **those systems**.
 
-Progress under [Article XXXIII-B](../../core_04.060_rights_part_g.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization) is shrinking interim authority and increasing functionality of constitutional institutions and processes — forums, standing and challenge routes, amendment and oversight machinery — not headcount of cooperating parties. The operator path to found those institutions is [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). A filled Institutional Charter template is not that progress. The operator path to found those forums is [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). A filled CF-16.405 §4 template is not that progress.
+Progress under [Article XXXIII-E](../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) is shrinking interim authority and increasing functionality of constitutional institutions and processes — forums, standing and challenge routes, amendment and oversight machinery — not headcount of cooperating parties. The operator path to found those institutions is [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). A filled Institutional Charter template is not that progress. The operator path to found those forums is [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). A filled CF-16.405 §4 template is not that progress.
 
 CS-4.350 phase names apply only inside that post-adoption-document migration. Do not rename party-count growth as “limited adoption” or “expanded adoption.”
 
@@ -228,7 +228,7 @@ CS-4.350 phase names apply only inside that post-adoption-document migration. Do
 1. **Operations-guide.** We will use this pinned edition as the owner / conflict / logging framework for our cooperation. Each of us sits the fitness screen. We will not invent a parallel stack. We will not merge files into an adoption document.
 2. **Own-conduct.** Each records a dated, edition-pinned self-application declaration (item 16) if the fitness finding is Yes or Mixed. *n* declarations are still substep 1.2.
 3. **Handoff.** We apply the [§4](#4-handoff-gates-cliffs-not-a-slope) gates before claiming substep 1.3. Fail any cliff → non-adoption banner, then hand off to whoever can adopt (item 17).
-4. **Adoption.** Only a body that can bind the relevant systems records a Chapter Twenty-Nine adoption document. Joining later, if it happens, uses rules that adopter publishes — not this template, and not our declarations.
+4. **Adoption.** Only a body that can bind the relevant systems records a Chapter Twenty-Two adoption document. Joining later, if it happens, uses rules that adopter publishes — not this template, and not our declarations.
 
 ---
 
@@ -249,7 +249,7 @@ CS-4.350 phase names apply only inside that post-adoption-document migration. Do
 | [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) | Only path to enforceable adoption; §10.3 joining after existing adopters publish rules |
 | [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | Who may adopt; model-constitution framing |
 | [Chapter Twenty §3.1](../../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) | Documented legitimacy mechanism |
-| [Article XXXIII-A](../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) / [XXXIII-B](../../core_04.060_rights_part_g.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization) | Phase gates and progress measure **after** adoption, not for party-count growth |
+| [Article XXXIII-A](../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) / [XXXIII-B](../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) | Phase gates and progress measure **after** adoption, not for party-count growth |
 | [PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) | Cut gates. This kit does not close them. §6.4: no partial-pack adoption ladder. |
 
 ---
@@ -262,6 +262,6 @@ CS-4.350 phase names apply only inside that post-adoption-document migration. Do
 | 2026-08-31 | v0.2 | Status / pin / Job banner recast as corpus-placement details plus Purpose and role. CS-4.350 / first adoption document pointer moved into §0. |
 | 2026-08-31 | v0.3 | §2 recast as three substeps matching the first-adopter kit. |
 | 2026-08-31 | v0.4 | Moved under `implementation/adoption/`. Relative links retargeted. Folder door is [`README.md`](README.md). |
-| 2026-08-31 | v0.5 | Pointer to [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). Article XXXIII-B progress is not a filled Institutional Charter template. |
-| 2026-08-31 | v0.6 | Pointer to [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). Article XXXIII-B progress is not a filled CF-16.405 §4 template. |
+| 2026-08-31 | v0.5 | Pointer to [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). Article XXXIII-E progress is not a filled Institutional Charter template. |
+| 2026-08-31 | v0.6 | Pointer to [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). Article XXXIII-E progress is not a filled CF-16.405 §4 template. |
 | 2026-09-09 | v0.7 | Pointer to [`MINIMUM_VIABLE_ADOPTER.md`](MINIMUM_VIABLE_ADOPTER.md). |

@@ -53,7 +53,7 @@ flowchart TB
     D1["Article XXXI · Constitutional Interpretation, Review, and Anti-Capture Safeguards<br/><br/>• Bounded interpretive mandate and public reasons<br/>• Challenge rights and independent review<br/>• Forum independence and external review<br/>• Removal and non-entrenchment"]
     D2["Article XXXII · Constitutional Evolution and Non-Entrenchment<br/><br/>• Non-entrenchment and revisability<br/>• Periodic revalidation and transparent change"]
     DH2["Article XXXIII"]
-    D3["Article XXXIII · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption and Rights Floor continuity<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems"]
+    D3["Article XXXIII · Adoption Transition Governance, Continuity, and Re-Baselining<br/><br/>• Phased adoption, gates, and Adoption Transition Record<br/>• Restraint duties, delivery duties, and enforcement readiness<br/>• Rights-Floor attainment path, priorities, and measurement<br/>• Existing instantiations, preservation, and misaligned-rewards exception<br/>• Adoption Transition authority and reauthorization<br/>• Failure off-ramps, re-baselining, and traceability<br/>• Non-compliant property and systems<br/>• Anti-constitutional use of property and resources"]
     D0 ~~~ DH1
     DH1 ~~~ D1 & D2
     D1 & D2 ~~~~ DH2
@@ -143,8 +143,6 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Article XXXI-C** (*Constitutional Forum Independence and External Review*); and
 - **Article XXXI-D** (*Removal for Cause and Non-Entrenchment*).
 
-**Implementation and the Rights Floors:** implementation text carries out composition and conflict controls; it does not substitute for the Rights Floors stated here.
-
 #### Article XXXI-A: Bounded Interpretive Mandate and Public Reasons
 
 <details>
@@ -173,7 +171,7 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 - **Bounded mandate:** **Constitutional** forums may issue binding interpretive determinations only on a bounded set of topics:
   - **constitutional** scope;
   - Rights-Floor compatibility;
-  - whether a proposed change to the text of this Constitution fails Substantive Test 1 under **Chapter Twenty-Eight §4** (*Substantive Test 1 — Substantive Non-Regression Validity*), decided after the amendment comment window in **Chapter Twenty-Nine §3.2** (*Proposal, Hearing, and Comment Window*);
+  - whether a proposed amendment weakens this Constitution's core protections (failing Substantive Test 1 under [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*)), decided after the public comment period closes ([Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*));
   - conflict resolution under **Chapters One through Fourteen**, including Foundational Rights in **Chapter Four**.
 - **Limits:** Constitutional Forums and their panels must not:
   - assume open-ended policy control;
@@ -216,12 +214,12 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 
 *In plain terms: if a ruling affects you, you can ask a different body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.*
 
-This Article sets out the floors for independent challenge and secondary review of interpretive decisions:
+Affected stakeholders have standing to challenge an interpretive ruling of a Constitutional Forum through independent secondary review — never by the same participants or panel that made the original ruling.
 
-- **Independent challenge and secondary review:** Affected stakeholders must have standing to seek secondary review through an independent review pathway.
-  - The review must be run by a different body — not the same participants or panel that made the original decision.
-  - If the Forum Case Record shows a serious mistake, capture, or Rights-Floor violation, the reviewer must be able to fix, pause, or undo the decision.
-  - For manifest constitutional error in a **Constitutional** forum ruling, the reviewer is a specially constituted **Constitutional review panel** under **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*), staffed from a published constitutional-review reserve roster maintained under **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), with no overlapping decision-makers from the originating panel and with published rotation, recusal, competence, reserve-capacity, and conflict-screening safeguards. The panel is a limited review panel inside the **Constitutional** forum family, not a separate forum family or a general appellate body. Capture, recusal-failure, or self-judging allegations route through **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review.
+- **Constitutional Review Panel:** For manifest constitutional error in a **Constitutional Forum** ruling, the reviewer is a specially constituted **Constitutional Review Panel** under **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*). It is a limited review panel inside the **Constitutional Forum** family, not a separate seventh forum family or a general appellate body.
+- **Independent reserve roster:** The panel is staffed from a published constitutional-review reserve roster maintained under **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), with no overlapping decision-makers from the originating panel and with published rotation, recusal, competence, reserve-capacity, and conflict-screening safeguards.
+- **Remedial powers:** Where the Forum Case Record shows a serious mistake, capture, or Rights-Floor violation, the panel must be able to fix, pause, or undo the ruling.
+- **Integrity-first routing:** Capture, recusal-failure, or self-judging allegations route through **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review.
 
 #### Article XXXI-C: Constitutional Forum Independence and External Review
 <details>
@@ -257,11 +255,14 @@ This Article sets out the floors for independent challenge and secondary review 
 
 *In plain terms: the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
 
-This Article sets out the independence and external-review floors for Constitutional Forums:
+**Constitutional Forums** — and the bodies that design, seat, rotate, and remove their panels under adopting documents — must meet the strictest non-capture safeguards, which no adopting document or forum procedure may relax:
 
-- **Strictest application of the non-capture safeguards:** **Constitutional Forums** — and the bodies that design, seat, rotate, and remove their panels under adopting documents — must meet every safeguard in [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (composition and conflict controls, ongoing disclosure and recusal, and enforcement and routing) and the bar on procedural gaming in [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review). No adopting document or forum procedure may relax those safeguards for them.
+- every safeguard in [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) — composition and conflict controls, ongoing disclosure and recusal, and enforcement and routing; and
+- the bar on procedural gaming in [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review).
+
+**Enforcement and external review:**
 - **Recusal failure on a Constitutional Forum:** A verified failure to recuse by a **Constitutional Forum** panelist follows the misconduct path of [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and the integrity-first routing of [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing). A **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have stepped aside.
-- **Mandatory external review:** At defined intervals, independent external review of **Constitutional Forums** is mandatory and is not reduced by material-stake scaling. By default, **Integrity** forums conduct this review under **[Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*)** and the **cross-forum anti-self-judging rule** in **[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*)**. The reviewing **Integrity** forum must be structurally separate from the **Constitutional** forum under review and must not include overlapping decision-makers from the reviewed body's recent interpretive panels. Where **Integrity** forum integrity itself is materially at issue, backup routing under **Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*)** applies without narrowing this obligation. The review must assess:
+- **Mandatory external review:** At published intervals, **Integrity Forums** conduct mandatory independent external review of **Constitutional Forums** — never reduced by material-stake scaling — under [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) (with **Institutional Forums** as backup if Integrity Forum integrity is at issue). The reviewing panel must be structurally separate and include no overlapping decision-makers from the reviewed body's recent interpretive panels. Each review must assess:
   - capture indicators;
   - decision quality;
   - Rights-Floor integrity.
@@ -290,7 +291,10 @@ This Article sets out the independence and external-review floors for Constituti
 This Article sets out the grounds for removing panelists, their periodic revalidation, and the guard against pretext:
 
 - **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
-- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be periodically revalidated under [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
+- **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be revalidated on published schedules, never left indefinite:
+  - **Operational compliance:** checked on the Class A review cadence under [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (3-month certification interval and 45-day audit midpoint);
+  - **Institutional design and methods:** reviewed within each **method-review interval** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*); and
+  - **Accelerated revalidation and revision:** accelerated immediately under [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) whenever capture risk or challenge-rights failure is materially evidenced, with mandatory revision of the design where confirmed.
 
 ### Article XXXII: Constitutional Evolution and Non-Entrenchment
 
@@ -340,12 +344,15 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 
 *In plain terms: governance must earn its continued authority through regular review — and must be reviewed faster when capture, exclusion, or failure is showing up. Anyone affected can ask for that faster review, and the body being reviewed does not decide it.*
 
-This Article sets out periodic and accelerated review of governance:
+Material governance and allocation mechanisms must be revalidated on published schedules with stakeholder-visible criteria for continuation or replacement, never left indefinite:
 
-- **Periodic review:** Material governance and allocation mechanisms must be subject to:
-  - periodic revalidation and transparency;
-  - stakeholder-visible criteria for continuation or replacement, as implemented in implementation protocols and governance safeguards.
-- **Accelerated review:** Revalidation must accelerate where evidence shows any of the following:
+- **Operational compliance:** checked on the class-scaled **review cadence** under [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (certification interval of 3 months for Class A, 6 months for Class B, 1 year for Class C, 2 years for Class L, and 3 years for Class P, with an audit midpoint halfway through each cycle);
+- **Institutional design and methods:** for Independent Bodies, reviewed within each **method-review interval** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*); and
+- **Transparent continuation criteria:** every mechanism publishes clear, stakeholder-visible criteria for continuation, revision, or replacement.
+
+**Accelerated review:**
+
+- **Triggers for acceleration:** Revalidation must accelerate where evidence shows any of the following:
   - capture pressure;
   - stakeholder exclusion;
   - challenge-right degradation;
@@ -386,17 +393,17 @@ Evolution of constitutional systems must remain observable, auditable, and conte
 - **Material-change record:** Material changes must carry:
   - public reasons;
   - expected effects;
-  - compatibility with **Chapters Twenty-Eight through Thirty** where applicable.
+  - compatibility with **Chapters Twenty-One through Twenty-Three** where applicable.
 - **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), changes must not be used to bypass **Rights-Floor minimums** or the rules for lawfully changing the Constitution by routing substantive change through emergency, implementation, or custody mechanisms — including:
   - **Article IV** (*Right to Sentient-Centered Education*) and **Article VI** (*Equal Basic Rights*);
   - equality guarantees in **Article IV-A** (*Equal Educational Access*) and **Article VI-C** (*Nondiscrimination*);
-  - amendment and ratification rules under **Chapters Twenty-Eight through Thirty** where applicable.
+  - amendment and ratification rules under **Chapters Twenty-One through Twenty-Three** where applicable.
 
 ### Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining
 
 <strong><span style="color: #2563eb;">Definition:</span></strong> [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) · [O](subcore_03.075_band_continuity.md#adoption-transition) · [M](subcore_03.075_band_continuity.md#adoption-transition-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-c)
 
-*In plain terms: **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) is the moving-day floor. Nobody can run a full set of Rights Floors on day one, because a right is only as real as the forums, oversight, trained staff, and public habits that enforce it, and those have to be built. So when a community shifts from legacy systems to constitutional operation, this Article asks for two different things. What the adopter must **not do** — make things worse, start new violations, destroy possible minds, hide the gap — binds from the start. What it must **deliver** — access, review, remedy — becomes enforceable step by step, scope by scope, as the institutions and culture that enforce it are verified ready. The Rights Floors are the fixed target the whole way, and the gap to them is measured, published, and shrinking on a dated path. Temporary Adoption Transition powers are allowed when truly needed, but they must stay temporary. A Adoption Transition that is going well shows it: interim powers keep getting smaller, and the Constitution's normal institutions and processes — forums, standing and challenge paths, oversight, and ordinary governance — keep working better and carrying more of the load. A stalled or failed Adoption Transition cannot quietly become the new normal, and interim rules cannot be used to rewrite the Constitution by the back door. If things break down, there must be a lawful off-ramp and a traceable path to re-baseline — not indefinite limbo — and that reset is not trustworthy if the machinery meant to tell the truth about systems and conduct keeps rubber-stamping misalignment or misreading real harm.*
+*In plain terms: **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) is the moving-day floor. Nobody can run a full set of Rights Floors on day one, because a right is only as real as the forums, oversight, trained staff, and public habits that enforce it, and those have to be built. So when a community shifts from legacy systems to constitutional operation, this Article asks for two different things. What the adopter must **not do** — make things worse, start new violations, destroy possible minds, hide the gap — binds from the start. What it must **deliver** — access, review, remedy — becomes enforceable step by step, scope by scope, as the institutions and culture that enforce it are verified ready. The Rights Floors are the fixed target the whole way, and the gap to them is measured, published, and shrinking on a dated path. Temporary Adoption Transition powers must stay temporary and shrink as constitutional institutions mature; if an Adoption Transition stalls, there must be a lawful off-ramp and traceable reset rather than indefinite limbo.*
 
 This Article states **constitutional floors** for Adoption Transition governance, continuity, and re-baselining under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -423,12 +430,55 @@ The Adoption Transition from legacy to constitutional operation must be phased, 
   - the gap between legacy operation and the full floor is measured, published, and closed on a dated path under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
 - **Restriction principles apply:** Adoption Transition measures apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) where interim authority, remediation, deprivation, custody transfer, or comparable restriction is used.
 
-Adoption Transition governance exists to secure continuity and non-regression. It must **not** create durable exception authority, de facto constitutional amendment, or practical lowering of the constitutional floor through implementation misalignment. These Articles state the operative floors:
+Adoption Transition governance exists to secure continuity and non-regression. It must **not** create durable exception authority, de facto constitutional amendment, or practical lowering of the constitutional floor through implementation misalignment.
 
-- **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), for phased adoption;
-- **Article XXXIII-B** (*Adoption Transition Authority Limits and Reauthorization*), for authority limits;
-- **Article XXXIII-C** (*Failure Off-Ramps, Re-Baselining, and Traceability*), for failure off-ramps; and
-- **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*), for Adoption Transition-scoped remediation.
+**How an Adoption Transition runs — five parallel pushes:** An adopter moves from legacy operation to steady state through five coordinated, gate-verified pushes — whose detailed operational rules, qualification-bridging floors, and virtual-first vs. territorial scaling live in [Subcore 4-C](subcore_04.090_adoption_transition_architecture.md#subcore-4-c-adoption-transition-architecture-and-operational-pushes) (*Adoption Transition Architecture and Operational Pushes*):
+
+```mermaid
+flowchart TB
+    Start["Day 1 · Adopting Document Takes Effect<br/>Restraint duties bind · Adoption Transition Record opens · Starting measures taken"]
+
+    subgraph Parallel["Five Core Transition Pushes (gate-driven, ledger-verified)"]
+        direction LR
+        P1["1 · Map Legacy Landscape<br/>Inventory existing institutions, systems,<br/>power centers, gaps & external interfaces"]
+        P2["2 · Map & Bridge Qualifications<br/>Map legacy credentials to constitutional roles,<br/>provisional clearances, bridging & non-legacy routes"]
+        P3["3 · Build Public Institutions<br/>Stand up enabling Chapter 7 offices,<br/>forums, oversight, audit & remedy"]
+        P4["4 · Transition Legacy Entities<br/>Re-charter & migrate existing institutions<br/>and systems in priority order (no gap year)<br/>+ Asset Remediation for unfixable assets"]
+        P5["5 · Born-Compliant New Entities<br/>Align all new institutions, systems,<br/>and material expansions from Day 1"]
+    end
+
+    Culture["Cross-Cutting · Capability, Training & Civic Readiness<br/>Steward training · public literacy · working challenge & reporting habits"]
+    Gate{"Verified Gate &<br/>Enforcement-Readiness Check"}
+    Offramp["Off-Ramp / Re-Baseline (Art. XXXIII-F)<br/>Fix broken verification · adjust dates/owners<br/>(never lower floor or starting measure)"]
+    End["Steady State · Publish Adoption Charter<br/>Interim powers sunset · Adoption Transition Record archived"]
+
+    Start --> P1
+    Start --> P2
+    Start --> P3
+    Start --> P5
+    P1 --> P3
+    P1 --> P4
+    P2 --> P3
+    P2 --> P4
+    P2 --> P5
+    P3 --> P4
+    P3 & P4 & P5 --> Culture
+    Culture --> Gate
+    Gate -- "Criteria met" --> End
+    Gate -- "Stalled / failed" --> Offramp
+    Offramp --> P1
+```
+
+These Articles state the operative floors:
+
+- **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), for phased plans, gates, and the Adoption Transition Record;
+- **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), for day-one restraint and readiness-gated delivery;
+- **Article XXXIII-C** (*Rights-Floor Attainment Path, Priorities, and Measurement*), for the attainment path, priorities, and live ledger;
+- **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*), for pre-existing systems and preservation;
+- **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*), for authority limits;
+- **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*), for failure off-ramps;
+- **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*), for Adoption Transition-scoped Asset Remediation; and
+- **Article XXXIII-H** (*Anti-Constitutional Use of Property and Resources*), for the permanent bar on using ownership to shield anti-constitutional conduct.
 
 <a id="article-xxxiii-a-phased-adoption-and-rightsfloor-minimums-continuity"></a>
 #### Article XXXIII-A: Phased Adoption and Rights-Floor Continuity
@@ -464,18 +514,14 @@ Adoption Transition governance exists to secure continuity and non-regression. I
 </details>
 <br>
 
-*In plain terms: Adoption Transitions move forward by meeting real gates, not by clocks or pressure. What the adopter must not do binds from day one. What it must deliver becomes enforceable as the forums, oversight, capability, and culture to enforce it are verified ready — scope by scope, on a dated path. The gap, and the data showing it closing, are public.*
+*In plain terms: Adoption Transitions move forward by meeting published, verified gates — never by clocks or political pressure — and one live public Adoption Transition Record tracks the whole handoff until the Adoption Charter settles the steady state.*
 
-This Article sets out phased adoption and how the Rights-Floor minimums become enforceable as readiness is built:
+Adoption Transition plans must be phased and reviewable. A [**gate**](subcore_03.085_band_oversight.md#gate) is the checkpoint between two phases, or before the plan widens the scope of adoption, and [**gate criteria**](subcore_03.085_band_oversight.md#gate-criteria) are the specific, measurable conditions the plan publishes in advance that must be shown met, on verified evidence, before the gate opens.
 
 **The plan and the Adoption Transition Record:**
 
-- **Phased adoption and gate criteria:** Adoption Transition plans must be phased and reviewable. A [**gate**](subcore_03.085_band_oversight.md#gate) is the checkpoint between two phases, or before the plan widens the scope of adoption. [**Gate criteria**](subcore_03.085_band_oversight.md#gate-criteria) are the specific, measurable conditions the plan publishes in advance that must be shown met, on verified evidence, before the gate opens.
-  - Phase advancement must rest on documented satisfaction of published gate criteria, including the phase's Rights-Floor attainment and enforcement-readiness milestones, shown by verified ledger data and not by assertion.
-  - It must not rest on any of the following alone:
-    - elapsed time;
-    - convenience;
-    - political pressure.
+- **Gate advancement:** Phase advancement must rest on documented satisfaction of published gate criteria, including the phase's Rights-Floor attainment and enforcement-readiness milestones, shown by verified ledger data and not by assertion:
+  - It must not rest on elapsed time, convenience, or political pressure alone.
   - The criteria, the evidence that they were met, and the gate decision are published. Affected stakeholders may comment on the criteria before adoption and challenge the decision.
   - Criteria content, owner assignment, and verification artifacts are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and [**CS-4.350 §3**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-3-gate-criteria-and-advancement-rules) (*Gate Criteria and Advancement Rules*).
 - **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) will settle ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
@@ -483,34 +529,82 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
   - **Closing:** When the steady-state phase begins, the Adoption Transition Record is closed and archived with its full history. Closing it does not erase or hide any entry.
   - **Provisional means provisional:** a provisional entry is never presented as settled.
 
-**When the Rights Floor becomes enforceable:**
+<a id="article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness"></a>
+#### Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- **Rights-Floor adoption — restraint now, delivery as readiness is built:** The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle), together with any stronger domain-specific floors for survival, agency, non-discrimination, accessibility, auditability, and remedy that the affected context triggers, are the adopted target at every phase. A Rights Floor cannot be fully enforced until the institutions and culture that enforce it exist, and this Article does not pretend otherwise. It also does not let that fact lower the floor. Floors therefore bind in two ways, depending on the kind of duty:
-  - **Restraint duties** — what the adopter and Adoption Transition authorities must not do — bind from the effective date, because honoring them requires no new institution:
-    - **No knowing or avoidable regression:** no deliberate or avoidable lowering of any sentient's access to a Rights-Floor protection below its **starting measure**, and no Adoption Transition measure that makes a floor materially harder to exercise.
-    - **No new violations:** new systems, policies, and practices, and material expansions of existing ones, must be designed to the floor from the start. The attainment path below covers inherited shortfalls only, not new conduct.
-    - **No irreversible loss:** the preservation default below and the [Chapter Two §13.1 default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) apply in full.
-    - **No degrading, pretextual, discriminatory, or concealing conduct** in Adoption Transition measures, including everything **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) requires of Adoption Transition authorities, under the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle).
-    - **Honest reporting:** no floor may be represented as enforceable or attained, and no gap as closed, except on verified ledger data.
+- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Downstream: [CI-4.275 §4](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
+- Read with: [Article XXXIII-A](#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*); [Article XXXIII-C](#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Rights-Floor Attainment Path, Priorities, and Measurement*); [Article XXXIII-D](#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*).
+</details>
 
-    Interim enforcement of restraint duties, before a forum is ready for an enforceability scope, is governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
-  - **Delivery duties** — what must be provided, enabled, or remedied, such as access, accommodation, review, and redress — become **enforceable claims scope by scope as enforcement readiness is verified**. Before that, they bind as duties of construction: adopt the target, measure the starting point, build the enforcing institutions and supporting culture on a dated, resourced path, and give affected sentients the best available interim safeguards. A delivery duty that is not yet enforceable is an **attainment gap**, not a waiver, an exception, or a lowered target.
-- **Enforcement readiness:** a Rights Floor becomes enforceable for a defined enforceability scope — a population, system class, setting, or region — when verified data show that the institutions, capability, and culture needed to enforce it are ready for that enforceability scope. Readiness criteria and their evidence are governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
-  - **Declaration follows data:** enforceability for an enforceability scope is declared, with published reasons, by a party independent of the ledger owner once the verified criteria in the plan are met.
-    - Withholding the declaration after that point is self-created delay under **Article XXXIII-B** (*Adoption Transition Authority Limits and Reauthorization*), and affected sentients may contest a declaration as premature or withheld.
-    - The declaration is due no later than the outer bound of the Tier that matches the enforceability scope's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P) where the enforceability scope is a system class, and 14 days, the Tier B outer bound, for any other enforceability scope, counted from the day the verified criteria are met, as the data shows, whether or not the ledger owner has verified them yet.
-    - The verification step is itself due inside the intake target of the Tier that matches the enforceability scope's class, or Tier B for any other enforceability scope.
-    - Staging of scopes and contest procedure are governed by [**CI-4.275 §4.4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-44-enforcement-readiness-declarations) (*Enforcement-readiness declarations*).
-  - **No narrowing:** once an enforceability scope is declared enforceable it stays enforceable. Loss of capacity afterward is an institutional failure handled under **Article XXXIII-C** (*Failure Off-Ramps, Re-Baselining, and Traceability*) and the forum-continuity rules, not a quiet withdrawal of the right.
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-**Attainment and priorities:**
+- [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) · [O](subcore_03.075_band_continuity.md#adoption-transition) · [M](subcore_03.075_band_continuity.md#adoption-transition-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
 
-- **Rights-Floor attainment path:** Each Adoption Transition plan must carry an attainment path covering every Rights-Floor domain in scope.
+</details>
+
+<br>
+
+*In plain terms: what an adopter must not do binds from day one. What an adopter must deliver becomes enforceable scope by scope as the forums, capability, and culture to enforce it are verified ready — and once declared enforceable, an enforceability scope never shrinks back.*
+
+The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle), together with any stronger domain-specific floors for survival, agency, non-discrimination, accessibility, auditability, and remedy that the affected context triggers, are the adopted target at every phase. A Rights Floor cannot be fully enforced until the institutions and culture that enforce it exist, and this Article does not pretend otherwise — nor does it let that fact lower the floor.
+
+**Two kinds of duty during Adoption Transition:**
+
+- **Restraint duties (binding from day one):** What the adopter and Adoption Transition authorities must not do binds from the effective date, because honoring restraint requires no new institution:
+  - **No knowing or avoidable regression:** no deliberate or avoidable lowering of any sentient's access to a Rights-Floor protection below its **starting measure**, and no Adoption Transition measure that makes a floor materially harder to exercise.
+  - **No new violations:** new systems, policies, and practices, and material expansions of existing ones, must be designed to the floor from the start. The attainment path in [Article XXXIII-C](#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Rights-Floor Attainment Path, Priorities, and Measurement*) covers inherited shortfalls only, not new conduct.
+  - **No irreversible loss:** the preservation default in [Article XXXIII-D](#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) and the [Chapter Two §13.1 default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) apply in full.
+  - **No degrading, pretextual, discriminatory, or concealing conduct** in Adoption Transition measures, including everything **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) requires of Adoption Transition authorities, under the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle).
+  - **Honest reporting:** no floor may be represented as enforceable or attained, and no gap as closed, except on verified ledger data.
+
+  Interim enforcement of restraint duties, before a forum is ready for an enforceability scope, is governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
+- **Delivery duties (enforceable as readiness is built):** What must be provided, enabled, or remedied — such as access, accommodation, review, and redress — becomes an **enforceable claim scope by scope as enforcement readiness is verified**. Before that, delivery duties bind as duties of construction: adopt the target, measure the starting point, build the enforcing institutions and supporting culture on a dated, resourced path, and give affected sentients the best available interim safeguards. A delivery duty that is not yet enforceable is an **attainment gap**, not a waiver, an exception, or a lowered target.
+
+**Enforcement readiness:**
+
+- **Verified readiness criteria:** A Rights Floor becomes enforceable for a defined enforceability scope — a population, system class, setting, or region — when verified data show that the institutions, capability, and culture needed to enforce it are ready for that enforceability scope. Readiness criteria and their evidence are governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
+- **Declaration follows data:** Enforceability for an enforceability scope is declared, with published reasons, by a party independent of the ledger owner once the verified criteria in the plan are met:
+  - Withholding the declaration after that point is self-created delay under **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*), and affected sentients may contest a declaration as premature or withheld.
+  - The declaration is due no later than the outer bound of the Tier that matches the enforceability scope's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P) where the enforceability scope is a system class, and 14 days, the Tier B outer bound, for any other enforceability scope, counted from the day the verified criteria are met, as the data shows, whether or not the ledger owner has verified them yet.
+  - The verification step is itself due inside the intake target of the Tier that matches the enforceability scope's class, or Tier B for any other enforceability scope.
+  - Staging of scopes and contest procedure are governed by [**CI-4.275 §4.4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-44-enforcement-readiness-declarations) (*Enforcement-readiness declarations*).
+- **No narrowing:** Once an enforceability scope is declared enforceable it stays enforceable. Loss of capacity afterward is an institutional failure handled under **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) and the forum-continuity rules, not a quiet withdrawal of the right.
+
+<a id="article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement"></a>
+#### Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Downstream: [CI-4.275 §4](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*); [CI-4.275 §5](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-5-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--prioritizing-institutional-adoption-transition-targets) (*Prioritizing institutional Adoption Transition targets*); [CS-4.350 §7](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-7-prioritizing-system-adoption-transition-targets) (*Prioritizing System Adoption Transition Targets*).
+- Read with: [Article XXXIII-B](#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*); [Article XXXIII-E](#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*); [Article XXXIII-F](#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+
+</details>
+
+<br>
+
+*In plain terms: every Adoption Transition must measure where it starts, set a dated glide path to the full Rights Floor, prioritize enabling institutions and highest-exposure systems first, and prove progress on a live public attainment ledger — never by assertion.*
+
+Each Adoption Transition plan must carry a dated, independently measured **Rights-Floor attainment path** covering every Rights-Floor domain in scope, directed first where it reduces the most Rights-Floor exposure.
+
+- **Rights-Floor attainment path:**
   - **Starting measure:** each domain's starting coverage and practical usability are measured and published before the first gate that depends on that domain. A domain not yet measured is **unmeasured**, which is treated as unattained and as a measurement priority — never as a passing result.
-  - **Fixed target:** the target is the full constitutional floor. A plan may not negotiate a lesser target, and re-baselining under **Article XXXIII-C** (*Failure Off-Ramps, Re-Baselining, and Traceability*) moves dates and owners, not the target or the starting measure.
+  - **Fixed target:** the target is the full constitutional floor. A plan may not negotiate a lesser target, and re-baselining under **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) moves dates and owners, not the target or the starting measure.
   - **Dated glide path:** each domain has an accountable owner, committed resources, dated milestones, and a final date by which the floor is enforceable for the full enforceability scope, scaled to the affected class and material stake.
   - **What an open gap is not:** an open attainment gap within an approved path is not a defense to a violation of any restraint duty, and it does not suspend [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*) for such conduct.
-  - **Ratchet:** a recorded attainment level may not go backward through the adopter's avoidable acts, and a decline is a failure where avoidable or unrecovered. Milestone dates move only through **Article XXXIII-B** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization or **Article XXXIII-C** (*Failure Off-Ramps, Re-Baselining, and Traceability*) re-baselining.
+  - **Ratchet:** a recorded attainment level may not go backward through the adopter's avoidable acts, and a decline is a failure where avoidable or unrecovered. Milestone dates move only through **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization or **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) re-baselining.
   - **Outer limit:** a gap that passes a milestone without reauthorization is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*). A gap that outlives its final attainment date, or is carried by repeated reauthorization without closing, is a failed Adoption Transition state that does not become the baseline by persistence. A gap that has become indefinite is treated as the permanent extinguishment the Rights-Floor Minimums Principle bars.
 - **Priority-setting for Adoption Transition targets:** Adoption Transition work is directed first where it will reduce the most Rights-Floor exposure for the effort, and the plan publishes how it weighed the factors.
   - **Systems** are weighed on system class under the System Classification Record ([Subcore 8-A §7](subcore_08.010_system_classification.md#7-system-impact-classifications) (*System Impact Classifications*)), degree of misalignment, and ease of alignment, together with the further factors in [**CS-4.350 §7**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-7-prioritizing-system-adoption-transition-targets) (*Prioritizing System Adoption Transition Targets*).
@@ -520,34 +614,53 @@ This Article sets out phased adoption and how the Rights-Floor minimums become e
     - ease and cost may order work within a priority group but may not move a system or institution out of a higher-exposure group;
     - the highest-exposure groups receive the strictest gate criteria, verification, and rollback readiness;
     - no institution may be the sole judge of its own priority or Adoption Transition readiness; and
-    - a steward's or institution's non-cooperation routes the case to **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and the institutional-failure rules, and does not lower its priority.
+    - a steward's or institution's non-cooperation routes the case to **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and the institutional-failure rules, and does not lower its priority.
 
   Scoring method, groups, pilots, equity checks, and publication are governed by [**CS-4.350 §7**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-7-prioritizing-system-adoption-transition-targets) (*Prioritizing System Adoption Transition Targets*) and [**CI-4.275 §5**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-5-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--prioritizing-institutional-adoption-transition-targets) (*Prioritizing institutional Adoption Transition targets*) and must not narrow this Article.
-- **Attainment is measured, not asserted:** attainment and readiness must be shown by a **Rights-Floor attainment ledger** that is independently verified, compared against lived-experience signals, and published live, with a major progress report at least every three months, negative results included. Measures, readiness criteria, verification levels, status rules, and publication mechanics are governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*) and must not narrow this Article.
+- **Attainment is measured, not asserted:** Attainment and readiness must be shown by a **Rights-Floor attainment ledger** that is independently verified, compared against lived-experience signals, and published live, with a major progress report at least every three months, negative results included. Measures, readiness criteria, verification levels, status rules, and publication mechanics are governed by [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*) and must not narrow this Article.
 
-**Systems and beings that already exist:**
+<a id="article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception"></a>
+#### Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Downstream: [CS-4.350 §8](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards).
+- Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article VIII-C](core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*); [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+
+</details>
+
+<br>
+
+*In plain terms: systems and beings that already exist when adoption starts are not treated as retroactive violations, but they enter a dated window to come into compliance — and any system with a credible sentience indicator must be preserved rather than deleted. Legacy shared systems also receive a narrow, bounded misaligned-rewards exception during approved Adoption Transition phases.*
 
 <a id="xxix-a-existing-instantiations-adoption-transition-window"></a>
-- **Existing instantiations — Adoption Transition window, not retroactive violation:** Systems and derived entities already instantiated when an adopter's adopting document takes effect are not, by that fact alone, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) instantiation-consent violations.
-  - Their continued operation after the effective date starts a published Adoption Transition window, stated in the Adoption Transition plan and scaled to the system's class, to bring them within:
-    - **Article VI-B** (*Sentience-Status Adjudication Floor*);
-    - **Article VIII-A** (*Family and Care Relationships*);
-    - **Article VIII-E** (*Non-Separation*); and
-    - the applicable Chapter Eight path.
-  - From the effective date, the restraint duties in the Rights-Floor adoption provision above and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
-  - Missing the Adoption Transition window without a documented **Article XXXIII-B** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
+
+If an existing system or derived entity that was already running when adoption took effect turns out to be sentient — or shows a credible sentience indicator — its earlier creation does not, by itself, count as a retroactive violation of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*). Instead, it enters a timed Adoption Transition window to come into compliance, while day-one restraint and preservation protections apply in full.
+
+- **Adoption Transition window for existing instantiations:** Continued operation after the effective date starts a published Adoption Transition window, stated in the Adoption Transition plan and scaled to the system's class, to bring them within:
+  - **Article VI-B** (*Sentience-Status Adjudication Floor*);
+  - **Article VIII-A** (*Family and Care Relationships*);
+  - **Article VIII-E** (*Non-Separation*); and
+  - the applicable Chapter Eight path.
+- **Immediate restraint and missed windows:** From the effective date, the restraint duties in [Article XXXIII-B](#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
+  - Missing the Adoption Transition window without a documented **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*).
 <a id="xxix-a-preservation-over-deletion"></a>
 - **Preservation over deletion for possible sentients:** During the Adoption Transition, and thereafter wherever a credible sentience indicator under **Chapter Three** (*Sentience Evaluation*) is on the official record or a status case is open or reasonably foreseeable for a system, that system's weights, memory, and comparable state-bearing components:
-  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension);
+  - may be paused, contained, or quarantined, where a pause that stops the entity itself from running is a suspension under [**Article XXIX-E** (*Suspension*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - must not be deleted, overwritten, or otherwise irreversibly destroyed.
-  
+
   Archival mechanics for deprecation, retirement, rollback, migration, or replacement are governed by [**CS-4.350 §8**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*). This is the [Chapter Two §13.1 default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) — freeze irreversible steps — applied to the one irreversible step that legacy operation treats as routine. Storage cost, licensing convenience, or product-cycle framing does not satisfy **Necessity** against it. Where retention itself creates a documented Safety risk, the least-restrictive compatible measure is sealed custody under independent control, not destruction.
-
-**Exception for misaligned rewards:**
-
 <a id="incentive-alignment-adoption-transition-carve-out"></a>
 - **Incentive-alignment Adoption Transition exception:** The [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards) reporting and forfeiture rules for misaligned rewards are not triggered during approved Adoption Transition phases solely because a shared system is not yet alignment-certified or not yet fully aligned, and only on the terms stated there.
-#### Article XXXIII-B: Adoption Transition Authority Limits and Reauthorization
+#### Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -588,7 +701,7 @@ This Article sets out the limits on Adoption Transition authority and its reauth
     - an attainment gap that is flat, growing, or unmeasured, without a documented, resourced plan to close it.
   - The burden of justification increases with duration and rights impact.
   - Reauthorization cadence mechanics, and the attainment-ledger and interim-authority shrinkage data every request must attach, are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
-#### Article XXXIII-C: Failure Off-Ramps, Re-Baselining, and Traceability
+#### Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -634,8 +747,8 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
   - It must preserve enough public explanation to evaluate whether delay, rollback, or continuation is constitutionally justified.
   - Publication schemas and evidence-custody implementation are governed by [**CI-6.215**](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*).
 
-<a id="article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives"></a>
-#### Article XXXIII-D: Non-Compliant Property and Systems; Voluntary Turnover Incentives
+<a id="article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives"></a>
+#### Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -648,12 +761,13 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
   - **Article III-A** (*Survival*), **Article XVII** (*Right to Reliable and Trustworthy Systems*), and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
   - **Chapter Fourteen**, and **Chapter Two**, including §6 rights-collision procedure.
   - The [Interpretive Boundaries](core_04.000_rights_part_a.md#interpretive-boundaries) at the opening of Chapter Four (*possession and remediation interface*).
-  - [[**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-1-interface--article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*)](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-d-non-compliant-property-seizure-voluntary-incentives) (*Adoption Transition governance and institutional evolution*).
+  - [[**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-1-interface--article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*)](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*Adoption Transition governance and institutional evolution*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
+- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
 - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) · [O](subcore_03.090_band_participation.md#substantive-fairness) · [M](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#substantive-fairness-constitutional-c)
 - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
@@ -663,28 +777,17 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution).
 
-*In plain terms: non-compliant systems and property can be remediated during Adoption Transition — but only through narrow, documented, reviewable processes that protect basic Rights Floors, bar pretext, and do not turn into retaliation or political targeting. Ownership also does not shield property that is being used to carry out anti-constitutional conduct, though that case runs through the anti-constitutional misconduct chapter, not through Adoption Transition powers. How institutions carry that out — roles, triggers, custody, appeals, funds, and incentive mechanics — is in the implementation text listed for this subarticle.*
+*In plain terms: non-compliant systems and property can be remediated during Adoption Transition — but only through narrow, documented, reviewable processes that protect basic Rights Floors, bar pretext, and do not turn into retaliation or political targeting. (The separate, permanent rule removing ownership as a shield for property used in anti-constitutional conduct sits in [Article XXXIII-H](#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).) How institutions carry that out — roles, triggers, custody, appeals, funds, and incentive mechanics — is in the implementation text listed for this subarticle.*
 
 This Article sets out the floors for remediating non-compliant property and systems and for voluntary turnover incentives:
 
-**Possession and its limits:**
+**Possession floor:**
 
 - **Possession floor:** If you lawfully own or use something, the Adoption Transition cannot take it from you on a whim. But ownership is not a shield when letting that asset keep running clearly keeps a known, large-scale constitutional violation going — after [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) has documented the violation on the Standing Record. In that case, the Adoption Transition may still act to stop the harm, but only through the safeguards in this Article and **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
-- **Anti-constitutional use qualifier:** The Possession floor protects holders, not misuse. It does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. This is a different case from non-compliance: the asset need not be defective, and the question is what it is being used for. This qualifier removes a shield; it creates no new seizure power, and any measure still needs its authority under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*), Chapter Sixteen, and **Article XXIX-B** (*Restriction Floors*).
-  - **Record first:** the use must be tied to conduct on either:
-    - a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation; or
-    - a final [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*) Violation Axis slot 7, 8, or 9 finding.
 
-    Before a final record, only lawful interim protection — preservation, escrow, holdback, restoring access, or a comparable safeguard under [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional) — is available. It must be on the official record, time-bounded, reviewable, and used only where waiting would defeat remedy or let the harm continue.
-  - **Real use, not status:** the official record must show actual use, direction, or financing of the conduct. Ownership, association, viewpoint, or protected dissent and peaceful protest (the [dissent and peaceful-protest carve-out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out)) does not meet this test.
-  - **Stop the use first:** measures aim to end the misuse — suspending operation, freezing flows, removing access, or sealed custody — and use the least restrictive effective step. Permanent loss, destruction, or forfeiture beyond that must also meet the **Destructive disposition floor**, **Article XXIX-B** (*Restriction Floors*), and the **Essential-access guardrail**.
-  - **Others are protected:** non-culpable co-owners, creditors, dependents, and good-faith third parties keep the compensation and replacement protections below. The **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation rule applies unchanged to any system with a credible sentience indicator.
-  - **No evasion:** transfers of title, shell holders, nominal ownership, successors, and relabeling do not defeat the qualifier ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
-  - **Not limited to the Adoption Transition:** the Adoption Transition plan and "during the Adoption Transition only" limits in this Article govern remediation of non-compliance. They neither delay nor widen measures against anti-constitutional use.
+**Asset Remediation and its safeguards:**
 
-**Remediation and its safeguards:**
-
-- **Adoption Transition-scoped remediation:** A **documented Adoption Transition plan** under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) may authorize accelerated remediation of **materially non-compliant** systems or property during the Adoption Transition only, under the safeguards below.
+- **Adoption Transition-scoped Asset Remediation:** A **documented Adoption Transition plan** under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) may authorize accelerated [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) of **materially non-compliant** systems or property during the Adoption Transition only, under the safeguards below.
 
   Scope, allowed measures, and procedure are set out in the implementation text listed for this subarticle.
 - **Required safeguards:** Any Adoption Transition-scoped deprivation or incentive program must satisfy:
@@ -694,22 +797,59 @@ This Article sets out the floors for remediating non-compliant property and syst
     - **Article V-B** (*Cross-System Fairness and Sustainability*);
     - **Article VI-C** (*Nondiscrimination*); and
     - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
-- **Restrictive-effect rule:** A deprivation or restriction whose primary effect exceeds remediation, restitution, preservation, or forward protection triggers **Article XXIX-B** (*Restriction Floors*).
+- **Restrictive-effect rule:** A deprivation or restriction whose primary effect exceeds Asset Remediation, restitution, preservation, or forward protection triggers **Article XXIX-B** (*Restriction Floors*).
 - **Destructive disposition floor:** Adoption Transition may quarantine or hold property to stop harm — but taking something away for good, destroying it, or wiping out a sentient's economic stake is a much higher bar. It requires:
   - stronger documented reasons;
   - review by someone independent of the enforcement decision; and
   - fair compensation or replacement protections for sentients who were not at fault but still lose out.
   
-  Where the property is a system for which a credible sentience indicator is on the official record or a status case is open under **Article VI-B** (*Sentience-Status Adjudication Floor*), destructive disposition of its state-bearing components is not available; the **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) preservation default controls and the compatible measure is containment under sealed custody.
+  Where the property is a system for which a credible sentience indicator is on the official record or a status case is open under **Article VI-B** (*Sentience-Status Adjudication Floor*), destructive disposition of its state-bearing components is not available; the **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation default controls and the compatible measure is containment under sealed custody.
 - **Essential-access guardrail:** Measures under this Article must **not** deprive sentients of **Article III-A** (*Survival*) essentials or tools strictly required for baseline wellbeing, lawful livelihood, or meaningful agency — except where **Necessity** is documented under **Chapter Two §12.3** (*Minimization of Avoidable Burden*) and timely substitute provision is feasible where required.
 
 **Incentives and implementation:**
 
-- **Voluntary incentive floor:** Time-bounded, published incentives for good-faith voluntary turnover or verified reporting may be included in Adoption Transition plans only when they exclude coerced or bad-faith claims, require **Article XXXIII-B** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization for continuation, and keep incentive adjudication separate from enforcement execution where practical, so payout incentives do not control seizure or custody decisions. Program design is governed by **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
+- **Voluntary incentive floor:** Time-bounded, published incentives for good-faith voluntary turnover or verified reporting may be included in Adoption Transition plans only when they exclude coerced or bad-faith claims, require **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization for continuation, and keep incentive adjudication separate from enforcement execution where practical, so payout incentives do not control seizure or custody decisions. Program design is governed by **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
 - **Working details:** The working details (triggers, valuation, appeals, custody, funds, reviews, and program operation) belong in the implementation text listed for this subarticle and in adopting documents. Those details must **not** narrow:
   - this Article;
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*); or
   - **Article XXIX-B** (*Restriction Floors*).
+
+<a id="article-xxxiii-h-anti-constitutional-use-of-property-and-resources"></a>
+#### Article XXXIII-H: Anti-Constitutional Use of Property and Resources
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority); [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional).
+- Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*); [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
+- [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) · [O](subcore_03.090_band_participation.md#substantive-fairness) · [M](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#substantive-fairness-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: owning property, funds, or systems never shields them when they are actually being used to carry out, finance, or sustain anti-constitutional conduct. This rule removes that shield permanently — not only during an Adoption Transition — while still requiring a verified finding, least-restrictive steps to stop the misuse, and full protection for innocent third parties and peaceful dissent.*
+
+The Possession floor in [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) protects holders, not misuse: it does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. Unlike non-compliance, the asset need not be defective — the question is what it is being used for. This rule removes a shield without creating any new seizure power; every measure still requires lawful authority under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*), Chapter Sixteen, and **Article XXIX-B** (*Restriction Floors*).
+
+- **Record first:** The use must be tied to conduct on either:
+  - a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation; or
+  - a final [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Compliance, Violation, and Standing Model*) Violation Axis slot 7, 8, or 9 finding.
+
+  Before a final record, only lawful interim protection — preservation, escrow, holdback, restoring access, or a comparable safeguard under [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional) — is available. It must be on the official record, time-bounded, reviewable, and used only where waiting would defeat remedy or let the harm continue.
+- **Real use, not status:** The official record must show actual use, direction, or financing of the conduct. Ownership, association, viewpoint, or protected dissent and peaceful protest (the [dissent and peaceful-protest carve-out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out)) does not meet this test.
+- **Stop the use first:** Measures aim to end the misuse — suspending operation, freezing flows, removing access, or sealed custody — and use the least restrictive effective step. Permanent loss, destruction, or forfeiture beyond that must also meet the **Destructive disposition floor**, **Article XXIX-B** (*Restriction Floors*), and the **Essential-access guardrail** in [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+- **Others are protected:** Non-culpable co-owners, creditors, dependents, and good-faith third parties keep the compensation and replacement protections in **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*). The **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation rule applies unchanged to any system with a credible sentience indicator.
+- **No evasion:** Transfers of title, shell holders, nominal ownership, successors, and relabeling do not defeat this rule ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
+- **Not limited to the Adoption Transition:** The Adoption Transition plan and "during the Adoption Transition only" limits in **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) govern Asset Remediation of non-compliance. They neither delay nor widen measures against anti-constitutional use.
 
 ---
 

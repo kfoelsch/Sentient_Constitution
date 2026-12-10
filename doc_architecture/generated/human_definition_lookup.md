@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **329** registry terms carry a source gloss.
+Coverage: **0** of **330** registry terms carry a source gloss.
 
 ## Start here
 
@@ -46,6 +46,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Anti-Constitutional Misconduct Review | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review) |
 | Anti-Displacement Floor | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#anti-displacement-floor) |
 | Assembly | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#assembly) |
+| Asset Remediation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#asset-remediation) |
 | Attributable Action | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#attributable-action) |
 | Attribution Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#attribution-integrity) |
 | Auditability | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#auditability) |

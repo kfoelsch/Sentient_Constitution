@@ -229,7 +229,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
+- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
 - Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan under **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*), and may not narrow this definition.
 - Read with:
   - [Gate](subcore_03.085_band_oversight.md#gate),

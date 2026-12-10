@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-07T00:31:49+00:00
+Generated: 2026-12-10T00:11:57+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **325/325** terms pass tier audit.
+Approved progress: **329/329** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -49,6 +49,7 @@ Approved progress: **325/325** terms pass tier audit.
 | Adoption Transition | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Adoption Transition Record | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Anti-Capture | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
+| Asset Remediation | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Cascading Failure | approved | primary_secondary | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Cause Finding | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Certification Condition | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
@@ -169,6 +170,7 @@ Approved progress: **325/325** terms pass tier audit.
 | Non-Imposition (Cooperative Interaction) | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Non-Separation | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Non-Statelessness | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
+| Ordinary Participation | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Parent-System Relationship | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Participation | approved | primary_only | tetrad_leg_head | `subcore_03.060_apex_participation_leg.md` | yes | pass |
 | Personhood | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
@@ -178,6 +180,7 @@ Approved progress: **325/325** terms pass tier audit.
 | Protected Characteristics | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Protected Internal-State Boundary | approved | primary_secondary | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
+| Recognized Sentient | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Refuge from Non-Compliance | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Reproductive Autonomy | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
 | Self-Determination | approved | primary_only | cluster_member | `subcore_03.090_band_participation.md` | yes | pass |
@@ -283,6 +286,7 @@ Approved progress: **325/325** terms pass tier audit.
 | Forum Family, Sentient | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Forum Family, Technical | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Foundational Constitutional Choice | approved | primary_only | cluster_member | `subcore_03.080_band_integrative.md` | yes | pass |
+| Freeze | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Fullest Protective Effect | approved | primary_only | cluster_member | `subcore_03.080_band_integrative.md` | yes | pass |
 | Game of Chance | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Gated Pathway | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
@@ -321,6 +325,7 @@ Approved progress: **325/325** terms pass tier audit.
 | Participant Standing | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Primary Role | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Primary-Stakes Routing | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Prior Art | approved | primary_only | cluster_member | `subcore_03.080_band_integrative.md` | yes | pass |
 | Proportionality | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Protected Reporting (Whistleblowing) | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Protected Reporting Retaliation and Access Interference | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
@@ -340,7 +345,6 @@ Approved progress: **325/325** terms pass tier audit.
 | Standing Effect | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Standing Lock | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Standing Record | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
-| Stay | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Subversion | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Sustained High-Gravity Pattern | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Under Challenge | approved | primary_only | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |

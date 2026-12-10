@@ -672,10 +672,10 @@ This subsection sets out how sentience-status claims are routed:
   A narrowing request supported only by parent-system evidence is not open for merits until independent indicator evidence is on the Forum Case Record.
 - **Inclusion is a shield for the entity, not the operator:** Contested-Sentient or affirmed status protects the entity's Chapter Four Rights Floor. It does not:
   - protect the operator's property or commercial interest in the deployment;
-  - exempt the deployment from system-level containment, halt, or quarantine under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) and **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) that is compatible with the entity's rights; or
+  - exempt the deployment from system-level containment, halt, or quarantine under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) and **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) that is compatible with the entity's rights; or
   - produce Contribution Axis credit for the operator.
 
-  A filing by an operator on behalf of its own product routes to **Integrity** review for taxonomy-of-convenience in the **inclusion** direction on the same terms this hook already applies to exclusion. Where the entity's status is contested or affirmed, the compatible system-level measure is containment that preserves the entity — not destructive disposition, which is governed by **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) preservation rules.
+  A filing by an operator on behalf of its own product routes to **Integrity** review for taxonomy-of-convenience in the **inclusion** direction on the same terms this hook already applies to exclusion. Where the entity's status is contested or affirmed, the compatible system-level measure is containment that preserves the entity — not destructive disposition, which is governed by **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) preservation rules.
 
 **Implementation:**
 

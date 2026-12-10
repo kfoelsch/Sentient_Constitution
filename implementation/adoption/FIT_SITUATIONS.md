@@ -33,18 +33,18 @@ This page is the process-support home for asking where this Constitution is a pr
 
 This Constitution is a **model constitution** for systems that materially affect sentients. It becomes **enforceable** for a particular body only after valid adoption under [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority). Until then it may guide, inform, or serve as a reference. It has no independent power to enforce against non-adopters.
 
-Valid adopters already named in Chapter Thirty-One §5 include — without limitation — constitutional federations, polities, sovereign or cooperative entities, organizations, system operators, system-developer consortia, or any other body that can **bind itself and the systems under its authority**. This page does not add to that list.
+Valid adopters already named in Chapter Twenty-Four §5 include — without limitation — constitutional federations, polities, sovereign or cooperative entities, organizations, system operators, system-developer consortia, or any other body that can **bind itself and the systems under its authority**. This page does not add to that list.
 
 Greenfield **AI institution building** sits at the top of the ranking because mixed human and AI stewards share one standard ([Chapter Two §16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)), the kits already sequence first-adopter, institution, and forum work, and “system operator” / “system-developer consortia” are named adopter kinds — not because this page invents an AI-only overlay.
 
-This page, the sketches, and the routing table **cannot narrow core text**. A filled kit that diverges from Chapter Twenty-Nine §12 or Chapter Thirty-One §5 is not a compliance path.
+This page, the sketches, and the routing table **cannot narrow core text**. A filled kit that diverges from Chapter Twenty-Two §12 or Chapter Twenty-Four §5 is not a compliance path.
 
 ---
 
 <a id="0-what-this-is-not"></a>
 ## 0. What this is not
 
-This page is **not** a founding kit, an adoption document fill-in, a Institutional Charter, a forum-structure map, or [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope). CS-4.350 sequences migration **after** a recorded Chapter Twenty-Nine adoption document.
+This page is **not** a founding kit, an adoption document fill-in, a Institutional Charter, a forum-structure map, or [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope). CS-4.350 sequences migration **after** a recorded Chapter Twenty-Two adoption document.
 
 This page does **not**:
 
@@ -86,9 +86,9 @@ Two modes of use are already named in [PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATI
 | Mode | What it is | When “adoption” language is honest |
 |---|---|---|
 | **Operations-guide use** | Pick up stacks for real-world problem solving without claiming full constitutional adoption | It is not. Attach the first-adopter kit’s [non-adoption banner](FIRST_ADOPTER_KIT.md#6-non-adoption-banner) when that is the actual situation |
-| **Full adoption** | A qualifying body records a Chapter Twenty-Nine adoption document, with Chapter Thirty-One custody, then [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) migration | Only after that adoption document exists in **that body’s** custody |
+| **Full adoption** | A qualifying body records a Chapter Twenty-Two adoption document, with Chapter Twenty-Four custody, then [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) migration | Only after that adoption document exists in **that body’s** custody |
 
-Track A in [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) lets a cooperative, research body, commons, or commercial form publish a [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity.md#institutional-charter) **without** a Chapter Twenty-Nine adoption document. Track B (oversight, certification steward, Standing-Record admin, amendment admin) waits on that adoption document. A Institutional Charter draft is not the adoption document, and the kit fill-in is not a live Institutional Charter.
+Track A in [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) lets a cooperative, research body, commons, or commercial form publish a [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity.md#institutional-charter) **without** a Chapter Twenty-Two adoption document. Track B (oversight, certification steward, Standing-Record admin, amendment admin) waits on that adoption document. A Institutional Charter draft is not the adoption document, and the kit fill-in is not a live Institutional Charter.
 
 **Same duties for both kinds of steward.** [Chapter Two §16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard). Do not invent an AI-only overlay. Do not exempt humans.
 
@@ -109,7 +109,7 @@ can they name independent review that is not the founding crew?
         ↓ no → operations-guide + own-conduct (non-adoption banner)
         ↓ yes, ordinary institution → Track A Institutional Charter (institution kit)
         ↓ yes, qualifying adopter can record §10.1–§10.2
-                → Chapter Twenty-Nine adoption document (first-adopter / scaling kits)
+                → Chapter Twenty-Two adoption document (first-adopter / scaling kits)
                 → Track B constitutional-function machinery (same institution kit)
                 → CS-4.350 for systems under that adoption document
 ```
@@ -134,7 +134,7 @@ Each sketch names a kit door. Filling that kit is still not adoption.
 
 **In-house mixed-crew ops inside one lab.** A system operator binds *its* deploy stack: refuse unlawful or unconstitutional instructions, keep reconstructable logs, no “model internals” veto over standing measurement, no human exemption from the costly cases. Kit door: [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md#shared-refusal-and-logging); if a qualifying body will record an adoption document, [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md).
 
-**Safety or alignment institute.** Ordinary research body first (Track A). Certification-steward or oversight machinery only after a recorded adoption document (Track B under [Article XXXIII-B](../../core_04.060_rights_part_g.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization)). Do not relabel the working group as [CI-6.215](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) oversight.
+**Safety or alignment institute.** Ordinary research body first (Track A). Certification-steward or oversight machinery only after a recorded adoption document (Track B under [Article XXXIII-E](../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization)). Do not relabel the working group as [CI-6.215](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) oversight.
 
 <a id="42-high-impact-system-operators"></a>
 ### 4.2 High-impact system operators (deploy, platform, product)
@@ -199,7 +199,7 @@ Named as valid adopters. [Chapter Twenty §3](../../core_20.000_governance.md#3-
 - Treating a participation vote, token vote, or standing score as authorization — or as sentience status ([Preamble §3.2](../../core_00.000_preamble.md#32-governance-layers); [Article XXVIII-A](../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)).
 - Founding Chapter Sixteen forum families from the cooperating crew and calling that independent review ([`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md)).
 
-If any “cannot bind” row in the first-adopter kit’s [scope honesty](FIRST_ADOPTER_KIT.md#3-scope-honesty) block is the actual situation, do not claim Chapter Twenty-Nine adoption.
+If any “cannot bind” row in the first-adopter kit’s [scope honesty](FIRST_ADOPTER_KIT.md#3-scope-honesty) block is the actual situation, do not claim Chapter Twenty-Two adoption.
 
 ---
 
@@ -216,7 +216,7 @@ If any “cannot bind” row in the first-adopter kit’s [scope honesty](FIRST_
 | Two sentients, or a first qualifying body | [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md) | A declaration, two declarations stapled, or §10.3 joining |
 | More than two sentients | [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md) | Live §10.3 rules; CS-4.350 phase names for headcount growth |
 | Founding a cooperative, research body, commons, or commercial form | [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) Track A | A live Institutional Charter until published in that body’s custody |
-| Founding oversight, certification-steward, Standing-Record, or amendment machinery | Same institution kit, [§1.1](INSTITUTION_FOUNDATION_KIT.md#11-track-b-function-pointers-same-kit) Track B | Live Track B before a recorded Chapter Twenty-Nine adoption document |
+| Founding oversight, certification-steward, Standing-Record, or amendment machinery | Same institution kit, [§1.1](INSTITUTION_FOUNDATION_KIT.md#11-track-b-function-pointers-same-kit) Track B | Live Track B before a recorded Chapter Twenty-Two adoption document |
 | Naming independent review, or founding forum families after an adoption document | [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md) | A markdown panel; staffing Track A from the cooperating crew |
 | Fitness screen plus own-conduct | [`SELF_APPLICATION_GATEWAY.md`](SELF_APPLICATION_GATEWAY.md) | Adoption |
 | Day-to-day next step at 2 a.m. | [`STEWARD_ENTRY_DOORS.md`](../STEWARD_ENTRY_DOORS.md) | A Standing Record or a parallel morals stack |

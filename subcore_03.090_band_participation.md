@@ -3177,7 +3177,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
   - [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life),
   - [Sentience-Status Adjudication Record](subcore_03.090_band_participation.md#sentience-status-adjudication-record),
   - [Chapter Sixteen](core_16.000_forum.md) (21.000), and
-  - [Chapter Twenty-Four](core_24.000_incorporation.md) (31.000) incorporated implementation text.
+  - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000) incorporated implementation text.
 
 </details>
 
@@ -3267,7 +3267,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 - Owner floor: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
 - Process owner: [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication).
 - Venue / minimum fields: [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4) (*Sentience-status adjudication* hook).
-- Incorporation: [Chapter Twenty-Four](core_24.000_incorporation.md) (31.000) (*dedicated record format enumerated this edition*).
+- Incorporation: [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000) (*dedicated record format enumerated this edition*).
 - Cluster component: [*Treatment of Life by Status*](subcore_03.090_band_participation.md#treatment-of-life-by-status) nested sub-block within [Animal Life, Sentient Life, and Sentience Status](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status).
 - Read with:
   - [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life),

@@ -94,8 +94,8 @@ Load-bearing count: 17 targets (plus their tests). If only those pass, citations
 | `ch13-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 13` | CH13-NEST-CANDIDATE | Ranked Chapter Thirteen packed-list rewrite candidates; advisory; `--strict` to block |
 | `ch14-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 14` | CH14-NEST-CANDIDATE | Ranked Chapter Fourteen packed-list rewrite candidates; advisory; `--strict` to block |
 | `ch15-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 15` | CH15-NEST-CANDIDATE | Ranked Chapter Twenty-One packed-list rewrite candidates; advisory; `--strict` to block |
-| `ch16-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 16` | CH16-NEST-CANDIDATE | Ranked Chapter Twenty-Seven packed-list rewrite candidates; advisory; `--strict` to block |
-| `ch17-nested-list-candidates` through `ch20-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 17..18` | CH17-NEST-CANDIDATE through CH20-NEST-CANDIDATE | Ranked Chapters Twenty-Eight–Thirty-One packed-list rewrite candidates; advisory; `--strict` to block |
+| `ch16-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 16` | CH16-NEST-CANDIDATE | Ranked Chapter Twenty packed-list rewrite candidates; advisory; `--strict` to block |
+| `ch17-nested-list-candidates` through `ch20-nested-list-candidates` | `tools/ch5_nested_list_candidate_audit.py --chapter 17..18` | CH17-NEST-CANDIDATE through CH20-NEST-CANDIDATE | Ranked Chapters Twenty-One–Thirty-One packed-list rewrite candidates; advisory; `--strict` to block |
 | `subarticle-gloss-audit` | `tools/subarticle_gloss_audit.py` | GLOSS-SUBARTICLE | Chapter Four `*In plain terms:*` on `#### Article` |
 | `readability-audit` | `tools/readability_audit.py` | — | `make regression-full`; optional `--with-subarticle-gloss` |
 | `owner-discipline-audit` | `tools/owner_discipline_audit.py` | OWNER-SINGLE-HOME | Heuristic O/M/A/C outside Ch3; use `--strict` to block |

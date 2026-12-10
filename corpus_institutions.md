@@ -47,7 +47,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 >
 > **Compatibility entrypoint:** this root file is the stable navigation wrapper for the institutions implementation file. Substantive CI text lives in the `corpus_institutions/` subfiles. Broad references to `corpus_institutions.md` continue to mean the institutions implementation file as a whole.
 >
-> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_institutions.md` is incorporated under Sentient Constitution Chapter Thirty-One. This wrapper is an index.
+> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_institutions.md` is incorporated under Sentient Constitution Chapter Twenty-Four. This wrapper is an index.
 
 </details>
 

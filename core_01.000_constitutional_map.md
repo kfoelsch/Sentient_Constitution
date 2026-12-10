@@ -198,7 +198,7 @@ Chapter Four owns and produces the following:
   - timeliness under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); and
   - Adoption Transition rules.
   The four parts organize these protections for planet-first reading.
-- **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Twenty-Six, forums, governance, and amendment rules must respect and not narrow, bypass, or hollow through procedure or proxy metrics.
+- **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Nineteen, forums, governance, and amendment rules must respect and not narrow, bypass, or hollow through procedure or proxy metrics.
 
 ### 7. System and Institutional Charters, Functional Independence, and Separation of Duties
 
@@ -474,7 +474,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 
 ### 10. Governance, Change, and Incorporation
 
-*In plain terms: Chapters Twenty-Seven through Thirty-One close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.*
+*In plain terms: Chapters Twenty through Twenty-Four close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.*
 
 Chapters **Twenty-Seven through Thirty-One** close this Constitution. Together they complete the [constitutional owner register](#6-principles-definitions-and-rights) for governance, change validity, and incorporation: who may govern legitimately, how the Constitution may lawfully change, and how adopted implementation text stays bound to constitutional source without silent drift.
 
@@ -499,7 +499,7 @@ Each summary below states what the chapter owns and what it produces.
 
 **[Chapter Twenty-Two — Amendment, ratification, and adoption](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)**
 
-- **What it owns:** How this Constitution may lawfully change — amendment procedure, ratification, and adoption — plus the **procedural guardrails** that follow Chapter Twenty-Eight's substantive one: changes must be published openly, traceable to authoritative custody, and remain meaningfully contestable with independent review where required.
+- **What it owns:** How this Constitution may lawfully change — amendment procedure, ratification, and adoption — plus the **procedural guardrails** that follow Chapter Twenty-One's substantive one: changes must be published openly, traceable to authoritative custody, and remain meaningfully contestable with independent review where required.
 - **What it produces:** A complete lawful change path. Only amendments and adoptions that clear both the **non-regression guardrail** and the **procedural guardrails** count as valid constitutional updates.
 
 **[Chapter Twenty-Three — Supremacy and external orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders)**

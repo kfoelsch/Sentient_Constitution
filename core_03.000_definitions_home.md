@@ -271,6 +271,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review)
 - [Anti-Displacement Floor](subcore_03.075_band_continuity.md#anti-displacement-floor)
 - [Assembly](subcore_03.090_band_participation.md#assembly)
+- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation)
 - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action)
 - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity)
 - [Auditability](subcore_03.085_band_oversight.md#auditability)

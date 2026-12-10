@@ -30,7 +30,7 @@ Named in [PRE_PUBLICATION_SPEC.md §3.1](implementation/PRE_PUBLICATION_SPEC.md)
 | Mode | What it is | When you can honestly say "we adopted it" |
 |---|---|---|
 | **Operations-guide use** | Using parts of the text as a practical guide for real problems, without claiming full constitutional adoption | Never. Attach the [non-adoption banner](implementation/adoption/FIRST_ADOPTER_KIT.md#6-non-adoption-banner) when this is your situation |
-| **Full adoption** | A qualifying body records a Chapter Twenty-Nine adoption document and keeps it in its own custody under Chapter Thirty-One | Only after that adoption document exists in **that body's** custody |
+| **Full adoption** | A qualifying body records a Chapter Twenty-Two adoption document and keeps it in its own custody under Chapter Twenty-Four | Only after that adoption document exists in **that body's** custody |
 
 <a id="fit-tests"></a>
 ## 3. Does It Fit Your Situation?
@@ -76,7 +76,7 @@ Same list as [FIT_SITUATIONS.md §5](implementation/adoption/FIT_SITUATIONS.md#5
 - Treating a participation vote, token vote, or standing score as authorization, or as a finding about sentience ([Preamble §3.2](core_00.000_preamble.md#32-governance-layers); [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)).
 - Staffing Chapter Sixteen review forums from the cooperating crew and calling that independent review ([FORUM_FOUNDATION_KIT.md](implementation/adoption/FORUM_FOUNDATION_KIT.md)).
 
-If any "cannot bind" row in the first-adopter kit's [scope honesty](implementation/adoption/FIRST_ADOPTER_KIT.md#3-scope-honesty) block describes your situation, do not claim Chapter Twenty-Nine adoption.
+If any "cannot bind" row in the first-adopter kit's [scope honesty](implementation/adoption/FIRST_ADOPTER_KIT.md#3-scope-honesty) block describes your situation, do not claim Chapter Twenty-Two adoption.
 
 <a id="where-to-go-next"></a>
 ## 6. Where to Go Next

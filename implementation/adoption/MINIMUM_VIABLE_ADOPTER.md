@@ -40,7 +40,7 @@ This page answers four questions for an operator who can name a headcount *N* an
 
 Owner files win on conflict. [CJS-24.110 §4](../../corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy), [CF-16.405 §3](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-3-core-structural-rule), [CI-6.205 §2](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes), and [Chapter Thirteen §5.2](../../core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum) are the binding minimums this page *uses*. The dollar and FTE columns are process-support estimates. They are not those floors.
 
-This page, the profiles, and the cost figures **cannot narrow core text**. A filled kit that diverges from Chapter Twenty-Nine §12 or Chapter Thirty-One §5 is not a compliance path.
+This page, the profiles, and the cost figures **cannot narrow core text**. A filled kit that diverges from Chapter Twenty-Two §12 or Chapter Twenty-Four §5 is not a compliance path.
 
 ---
 
@@ -113,20 +113,20 @@ Highest applicable class governs ([Subcore 8-A §1.2](../../subcore_08.010_syste
 <a id="3-modes-and-tracks"></a>
 ## 3. Modes and tracks
 
-*In plain terms: most near-term use is an operations guide. A Chapter Three Institutional Charter is cheaper than a Chapter Twenty-Nine adoption document. Live forum families wait on that adoption document. Do not merge those jobs.*
+*In plain terms: most near-term use is an operations guide. A Chapter Three Institutional Charter is cheaper than a Chapter Twenty-Two adoption document. Live forum families wait on that adoption document. Do not merge those jobs.*
 
 Two **modes** are already named in [PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) §3.1 and [FIT_SITUATIONS.md §2](FIT_SITUATIONS.md#2-two-modes). This page does not add a third.
 
 | Mode | What it is | When “adoption” language is honest |
 |---|---|---|
 | **Operations-guide use** | Pick up stacks for real-world problem solving without claiming full constitutional adoption | It is not. Attach the first-adopter kit’s [non-adoption banner](FIRST_ADOPTER_KIT.md#6-non-adoption-banner) |
-| **Full adoption** | A qualifying body records a Chapter Twenty-Nine adoption document, with Chapter Thirty-One custody, then [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) migration | Only after that adoption document exists in **that body’s** custody |
+| **Full adoption** | A qualifying body records a Chapter Twenty-Two adoption document, with Chapter Twenty-Four custody, then [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) migration | Only after that adoption document exists in **that body’s** custody |
 
 Two **institution tracks** live in [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md). Two **forum tracks** live in [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md). Do not merge them.
 
 | Track | Kit | What you are founding or naming | When it can go live |
 |---|---|---|---|
-| **Institution A** | Institution kit | Ordinary cooperative, research body, commons, or commercial form with a published [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity.md#institutional-charter) | A body can bind the named scope and passes the institution-kit cliffs. A Chapter Twenty-Nine adoption document is **not** required |
+| **Institution A** | Institution kit | Ordinary cooperative, research body, commons, or commercial form with a published [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity.md#institutional-charter) | A body can bind the named scope and passes the institution-kit cliffs. A Chapter Twenty-Two adoption document is **not** required |
 | **Institution B** | Same kit, [§1.1](INSTITUTION_FOUNDATION_KIT.md#11-track-b-function-pointers-same-kit) | Oversight, contest-route admin, Standing-Record admin, amendment admin, certification steward | After a recorded §10.1–§10.2 adoption document |
 | **Forum A** | Forum kit | A published backup, external reviewer, or existing adjudicative body the cooperating crew does **not** solely staff | Named on an adoption document, or used as operations-guide backup. **Not** a Chapter Sixteen forum family |
 | **Forum B** | Same kit | The six Chapter Sixteen families as a published CF-16.405 structure | After a recorded adoption document. Drafting the map before an adoption document is scaffolding only |
@@ -153,7 +153,7 @@ Do not skip a row because it is expensive. Skipping a row and still claiming the
         ↓ yes
 4. Institution Track A Institutional Charter (ordinary body), if you are founding one
         ↓
-5. Chapter Twenty-Nine §12.1–§12.2 adoption document in that body's custody
+5. Chapter Twenty-Two §12.1–§12.2 adoption document in that body's custody
    (Forum Track A naming goes on the adoption document)
         ↓
 6. Institution Track B functions (oversight, Standing-Record admin,
@@ -227,7 +227,7 @@ First adopters use §10.1–§10.2. There are no published existing-adopter join
 
 *In plain terms: required means the owner file already requires it at that mode. Optional means domain- or workload-triggered. Reading a CI or CF file is not the same as staffing an office.*
 
-Companion files bind **when incorporated** under Chapter Thirty-One, and **only within the stated adoption scope**. Operations-guide users read them as a guide. They do not staff the offices.
+Companion files bind **when incorporated** under Chapter Twenty-Four, and **only within the stated adoption scope**. Operations-guide users read them as a guide. They do not staff the offices.
 
 <a id="51-forum-families-chapter-fifteen"></a>
 ### 5.1 Forum families (Chapter Sixteen)
@@ -317,7 +317,7 @@ Treat these as **duty homes**, not automatically as separate offices. One body m
 |---|---|
 | **Typical *N*** | 8–80 |
 | **Typical class** | **P**, **L**, or contained **C**. Class B/A is usually the wrong class for Track A-only |
-| **Mode** | Still not Chapter Twenty-Nine adoption. Ordinary institution under a published Chapter Three Institutional Charter |
+| **Mode** | Still not Chapter Twenty-Two adoption. Ordinary institution under a published Chapter Three Institutional Charter |
 | **Required bodies** | Formation/integrity CI duties ([§5.2](#52-institution-families-ci)). Documented CI-6.205 §2 lanes. Forum Track A independent review that is **not** the founding crew |
 | **Optional** | Domain CI-4.220–CI-4.270 that match the work. **CI-4.255** for cooperatives and commons. **CI-4.210** if charging |
 | **Order** | Steps 1–4. Do not open Institution Track B or Forum Track B |
@@ -369,7 +369,7 @@ Worked row, because this is the case the backlog named.
 
 | | Honest | Not honest |
 |---|---|---|
-| **N = 40, Class L research tools, no outside dependents** | Profile 1. Optional Profile 2 if they found a research body they can bind. Classify as **L** (or **P** only if effects truly stay inside the private unit) | Calling the lab Slack “Integrity forums.” Claiming Chapter Twenty-Nine adoption |
+| **N = 40, Class L research tools, no outside dependents** | Profile 1. Optional Profile 2 if they found a research body they can bind. Classify as **L** (or **P** only if effects truly stay inside the private unit) | Calling the lab Slack “Integrity forums.” Claiming Chapter Twenty-Two adoption |
 | **N = 40, Class C evaluation cluster used by other labs** | Profile 1 or 2. Forum Track A = an existing external reviewer. Do not found families | Profile 3 without a named hosted path that filers can actually use |
 | **N = 40, Class B deployed system others cannot substitute in time** | Profile 1 as operations-guide **for the duties they can keep**. Full adoption waits until they can bind hosted or in-house family capacity **and** fund remedy under Chapter Nineteen §5.2, including its documented-departure conditions. CJS-24.110 §4 already wants fifteen lane sentients at Class B before forums | “We are a small lab, so Class P.” Standing up lock machinery. Relabeling the safety team as six forum families |
 | **N = 40, wants in-house six families** | Does not fit Profile 4. Stop | Any sentence that starts “we adopted” and ends with the same forty sentients on every bench |
