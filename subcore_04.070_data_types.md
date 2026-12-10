@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 4-A is the constitutional owner of **data types**: how data is typed, the rule that the most restrictive applicable type governs, anti-circumvention, the access-posture bands, cross-domain governance, separation and attribution, the Type O public baseline, and the data types themselves (**Type E**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**). The procedures for recording, disclosing, auditing, and challenging a system's data types stay in the systems corpus.
+Subcore 4-A is the constitutional owner of **data types**: how data is typed, the rule that the most restrictive applicable type governs, anti-circumvention, the access-posture bands, cross-domain governance, separation and attribution, the Type O public baseline, and the data types themselves (**Type E**, **F**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**). The procedures for recording, disclosing, auditing, and challenging a system's data types stay in the systems corpus.
 
 ---
 
@@ -42,7 +42,7 @@ It also carries out the collection, retention, and use disciplines in [Chapter T
 This Subcore implements:
 
 - **How data is typed**
-  - **Data typing** — every material dataset is assigned one or more types defined in **[§12 Data Classifications](#12-data-classifications)** (**Type E**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**)
+  - **Data typing** — every material dataset is assigned one or more types defined in **[§12 Data Classifications](#12-data-classifications)** (**Type E**, **F**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**)
   - **Most-restrictive rule** — where more than one type applies, the strongest applicable protections govern ([§3](#most-restrictive-applicable-classification-governs) *When it is unclear*), subject to proportionality under:
     - **CJS-3.125 §11** (*distributed and proportional authority terms*)
     - **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)
@@ -154,7 +154,7 @@ Data classification under this Subcore is binding across all systems, processes,
   - **license, assign, or place under any commercial grant** data that is not a work eligible under [§12.13.1](#12131-what-can-be-granted) (*What Can Be Granted*), or use a grant to escape the audit, accessibility, or disclosure duties of any type
 - **Misuse of classification and Type O:**
   - **use** classification to **evade** constitutional requirements, **justify unnecessary** restriction of participation or access, **conceal** systemic risk or harm, or **create artificial barriers** to audit, verification, or accountability
-  - **treat** restricted source data (including **Type H**, **Type I**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §10 (*Type O Baseline for Class A/B/C Systems*) and [§12 Data Classifications](#12-data-classifications)
+  - **treat** restricted source data (including **Type F**, **Type H**, **Type I**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §10 (*Type O Baseline for Class A/B/C Systems*) and [§12 Data Classifications](#12-data-classifications)
 
 
 ### 6. Access-posture bands
@@ -167,7 +167,7 @@ Each type belongs to one **access-posture band**. Bands define shared default ac
 |---|---|---|
 | **Open / accessible by default** | **Type O**, **Type E** | Strong presumption of openness or accessibility; hold-backs are narrow |
 | **Audit-accessible, not public** | **Type G** | Fully auditable through structured or qualified audit access; not public by default; public face is [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) |
-| **Restricted by default** | **Type H**, **Type I**, **Type S**, **Type Y** | Access only for defined legitimate purposes, consent, or justified override as the type requires; **Type S** is also time-bound and review-bound; **Type Y** release, reuse, and retention follow the creator's direction |
+| **Restricted by default** | **Type F**, **Type H**, **Type I**, **Type S**, **Type Y** | Access only for defined legitimate purposes, consent, or justified override as the type requires; **Type S** is also time-bound and review-bound; **Type Y** release, reuse, and retention follow the creator's direction |
 | **Non-accessible by default** | **Type N** | Access only through explicit, informed, freely given consent or justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*) |
 | **Public by creator release** | **Type W** | Open to view while the creator keeps it public; every other use needs the creator's consent; withdrawn or deleted on the creator's request |
 | **Licensed or assigned** | **Type U**, **Type T** | Release scope and commercial use follow a recorded grant; uses the grant does not name need the consent of the creator (**Type U**) or rights-holder (**Type T**); the creator's reserved rights are never part of the grant |
@@ -692,6 +692,7 @@ These type letters name different kinds of data and how they are usually shared 
 - **Type G** — Governance and operational source data: sensitive records of how systems are run, decided, risked, and challenged; fully auditable through structured or qualified audit access, but not public by default.
 
 **Restricted by default** — purpose-limited access; consent or justified override as the type requires ([§6 Access-posture bands](#6-access-posture-bands)):
+- **Type F** — Confidential Business and Functional Information: internal business or functional information with a justified need for restricted access; subject to audit, disclosure, and the protections of every applicable type.
 - **Type H** — Historical, relational, transactional, and participation data: logs of interactions, exchanges, and activity patterns; restricted by default.
 - **Type I** — Identity and attribution data: who is who and who did what, for verification and accountability without unnecessary tracking; restricted by default.
 - **Type S** — Safety, security, and restricted investigation data: temporary exploit-, investigation-, or compromise-sensitive material; restricted by default, time-bound, and review-bound.
@@ -1666,6 +1667,23 @@ The following rules complete the commercial-grant framework:
 - Disputes over a grant's scope, violation, termination, reclaim, or reserved rights must have an accessible, timely path to resolution under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). While a dispute is open, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm.
 - A grant continues on a creator's death for its remaining term. The deceased creator's reserved rights are handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
 - Where a licensee or rights-holder ceases to exist without a successor permitted under [§12.11.1](#12111-type-u-access-and-handling-duties) (*Type U Access and Handling Duties*) or [§12.12.1](#12121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*), the grant ends and the work returns to the creator under the end-of-grant rules for its type.
+
+
+#### 12.14 Type F: Confidential Business and Functional Information
+
+*In plain terms: some internal business information needs limited access, such as an unannounced pricing plan or a confidential supplier negotiation. The system must explain why the restriction is needed. A proprietary label cannot hide risks, defeat audit or required disclosure, or give anyone an exclusion right the Constitution does not grant.*
+
+**Accessibility posture:** Restricted by default under [§6 Access-posture bands](#6-access-posture-bands), subject to the justification and disclosure rules below.
+
+**Definition:** Non-public business or functional information whose disclosure or use would cause a material harm to a legitimate confidentiality interest, where restricting access is justified under **CJS-3.125 §12** (*burden-of-justification and constraint terms*). Examples may include internal pricing plans, supplier negotiations, commercial strategies, and confidential technical or functional details. Whether information qualifies depends on its content, context, and the harm shown; a proprietary label, internal status, or preference for secrecy alone does not establish **Type F**.
+
+**Handling and review:** Systems holding **Type F** data must:
+- document the specific reason and scope for restriction, limit access and use to justified purposes, and review the restriction under [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance)
+- provide effective structured or qualified audit access where required under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access), using protective handling consistent with the applicable access rules
+- meet required public disclosure and provide lawful substitutes where the applicable rule permits them; **Type F** does not displace **Type O** publication or **Type E** accessibility duties
+- apply the protections of every other applicable type under [§3 Determination of Classification](#3-determination-of-classification), including **Type G** for governance and operational source records, **Type Y** or other applicable work types for a sentient creator's work, and personal-data types where implicated
+
+**No new exclusion right:** **Type F** limits handling of qualifying information; it does not itself create or extend ownership, a commercial grant, an exclusion right, or a right to prevent repair, interoperability, truthful scrutiny, or required disclosure. Claims over works and functional information remain governed by [**Article XXIII-D**](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and the applicable provisions that follow it.
 
 ---
 
