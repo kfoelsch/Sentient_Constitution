@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Find Markdown unordered lists with five or more sibling bullets.
+
+Without paths, scan the full binding corpus. With paths, scan the named files.
+Nested lists are counted separately from their parents. This is a review aid:
+a long list is not necessarily a defect and the command does not change files.
+"""
+from __future__ import annotations
+
+import argparse
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+from corpus_paths import binding_corpus_scope
+
+BULLET = re.compile(r"^( *)([-+*])\s+\S")
+HEADING = re.compile(r"^\s*#{1,6}\s+(.+?)\s*#*\s*$")
+FENCE = re.compile(r"^\s*(`{3,}|~{3,})")
+
+
+@dataclass
+class ListRun:
+    start: int
+    indent: int
+    count: int
+    heading: str
+
+
+def find_lists(text: str, minimum: int = 5) -> list[ListRun]:
+    """Return sibling-list runs, including nested runs, outside fenced code."""
+    found: list[ListRun] = []
+    stack: list[ListRun] = []
+    heading = "(before first heading)"
+    fence_char = ""
+    fence_length = 0
+    in_comment = False
+
+    def close_to(indent: int) -> None:
+        while stack and stack[-1].indent >= indent:
+            run = stack.pop()
+            if run.count >= minimum:
+                found.append(run)
+
+    for number, original in enumerate(text.splitlines(), 1):
+        line = original.expandtabs(4)
+        stripped = line.strip()
+        if in_comment:
+            if '-->' in line:
+                in_comment = False
+            continue
+        if stripped.startswith('<!--'):
+            in_comment = '-->' not in stripped
+            continue
+        fence = FENCE.match(line)
+        if fence:
+            token = fence.group(1)
+            if not fence_char:
+                fence_char, fence_length = token[0], len(token)
+            elif token[0] == fence_char and len(token) >= fence_length:
+                fence_char = ''
+            continue
+        if fence_char:
+            continue
+        match = BULLET.match(line)
+        if match:
+            indent = len(match.group(1))
+            while stack and stack[-1].indent > indent:
+                close_to(stack[-1].indent)
+            if stack and stack[-1].indent == indent:
+                stack[-1].count += 1
+            else:
+                stack.append(ListRun(number, indent, 1, heading))
+            continue
+        h = HEADING.match(line)
+        if h:
+            close_to(0)
+            heading = h.group(1)
+        elif stripped and stack:
+            indent = len(line) - len(line.lstrip())
+            if indent <= stack[-1].indent:
+                close_to(indent)
+    close_to(0)
+    return sorted(found, key=lambda run: (run.start, run.indent))
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('paths', nargs='*', type=Path, help='Markdown files (default: the full binding corpus)')
+    parser.add_argument('--minimum', type=int, default=5, help='Minimum sibling bullets (default: 5)')
+    parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+    args = parser.parse_args()
+    if args.minimum < 1:
+        parser.error('--minimum must be at least 1')
+    root = args.root.resolve()
+    paths = args.paths or [root / name for name in binding_corpus_scope(root) if (root / name).is_file()]
+    total = 0
+    for path in paths:
+        path = path if path.is_absolute() else root / path
+        try:
+            label = str(path.relative_to(root))
+        except ValueError:
+            label = str(path)
+        for run in find_lists(path.read_text(encoding='utf-8'), args.minimum):
+            print(f'{label}:{run.start}: {run.count} bullets (indent {run.indent}) — {run.heading}')
+            total += 1
+    print(f'{total} list(s) with at least {args.minimum} sibling bullets.')
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

@@ -2962,4 +2962,6 @@ Committed on `work`.
 
 **One thousand four hundred and seventy-second move (Subcore 4-A: group protective storage and key-custody lists; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: organize the long lists in §6.2 using categories and subbullets). In [Subcore 4-A](subcore_04.070_data_types.md), group the existing requirements and key-related limits under descriptive labels while keeping the owner-copy limit and existing wording. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and seventy-third move (Long bullet-list finder; 2026-12-09; advisory tooling; uncommitted).** Decision (custodian, asked in session: write a script to catch lists with at least five bullets and test it on Subcore 4-A). Added [find_long_bullet_lists.py](tools/find_long_bullet_lists.py), its tests, and usage in [tools/README.md](tools/README.md). The read-only tool reports unordered sibling lists of five or more bullets, counts nested lists separately, and scans the binding corpus by default. It adds no blocking audit or corpus duty. Uncommitted.
+
 **Next file:** [README.md](README.md)

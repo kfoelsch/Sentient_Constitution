@@ -158,3 +158,7 @@ A subsection rule may set `heading_level` (3–6) to promote a bold numbered sub
 The report is a review queue, not proof of completeness. Check bare numbered link labels, unlinked references, non-Markdown data and tool constants, other anchor aliases, section ranges, Mermaid diagrams, reader maps, and front doors manually; regenerate derived files and run the applicable audits. The section-label audit does not check citation sources under `implementation/` or `evaluation/`. Compare operative text before and after with an appropriate obligation inventory or inverse mapping. Run the focused tool checks with `python3 tools/test_section_migration.py`.
 
 The example spec in `tools/section_migration_specs/chapter_two_2026_11_26.json` records the Chapter Two move against its pre-move tree; use a fresh spec for a later move.
+
+### Find long bullet lists
+
+Run `python3 tools/find_long_bullet_lists.py subcore_04.070_data_types.md` to identify unordered lists with at least five sibling bullets. Nested lists are counted separately. Omit the path to scan the binding corpus, or pass `--minimum` to choose another threshold. This is an advisory review tool; it does not change files.
