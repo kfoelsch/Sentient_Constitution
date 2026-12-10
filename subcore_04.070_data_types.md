@@ -1094,10 +1094,10 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - the same **health-linked** categories when data are attributable to a verifiable identity
   - **sensitive financial or similar private** records when they identify a sentient
 
-**Personal histories include:**
-- purchase and payment, browsing, search, reading, viewing, and listening histories
-- location, movement, contact-list, social-graph, device, and app histories
-- participation and consent information, and inferences, scores, classifications, and audience segments about an identified or reasonably identifiable sentient
+**Personal histories include records of individual events and histories about an identified or reasonably identifiable sentient, including:**
+- transactions and transfers; purchases and payments; and browsing, search, reading, viewing, and listening activity
+- location, movement, contact lists, social graphs, communication and interaction metadata, and system access, device, and app usage
+- participation and consent information, including consent receipts and revocation events, and inferences, scores, classifications, and audience segments
 
 **One personal-data floor.** All Type I data follows the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data). Its anti-sale and anti-brokerage floor applies whether the information concerns identity, health, finances, participation, activity, or another personal subject. Public availability does not erase privacy or authorize brokerage. Required attribution, public oversight, survival-coordination disclosure, audit, and lawful substitutes remain governed by their own constitutional rules and applicable collision process.
 
@@ -1107,8 +1107,8 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - require consent under the [shared consent-integrity standard](#64-shared-consent-integrity), or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), for use beyond core operational necessity
   - give sentients access, where feasible, to their own participation, exchange, and activity information, its purposes, and material inferences or classifications affecting their rights, standing, or opportunities
 - **Retention and protection:**
-  - retain information no longer than justified by purpose, safety, audit, or stakeholder need; periodically review it for deletion, aggregation, or de-identification; and scale retention to impact, dispute and audit needs, reversibility, and surveillance risk
-  - not use it to create hidden or coercive behavioral profiling, material informational advantages that impair a sentient's ability to understand, challenge, or respond, or inference, approximation, or reconstruction of Type N data without meeting Type N requirements
+  - retain information no longer than necessary for the justified purpose, and do not retain fine-grained behavioral histories longer than justified by purpose, safety, audit, or stakeholder need; periodically review it for deletion, aggregation, or de-identification; and scale retention to impact, dispute and audit needs, reversibility, and surveillance risk
+  - not use it to create hidden or coercive behavioral profiling, including opaque social scoring, predictive manipulation, or differential treatment that is not transparent, challengeable, and aligned with this Constitution; material informational advantages that impair a sentient's ability to understand, challenge, or respond; or inference, approximation, or reconstruction of Type N data without meeting Type N requirements
   - not expose, combine, or retain personal histories in ways that create latent reconstruction of Type N or additional Type I data; apply the more protective applicable obligations where aggregation, analysis, or linkage enables reconstruction or approximation beyond the original scope
   - not use external, contractor-held, foreign-partner, or parallel flows to evade the limits that would govern direct collection, linkage, or analysis
 
