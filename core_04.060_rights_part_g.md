@@ -434,39 +434,48 @@ Adoption Transition governance exists to secure continuity and non-regression. I
 
 **How an Adoption Transition runs — five parallel pushes:** An adopter moves from legacy operation to steady state through five coordinated, gate-verified pushes — whose detailed operational rules, qualification-bridging floors, and virtual-first vs. territorial scaling live in [Subcore 4-C](subcore_04.090_adoption_transition_architecture.md#subcore-4-c-adoption-transition-architecture-and-operational-pushes) (*Adoption Transition Architecture and Operational Pushes*):
 
+
+The two bands group the work for reading; the pushes run in parallel, and the arrows do not make completing either mapping push a prerequisite for starting the transition elements. Matching A connectors show the return to mapping the legacy landscape after an off-ramp.
+
 ```mermaid
 flowchart TB
-    Start["Day 1 · Adopting Document Takes Effect<br/>Restraint duties bind · Adoption Transition Record opens · Starting measures taken"]
-
-    subgraph Parallel["Five Core Transition Pushes (gate-driven, ledger-verified)"]
+    Start["Day 1 · Adopting Document Takes Effect<br/><br/>Restraint duties bind · Adoption Transition Record opens · Starting measures taken"]
+    subgraph Mapping["Mapping · Two of the Five Parallel Pushes"]
         direction LR
-        P1["1 · Map Legacy Landscape<br/>Inventory existing institutions, systems,<br/>power centers, gaps & external interfaces"]
-        P2["2 · Map & Bridge Qualifications<br/>Map legacy credentials to constitutional roles,<br/>provisional clearances, bridging & non-legacy routes"]
-        P3["3 · Build Public Institutions<br/>Stand up enabling Chapter 7 offices,<br/>forums, oversight, audit & remedy"]
-        P4["4 · Transition Legacy Entities<br/>Re-charter & migrate existing institutions<br/>and systems in priority order (no gap year)<br/>+ Asset Remediation for unfixable assets"]
-        P5["5 · Born-Compliant New Entities<br/>Align all new institutions, systems,<br/>and material expansions from Day 1"]
+        P1["1 · Map Legacy Landscape<br/><br/>Inventory existing institutions, systems,<br/>power centers, gaps & external interfaces"]
+        P2["2 · Map & Bridge Qualifications<br/><br/>Map legacy credentials to constitutional roles,<br/>provisional clearances, bridging & non-legacy routes"]
+        RetryIn(("A")) --> P1
+        P1 ~~~ P2
     end
 
-    Culture["Cross-Cutting · Capability, Training & Civic Readiness<br/>Steward training · public literacy · working challenge & reporting habits"]
-    Gate{"Verified Gate &<br/>Enforcement-Readiness Check"}
-    Offramp["Off-Ramp / Re-Baseline (Art. XXXIII-F)<br/>Fix broken verification · adjust dates/owners<br/>(never lower floor or starting measure)"]
-    End["Steady State · Publish Adoption Charter<br/>Interim powers sunset · Adoption Transition Record archived"]
+    subgraph Transition["Transition Elements · Three of the Five Parallel Pushes"]
+        direction LR
+        P3["3 · Build Public Institutions<br/><br/>Stand up enabling Chapter 7 offices,<br/>forums, oversight, audit & remedy"]
+        P4["4 · Transition Legacy Entities<br/><br/>Re-charter & migrate existing institutions<br/>and systems in priority order (no gap year)<br/>+ Asset Remediation for unfixable assets"]
+        P5["5 · Born-Compliant New Entities<br/><br/>Align all new institutions, systems,<br/>and material expansions from Day 1"]
+        P3 ~~~ P4 ~~~ P5
+    end
 
-    Start --> P1
-    Start --> P2
-    Start --> P3
-    Start --> P5
-    P1 --> P3
-    P1 --> P4
-    P2 --> P3
-    P2 --> P4
-    P2 --> P5
-    P3 --> P4
-    P3 & P4 & P5 --> Culture
+    Culture["Cross-Cutting · Capability, Training & Civic Readiness<br/><br/>Steward training · public literacy · working challenge & reporting habits"]
+    Gate{"Verified Gate &<br/>Enforcement-Readiness Check"}
+    Offramp["Art. XXXIII-F · Off-Ramp / Re-Baseline<br/><br/>Fix broken verification · adjust dates/owners<br/>(never lower floor or starting measure)"]
+    RetryOut(("A"))
+    End["Steady State · Publish Adoption Charter<br/><br/>Interim powers sunset · Adoption Transition Record archived"]
+
+    Start --> Mapping
+    Start --> Transition
+    Mapping --> Culture
+    Transition --> Culture
     Culture --> Gate
     Gate -- "Criteria met" --> End
-    Gate -- "Stalled / failed" --> Offramp
-    Offramp --> P1
+    Gate -- "Stalled / failed" --> Offramp --> RetryOut
+
+    classDef step fill:#1e293b,stroke:#60a5fa,color:#ffffff
+    classDef decision fill:#1e293b,stroke:#fbbf24,color:#ffffff
+    class Start,P1,P2,P3,P4,P5,Culture,Offramp,End,RetryIn,RetryOut step
+    class Gate decision
+    style Mapping fill:#0f172a,stroke:#60a5fa,color:#ffffff
+    style Transition fill:#0f172a,stroke:#60a5fa,color:#ffffff
 ```
 
 These Articles state the operative floors:
