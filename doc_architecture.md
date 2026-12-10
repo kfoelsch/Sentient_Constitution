@@ -2980,4 +2980,6 @@ Committed on `work`.
 
 **One thousand four hundred and eighty-first move (Subcore 4-A: list core personal data in the onward-transfer scope; 2026-12-10; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: add bullets to the core-personal-data scope paragraph). In [Subcore 4-A §6.6](subcore_04.070_data_types.md#66-onward-transfer-of-type-h-and-type-i-data), separate the Type I and Type H categories and group the Type H histories into subbullets, retaining the derived information and source-independent scope. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and eighty-second move (Personal-data type redesign: implementation plan; 2026-12-10; planning only; uncommitted).** Decision (custodian, asked in session: draft a full plan for the Type H and Type I redesign). Added [the implementation plan](project/plans/personal_data_type_redesign_plan_2026-12-10.md), covering unresolved policy choices, duty preservation, migration, case tests, and validation. No constitutional duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
