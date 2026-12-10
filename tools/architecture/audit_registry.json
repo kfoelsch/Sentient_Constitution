@@ -1160,6 +1160,16 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "data-type-description-audit": {
+      "category": "links",
+      "run": "auto",
+      "writes": false
+    },
+    "data-type-description-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

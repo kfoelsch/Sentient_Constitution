@@ -689,6 +689,12 @@ article-cite-gloss-audit:
 article-cite-gloss-audit-test:
 	$(PYTHON) tools/test_apply_article_cite_gloss.py
 
+data-type-description-audit:
+	$(PYTHON) tools/data_type_description_audit.py --root .
+
+data-type-description-audit-test:
+	$(PYTHON) tools/test_data_type_description_audit.py
+
 system-class-term-audit:
 	$(PYTHON) tools/apply_system_class_term.py --root . --check
 
@@ -884,6 +890,8 @@ regression:
 		article-cite-gloss-audit \
 		article-cite-gloss-audit-test \
 		system-class-term-audit-test \
+		data-type-description-audit \
+		data-type-description-audit-test \
 		heading-echo-topic-audit \
 		heading-echo-topic-audit-test \
 		heading-runin-echo-audit \

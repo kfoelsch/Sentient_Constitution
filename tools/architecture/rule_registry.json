@@ -654,6 +654,13 @@
       "summary": "A numbered anti-constitutional-misconduct criterion carries the name of every criterion it cites, in a parenthetical right after the number: \"criterion 3 (*Material rollback effect*)\", \"criteria 1 and 2 (*Willful deceptive intent* and *Knowing falsification or suppression*)\", and a range such as \"criteria 1–4\" names each of the four. The names are the ones Subcore 19-A §5.3 gives. A list introduction that ends in a colon and is followed by the numbered definition lines is accepted, and the audit fails if §3.3 stops giving one of the six names. There is no baseline; `python3 tools/criterion_named_audit.py --fix` inserts the names.",
       "make_target": "criterion-named-audit",
       "status": "blocking"
+    },
+    {
+      "id": "DATA-TYPE-DESCRIPTION-01",
+      "legacy_ref": "data-type migration: retired H/I descriptions",
+      "summary": "Flag retired Type H/I titles and known ambiguous mappings of personal data to the former H/I/N labels across the binding corpus.",
+      "make_target": "data-type-description-audit",
+      "status": "blocking"
     }
   ]
 }

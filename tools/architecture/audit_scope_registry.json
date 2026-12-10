@@ -963,6 +963,9 @@
     },
     "long-bullet-list-audit": {
       "scope": "corpus"
+    },
+    "data-type-description-audit": {
+      "scope": "corpus"
     }
   }
 }
