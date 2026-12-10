@@ -20,7 +20,13 @@ Subcore 4-A is the constitutional owner of **data types**: how data is typed, th
 
 *In plain terms: this is where the Constitution says what kinds of data there are and how each kind must be handled, so that the Chapter Four Rights Floors rest on trustworthy data. Every material dataset gets a type, and the type sets who may see it and how it must be protected. This Subcore also sets rules for access, integrity, identity self-ownership, and Class A/B/C continuity. Systems must stay able to publish the truth, with safeguards that grow stronger as impact grows.*
 
-**Sentient Constitution Chapter Four** (Articles **I**–**XXXIII**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling — including info-sphere, audit, and comprehensibility duties (e.g., **Articles XXII** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XX** (*Comprehensibility and Complexity Stewardship*)). This Subcore implements those duties in the systems layer.
+**Sentient Constitution Chapter Four** (Articles **I**–**XXXIII**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling, including info-sphere, audit, and comprehensibility duties. Examples include:
+
+- **Article XVIII** (*Audit, Transparency, and Independent Verification*);
+- **Article XX** (*Comprehensibility and Complexity Stewardship*); and
+- **Article XXII** (*Info-Sphere Integrity*).
+
+This Subcore implements those duties in the systems layer.
 
 **Truthful publication:** Systems must preserve the practical ability to publish truthful information while maintaining safeguards for harm prevention, privacy, trust, and system integrity. Within its boundaries, a system must impose proportionate safeguards on publication where necessary to preserve trust, safety, and constitutional compliance, scaled to its class and potential impact.
 

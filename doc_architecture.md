@@ -2938,4 +2938,6 @@ Committed on `work`.
 
 **One thousand four hundred and sixtieth move (Article XXXIII chart: keep five pushes in one row with a direct return arrow; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: the direct arrow distorted the chart; keep the five pushes in a row). In [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining), place the labeled mapping and transition boxes in one horizontal group and direct the off-ramp arrow to that group, labeled to revisit mapping. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and sixty-first move (Subcore 4-A: list examples of Chapter Four rights; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: place bullets in the Chapter Four rights passage). In [subcore_04.070_data_types.md](subcore_04.070_data_types.md), present the three cited Article examples as a bulleted list. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)
