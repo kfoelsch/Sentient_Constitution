@@ -234,4 +234,4 @@ The Public Audit Office audits the disclosures that members and panelists of cov
 
 **Previous file:** [subcore_04.070_data_types.md](subcore_04.070_data_types.md)
 
-**Next file:** [core_05.000_charters.md](core_05.000_charters.md)
+**Next file:** [subcore_04.090_adoption_transition_architecture.md](subcore_04.090_adoption_transition_architecture.md)

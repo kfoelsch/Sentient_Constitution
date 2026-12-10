@@ -157,7 +157,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - ordinary domain governance after structures and processes are already authorized; and
     - ordinary [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) — giving more say to those more affected — used to set founding or reauthorization votes ([Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers)).
   - **Operative home:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
-  - **Rights Floor:** [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Twenty-Seven rules must not narrow.
+  - **Rights Floor:** [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Twenty rules must not narrow.
 <a id="constitutional-contract-layer-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether claimed governing power rests on a real Constitutional Contract — documented legitimacy, equal founding voice, and lasting terms that stay aligned with this Constitution — not size, popularity, or market reach alone.
@@ -230,7 +230,7 @@ A constitution with many parts can be played off against itself: one rule cited 
   - **Primary failure:** re-routing foundational questions as high-impact weighted choices under [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules so as to defeat equal participation at the authorization layer.
   - **Secondary failure:** nesting impact-weighting inside legitimacy-mechanism design so the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
-    - use of loss-of-standing as a durable-political-voice disqualification vector that fails the Chapter Twenty-Seven §6.1 *Entitlement and eligibility* — *Durable political-voice floor* tests, except for final Chapter Fourteen anti-constitutional misconduct withholding pending full restitution; or
+    - use of loss-of-standing as a durable-political-voice disqualification vector that fails the Chapter Twenty §6.1 *Entitlement and eligibility* — *Durable political-voice floor* tests, except for final Chapter Fourteen anti-constitutional misconduct withholding pending full restitution; or
     - substrate-class, calendar-age, or lineage participation-weight factors ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
 
 ---
@@ -282,7 +282,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - Check auditability: records show scope, renewal or reauthorization cadence, and material limits on delegated power, in proportion to system classification and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
     - Check that there are [contestable](subcore_03.070_band_accountability.md#contestability) challenge routes when authorization is disputed, drifts, or is captured and, where feasible, a path to peaceful succession or reauthorization.
     - Where the mechanism decides [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice), check that it gives each entitled sentient an equal vote under the political-equality floor ([Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
-    - Where it uses sortition, apply the sortition integrity floor in **Chapter Twenty-Seven §3.1** (*Mechanism Families, Auditability, and Pluralism*).
+    - Where it uses sortition, apply the sortition integrity floor in **Chapter Twenty §3.1** (*Mechanism Families, Auditability, and Pluralism*).
 <a id="documented-legitimacy-mechanism-c"></a>
 - **What must hold**
   - **Primary failure:** claiming or exercising governing authority without a documented legitimacy mechanism, or treating silence, usage, market presence, or branding as one.
@@ -807,7 +807,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - **Out of scope:**
     - mere proxy-score or compliance-indicator satisfaction when incentives still undermine constitutional outcomes; and
     - ordinary compensation or targets that do not predictably shape agent, operator, or component behavior.
-  - **Implementation routing:** Full system-level incentive analysis remains governed by adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-Nine and incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md). This definition supplies tracing for constitutional compliance determinations that invoke incentives at the interdependent layer — it does not restate or relocate those operational rules.
+  - **Implementation routing:** Full system-level incentive analysis remains governed by adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-Two and incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md). This definition supplies tracing for constitutional compliance determinations that invoke incentives at the interdependent layer — it does not restate or relocate those operational rules.
 <a id="incentive-alignment-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether payoffs, targets, and governance signals still push toward real constitutional outcomes — not toward proxy scores, loopholes, or capture. This is the measurement form of the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](core_00.000_preamble.md#what-systems-reward)).
@@ -1104,7 +1104,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
-  - [Materiality](subcore_03.085_band_oversight.md#materiality), and Chapter Twenty-Eight / Chapter Twenty-Nine mechanics where materially implicated.
+  - [Materiality](subcore_03.085_band_oversight.md#materiality), and Chapter Twenty-One / Chapter Twenty-Two mechanics where materially implicated.
 
 </details>
 
@@ -1194,7 +1194,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:** Ask whether the claimed binding text is the real, versioned Corpus — not an unofficial copy, draft, or process note treated as law. For compliance and adoption claims, identify the operative corpus edition and custody chain under the applicable [Corpus and Authority Stack cluster](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack). Then:
     - distinguish incorporated binding text from explanatory or process artifacts; and
-    - apply Chapter Twenty-Nine adoption conditions, Chapter Thirty supremacy, and [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation and custody controls.
+    - apply Chapter Twenty-Two adoption conditions, Chapter Twenty-Three supremacy, and [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation and custody controls.
 <a id="corpus-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -1274,7 +1274,7 @@ See **Anti-Segmentation Principle**.
 
     Practical enforceability of binding claims — observable, contestable compliance rather than paper promises — is assessed under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer).
 
-    For adopters, [Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Thirty** applies this same paired rule at the line between the binding Constitution and adopted implementation text:
+    For adopters, [Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three** applies this same paired rule at the line between the binding Constitution and adopted implementation text:
     - this Constitution and its integrated definitions control how the text is read and what counts as compliance; and
     - adopted implementation text applies only within the scope that was actually adopted, and cannot walk back [Chapter Twenty-One non-regression](core_21.000_non_regression.md) or the supremacy effect stated in this entry.
   - **Out of scope:** support-document gloss, maps, worklists, or adoption branding as such — those are not Authority Stack layers; optional guidance that is not offered as rearranging source precedence or displacing binding obligations.
@@ -1311,7 +1311,7 @@ See **Anti-Segmentation Principle**.
     - claim supremacy or compliance in a way that inverts the established source hierarchy, or lets implementation, support text, private ordering, emergency framing, or operational practice displace binding corpus obligations within their valid scope;
     - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
     - treat Chapter Three definitions as a rival body of law that overrides principles or articles ([Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)); or
-    - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty-One](core_21.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Thirty**).
+    - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty-One](core_21.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three**).
 
 ---
 

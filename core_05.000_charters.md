@@ -1152,6 +1152,6 @@ Every version of a System Charter or Institutional Charter is dated and kept. Th
 
 ---
 
-**Previous file:** [subcore_04.080_integrity_triggers_enforcement.md](subcore_04.080_integrity_triggers_enforcement.md)
+**Previous file:** [subcore_04.090_adoption_transition_architecture.md](subcore_04.090_adoption_transition_architecture.md)
 
 **Next file:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md)

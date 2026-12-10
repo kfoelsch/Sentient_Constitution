@@ -27,7 +27,20 @@ CHAPTER_WORDS = (
     "Twenty-Eight", "Twenty-Nine", "Thirty", "Thirty-One",
 )
 CHAPTER_WORD_NUMBERS = {word.casefold(): n for n, word in enumerate(CHAPTER_WORDS)}
-CHAPTER_LABEL_RE = re.compile(r"\bChapter\s+(" + "|".join(re.escape(w) for w in sorted(CHAPTER_WORDS, key=len, reverse=True)) + r"|\d+)\b", re.I)
+CHAPTER_LABEL_RE = re.compile(r"\bChapters?\s+(" + "|".join(re.escape(w) for w in sorted(CHAPTER_WORDS, key=len, reverse=True)) + r"|\d+)\b", re.I)
+CHAPTER_RANGE_SPAN_RE = re.compile(
+    r"\bChapters?\s+("
+    + "|".join(re.escape(w) for w in sorted(CHAPTER_WORDS, key=len, reverse=True))
+    + r"|\d+)(?:\s+(?:through|to|and|or|–|-)\s+("
+    + "|".join(re.escape(w) for w in sorted(CHAPTER_WORDS, key=len, reverse=True))
+    + r"|\d+))*\b",
+    re.I,
+)
+CHAPTER_TOKEN_RE = re.compile(
+    r"\b(" + "|".join(re.escape(w) for w in sorted(CHAPTER_WORDS, key=len, reverse=True)) + r"|\d+)\b",
+    re.I,
+)
+HISTORICAL_CHAPTER_NOTE_RE = re.compile(r"Until 202\d-|\|\s*2026-08-")
 LEGACY_SUBCORE_ID_RE = re.compile(r"^\s*\((\d{1,2}\.\d{3})(?:\s+§[^)]*)?\)")
 
 
@@ -160,6 +173,41 @@ def run(root: Path, fail: bool) -> int:
                 problems.append(
                     f"{source_rel}:{line_no}: subcore link to {rel_target} retains historical chapter ID ({legacy_id})"
                 )
+
+    # Out-of-range chapter number check: no live corpus, front-door, guide, or
+    # implementation file may cite a chapter number above the highest active
+    # CORE chapter in chapter_numbers.json (catches stale unlinked prose and
+    # plural ranges left behind by chapter-consolidation migrations).
+    max_core_chapter = max(
+        (int(row["machine_number"][:2]) for row in rows if row.get("layer") == "CORE" and re.fullmatch(r"\d{5}", row.get("machine_number", ""))),
+        default=0,
+    )
+    range_candidates: list[Path] = (
+        list(root.glob("core_*.md"))
+        + list(root.glob("subcore_*.md"))
+        + list(root.glob("corpus_*.md"))
+    )
+    for folder in PREFIX_DIR.values():
+        range_candidates.extend((root / folder).glob("*.md"))
+    for door in ("README.md", "START_HERE.md", "CONTRIBUTING.md"):
+        if (root / door).is_file():
+            range_candidates.append(root / door)
+    for extra_dir in ("guides", "implementation"):
+        if (root / extra_dir).is_dir():
+            range_candidates.extend((root / extra_dir).rglob("*.md"))
+    for path in range_candidates:
+        source_rel = path.relative_to(root).as_posix()
+        for line_no, line in enumerate(path.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if HISTORICAL_CHAPTER_NOTE_RE.search(line):
+                continue
+            for span in CHAPTER_RANGE_SPAN_RE.finditer(line):
+                for tok_match in CHAPTER_TOKEN_RE.finditer(span.group(0)):
+                    tok = tok_match.group(1)
+                    num = int(tok) if tok.isdigit() else CHAPTER_WORD_NUMBERS[tok.casefold()]
+                    if num > max_core_chapter:
+                        problems.append(
+                            f"{source_rel}:{line_no}: cites nonexistent Chapter {tok} (highest active chapter is {max_core_chapter})"
+                        )
 
     # D13: named core chapter/part links in Trace widgets carry the source
     # file's registry number and, where present, the linked section suffix.

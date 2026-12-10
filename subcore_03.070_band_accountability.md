@@ -2034,7 +2034,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - economic; and
     - socio-technical layers that materially affect sentients.
 
-    At principle layer, **Governance** is subordinate to [Stewardship](subcore_03.075_band_continuity.md#stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Twenty-Seven** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
+    At principle layer, **Governance** is subordinate to [Stewardship](subcore_03.075_band_continuity.md#stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Twenty** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
   - **Out of scope:** private club bylaws, brand style guides, or informal social coordination that do not direct or constrain systems this Constitution governs.
 <a id="governance-a"></a>
 - **How to measure and assess**
@@ -2754,7 +2754,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Chapter One §7 System and Institutional Charters, Functional Independence, and Separation of Duties](core_01.000_constitutional_map.md#7-system-and-institutional-charters-functional-independence-and-separation-of-duties);
   - [Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3);
   - [Chapter Six §1 Purpose, Role, and Scope](core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through
-  - [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Twenty-Seven process-specific acts; and
+  - [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Twenty process-specific acts; and
   - **CI-20.205 §6** (*seat catalog*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -2807,7 +2807,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - Downstream:
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
   - [§5 Wrong-Seat Routing](core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and
-  - [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Twenty-Seven process-specific records;
+  - [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Twenty process-specific records;
   - **CI-20.205 §6** (*seat catalog*); and
   - [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
@@ -3611,7 +3611,7 @@ See **Anti-Segmentation Principle**.
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
   - [Merits Determination](subcore_03.070_band_accountability.md#merits-determination),
   - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Chapter Twenty-Four](core_24.000_incorporation.md) (31.000) and
+  - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000) and
   - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md) (30.000) (*adopter enforceability and external legal authority, not defined here*).
 
 </details>

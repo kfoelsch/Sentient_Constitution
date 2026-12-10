@@ -376,10 +376,10 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   - **Truth** in **Chapter Two**;
   - **Article XXII** (*Info-Sphere Integrity*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*);
   - **Chapter Fourteen** where it applies; and
-  - corrective measures under **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+  - corrective measures under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
-- **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
+- **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
   - holding a sentient accountable under [**Chapter Fourteen**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*); and
   - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
 
@@ -391,7 +391,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 - **The reverse also holds:** Claiming that a deployed system is sentient — whether the claim is disputed or accepted — does not let anyone keep a harmful deployment running.
   - The claim protects the entity itself under **Article VI-B** (*Sentience-Status Adjudication Floor*). It does not shield the operator.
   - The deployment can still be contained, halted, or quarantined in ways that respect the entity's Rights Floor.
-  - Where credible evidence on the official record suggests the entity may be sentient, only reversible containment that keeps the entity intact is allowed. Destroying it is off the table while its status is disputed or accepted, under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) and **Article XXXIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+  - Where credible evidence on the official record suggests the entity may be sentient, only reversible containment that keeps the entity intact is allowed. Destroying it is off the table while its status is disputed or accepted, under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) and **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
 #### Article XVII-F: Resilience and Self-Healing Baseline
 <details>

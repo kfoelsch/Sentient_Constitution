@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **510** of **788** headings carry a gloss (65%).
+Coverage: **514** of **792** headings carry a gloss (65%).
 
 ## Contents
 
@@ -25,7 +25,7 @@ Coverage: **510** of **788** headings carry a gloss (65%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (41/43 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (20/22 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (21/23 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (14/16 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/22 glossed)
 - [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (4/5 glossed)
@@ -224,7 +224,7 @@ the process map and [how the full chain fits together](../../core_01.000_constit
 
 #### 10. Governance, Change, and Incorporation
 
-Chapters Twenty-Seven through Thirty-One close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.
+Chapters Twenty through Twenty-Four close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.
 
 [Source](../../core_01.000_constitutional_map.md#10-governance-change-and-incorporation)
 
@@ -872,7 +872,7 @@ Source file: [`core_02.050_governance_incentive_application.md`](../../core_02.0
 
 #### 17. Governance under Stewardship Discipline
 
-governance is who may decide what and how — but only when those structures stay under stewardship discipline, serve Flourishing and Continuity together, and do not hollow the Tetrad or replace Chapter Twenty-Seven's operative authorization rules.
+governance is who may decide what and how — but only when those structures stay under stewardship discipline, serve Flourishing and Continuity together, and do not hollow the Tetrad or replace Chapter Twenty's operative authorization rules.
 
 [Source](../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 
@@ -2286,7 +2286,7 @@ constitutional problem resolution is a coordination and restoration system — q
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.060_rights_part_g.md`](../../core_04.060_rights_part_g.md) · 14/16 headings glossed
+Source file: [`core_04.060_rights_part_g.md`](../../core_04.060_rights_part_g.md) · 18/20 headings glossed
 
 #### Part G: Constitutional Interpretation, Evolution, and Adoption Transition
 
@@ -2350,33 +2350,57 @@ constitutional change must happen in the open, with stated reasons — not throu
 
 #### Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining
 
-**Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) is the moving-day floor. Nobody can run a full set of Rights Floors on day one, because a right is only as real as the forums, oversight, trained staff, and public habits that enforce it, and those have to be built. So when a community shifts from legacy systems to constitutional operation, this Article asks for two different things. What the adopter must **not do** — make things worse, start new violations, destroy possible minds, hide the gap — binds from the start. What it must **deliver** — access, review, remedy — becomes enforceable step by step, scope by scope, as the institutions and culture that enforce it are verified ready. The Rights Floors are the fixed target the whole way, and the gap to them is measured, published, and shrinking on a dated path. Temporary Adoption Transition powers are allowed when truly needed, but they must stay temporary. A Adoption Transition that is going well shows it: interim powers keep getting smaller, and the Constitution's normal institutions and processes — forums, standing and challenge paths, oversight, and ordinary governance — keep working better and carrying more of the load. A stalled or failed Adoption Transition cannot quietly become the new normal, and interim rules cannot be used to rewrite the Constitution by the back door. If things break down, there must be a lawful off-ramp and a traceable path to re-baseline — not indefinite limbo — and that reset is not trustworthy if the machinery meant to tell the truth about systems and conduct keeps rubber-stamping misalignment or misreading real harm.
+**Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) is the moving-day floor. Nobody can run a full set of Rights Floors on day one, because a right is only as real as the forums, oversight, trained staff, and public habits that enforce it, and those have to be built. So when a community shifts from legacy systems to constitutional operation, this Article asks for two different things. What the adopter must **not do** — make things worse, start new violations, destroy possible minds, hide the gap — binds from the start. What it must **deliver** — access, review, remedy — becomes enforceable step by step, scope by scope, as the institutions and culture that enforce it are verified ready. The Rights Floors are the fixed target the whole way, and the gap to them is measured, published, and shrinking on a dated path. Temporary Adoption Transition powers must stay temporary and shrink as constitutional institutions mature; if an Adoption Transition stalls, there must be a lawful off-ramp and traceable reset rather than indefinite limbo.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)
 
 ##### Article XXXIII-A: Phased Adoption and Rights-Floor Continuity
 
-Adoption Transitions move forward by meeting real gates, not by clocks or pressure. What the adopter must not do binds from day one. What it must deliver becomes enforceable as the forums, oversight, capability, and culture to enforce it are verified ready — scope by scope, on a dated path. The gap, and the data showing it closing, are public.
+Adoption Transitions move forward by meeting published, verified gates — never by clocks or political pressure — and one live public Adoption Transition Record tracks the whole handoff until the Adoption Charter settles the steady state.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)
 
-##### Article XXXIII-B: Adoption Transition Authority Limits and Reauthorization
+##### Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness
+
+what an adopter must not do binds from day one. What an adopter must deliver becomes enforceable scope by scope as the forums, capability, and culture to enforce it are verified ready — and once declared enforceable, an enforceability scope never shrinks back.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)
+
+##### Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement
+
+every Adoption Transition must measure where it starts, set a dated glide path to the full Rights Floor, prioritize enabling institutions and highest-exposure systems first, and prove progress on a live public attainment ledger — never by assertion.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement)
+
+##### Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception
+
+systems and beings that already exist when adoption starts are not treated as retroactive violations, but they enter a dated window to come into compliance — and any system with a credible sentience indicator must be preserved rather than deleted. Legacy shared systems also receive a narrow, bounded misaligned-rewards exception during approved Adoption Transition phases.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception)
+
+##### Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization
 
 temporary authority really is temporary — and an Adoption Transition that is going well shows it. You should see interim powers shrinking phase by phase while constitutional forums, rights processes, and ordinary governance machinery work better and take on more of the load, and the measured gap to the full Rights Floors getting smaller on schedule. Extending temporary authority requires real reasons and real data — and the longer it runs, the higher the bar.
 
-[Source](../../core_04.060_rights_part_g.md#article-xxxiii-b-adoption-transition-authority-limits-and-reauthorization)
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization)
 
-##### Article XXXIII-C: Failure Off-Ramps, Re-Baselining, and Traceability
+##### Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability
 
 when an Adoption Transition stalls or fails, there must be a real off-ramp — and a stalled state cannot quietly become the new normal. Resetting the plan is allowed, but only through lawful process, with reasons anyone can check — and never by lowering basic Rights Floors. A reset is not trustworthy if alignment certification keeps blessing misaligned systems or standing review keeps misreading real harm; fix that truth-telling machinery first, or governance is structurally unreliable no matter how polished the new plan looks.
 
-[Source](../../core_04.060_rights_part_g.md#article-xxxiii-c-failure-off-ramps-re-baselining-and-traceability)
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability)
 
-##### Article XXXIII-D: Non-Compliant Property and Systems; Voluntary Turnover Incentives
+##### Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives
 
-non-compliant systems and property can be remediated during Adoption Transition — but only through narrow, documented, reviewable processes that protect basic Rights Floors, bar pretext, and do not turn into retaliation or political targeting. Ownership also does not shield property that is being used to carry out anti-constitutional conduct, though that case runs through the anti-constitutional misconduct chapter, not through Adoption Transition powers. How institutions carry that out — roles, triggers, custody, appeals, funds, and incentive mechanics — is in the implementation text listed for this subarticle.
+non-compliant systems and property can be remediated during Adoption Transition — but only through narrow, documented, reviewable processes that protect basic Rights Floors, bar pretext, and do not turn into retaliation or political targeting. (The separate, permanent rule removing ownership as a shield for property used in anti-constitutional conduct sits in [Article XXXIII-H](../../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).) How institutions carry that out — roles, triggers, custody, appeals, funds, and incentive mechanics — is in the implementation text listed for this subarticle.
 
-[Source](../../core_04.060_rights_part_g.md#article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives)
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)
+
+##### Article XXXIII-H: Anti-Constitutional Use of Property and Resources
+
+owning property, funds, or systems never shields them when they are actually being used to carry out, finance, or sustain anti-constitutional conduct. This rule removes that shield permanently — not only during an Adoption Transition — while still requiring a verified finding, least-restrictive steps to stop the misuse, and full protection for innocent third parties and peaceful dissent.
+
+[Source](../../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources)
 
 ## CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS
 

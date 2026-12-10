@@ -521,6 +521,20 @@
       "pre_subcore_2026_11_20": "CI-06210"
     },
     {
+      "old_id": null,
+      "original_file": null,
+      "machine_id": "SUB-04090",
+      "display_id": "S4-C",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-C",
+      "destination_file": "subcore_04.090_adoption_transition_architecture.md",
+      "status": "active",
+      "machine_number": "04090",
+      "layer_digit": "0",
+      "ordinal_name": "S4-C"
+    },
+    {
       "old_id": "Chapter 7",
       "original_file": "core_07_charters.md",
       "machine_id": "05000",

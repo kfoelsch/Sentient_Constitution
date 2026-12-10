@@ -383,7 +383,7 @@ This subsection is the **single canonical procedure** for resolving interpretive
 
 **Operative sequence.** Apply the following **in this order**:
 
-1. **Constitution, non-regression, and adopter hierarchy first:** Apply Sentient Constitution supremacy, **Chapter Twenty-Eight** non-regression constraints, and **Chapter Thirty** internal hierarchy rules before resolving lower layers.
+1. **Constitution, non-regression, and adopter hierarchy first:** Apply Sentient Constitution supremacy, **Chapter Twenty-One** non-regression constraints, and **Chapter Twenty-Three** internal hierarchy rules before resolving lower layers.
 2. **Binding constitutional reading:** Within the binding constitutional source, apply **[§14.4.1 Integrated Reading](#1441-integrated-reading)** and, only if genuine residual incompatibility remains, **[§14.4.2 Last-Resort Internal Hierarchy](#1442-last-resort-internal-hierarchy)**.
 3. **Incorporated obligations:** Then apply incorporated obligations under **[§14.4.3 Incorporation Layer](#1443-incorporation-layer)** and **[§14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations)**.
 
@@ -398,7 +398,7 @@ Apply **[§14.2 Definitional Layer and Required Disciplines](#142-definitional-l
 <a id="1442-last-resort-internal-hierarchy"></a>
 ##### 14.4.2 Last-Resort Internal Hierarchy
 
-Within the binding constitutional source, **Chapter Two principles** govern high-level constitutional direction. **Article-level obligations and Rights Floors** govern specific operative requirements. The canonical statement of this rule — including its boundary with source-layer authority and its application to adopters under **Chapter Thirty** (*Internal Hierarchy for Adopters*) — lives in the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) cluster in Chapter Three.
+Within the binding constitutional source, **Chapter Two principles** govern high-level constitutional direction. **Article-level obligations and Rights Floors** govern specific operative requirements. The canonical statement of this rule — including its boundary with source-layer authority and its application to adopters under **Chapter Twenty-Three** (*Internal Hierarchy for Adopters*) — lives in the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) cluster in Chapter Three.
 
 If a genuine incompatibility remains after integrated reading under **§14.4.1** (*Integrated Reading*):
 - principles control over articles
@@ -419,7 +419,7 @@ The rules below choose among incorporated texts by [Fullest Protective Effect](s
   - Choose among alternatives that remain coherent with the constitutional reading produced under the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
   - It is **not** [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness).
 - **Clearly adopted baseline:** Where **edition identifiers or custody records** for incorporated artifacts are missing, contradictory, or materially unreliable:
-  - the **clearly adopted baseline** with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs until validity is restored under **Chapters Twenty-One and Twenty-Seven**;
+  - the **clearly adopted baseline** with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs until validity is restored under **Chapters Twenty-One and Twenty-Two**;
   - **Clearly adopted baseline** means the **adoption-traceable** incorporated edition or **baseline** the adoption chain **clearly supports** when records are unreliable (custody discipline and **anti-drift** under [Chapter Twenty-Four](core_24.000_incorporation.md));
   - this is **not** substantive constitutional ambiguity resolution by [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness).
 - **Cross-file Fullest Protective Effect:** Where two or more adopted implementation files set different standards for the same meaningfully scoped risk, the clearly adopted rule with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) controls, consistent with the two rules above.

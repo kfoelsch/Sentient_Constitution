@@ -140,7 +140,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.1 Changing the Constitution
 
-- **Where:** [Chapters Twenty-Eight](../core_21.000_non_regression.md), [Twenty-Nine](../core_22.000_amendment_ratification.md), [Subcore 21-A](../subcore_21.010_non_regression_determinations.md).
+- **Where:** [Chapters Twenty-One](../core_21.000_non_regression.md), [Twenty-Nine](../core_22.000_amendment_ratification.md), [Subcore 21-A](../subcore_21.010_non_regression_determinations.md).
 - **What happens:** Anyone may propose. A change must pass the substantive non-regression test, decided by the Constitutional Forum, and the three procedural tests.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties);
@@ -150,7 +150,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.2 Expanding, ranking against other law, and incorporating
 
-- **Where:** [Chapters Thirty](../core_23.000_expansion_supremacy.md), [Thirty-One](../core_24.000_incorporation.md).
+- **Where:** [Chapters Twenty-Three](../core_23.000_expansion_supremacy.md), [Thirty-One](../core_24.000_incorporation.md).
 - **What happens:** Protection may be added freely; these chapters set how this Constitution sits beside other legal orders and how an adopter incorporates it.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties); and

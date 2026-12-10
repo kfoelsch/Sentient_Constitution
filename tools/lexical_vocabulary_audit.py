@@ -248,6 +248,12 @@ _STANDING_RECORD_SPACED = re.compile(r"(?<![A-Za-z0-9_#/-])standing records?(?![
 # link-target, code, id, fence, and all-caps-title exemptions apply; doc_architecture.md keeps the wording each dated move used.
 _CERT_RECORD_ANY_CASE = re.compile(r"(?<![A-Za-z0-9_-])certification records?(?![A-Za-z0-9_-])", re.IGNORECASE)
 _CERT_RECORD_CASING_OK = frozenset({"Certification Record", "Certification Records", "CERTIFICATION RECORD", "CERTIFICATION RECORDS"})
+_CONSTITUTIONAL_REVIEW_PANEL_ANY_CASE = re.compile(
+    r"(?<![A-Za-z0-9_-])constitutional review panels?(?![A-Za-z0-9_-])", re.IGNORECASE
+)
+_CONSTITUTIONAL_REVIEW_PANEL_CASING_OK = frozenset(
+    {"Constitutional Review Panel", "Constitutional Review Panels", "CONSTITUTIONAL REVIEW PANEL", "CONSTITUTIONAL REVIEW PANELS"}
+)
 _SHOULD_NOT_PROHIBITION = re.compile(r"\bshould\s+not\b", re.IGNORECASE)
 _DEFINITION_MAP_LABEL = re.compile(r"\*\*Definition map\.\*\*|\bDefinition map\.", re.IGNORECASE)
 _ROUTER_READ_LABEL = re.compile(r"^\*\*Router read:\*\*", re.IGNORECASE)
@@ -2311,6 +2317,10 @@ def scan_load_bearing_capitalization(rel_path: str, text: str) -> list[Finding]:
                     findings.append(
                         Finding(file=rel_path, line=idx, rule="load-bearing-certification-record-casing", text=raw.strip()),
                     )
+                if any(m.group(0) not in _CONSTITUTIONAL_REVIEW_PANEL_CASING_OK for m in _CONSTITUTIONAL_REVIEW_PANEL_ANY_CASE.finditer(raw)):
+                    findings.append(
+                        Finding(file=rel_path, line=idx, rule="load-bearing-constitutional-review-panel-casing", text=raw.strip()),
+                    )
             continue
 
         check_line = _mask_inline_code_and_link_targets(raw)
@@ -2360,6 +2370,18 @@ def scan_load_bearing_capitalization(rel_path: str, text: str) -> list[Finding]:
                     file=rel_path,
                     line=idx,
                     rule="load-bearing-standing-record-casing",
+                    text=raw.strip(),
+                ),
+            )
+        if rel_path not in _STANDING_RECORD_CASING_EXEMPT and any(
+            match.group(0) not in _CONSTITUTIONAL_REVIEW_PANEL_CASING_OK
+            for match in _CONSTITUTIONAL_REVIEW_PANEL_ANY_CASE.finditer(check_line)
+        ):
+            findings.append(
+                Finding(
+                    file=rel_path,
+                    line=idx,
+                    rule="load-bearing-constitutional-review-panel-casing",
                     text=raw.strip(),
                 ),
             )
@@ -2521,6 +2543,7 @@ def report_markdown(run_date: str, scope: list[str], findings: list[Finding]) ->
         "- **`load-bearing-standing-record-casing`:** reject lowercase or half-capitalized **standing record** / **standing records** / **standing-record** (and **Standing record**, **Standing records**) outside Markdown link targets, inline code, and HTML ``id`` attributes, in every scanned file except `doc_architecture.md` (its dated move log keeps the wording each move used) → write the defined term **Standing Record** / **Standing Records** (hyphenated modifier **Standing-Record**). Qualifiers before it (**contribution**, **violation**, **verified**, **operator**) keep their own casing: **a contribution Standing Record**.",
         "- **`load-bearing-certification-record-casing`:** reject lowercase or half-capitalized **certification record** / **certification records** (and **Certification record**) outside Markdown link targets, inline code, and HTML ``id`` attributes, in every scanned file except `doc_architecture.md` (its dated move log keeps the wording each move used); ``mermaid`` and ``text`` fences are checked too; all-caps titles stay → write the defined term **Certification Record** / **Certification Records**, with its qualifier: **System Certification Record**, **Institutional Certification Record**, or **System or Institutional Certification Record**.",
         "- **`load-bearing-forum-family-casing`:** reject lowercase **forum** / **forums** after a forum family name (**Sentient**, **Technical**, **Institutional**, **Environment**, **Integrity**, **Constitutional**) outside Markdown link targets, inline code, and HTML ``id`` attributes → use **Sentient Forums**, **Technical Forums**, and so on when the family is meant. Generic uses (forum family, lead forum) stay lowercase.",
+        "- **`load-bearing-constitutional-review-panel-casing`:** reject lowercase or half-capitalized **constitutional review panel** / **Constitutional review panel** outside Markdown link targets, inline code, and HTML ``id`` attributes, in every scanned file except `doc_architecture.md` → write **Constitutional Review Panel**.",
         "- **`avoid-should-not-prohibitions`:** reject **should not** in corpus prose → use **must not** for binding negative constraints.",
         "- **`avoid-definition-map-label`:** reject **Definition map.** → integrate term relationships in plain prose; use *In plain terms* for reader orientation.",
         "- **`avoid-router-read-label`:** reject **Router read:** in implementation-corpus body prose → use `- Topic routing (primary owner):` or `- Topic routing (mandatory read-with):` bullets inside the Trace `<details>` block.",

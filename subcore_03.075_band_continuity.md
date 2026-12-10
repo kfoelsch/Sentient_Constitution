@@ -144,7 +144,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - the attainment path from each Rights Floor's starting measure to the full floor;
     - interim authority, and its limits and reauthorization;
     - failure off-ramps and re-baselining; and
-    - remediation scoped to the Adoption Transition.
+    - [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) scoped to the Adoption Transition.
   - **Out of scope:**
     - a system's step-up to a higher-impact class, which is governed by **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and not by this entry;
     - a go-live of a new system or a material expansion, which is governed by [Go-Live](subcore_03.075_band_continuity.md#go-live);
@@ -233,6 +233,60 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - closing the Adoption Transition Record without the hand-over, so that no published document names the custodian and contact.
   - **Secondary failure:** an Adoption Transition Record that is out of date; a gate passed with no evidence recorded; a ledger entry with no starting measure or dated path; or provisional entries that outlast their stated period.
   - **Tertiary failure:** archiving the Adoption Transition Record in a way that erases or hides the history of the transition.
+
+---
+
+<a id="asset-remediation"></a>
+
+#### Asset Remediation
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
+- Cluster component: none. This entry stands alone in the Continuity band.
+- Downstream: [**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
+- Read with:
+  - [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition),
+  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
+  - [Necessity](subcore_03.070_band_accountability.md#necessity), and
+  - [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition; it is not [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for harmed sentients, not the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), and not a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
+
+</details>
+
+<br>
+
+*In plain terms: **Asset Remediation** is the safeguarded process of fixing, isolating, holding, or taking out of service materially non-compliant property or systems during an [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) so they stop causing ongoing constitutional harm. It acts on the non-compliant asset — not to punish the holder — and must stay least-restrictive, documented, reviewable, and protective of innocent third parties and potentially sentient systems.*
+
+- **What it is**
+  - **In scope:** Lawful, documented, and reviewable measures authorized under a published Adoption Transition plan to bring **materially non-compliant** property, systems, or instrumentalities into compliance — or to halt their non-compliant operation, restore shared integrity, or preserve evidence — during an [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition). It includes:
+    - modification, retrofit, quarantine from shared infrastructure, impoundment, or lawful custody transfer;
+    - voluntary turnover or verified-reporting incentive programs under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
+    - permanent removal or destructive disposition only when the heightened destructive-disposition floor is met (and never against state-bearing components of a system with a credible sentience indicator on the official record or an open **Article VI-B** (*Sentience-Status Adjudication Floor*) case).
+  - **Out of scope:**
+    - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), which corrects harm to affected sentients;
+    - measures against property, funds, or systems used to carry out, finance, or sustain anti-constitutional conduct under [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), which apply permanently and not only during an Adoption Transition;
+    - any deprivation or restriction whose primary effect exceeds Asset Remediation, restitution, preservation, or forward protection, which triggers **Article XXIX-B** (*Restriction Floors*); and
+    - pretextual, retaliatory, discriminatory, or unreviewed seizure of property.
+  - **Depends on:** [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition).
+  - The operative rules and safeguards are stated in [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and implemented in **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*); this entry gives the Chapter Three meaning only and creates no new duty.
+<a id="asset-remediation-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. each Asset Remediation measure rested on a documented Adoption Transition plan and a verified violation finding on the Standing Record where ownership is overcome;
+    2. the measure satisfied [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), least-restrictive effective means, notice with stated reasons (or timely restore-challenge), and a practicable contest path;
+    3. essential access under **Article III-A** (*Survival*), fair compensation or replacement for non-culpable third parties, and **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation for potentially sentient systems were honored; and
+    4. any measure whose primary effect exceeded Asset Remediation, restitution, preservation, or forward protection was routed under **Article XXIX-B** (*Restriction Floors*).
+<a id="asset-remediation-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - taking, disabling, or destroying property or systems under the label of Asset Remediation without a published Adoption Transition plan, documented Necessity, or a practicable contest path;
+    - using Asset Remediation as a pretext for discriminatory, selective, or punitive deprivation, or to bypass **Article XXIX-B** (*Restriction Floors*);
+    - depriving sentients of **Article III-A** (*Survival*) essentials without documented Necessity and feasible substitute provision; or
+    - destroying state-bearing components of a system with a credible sentience indicator on the official record or an open **Article VI-B** (*Sentience-Status Adjudication Floor*) status case.
 
 ---
 
@@ -608,7 +662,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Non-commodification of essential environments* protection. Cross-reference: [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship discipline.
+- Owner floor: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Non-commodification of essential environments* protection. Cross-reference: [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship discipline.
 - Read with:
   - [Occupancy Continuity](subcore_03.075_band_continuity.md#occupancy-continuity),
   - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions),
@@ -3736,7 +3790,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - preserve [Contestability](subcore_03.070_band_accountability.md#contestability) and retrospective [Auditability](subcore_03.085_band_oversight.md#auditability);
     - treat force-majeure claims under [Force Majeure](subcore_03.070_band_accountability.md#force-majeure);
     - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*);
-    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice), and Chapter Twenty-Seven owner requirements; and
+    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice), and Chapter Twenty owner requirements; and
     - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
 <a id="emergency-and-contingency-constitutional-c"></a>
 - **What must hold**
@@ -3794,7 +3848,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - creating, substituting for, amending, or durably restructuring constitutional authority under an emergency label;
     - emergency continuity, temporary stewardship, compromised-channel exclusion, crisis delegation, or subversion response used to entrench a new governing authority;
     - bypassing [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-    - evading Chapter Thirty validity procedures; or
+    - evading Chapter Twenty-Three validity procedures; or
     - normalizing emergency constitutional power after the emergency predicate fails.
 
 ---
@@ -5228,7 +5282,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (**Article XXIV** (*Interoperability, Portability, and Exit Integrity*) read-together noted in **O** line);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (**Dependency** scaling).
-- Owner floor: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Protection against arbitrary eviction* protection. Cross-references: [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) interoperability / portability / exit-integrity (distinct but read-together), [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship.
+- Owner floor: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Protection against arbitrary eviction* protection. Cross-references: [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) interoperability / portability / exit-integrity (distinct but read-together), [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship.
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (now consolidated with Safe Conditions and Rest/Leisure and Rest in the Section 3.5 Labor and Economic Floor cluster).
 - Read with:
   - [Essential-Environment Non-Commodification](subcore_03.075_band_continuity.md#essential-environment-non-commodification),
@@ -5318,7 +5372,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Interaction pointers:
   - [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
   - [Article XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); and
-  - [Chapter Twenty-Four](core_24.000_incorporation.md) (31.000) (*adopter-jurisdiction discipline and Chapter Twenty-Eight non-regression*).
+  - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000) (*adopter-jurisdiction discipline and Chapter Twenty-One non-regression*).
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](subcore_03.075_band_continuity.md#community-anchored-continuity-indigenous-language-culture-and-heritage) (*joint invocation across indigenous continuity, language / culture / heritage, natural-systems standing, and intergenerational responsibility*).
 - Read with:

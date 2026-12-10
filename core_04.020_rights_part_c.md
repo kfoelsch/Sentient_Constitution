@@ -554,7 +554,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 - <a id="xi-d-what-dissent-includes"></a>**What dissent includes:** Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any of these:
   - an institution, authority, operator, or steward;
   - a policy, decision, system, or forum ruling; or
-  - this Constitution itself — including by advocating amendment under **Chapter Twenty-Nine**.
+  - this Constitution itself — including by advocating amendment under **Chapter Twenty-Two**.
 - <a id="xi-d-what-peaceful-protest-includes"></a>**What peaceful protest includes:** Peaceful protest includes:
   - demonstrations, marches, vigils, and sit-ins;
   - petitions and open letters;
@@ -597,7 +597,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger);
   - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Subcore 10-F** or **Article XXVIII** (*Standing and Participation Status*);
   - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
-  - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Twenty-Seven**;
+  - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Twenty**;
   - count against a system's alignment certification under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
   - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
   - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.

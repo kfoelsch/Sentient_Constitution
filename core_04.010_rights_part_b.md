@@ -987,7 +987,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
   - Scaling does **not** key on calendar age, chronological instantiation date, or any other non-demonstrable proxy.
   - The residence period under [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility) is a separate rule on entry to the electorate. It is the same for every sentient and is not capability scaling.
   - This rule expressly preserves and is preserved by:
-    - **Chapter Twenty-Seven §3** (*Authorization and Legitimacy of Governing Authority*) (no mandated single polity structure);
+    - **Chapter Twenty §3** (*Authorization and Legitimacy of Governing Authority*) (no mandated single polity structure);
     - [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility) (no age-based disqualification from participation in foundational constitutional choice once the floor is satisfied).
   - Capability assessments must be reasoned, **Auditability**-compatible, and **Contestability**-compatible. They must not be used as disenfranchisement vectors.
 

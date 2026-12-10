@@ -90,7 +90,7 @@ Start with the Preamble itself: [What Systems Reward](../core_00.000_preamble.md
 - **[Chapter Sixteen, forums](../core_16.000_forum.md).** Review bodies hear certification and standing disputes. This chapter sets their standards, says where a case starts and how it is kept, and makes sure no one judges their own case.
 - **[Chapter Seventeen, forum families and timely resolution](../core_17.000_forum_families_escalation_timeliness_support.md).** Six families of review body (sentient, technical, institutional, environment, integrity, and constitutional), how a matter escalates, and the support people get along the way. Disputes run on published clocks: about a week for the worst emergencies (three days for the steps that stop the harm), two weeks for ordinary material harm, and one to three months at most for other matters.
 - **[Chapter Eighteen, assemblies](../core_18.000_assemblies.md).** Says what a polity's assemblies decide: general rules, tax policy, budgets, the choice and removal of the executive, and emergencies. Matters go to the lowest tier that can handle them, bigger decisions need two-thirds, 2% of a community can put a screened question on the ballot, and every emergency must be a named type with its own powers, quick confirmation, and revocation at any time.
-- **[Chapter Nineteen, enforcement](../core_19.000_enforcement.md).** Makes sure an outcome is carried out, on time, by someone named in it, and cannot be dodged. A pending challenge does not pause an outcome unless a forum orders a freeze, and an outcome is carried out as decided and no further. Money and seizure, potential violence, and the root causes of enforcement failure are routed to Chapter Twenty-Six.
+- **[Chapter Nineteen, enforcement](../core_19.000_enforcement.md).** Makes sure an outcome is carried out, on time, by someone named in it, and cannot be dodged. A pending challenge does not pause an outcome unless a forum orders a freeze, and an outcome is carried out as decided and no further. Money and seizure, potential violence, and the root causes of enforcement failure are routed to Subcore 19-A.
 - **[Subcore 19-A, special enforcement](../subcore_19.010_special_enforcement.md).** Extra safeguards for freezing or seizing money or property, for anything that could turn violent, and for finding why enforcement keeps failing so the cause can be fixed. The aim is to keep the trauma of enforcement as low as the outcome allows.
 - **[Chapter Twenty, governance](../core_20.000_governance.md).** The constitutional contract for governing power: what must be true for rule-making to count as legitimate and stewardship to count as constitutional.
 - **[Chapter Twenty-One, non-regression](../core_21.000_non_regression.md).** A change that weakens the protections the Constitution depends on is invalid, whatever it is called and however it is made, including under an emergency label.
@@ -997,7 +997,7 @@ flowchart TB
             subgraph ConstitutionalPath[" "]
                 direction TB
                 C["Constitutional forum<br/><br/>Meaning, validity, structural remedy"]
-                CR["Constitutional review panel<br/><br/>Manifest-error review"]
+                CR["Constitutional Review Panel<br/><br/>Manifest-error review"]
             end
         end
     end
@@ -1247,7 +1247,7 @@ See [Chapter Twenty §7](../core_20.000_governance.md#7-authorized-roles-compete
 flowchart TB
     Core["Numbered core_* files<br/><br/>Preamble + Chapters One–Thirty-One<br/>Binding constitutional source"]
     Bridge["Chapter Twenty-Four<br/><br/>Incorporation bridge<br/>Scope · edition · custody"]
-    Adopt["Valid adoption<br/><br/>Chapters Twenty-Nine and Thirty-One"]
+    Adopt["Valid adoption<br/><br/>Chapters Twenty-Two and Twenty-Four"]
     subgraph Comp["Adopted implementation corpus · implements, not narrows"]
         direction LR
         J["corpus_joint_structure<br/><br/>Cross-implementation links"]

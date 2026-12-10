@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty-Four**, the constitutional bridge to incorporated implementation files. Read with the [**Corpus**](subcore_03.080_band_integrative.md#corpus) entry in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and [Chapters Twenty-Eight through Thirty](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) for adoption and validity controls. Incorporated implementation text must not narrow substantive constitutional meaning in Chapters One through Twenty-One — including the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty-Four**, the constitutional bridge to incorporated implementation files. Read with the [**Corpus**](subcore_03.080_band_integrative.md#corpus) entry in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) for adoption and validity controls. Incorporated implementation text must not narrow substantive constitutional meaning in Chapters One through Twenty-One — including the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
@@ -24,7 +24,7 @@
 - Upstream:
   - [**Corpus**](subcore_03.080_band_integrative.md#corpus) (*what the corpus is, which **implementation text** it lists, and who keeps it*);
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) (*source-layer status — not restated here*);
-  - [Chapters Twenty-Eight through Thirty](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*ratification, adoption chain, supremacy, and procedural validity*);
+  - [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*ratification, adoption chain, supremacy, and procedural validity*);
   - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (23.000)(*internal hierarchy for adopters where applicable*).
 - Subsections:
   - [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope);
@@ -203,7 +203,7 @@ Accepted governance-control changes — including custody-chain hardening, editi
   - [Chapter Twenty-One §5](core_21.000_non_regression.md#5-anti-evasion-clause) (21.000 §5)(*anti-evasion rule*);
   - [Chapter Two §14.4.3](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3) (*clearly adopted baseline*).
 - Downstream: [§5](#5-adoption-framing-and-scope-of-authority) (*operative effect contingent on valid adoption*).
-- Read with: [Chapters Twenty-One and Twenty-Seven](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*validity restoration when operational text has drifted*).
+- Read with: [Chapters Twenty-One and Twenty-Two](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*validity restoration when operational text has drifted*).
 </details>
 
 <br>
@@ -227,7 +227,7 @@ This section sets out the safeguards that protect incorporated text:
   - “non-substantive refactor”; or
   - “editorial compression.”
 
-  The anti-evasion **rule** in **[Chapter Twenty-One, section 5](core_21.000_non_regression.md#5-anti-evasion-clause)** applies. If an adopter’s working text has drifted from its adopted edition without a valid amendment, the **clearly adopted baseline** with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) under **[Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** governs until the official record is fixed under **Chapters Twenty-One and Twenty-Seven**.
+  The anti-evasion **rule** in **[Chapter Twenty-One, section 5](core_21.000_non_regression.md#5-anti-evasion-clause)** applies. If an adopter’s working text has drifted from its adopted edition without a valid amendment, the **clearly adopted baseline** with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) under **[Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** governs until the official record is fixed under **Chapters Twenty-One and Twenty-Two**.
 
 ### 5. Adoption Framing and Scope of Authority
 <details>
