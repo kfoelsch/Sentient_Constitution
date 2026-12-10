@@ -2940,4 +2940,6 @@ Committed on `work`.
 
 **One thousand four hundred and sixty-first move (Subcore 4-A: list examples of Chapter Four rights; 2026-12-09; layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: place bullets in the Chapter Four rights passage). In [subcore_04.070_data_types.md](subcore_04.070_data_types.md), present the three cited Article examples as a bulleted list. No duty, authority, threshold, clock, or scope changes. Uncommitted.
 
+**One thousand four hundred and sixty-second move (Subcore 4-A: streamline cross-domain governance links; 2026-12-09; wording and layout only, no change in meaning; uncommitted).** Decision (custodian, asked in session: remove redundancy in the cross-domain governance list). In [subcore_04.070_data_types.md](subcore_04.070_data_types.md), remove labels that repeat linked section titles while retaining the section links and the typing integrity and anti-evasion pointer. No duty, authority, threshold, clock, or scope changes. Uncommitted.
+
 **Next file:** [README.md](README.md)

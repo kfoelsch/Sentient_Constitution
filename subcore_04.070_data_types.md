@@ -62,13 +62,13 @@ This Subcore implements:
 
     The formats and interfaces used for that handoff must meet **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
 - **How typed data is governed**
-  - **Cross-domain governance** ([§6 Cross-Domain Governance Principles](#6-cross-domain-governance-principles)):
-    - **Proportional access:** [§6.1 Proportional access and handling](#61-proportional-access-and-handling)
-    - **Reclassification and lifecycle:** [§6.2 Reclassification and lifecycle governance](#62-reclassification-and-lifecycle-governance)
-    - **Transparency levels and audit:** [§6.3 Transparency levels and audit access](#63-transparency-levels-and-audit-access)
-    - **Transformation traceability:** [§6.4 Integrity of data handling and transformation](#64-integrity-of-data-handling-and-transformation)
-    - **Attribution:** [§6.5 Accountability and attribution in data use](#65-accountability-and-attribution-in-data-use)
-    - **Retention:** [§6.6 Proportional attribution and retention](#66-proportional-attribution-and-retention)
+  - [§6 Cross-Domain Governance Principles](#6-cross-domain-governance-principles):
+    - [§6.1 Proportional access and handling](#61-proportional-access-and-handling)
+    - [§6.2 Reclassification and lifecycle governance](#62-reclassification-and-lifecycle-governance)
+    - [§6.3 Transparency levels and audit access](#63-transparency-levels-and-audit-access)
+    - [§6.4 Integrity of data handling and transformation](#64-integrity-of-data-handling-and-transformation)
+    - [§6.5 Accountability and attribution in data use](#65-accountability-and-attribution-in-data-use)
+    - [§6.6 Proportional attribution and retention](#66-proportional-attribution-and-retention)
     - **Typing integrity and anti-evasion:** these remain in [§3 Determination of Classification](#3-determination-of-classification)–[§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)
   - **Separation and attribution** — keep higher-sensitivity domains from leaking through linkage or inference, and preserve attributable action ([§7 Data Separation and Attribution](#7-data-separation-and-attribution))
   - **System Data Types Record** — for every system with **material impact**, operators must maintain a [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) stating types in scope, handling posture, and re-evaluation status.
