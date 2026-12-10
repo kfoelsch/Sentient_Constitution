@@ -65,6 +65,23 @@ class ListLabelEchoTests(unittest.TestCase):
         text = "- **Duty to resist:** [Duty to Resist](core_01.md#175-duty-to-resist).\n"
         self.assertEqual(self._labels(text), ["Duty to resist"])
 
+    def test_flags_section_link_titles_that_repeat_labels(self) -> None:
+        text = (
+            "- **Cross-domain governance** ([§6 Cross-Domain Governance Principles](#6-cross-domain-governance-principles)):\n"
+            "  - **Proportional access:** [§6.1 Proportional access and handling](#61-proportional-access-and-handling)\n"
+            "  - **Retention:** [§6.6 Proportional attribution and retention](#66-proportional-attribution-and-retention)\n"
+        )
+        self.assertEqual(self._labels(text), ["Cross-domain governance", "Proportional access", "Retention"])
+
+    def test_keeps_distinct_or_explanatory_section_pointers(self) -> None:
+        text = (
+            "- **Transformation traceability:** [§6.4 Integrity of data handling and transformation](#64-integrity)\n"
+            "- **Retention:** See [§6.6 Proportional attribution and retention](#66-retention) for details.\n"
+            "- **Typing integrity:** these remain in [§3 Determination](#3)–[§5 Anti-Circumvention](#5)\n"
+            "- [§6.1 Proportional access and handling](#61-access)\n"
+        )
+        self.assertEqual(self._labels(text), [])
+
     def test_skips_fences_comments_and_details_blocks(self) -> None:
         text = (
             "```\n- **Is invalid:** The charter is invalid.\n```\n"
