@@ -60,8 +60,14 @@ A constitution with many parts can be played off against itself: one rule cited 
     - [Flourishing](core_00.000_preamble.md#flourishing): the rules work together for sentients, not against them;
     - [Continuity](core_00.000_preamble.md#continuity): a coherent whole holds together as the text grows;
 - Chapter Two principles:
-  - [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
-  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
+  - reading the parts as one text:
+    - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process);
+    - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
+    - [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), including [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
+  - what the whole must deliver:
+    - [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency);
+    - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement);
+    - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 
 ---
 
