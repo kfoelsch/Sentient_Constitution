@@ -81,7 +81,9 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
     - **stability and resilience:** [Stewardship](subcore_03.075_band_continuity.md#stewardship) and [Self-Healing](subcore_03.075_band_continuity.md#self-healing);
     - **sustainability and ecology:** [Sustainability](subcore_03.075_band_continuity.md#sustainability), [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions), and [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility); and
     - **shared foundations:** [Dependency](subcore_03.075_band_continuity.md#dependency) and [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
-  - **Out of scope:** [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity) unless the text expressly brings it in; the detailed scope, measurement layers, and implementation mechanics owned by the definitions under this aim and by the implementation files.
+  - **Out of scope:**
+    - [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity), unless the text expressly brings it in; and
+    - the detailed scope, measurement layers, and implementation mechanics owned by the definitions under this aim and by the implementation files.
 <a id="continuity-aim-constitutional-m"></a>
 <a id="continuity-aim-constitutional-a"></a>
 - **How to measure and assess**
