@@ -95,7 +95,7 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
 <br>
 
 - **What it is**
-  - Watch systems, check them, and keep them within bounds — the Tetrad leg this entry names.
+  - **Oversight** is the Tetrad leg that watches systems, checks them, and keeps them within bounds.
   - **In scope:**
     - **what oversight does:** watch, check, verify, and constrain how systems behave, to catch and fix non-compliance and to support informed [Governance](subcore_03.070_band_accountability.md#governance);
     - **who does it:** [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent actors, or institutions, spread out where that is workable;
