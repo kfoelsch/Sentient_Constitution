@@ -54,7 +54,7 @@ class WrapperCiteTests(unittest.TestCase):
             "**Previous file:** [corpus_systems.md](../corpus_systems.md)",
             "- [Systems and data landing page](../corpus_systems.md);",
             "## Section naming corpus_systems.md",
-            "- [**CS**](../corpus_systems.md) — [Subcore 3-K — System](../subcore_03.075_band_continuity.md#system) classification and stewardship",
+            "- [**CS**](../corpus_systems.md) — [Subcore 3-L — System](../subcore_03.075_band_continuity.md#system) classification and stewardship",
         ):
             self.assertEqual(self._kinds(line), [], line)
 

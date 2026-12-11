@@ -33,7 +33,7 @@ audits. It enforces two invariants:
    the four Chapter Fourteen parts), every line inside a O/M/A/C widget that appears
    to be a widget row must match the canonical shape:
 
-       - [Subcore 3-J — Name](subcore_03.070_band_accountability.md#slug) · [O](...) · [M](...) · [A](...) · [C](...)
+       - [Subcore 3-K — Name](subcore_03.070_band_accountability.md#slug) · [O](...) · [M](...) · [A](...) · [C](...)
 
    and every anchor in that row must resolve to a live Chapter Three anchor.
    The single-concept inline form is also recognized:
@@ -186,7 +186,7 @@ DETAILS_CLOSE_RE = re.compile(r"^\s*</details>\s*$")
 # middle-dot with single spaces. Each href must point into Chapter Three.
 #
 # Example:
-#   - [Subcore 3-K — Wellbeing](subcore_03.075_band_continuity.md#wellbeing) · [Subcore 3-K — O](subcore_03.075_band_continuity.md#wellbeing) · [Subcore 3-K — M](subcore_03.075_band_continuity.md#wellbeing-a) · [Subcore 3-K — A](subcore_03.075_band_continuity.md#wellbeing-a) · [Subcore 3-K — C](subcore_03.075_band_continuity.md#wellbeing-c)
+#   - [Subcore 3-L — Wellbeing](subcore_03.075_band_continuity.md#wellbeing) · [Subcore 3-L — O](subcore_03.075_band_continuity.md#wellbeing) · [Subcore 3-L — M](subcore_03.075_band_continuity.md#wellbeing-a) · [Subcore 3-L — A](subcore_03.075_band_continuity.md#wellbeing-a) · [Subcore 3-L — C](subcore_03.075_band_continuity.md#wellbeing-c)
 # M targets #{slug}-m when present (aim/leg apex heads); otherwise #{slug}-a
 # (leaf guidepost form interweaves Measurement with Assessment).
 ROW_RE = re.compile(

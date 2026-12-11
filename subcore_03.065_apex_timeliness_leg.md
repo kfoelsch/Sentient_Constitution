@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-I**; until 2026-11-20 it was the apex file of the Timeliness Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Timeliness** Tetrad leg. Read the **O/M/A/C** definition first. Timeliness has no band file of its own: the definitions under it live in [Subcore 3-J — Accountability Definitions](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) and [Subcore 3-K — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-I**; until 2026-11-20 it was the apex file of the Timeliness Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Timeliness** Tetrad leg. Read the **O/M/A/C** definition first. Timeliness has no band file of its own: the definitions under it live in [Subcore 3-K — Accountability Definitions](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) and [Subcore 3-L — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** the definitions listed in the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition).
@@ -47,7 +47,7 @@
 
 **Purpose:** Subcore 3-I defines **Timeliness**, the Tetrad leg that makes problems move in time, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Timeliness head definition (O/M/A/C), its map of definitions, and the Timeliness measurement family. Unlike the other legs, Timeliness has no band file of its own: the definitions under it sit in [Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) and [Subcore 3-K](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
+**Role:** It is the constitutional owner of the Timeliness head definition (O/M/A/C), its map of definitions, and the Timeliness measurement family. Unlike the other legs, Timeliness has no band file of its own: the definitions under it sit in [Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) and [Subcore 3-L](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions).
 
 **Subcore scope:** This Subcore covers:
 
@@ -157,4 +157,4 @@ The detailed how-to-measure rules live on each definition:
 
 **Previous file:** [subcore_03.060_apex_participation_leg.md](subcore_03.060_apex_participation_leg.md)
 
-**Next file:** [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md)
+**Next file:** [subcore_03.068_apex_constitutional_performance.md](subcore_03.068_apex_constitutional_performance.md)

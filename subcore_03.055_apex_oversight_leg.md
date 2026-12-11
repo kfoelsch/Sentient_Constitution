@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-G**; until 2026-11-20 it was the apex file of the Oversight Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Oversight** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Oversight-band clusters, live in [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-G**; until 2026-11-20 it was the apex file of the Oversight Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Oversight** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Oversight-band clusters, live in [Subcore 3-N — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
+> **Downstream:** [Subcore 3-N — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions).
 
 </details>
 
@@ -27,7 +27,7 @@
     - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4);
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
     - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
-  - the definitions under this leg: [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) and [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
+  - the definitions under this leg: [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) and [Subcore 3-N — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions).
 - Sibling Tetrad legs: [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional), and [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 - Read with:
   - the definitions this leg depends on, listed under **Depends on** below;
@@ -47,7 +47,7 @@
 
 **Purpose:** Subcore 3-G defines **Oversight**, the Tetrad leg that watches systems, checks them, and keeps them within bounds, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Oversight head definition (O/M/A/C), its map of clusters and terms, and the Oversight measurement family. The definitions under the leg are in [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
+**Role:** It is the constitutional owner of the Oversight head definition (O/M/A/C), its map of clusters and terms, and the Oversight measurement family. The definitions under the leg are in [Subcore 3-N — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions).
 
 **Subcore scope:** This Subcore covers:
 

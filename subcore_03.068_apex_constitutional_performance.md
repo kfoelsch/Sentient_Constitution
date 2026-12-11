@@ -1,12 +1,14 @@
 <a id="subcore-3-o-constitutional-performance-definitions"></a>
-# SUBCORE 3-O: CONSTITUTIONAL PERFORMANCE DEFINITIONS
+<a id="subcore-3-o-constitutional-performance-measurement-family"></a>
+<a id="subcore-3-j-constitutional-performance-measurement-family"></a>
+# SUBCORE 3-J: CONSTITUTIONAL PERFORMANCE (MEASUREMENT FAMILY)
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-O**; until 2026-11-20 it was the Constitutional Performance band file in the core. It is the **Chapter Three** home of the **Constitutional Performance** measurement family, which serves both constitutional aims and is not a Tetrad leg. Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-J**; until 2026-11-20 it was the Constitutional Performance band file in the core, and until 2026-12-11 it was Subcore 3-O, *Constitutional Performance Definitions*, placed after the band files. It is the **Chapter Three** home of the **Constitutional Performance** measurement family, which serves both constitutional aims and is not a Tetrad leg. Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) in Subcore 3-K.
+> **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) in Subcore 3-L.
 
 </details>
 
@@ -29,7 +31,7 @@
 
 *In plain terms: are the rules actually producing results, and at a sensible cost?*
 
-**Purpose:** Subcore 3-O sets the **Constitutional Performance** measurement family: the questions that ask whether systems actually deliver constitutional results without pointless waste.
+**Purpose:** Subcore 3-J sets the **Constitutional Performance** measurement family: the questions that ask whether systems actually deliver constitutional results without pointless waste.
 
 **Role:** It is the constitutional owner of that measurement family. It holds no definitions of its own. The definitions it measures live in the Continuity band, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty), because they are about lasting capacity, waste, and real results for the resources spent. The family still serves both constitutional aims, [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity).
 
@@ -62,7 +64,7 @@ A system can satisfy each process requirement and still deliver little, or deliv
 
 *In plain terms: these questions ask whether constitutional outcomes are actually delivered without wasting sentient time, effort, or materials.*
 
-Subcore 3-O is the home of the Constitutional Performance measurement family. [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) keeps the plain-language question in its overview table; the family table, constitutional use, and definition routing are here.
+Subcore 3-J is the home of the Constitutional Performance measurement family. [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) keeps the plain-language question in its overview table; the family table, constitutional use, and definition routing are here.
 
 *Materiality* ([Materiality](subcore_03.085_band_oversight.md#materiality)) is Integrative — not a separate measurement category; it scales how strongly this family applies under [material stake](core_00.000_preamble.md#material-stake).
 
@@ -85,6 +87,6 @@ The detailed how-to-measure rules live on each definition:
 
 ---
 
-**Previous file:** [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md)
+**Previous file:** [subcore_03.065_apex_timeliness_leg.md](subcore_03.065_apex_timeliness_leg.md)
 
-**Next file:** [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md)
+**Next file:** [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md)

@@ -37,7 +37,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
   - the definition mechanics in Subcores 3-A and [3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance); and
   - the definitions themselves. [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and Subcores 3-D to 3-O hold them in full, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
     - one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
-    - one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O).
+    - one band file for each band ([Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) to 3-J).
 - It hands those rules to Chapter Eight and Chapter Nine, where System Alignment Certification and Institutional Alignment Certification apply them, and to Subcore 10-B, where Standing Records rest on verified facts.
 - They apply whenever compliance is evaluated, with or without certification, and a current certification is not a way around them (**section 3**).
 
@@ -158,7 +158,7 @@ Failure to invoke or correctly apply any materially required **Chapter Three** d
 - Upstream: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
 - Downstream: [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard).
 - Read with:
-  - [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
@@ -200,7 +200,7 @@ Section 4 requires a trace map; this section requires the system to expose enoug
 
 - Upstream: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
 - Downstream: [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) — information-type handling.
-- Read with: [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-M — Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) and [Subcore 3-K — Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
+- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-N — Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M) and [Subcore 3-L — Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
 
 </details>
 
@@ -260,9 +260,9 @@ Cryptography and information-type handling:
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:
-    - [Subcore 3-K — Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
-    - [Subcore 3-M — Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); and
-    - [Subcore 3-M — Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M).
+    - [Subcore 3-L — Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
+    - [Subcore 3-N — Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); and
+    - [Subcore 3-N — Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M).
 
 </details>
 

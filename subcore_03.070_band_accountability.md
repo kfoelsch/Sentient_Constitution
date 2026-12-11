@@ -1,12 +1,13 @@
 <a id="subcore-3-j-accountability-definitions"></a>
-# SUBCORE 3-J: ACCOUNTABILITY DEFINITIONS
+<a id="subcore-3-k-accountability-definitions"></a>
+# SUBCORE 3-K: ACCOUNTABILITY DEFINITIONS
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-J**; until 2026-11-20 it was the Accountability band file in the core. It contains **Chapter Three, Accountability band** — Independent, Semi-independent, and Dependent cluster definitions assigned to the **Accountability** constitutional band (**Def.A1–Def.A4**). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-K**; until 2026-11-20 it was the Accountability band file in the core. It contains **Chapter Three, Accountability band** — Independent, Semi-independent, and Dependent cluster definitions assigned to the **Accountability** constitutional band (**Def.A1–Def.A4**). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Subcore 3-I](subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg).
-> **Downstream:** [Subcore 3-K](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
+> **Downstream:** [Subcore 3-L](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions).
 
 </details>
 
@@ -5769,6 +5770,6 @@ See **Anti-Segmentation Principle**.
 
 ---
 
-**Previous file:** [subcore_03.065_apex_timeliness_leg.md](subcore_03.065_apex_timeliness_leg.md)
+**Previous file:** [subcore_03.068_apex_constitutional_performance.md](subcore_03.068_apex_constitutional_performance.md)
 
 **Next file:** [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md)

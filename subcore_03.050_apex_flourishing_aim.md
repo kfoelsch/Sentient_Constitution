@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-F**; until 2026-11-20 it was the apex file of the Flourishing aim in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Flourishing** constitutional aim. Read the **O/M/A/C** definition first; the definitions of its building blocks, measures, and clusters live in the band files (Subcores 3-J to 3-O) linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-F**; until 2026-11-20 it was the apex file of the Flourishing aim in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Flourishing** constitutional aim. Read the **O/M/A/C** definition first; the definitions of its building blocks, measures, and clusters live in the band files (Subcores 3-K to 3-O) linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** the band files, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
@@ -41,7 +41,7 @@
 
 **Purpose:** Subcore 3-F defines **Flourishing**, the constitutional aim of protecting and improving how well sentients actually live, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Flourishing head definition (O/M/A/C), its map of building blocks and clusters, and the Flourishing measurement family. The definitions under the aim are spread across the band files, Subcores 3-J to 3-O.
+**Role:** It is the constitutional owner of the Flourishing head definition (O/M/A/C), its map of building blocks and clusters, and the Flourishing measurement family. The definitions under the aim are spread across the band files, Subcores 3-K to 3-O.
 
 **Subcore scope:** This Subcore covers:
 

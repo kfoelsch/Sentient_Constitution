@@ -16,17 +16,17 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 
 **Statuses:** Not checked · Checked · Custodian editing · Done.
 
-**Subcore 3 band-file plan (custodian approved 2026-12-11):** [Subcore 3 band files: readability and consistency plan](https://claude.ai/artifact/69J9A9Qg4nTKfg97k1p4fg). Decisions: split 3-K into 3-K1 to 3-K4, 3-J into 3-J1 to 3-J3, and 3-N into 3-N1 and 3-N2, with numbered sub-letters (3-L to 3-O keep their letters); split before the mechanical passes; In scope template labels Covers, Rule, Not a defense, Excludes, confirmed on a 3-L pilot. Phases:
-1. Apex files 3-D to 3-I and 3-O: standard check, one file at a time (custodian, 2026-12-11); the shared findings below are applied file by file.
-2. Template pilot: about five 3-L entries; template then written into CONSISTENCY-CHECK-01.
-3. Split 3-K, 3-J, 3-N (one move each; anchors unchanged, file paths rewritten).
+**Subcore 3 band-file plan (custodian approved 2026-12-11):** [Subcore 3 band files: readability and consistency plan](https://claude.ai/artifact/69J9A9Qg4nTKfg97k1p4fg). Decisions: split 3-L into 3-L1 to 3-L4, 3-K into 3-K1 to 3-K3, and 3-O into 3-O1 and 3-O2, with numbered sub-letters (3-M and 3-N keep their letters; letters follow the 2026-12-11 re-lettering, move 1532, which moved Constitutional Performance to 3-J); split before the mechanical passes; In scope template labels Covers, Rule, Not a defense, Excludes, confirmed on a 3-M pilot. Phases:
+1. Apex files 3-D to 3-I and 3-J: standard check, one file at a time (custodian, 2026-12-11); the shared findings below are applied file by file.
+2. Template pilot: about five 3-M entries; template then written into CONSISTENCY-CHECK-01.
+3. Split 3-L, 3-K, 3-O (one move each; anchors unchanged, file paths rewritten).
 4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels; inline lists (each flag from the INLINE-LIST count reviewed, then split into sub-items where the semicolons or links separate real items).
-5. File by file: consistency check and In scope rewrite. Order: 3-L, 3-M, 3-K2, 3-K3, 3-K4, 3-N1, 3-N2, 3-J1, 3-J2, 3-J3, 3-K1.
+5. File by file: consistency check and In scope rewrite. Order: 3-M, 3-N, 3-L2, 3-L3, 3-L4, 3-O1, 3-O2, 3-K1, 3-K2, 3-K3, 3-L1.
 6. Close-out: full audit report, tracker done, merge.
 
-Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LONG_LIST_FOCUS=<file> make long-bullet-list-audit` / long lists): 3-J 61 / 188; 3-K 57 / 228; 3-L 10 / 33; 3-M 28 / 65; 3-N 27 / 159. (Counted on raw line length, links included, the heavy figures were 218, 235, 56, 100, and 159.) Inline lists (INLINE-LIST, added 2026-12-11): 3-D 3, 3-E 4, 3-F 8, 3-G 5, 3-H 5, 3-I 6, 3-J 124, 3-K 153, 3-L 25, 3-M 50, 3-N 58, 3-O 2.
+Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LONG_LIST_FOCUS=<file> make long-bullet-list-audit` / long lists): 3-K 61 / 188; 3-L 57 / 228; 3-M 10 / 33; 3-N 28 / 65; 3-O 27 / 159. (Counted on raw line length, links included, the heavy figures were 218, 235, 56, 100, and 159.) Inline lists (INLINE-LIST, added 2026-12-11): 3-D 3, 3-E 4, 3-F 8, 3-G 5, 3-H 5, 3-I 6, 3-K 124, 3-L 153, 3-M 25, 3-N 50, 3-O 58, 3-J 2.
 
-**Order:** numeric (the files are already in dependency order: Chapter Three's mechanics and definitions come first). Adjustments: the five large band files (3-J, 3-K, 3-L, 3-M, 3-N) are checked in cluster-sized chunks with one report each; each Chapter Nine certification file is checked against its Chapter Eight twin. The implementation corpora are a later phase, after the subcore settles.
+**Order:** numeric (the files are already in dependency order: Chapter Three's mechanics and definitions come first). Adjustments: the five large band files (3-K, 3-L, 3-M, 3-N, 3-O) are checked in cluster-sized chunks with one report each; each Chapter Nine certification file is checked against its Chapter Eight twin. The implementation corpora are a later phase, after the subcore settles.
 
 **Cross-file themes found so far** (good candidates for one theme pass rather than file by file):
 - *Former-chapter residue:* 14 files that were chapters until 2026-11-20 still say "this chapter" and use a **Chapter scope:** label (marked below).
@@ -43,12 +43,12 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Done 2026-12-11 (move 1527; custodian signed off) |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Done 2026-12-11 (move 1528; custodian signed off) |  |
 | 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Done 2026-12-11 (move 1529; custodian signed off) |  |
-| 10 | 3-J | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Not checked | Large: check in cluster chunks |
-| 11 | 3-K | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Not checked | Large: check in cluster chunks |
-| 12 | 3-L | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
-| 13 | 3-M | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
-| 14 | 3-N | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Not checked | Large: check in cluster chunks |
-| 15 | 3-O | [subcore_03.095_band_performance.md](../../subcore_03.095_band_performance.md) | Fixes applied 2026-12-11 (move 1531); custodian reviewing |  |
+| 10 | 3-J | [subcore_03.068_apex_constitutional_performance.md](../../subcore_03.068_apex_constitutional_performance.md) | Done 2026-12-11 (moves 1531–1532; custodian signed off; re-lettered from 3-O) |  |
+| 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Not checked | Large: check in cluster chunks |
+| 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Not checked | Large: check in cluster chunks |
+| 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
+| 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
+| 15 | 3-O | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Not checked | Large: check in cluster chunks |
 | 16 | 4-A | [subcore_04.070_data_types.md](../../subcore_04.070_data_types.md) | Checked 2026-12-11 (data type pass, moves 1500–1502) |  |
 | 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Not checked |  |
 | 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Not checked |  |
@@ -111,15 +111,15 @@ CJS, CS, CI, and CF files (80), after the subcore pass. Not yet listed file by f
 
 ### 3-A Definition structure (checked 2026-12-11)
 
-All recommended fixes applied in move 1503; long lists, topic paragraph, and Implementation line in moves 1504–1505. Left for the 3-B review: the circular ownership of "evasion is non-compliance" (3-B §4 and the Non-Compliance definition in 3-L). Left for the band-file checks: 23 definitions with variant O labels ("In scope — X:", "Protection level:").
+All recommended fixes applied in move 1503; long lists, topic paragraph, and Implementation line in moves 1504–1505. Left for the 3-B review: the circular ownership of "evasion is non-compliance" (3-B §4 and the Non-Compliance definition in 3-M). Left for the band-file checks: 23 definitions with variant O labels ("In scope — X:", "Protection level:").
 
 ### 3-B Definition integrity (checked 2026-12-11)
 
-Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-L (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
+Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-M (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
 
 Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit (§4 Trace Downstream, §4.1 fake-measures items, §5 Trace Downstream, §5.3 link types); the CJS-3.105 pointer in the §5 Trace Downstream list belongs in an Implementation line.
 
-Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
+Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-M calls Compliance Evidence Standard "§5" (it is §7).
 
 ### 3-C Burden, traceability, verification (checked 2026-12-11; all fixes applied in moves 1514–1515)
 
@@ -129,7 +129,7 @@ Gaps, most important first:
 3. §8 covers only system certification. Institutional certification (Chapter Nine, Subcore 9-B) is not named, and §8 credits Subcore 8-B with "System and Institutional Certification Record duties" (records live in 8-E/8-F and 9-F). Wiring fix: name Chapter Nine alongside Chapter Eight.
 4. §8 is labeled non-operative, yet holds "Readers must not treat…" rules (a certification does not lower the standards, and verified non-compliance can reopen certification). Meaning choice: make those three lines operative, or point to where they bind (Subcore 8-D §4).
 5. Broken Trace links: §7 Upstream "Chapter Three, including its subcore" and §8 "Chapters Three and 4" both link to this file's own §3; §7 labels 3-B §4.5 as "§4.6"; one §7 Read-with item is split across two list items.
-6. Stale Foreseeability labels ("Chapter Three Clustered Definitions (Foreseeability)") in §§5–6 Traces, with a duplicated Read-with line in §5; "Chapter Three Truth/Safety" labels should name Subcores 3-M and 3-K.
+6. Stale Foreseeability labels ("Chapter Three Clustered Definitions (Foreseeability)") in §§5–6 Traces, with a duplicated Read-with line in §5; "Chapter Three Truth/Safety" labels should name Subcores 3-N and 3-L.
 7. Placement block Upstream names Subcores 3-A and 3-B instead of Chapter Three.
 8. Former-chapter residue: "this chapter" (10), "Chapter scope", "The chapter covers/leaves".
 
@@ -141,14 +141,14 @@ What works: the burden sits on the one claiming compliance and matches Chapter T
 
 Fixes applied in moves 1500–1502. No open items from that pass.
 
-### Apex files 3-D to 3-I and 3-O: shared findings (checked 2026-12-11)
+### Apex files 3-D to 3-I and 3-J: shared findings (checked 2026-12-11)
 
 Found in all seven files, proposed as one theme pass: §1 opens "Chapter Three, X, is the constitutional owner" with no Purpose/Role/Subcore scope labels and the plain-terms line after the prose; placement Upstream/Downstream chain the files in reading order instead of naming Chapter Three and the band file; the file Trace opens "Downstream: Principles:" and splits list items mid-sentence; "leaf" appears 2 to 8 times per file; Out of scope names CJS; measurement headings mix "Measuring X" and "Measuring X (Preamble Measurement Family)"; italic housekeeping notes sit in plain-terms lines.
 
 ### 3-D Accountability and 3-E Continuity (checked 2026-12-11; report sent)
 
 3-D: Primary measure links no measurement family; the Accountability family has only incentive and market rows, nothing measuring attribution and recourse, which is what its Primary failure tests (meaning); one Primary failure item breaks the "Non-compliant when" stem; Def.A1 to Def.A4 bullets repeat each name twice; Read-with labels this file's own anchor as a cluster and uses old "19.000" labels for Chapter Thirteen; 7-item measure list and 6-item failure list to group; Timeliness named as the only sibling leg.
-3-E: Trace Read-with holds a rule (short-term gains that hollow the Tetrad fail Continuity) that Chapter Two §9 already states, split across list items; "(2.010 §18)" should be 2.050; Primary failure has no "Non-compliant when" stem; In scope defines the act of judging, not the aim; CS-4.335 in the measurement Trace belongs in an Implementation widget; Def.A4 Use of Force is listed as Continuity-primary but lives in 3-J (affects the 3-J split).
+3-E: Trace Read-with holds a rule (short-term gains that hollow the Tetrad fail Continuity) that Chapter Two §9 already states, split across list items; "(2.010 §18)" should be 2.050; Primary failure has no "Non-compliant when" stem; In scope defines the act of judging, not the aim; CS-4.335 in the measurement Trace belongs in an Implementation widget; Def.A4 Use of Force is listed as Continuity-primary but lives in 3-K (affects the 3-K split).
 
 ### 3-F Flourishing (checked 2026-12-11; report sent)
 

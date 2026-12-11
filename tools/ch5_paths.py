@@ -10,7 +10,7 @@ CH5_BAND_P = "subcore_03.090_band_participation.md"
 CH5_BAND_A = "subcore_03.070_band_accountability.md"
 CH5_BAND_C = "subcore_03.075_band_continuity.md"
 CH5_BAND_I = "subcore_03.080_band_integrative.md"
-CH5_BAND_M = "subcore_03.095_band_performance.md"
+CH5_BAND_M = "subcore_03.068_apex_constitutional_performance.md"
 
 CH5_AIM_F = "subcore_03.050_apex_flourishing_aim.md"
 CH5_AIM_G = "subcore_03.045_apex_continuity_aim.md"

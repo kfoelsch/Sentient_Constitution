@@ -1,12 +1,13 @@
 <a id="subcore-3-n-participation-definitions"></a>
-# SUBCORE 3-N: PARTICIPATION DEFINITIONS
+<a id="subcore-3-o-participation-definitions"></a>
+# SUBCORE 3-O: PARTICIPATION DEFINITIONS
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-N**; until 2026-11-20 it was the Participation band file in the core. It contains **Chapter Three, Participation band** — Independent, Semi-independent, and Dependent cluster definitions assigned to the **Participation** constitutional band (**Def.P1–Def.P3**). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-O**; until 2026-11-20 it was the Participation band file in the core. It contains **Chapter Three, Participation band** — Independent, Semi-independent, and Dependent cluster definitions assigned to the **Participation** constitutional band (**Def.P1–Def.P3**). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Subcore 3-M](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
-> **Downstream:** [Subcore 3-O](subcore_03.095_band_performance.md#subcore-3-o-constitutional-performance-definitions).
+> **Upstream:** [Subcore 3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions).
+> **Downstream:** [Subcore 3-J](subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family).
 
 </details>
 
@@ -4160,4 +4161,4 @@ See **Anti-Segmentation Principle**.
 
 **Previous file:** [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md)
 
-**Next file:** [subcore_03.095_band_performance.md](subcore_03.095_band_performance.md)
+**Next file:** [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md)

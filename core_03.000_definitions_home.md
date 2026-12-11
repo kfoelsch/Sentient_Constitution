@@ -30,7 +30,7 @@ Chapter Three is the constitutional owner of **foundational definitions**, inclu
   - [Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
   - [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
   - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I) and one band file for each band (3-J to 3-O), listed in the [compass](#6-compass-and-definition-map). This chapter is the overview.
+- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](#6-compass-and-definition-map). This chapter is the overview.
 - Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
 - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
 
@@ -224,16 +224,17 @@ Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.00
 | **Participation** | Tetrad leg | [3-H](subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](subcore_03.060_apex_participation_leg.md) |
 | **Timeliness** | Tetrad leg | [3-I](subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](subcore_03.065_apex_timeliness_leg.md) |
 
+**Measurement-family file.** [Subcore 3-J](subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+
 **Band files.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
 
 | Band | Subcore | File | **Def.** cluster range |
 |---|---|---|---|
-| **Accountability** | [3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) | [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
-| **Continuity** | [3-K](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions) | [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
-| **Integrative** (cross-leg) | [3-L](subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions) | [subcore_03.080_band_integrative.md](subcore_03.080_band_integrative.md) | **Def.I1** |
-| **Oversight** | [3-M](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions) | [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
-| **Participation** | [3-N](subcore_03.090_band_participation.md#subcore-3-n-participation-definitions) | [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
-| **Constitutional Performance** | [3-O](subcore_03.095_band_performance.md#subcore-3-o-constitutional-performance-definitions) | [subcore_03.095_band_performance.md](subcore_03.095_band_performance.md) | none; holds only the measurement family, and its terms are in the Continuity band |
+| **Accountability** | [3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) | [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
+| **Continuity** | [3-L](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions) | [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
+| **Integrative** (cross-leg) | [3-M](subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions) | [subcore_03.080_band_integrative.md](subcore_03.080_band_integrative.md) | **Def.I1** |
+| **Oversight** | [3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions) | [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
+| **Participation** | [3-O](subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) | [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
 
 All twelve files are subcore files attached to this chapter, with its force. The two aims and the Timeliness leg have no band file of their own. Their terms sit in the band files above, and each one's apex file maps where.
 
@@ -637,7 +638,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 An Independent Definition: No-Bypass
 
-[No-Bypass](subcore_03.080_band_integrative.md#no-bypass) is one of the shortest independent definitions. Its canonical home is [Subcore 3-L](subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions).
+[No-Bypass](subcore_03.080_band_integrative.md#no-bypass) is one of the shortest independent definitions. Its canonical home is [Subcore 3-M](subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions).
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 

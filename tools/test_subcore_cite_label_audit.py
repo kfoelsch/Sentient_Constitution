@@ -38,7 +38,7 @@ class SubcoreCiteLabelTests(unittest.TestCase):
         self.assertEqual(len(self._scan(f"[**Type I**]({T4}) (Subcore 4-AB) applies.")), 1)
 
     def test_skips_chapter_three_definitions(self) -> None:
-        self.assertEqual(self._scan("[Subcore 3-K — Band](subcore_03.075_band_continuity.md#band)"), [])
+        self.assertEqual(self._scan("[Subcore 3-L — Band](subcore_03.075_band_continuity.md#band)"), [])
 
     def test_skips_footers_headings_fences_and_self_links(self) -> None:
         text = (
