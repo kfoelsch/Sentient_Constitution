@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T18:55:17+00:00",
+  "generated_at": "2026-12-11T19:07:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1060,14 +1060,14 @@
       ]
     },
     "subcore_03.055_apex_oversight_leg.md": {
-      "total_lines": 182,
+      "total_lines": 184,
       "sections": [
-        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":182,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
+        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":184,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
         {"header":"2. Why Oversight Is a Leg of the Tetrad","level":3,"line_start":58,"line_end":81,"anchor":null},
-        {"header":"Oversight: Head Definition","level":3,"line_start":82,"line_end":129,"anchor":"#oversight-constitutional"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":130,"line_end":155,"anchor":"#oversight-leg-decomposition"},
-        {"header":"Measuring Oversight","level":3,"line_start":156,"line_end":182,"anchor":"#measuring-oversight"}
+        {"header":"Oversight: Head Definition","level":3,"line_start":82,"line_end":131,"anchor":"#oversight-constitutional"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":132,"line_end":157,"anchor":"#oversight-leg-decomposition"},
+        {"header":"Measuring Oversight","level":3,"line_start":158,"line_end":184,"anchor":"#measuring-oversight"}
       ]
     },
     "subcore_03.060_apex_participation_leg.md": {

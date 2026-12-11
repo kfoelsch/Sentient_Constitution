@@ -97,20 +97,22 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
 - **What it is**
   - **Oversight** is the Tetrad leg that watches systems, checks them, and keeps them within bounds.
   - **In scope:**
-    - **what oversight does:** watch, check, verify, and constrain how systems behave, to catch and fix non-compliance and to support informed [Governance](subcore_03.070_band_accountability.md#governance);
-    - **who does it:** [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent actors, or institutions, spread out where that is workable;
+    - **what oversight does:** watch, check, verify, and constrain how systems behave, to catch and fix non-compliance and to support constitutionally aligned [Governance](subcore_03.070_band_accountability.md#governance);
+    - **who does it:** stewards acting under [Stewardship](subcore_03.075_band_continuity.md#stewardship), [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent reviewers, and institutions, with the work shared among several of them wherever that is workable;
     - **what it needs:**
       - [Auditability](subcore_03.085_band_oversight.md#auditability) and related audit mechanisms under **Article XVIII** (*Audit, Transparency, and Independent Verification*);
       - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit under that requirement, not the only one; and
-    - **how much is required:** scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk).
-  - **Depends on:** the conditions and channels this leg needs in order to work. Each term's detailed scope and how-to-measure rules live on its own definition; start from [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition):
+    - **how much is required:** scales with the overseen system's or institution's [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk).
+  - **Depends on:** oversight works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) maps them all:
     - **what sets how much oversight is needed:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
     - **what makes oversight possible:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability.md#independence).
-  - **Out of scope:** what the other Oversight definitions set for themselves, namely the scope of each term and its measures, and how the leg is put into practice, which the implementation files set.
+  - **Out of scope:** this entry leaves two things to other texts:
+    - what each Oversight definition covers and how it is measured, which that definition sets for itself; and
+    - how oversight is carried out in practice, which the implementation files set.
 <a id="oversight-constitutional-m"></a>
 <a id="oversight-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](#measuring-oversight) — *Can sentients see, verify, and rely on what systems represent?* See also [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition). This line only points to the measures; the how-to-measure rules sit on each linked definition.
+  - **Primary measure:** [Oversight measurement family](#measuring-oversight) — *Can sentients see, verify, and rely on what systems represent?* The family says what to measure. Each definition it links to says how to measure it, and the [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) maps those definitions.
   - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake). Ask whether oversight is real — able to see problems and change outcomes — not just ceremony.
 <a id="oversight-constitutional-c"></a>
 - **What must hold**
