@@ -60,7 +60,7 @@ Systems rarely say they are ignoring a rule. More often they keep the words and 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): weakening a definition where it is applied counts as non-compliance;
+    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): a system answers for a definition's full meaning, not for a weakened version of it;
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): reviewers can see when a harm is split into pieces too small to count;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): definitions keep protecting sentients in practice, not only on paper;
