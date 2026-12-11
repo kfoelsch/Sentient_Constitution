@@ -17,7 +17,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 **Statuses:** Not checked · Checked · Custodian editing · Done.
 
 **Subcore 3 band-file plan (custodian approved 2026-12-11):** [Subcore 3 band files: readability and consistency plan](https://claude.ai/artifact/69J9A9Qg4nTKfg97k1p4fg). Decisions: split 3-K into 3-K1 to 3-K4, 3-J into 3-J1 to 3-J3, and 3-N into 3-N1 and 3-N2, with numbered sub-letters (3-L to 3-O keep their letters); split before the mechanical passes; In scope template labels Covers, Rule, Not a defense, Excludes, confirmed on a 3-L pilot. Phases:
-1. Apex files 3-D to 3-I and 3-O: standard check, two files per report.
+1. Apex files 3-D to 3-I and 3-O: standard check, one file at a time (custodian, 2026-12-11); the shared findings below are applied file by file.
 2. Template pilot: about five 3-L entries; template then written into CONSISTENCY-CHECK-01.
 3. Split 3-K, 3-J, 3-N (one move each; anchors unchanged, file paths rewritten).
 4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels.
@@ -37,8 +37,8 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Done 2026-12-11 (moves 1514–1518; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
-| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Checked 2026-12-11; report sent |  |
-| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Checked 2026-12-11; report sent |  |
+| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Fixes applied 2026-12-11 (move 1520); custodian reviewing |  |
+| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Checked 2026-12-11; findings sent with 3-D, fixes wait for 3-D sign-off |  |
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Not checked |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Not checked |  |
