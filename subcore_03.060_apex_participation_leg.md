@@ -166,7 +166,7 @@ Subcore 3-H is the home of the Participation measurement family. [Preamble §2 M
 |---|---|---|
 | Voice and representation | Do affected sentients have a say that can change outcomes, in proportion to their stake? | Tests the [Primary failure](#participation-constitutional-c) of this leg through [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), and [Contestability](subcore_03.070_band_accountability.md#contestability) |
 | Fairness, access, and agency | Are affected sentients treated fairly, able to take part, and able to learn? | Guards against exclusion, disparate impact, and hollow access |
-| Privacy and data stewardship | Is informational self-determination preserved across handling lifecycles? | Prevents segmentation, read-across, and exposure pressure from defeating voice |
+| Privacy and data stewardship | Do sentients keep control of information about themselves, from when it is collected until it is deleted? | Keeps profiling, the combining of data across systems, and the threat of exposure from silencing sentients' voice |
 
 The detailed how-to-measure rules live on each definition:
 
