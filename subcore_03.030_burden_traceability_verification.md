@@ -152,15 +152,24 @@ Failure to invoke or correctly apply any materially required **Chapter Three** d
 
 - Upstream: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
 - Downstream: [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard).
-- Read with: [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation.
+- Read with:
+  - [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
 
 <strong><span style="color: #2563eb;">Definition:</span></strong> [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) · [O](subcore_03.085_band_oversight.md#foreseeability) · [M](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
-*In plain terms: section 4 requires a trace map — this section requires the system to expose enough of itself that authorized or affected parties can check the map in practice, not just in theory. Opaque architecture, outside dependencies, and black-box components are not excused.*
+*In plain terms: section 4 requires a trace map — this section requires the system to expose enough of itself that authorized or affected parties can check the map in practice, not just in theory. The starting point is what the System Charter or Institutional Charter claims, but a narrowly written one does not shrink what must be open to checking. Opaque architecture, outside dependencies, and black-box components are not excused.*
 
 Section 4 requires a trace map; this section requires the system to expose enough of itself for that map to be checked in practice.
+
+**Starting from the System Charter or Institutional Charter.** The observability a system owes starts from what it publicly claims, and is not limited by it:
+
+- **System Charter:** access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13);
+- **Institutional Charter:** for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds));
+- **Charter Role Map seats:** the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to check the trace map ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)); and
+- **No narrowing by drafting:** a narrower chartered scope does not narrow what must be observable, because observability follows what the system really does and what depends on it ([Chapter Five §9.2 No Quiet Widening of Scope](core_05.000_charters.md#92-no-quiet-widening-of-scope)).
 
 **Systems must:**
 - **Give enough access to check the trace map:**
