@@ -859,7 +859,7 @@ Systems may not act — or fail to act — in ways that foreseeably increase unc
   - [§7.1 Limitation Discipline](#71-limitation-discipline),
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle),
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) and [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do),
-  - [Subcore 3-M — Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
+  - [Subcore 3-N — Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
   - [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority),
   - [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk),
   - [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*),

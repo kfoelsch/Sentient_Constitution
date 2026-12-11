@@ -17,7 +17,7 @@
 > - **Subcore 3-A (this file)** — O/M/A/C definition structure and component alignment: every definition links **Ontological (O)** (what it is), the **Measurement (M)** register interwoven with the **Assessment (A)** duty (how it must be measured and assessed), and **Compliance (C)** (what must hold) ([§3 Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement)).
 > - **Subcore 3-B** — definition integrity, evasion, and non-compliance ([Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)).
 > - **Subcore 3-C** — burden of proof, definition traceability, observability, verification under security limits, and verification accessibility ([Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)).
-> - **Chapter Three and Subcores 3-D to 3-O** — shared vocabulary for measurement, evaluation, and compliance: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O); reading order and map in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+> - **Chapter Three and Subcores 3-D to 3-O** — shared vocabulary for measurement, evaluation, and compliance: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) to 3-J); reading order and map in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — operational definitions for cross-implementation terms ([CJS-3.105](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) operational cluster library); apply Chapter Three canonical homes—do not redefine them. Domain taxonomies and protocols in **CS**, **CI**, and **CF** follow the same rule.
 >
 > **Anti-relocation rule:** procedural workflows, enforcement mechanics, and classification schemas beyond definitional scope must not be absorbed into this Subcore.
@@ -64,7 +64,7 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
 - [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) states the values and constraints that the definitions serve.
 - [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition in practice.
 - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of the canonical definitions. Subcores 3-D to 3-O hold them in full, written in the shape set here: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of the canonical definitions. Subcores 3-D to 3-O hold them in full, written in the shape set here: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) to 3-J), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 
@@ -243,7 +243,7 @@ Each definition entry in Subcores 3-D to 3-O must carry those C requirements usi
     - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Read with: [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
 
 </details>
 
@@ -298,7 +298,7 @@ If one reasonable reading would weaken safeguards, narrow what must be checked, 
 
 - Upstream: Principles: [§4 Definition Integrity Requirement](#4-definition-integrity-requirement); [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
 - Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
-- Read with: [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-M.
+- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
 
 </details>
 
@@ -306,11 +306,11 @@ If one reasonable reading would weaken safeguards, narrow what must be checked, 
 
 *In plain terms: a definition doesn't just have to hold together on paper — it has to hold together across the definition stack in the real world. Its parts must line up the same way across normal, degraded, and adversarial operation, over time, across connected systems, in every situation you could reasonably see coming, and under every fair reading of its words.*
 
-Whenever “reasonably foreseeable” appears anywhere in **Subcores 3-A to 3-C**, it means exactly what the [Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) definitions in Subcore 3-M (part of Def.O2 *Truth and Epistemic Integrity*) say — nothing looser. Each use must point clearly back to those definitions.
+Whenever “reasonably foreseeable” appears anywhere in **Subcores 3-A to 3-C**, it means exactly what the [Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) definitions in Subcore 3-N (part of Def.O2 *Truth and Epistemic Integrity*) say — nothing looser. Each use must point clearly back to those definitions.
 
 A definition's parts must stay consistent across:
 - the full range of conditions the system runs under — including normal operation, degraded operation, adversarial pressure, changes over time, and interactions with other systems, wherever those matter
-- every reasonably foreseeable condition, as set out in [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) (Subcore 3-M)
+- every reasonably foreseeable condition, as set out in [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) (Subcore 3-N)
 - every reasonable reading the definition's wording and structure allow
 
 ---

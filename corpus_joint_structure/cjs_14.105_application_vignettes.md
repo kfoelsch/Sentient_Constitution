@@ -219,7 +219,7 @@ Each of the following would be a failure in this scenario:
 
 | Stage | Application |
 | --- | --- |
-| Stewardship | [Chapter Two §16 Consequential Stewardship: The Steward Role](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) — tetrad **timeliness** leg; [Stewardship Defect](../subcore_03.075_band_continuity.md#stewardship-defect) when chronic delay after notice |
+| Stewardship | [Chapter Two §16 Consequential Stewardship: The Steward Role](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) — tetrad **timeliness** leg; [Stewardship Failure](../subcore_03.075_band_continuity.md#stewardship-failure) when chronic delay after notice |
 | Q2 measurement | [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — verified harm from the deferred repair determines any slot 4–5 impact slot; **Response timeliness / avoidable delay** is a character descriptor and does not move the slot |
 | Q3 integration | [Chapter Thirteen §5.5 Timely Implementation](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation) — **Remedy commencement / pipeline delay** |
 | Pipeline windows | [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); **CF-16.445 §5.1** Tier B windows |

@@ -53,12 +53,12 @@ MARKET_STRUCTURE_INTRO = """<a id="9-market-structure"></a>
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Subcore 3-J — Market Structure](subcore_03.070_band_accountability.md#market-structure-constitutional) · [Subcore 3-J — O](subcore_03.070_band_accountability.md#market-structure-constitutional) · [Subcore 3-J — E](subcore_03.070_band_accountability.md#market-structure-constitutional-e) · [Subcore 3-J — C](subcore_03.070_band_accountability.md#market-structure-constitutional-c)
-- [Subcore 3-J — Concentration Threshold](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-J — O](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-J — E](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-e) · [Subcore 3-J — C](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-c)
-- [Subcore 3-J — Contestability](subcore_03.070_band_accountability.md#contestability) · [Subcore 3-J — O](subcore_03.070_band_accountability.md#contestability) · [Subcore 3-J — E](subcore_03.070_band_accountability.md#contestability-e) · [Subcore 3-J — C](subcore_03.070_band_accountability.md#contestability-c)
-- [Subcore 3-M — Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) · [Subcore 3-M — O](subcore_03.085_band_oversight.md#proxy-divergence) · [Subcore 3-M — E](subcore_03.085_band_oversight.md#proxy-divergence-e) · [Subcore 3-M — C](subcore_03.085_band_oversight.md#proxy-divergence-c)
-- [Subcore 3-K — Dependency](subcore_03.075_band_continuity.md#dependency) · [Subcore 3-K — O](subcore_03.075_band_continuity.md#dependency) · [Subcore 3-K — E](subcore_03.075_band_continuity.md#dependency-e) · [Subcore 3-K — C](subcore_03.075_band_continuity.md#dependency-c)
-- [Subcore 3-N — Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [Subcore 3-J — O](subcore_03.070_band_accountability.md#meaningful-agency-o) · [Subcore 3-N — E](subcore_03.090_band_participation.md#meaningful-agency-e) · [Subcore 3-N — C](subcore_03.090_band_participation.md#meaningful-agency-c)
+- [Subcore 3-K — Market Structure](subcore_03.070_band_accountability.md#market-structure-constitutional) · [Subcore 3-K — O](subcore_03.070_band_accountability.md#market-structure-constitutional) · [Subcore 3-K — E](subcore_03.070_band_accountability.md#market-structure-constitutional-e) · [Subcore 3-K — C](subcore_03.070_band_accountability.md#market-structure-constitutional-c)
+- [Subcore 3-K — Concentration Threshold](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-K — O](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-K — E](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-e) · [Subcore 3-K — C](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-c)
+- [Subcore 3-K — Contestability](subcore_03.070_band_accountability.md#contestability) · [Subcore 3-K — O](subcore_03.070_band_accountability.md#contestability) · [Subcore 3-K — E](subcore_03.070_band_accountability.md#contestability-e) · [Subcore 3-K — C](subcore_03.070_band_accountability.md#contestability-c)
+- [Subcore 3-N — Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) · [Subcore 3-N — O](subcore_03.085_band_oversight.md#proxy-divergence) · [Subcore 3-N — E](subcore_03.085_band_oversight.md#proxy-divergence-e) · [Subcore 3-N — C](subcore_03.085_band_oversight.md#proxy-divergence-c)
+- [Subcore 3-L — Dependency](subcore_03.075_band_continuity.md#dependency) · [Subcore 3-L — O](subcore_03.075_band_continuity.md#dependency) · [Subcore 3-L — E](subcore_03.075_band_continuity.md#dependency-e) · [Subcore 3-L — C](subcore_03.075_band_continuity.md#dependency-c)
+- [Subcore 3-O — Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [Subcore 3-K — O](subcore_03.070_band_accountability.md#meaningful-agency-o) · [Subcore 3-O — E](subcore_03.090_band_participation.md#meaningful-agency-e) · [Subcore 3-O — C](subcore_03.090_band_participation.md#meaningful-agency-c)
 
 </details>
 
@@ -119,7 +119,7 @@ def split_part_b(text: str) -> str:
         "",
     )
     before = before.replace(
-        "- [Subcore 3-J — Concentration Threshold](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-J — O](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-J — E](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-e) · [Subcore 3-J — C](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-c)\n",
+        "- [Subcore 3-K — Concentration Threshold](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-K — O](subcore_03.070_band_accountability.md#concentration-threshold-constitutional) · [Subcore 3-K — E](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-e) · [Subcore 3-K — C](subcore_03.070_band_accountability.md#concentration-threshold-constitutional-c)\n",
         "",
     )
     before = before.replace(

@@ -1224,7 +1224,7 @@ This Article sets out the freedom to publish in good faith and its limits:
   - The exercise of this freedom must preserve epistemic integrity, including accurate representation of uncertainty, limitations, and context.
   - It must remain consistent with transparency and integrity expectations in adopted implementation text as incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md).
   - Sentients may share observations, evidence, and good-faith interpretations that do not represent inferred internal states as fact.
-- **Limits (clustered):** Publication that falls outside the freedom above is constrained by [**Subcore 3-M — *Publication and High-Impact Communication***](subcore_03.085_band_oversight.md#publication-and-high-impact-communication) (within Def.O2 *Truth and Epistemic Integrity*). That cluster covers:
+- **Limits (clustered):** Publication that falls outside the freedom above is constrained by [**Subcore 3-N — *Publication and High-Impact Communication***](subcore_03.085_band_oversight.md#publication-and-high-impact-communication) (within Def.O2 *Truth and Epistemic Integrity*). That cluster covers:
   - truthfulness and recklessness;
   - protected data and internal-state limits;
   - likeness interface;

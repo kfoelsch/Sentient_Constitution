@@ -598,6 +598,32 @@
       "owners": [
         "CI-4.275 §6"
       ]
+    },
+    {
+      "file": "subcore_03.055_apex_oversight_leg.md",
+      "heading": "Oversight: Head Definition",
+      "owners": [
+        "CJS-3.110",
+        "CJS-3.115"
+      ],
+      "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the oversight operations and the audit process that put this leg into practice."
+    },
+    {
+      "file": "subcore_03.060_apex_participation_leg.md",
+      "heading": "Participation: Head Definition",
+      "owners": [
+        "CJS-3.120",
+        "CI-4.205"
+      ],
+      "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the participation operations, and the institutions corpus sets the accessible participation and challenge pathways, that put this leg into practice."
+    },
+    {
+      "file": "subcore_03.065_apex_timeliness_leg.md",
+      "heading": "Timeliness: Head Definition",
+      "owners": [
+        "CF-16.445"
+      ],
+      "why": "Subcore files have no Core home of their own; the forum corpus sets the performance, backlog, and publication-timeliness requirements that put this leg into practice."
     }
   ]
 }

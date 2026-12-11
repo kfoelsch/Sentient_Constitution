@@ -11,7 +11,7 @@ when its link text starts with "Subcore N-X" (or "Subcores"), optionally in
 bold, or when the same line names "Subcore N-X" for that file elsewhere, so
 that term links such as ``[Subcore 4-A — **Type I**](subcore_04.050_data_types.md#…)`` pass
 beside a "(Subcore 4-A)" label. Chapter Three's definition files (Subcores 3-A
-to 3-O) are out of scope: they are cited by the defined term. Footer navigation
+to 3-J) are out of scope: they are cited by the defined term. Footer navigation
 lines (``**Previous file:**``, ``**Next file:**``), headings, and fenced code
 are out of scope, as is a link from a file to itself.
 

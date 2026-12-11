@@ -1594,6 +1594,6 @@ This Article sets the minimum rules for sharing the load fairly between systems.
 
 ---
 
-**Previous file:** [subcore_03.095_band_performance.md](subcore_03.095_band_performance.md)
+**Previous file:** [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md)
 
 **Next file:** [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md)

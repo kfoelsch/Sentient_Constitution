@@ -32,12 +32,12 @@ CORE_CHAIN = (
     "subcore_03.055_apex_oversight_leg.md",
     "subcore_03.060_apex_participation_leg.md",
     "subcore_03.065_apex_timeliness_leg.md",
+    "subcore_03.068_apex_constitutional_performance.md",
     "subcore_03.070_band_accountability.md",
     "subcore_03.075_band_continuity.md",
     "subcore_03.080_band_integrative.md",
     "subcore_03.085_band_oversight.md",
     "subcore_03.090_band_participation.md",
-    "subcore_03.095_band_performance.md",
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
     "core_04.020_rights_part_c.md",
@@ -397,7 +397,7 @@ def build_footer(
         lines.extend(
             [
                 "*Corpus alignment:* edition and custody follow "
-                "[Subcore 3-L — *Corpus*](../subcore_03.080_band_integrative.md#corpus).",
+                "[Subcore 3-M — *Corpus*](../subcore_03.080_band_integrative.md#corpus).",
                 "",
                 "---",
                 "",

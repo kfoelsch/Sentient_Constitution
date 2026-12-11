@@ -131,7 +131,7 @@ planned file renames:
   core_05_band_integrative.md -> subcore_03.080_band_integrative.md
   core_05_band_oversight.md -> subcore_03.085_band_oversight.md
   core_05_band_participation.md -> subcore_03.090_band_participation.md
-  core_05_band_performance.md -> subcore_03.095_band_performance.md
+  core_05_band_performance.md -> subcore_03.068_apex_constitutional_performance.md
   core_06_rights_part_a.md -> core_04.005_rights_part_a.md
   core_06_rights_part_b.md -> core_04.010_rights_part_b.md
   core_06_rights_part_c.md -> core_04.015_rights_part_c.md

@@ -1,12 +1,13 @@
 <a id="subcore-3-l-integrative-definitions"></a>
-# SUBCORE 3-L: INTEGRATIVE DEFINITIONS
+<a id="subcore-3-m-integrative-definitions"></a>
+# SUBCORE 3-M: INTEGRATIVE DEFINITIONS
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. Until 2026-11-20 it was the Integrative band file in the core. It contains **Subcore 3-L**: the full Independent, Semi-independent, and Dependent cluster definitions of the **Integrative** constitutional band. Chapter Three lists each term by name in its [alphabetical directory](core_03.000_definitions_home.md#definitions-a-z); there is no short form of any definition, and the full text here controls.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. Until 2026-11-20 it was the Integrative band file in the core. It contains **Subcore 3-M**: the full Independent, Semi-independent, and Dependent cluster definitions of the **Integrative** constitutional band. Chapter Three lists each term by name in its [alphabetical directory](core_03.000_definitions_home.md#definitions-a-z); there is no short form of any definition, and the full text here controls.
 >
-> **Upstream:** [Subcore 3-K](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
-> **Downstream:** [Subcore 3-M](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
+> **Upstream:** [Subcore 3-L](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions).
+> **Downstream:** [Subcore 3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions).
 
 </details>
 
@@ -25,7 +26,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 3-L is the constitutional owner of the **Integrative cross-leg definitions** — terms that must be satisfied across Tetrad legs at once and cannot sit cleanly under one leg alone. That includes:
+Subcore 3-M is the constitutional owner of the **Integrative cross-leg definitions** — terms that must be satisfied across Tetrad legs at once and cannot sit cleanly under one leg alone. That includes:
 - the corpus authority stack;
 - the constitutional contract layer;
 - foundational authorization terms;

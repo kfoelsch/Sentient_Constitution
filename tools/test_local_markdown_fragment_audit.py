@@ -137,9 +137,9 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-K — flagged](subcore_03.075_band_continuity.md#safety-constraint)\n"
-                "[Subcore 3-K — heading](subcore_03.075_band_continuity.md#safety-constitutional-constraint)\n"
-                "[Subcore 3-K — sub-anchor](subcore_03.075_band_continuity.md#safety-constraint-a)\n",
+                "[Subcore 3-L — flagged](subcore_03.075_band_continuity.md#safety-constraint)\n"
+                "[Subcore 3-L — heading](subcore_03.075_band_continuity.md#safety-constitutional-constraint)\n"
+                "[Subcore 3-L — sub-anchor](subcore_03.075_band_continuity.md#safety-constraint-a)\n",
                 encoding="utf-8",
             )
             findings = audit(root, [source], None)
@@ -157,8 +157,8 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-K — a](subcore_03.075_band_continuity.md#first)\n"
-                "[Subcore 3-K — b](subcore_03.075_band_continuity.md#second)\n",
+                "[Subcore 3-L — a](subcore_03.075_band_continuity.md#first)\n"
+                "[Subcore 3-L — b](subcore_03.075_band_continuity.md#second)\n",
                 encoding="utf-8",
             )
             self.assertEqual(audit(root, [source], None), [])
@@ -173,15 +173,15 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-K — t](subcore_03.075_band_continuity.md#x) [Subcore 3-K — a](subcore_03.075_band_continuity.md#x-a)\n",
+                "[Subcore 3-L — t](subcore_03.075_band_continuity.md#x) [Subcore 3-L — a](subcore_03.075_band_continuity.md#x-a)\n",
                 encoding="utf-8",
             )
             findings = audit(root, [source], None)
             self.assertEqual(fix_html_anchor_links(root, findings), 1)
             self.assertEqual(
                 source.read_text(encoding="utf-8"),
-                "[Subcore 3-K — t](subcore_03.075_band_continuity.md#long-heading) "
-                "[Subcore 3-K — a](subcore_03.075_band_continuity.md#x-a)\n",
+                "[Subcore 3-L — t](subcore_03.075_band_continuity.md#long-heading) "
+                "[Subcore 3-L — a](subcore_03.075_band_continuity.md#x-a)\n",
             )
             self.assertEqual(audit(root, [source], None), [])
 

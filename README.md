@@ -130,7 +130,7 @@ The Constitution is one document split into a Preamble and twenty-three chapters
 - [Definitions home](core_03.000_definitions_home.md): reader guidance and the directory of terms
 - The two goals (Subcores 3-E and 3-F): [Flourishing](subcore_03.050_apex_flourishing_aim.md) · [Continuity](subcore_03.045_apex_continuity_aim.md)
 - The four duties (Subcores 3-D, 3-G, 3-H, 3-I): [Participation](subcore_03.060_apex_participation_leg.md) · [Oversight](subcore_03.055_apex_oversight_leg.md) · [Accountability](subcore_03.040_apex_accountability_leg.md) · [Timeliness](subcore_03.065_apex_timeliness_leg.md)
-- Supporting terms (Subcores 3-J to 3-O): [Participation](subcore_03.090_band_participation.md) · [Oversight](subcore_03.085_band_oversight.md) · [Accountability](subcore_03.070_band_accountability.md) · [Continuity](subcore_03.075_band_continuity.md) · [Integrative](subcore_03.080_band_integrative.md) · [Constitutional Performance](subcore_03.095_band_performance.md)
+- Supporting terms (Subcores 3-K to 3-O): [Participation](subcore_03.090_band_participation.md) · [Oversight](subcore_03.085_band_oversight.md) · [Accountability](subcore_03.070_band_accountability.md) · [Continuity](subcore_03.075_band_continuity.md) · [Integrative](subcore_03.080_band_integrative.md) · [Constitutional Performance](subcore_03.068_apex_constitutional_performance.md)
 
 </details>
 <br>

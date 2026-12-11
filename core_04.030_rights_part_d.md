@@ -982,7 +982,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - disclosed behavior.
 - **Accountability:** stewards must:
   - answer for unnecessary complexity, hidden layering, or comprehension barriers that block [Auditability](subcore_03.085_band_oversight.md#auditability) or [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - fix stewardship defects where complexity wastes capacity without constitutional justification.
+  - fix stewardship failures where complexity wastes capacity without constitutional justification.
 - **Timeliness:** in the following, before delay, opacity, or specialist-only surfaces would make understanding, challenge, or remedy effectively unreachable:
   - complexity review;
   - barrier correction;

@@ -1133,7 +1133,7 @@
       "tier_depth": "primary_only",
       "status": "approved"
     },
-    "Short-Horizon Governance Defect": {
+    "Short-Horizon Governance Failure": {
       "ch00_category": "3.3 Continuity",
       "tier_depth": "primary_only",
       "status": "approved"
@@ -1208,7 +1208,7 @@
       "tier_depth": "primary_only",
       "status": "approved"
     },
-    "Stewardship Defect": {
+    "Stewardship Failure": {
       "ch00_category": "3.3 Continuity",
       "tier_depth": "primary_only",
       "status": "approved"

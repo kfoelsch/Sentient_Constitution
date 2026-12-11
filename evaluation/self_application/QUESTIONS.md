@@ -79,7 +79,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 ### 7. Timeliness
 
-**Ask:** Can disputes, corrections, and repairs finish while remedy still matters, rather than delay serving as denial?
+**Ask:** Can disputes, corrections, and repairs finish in time for the remedy to help, rather than delay serving as denial?
 
 **Named homes (start here):** [Timeliness measurement family](../../subcore_03.065_apex_timeliness_leg.md#measuring-timeliness); [Timely Resolution](../../subcore_03.070_band_accountability.md#timely-resolution).
 
