@@ -798,7 +798,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-TETRAD-TIMELINESS-001
 - **Class:** implementation / tetrad-timeliness vignette
-- **Summary:** Steward defers repair after documented misalignment notice; Q1 records the verified delay, **Stewardship Defect** and **Response timeliness / avoidable delay** are Q2 measurement hooks, and remedy commencement is a Q3 consequence. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-4-stewardship-delay-and-deferred-repair).
+- **Summary:** Steward defers repair after documented misalignment notice; Q1 records the verified delay, **Stewardship Failure** and **Response timeliness / avoidable delay** are Q2 measurement hooks, and remedy commencement is a Q3 consequence. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-4-stewardship-delay-and-deferred-repair).
 - **Read with:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [Subcore 10-D §4.2.2](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); [Chapter Thirteen §5.5](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation); [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); **Article XXX-C**.
 
 ### Scenario ID: RS-TETRAD-TIMELINESS-002

@@ -2,7 +2,7 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-10T00:11:57+00:00
+Generated: 2026-12-11T20:19:30+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
 Approved progress: **329/329** terms pass tier audit.
@@ -110,10 +110,10 @@ Approved progress: **329/329** terms pass tier audit.
 | Review and Correction Duty | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Self-Healing | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Shared-System Capacity | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
-| Short-Horizon Governance Defect | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
+| Short-Horizon Governance Failure | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Stakeholder Emergency and Contingency | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Stewardship | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
-| Stewardship Defect | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
+| Stewardship Failure | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Strategic Stewardship Obligation | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Sustainability | approved | primary_secondary | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | System | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |

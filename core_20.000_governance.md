@@ -339,7 +339,7 @@ Forums judge the very authorities that govern, so those authorities must not get
   - [*Strategic Stewardship Obligation*](subcore_03.075_band_continuity.md#strategic-stewardship-obligation),
   - [*Review and Correction Duty*](subcore_03.075_band_continuity.md#review-and-correction-duty),
   - [*Burden-Reduction Duty*](subcore_03.075_band_continuity.md#burden-reduction-duty), and
-  - [*Stewardship Defect*](subcore_03.075_band_continuity.md#stewardship-defect), read through the
+  - [*Stewardship Failure*](subcore_03.075_band_continuity.md#stewardship-failure), read through the
   - [**Def.C2** stewardship compound cluster](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity), including cross-references to
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) and (
   - [*Avoidable Burden*](subcore_03.075_band_continuity.md#avoidable-burden);
@@ -363,12 +363,12 @@ Those commitments include the **Foundational Objective: Wellbeing** (Chapter Two
 
 That alignment applies across time, classification levels, and federated boundaries, **within the scope of authorized rule-making** under section 3 of this chapter.
 
-Stewardship requirements for this section are stated in **Chapter Three** under the following titles; they are binding here for stewards within that authorized scope. **Strategic Stewardship Obligation** and **Stewardship Defect** are read together through the [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity) compound cluster.
+Stewardship requirements for this section are stated in **Chapter Three** under the following titles; they are binding here for stewards within that authorized scope. **Strategic Stewardship Obligation** and **Stewardship Failure** are read together through the [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity) compound cluster.
 
 - [**Strategic Stewardship Obligation**](subcore_03.075_band_continuity.md#strategic-stewardship-obligation)
 - [**Review and Correction Duty**](subcore_03.075_band_continuity.md#review-and-correction-duty)
 - [**Burden-Reduction Duty**](subcore_03.075_band_continuity.md#burden-reduction-duty)
-- [**Stewardship Defect**](subcore_03.075_band_continuity.md#stewardship-defect)
+- [**Stewardship Failure**](subcore_03.075_band_continuity.md#stewardship-failure)
 
 #### 5.1 Stewardship Direction
 <details>

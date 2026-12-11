@@ -213,8 +213,8 @@ EXPECTED_CLUSTERS: dict[str, list[str]] = {
         "Institutional Development",
         "Openness Aspiration",
         "Strategic Stewardship Obligation",
-        "Short-Horizon Governance Defect",
-        "Stewardship Defect",
+        "Short-Horizon Governance Failure",
+        "Stewardship Failure",
         "Review and Correction Duty",
     ],
     "#### Def.O1 Transparency, Auditability, and Verification": [

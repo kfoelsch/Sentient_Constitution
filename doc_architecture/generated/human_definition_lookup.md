@@ -308,7 +308,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Sentience-Status Adjudication Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#sentience-status-adjudication-record) |
 | Sentient | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#sentient) |
 | Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#shared-system-capacity) |
-| Short-Horizon Governance Defect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#short-horizon-governance-defect) |
+| Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#short-horizon-governance-failure) |
 | Single Catastrophic Incident | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#single-catastrophic-incident) |
 | Stakeholder | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#stakeholder) |
 | Stakeholder Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency) |
@@ -320,7 +320,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Standing Lock | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-lock) |
 | Standing Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-record) |
 | Stewardship | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship) |
-| Stewardship Defect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship-defect) |
+| Stewardship Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship-failure) |
 | Strategic Stewardship Obligation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#strategic-stewardship-obligation) |
 | Substantive Fairness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#substantive-fairness) |
 | Substrate Class | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#substrate-class) |

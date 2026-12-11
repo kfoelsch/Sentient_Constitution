@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T19:51:54+00:00",
+  "generated_at": "2026-12-11T20:18:33+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1215,9 +1215,9 @@
       ]
     },
     "subcore_03.075_band_continuity.md": {
-      "total_lines": 7251,
+      "total_lines": 7253,
       "sections": [
-        {"header":"SUBCORE 3-K: CONTINUITY DEFINITIONS","level":1,"line_start":2,"line_end":7251,"anchor":"#subcore-3-k-continuity-definitions"},
+        {"header":"SUBCORE 3-K: CONTINUITY DEFINITIONS","level":1,"line_start":2,"line_end":7253,"anchor":"#subcore-3-k-continuity-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":26,"line_end":35,"anchor":null},
         {"header":"2. Why These Continuity Terms Are Defined","level":3,"line_start":36,"line_end":52,"anchor":null},
         {"header":"Continuity: Independent Terms","level":3,"line_start":53,"line_end":1873,"anchor":"#adoption-charter"},
@@ -1321,7 +1321,7 @@
         {"header":"Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage","level":4,"line_start":5345,"line_end":5362,"anchor":"#indigenous-continuity-language-culture-heritage-semi-independent"},
         {"header":"Indigenous Continuity","level":4,"line_start":5363,"line_end":5442,"anchor":"#indigenous-continuity-constitutional"},
         {"header":"Language, Culture, and Heritage","level":4,"line_start":5443,"line_end":5510,"anchor":"#language-culture-and-heritage-constitutional"},
-        {"header":"Continuity: Dependent Clusters","level":3,"line_start":5511,"line_end":7251,"anchor":"#language-culture-and-heritage-constitutional-c"},
+        {"header":"Continuity: Dependent Clusters","level":3,"line_start":5511,"line_end":7253,"anchor":"#language-culture-and-heritage-constitutional-c"},
         {"header":"Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work","level":4,"line_start":5516,"line_end":6103,"anchor":"#labor-and-economic-floor-cluster"},
         {"header":"Fair Compensation","level":5,"line_start":5588,"line_end":5669,"anchor":"#fair-compensation-constitutional"},
         {"header":"Safe Conditions","level":5,"line_start":5670,"line_end":5743,"anchor":"#safe-conditions-constitutional"},
@@ -1330,24 +1330,24 @@
         {"header":"Creative Work Attribution","level":5,"line_start":5883,"line_end":5963,"anchor":"#creative-work-attribution-constitutional"},
         {"header":"Training-Data Use","level":5,"line_start":5964,"line_end":6020,"anchor":"#training-data-use-constitutional"},
         {"header":"Anti-Displacement Floor","level":5,"line_start":6021,"line_end":6103,"anchor":"#anti-displacement-floor-constitutional"},
-        {"header":"Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity","level":4,"line_start":6104,"line_end":6734,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
+        {"header":"Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity","level":4,"line_start":6104,"line_end":6736,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
         {"header":"Stewardship","level":5,"line_start":6189,"line_end":6252,"anchor":"#stewardship-constitutional"},
         {"header":"Distributed Understanding","level":5,"line_start":6253,"line_end":6340,"anchor":"#distributed-understanding-constitutional"},
         {"header":"Institutional Development","level":5,"line_start":6341,"line_end":6427,"anchor":"#institutional-development-constitutional"},
         {"header":"Openness Aspiration","level":5,"line_start":6428,"line_end":6496,"anchor":"#openness-aspiration-constitutional"},
-        {"header":"Strategic Stewardship Obligation","level":5,"line_start":6497,"line_end":6562,"anchor":"#strategic-stewardship-obligation-constitutional"},
-        {"header":"Short-Horizon Governance Defect","level":5,"line_start":6563,"line_end":6614,"anchor":"#short-horizon-governance-defect-constitutional"},
-        {"header":"Stewardship Defect","level":5,"line_start":6615,"line_end":6686,"anchor":"#stewardship-defect-constitutional"},
-        {"header":"Review and Correction Duty","level":5,"line_start":6687,"line_end":6734,"anchor":"#review-and-correction-duty-constitutional"},
-        {"header":"Def.C3 Privacy (Informational) — Peer-Level Cluster Head","level":4,"line_start":6735,"line_end":6975,"anchor":"#privacy-informational-cluster"},
-        {"header":"Privacy (Informational)","level":5,"line_start":6792,"line_end":6856,"anchor":"#privacy-informational"},
-        {"header":"Protected Internal-State Boundary","level":5,"line_start":6857,"line_end":6902,"anchor":"#protected-internal-state-boundary-constitutional"},
-        {"header":"Identity Data Protection","level":5,"line_start":6903,"line_end":6923,"anchor":"#identity-data-protection"},
-        {"header":"Surveillance Boundary","level":5,"line_start":6924,"line_end":6975,"anchor":"#surveillance-boundary"},
-        {"header":"Def.C4 Trust and Trustworthiness","level":4,"line_start":6976,"line_end":7251,"anchor":"#trust-and-trustworthiness-cluster"},
-        {"header":"Trust","level":5,"line_start":7033,"line_end":7071,"anchor":"#trust"},
-        {"header":"Trustworthiness","level":5,"line_start":7072,"line_end":7142,"anchor":"#trustworthiness"},
-        {"header":"Trust Degradation and Misleading Reliance","level":5,"line_start":7143,"line_end":7251,"anchor":"#trust-degradation-and-misleading-reliance"}
+        {"header":"Strategic Stewardship Obligation","level":5,"line_start":6497,"line_end":6563,"anchor":"#strategic-stewardship-obligation-constitutional"},
+        {"header":"Short-Horizon Governance Failure","level":5,"line_start":6564,"line_end":6616,"anchor":"#short-horizon-governance-defect"},
+        {"header":"Stewardship Failure","level":5,"line_start":6617,"line_end":6688,"anchor":"#stewardship-defect"},
+        {"header":"Review and Correction Duty","level":5,"line_start":6689,"line_end":6736,"anchor":"#review-and-correction-duty-constitutional"},
+        {"header":"Def.C3 Privacy (Informational) — Peer-Level Cluster Head","level":4,"line_start":6737,"line_end":6977,"anchor":"#privacy-informational-cluster"},
+        {"header":"Privacy (Informational)","level":5,"line_start":6794,"line_end":6858,"anchor":"#privacy-informational"},
+        {"header":"Protected Internal-State Boundary","level":5,"line_start":6859,"line_end":6904,"anchor":"#protected-internal-state-boundary-constitutional"},
+        {"header":"Identity Data Protection","level":5,"line_start":6905,"line_end":6925,"anchor":"#identity-data-protection"},
+        {"header":"Surveillance Boundary","level":5,"line_start":6926,"line_end":6977,"anchor":"#surveillance-boundary"},
+        {"header":"Def.C4 Trust and Trustworthiness","level":4,"line_start":6978,"line_end":7253,"anchor":"#trust-and-trustworthiness-cluster"},
+        {"header":"Trust","level":5,"line_start":7035,"line_end":7073,"anchor":"#trust"},
+        {"header":"Trustworthiness","level":5,"line_start":7074,"line_end":7144,"anchor":"#trustworthiness"},
+        {"header":"Trust Degradation and Misleading Reliance","level":5,"line_start":7145,"line_end":7253,"anchor":"#trust-degradation-and-misleading-reliance"}
       ]
     },
     "subcore_03.080_band_integrative.md": {

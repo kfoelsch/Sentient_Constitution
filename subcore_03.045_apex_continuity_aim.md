@@ -28,7 +28,7 @@
   - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and [Subcore 3-K — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
 - Read with:
   - the definitions this aim leans on most:
-    - stewardship: [Stewardship](subcore_03.075_band_continuity.md#stewardship), [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
+    - stewardship: [Stewardship](subcore_03.075_band_continuity.md#stewardship), [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
     - ecology and dependency: [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) and [Dependency](subcore_03.075_band_continuity.md#dependency);
     - systemic risk: [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) and [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure);
   - [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional), the paired aim: neither may be pursued at the other's expense;

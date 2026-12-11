@@ -123,7 +123,7 @@ Definitions under this leg inherit this leg's scope unless they expressly narrow
 **Definitions under this leg** (no dependent clusters; each is its own home):
 
 - **resolution:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways);
-- **correction:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect); and
+- **correction:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure); and
 - **burden:** [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
 
 **Sibling Tetrad legs:** [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional). Timeliness runs through all three: each of them has to happen in time to be useful.
@@ -144,13 +144,13 @@ Subcore 3-I is the home of the Timeliness measurement family. [Preamble §2 Meas
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
 | Timely resolution | Are disputes resolved in time for the remedy to help? | Prevents delay from hollowing rights |
-| Detection and repair | Are problems found and fixed while fixing them still matters? | Tests the [Primary failure](#timeliness-constitutional-c) of this leg through [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect) |
+| Detection and repair | Are problems found and fixed while fixing them still matters? | Tests the [Primary failure](#timeliness-constitutional-c) of this leg through [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure) |
 | Anti-delay and resolution-pathway discipline | Do incentives and structures avoid designed backlog, capture, and hollow deadlines? | Detects delay regimes and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) |
 
 The detailed how-to-measure rules live on each definition:
 
 - **Resolution:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), read with [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-- **Detection and repair:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect); and
+- **Detection and repair:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure); and
 - **Anti-delay:** [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways).
 
 ---

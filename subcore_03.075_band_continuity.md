@@ -6153,8 +6153,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Institutional Development](subcore_03.075_band_continuity.md#institutional-development);
   - [Openness Aspiration](subcore_03.075_band_continuity.md#openness-aspiration);
   - [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation);
-  - [Short-Horizon Governance Defect](subcore_03.075_band_continuity.md#short-horizon-governance-defect);
-  - [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect);
+  - [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure);
+  - [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure);
   - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty); and
   - capacity claims implicating:
     - long- versus short-horizon tradeoffs;
@@ -6176,8 +6176,8 @@ See **Anti-Segmentation Principle**.
 - [Institutional Development](subcore_03.075_band_continuity.md#institutional-development) — organizational learning through feedback loops, documented correction, strategy alignment, and retained competence that keep institutions able to repair and adapt;
 - [Openness Aspiration](subcore_03.075_band_continuity.md#openness-aspiration) — the aspiration for shared systems to be open enough to inspect, verify, repair, and leave, within safety, truth, confidentiality, and security limits;
 - [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation) — the duty of materially influential actors to govern strategy, incentives, and long-horizon consequences for durable alignment;
-- [Short-Horizon Governance Defect](subcore_03.075_band_continuity.md#short-horizon-governance-defect) — governance that optimizes immediate metrics at foreseeable expense of medium- or long-horizon alignment or Rights-Floor integrity;
-- [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect) — material failure of stewardship, strategy, incentive design, monitoring, correction, or disclosure that foreseeably permits misalignment or harm;
+- [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure) — governance that optimizes immediate metrics at foreseeable expense of medium- or long-horizon alignment or Rights-Floor integrity;
+- [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure) — material failure of stewardship, strategy, incentive design, monitoring, correction, or disclosure that foreseeably permits misalignment or harm;
 - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) — periodic revalidation of stewardship claims against outcomes, with revision within time-bounded windows scaled to material stake.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
@@ -6502,8 +6502,8 @@ See **Anti-Segmentation Principle**.
 - Downstream: Principles: [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and Chapter Four strategy / stewardship requirements.
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
-  - [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect),
-  - [Short-Horizon Governance Defect](subcore_03.075_band_continuity.md#short-horizon-governance-defect),
+  - [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure),
+  - [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure),
   - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty),
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
@@ -6559,8 +6559,9 @@ See **Anti-Segmentation Principle**.
 ---
 
 <a id="short-horizon-governance-defect-constitutional"></a>
+<a id="short-horizon-governance-defect"></a>
 
-##### Short-Horizon Governance Defect
+##### Short-Horizon Governance Failure
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -6570,7 +6571,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Stewardship](subcore_03.075_band_continuity.md#stewardship),
-  - [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect),
+  - [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure),
   - [System Capture](subcore_03.075_band_continuity.md#system-capture),
   - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence),
   - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty), and
@@ -6611,8 +6612,9 @@ See **Anti-Segmentation Principle**.
 ---
 
 <a id="stewardship-defect-constitutional"></a>
+<a id="stewardship-defect"></a>
 
-##### Stewardship Defect
+##### Stewardship Failure
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -6625,7 +6627,7 @@ See **Anti-Segmentation Principle**.
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation),
-  - [Short-Horizon Governance Defect](subcore_03.075_band_continuity.md#short-horizon-governance-defect),
+  - [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure),
   - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty),
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
