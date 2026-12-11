@@ -7,8 +7,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-E**; until 2026-11-20 it was the apex file of the Continuity aim in the core. It is the **Chapter Three** canonical home and hierarchy map for the **Continuity** constitutional aim. Read the definition below first (**What it is** / **How to measure and assess** / **What must hold**). Detailed definitions for Continuity topics and measurement families live in the Tetrad **band files** linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg).
-> **Downstream:** [Subcore 3-F](subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim).
+> **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Downstream:** [Subcore 3-K — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
 
 </details>
 
@@ -16,28 +16,24 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
-- Downstream: Principles:
-  - [Chapter Two §8 Continuity Aim: Introduction](core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction) (2.010 §8);
-  - [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (2.010 §9);
-  - [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) (2.010 §10);
-  - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11);
-  - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18);
-  - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
-  - [Constitutional Aim Decomposition](#constitutional-aim-decomposition); Continuity topic groups in
-  - [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md).
+- Downstream:
+  - Chapter Two Continuity Aim principles:
+    - [Chapter Two §8 Continuity Aim: Introduction](core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction) (2.010 §8);
+    - [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (2.010 §9);
+    - [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) (2.010 §10);
+    - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11);
+  - Chapter Two governance application:
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18);
+    - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
+  - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and [Subcore 3-K — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
 - Read with:
-  - [Stewardship](subcore_03.075_band_continuity.md#stewardship),
-  - [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect),
-  - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence),
-  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk),
-  - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure),
-  - [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional) (the paired aim — neither may be chased at the other's expense; chasing short-term gains that hollow **participation**, **oversight**, **accountability**, or **timeliness** below what
-  - [material stake](core_00.000_preamble.md#material-stake) requires fails **Continuity**, even if near-term outputs go up),
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaled to
-  - [material stake](core_00.000_preamble.md#material-stake) (how Continuity stays legitimate — not a fifth building block), Continuity measurement family, and
-  - [Chapter Three alphabetical directory](core_03.000_definitions_home.md#definitions-a-z) (3.000).
+  - the definitions this aim leans on most:
+    - stewardship: [Stewardship](subcore_03.075_band_continuity.md#stewardship), [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
+    - ecology and dependency: [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) and [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - systemic risk: [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) and [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure);
+  - [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional), the paired aim: neither may be pursued at the other's expense;
+  - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaled to [material stake](core_00.000_preamble.md#material-stake), which keeps the pursuit of Continuity legitimate and is not a fifth building block; and
+  - the [Chapter Three alphabetical directory](core_03.000_definitions_home.md#definitions-a-z) (3.000).
 
 </details>
 
@@ -47,9 +43,17 @@
 
 ### 1. Purpose, Role, and Scope
 
-Chapter Three, Continuity aim, is the constitutional owner of the **Continuity** constitutional-aim head definition (O/M/A/C) and hierarchy map. Leaf definitions are in the [Continuity band](subcore_03.075_band_continuity.md).
-
 *In plain terms: keep sentients and the living systems they depend on going for the long run — stable, sustainable, able to bounce back, and ecologically sound — not just looking fine for now.*
+
+**Purpose:** Subcore 3-E defines **Continuity**, the constitutional aim of keeping sentients and the systems they depend on going for the long run, and maps where the definitions under it live.
+
+**Role:** It is the constitutional owner of the Continuity head definition (O/M/A/C), its map of building blocks and clusters, and the Continuity measurement family. The definitions under the aim are in [Subcore 3-K — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
+
+**Subcore scope:** This Subcore covers:
+
+- the head definition ([Continuity: Head Definition](#continuity-head-definition));
+- the map of building blocks and clusters ([Constitutional Aim Decomposition](#constitutional-aim-decomposition)); and
+- the measurement family ([Measuring Continuity](#measuring-continuity)).
 
 ### 2. Why Continuity Is a Constitutional Aim
 
@@ -72,29 +76,29 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
 ### Continuity: Head Definition
 
 - **What it is**
-  - **In scope:** Judging systems against this aim using the Continuity building blocks and measurement families listed in [Constitutional Aim Decomposition](#constitutional-aim-decomposition). The aim is long-horizon stability, sustainability, resilience, and ecological wellbeing for sentients and the life-supporting systems they depend on.
+  - **In scope:** Long-horizon stability, sustainability, resilience, and ecological wellbeing for sentients and the life-supporting systems they depend on. Systems are judged against this aim through the building blocks and measurement families in [Constitutional Aim Decomposition](#constitutional-aim-decomposition).
   - **Depends on:** the themes named in [Preamble §1 The Model](core_00.000_preamble.md#continuity). Each term's detailed scope and how-to-measure rules live on its own definition; start from [Constitutional Aim Decomposition](#constitutional-aim-decomposition):
-    - [Stewardship](subcore_03.075_band_continuity.md#stewardship);
-    - [Self-Healing](subcore_03.075_band_continuity.md#self-healing);
-    - [Sustainability](subcore_03.075_band_continuity.md#sustainability);
-    - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity);
-    - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions);
-    - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency); and
-    - [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
-  - **Out of scope:** [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity) unless the text expressly brings it in; the leaf-definition details, measurement layers, and implementation mechanics owned by band files and CJS.
+    - **stability and resilience:** [Stewardship](subcore_03.075_band_continuity.md#stewardship) and [Self-Healing](subcore_03.075_band_continuity.md#self-healing);
+    - **sustainability and ecology:** [Sustainability](subcore_03.075_band_continuity.md#sustainability), [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions), and [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility); and
+    - **shared foundations:** [Dependency](subcore_03.075_band_continuity.md#dependency) and [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
+  - **Out of scope:** [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity) unless the text expressly brings it in; the detailed scope, measurement layers, and implementation mechanics owned by the definitions under this aim and by the implementation files.
 <a id="continuity-aim-constitutional-m"></a>
 <a id="continuity-aim-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* See also [Constitutional Aim Decomposition](#constitutional-aim-decomposition). This line only points to the measures; the how-to-measure rules sit on each linked definition.
-  - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake). Ask whether systems keep lasting capacity to repair, adapt, face risk honestly, and stay within ecological limits — not whether today's numbers look calm. Tie claimed continuity results to the [constituent](#constitutional-aim-decomposition) conditions, under Subcore 3-C and [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline).
+  - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
+    - **the question:** do systems keep lasting capacity to repair, adapt, face risk honestly, and stay within ecological limits, not whether today's numbers look calm; and
+    - **the proof:** claimed continuity results are tied to the [constituent](#constitutional-aim-decomposition) conditions, under Subcore 3-C and [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline).
 <a id="continuity-aim-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:**
-    - using **Continuity** to forever put off fixes;
-    - treating "stability" as compliant when it rests on hidden risk dumping, irreversible harm, or shifting ecological burdens onto others;
-    - using ordinary "keep the lights on" talk to block [Contestability](subcore_03.070_band_accountability.md#contestability) or [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution); or
-    - pursuing **Continuity** in a way that materially defeats [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional) without clear permission under [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
+  - **Primary failure:** Non-compliant when:
+    - **the aim is used as an excuse:**
+      - **Continuity** is used to put off fixes indefinitely; or
+      - ordinary "keep the lights on" talk is used to block [Contestability](subcore_03.070_band_accountability.md#contestability) or [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution);
+    - **stability is only on the surface:**
+      - "stability" is treated as compliant when it rests on hidden risk dumping, irreversible harm, or ecological burdens shifted onto others; or
+      - near-term outputs go up while participation, oversight, accountability, or timeliness fall below what [material stake](core_00.000_preamble.md#material-stake) requires ([Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity)); or
+    - **the paired aim is sacrificed:** **Continuity** is pursued in a way that materially defeats [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional) without clear permission under [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 
 ---
 
@@ -102,7 +106,7 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
 
 ### Constitutional Aim Decomposition
 
-*In plain terms: this map lists Continuity's building blocks — stability, sustainability, ecological wellbeing, dependency, and cross-system support — and where each leaf lives.*
+*In plain terms: this map lists Continuity's building blocks — stability, sustainability, ecological wellbeing, dependency, and cross-system support — and where each definition lives.*
 
 Definitions under this aim inherit this aim's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 
@@ -121,10 +125,8 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
   - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity)
   - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions)
   - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility)
-- **Dependency and resource flows:**
-  - [Dependency](subcore_03.075_band_continuity.md#dependency)
-  - **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*)
-- **Cross-system support:**
+- **Dependency and cross-system support:**
+  - [Dependency](subcore_03.075_band_continuity.md#dependency) and **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*)
   - [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction)
   - [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support)
   - **Article V-B** (*Cross-System Fairness and Sustainability*)
@@ -140,19 +142,22 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 
 <a id="continuity-measurement-family"></a>
 
-### Measuring Continuity (Preamble Measurement Family)
+<a id="measuring-continuity-preamble-measurement-family"></a>
+<a id="measuring-continuity"></a>
+### Measuring Continuity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Continuity measurement family — link-only rollup; per-term layers live on leaf definitions linked in the table below.
-- Read with: [CS-4.335 — Resource allocation and funding stewardship](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (funding and cross-system return mechanics).
+- Downstream: the definitions linked in the table below, where each measurement layer lives.
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Resource Allocation and Funding Stewardship](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship).
 
-*In plain terms: these questions ask whether sentients and the living systems they depend on can endure — ecologically, dependably, and across failure. This is the Chapter Three home for the Continuity measurement family; Preamble §2 (*Measurements Overview*) keeps the plain-language category question, and the family table and definition routing live here.*
+*In plain terms: these questions ask whether sentients and the living systems they depend on can endure — ecologically, dependably, and across failure.*
+
+Subcore 3-E is the home of the Continuity measurement family. [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) keeps the plain-language question in its overview table; the family table and definition routing are here.
 
 *Materiality* ([Materiality](subcore_03.085_band_oversight.md#materiality)) is Integrative — not a separate measurement category. It scales how strongly this family applies under [material stake](core_00.000_preamble.md#material-stake).
 

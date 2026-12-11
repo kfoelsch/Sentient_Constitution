@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T10:37:42+00:00",
+  "generated_at": "2026-12-11T10:58:43+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1038,14 +1038,14 @@
       ]
     },
     "subcore_03.045_apex_continuity_aim.md": {
-      "total_lines": 172,
+      "total_lines": 177,
       "sections": [
-        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":172,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":53,"anchor":null},
-        {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":54,"line_end":71,"anchor":null},
-        {"header":"Continuity: Head Definition","level":3,"line_start":72,"line_end":102,"anchor":null},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":103,"line_end":142,"anchor":"#continuity-aim-decomposition"},
-        {"header":"Measuring Continuity (Preamble Measurement Family)","level":3,"line_start":143,"line_end":172,"anchor":"#continuity-measurement-family"}
+        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":177,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
+        {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":58,"line_end":75,"anchor":null},
+        {"header":"Continuity: Head Definition","level":3,"line_start":76,"line_end":106,"anchor":null},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":107,"line_end":146,"anchor":"#continuity-aim-decomposition"},
+        {"header":"Measuring Continuity","level":3,"line_start":147,"line_end":177,"anchor":"#measuring-continuity"}
       ]
     },
     "subcore_03.050_apex_flourishing_aim.md": {

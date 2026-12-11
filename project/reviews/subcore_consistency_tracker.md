@@ -37,8 +37,8 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Done 2026-12-11 (moves 1514–1518; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
-| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Fixes applied 2026-12-11 (move 1520); custodian reviewing |  |
-| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Checked 2026-12-11; findings sent with 3-D, fixes wait for 3-D sign-off |  |
+| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Done 2026-12-11 (moves 1520–1521; custodian signed off) |  |
+| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Fixes applied 2026-12-11 (move 1522); custodian reviewing |  |
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Not checked |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Not checked |  |

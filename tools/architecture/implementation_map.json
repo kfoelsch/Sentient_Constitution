@@ -313,6 +313,14 @@
       "why": "Subcore files have no Core home of their own; the systems corpus sets information-type handling, credentials, and user-facing capability surfaces under the security limits this section allows."
     },
     {
+      "file": "subcore_03.045_apex_continuity_aim.md",
+      "heading": "Measuring Continuity",
+      "owners": [
+        "CS-4.335"
+      ],
+      "why": "Subcore files have no Core home of their own; the systems corpus sets the funding and cross-system return mechanics behind the cross-system support subfamily."
+    },
+    {
       "file": "subcore_08.020_system_alignment_certification_evaluation.md",
       "heading": "4.4 Data Types and Handling Evaluation",
       "owners": [
