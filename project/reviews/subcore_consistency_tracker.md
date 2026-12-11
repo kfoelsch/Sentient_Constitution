@@ -38,8 +38,8 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Done 2026-12-11 (moves 1514–1518; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Done 2026-12-11 (moves 1520–1521; custodian signed off) |  |
-| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Fixes applied 2026-12-11 (move 1522); custodian reviewing |  |
-| 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
+| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Done 2026-12-11 (moves 1522–1525; custodian signed off) |  |
+| 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Checked 2026-12-11; report sent |  |
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Not checked |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Not checked |  |
 | 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Not checked |  |
@@ -149,3 +149,7 @@ Found in all seven files, proposed as one theme pass: §1 opens "Chapter Three, 
 
 3-D: Primary measure links no measurement family; the Accountability family has only incentive and market rows, nothing measuring attribution and recourse, which is what its Primary failure tests (meaning); one Primary failure item breaks the "Non-compliant when" stem; Def.A1 to Def.A4 bullets repeat each name twice; Read-with labels this file's own anchor as a cluster and uses old "19.000" labels for Chapter Thirteen; 7-item measure list and 6-item failure list to group; Timeliness named as the only sibling leg.
 3-E: Trace Read-with holds a rule (short-term gains that hollow the Tetrad fail Continuity) that Chapter Two §9 already states, split across list items; "(2.010 §18)" should be 2.050; Primary failure has no "Non-compliant when" stem; In scope defines the act of judging, not the aim; CS-4.335 in the measurement Trace belongs in an Implementation widget; Def.A4 Use of Force is listed as Continuity-primary but lives in 3-J (affects the 3-J split).
+
+### 3-F Flourishing (checked 2026-12-11; report sent)
+
+Shared apex findings apply. File-specific: In scope defines the act of judging, not the aim (Preamble §1: sentient wellbeing sustained through truth, safety, trustworthiness, and meaningful agency); Primary measure links no measurement family; the Continuity pairing rule sits in Primary assessment but not in Primary failure (3-E now has its mirror there); Constituents bullets pack the definition and its cluster with semicolons; "Other Flourishing-primary clusters" lead-in needs the 3-E wording, and its 8 items group by band; Read-with list of 10 to group; Out of scope to match 3-E; question whether Def.I1 Corpus and Authority Stack and Def.A2 Forum Families belong among Flourishing-primary clusters.
