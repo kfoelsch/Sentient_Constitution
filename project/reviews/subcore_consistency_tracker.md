@@ -99,13 +99,13 @@ CJS, CS, CI, and CF files (80), after the subcore pass. Not yet listed file by f
 
 ### 3-A Definition structure (checked 2026-12-11)
 
-All recommended fixes applied in move 1503. Left for the 3-B review: the circular ownership of "evasion is non-compliance" (3-B §4 and the Non-Compliance definition in 3-L). Left for the band-file checks: 23 definitions with variant O labels ("In scope — X:", "Protection level:").
+All recommended fixes applied in move 1503; long lists, topic paragraph, and Implementation line in moves 1504–1505. Left for the 3-B review: the circular ownership of "evasion is non-compliance" (3-B §4 and the Non-Compliance definition in 3-L). Left for the band-file checks: 23 definitions with variant O labels ("In scope — X:", "Protection level:").
 
 ### 3-B Definition integrity (checked 2026-12-11)
 
 Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-L (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
 
-Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit; check for buried topic paragraphs.
+Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit; buried topic paragraphs; the CJS-3.105 pointer in the §5 Trace Downstream list belongs in an Implementation line.
 
 Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
 

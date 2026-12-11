@@ -49,14 +49,13 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
 - Read with:
   - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply;
-  - [CJS-3.105 §1 Constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — operational definitions apply, and MUST NOT redefine, Chapter Three canonical homes.
+  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Library: Constitutional Compass and Cluster Map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-1-library-constitutional-compass-and-cluster-map).
 
-*In plain terms: Chapter Three and its subcore are the constitutional definition stack — built (Subcore 3-A), kept honest (Subcore 3-B), checked (Subcore 3-C), and named (Chapter Three). Subcore 3-A builds each definition from linked parts — what a term is (O), how it must be measured and assessed (the measurement register interwoven with assessment, M/A), and what must hold in practice (C). Cross-implementation operational definitions live in the joint-structure family ([CJS-3.105 §1 constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)); they apply Chapter Three terms and do not redefine them.*
+*In plain terms: Chapter Three and its subcore are the constitutional definition stack — built (Subcore 3-A), kept honest (Subcore 3-B), checked (Subcore 3-C), and named (Chapter Three). Subcore 3-A builds each definition from linked parts — what a term is (O), how it must be measured and assessed (the measurement register interwoven with assessment, M/A), and what must hold in practice (C). Cross-implementation operational definitions apply Chapter Three terms and do not redefine them.*
 
 **Purpose:** Subcore 3-A sets how every constitutional definition is built. A definition is more than a name. It must say what the term is (Ontological, O), how it is measured (Measurement, M) and assessed (Assessment, A), and what must be true in practice (Compliance, C). The four parts must agree, and all four must be met for the whole system as it actually runs.
 

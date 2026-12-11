@@ -288,6 +288,14 @@
       ]
     },
     {
+      "file": "subcore_03.010_definition_structure.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CJS-3.105 §1"
+      ],
+      "why": "Subcore files have no Core home of their own; the joint implementation corpus holds the cross-implementation operational definitions that apply Chapter Three terms."
+    },
+    {
       "file": "subcore_03.020_definition_integrity.md",
       "heading": "5.4 Operational Constraints",
       "owners": [
