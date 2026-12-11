@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T19:07:05+00:00",
+  "generated_at": "2026-12-11T19:15:43+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1071,14 +1071,14 @@
       ]
     },
     "subcore_03.060_apex_participation_leg.md": {
-      "total_lines": 175,
+      "total_lines": 184,
       "sections": [
-        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":175,"anchor":"#subcore-3-h-participation-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":50,"line_end":55,"anchor":null},
-        {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":56,"line_end":74,"anchor":null},
-        {"header":"Participation: Head Definition","level":3,"line_start":75,"line_end":120,"anchor":"#participation-constitutional"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":121,"line_end":143,"anchor":"#participation-leg-decomposition"},
-        {"header":"Measuring Participation (Preamble Measurement Family)","level":3,"line_start":144,"line_end":175,"anchor":"#participation-measurement-family"}
+        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":184,"anchor":"#subcore-3-h-participation-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":61,"anchor":null},
+        {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":62,"line_end":84,"anchor":null},
+        {"header":"Participation: Head Definition","level":3,"line_start":85,"line_end":133,"anchor":"#participation-constitutional"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":134,"line_end":156,"anchor":"#participation-leg-decomposition"},
+        {"header":"Measuring Participation","level":3,"line_start":157,"line_end":184,"anchor":"#measuring-participation"}
       ]
     },
     "subcore_03.065_apex_timeliness_leg.md": {
