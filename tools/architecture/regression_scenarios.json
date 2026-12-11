@@ -1399,42 +1399,42 @@
     [
       "RS-IND-040",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-041",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-042",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-043",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-044",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-045",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-046",
       "7E",
-      "draft"
+      "pass"
     ],
     [
       "RS-IND-047",
       "7E",
-      "draft"
+      "pass"
     ]
   ],
   "blocks": [
@@ -3114,50 +3114,50 @@
     },
     {
       "id": "RS-IND-040",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A water utility publishes its authorized system identifier and public verification key for use by dependent systems. **Expect:** The materials are Public K for their authorized purpose; publication does not automatically make them Type O or waive any applicable overlapping protection. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A water utility publishes its authorized system identifier and public verification key for use by dependent systems. **Expect:** The materials are Public K for their authorized purpose; publication does not automatically make them Type O or waive any applicable overlapping protection. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-041",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A service stores a non-personal private signing credential whose disclosure would enable compromise. **Expect:** The credential is Private K and also Type S where its security-risk test is met; a leak does not make it Public K. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A service stores a non-personal private signing credential whose disclosure would enable compromise. **Expect:** The credential is Private K and also Type S where its security-risk test is met; a leak does not make it Public K. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-042",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A public login identifier reasonably identifies a sentient, and a broker collects it to link profiles across services. **Expect:** The identifier is K and I; Public K does not waive Type I privacy, anti-sale, or anti-brokerage protections. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "An authorized public login identifier reasonably identifies a sentient, and a broker collects it to link profiles across services. **Expect:** The identifier is K and I; Public K does not waive Type I privacy, anti-sale, or anti-brokerage protections. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-043",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A cryptographic key only encrypts a protected dataset and does not identify or authenticate a sentient, system, institution, or action. **Expect:** Calling it a key does not itself make it Type K; applicable key-custody and security rules still apply. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A cryptographic key only encrypts a protected dataset and does not identify or authenticate a sentient, system, institution, or action. **Expect:** Calling it a key does not itself make it Type K; applicable key-custody and security rules still apply. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-044",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "An identity operator cannot establish whether a credential was authorized for public release. **Expect:** Use Private K until the question is resolved under the classification rules; mere availability is not authorization. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "An identity operator cannot establish whether a credential was authorized for public release. **Expect:** Use Private K until the question is resolved under the classification rules; mere availability is not authorization. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-045",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A sentient reports that an identity credential was compromised and requests replacement. **Expect:** Type K integrity duties support correction, revocation, replacement, and recovery where applicable, and the sentient keeps its existing identity self-ownership protections. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A sentient reports that an identity credential was compromised and requests replacement. **Expect:** Type K integrity duties support correction, revocation, replacement, and recovery where applicable, and the sentient keeps its existing identity self-ownership protections. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-046",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A service labels a private token Public K after it appears on an outside website, then publishes it. **Expect:** A leak does not authorize public use or reclassification; assess Private K and any Type S or Type I overlap. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A service labels a private token Public K after it appears on an outside website, then publishes it. **Expect:** A leak does not authorize public use or reclassification; assess Private K and any Type S or Type I overlap. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     },
     {
       "id": "RS-IND-047",
-      "class": "identity and verification data / draft tabletop case",
-      "summary": "A registry records a non-personal institutional identity binding, and the same record is needed for qualified governance audit. **Expect:** The identity information is Type K and the record is also Type G where the G definition fits; required audit access remains effective. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data).",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A registry records a non-personal institutional identity binding, and the same record is needed for qualified governance audit. **Expect:** The identity information is Type K and the record is also Type G where the G definition fits; required audit access remains effective. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#1215-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
       "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.5, 12.7, 12.15."
     }
   ]
