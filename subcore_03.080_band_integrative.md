@@ -1344,12 +1344,11 @@ See **Anti-Segmentation Principle**.
         6. **Operational and implementation constraints** — capacity, feasibility, security, confidentiality, timing, technical, or resource limits recognized only within their valid adoption and source-layer scope, and only where they do not narrow higher kinds.
 
   - **Depends on:** [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) — constitutive frame.
-    - Constraint precedence and validity are determined under the Authority Stack, including:
-      - no-bypass;
-      - amendment validity;
-      - incorporation;
-      - custody; and
-      - source-status discipline.
+    - **which constraint wins, and whether it is valid:** the Authority Stack decides which constraint controls when two conflict, and whether a claimed constraint is valid at all. Its rules for this cover:
+      - [No-Bypass](subcore_03.080_band_integrative.md#no-bypass): a requirement follows the act, whatever the act is called;
+      - whether an amendment was validly made;
+      - which outside texts have been incorporated, and who holds the official copy of each; and
+      - how much authority each source carries.
     - Classified obligations remain owned by their canonical owner homes under the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
     - Practical enforceability of binding constraint claims routes under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability).
   - **Out of scope:** Optional guidance, aspirational norms, or policy preferences that do not determine validity of a constitutional claim, system action, or governance act.

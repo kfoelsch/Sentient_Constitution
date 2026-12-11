@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-11T20:54:13+00:00",
+  "generated_at": "2026-12-11T22:11:39+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 330,
   "definitions": [
@@ -61,7 +61,7 @@
     {"term":"Constitutional Collision","source_file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-collision","line_start":488,"line_end":550,"category":"semi_independent","cluster_membership":null},
     {"term":"Constitutional Collision Record","source_file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-collision-record","line_start":551,"line_end":608,"category":"semi_independent","cluster_membership":null},
     {"term":"Constitutional Community","source_file":"subcore_03.090_band_participation.md","anchor":"#constitutional-community","line_start":139,"line_end":167,"category":"semi_independent","cluster_membership":null},
-    {"term":"Constitutional Constraint","source_file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-constraint","line_start":1314,"line_end":1393,"category":"dependent_cluster","cluster_membership":null},
+    {"term":"Constitutional Constraint","source_file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-constraint","line_start":1314,"line_end":1392,"category":"dependent_cluster","cluster_membership":null},
     {"term":"Constitutional Contract Layer","source_file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-contract-layer","line_start":121,"line_end":181,"category":"semi_independent","cluster_membership":null},
     {"term":"Constitutional Efficiency","source_file":"subcore_03.075_band_continuity.md","anchor":"#constitutional-efficiency","line_start":2969,"line_end":3052,"category":"semi_independent","cluster_membership":null},
     {"term":"Constitutional Emergency and Contingency","source_file":"subcore_03.075_band_continuity.md","anchor":"#constitutional-emergency-and-contingency","line_start":3804,"line_end":3858,"category":"semi_independent","cluster_membership":null},

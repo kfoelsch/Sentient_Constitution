@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T20:54:12+00:00",
+  "generated_at": "2026-12-11T22:11:39+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1360,9 +1360,9 @@
       ]
     },
     "subcore_03.080_band_integrative.md": {
-      "total_lines": 1393,
+      "total_lines": 1392,
       "sections": [
-        {"header":"SUBCORE 3-M: INTEGRATIVE DEFINITIONS","level":1,"line_start":3,"line_end":1393,"anchor":"#subcore-3-m-integrative-definitions"},
+        {"header":"SUBCORE 3-M: INTEGRATIVE DEFINITIONS","level":1,"line_start":3,"line_end":1392,"anchor":"#subcore-3-m-integrative-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":27,"line_end":40,"anchor":null},
         {"header":"2. Why These Integrative Terms Are Defined","level":3,"line_start":41,"line_end":63,"anchor":null},
         {"header":"Integrative: Independent Terms","level":3,"line_start":64,"line_end":736,"anchor":"#non-compliance"},
@@ -1387,11 +1387,11 @@
         {"header":"Misalignment Detection","level":5,"line_start":964,"line_end":1008,"anchor":"#misalignment-detection"},
         {"header":"Open Systems, Data, and Auditing","level":5,"line_start":1009,"line_end":1047,"anchor":"#open-systems-data-and-auditing"},
         {"header":"Misaligned Reward Correction","level":5,"line_start":1048,"line_end":1083,"anchor":"#misaligned-reward-correction"},
-        {"header":"Integrative: Dependent Clusters","level":3,"line_start":1084,"line_end":1393,"anchor":"#misaligned-reward-correction-c"},
-        {"header":"Def.I1 Corpus and Authority Stack","level":4,"line_start":1089,"line_end":1393,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
+        {"header":"Integrative: Dependent Clusters","level":3,"line_start":1084,"line_end":1392,"anchor":"#misaligned-reward-correction-c"},
+        {"header":"Def.I1 Corpus and Authority Stack","level":4,"line_start":1089,"line_end":1392,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
         {"header":"Corpus","level":5,"line_start":1148,"line_end":1201,"anchor":"#corpus"},
         {"header":"Authority Stack and Internal Hierarchy","level":5,"line_start":1202,"line_end":1313,"anchor":"#authority-stack"},
-        {"header":"Constitutional Constraint","level":5,"line_start":1314,"line_end":1393,"anchor":"#constitutional-constraint"}
+        {"header":"Constitutional Constraint","level":5,"line_start":1314,"line_end":1392,"anchor":"#constitutional-constraint"}
       ]
     },
     "subcore_03.085_band_oversight.md": {
