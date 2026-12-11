@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-I**; until 2026-11-20 it was the apex file of the Timeliness Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Timeliness** Tetrad leg. Read the **O/M/A/C** definition first; leaf definitions that implement Timeliness (including resolution-pathway leaves) live in [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-I**; until 2026-11-20 it was the apex file of the Timeliness Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Timeliness** Tetrad leg. Read the **O/M/A/C** definition first. Timeliness has no band file of its own: the definitions under it live in [Subcore 3-J — Accountability Definitions](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) and [Subcore 3-K — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Subcore 3-H](subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg).
-> **Downstream:** [Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions).
+> **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Downstream:** the definitions listed in the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition).
 
 </details>
 
@@ -15,27 +15,24 @@
 
 - Upstream:
   - [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
-  - [material stake](core_00.000_preamble.md#material-stake) scaling.
+  - [material stake](core_00.000_preamble.md#material-stake) scaling;
+  - the Chapter Four floor this leg serves: [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 - Downstream:
-  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) (*implements timeliness leg for resolution pathways*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*);
-  - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together);
-  - [Tetrad Leg Decomposition](#tetrad-leg-decomposition); Timeliness-implementing leaf definitions in
-  - [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md).
-- Downstream: Principles:
-  - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
-  - [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (2.040 §16); Chapter Two Part B tradeoff and interpretation homes:
-  - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
-  - [Chapter Two §12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) (2.020 §12.2.1);
-  - [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3);
-  - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
-  - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4).
+  - Chapter Two principles that apply this leg:
+    - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
+    - [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (2.040 §16);
+  - Chapter Two Part B tradeoff homes:
+    - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
+    - [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3);
+  - Chapter Two interpretation homes:
+    - [Chapter Two §12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) (2.020 §12.2.1);
+    - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
+    - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
+  - the definitions under this leg: [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition).
+- Sibling Tetrad legs: [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional).
 - Read with:
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
-  - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency),
-  - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden),
-  - [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect),
-  - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty), and
+  - the definitions this leg depends on, listed under **Depends on** below;
+  - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); and
   - [Stewardship](subcore_03.075_band_continuity.md#stewardship).
 
 </details>
@@ -46,9 +43,17 @@
 
 ### 1. Purpose, Role, and Scope
 
-Chapter Three, Timeliness Tetrad leg, is the constitutional owner of the **Timeliness** Tetrad-leg head definition (O/M/A/C) and hierarchy map. Leaf definitions are in the [Accountability band](subcore_03.070_band_accountability.md), which holds the Timeliness implementing leaves.
-
 *In plain terms: move problems through detection, challenge, resolution, and repair in time — published clocks that leave harm compounding are not timeliness.*
+
+**Purpose:** Subcore 3-I defines **Timeliness**, the Tetrad leg that makes problems move in time, and maps where the definitions under it live.
+
+**Role:** It is the constitutional owner of the Timeliness head definition (O/M/A/C), its map of definitions, and the Timeliness measurement family. Unlike the other legs, Timeliness has no band file of its own: the definitions under it sit in [Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) and [Subcore 3-K](subcore_03.075_band_continuity.md#subcore-3-k-continuity-definitions).
+
+**Subcore scope:** This Subcore covers:
+
+- the head definition ([Timeliness: Head Definition](#timeliness-head-definition));
+- the map of definitions ([Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition)); and
+- the measurement family ([Measuring Timeliness](#measuring-timeliness)).
 
 ### 2. Why Timeliness Is a Leg of the Tetrad
 
@@ -63,46 +68,46 @@ Every protection in this Constitution can be defeated by delay: a review that ne
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a remedy that comes too late is no remedy;
     - [Continuity](core_00.000_preamble.md#continuity): acting in time stops small failures from becoming lasting ones;
-- Chapter Four Articles: [Article XXX](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
+- Chapter Two principles: [§16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role): stewards correct their own failures;
+- Chapter Four Articles:
+  - [Article XXX](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
+  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
 - Chapter Seventeen: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+
+---
 
 ### Timeliness: Head Definition
 
 <a id="timeliness-constitutional"></a>
 <a id="timeliness"></a>
 
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility).
+
 - **What it is**
-  - Move problems through detection, challenge, resolution, and repair in time — the Tetrad leg this entry names.
-  - **In scope:** Principle-layer responsiveness duty scaling with [material stake](core_00.000_preamble.md#material-stake) across:
-    - detection;
-    - contestability;
-    - resolution;
-    - remediation; and
-    - stewardship correction
-    in the constitutional coordination lifecycle.
-  - **Depends on:** the conditions and channels this leg needs in order to work. Each term's detailed scope and how-to-measure rules live on its own definition; start from [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition):
-    - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution);
-    - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways);
-    - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency); and
-    - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
-  - **Out of scope:** leaf-definition details, measurement layers, and implementation mechanics owned by [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), sibling leaves, and CJS.
+  - **Timeliness** is the Tetrad leg that makes problems move in time.
+  - **In scope:** problems are found, challenged, resolved, and repaired in time, and stewards correct their own failures in time, with the time allowed scaled to the [material stake](core_00.000_preamble.md#material-stake).
+  - **Depends on:** timeliness works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition) maps them all:
+    - **resolving in time:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways);
+    - **correcting in time:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty); and
+    - **without needless burden:** [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
+  - **Out of scope:** this entry leaves two things to other texts:
+    - what each Timeliness definition covers and how it is measured, which that definition sets for itself; and
+    - how timeliness is carried out in practice, which the implementation files set.
 <a id="timeliness-constitutional-m"></a>
 <a id="timeliness-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Are problems actually moving in time? This line only names what to look at; the rules for how to measure live on each linked definition. Topic map: [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition).
-  - **Primary assessment:**
-    - Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake).
-    - Ask whether timeliness is real — rights-preserving velocity, not raw throughput — not just ceremony.
-    - Timeliness cross-cuts participation, oversight, and accountability but may be hollowed independently where formal structures exist but material problems do not move.
+  - **Primary measure:** [Timeliness measurement family](#measuring-timeliness) — *Are disputes, corrections, and repairs resolved while remedy still matters?* The family says what to measure. Each definition it links to says how to measure it, and the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition) maps those definitions.
+  - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake). Ask whether problems actually move in time to protect the sentients involved, not whether a dashboard shows throughput.
 <a id="timeliness-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - ceremony, published SLAs, or throughput metrics that leave detection, challenge, resolution, or repair materially stalled;
-    - designed backlog;
-    - self-created delay;
-    - indefinite pendency;
-    - deferred repair after notice where correction was feasible; or
-    - efficiency claims that skip verification, individualized attribution, or appeal rights.
+    - **delay is built in:** backlog is designed into the process, or those who must act create the delay themselves;
+    - **nothing moves:**
+      - matters are left pending with no end in sight; or
+      - repair is put off after notice, although correction was feasible; or
+    - **speed is only for show:**
+      - published deadlines, service levels, or throughput figures look good while detection, challenge, resolution, or repair stays materially stalled; or
+      - claims of efficiency skip verification, individual attribution, or appeal rights.
 
 ---
 
@@ -111,46 +116,42 @@ Every protection in this Constitution can be defeated by delay: a review that ne
 
 ### Tetrad Leg Decomposition
 
-*In plain terms: this map lists the Timeliness leaves; they inherit this leg's scope unless they say otherwise.*
+*In plain terms: this map lists the definitions under Timeliness and the other Tetrad legs; the definitions inherit the scope of the leg unless they say otherwise.*
 
-Leaf definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 
-**Timeliness measurement family leaves** — operative measurement layers:
+**Definitions under this leg** (no dependent clusters; each is its own home):
 
-- [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways)
+- **resolution:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways);
+- **correction:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect); and
+- **burden:** [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
 
-**Cross-cutting.** Timeliness runs through participation, oversight, and accountability; those legs must happen in time to be useful.
-
-**Independent and semi-independent terms** that implement timeliness live in [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md).
+**Sibling Tetrad legs:** [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional). Timeliness runs through all three: each of them has to happen in time to be useful.
 
 ---
 
 <a id="timeliness-measurement-family"></a>
+<a id="measuring-timeliness"></a>
 
 ### Measuring Timeliness
 
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+*In plain terms: these questions ask whether problems actually move in time — not whether a dashboard shows throughput.*
 
-- Downstream: Timeliness measurement family — link-only rollup; per-term layers live on leaf definitions — see [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and [Timeliness](#timeliness-constitutional) (link-only leg-head rollup).
-- Read with: [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) — Timeliness also runs through the other three Tetrad legs; those legs must happen in time to be useful.
-- Read with: [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5).
-
-</details>
-
-<br>
-
-*In plain terms: these questions ask whether problems actually move in time — not whether a dashboard shows throughput. This is the Chapter Three home for the Timeliness measurement family; Preamble §2 (*Measurements Overview*) keeps the plain-language category question, and the family table and definition routing live here.*
+Subcore 3-I is the home of the Timeliness measurement family. [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) keeps the plain-language question in its overview table; the family table, constitutional use, and definition routing are here.
 
 *Materiality* ([Materiality](subcore_03.085_band_oversight.md#materiality)) is Integrative — not a separate measurement category; it scales how strongly this family applies under [material stake](core_00.000_preamble.md#material-stake).
 
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
-| [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) | Are disputes resolved while remedy still matters? | Prevents delay from hollowing rights |
+| Timely resolution | Are disputes resolved while remedy still matters? | Prevents delay from hollowing rights |
+| Detection and repair | Are problems found and fixed while fixing them still matters? | Tests the [Primary failure](#timeliness-constitutional-c) of this leg through [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect) |
 | Anti-delay and resolution-pathway discipline | Do incentives and structures avoid designed backlog, capture, and hollow deadlines? | Detects delay regimes and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) |
 
-These measures ask whether process clocks, resolution pathways, and repair velocity keep the **timeliness** leg of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) real in practice — not merely present on paper.
+The detailed how-to-measure rules live on each definition:
+
+- **Resolution:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), read with [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
+- **Detection and repair:** [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect); and
+- **Anti-delay:** [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways).
 
 ---
 

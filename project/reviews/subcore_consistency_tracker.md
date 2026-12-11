@@ -42,7 +42,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Done 2026-12-11 (move 1526; custodian signed off) |  |
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Done 2026-12-11 (move 1527; custodian signed off) |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Done 2026-12-11 (move 1528; custodian signed off) |  |
-| 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Not checked |  |
+| 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Fixes applied 2026-12-11 (move 1529); custodian reviewing |  |
 | 10 | 3-J | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Not checked | Large: check in cluster chunks |
 | 11 | 3-K | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Not checked | Large: check in cluster chunks |
 | 12 | 3-L | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |

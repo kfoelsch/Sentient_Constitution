@@ -616,6 +616,14 @@
         "CI-4.205"
       ],
       "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the participation operations, and the institutions corpus sets the accessible participation and challenge pathways, that put this leg into practice."
+    },
+    {
+      "file": "subcore_03.065_apex_timeliness_leg.md",
+      "heading": "Timeliness: Head Definition",
+      "owners": [
+        "CF-16.445"
+      ],
+      "why": "Subcore files have no Core home of their own; the forum corpus sets the performance, backlog, and publication-timeliness requirements that put this leg into practice."
     }
   ]
 }
