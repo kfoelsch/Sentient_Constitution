@@ -27,12 +27,16 @@
 ### 1. Purpose, Role, and Scope
 
 Subcore 3-M is the constitutional owner of the **Integrative cross-leg definitions** — terms that must be satisfied across Tetrad legs at once and cannot sit cleanly under one leg alone. That includes:
-- the corpus authority stack;
-- the constitutional contract layer;
-- foundational authorization terms;
-- collisions among constitutional values, rights, and duties, and the record of their resolution;
-- derived information, whatever its form or label; and
-- incentive alignment across reward paths, proxy integrity, and contingent settlement.
+
+- **the constitutional frame itself:**
+  - the corpus authority stack;
+  - the constitutional contract layer; and
+  - foundational authorization terms; and
+- **problems that cut across the legs:**
+  - collisions among constitutional values, rights, and duties, and the record of their resolution;
+  - derived information, whatever its form or label; and
+  - incentive alignment across reward paths, proxy integrity, and contingent settlement.
+
 **Materiality** / [Materiality](subcore_03.085_band_oversight.md#materiality) is Integrative (cross-cutting threshold gate). Leaf homes currently remain in the Oversight band file pending any later relocation. Canonical **governance-layer discipline** ([Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) vs **Stakeholder System Participation**): [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers).
 | Cluster | Section |
 |---|---|
@@ -125,14 +129,17 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - Downstream: Principles: [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers); [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
 - Owner floor: [Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (27.000); [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
-- Cluster component: [*Constitutional Contract Layer and Foundational Constitutional Choice*](subcore_03.080_band_integrative.md#constitutional-contract-layer)
 - Read with:
-  - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism),
-  - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
-  - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](subcore_03.070_band_accountability.md#governance).
-- Layer: **Constitutional Contract Layer (CCL)** — who may govern, by what legitimacy mechanism, on what durable terms. Distinct from **Stakeholder System Participation (SSP)**.
+  - within this Subcore:
+    - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+    - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism);
+  - in other band files:
+    - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice);
+    - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight);
+    - [Governance](subcore_03.070_band_accountability.md#governance).
+- Where this entry sits:
+  - Cluster component: [*Constitutional Contract Layer and Foundational Constitutional Choice*](subcore_03.080_band_integrative.md#constitutional-contract-layer)
+  - Layer: **Constitutional Contract Layer (CCL)** — who may govern, by what legitimacy mechanism, on what durable terms. Distinct from **Stakeholder System Participation (SSP)**.
 
 </details>
 
@@ -149,9 +156,10 @@ A constitution with many parts can be played off against itself: one rule cited 
       - the [political-equality floor](core_20.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority.
     - **Rule:** entitled sentients have equal voice at that layer ([Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)).
   - **Out of scope:**
-    - ordinary stakeholder consultation;
-    - operational participation;
-    - system use, branding, or market presence as such;
+    - **ordinary participation**, which does not authorize anyone to govern:
+      - stakeholder consultation;
+      - operational participation; and
+      - system use, branding, or market presence as such;
     - the day-to-day decisions and rule-making of a body that already holds governing authority, made within the limits and terms on which that authority was granted; and
     - ordinary [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) — giving more say to those more affected — used to set founding or reauthorization votes ([Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers)).
   - **Operative home:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
@@ -186,13 +194,14 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 - Owner floor: [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (27.000 §6.1) (*Political-equality floor for foundational constitutional choice*; *Durable political-voice floor*); [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
-- Cluster component: [*Constitutional Contract Layer and Foundational Constitutional Choice*](subcore_03.080_band_integrative.md#constitutional-contract-layer)
 - Read with:
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice),
   - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
-- Layer: **Constitutional Contract Layer (CCL)**. Distinct from **Stakeholder System Participation (SSP)** inside already-authorized systems.
+- Where this entry sits:
+  - Cluster component: [*Constitutional Contract Layer and Foundational Constitutional Choice*](subcore_03.080_band_integrative.md#constitutional-contract-layer)
+  - Layer: **Constitutional Contract Layer (CCL)**. Distinct from **Stakeholder System Participation (SSP)** inside already-authorized systems.
 
 </details>
 
@@ -218,12 +227,12 @@ A constitution with many parts can be played off against itself: one rule cited 
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether equal founding voice stays real in practice — not bought by wealth, skewed by market power, or replaced by impact-weighted stakeholder voting.
 
     **Primary assessment:**
-    - Treat a decision as foundational when it is about who may govern, by what mechanism, or on what lasting terms — not because one vote or one policy choice has a large short-term effect.
-    - Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers).
-    - Foundational questions are not re-routable as high-impact weighted choices under [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
-    - Apply [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
-    - Do not give more or less founding voice based on substrate class (biological, synthetic, or digital kind), calendar age, or lineage (ancestry, species, or derivation).
-    - Apply [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) to any disqualification invoked against participation.
+    - **Is the question foundational?**
+      - Treat a decision as foundational when it is about who may govern, by what mechanism, or on what lasting terms, not because one vote or one policy choice has a large short-term effect ([Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers)).
+      - A foundational question may not be turned into a high-impact weighted choice under [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
+    - **Is the voice equal?**
+      - Apply [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion): do not give more or less founding voice based on substrate class (biological, synthetic, or digital kind), calendar age, or lineage (ancestry, species, or derivation).
+      - Apply [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) to any disqualification raised against taking part.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **What must hold**
@@ -280,12 +289,15 @@ A constitution with many parts can be played off against itself: one rule cited 
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether a claim to govern traces back to a published, auditable rule that the governed can check and challenge — not to size, popularity, or control.
 
     **Primary assessment:**
-    - Check that a mechanism exists, was deliberately chosen, and is published where those affected can find it.
-    - Check that it belongs to a recognized family in [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism), or is a hybrid that passes the **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates.
-    - Check auditability: records show scope, renewal or reauthorization cadence, and material limits on delegated power, in proportion to system classification and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
-    - Check that there are [contestable](subcore_03.070_band_accountability.md#contestability) challenge routes when authorization is disputed, drifts, or is captured and, where feasible, a path to peaceful succession or reauthorization.
-    - Where the mechanism decides [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice), check that it gives each entitled sentient an equal vote under the political-equality floor ([Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
-    - Where it uses sortition, apply the sortition integrity floor in **Chapter Twenty §3.1** (*Mechanism Families, Auditability, and Pluralism*).
+    - **Does a valid mechanism exist?**
+      - Check that a mechanism exists, was deliberately chosen, and is published where those affected can find it.
+      - Check that it belongs to a recognized family in [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism), or is a hybrid that passes the **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates.
+    - **Can it be audited and challenged?**
+      - Check auditability: records show how far the authority reaches, how often it is renewed or reauthorized, and the material limits on delegated power, in proportion to system classification and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
+      - Check that there are [contestable](subcore_03.070_band_accountability.md#contestability) challenge routes when authorization is disputed, drifts, or is captured and, where feasible, a path to peaceful succession or reauthorization.
+    - **Special cases:**
+      - Where the mechanism decides [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice), check that it gives each entitled sentient an equal vote under the political-equality floor ([Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
+      - Where it uses sortition, apply the sortition integrity floor in **Chapter Twenty §3.1** (*Mechanism Families, Auditability, and Pluralism*).
 <a id="documented-legitimacy-mechanism-c"></a>
 - **What must hold**
   - **Primary failure:** claiming or exercising governing authority without a documented legitimacy mechanism, or treating silence, usage, market presence, or branding as one.
@@ -304,11 +316,11 @@ A constitution with many parts can be played off against itself: one rule cited 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency), and
-  - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) — constitutional warrant for legitimate reward tracking under
-  - [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3); where a claimant justifies exclusivity by capacity or efficiency gains, those claims must remain outcome-traceable under
-  - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5).
+  - what reward may track, under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3):
+    - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity);
+    - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency); and
+    - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden);
+  - where a claimant justifies exclusivity by gains in capacity or efficiency, those claims must stay traceable to outcomes under [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5).
 - For innovations with direct constitutional impact, public benefit may be assessed using [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) as one measure of contribution magnitude under Subcore 10-D.
 
 </details>
@@ -349,37 +361,26 @@ A constitution with many parts can be played off against itself: one rule cited 
     2. **Separate attribution from exclusion:** A claimant may keep credit, provenance, and recognition after any exclusion term ends. These interests do not by themselves justify control over repair, reuse, compatibility, research, education, migration, or public-interest implementation.
     3. **Test necessity and proportionality:** Ask whether exclusivity is needed at all. Ask whether the same or greater public benefit could come through less-restrictive reward tools. Any exclusion must be narrow, time-bounded, and reviewable under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
     4. **Scale to context:** Adjust analysis for:
-       - system class;
-       - [Dependency](subcore_03.075_band_continuity.md#dependency);
-       - coordination power;
-       - interoperability burden; and
+       - **the system:** its class and the [Dependency](subcore_03.075_band_continuity.md#dependency) others have on it;
+       - **market power:** coordination power and the burden on interoperability; and
        - [Reversibility](subcore_03.075_band_continuity.md#reversibility).
 
        The stronger the dependency, leverage, or irreversibility, the stronger the presumption against exclusion.
     5. **Prefer non-monopoly mechanisms:** Use prize, levy, pooled-license, public-buyout, compulsory-access, or similar tools where exclusivity would predictably create lock-in, anti-competitive warehousing, or material harm to:
-       - Class A, Class B, or Class C systems;
-       - survival-critical domains;
-       - standards-setting functions; or
-       - foundational knowledge.
+       - **systems:** Class A, Class B, or Class C systems, or survival-critical domains; or
+       - **shared foundations:** standards-setting functions or foundational knowledge.
     6. **Apply rebuttable presumptions:** Strong exclusion faces a rebuttable presumption against it for:
-       - medicines and public-health essentials;
-       - survival-critical infrastructure;
-       - foundational scientific knowledge;
-       - core interoperability standards; and
-       - constitutional safety, audit, or compliance mechanisms.
+       - **what sentients need to live:** medicines, public-health essentials, and survival-critical infrastructure;
+       - **what others build on:** foundational scientific knowledge and core interoperability standards; and
+       - **what keeps the system honest:** constitutional safety, audit, or compliance mechanisms.
 <a id="innovation-reward-and-anti-enclosure-c"></a>
 <a id="innovation-reward-and-anti-enclosure-class-scaled-exclusion-analysis-c"></a>
 <a id="innovation-reward-and-anti-enclosure-anti-enclosure-non-compliance-c"></a>
 - **What must hold**
-  - **Primary failure:** Durable or open-ended exclusion; strategic non-use; trolling; artificial scarcity; or reward claims that materially block:
-    - repair;
-    - security testing;
-    - interoperability;
-    - migration;
-    - education;
-    - research;
-    - truthful scrutiny; or
-    - public-interest implementation.
+  - **Primary failure:** lasting or open-ended exclusion, strategic non-use, trolling, artificial scarcity, or reward claims that materially block:
+    - **fixing and using the work:** repair, security testing, interoperability, or migration;
+    - **learning from it:** education, research, or truthful scrutiny; or
+    - **public use:** public-interest implementation.
   - **Secondary failure:** Continued exclusion of a [Dependency](subcore_03.075_band_continuity.md#dependency)-critical innovation without:
     - class-scaled tightening;
     - conversion to access-preserving reward; or
@@ -498,14 +499,17 @@ A constitution with many parts can be played off against itself: one rule cited 
   - [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13);
   - [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
-  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint),
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [No-Bypass](subcore_03.080_band_integrative.md#no-bypass),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity),
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection),
-  - [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record), and
-  - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution).
+  - how requirements relate:
+    - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint);
+    - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+    - [No-Bypass](subcore_03.080_band_integrative.md#no-bypass);
+  - how a collision is weighed:
+    - [Necessity](subcore_03.070_band_accountability.md#necessity);
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection);
+  - how it is recorded and decided:
+    - [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record);
+    - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution).
 
 </details>
 
@@ -539,11 +543,9 @@ A constitution with many parts can be played off against itself: one rule cited 
 <a id="constitutional-collision-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - a collision is claimed to avoid a requirement that can in fact be honored alongside the other;
-    - a collision rests on barriers the operator built for its own benefit, as with infeasibility under [Feasibility](subcore_03.070_band_accountability.md#feasibility);
-    - a material collision is resolved outside the [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), or without the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) that process requires; or
-    - a collision is used to remove a requirement entirely, to weaken a Tetrad leg below what material stake requires, or to let one value override the rest; or
-    - a collision label or record is only for show, because it does not change how the collision is actually decided.
+    - **a false collision:** a collision is claimed to avoid a requirement that can in fact be honored alongside the other, or rests on barriers the operator built for its own benefit, as with infeasibility under [Feasibility](subcore_03.070_band_accountability.md#feasibility);
+    - **skipping the process:** a material collision is resolved outside the [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), or without the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) that process requires, or with a label or record that is only for show because it does not change how the collision is actually decided; or
+    - **going too far:** a collision is used to remove a requirement entirely, to weaken a Tetrad leg below what material stake requires, or to let one value override the rest.
 
 ---
 
@@ -556,13 +558,16 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - Downstream: Principles: [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*); [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
-  - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision),
-  - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record),
-  - [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act),
-  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice),
-  - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - what the Collision Record documents:
+    - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision);
+    - [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act);
+  - the official records that carry it:
+    - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record);
+    - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice);
+  - keeping it reviewable:
+    - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+    - [Auditability](subcore_03.085_band_oversight.md#auditability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability).
 
 </details>
 
@@ -575,11 +580,9 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 - **What it is**
   - **In scope:**
     - **Covers:** the attributable, versioned official account of how a material [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision) was resolved. The [Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) of the [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) that resolves the collision carries it. It holds the reasoning that [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) requires:
-      - the rule that applied and the facts that triggered it;
-      - the alternatives considered, including doing nothing, with the reasons each was rejected;
-      - the evidence, and how uncertainty was handled;
-      - why the chosen option was selected; and
-      - what will trigger a review.
+      - **the basis:** the rule that applied and the facts that triggered it, and the evidence, with how uncertainty was handled;
+      - **the choice:** the alternatives considered, including doing nothing, with the reasons each was rejected, and why the chosen option was selected; and
+      - **what comes next:** what will trigger a review.
     - **Rule:**
       - **kept as an Essential Record:** each Collision Record is an [Essential Record](subcore_03.070_band_accountability.md#essential-record), so its required elements and links are kept in the Essential Record backups, under the access limits that apply;
       - **no extra filing:** it may sit inside the official record the process already keeps, such as a Forum Case Record, a Standing Record, a System Certification Record, or a [Stakeholder Rights-Collision Record](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice). No separate copy is needed as long as the required elements stay identifiable, linked, versioned, preserved, and reachable through the official record; and
@@ -604,12 +607,9 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <a id="constitutional-collision-record-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - a material Constitutional Collision is resolved without a Collision Record;
-    - the Constitutional Collision Record omits a required element, such as non-action among the alternatives or the review triggers;
-    - the Constitutional Collision Record states a conclusion without the basis for selecting it;
-    - the Constitutional Collision Record is not linked to the Act Record of the resolving act, or cannot be reconstructed from the official record path;
-    - confidentiality is used to withhold the Constitutional Collision Record from independent reviewers; or
-    - the Collision Record does not reflect how the collision was actually decided.
+    - **missing or incomplete:** a material Constitutional Collision is resolved without a Collision Record, or the Collision Record omits a required element, such as doing nothing among the alternatives or the review triggers, or states a conclusion without the basis for choosing it;
+    - **cut off from the decision:** the Collision Record is not linked to the Act Record of the resolving act, cannot be reconstructed from the official record path, or does not reflect how the collision was actually decided; or
+    - **hidden:** confidentiality is used to withhold the Collision Record from independent reviewers.
 
 ---
 
@@ -622,12 +622,14 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
 - Downstream: Principles: [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2); [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
 - Read with:
-  - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational),
-  - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary),
-  - [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection),
-  - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary),
-  - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact), and
-  - [No-Bypass](subcore_03.080_band_integrative.md#no-bypass).
+  - the protections derived information may reach:
+    - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational);
+    - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary);
+    - [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection);
+    - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary);
+  - related tests:
+    - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact);
+    - [No-Bypass](subcore_03.080_band_integrative.md#no-bypass).
 
 </details>
 
@@ -785,22 +787,27 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Accountability measurement family (*Incentive alignment and proxy integrity as constitutional measurement*); Principles:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) (tetrad capture discipline under
-  - [Chapter Two §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [material stake](core_00.000_preamble.md#material-stake) scaling);
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) and
-  - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
-- Principle-layer rule:
-  - [Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) (2.050 §19.1) and
-  - [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence) (2.050 §19.2); stewardship and operator application:
-  - [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3) and
-  - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways).
-- Misalignment detection: [Chapter Two §19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3).
-- Active correction and capture escalation: [Chapter Two §19.4 Misalignment Correction and Capture Response](core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) (2.050 §19.4).
+- Downstream:
+  - Accountability measurement family (*Incentive alignment and proxy integrity as constitutional measurement*);
+  - Principles:
+    - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): keeping the Tetrad free of capture, scaled by [material stake](core_00.000_preamble.md#material-stake);
+    - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
+  - certification: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+- Chapter Two rules:
+  - the alignment rule:
+    - [Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) (2.050 §19.1);
+    - [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence) (2.050 §19.2);
+  - how it applies to stewards and operators:
+    - [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3);
+    - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);
+  - finding and fixing misalignment:
+    - [Chapter Two §19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
+    - [Chapter Two §19.4 Misalignment Correction and Capture Response](core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) (2.050 §19.4).
+- Read with:
+  - [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration), where dependency, concentration, incentives built into a form of governance, or the quality of exit paths is materially at issue;
+  - [*Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](subcore_03.070_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-K), where contingent structures are materially at issue;
+  - System Capture, Proxy Divergence, Truth (Constitutional Constraint), Epistemic Integrity, and Meaningful Agency.
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](subcore_03.080_band_integrative.md#incentive-alignment-semi-independent)
-- Read with: [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration) where dependency, concentration, governance-form incentives, or exit-quality analysis is materially implicated; [Chapter Three *Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](subcore_03.070_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-K) where contingent structures are materially implicated; System Capture, Proxy Divergence, Truth (Constitutional Constraint), Epistemic Integrity, and Meaningful Agency.
 
 </details>
 
@@ -964,11 +971,9 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether bets, prediction markets, and chance-based payouts avoid rewarding unlawful harm, insider power, or twisting of public or fiduciary decisions.
 
     **Primary assessment:** Such systems must satisfy [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), including:
-    - apply [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) to the underlying events sentients may bet on or settle against;
-    - keep outcome-resolution fair and independent — use more than one source where feasible, and keep dispute paths open to challenge;
-    - limit how much concentration, leverage, and exposure any actor can take on, scaled to how vulnerable sentients and the wider system are;
-    - check for misuse under coordination and high-scale conditions; and
-    - treat prices and odds as market signals only — not, by themselves, as proof of truth or compliance; use the same evidence standards as other high-impact decisions.
+    - **what may be bet on:** apply [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) to the underlying events sentients may bet on or settle against;
+    - **how outcomes are settled:** keep the settling of outcomes fair and independent, use more than one source where feasible, and keep dispute paths open to challenge; treat prices and odds as market signals only, not by themselves as proof of truth or compliance, and use the same evidence standards as other high-impact decisions; and
+    - **limits on exposure and misuse:** limit how much concentration, leverage, and exposure any actor can take on, scaled to how vulnerable sentients and the wider system are, and check for misuse under coordination and at high scale.
   - **Secondary measure:** [Risk](subcore_03.075_band_continuity.md#risk), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) — integrity overlays that can defeat contingent-settlement alignment even when the [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) design controls look satisfied.
 
     **Secondary assessment:** When checking the primary measure, ask whether these overlays still show misalignment:
@@ -1135,11 +1140,8 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
 **Admission scope.** This cluster applies where a matter materially concerns:
 
-- which text is binding;
-- edition custody;
-- supremacy ordering among sources;
-- incorporation scope; or
-- whether claimed obligations are enforceably grounded in the adopted corpus.
+- **which text binds:** which text is binding, who holds the official copy of each edition, or how far an incorporation reaches; or
+- **which text wins:** the order of supremacy among sources, or whether claimed obligations are enforceably grounded in the adopted corpus.
 
 If the matter is outside that list, [Corpus](subcore_03.080_band_integrative.md#corpus) and [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) may still be used on their own as supporting definitions. You do not have to pull in the whole cluster just because one of those terms appears.
 
@@ -1242,18 +1244,20 @@ See **Anti-Segmentation Principle**.
   - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (31.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
 - Downstream: [Chapter Four — Owner Non-Relocation](core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty-One §7 Work This Chapter Leaves to Other Chapters](core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (28.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the numbered `core_*` text.
 - Read with:
-  - [Corpus](subcore_03.080_band_integrative.md#corpus);
-  - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*positive domain→owner map*, sections 6–11);
-  - [Auditability](subcore_03.085_band_oversight.md#auditability) and
-  - [Contestability](subcore_03.070_band_accountability.md#contestability) (*practical enforceability of binding claims*);
-  - [Preamble §3.2](core_00.000_preamble.md#32-governance-layers) and
-  - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) (*governance-layer anti-substitution*);
-  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint);
-  - **CJS-0.105 §1** (*Cross-File Routing*).
+  - which text and which owner:
+    - [Corpus](subcore_03.080_band_integrative.md#corpus);
+    - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*which chapter owns which topic*, sections 6–11);
+    - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint);
+  - making binding claims enforceable in practice:
+    - [Auditability](subcore_03.085_band_oversight.md#auditability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability);
+  - keeping governance layers apart:
+    - [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers);
+    - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer).
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Registry and Reading Rules](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-registry-and-reading-rules).
 
 *In plain terms: first decide which source layer is speaking and whether it binds; then identify which chapter owns the topic; only then, if a real conflict remains inside the binding Constitution, use the last-resort hierarchy to resolve it. Binding duties win within their valid scope. Other chapters may point to an owner — they must not quietly rewrite or relocate it.*
 
@@ -1305,35 +1309,35 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients tell which source layer is speaking, whether it binds, which chapter owns the topic, whether binding duties prevail in scope, and how real conflicts inside the binding Constitution are resolved?* [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — supporting measure for owner-boundary and supremacy-effect claims.
 
     **Primary assessment:**
-    - First identify the operative edition/custody chain and source layer under the Authority Stack.
-    - Then identify the owner home in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (and the chapter opening owner claim); apply substance only from that owner home — elsewhere use pointers only.
-    - Then apply integrated reading under [Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
-    - Preserve the Constitution's [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) and the [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) non-contraction default.
-    - Use Internal Hierarchy only as a last-resort residual rule; do not use it to replace ordinary integrated reading or to resolve mere disagreement over canonical term meaning.
-    - Where the dispute is term meaning, the Chapter Three canonical definition governs at every layer.
-    - For implementation topics routed across CS, CI, CF, and CJS, apply **CJS-0.105 §1** (*Cross-File Routing*) (Topic router) after owner identification.
-    - Confirm that binding obligations prevail within valid adoption and governance-layer scope, and that implementation, support, private, or emergency framing does not narrow them.
-    - For practical enforceability of those claims, apply [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability); for Contract vs Stakeholder routing, apply [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers).
-    - Reject interpretations that:
-      - invert source precedence;
-      - obscure source status;
-      - treat non-incorporated process text as binding constitutional law; or
-      - let incorporated or support layers narrow Sentient Constitution meaning.
-    - Apply Subcore 3-C burden, traceability, and verification requirements to any claim that a layer collision, owner-boundary crossing, or supremacy-effect defeat exists.
+    - **Work in this order:**
+      1. Identify the operative edition, the chain of custody of its official copy, and the source layer under the Authority Stack.
+      2. Identify the owner home in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (and the chapter's opening owner claim). Take substance only from that owner home; elsewhere, use pointers only. For implementation topics spread across the implementation corpora, then apply **CJS-0.105 §1** (*Cross-File Routing*).
+      3. Apply integrated reading under [Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
+    - **Guard rails:**
+      - Preserve the Constitution's [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) and the [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) non-contraction default.
+      - Use Internal Hierarchy only as a last resort. Do not use it in place of ordinary integrated reading, or to settle a mere disagreement over what a term means: there, the Chapter Three canonical definition governs at every layer.
+      - Reject interpretations that invert which source takes precedence, obscure a source's status, treat process text that was not incorporated as binding constitutional law, or let incorporated or support layers narrow what this Constitution means.
+    - **Supremacy and enforcement:**
+      - Confirm that binding obligations prevail within the limits of valid adoption and of their governance layer, and that calling something implementation, support, private, or an emergency does not narrow them.
+      - For whether those claims can be enforced in practice, apply [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability); for whether a question belongs to the Constitutional Contract Layer or to stakeholder participation, apply [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers).
+      - Apply the Subcore 3-C burden, traceability, and verification requirements to any claim that layers collide, that an owner boundary was crossed, or that the supremacy effect was defeated.
 <a id="authority-stack-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - treat maps, worklists, notes, or other support text as binding constitutional law without valid incorporation — or apply incorporated implementation text in a way that contradicts the constitutional [Corpus](subcore_03.080_band_integrative.md#corpus);
-    - use editorial preference, support-document gloss, or adoption branding to rearrange source layers, invent shadow or dual owner homes, or resolve residual conflict outside the Authority Stack and Internal Hierarchy;
-    - use aspirational language or local practice to displace binding corpus obligations within their valid source and governance-layer scope;
-    - substantively restate one owner layer's obligations inside another owner layer, including elevation of reader-guidance prose to operative effect;
-    - treat trigger, referral, or escalation language in validity or governance chapters as final classification or sanction law where the owner layer reserves that authority to Chapters Fourteen through Twenty;
-    - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty-One](core_21.000_non_regression.md) non-regression and the Chapter Four opening contract;
-    - invent parallel taxonomies or workflows in non-owner layers when the [Chapter One owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) already assigns a canonical home;
-    - claim supremacy or compliance in a way that inverts the established source hierarchy, or lets implementation, support text, private ordering, emergency framing, or operational practice displace binding corpus obligations within their valid scope;
-    - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
-    - treat Chapter Three definitions as a rival body of law that overrides principles or articles ([Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)); or
-    - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty-One](core_21.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three**).
+    - **confuse the layers:**
+      - treat maps, worklists, notes, or other support text as binding constitutional law without valid incorporation, or apply incorporated implementation text in a way that contradicts the constitutional [Corpus](subcore_03.080_band_integrative.md#corpus);
+      - use editorial preference, explanations in support documents, or adoption branding to rearrange source layers, invent shadow or dual owner homes, or resolve a remaining conflict outside the Authority Stack and Internal Hierarchy;
+      - use aspirational language or local practice to displace binding corpus obligations within the limits of their valid source and governance layer;
+      - claim supremacy or compliance in a way that inverts the established order of sources, or lets implementation, support text, private ordering, emergency framing, or operational practice displace binding corpus obligations within their valid limits;
+    - **cross owner lines:**
+      - substantively restate one owner layer's obligations inside another owner layer, including giving reader-guidance prose operative effect;
+      - treat trigger, referral, or escalation language in validity or governance chapters as final classification or sanction law where the owner layer reserves that authority to Chapters Fourteen through Twenty;
+      - invent parallel taxonomies or workflows in non-owner layers when the [Chapter One owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) already assigns a canonical home;
+    - **narrow rights or misuse the hierarchy:**
+      - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty-One](core_21.000_non_regression.md) non-regression and the Chapter Four opening contract;
+      - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
+      - treat Chapter Three definitions as a rival body of law that overrides principles or articles ([Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)); or
+      - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty-One](core_21.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three**).
 
 ---
 
@@ -1395,23 +1399,17 @@ See **Anti-Segmentation Principle**.
 <a id="constitutional-constraint-violation-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - invoke "constraints" generically to obscure which kind applies or which owner layer supplies it;
-    - use a lower kind — including operational, implementation, source-layer, emergency, Adoption Transition, confidentiality, security, or feasibility constraints — to narrow a higher kind, including:
-      - Safety;
-      - Truth;
-      - the Chapter Four Rights Floor;
-      - amendment validity;
-      - contestability;
-      - auditability; or
-      - remedy access;
-    - treat a kind label as a substitute for the specific O/M/A/C entry, Rights-Floor article, or owner-layer rule that governs the decision;
-    - apply one kind while segmenting away another materially applicable kind;
-    - materially degrade Safety, Truth, or another binding constitutional requirement through system behavior or outcomes, including [Harm](subcore_03.070_band_accountability.md#harm) effects that are:
-      - direct;
-      - indirect;
-      - delayed; or
-      - aggregated.
-    - treat a paperwork-only violation (or bounded residual risk after mitigation that is not itself constraint degradation) as if it answered that material question.
+    - **blur which constraint applies:**
+      - invoke "constraints" generically to hide which kind applies or which owner layer supplies it;
+      - treat a kind label as a substitute for the specific O/M/A/C entry, Rights-Floor article, or owner-layer rule that governs the decision;
+      - treat a paperwork-only violation (or bounded residual risk after mitigation that is not itself constraint degradation) as if it answered whether Safety, Truth, or another binding requirement was materially degraded;
+    - **put a lower kind above a higher one:**
+      - use a lower kind, including operational, implementation, source-layer, emergency, Adoption Transition, confidentiality, security, or feasibility constraints, to narrow a higher kind, including:
+        - **the principles:** Safety and Truth;
+        - **the floors:** the Chapter Four Rights Floor and amendment validity; and
+        - **the safeguards:** contestability, auditability, and remedy access;
+      - apply one kind while splitting off another kind that materially applies; or
+    - **cause the harm itself:** materially degrade Safety, Truth, or another binding constitutional requirement through system behavior or outcomes, including [Harm](subcore_03.070_band_accountability.md#harm) effects that are direct, indirect, delayed, or aggregated.
 
 ---
 
