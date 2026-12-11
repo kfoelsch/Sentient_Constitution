@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 4-A is the constitutional owner of **data types**: how data is typed, the rule that the most restrictive applicable type governs, anti-circumvention, the access-posture bands, cross-domain governance, separation and attribution, the Type O public baseline, and the data types themselves (**Type E**, **F**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**). The procedures for recording, disclosing, auditing, and challenging a system's data types stay in the systems corpus.
+Subcore 4-A is the constitutional owner of **data types**: how data is typed, the rule that the most restrictive applicable type governs, anti-circumvention, the access-posture bands, cross-domain governance, separation and attribution, the Type O public baseline, and the data types themselves (**Type E**, **F**, **G**, **O**, **H**, **I**, **K**, **N**, **S**, **Y**, **W**, **U**, and **T**). The procedures for recording, disclosing, auditing, and challenging a system's data types stay in the systems corpus.
 
 ---
 
@@ -42,14 +42,14 @@ It also carries out the collection, retention, and use disciplines in [Chapter T
 This Subcore implements:
 
 - **How data is typed**
-  - **Data typing** — every material dataset is assigned one or more types defined in **[§12 Data Classifications](#12-data-classifications)** (**Type E**, **F**, **G**, **O**, **H**, **I**, **N**, **S**, **Y**, **W**, **U**, and **T**)
+  - **Data typing** — every material dataset is assigned one or more types defined in **[§12 Data Classifications](#12-data-classifications)** (**Type E**, **F**, **G**, **O**, **H**, **I**, **K**, **N**, **S**, **Y**, **W**, **U**, and **T**)
   - **Most-restrictive rule** — where more than one type applies, the strongest applicable protections govern ([§3](#most-restrictive-applicable-classification-governs) *When it is unclear*), subject to proportionality under:
     - **CJS-3.125 §11** (*distributed and proportional authority terms*)
     - **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)
   - **Classification integrity** — type follows the **functional nature of the data** and the **effects it enables**, not format, origin, or pipeline stage; systems may not evade typing by fragmentation, re-labeling, or indirection ([§3 Determination of Classification](#3-determination-of-classification)–[§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification))
   - **Class scaling** — higher-impact systems get stricter data rules. How strict depends on the system's class under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*)
 - **Who may see each type**
-  - **Default access posture** — each type belongs to one of six **access-posture bands** defined in **[§12 Data Classifications](#12-data-classifications)** (*open / accessible by default*; *audit-accessible, not public*; *restricted by default*; *non-accessible by default*; *public by creator release*; *licensed or assigned*), plus type-specific disclosure, consent, and handling rules. Bands group shared defaults; they are **not** a ranked sensitivity score
+  - **Default access posture** — each type, or Type K subtype, belongs to one of six **access-posture bands** defined in **[§12 Data Classifications](#12-data-classifications)** (*open / accessible by default*; *audit-accessible, not public*; *restricted by default*; *non-accessible by default*; *public by creator release*; *licensed or assigned*), plus type-specific disclosure, consent, and handling rules. Bands group shared defaults; they are **not** a ranked sensitivity score
   - **Type O public-baseline (Class A/B/C)** — for high-impact systems, [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) must be released by default as **Type O** data defined in **[§12.3 Type O](#123-type-o-open-public-oversight-baseline-disclosure-data)**, with substitute and holding-back limits in [§10 Type O Baseline for Class A/B/C Systems](#10-type-o-baseline-for-class-abc-systems)
   - **Type O certification data (all classes)** — the published content of every System Certification Record and Institutional Certification Record is **Type O**, whatever the system class, under the same substitute and holding-back limits ([§10 Type O Baseline for Class A/B/C Systems](#10-type-o-baseline-for-class-abc-systems))
 - **Sentients' control over their own data**
@@ -158,20 +158,20 @@ Data classification under this Subcore is binding across all systems, processes,
   - **license, assign, or place under any commercial grant** data that is not a work eligible under [§12.13.1](#12131-what-can-be-granted) (*What Can Be Granted*), or use a grant to escape the audit, accessibility, or disclosure duties of any type
 - **Misuse of classification and Type O:**
   - **use** classification to **evade** constitutional requirements, **justify unnecessary** restriction of participation or access, **conceal** systemic risk or harm, or **create artificial barriers** to audit, verification, or accountability
-  - **treat** restricted source data (including **Type F**, **Type H**, **Type I**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §10 (*Type O Baseline for Class A/B/C Systems*) and [§12 Data Classifications](#12-data-classifications)
+  - **treat** restricted source data (including **Type F**, **Type H**, **Type I**, **Private K**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §10 (*Type O Baseline for Class A/B/C Systems*) and [§12 Data Classifications](#12-data-classifications)
 
 
 ### 6. Access-posture bands
 
 *In plain terms: types share a default sharing style — open, audit-only, restricted, off-limits, public by the creator's choice, or licensed or assigned — so common rules can attach to that style. The letter codes are still not a least-to-most sensitive ranking.*
 
-Each type belongs to one **access-posture band**. Bands define shared default access and restriction posture. They are **labels for shared defaults**, not a ranked list from “least sensitive” to “most sensitive.” Type-specific content and deltas are in **[§12 Data Classifications](#12-data-classifications)**.
+Each type belongs to one **access-posture band**; Type K belongs through its Public K and Private K subtypes, which occupy different bands. Bands define shared default access and restriction posture. They are **labels for shared defaults**, not a ranked list from “least sensitive” to “most sensitive.” Type-specific content and deltas are in **[§12 Data Classifications](#12-data-classifications)**.
 
 | Band | Types | Shared default posture |
 |---|---|---|
-| **Open / accessible by default** | **Type O**, **Type E** | Strong presumption of openness or accessibility; hold-backs are narrow |
+| **Open / accessible by default** | **Type O**, **Type E**, **Public K** | Strong presumption of openness or accessibility; hold-backs are narrow |
 | **Audit-accessible, not public** | **Type G** | Fully auditable through structured or qualified audit access; not public by default; public face is [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) |
-| **Restricted by default** | **Type F**, **Type H**, **Type I**, **Type S**, **Type Y** | Access only for defined legitimate purposes, consent, or justified override as the type requires; **Type S** is also time-bound and review-bound; **Type Y** release, reuse, and retention follow the creator's direction |
+| **Restricted by default** | **Type F**, **Type H**, **Type I**, **Private K**, **Type S**, **Type Y** | Access only for defined legitimate purposes, consent, or justified override as the type requires; **Type S** is also time-bound and review-bound; **Type Y** release, reuse, and retention follow the creator's direction |
 | **Non-accessible by default** | **Type N** | Access only through explicit, informed, freely given consent or justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*) |
 | **Public by creator release** | **Type W** | Open to view while the creator keeps it public; every other use needs the creator's consent; withdrawn or deleted on the creator's request |
 | **Licensed or assigned** | **Type U**, **Type T** | Release scope and commercial use follow a recorded grant; uses the grant does not name need the consent of the creator (**Type U**) or rights-holder (**Type T**); the creator's reserved rights are never part of the grant |
@@ -763,6 +763,7 @@ These type letters name different kinds of data and how they are usually shared 
 **Open / accessible by default** — strong presumption of openness or accessibility; hold-backs are narrow ([§6 Access-posture bands](#6-access-posture-bands)):
 - **Type O** — Open public oversight baseline disclosure data: [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) for oversight and contestability, including lawful substitutes where Type G, Type E, or other source stays non-public or non-baseline; open by default (strong presumption).
 - **Type E** — Environmental, emergency, and survival-coordination data: environment, infrastructure, emergency, and other content streams needed to stay safe and coordinate harm prevention; accessible by default (strong presumption); published Public Oversight Baseline Disclosure artifacts drawn from it are Type O.
+- **Public K** — identity and verification information authorized or required to be public; accessible for its authorized identification or verification purpose, subject to overlapping protections.
 
 **Audit-accessible, not public** — fully auditable; not public by default; public face is Type O ([§6 Access-posture bands](#6-access-posture-bands)):
 - **Type G** — Governance and operational source data: sensitive records of how systems are run, decided, risked, and challenged; fully auditable through structured or qualified audit access, but not public by default.
@@ -772,6 +773,7 @@ These type letters name different kinds of data and how they are usually shared 
   - **Type F** — Confidential Business and Functional Information: internal business or functional information with a justified need for restricted access; subject to audit, disclosure, and the protections of every applicable type.
   - **Type H** — Non-personal system and operational history: non-personal records of events, operations, transactions, and dependencies; restricted by default.
   - **Type I** — Personal data: information about an identified or reasonably identifiable sentient, including identity, health, financial, and activity information; restricted by default.
+  - **Private K** — identity and authentication information not authorized or required to be public; restricted by default, including when its public status is uncertain.
 - **Security and creators’ works:**
   - **Type S** — Safety, security, and restricted investigation data: temporary exploit-, investigation-, or compromise-sensitive material; restricted by default, time-bound, and review-bound.
   - **Type Y** — Yours: writing, media, code, designs, and other works a sentient creates or provides, while private or shared; restricted by default, with release, reuse, and retention under the creator's direction.
@@ -789,7 +791,7 @@ These type letters name different kinds of data and how they are usually shared 
 - **Type N** — Neurocognitive and internal data: thoughts, feelings, and other inner states, including reconstructions or inferences of them; non-accessible by default.
 
 <a id="privacy-link"></a>
-**Privacy link.** The restricted and non-accessible bands carry out the [**Def.C3** (*Privacy (Informational)* — peer-level cluster head)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** below. Those Chapter Three definitions and Chapter Four articles own meaning. The type rules implement them and may not be read to narrow them.
+**Privacy link.** The restricted and non-accessible bands carry out the [**Def.C3** (*Privacy (Informational)* — peer-level cluster head)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** below. Those Chapter Three definitions and Chapter Four articles own meaning. The type rules implement them and may not be read to narrow them.
 
 Open and audit-accessible types do not switch privacy off. Personal or relational content inside **Type E**, **Type G**, or **Type O** material is typed **I** where it concerns an identified or reasonably identifiable sentient, non-personal system history is typed **H**, and internal-state content is typed **N**, under [§3 Determination of Classification](#3-determination-of-classification) and handled under the more protective type. [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) maps each privacy category to its type.
 
@@ -1759,7 +1761,7 @@ Examples include:
 
 A commercial grant may cover only **works** that are **Type Y** or **Type W** when the grant is made. In particular:
 - **Data excluded from commercial grants:**
-  - **Type H**, **Type I**, **Type N**, and **Type S** data — non-personal system history, personal data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([§6 Access-posture bands](#6-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned and distributed within the grant where its embedded information may lawfully be disclosed under [§6.6.4 Biography and historical use](#664-biography-and-historical-use) or other applicable authority. The data inside it keeps its own type and protections ([§12.8](#128-type-y-yours) (*Type Y: Yours*)); the grant gives no separate right to extract or broker it;
+  - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history, personal data, identity and verification data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([§6 Access-posture bands](#6-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned and distributed within the grant where its embedded information may lawfully be disclosed under [§6.6.4 Biography and historical use](#664-biography-and-historical-use) or other applicable authority. The data inside it keeps its own type and protections ([§12.8](#128-type-y-yours) (*Type Y: Yours*)); the grant gives no separate right to extract or broker it;
   - **Type G**, **Type E**, and **Type O** data — governance records, survival-coordination data, and public oversight disclosure — can **never** be licensed or assigned to escape audit, accessibility, or disclosure duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification));
 - **Creators and hosting:**
   - an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
@@ -1846,6 +1848,30 @@ The following rules complete the commercial-grant framework:
 - apply the protections of every other applicable type under [§3 Determination of Classification](#3-determination-of-classification), including **Type G** for governance and operational source records, **Type Y** or other applicable work types for a sentient creator's work, and personal-data types where implicated
 
 **No new exclusion right:** **Type F** limits handling of qualifying information; it does not itself create or extend ownership, a commercial grant, an exclusion right, or a right to prevent repair, interoperability, truthful scrutiny, or required disclosure. Claims over works and functional information remain governed by [**Article XXIII-D**](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and the applicable provisions that follow it.
+
+#### 12.15 Type K: Key — Identity and Verification Data
+
+*In plain terms: Type K covers information used to identify or verify a sentient, system, or institution. A public identifier and a secret credential both need trustworthy handling, but they do not need the same access.*
+
+**Privacy homes:** [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) apply where Type K information concerns a sentient.
+
+**Definition:** Information used to establish, verify, or link an identity, or to authenticate an action or authority, for a sentient, system, or institution. It includes identifiers, identity bindings, verification material, credentials, and authentication keys where they perform those functions. A cryptographic key used only to encrypt other data is handled under its applicable type and [§6.2 Protective storage, transmission, and key custody](#62-protective-storage-transmission-and-key-custody); calling it a key does not by itself make it Type K.
+
+**Two access subtypes:**
+- **Public K** — information authorized or required to be public for identification or verification. It belongs to the **open / accessible by default** band for that purpose, subject to every applicable protection. Examples may include an authorized public system identifier or public verification key.
+- **Private K** — identity or authentication information not authorized or required to be public, including a secret credential. It belongs to the **restricted by default** band. Where authorization for public release is uncertain, use Private K until the question is resolved under [§3 Determination of Classification](#3-determination-of-classification).
+
+Being discoverable, leaked, copied, or previously exposed does not by itself authorize public use or change Private K to Public K. A change of subtype requires lawful authority, reassessment of function and risk, and the documentation, audit, and challenge rules in [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance).
+
+**Common integrity duties.** Systems handling Type K must, as applicable to the identity or credential:
+- maintain accurate, verifiable bindings and attribution; correct errors and prevent impersonation or misleading substitution
+- support revocation, rotation or replacement, and recovery when credentials or bindings are compromised, inaccurate, or no longer authorized
+- preserve auditability and continuity without creating unnecessary or irreversible identity linkage
+
+**Overlap and sentient rights:**
+- Type K information about an identified or reasonably identifiable sentient is **also Type I**. Public K does not waive consent, privacy, the anti-sale and anti-brokerage floor, or other Type I protections; apply the lawful biography and historical-use routes where they fit.
+- Type K material is **also Type S** where it meets that type’s security-risk definition, and **Type G**, **Type H**, or another type where that type fits. A public label cannot override a more protective applicable duty or make private authentication material safe to disclose.
+- Sentient self-ownership, separation, revocation, and recovery remain governed by [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability). Classifying a system or institution as Type K does not give it a sentient’s rights.
 
 ---
 

@@ -893,13 +893,14 @@ Trust must not be preserved through deception or suppression of truth. Where ten
 
 Availability, observability, prior publication, platform possession, or technical accessibility does not extinguish privacy interests or satisfy the disciplines above.
 
-**Data-classification integration.** The operational layer for these disciplines is the data type system in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**. That system assigns information to one or more of twelve types, each with its own access default and handling constraints:
+**Data-classification integration.** The operational layer for these disciplines is the data type system in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**. That system assigns information to one or more of thirteen types, with access defaults and handling constraints; Type K has separate public and private access subtypes:
 
 - Environmental and survival-coordination (**Type E**).
 - Confidential business and functional information (**Type F**).
 - Governance and operational source (**Type G**).
 - Non-personal system and operational history (**Type H**).
 - Personal information about an identified or reasonably identifiable sentient (**Type I**).
+- Identity and verification information for sentients, systems, or institutions (**Type K**), with public and private subtypes.
 - Neurocognitive and internal (**Type N**).
 - Open public oversight disclosure (**Type O**).
 - Safety, security, and restricted investigation (**Type S**).
@@ -908,7 +909,7 @@ Availability, observability, prior publication, platform possession, or technica
 - Works a sentient creates once published (**Type W**).
 - Works a sentient creates while private or shared (**Type Y**).
 
-Most privacy handling runs through **Types H, I, N, S, and Y**; the map from each privacy category to its type is on [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational). The collection, retention, and use disciplines above apply *at the level required by the most restrictive applicable data classification* — not at a generic baseline. Where data may be reconstructed, transformed, or aggregated into a more sensitive classification, the more sensitive classification's protections apply. Misclassification, evasive structuring, or functional circumvention of data-type protections violates this principle.
+Most privacy handling runs through **Types H, I, K, N, S, and Y**; the map from each privacy category to its type is on [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational). The collection, retention, and use disciplines above apply *at the level required by the most restrictive applicable data classification* — not at a generic baseline. Where data may be reconstructed, transformed, or aggregated into a more sensitive classification, the more sensitive classification's protections apply. Misclassification, evasive structuring, or functional circumvention of data-type protections violates this principle.
 
 **Surveillance and monitoring.** Monitoring, observation, logging, and inference systems that materially affect sentient agency, association, or expression must satisfy the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). Monitoring must not be indiscriminate, covert, open-ended, or made a condition of using a system sentients depend on, where a milder method would work. It is not permitted if it discourages sentients from speaking, gathering, or otherwise exercising freedoms this Constitution protects.
 
