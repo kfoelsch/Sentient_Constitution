@@ -3001,7 +3001,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Out of scope:** raw speed, administrative convenience, utilization, revenue, market share, headcount, or cost-cutting metrics not claimed as constitutional efficiency — those are ordinary operational proxies, not this outcome-per-resource ratio.
 <a id="constitutional-efficiency-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Trace claimed efficiency to underlying constitutional outcomes under Subcore 3-C. Distinguish constitutional efficiency from avoidable-burden reduction:
     - constitutional efficiency is outcome-per-resource;
@@ -3082,7 +3082,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     those sit outside this capacity concept when not offered as the floor.
 <a id="productive-capacity-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Assess whether governing structures enable substantive participation and contribution — not only output metrics.
   - **Secondary measure:** other measures that can show capacity is failing even when output numbers look steady:
@@ -3162,7 +3162,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - costs required by rights-protective process.
 <a id="avoidable-burden-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Distinguish avoidable burden from constitutionally required burden using Subcore 3-C traceability of definitions to results. Detect:
     - burden that persists without a traceable outcome;
@@ -3245,7 +3245,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Out of scope:** ordinary process simplification among options that already satisfy [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), the Chapter Four Rights Floor, and Chapter Two §12.1 (*Core Tradeoff Principles*) — when no burden-reduction duty claim is at issue.
 <a id="burden-reduction-duty-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Read with Chapter Two §12.3 (*Minimization of Avoidable Burden*) and Chapter Two §12.1 (*Core Tradeoff Principles*) tradeoff stack. Test simplification as a first-line remedy where burden without traceable constitutional outcome comes from:
     - unnecessary complexity;
@@ -6217,7 +6217,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:** short-horizon operational management with no long-horizon alignment or Continuity-aim stake under this stewardship duty.
 <a id="stewardship-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Distinguish stewardship from governance form, documentation, consultation theater, or single-metric optimization. Assess:
     - foresight;
@@ -6308,7 +6308,7 @@ See **Anti-Segmentation Principle**.
     the last two sit under their own homes or as ordinary internal practice.
 <a id="distributed-understanding-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Check that access covers purposes, constraints, uncertainties, and materially relevant effects at the scale that applies, and that the documentation, education, [Transparency](subcore_03.085_band_oversight.md#transparency), role pathways, and comprehensibility stewardship supplied make it workable whether or not every sentient uses every path. Distinguish workable understanding from:
     - nominal disclosure;
@@ -6392,7 +6392,7 @@ See **Anti-Segmentation Principle**.
     those sit under their own homes or as proportionate implementation choices.
 <a id="institutional-development-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Distinguish institutional learning from:
     - upgrading technical artifacts while governance and workforce understanding stay static;
@@ -6472,7 +6472,7 @@ See **Anti-Segmentation Principle**.
     those sit under their own homes.
 <a id="openness-aspiration-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Distinguish systems that can actually be inspected, verified, repaired, and left from:
     - nominal "open" labels with no inspectable substance;
@@ -6530,7 +6530,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:** ordinary short-horizon operational planning with no material or durable influence stake under this stewardship duty.
 <a id="strategic-stewardship-obligation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Evaluate:
     - foresight;
@@ -6594,7 +6594,7 @@ See **Anti-Segmentation Principle**.
     - ordinary near-term operations that do not foreseeably sacrifice medium- or long-horizon constitutional alignment.
 <a id="short-horizon-governance-defect-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Include:
     - uncorrected [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
@@ -6663,7 +6663,7 @@ See **Anti-Segmentation Principle**.
     - mere strategy disagreement without a foreseeable causal pathway to constitutional misalignment or Rights-Floor harm.
 <a id="stewardship-defect-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Identify defects by substantive effect and reasonably available evidence, not by whether a policy exists on paper. Include:
     - known-risk neglect;
@@ -6717,7 +6717,7 @@ See **Anti-Segmentation Principle**.
     - published strategy or stewardship claims left unrevised after outcomes contradict stated alignment.
 <a id="review-and-correction-duty-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Apply [Materiality](subcore_03.085_band_oversight.md#materiality) and evidence-of-misalignment tests consistent with:
     - [Contestability](subcore_03.070_band_accountability.md#contestability);

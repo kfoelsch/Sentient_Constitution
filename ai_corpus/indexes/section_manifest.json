@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T20:18:33+00:00",
+  "generated_at": "2026-12-11T20:24:47+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1513,12 +1513,12 @@
       ]
     },
     "subcore_03.095_band_performance.md": {
-      "total_lines": 82,
+      "total_lines": 90,
       "sections": [
-        {"header":"SUBCORE 3-O: CONSTITUTIONAL PERFORMANCE DEFINITIONS","level":1,"line_start":2,"line_end":82,"anchor":"#subcore-3-o-constitutional-performance-definitions"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":30,"line_end":38,"anchor":null},
-        {"header":"2. Why Constitutional Performance Is Measured","level":3,"line_start":39,"line_end":56,"anchor":null},
-        {"header":"Measuring Constitutional Performance (Preamble Measurement Family)","level":3,"line_start":57,"line_end":82,"anchor":"#performance-measurement-family"}
+        {"header":"SUBCORE 3-O: CONSTITUTIONAL PERFORMANCE DEFINITIONS","level":1,"line_start":2,"line_end":90,"anchor":"#subcore-3-o-constitutional-performance-definitions"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":28,"line_end":37,"anchor":null},
+        {"header":"2. Why Constitutional Performance Is Measured","level":3,"line_start":38,"line_end":60,"anchor":null},
+        {"header":"Measuring Constitutional Performance","level":3,"line_start":61,"line_end":90,"anchor":"#measuring-constitutional-performance"}
       ]
     },
     "subcore_04.070_data_types.md": {

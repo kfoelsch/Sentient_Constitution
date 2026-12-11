@@ -385,7 +385,7 @@ Filings verified as contest-pathway flooding under [Subcore 14-A §4.2 Flooding 
 
 *In plain terms: a widening gap between locks issued and remedies delivered is a warning sign, not neutral data.*
 
-The ratio of locks issued to remedies commenced and restorations decided is a constitutional performance indicator under the [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance-preamble-measurement-family). A ratio that widens over successive periods is evidence of:
+The ratio of locks issued to remedies commenced and restorations decided is a constitutional performance indicator under the [Constitutional Performance measurement family](subcore_03.095_band_performance.md#measuring-constitutional-performance). A ratio that widens over successive periods is evidence of:
 
 - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) on the violation side; and
 - a [§5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) paper-pathway failure on the remedy side.

@@ -48,7 +48,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 12 | 3-L | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
 | 13 | 3-M | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
 | 14 | 3-N | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Not checked | Large: check in cluster chunks |
-| 15 | 3-O | [subcore_03.095_band_performance.md](../../subcore_03.095_band_performance.md) | Not checked |  |
+| 15 | 3-O | [subcore_03.095_band_performance.md](../../subcore_03.095_band_performance.md) | Fixes applied 2026-12-11 (move 1531); custodian reviewing |  |
 | 16 | 4-A | [subcore_04.070_data_types.md](../../subcore_04.070_data_types.md) | Checked 2026-12-11 (data type pass, moves 1500–1502) |  |
 | 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Not checked |  |
 | 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Not checked |  |
