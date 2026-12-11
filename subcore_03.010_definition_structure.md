@@ -20,8 +20,7 @@
 > - **Chapter Three and Subcores 3-D to 3-O** — shared vocabulary for measurement, evaluation, and compliance: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O); reading order and map in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — operational definitions for cross-implementation terms ([CJS-3.105](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) operational cluster library); apply Chapter Three canonical homes—do not redefine them. Domain taxonomies and protocols in **CS**, **CI**, and **CF** follow the same rule.
 >
-> Additional navigation:
-> - **Anti-relocation rule:** procedural workflows, enforcement mechanics, and classification schemas beyond definitional scope must not be absorbed into this Subcore.
+> **Anti-relocation rule:** procedural workflows, enforcement mechanics, and classification schemas beyond definitional scope must not be absorbed into this Subcore.
 
 </details>
 
@@ -39,12 +38,14 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
   - [Chapter Two §14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
 - Tetrad leg(s): **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
 - Downstream:
-  - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
-  - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
-  - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
-  - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-  - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-  - [Chapter Three Compass and Definition Map](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+  - within this Subcore:
+    - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
+    - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
+    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
+  - in the rest of the definition stack:
+    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Chapter Three Compass and Definition Map](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Read with:
   - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
@@ -59,13 +60,12 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
 
 **Purpose:** Subcore 3-A sets how every constitutional definition is built. A definition is more than a name. It must say what the term is (Ontological, O), how it is measured (Measurement, M) and assessed (Assessment, A), and what must be true in practice (Compliance, C). The four parts must agree, and all four must be met for the whole system as it actually runs.
 
-**Role:** Subcore 3-A is the first layer of the definition stack:
+**Role:** Subcore 3-A is the first layer of the definition stack. Later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply with the [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) set here. The layers are:
 
 - [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) states the values and constraints that the definitions serve.
 - [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition in practice.
 - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
 - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of the canonical definitions. Subcores 3-D to 3-O hold them in full, written in the shape set here: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
-- Later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply with the [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) set here.
 
 **Scope:** This Subcore covers:
 
@@ -237,11 +237,13 @@ Chapter Three leaf definitions must carry those C requirements using the Complia
 
 - Upstream: [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - Downstream:
-  - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
-  - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
-  - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-  - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-  - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+  - within this Subcore:
+    - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
+    - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
+  - in Subcores 3-B and 3-C:
+    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
 - Read with: [Subcore 3-M — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-M) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
 
 </details>

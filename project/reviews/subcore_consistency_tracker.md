@@ -2,6 +2,8 @@
 
 Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announcement pass over every `subcore_*` file.
 
+**Standard:** [CONSISTENCY-CHECK-01](../../doc_architecture.md#consistency-check-before-editing-consistency-check-01).
+
 **How it works:** before the custodian edits a file, Claude runs a consistency check on it and reports what works, gaps ranked by importance, and fixes marked either *meaning* (needs the custodian's sign-off) or *wiring/cleanup* (applied after the custodian says go). Claude stays one file ahead.
 
 **What each check covers:**
@@ -102,6 +104,8 @@ All recommended fixes applied in move 1503. Left for the 3-B review: the circula
 ### 3-B Definition integrity (checked 2026-12-11)
 
 Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-L (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
+
+Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit; check for buried topic paragraphs.
 
 Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
 
