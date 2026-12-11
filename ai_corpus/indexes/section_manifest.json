@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T08:56:57+00:00",
+  "generated_at": "2026-12-11T09:08:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -991,9 +991,9 @@
       ]
     },
     "subcore_03.020_definition_integrity.md": {
-      "total_lines": 394,
+      "total_lines": 399,
       "sections": [
-        {"header":"SUBCORE 3-B: DEFINITION INTEGRITY, EVASION, AND NON-COMPLIANCE","level":1,"line_start":2,"line_end":394,"anchor":"#subcore-3-b-definition-integrity-evasion-and-non-compliance"},
+        {"header":"SUBCORE 3-B: DEFINITION INTEGRITY, EVASION, AND NON-COMPLIANCE","level":1,"line_start":2,"line_end":399,"anchor":"#subcore-3-b-definition-integrity-evasion-and-non-compliance"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":27,"line_end":52,"anchor":null},
         {"header":"2. Why Definition Integrity Exists","level":3,"line_start":53,"line_end":75,"anchor":null},
         {"header":"3. Definition Integrity and Anti-Evasion Constraints","level":3,"line_start":76,"line_end":132,"anchor":null},
@@ -1004,13 +1004,13 @@
         {"header":"4.3 Cross-System Interaction Integrity Constraint","level":4,"line_start":234,"line_end":244,"anchor":null},
         {"header":"4.4 Temporal Integrity and Continuity Constraint","level":4,"line_start":245,"line_end":257,"anchor":null},
         {"header":"4.5 Uncertainty Integrity and Non-Exploitation Constraint","level":4,"line_start":258,"line_end":274,"anchor":null},
-        {"header":"5. Non-Compliance Findings, Violation Findings, and Standing","level":3,"line_start":275,"line_end":394,"anchor":"#5-non-compliance-findings-violation-findings-and-standing"},
-        {"header":"5.1 Standing Effects for Already-Certified Systems","level":4,"line_start":311,"line_end":321,"anchor":null},
-        {"header":"5.2 Standing Effects at First Certification","level":4,"line_start":322,"line_end":332,"anchor":null},
-        {"header":"5.3 Standing Effects for Sentients and Institutions","level":4,"line_start":333,"line_end":365,"anchor":null},
-        {"header":"5.4 Operational Constraints","level":4,"line_start":366,"line_end":373,"anchor":null},
-        {"header":"5.5 Finding Profiles","level":4,"line_start":374,"line_end":383,"anchor":null},
-        {"header":"5.6 Review for Anti-Constitutional Misconduct","level":4,"line_start":384,"line_end":394,"anchor":null}
+        {"header":"5. Non-Compliance Findings, Violation Findings, and Standing","level":3,"line_start":275,"line_end":399,"anchor":"#5-non-compliance-findings-violation-findings-and-standing"},
+        {"header":"5.1 Standing Effects for Already-Certified Systems","level":4,"line_start":316,"line_end":326,"anchor":null},
+        {"header":"5.2 Standing Effects at First Certification","level":4,"line_start":327,"line_end":337,"anchor":null},
+        {"header":"5.3 Standing Effects for Sentients and Institutions","level":4,"line_start":338,"line_end":370,"anchor":null},
+        {"header":"5.4 Operational Constraints","level":4,"line_start":371,"line_end":378,"anchor":null},
+        {"header":"5.5 Finding Profiles","level":4,"line_start":379,"line_end":388,"anchor":null},
+        {"header":"5.6 Review for Anti-Constitutional Misconduct","level":4,"line_start":389,"line_end":399,"anchor":null}
       ]
     },
     "subcore_03.030_burden_traceability_verification.md": {

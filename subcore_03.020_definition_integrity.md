@@ -306,7 +306,12 @@ A **non-compliance** finding under this Subcore, or under an invoked **Chapter T
 - **Question 2 — how bad it was:** [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures the violation finding on the Violation Axis and assigns its slot from verified impact.
 - **Question 3 — what follows:** [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the measured violation finding, and remedy, correction, and locks follow under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
 
-Who carries a violation Standing Record, and who opens and keeps it, depends on who is being assessed, on whether the system is already certified, and on the [System Charter or Institutional Charter](core_05.000_charters.md#chapter-five-system-and-institutional-charters) that covers it. **Sections 5.1** to **5.3** set those cases; **section 5.4** covers the operating rules in the joint implementation corpus, **section 5.5** finding profiles, and **section 5.6** review for anti-constitutional misconduct.
+Who carries a violation Standing Record, and who opens and keeps it, depends on who is being assessed, on whether the system is already certified, and on the [System Charter or Institutional Charter](core_05.000_charters.md#chapter-five-system-and-institutional-charters) that covers it. The subsections cover:
+
+- **sections 5.1 to 5.3:** those cases, for already-certified systems, systems at first certification, and sentients and institutions;
+- **section 5.4:** the operating rules in the joint implementation corpus;
+- **section 5.5:** finding profiles; and
+- **section 5.6:** review for anti-constitutional misconduct.
 
 #### 5.1 Standing Effects for Already-Certified Systems
 
