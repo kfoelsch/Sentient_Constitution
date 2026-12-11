@@ -624,6 +624,15 @@
         "CF-16.445"
       ],
       "why": "Subcore files have no Core home of their own; the forum corpus sets the performance, backlog, and publication-timeliness requirements that put this leg into practice."
+    },
+    {
+      "file": "subcore_03.080_band_integrative.md",
+      "heading": "Incentive Alignment",
+      "owners": [
+        "CS-20.305",
+        "CI-4.215"
+      ],
+      "why": "The systems and institutions corpora set the operational expectations for incentive-scaled governance and institutional incentive integrity that put this definition into practice."
     }
   ]
 }
