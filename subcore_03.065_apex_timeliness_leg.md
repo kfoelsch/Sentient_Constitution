@@ -96,7 +96,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
 <a id="timeliness-constitutional-m"></a>
 <a id="timeliness-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Timeliness measurement family](#measuring-timeliness) — *Are disputes, corrections, and repairs resolved while remedy still matters?* The family says what to measure. Each definition it links to says how to measure it, and the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition) maps those definitions.
+  - **Primary measure:** [Timeliness measurement family](#measuring-timeliness) — *Are disputes, corrections, and repairs resolved in time for the remedy to help?* The family says what to measure. Each definition it links to says how to measure it, and the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition) maps those definitions.
   - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake). Ask whether problems actually move in time to protect the sentients involved, not whether a dashboard shows throughput.
 <a id="timeliness-constitutional-c"></a>
 - **What must hold**
@@ -143,7 +143,7 @@ Subcore 3-I is the home of the Timeliness measurement family. [Preamble §2 Meas
 
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
-| Timely resolution | Are disputes resolved while remedy still matters? | Prevents delay from hollowing rights |
+| Timely resolution | Are disputes resolved in time for the remedy to help? | Prevents delay from hollowing rights |
 | Detection and repair | Are problems found and fixed while fixing them still matters? | Tests the [Primary failure](#timeliness-constitutional-c) of this leg through [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and [Stewardship Defect](subcore_03.075_band_continuity.md#stewardship-defect) |
 | Anti-delay and resolution-pathway discipline | Do incentives and structures avoid designed backlog, capture, and hollow deadlines? | Detects delay regimes and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) |
 
