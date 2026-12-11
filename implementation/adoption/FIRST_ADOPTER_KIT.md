@@ -120,7 +120,7 @@ Fill this block **before** claiming an adoption document. If any “cannot bind�
 | Systems the adopter actually has authority to bind | Non-consenting sentients, third parties, or “the internet” |
 | A mutual cooperation protocol **only if** that protocol is in scope **and** the adopter can bind it | Other parties’ self-application declarations |
 | Obligations the adopter takes on for itself under the pinned edition | A later unadopted corpus edit ([Chapter Twenty-Four §4](../../core_24.000_incorporation.md#4-safeguards) no silent drift) |
-| How the adopter holds and discloses core personal data about sentients (the onward-transfer rule in [Subcore 4-A §6.0 Access-posture bands](../../subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
+| How the adopter holds and discloses Type I personal data about sentients (the onward-transfer rule in [Subcore 4-A §6.6 Onward transfer of Type I personal data](../../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
 
 Partial adoption may not wipe the [Chapter Twenty-One](../../core_21.000_non_regression.md#3-non-regression-floor) non-regression floor. Incorporation and partial adoption must not shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears.
 
@@ -177,12 +177,12 @@ Article I-D is in scope; core does not pick the number):
 Chapter Twenty-One non-regression: partial adoption does not wipe the floor.
   [ ] acknowledged
 
-Core personal data held at adoption (onward-transfer rule in CS-4.305
-Access-posture bands §5.0; core text controls; the wind-down lines are kit
+Type I personal data held at adoption (onward-transfer rule in Subcore 4-A
+Access-posture bands §6.6; core text controls; the wind-down lines are kit
 practice, not a core requirement):
   kinds held (contact and location, identifiers, purchase and activity
   histories, inferences and segments), or "none":
-  any held to sell, disclose onward, or compile for others? yes / no
+  any held for sale, resale, or brokerage? yes / no
   inherited from a predecessor or a business sale? yes / no
   if either is yes: wind-down date, notice to the sentients affected,
   purge or return:
@@ -257,7 +257,7 @@ non-adopters. See Chapter Twenty-Four §5 and Chapter Twenty-Three §7.
 1. **Operations-guide.** We will use this pinned edition as the owner / conflict / logging framework for our cooperation. We will sit the fitness screen. We will not invent a parallel stack.
 2. **Own-conduct.** Each records a dated, edition-pinned self-application declaration (item 16) if the fitness finding is Yes or Mixed.
 3. **Adoption.** Only a body that can bind the relevant systems records a Chapter Twenty-Two adoption document. If we cannot bind those systems, we hand off to whoever can (item 17) and do not claim enforceability.
-4. **Data about sentients.** We keep our own holding and disclosure of core personal data within the onward-transfer rule. We do not claim to stop others from compiling data about our members. We tell members that the dependable protection is keeping a public contact point apart from private ones.
+4. **Data about sentients.** We keep our own holding and disclosure of Type I personal data within the onward-transfer rule. We do not claim to stop others from compiling data about our members. We tell members that the dependable protection is keeping a public contact point apart from private ones.
 
 ---
 

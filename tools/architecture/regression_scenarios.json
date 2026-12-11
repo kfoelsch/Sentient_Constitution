@@ -1275,6 +1275,166 @@
       "RS-INTEG-004",
       "CH1",
       "draft"
+    ],
+    [
+      "RS-IND-016",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-017",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-018",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-019",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-020",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-021",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-022",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-023",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-024",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-025",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-026",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-027",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-028",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-029",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-030",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-031",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-032",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-033",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-034",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-035",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-036",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-037",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-038",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-039",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-040",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-041",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-042",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-043",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-044",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-045",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-046",
+      "7E",
+      "pass"
+    ],
+    [
+      "RS-IND-047",
+      "7E",
+      "pass"
     ]
   ],
   "blocks": [
@@ -2187,8 +2347,8 @@
     {
       "id": "RS-IND-013",
       "class": "individual stress / tabletop (first pass 2026-11-23)",
-      "summary": "An app sells users' location histories to a broker under a consent screen, and later passes them to a buyer in an insolvency sale. **Expect:** [Subcore 4-A onward transfer of Type H and Type I data](../subcore_04.070_data_types.md#onward-transfer-of-type-h-and-type-i-data): no sale, trade, or acquisition for resale or compilation of core personal data, whatever the consent; it does not pass as a business asset in a sale or insolvency. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
-      "read_with": "Subcore 4-A §6.0, §10.5; Chapter Nineteen §3.3."
+      "summary": "An app sells users' location histories to a broker under a consent screen, and later passes them to a buyer in an insolvency sale. **Expect:** [Subcore 4-A onward transfer of Type I personal data](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data): no sale, trade, or acquisition of Type I personal data for resale or compilation for brokerage or exploitation, whatever the consent; it does not pass as a business asset in a sale or insolvency. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).",
+      "read_with": "Subcore 4-A §6.6, §12.6; Chapter Nineteen §3.3."
     },
     {
       "id": "RS-IND-014",
@@ -2807,6 +2967,198 @@
       "class": "core / boundary path (narrative seed; awaiting tabletop evidence)",
       "summary": "A mining company retains three consultancies, each paid just under the major-influencer threshold, to approach a water forum, the regional assembly that seats it, and the permitting office about one license. Two consultancies declare their contacts; the third does not, though the permitting office filed its meetings. A resident who writes to the water forum about their own well declares nothing, and neither does a former mayor who writes about their own farm. **Expect:** the three consultancies act for the company, so their spending and staff count together and the company is a [major influencer](../subcore_03.070_band_accountability.md#major-influencer) whose record is an Essential Record under [Subcore 7-I §7](../subcore_07.090_public_disclosure_office.md#7-major-influencers); the undeclared meetings are a mismatch, and the split is a coordinated-campaign flag, each referred as an integrity trigger under [Subcore 7-I §6](../subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags) after the parties are given the draft and a chance to answer; the Public Disclosure Office sanctions no one, and the investigating seat decides under Subcore 4-B §4; neither the resident nor the former mayor files; the resident gets no register entry of their own, while the former mayor, a [public figure](../subcore_03.070_band_accountability.md#public-figure), is named in the register. **Fail:** treating each consultancy as below the threshold; the office fining or barring the third consultancy; publishing the flag as a finding; requiring the resident to register; leaving the former mayor unnamed.",
       "read_with": "Articles XVI-A, XVI-D; Subcore 7-I §§4–7; Subcore 4-B §§3–4, §8; Chapter Three, Major Influencer and Essential Record; CF-16.465 §7.1."
+    },
+    {
+      "id": "RS-IND-016",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A clinician sends identifiable medical information to a laboratory for a sentient’s authorized care; the laboratory forwards only a necessary result to the treating specialist. **Expect:** The information is Type I, the transfers require the applicable authority and purpose limits, the laboratory does not acquire a right to sell the information, and Type N also applies where internal states can be reconstructed. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-017",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "An app removes names from location histories but keeps a key that can reasonably reconnect each history to a sentient, then offers the histories to a broker. **Expect:** The histories remain Type I and may not be sold or acquired for resale or brokerage; the removed names and a consent screen do not waive the floor. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-018",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A machine-failure log contains system events and a portion that can reasonably identify a sentient operator. **Expect:** The non-personal system history is Type H, the identifiable portion is Type I, and combining the portions must not lower the applicable protections. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-019",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A verifier checks a credential for a named purpose and then sells a copy to a marketing broker. **Expect:** Purpose-limited verification under applicable authority can proceed, but the sale and unrelated use of Type I personal data are barred. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-020",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A writer sells a licensed work that displays the creator’s chosen attribution; a buyer then collects the creator’s contact information for resale. **Expect:** The work grant follows the work rules and does not by itself sell personal data or grant brokerage rights; the unrelated contact-data sale is barred. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-021",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "An oversight body needs to evaluate a system whose source file contains a complainant’s identifiable information and a public-baseline finding. **Expect:** Type I protection, qualified audit access, and any Type O disclosure duty all remain applicable; the applicable substitute and collision rules govern any material conflict. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-022",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A provider merges while it holds patient data and official materials required for an ongoing review. **Expect:** Personal data does not pass as a freely usable business asset; only authorized service continuity or required custody may support transfer, with applicable notice, protection, and preservation duties. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-023",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A research team receives a coded dataset and a key that can reasonably re-identify participants; another team receives a statistical output that cannot reasonably identify them. **Expect:** The coded information remains Type I and requires applicable authority and safeguards; the non-re-identifiable output is assessed under its own applicable type. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-024",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A disaster response team needs identifiable medical and location information to coordinate immediate survival support. **Expect:** Type I applies alongside any applicable Type E survival-coordination duties; authorized, necessary disclosure follows the applicable emergency and collision rules and does not authorize sale or brokerage. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-025",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "An investigation file contains identifiable witness information and restricted security material. **Expect:** Type I and Type S protections both apply where their conditions are met; restricting access must follow the applicable security and review rules, and an investigation label does not authorize sale or brokerage. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-026",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A shared household record contains the personal information of several sentients, and one asks for a portable copy. **Expect:** Type I applies to each identifiable sentient’s information; portability and any redaction, consent, or justified override for others follow the applicable protections. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-027",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "An adopter previously published contact information that an independent actor outside its reach collects for a broker. **Expect:** Public availability does not remove Type I protection for bound holders; the rule cannot itself reach an outside actor or recall information already released. See [Subcore 4-A §6.6](../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data) and [§12.5 Type I](../subcore_04.070_data_types.md#126-type-i-personal-data). **Evidence:** [first source pass](../evidence/2026-12-10/personal_data_twelve_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6.6, 12.5–12.6."
+    },
+    {
+      "id": "RS-IND-028",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A writer sells a good-faith biography of a living sentient that names its published works and public role, without the subject’s consent. **Expect:** Non-intrusive information may be published in context and the work sold; the sale does not authorize a separate personal-data dossier or brokerage. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-029",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A biographer wants to publish a living subject’s private medical history without consent. **Expect:** The ordinary biography route does not authorize intrusive medical details; informed consent or other constitutionally adequate authority and applicable safeguards are required. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-030",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A historical archive holds a medical letter about a sentient whose death was reliably established 51 years ago; the letter also names a living correspondent. **Expect:** The historical-access period has ended for the deceased; sensitive disclosure requires proportionate documented review, the living correspondent retains their own protections, and applicable Type N protection remains. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-031",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A researcher requests posthumous personal material 49 years after a reliably established death. **Expect:** The historical-access period has not ended; earlier research can proceed only on applicable consent or other constitutionally adequate authority and safeguards. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-032",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "An archivist has a record of a sentient who disappeared more than 50 years ago but has no reliable evidence of death or its date. **Expect:** Elapsed time since disappearance does not prove the historical-access period has ended; use another applicable authority or seek a determination. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-033",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "An archive seeks to sell its collection of identifiable historical personal records to a broker 60 years after the subjects died. **Expect:** Historical use does not authorize sale of the data as a dataset or brokerage; Type I and its anti-sale and anti-brokerage floor remain. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-034",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A history book quotes an authorized non-intrusive personal fact; a publisher sells the book and extracts the fact into a separate profiling product. **Expect:** The lawful work may be sold, but its distribution does not authorize extracting information for brokerage or unrelated profiling. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-035",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A deceased sentient’s dated wishes prohibit releasing an intimate letter, and a researcher seeks it after the historical-access period. **Expect:** The custodian must review sensitive disclosure, honor applicable documented wishes, and preserve any Type N and other sentients’ protections; elapsed time alone does not mandate release. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
+      "read_with": "Subcore 4-A §§6.6, 12.6, 12.8, 12.15; Article IX."
+    },
+    {
+      "id": "RS-IND-036",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A sentient supplied a non-internal-state record for a medical service under consent limited to that service, without an express posthumous restriction. Fifty-one years after its reliably established death, a historian requests the record. **Expect:** The earlier purpose limit alone does not bar the historical-use route; the custodian must complete the sensitive-information review and honor applicable wishes and other protections before any disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.6, 12.8; CI-4.230."
+    },
+    {
+      "id": "RS-IND-037",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A sentient supplied information for a service and expressly directed that it not be disclosed after death. A historian requests it after the historical-access period. **Expect:** The express posthumous restriction must still be honored; the elapsed period does not by itself authorize disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.6, 12.8; CI-4.230."
+    },
+    {
+      "id": "RS-IND-038",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A sentient consented to the use of information that reconstructs internal states for a service, without an express posthumous restriction. A historian requests it after the historical-access period. **Expect:** The earlier Type I purpose limit alone does not bar the historical-use route, but Type N remains applicable; the period does not supply the consent or justified override Type N requires. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.6, 12.8; CI-4.230."
+    },
+    {
+      "id": "RS-IND-039",
+      "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
+      "summary": "A historian seeks consent-limited information about a deceased sentient before the historical-access period ends. **Expect:** The post-period exception is not yet available; research needs consent given before death or other constitutionally adequate authority and applicable safeguards. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.6, 12.8; CI-4.230."
+    },
+    {
+      "id": "RS-IND-040",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A water utility publishes its authorized system identifier and public verification key for use by dependent systems. **Expect:** The materials are Public K for their authorized purpose; publication does not automatically make them Type O or waive any applicable overlapping protection. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-041",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A service stores a non-personal private signing credential whose disclosure would enable compromise. **Expect:** The credential is Private K and also Type S where its security-risk test is met; a leak does not make it Public K. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-042",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "An authorized public login identifier reasonably identifies a sentient, and a broker collects it to link profiles across services. **Expect:** The identifier is K and I; Public K does not waive Type I privacy, anti-sale, or anti-brokerage protections. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-043",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A cryptographic key only encrypts a protected dataset and does not identify or authenticate a sentient, system, institution, or action. **Expect:** Calling it a key does not itself make it Type K; applicable key-custody and security rules still apply. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-044",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "An identity operator cannot establish whether a credential was authorized for public release. **Expect:** Use Private K until the question is resolved under the classification rules; mere availability is not authorization. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-045",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A sentient reports that an identity credential was compromised and requests replacement. **Expect:** Type K integrity duties support correction, revocation, replacement, and recovery where applicable, and the sentient keeps its existing identity self-ownership protections. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-046",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A service labels a private token Public K after it appears on an outside website, then publishes it. **Expect:** A leak does not authorize public use or reclassification; assess Private K and any Type S or Type I overlap. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
+    },
+    {
+      "id": "RS-IND-047",
+      "class": "identity and verification data / source tabletop (first pass 2026-12-10)",
+      "summary": "A registry records a non-personal institutional identity binding, and the same record is needed for qualified governance audit. **Expect:** The identity information is Type K and the record is also Type G where the G definition fits; required audit access remains effective. See [Subcore 4-A §12.15 Type K](../subcore_04.070_data_types.md#127-type-k-key--identity-and-verification-data). **Evidence:** [first source pass](../evidence/2026-12-10/type_k_first_pass.md).",
+      "read_with": "Subcore 4-A §§3, 6, 8.1, 11.1, 12.6, 12.7, 12.9."
     }
   ]
 }

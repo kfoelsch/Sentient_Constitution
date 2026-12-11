@@ -16,7 +16,7 @@ What counts as one reference:
   VII-B**" counts as one cite);
 - a Chapter or Subcore section cite (Chapter Two §7.1, Subcore 10-D §3.2, Subcore 8-A); a
   subcore file's bare cite of itself ("Subcore 4-B is the owner of ...") is not counted;
-- a corpus implementation ID (CI-4.240, CS-8.305, CJS-3.140, CF-16.415);
+- a corpus implementation ID (CI-4.240, CS-8.305, CJS-3.140, CF-16.415), including its section number where present; distinct sections of one ID count separately;
 - a Markdown link to a corpus file or anchor whose text is a cite or an italic or bold
   title (the link counts once, whatever cite its text holds). A plain glossary link on a
   word in running text ("[wellbeing](...)") is not a cross-reference, and links to outside
@@ -100,7 +100,7 @@ _NUMWORD = (
 _SECTION = re.compile(
     rf"\b(?:Chapter\s+{_NUMWORD}\s*§\s*\d+(?:\.\d+)*|Subcore\s+\d+-[A-Z](?:\s*§\s*\d+(?:\.\d+)*)?|§\s*\d+(?:\.\d+)+)"
 )
-_CORPUS_ID = re.compile(r"\b(?:CI|CS|CJS|CF)-\d+\.\d+\b")
+_CORPUS_ID = re.compile(r"\b(?:CI|CS|CJS|CF)-\d+\.\d+\b(?:\s*(?:\*{1,2})?\s*§\s*\d+(?:\.\d+)*)?")
 # Link text that cites a part of the corpus: an Article, Chapter, Subcore, section sign,
 # corpus ID, or a title in italics or bold (a Chapter Three definition or section title).
 _CITE_TEXT = re.compile(r"\bArticles?\b|\bChapter\b|\bSubcore\b|§|\b(?:CI|CS|CJS|CF)-\d|^\s*\*")
@@ -178,7 +178,7 @@ def sentence_refs(sentence: str, own: str = "") -> list[str]:
         return " ⟨ref⟩ "
 
     rest = _LINK.sub(link, sentence)
-    for pattern in (_ARTICLE, _SECTION, _CORPUS_ID):
+    for pattern in (_ARTICLE, _CORPUS_ID, _SECTION):
         for match in pattern.finditer(rest):
             add(match.group(0))
         rest = pattern.sub(" ⟨ref⟩ ", rest)

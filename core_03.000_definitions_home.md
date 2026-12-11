@@ -100,7 +100,7 @@ Independent and Semi-independent definitions do not require joint satisfaction w
 #### 3.1 Invocation, Satisfaction, and Compliance
 *In plain terms: when an independent definition applies, it must be invoked, traced, and met in full — no picking the convenient pieces.*
 
-This subsection has six parts:
+This subsection has five parts:
 
 - [§3.1.1 Required Invocation](#311-required-invocation);
 - [§3.1.2 Traceability of Invoked Definitions](#312-traceability-of-invoked-definitions);

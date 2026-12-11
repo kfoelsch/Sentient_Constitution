@@ -647,12 +647,15 @@ flowchart TB
             direction LR
             E["Type E<br/><br/>Environmental, emergency,<br/>and survival-coordination data"]
             O["Type O<br/><br/>Public oversight baseline<br/>disclosure data"]
+            KP["Public K<br/><br/>Authorized public identity<br/>and verification information"]
             G["Type G<br/><br/>Governance and operational source data<br/>Audit-accessible; not public by default"]
         end
         subgraph TypeRow2["Restricted or protected by default"]
             direction LR
-            H["Type H<br/><br/>Historical, relational,<br/>transactional, and participation data"]
-            I["Type I<br/><br/>Identity and attribution data"]
+            F["Type F<br/><br/>Confidential business and<br/>functional information"]
+            H["Type H<br/><br/>Non-personal system<br/>and operational history"]
+            I["Type I<br/><br/>Personal data about an<br/>identifiable sentient"]
+            KV["Private K<br/><br/>Restricted identity and<br/>authentication information"]
             S["Type S<br/><br/>Safety, security, and restricted<br/>investigation data; time-bound"]
             N["Type N<br/><br/>Neurocognitive and internal data<br/>Non-accessible by default"]
         end
@@ -676,7 +679,10 @@ flowchart TB
     style R fill:#1e293b,stroke:#2563eb,color:#ffffff
     style E fill:#1e293b,stroke:#64748b,color:#ffffff
     style O fill:#1e293b,stroke:#64748b,color:#ffffff
+    style KP fill:#1e293b,stroke:#64748b,color:#ffffff
+    style KV fill:#1e293b,stroke:#64748b,color:#ffffff
     style G fill:#1e293b,stroke:#64748b,color:#ffffff
+    style F fill:#1e293b,stroke:#64748b,color:#ffffff
     style H fill:#1e293b,stroke:#64748b,color:#ffffff
     style I fill:#1e293b,stroke:#64748b,color:#ffffff
     style S fill:#1e293b,stroke:#64748b,color:#ffffff
@@ -689,6 +695,7 @@ flowchart TB
 
 - Subcore 4-A assigns a type by functional content and handling need, not by label, file format, or pipeline stage.
 - When data is linked, transformed, aggregated, or reconstructed into a more sensitive type, the more protective requirements apply.
+- Type K covers identity and verification information for sentients, systems, and institutions. Public K and Private K use different access bands; other applicable protections continue.
 - Type O is the public oversight baseline. It may be a lawful public substitute drawn from Type G, Type E, or another restricted source; that does not change the underlying source type.
 - Type Y and Type W cover works sentients create. A work is Type Y while private or shared and Type W once its creator makes it public. Either way the creator stays in control, and a public work is still deleted on the creator's request. Public availability does not make a work Type O.
 - Type U and Type T cover works under a commercial grant. Type U is a license to one named party that cannot be passed on and returns to the creator when it ends. Type T is a sale of the commercial rights that the buyer may resell, limited to the term in Article XXIII-E or XXIII-F. Under both, the creator keeps credit, control of their identity, likeness, and inner life, and the choice about training use. Only works can be licensed or sold this way, never personal records or identity data.

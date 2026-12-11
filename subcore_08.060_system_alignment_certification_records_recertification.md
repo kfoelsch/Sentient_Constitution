@@ -242,7 +242,7 @@ This section applies [Transparency](subcore_03.085_band_oversight.md#transparenc
   - certification conditions;
   - outcomes; and
   - reliance limits;
-- A System Certification Record is **Type O** certification data for every system class. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §10.3 Type O](subcore_04.070_data_types.md#103-type-o-open-public-oversight-baseline-disclosure-data);
+- A System Certification Record is **Type O** certification data for every system class. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §12.3 Type O](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data);
 - Limits on disclosure justified by safety or security are permitted only where they are consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) and Chapter Two disclosure constraints;
 - Volume, formatting, or technical obscurity must not stand in for decision-relevant clarity; and
 - The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](subcore_03.085_band_oversight.md#transparency) and Public Oversight Baseline Disclosure, and implemented as **Type O** data under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, read with **CJS-3.110 §4** (*transparency levels and audit-access terms*).
@@ -281,7 +281,7 @@ This section applies [Transparency](subcore_03.085_band_oversight.md#transparenc
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*reopened forum supervision*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- Read with: **[Subcore 4-A §6.2](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*).
+- Read with: **[Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*).
 - Subsections:
   - [§4.1](#41-recertification-schedule-and-the-new-system-certification-record) (*recertification schedule and the new System Certification Record*);
   - [§4.2](#42-reopening-triggers) (*reopening triggers*);
@@ -340,7 +340,7 @@ The completed System Certification Record stays as it stood ([§3 System Certifi
 
 #### 4.2 Reopening Triggers
 
-*In plain terms: a certification can reopen early, before its next scheduled date, when something material changes or goes wrong, such as concealed behavior, growing dependency, new risk, or a credible challenge.*
+*In plain terms: a certification can reopen early, before its next scheduled date, when something material changes or goes wrong, such as verified non-compliance, concealed behavior, growing dependency, new risk, or a credible challenge.*
 
 Review reopens under Chapter Sixteen and incorporated system implementation duties when any of the following is material:
 
@@ -349,6 +349,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
   - dependency growth, including growing reliance on the system and growing extraction from shared foundations, and including concentration past a threshold an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (the step-up does not wait for a threshold: [Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
   - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
 - **Something observed or reported:**
+  - verified non-compliance under Subcores 3-A to 3-C on the certified scope, which reopens review on its own ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation));
   - concealed behavior;
   - new risk;
   - incident history;
@@ -357,7 +358,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
   - an ecological objection.
 - **Classification and data-type misalignment:**
   - system-class misalignment, or overdue reassessment, under **[Subcore 8-A §3 Criticality, Concentration, Temporal, and Adversarial Factors](subcore_08.010_system_classification.md#3-criticality-concentration-temporal-and-adversarial-factors)**, specifically its [Subcore 8-A §3.5 reclassification requirement](subcore_08.010_system_classification.md#35-reclassification-requirement);
-  - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-A §6 Cross-Domain Governance Principles](subcore_04.070_data_types.md#6-cross-domain-governance-principles)**, specifically its [Subcore 4-A §6.2 reclassification and lifecycle governance](subcore_04.070_data_types.md#62-reclassification-and-lifecycle-governance);
+  - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-A §8 Cross-Domain Governance Principles](subcore_04.070_data_types.md#8-cross-domain-governance-principles)**, specifically its [Subcore 4-A §8.1 reclassification and lifecycle governance](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance);
   - classification misalignment.
 - **System Charter and operator governance:**
   - a [System Charter](subcore_03.075_band_continuity.md#system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;

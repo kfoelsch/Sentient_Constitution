@@ -16,9 +16,10 @@ code, HTML comments, and ``<details>`` (Trace) blocks. It is flagged when
 * the body adds at most ``MAX_EXTRA`` content word the label lacks, and
 * the whole body is at most ``MAX_BODY_WORDS`` words.
 
-Out of scope, to keep false positives low: bodies that open with ``—`` or
-``(`` or contain ``§`` (cross-reference rows and pointers), and bodies that
-end with ``:`` (a lead-in to a nested list, which carries the content).
+Section-link-only rows are also flagged when the linked section title contains
+all the label’s content words, including parenthesized links and list lead-ins.
+Other cross-reference rows, explanatory pointers, and lead-ins remain outside
+the ordinary body comparison.
 
 Rule ID: MD-LABEL-ECHO-01 (blocking; part of ``make regression``; ``--advisory`` reports without failing).
 """
@@ -48,6 +49,9 @@ DETAILS_OPEN_RE = re.compile(r"<details\b", re.I)
 DETAILS_CLOSE_RE = re.compile(r"</details>", re.I)
 ITEM_RE = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s+\*\*(?P<label>[^*]+?)\*\*(?P<body>.*)$")
 LINK_RE = re.compile(r"\[([^\]]*)\]\([^)]*\)")
+SECTION_LINK_ONLY_RE = re.compile(
+    r"^\s*(?:\(\s*)?\[(?P<title>§[^\]]+)\]\([^)]+\)(?:\s*\))?\s*[:.;]?\s*$"
+)
 WORD_RE = re.compile(r"[a-z][a-z'-]*")
 
 STOPWORDS = frozenset(
@@ -102,6 +106,15 @@ def clean_body(body: str) -> str:
     return body.strip().lstrip(":. ").strip()
 
 
+def section_link_echoes(label: str, body: str) -> bool:
+    """A bare section link already supplies a title; preserve explanatory text."""
+    match = SECTION_LINK_ONLY_RE.fullmatch(body)
+    if not match:
+        return False
+    label_tokens = set(content_tokens(label))
+    return bool(label_tokens) and label_tokens <= set(content_tokens(match.group("title")))
+
+
 def echoes(label: str, body: str) -> bool:
     if not label or not body:
         return False
@@ -146,7 +159,7 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
             continue
         label = clean_label(match.group("label"))
         body = clean_body(match.group("body"))
-        if echoes(label, body):
+        if section_link_echoes(label, body) or echoes(label, body):
             findings.append(Finding(rel_path, idx, label, plain(body)))
     return findings
 

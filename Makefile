@@ -637,6 +637,13 @@ structure-density-audit:
 structure-density-audit-test:
 	$(PYTHON) tools/test_structure_density_audit.py
 
+# LONG-LIST-01 scans the full corpus; LONG_LIST_FOCUS makes findings in one file fail.
+long-bullet-list-audit:
+	$(PYTHON) tools/find_long_bullet_lists.py --root . --audit
+
+long-bullet-list-audit-test:
+	$(PYTHON) tools/test_find_long_bullet_lists.py
+
 # SPELLING-US-01: a British spelling that a sweep removed ("licence") fails; older British spellings are counted and do not fail.
 spelling-us-audit:
 	$(PYTHON) tools/spelling_us_audit.py --root .
@@ -681,6 +688,12 @@ article-cite-gloss-audit:
 
 article-cite-gloss-audit-test:
 	$(PYTHON) tools/test_apply_article_cite_gloss.py
+
+data-type-description-audit:
+	$(PYTHON) tools/data_type_description_audit.py --root .
+
+data-type-description-audit-test:
+	$(PYTHON) tools/test_data_type_description_audit.py
 
 system-class-term-audit:
 	$(PYTHON) tools/apply_system_class_term.py --root . --check
@@ -862,6 +875,8 @@ regression:
 		reference-density-audit-test \
 		structure-density-audit \
 		structure-density-audit-test \
+		long-bullet-list-audit \
+		long-bullet-list-audit-test \
 		spelling-us-audit \
 		spelling-us-audit-test \
 		scope-qualified-audit \
@@ -875,6 +890,8 @@ regression:
 		article-cite-gloss-audit \
 		article-cite-gloss-audit-test \
 		system-class-term-audit-test \
+		data-type-description-audit \
+		data-type-description-audit-test \
 		heading-echo-topic-audit \
 		heading-echo-topic-audit-test \
 		heading-runin-echo-audit \
@@ -1173,3 +1190,5 @@ ai-corpus-help:
 	@echo "  3. Commit both source and ai_corpus/ together"
 	@echo "  4. Never edit ai_corpus/ files directly"
 	@echo "  5. make regression includes ai-manifest-validate"
+
+.PHONY: long-bullet-list-audit long-bullet-list-audit-test

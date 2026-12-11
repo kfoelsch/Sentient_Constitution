@@ -4140,7 +4140,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance); [Subcore 3-B §5 — Non-Compliance Finding Profiles](subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B §5).
+- Upstream: [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance); [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) (S3-B §5).
 - Downstream: [CJS-3.105 §1 Constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map); [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer) — governance-layer routing for profile **layer** codes.
 

@@ -436,9 +436,9 @@ The fifth limit works on one act of an Institution, exercising new material auth
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how this section is laid out</span></strong></summary>
 
-- [§5.1 What a System Charter States](#51-what-a-system-charter-states) lists the twelve items.
+- [§5.1 What a System Charter States](#51-what-a-system-charter-states) lists the required items, including the system-specific data types record pointer.
 - [§5.2 Charter Pointers](#52-charter-pointers) says that a System Charter or Institutional Charter may refer to another published document instead of copying its text, and what makes that reference valid.
-- [§5.3 What an Institutional Charter Adds](#53-what-an-institutional-charter-adds) covers what an Institutional Charter holds beyond the twelve items: the System Charters of the Systems the Institution runs, and why it runs them.
+- [§5.3 What an Institutional Charter Adds](#53-what-an-institutional-charter-adds) covers what an Institutional Charter holds beyond its own required items: the System Charters of the Systems the Institution runs, and why it runs them.
 - [§5.4 Acts That Need a Practice License or Practice Clearance](#54-acts-that-need-a-practice-license-or-practice-clearance) says that a System Charter or Institutional Charter may claim such an act only if every sentient who performs it holds the license or clearance, or works as a learner under a supervisor who does. Until then, the act is listed as out of scope (item 4 in [§5.1 What a System Charter States](#51-what-a-system-charter-states)).
 - [§5.5 Scaling](#55-scaling) says what changes with class.
 
@@ -503,6 +503,8 @@ A System Charter states, in plain language that affected sentients and auditors 
     - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct, and it does not stop the Chartered Party from forming or publishing.
     - **In place before operations:** an Institution has its plan in place before it begins to exercise material authority over others, and in Class A, B, or C waits for a finding of readiness. A plan found missing or not reasonable, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed is grounds for dissolution ([Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)).
 
+13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer) to its current [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
+
 <a id="52-charter-pointers"></a>
 #### 5.2 Charter Pointers
 
@@ -511,7 +513,7 @@ A System Charter or Institutional Charter may point to another published documen
 <a id="53-what-an-institutional-charter-adds"></a>
 #### 5.3 What an Institutional Charter Adds
 
-An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter States](#51-what-a-system-charter-states) for the Institution itself, and also holds:
+An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter States](#51-what-a-system-charter-states) for the Institution itself. Item 13 applies to each covered System Charter, and the Institutional Charter also holds:
 
 - **The System Charters:** Every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a Charter Pointer that resolves to the current published version.
 - **The portfolio rationale:** Why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share. A System with no stated reason is a missing item.

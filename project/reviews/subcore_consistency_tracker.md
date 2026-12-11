@@ -1,0 +1,132 @@
+# Subcore consistency review tracker
+
+Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announcement pass over every `subcore_*` file.
+
+**Standard:** [CONSISTENCY-CHECK-01](../../doc_architecture.md#consistency-check-before-editing-consistency-check-01).
+
+**How it works:** before the custodian edits a file, Claude runs a consistency check on it and reports what works, gaps ranked by importance, and fixes marked either *meaning* (needs the custodian's sign-off) or *wiring/cleanup* (applied after the custodian says go). Claude stays one file ahead.
+
+**What each check covers:**
+1. the finished core (`core_*`): the file's chapter, the Chapter One owner register, and any core text it cites or restates;
+2. its own chapter's subcore files and the rest of the subcore;
+3. the implementation corpora (CJS, CS, CI, CF) that cite it; and
+4. house style: placement block with Upstream/Downstream lines, §1 Purpose, Role, and Scope, plain-terms lines, Trace blocks, canonical anchors.
+
+**Report timing (custodian preference, 2026-12-11):** show the custodian only the report for the file being worked on. The next file is checked ahead, but its report is held until the custodian finishes the current file.
+
+**Statuses:** Not checked · Checked · Custodian editing · Done.
+
+**Order:** numeric (the files are already in dependency order: Chapter Three's mechanics and definitions come first). Adjustments: the five large band files (3-J, 3-K, 3-L, 3-M, 3-N) are checked in cluster-sized chunks with one report each; each Chapter Nine certification file is checked against its Chapter Eight twin. The implementation corpora are a later phase, after the subcore settles.
+
+**Cross-file themes found so far** (good candidates for one theme pass rather than file by file):
+- *Former-chapter residue:* 14 files that were chapters until 2026-11-20 still say "this chapter" and use a **Chapter scope:** label (marked below).
+- *Placement block:* 8 files still have the old placement block without explicit **Upstream:**/**Downstream:** links to their chapter (marked below).
+
+| # | Subcore | File | Status | Notes |
+|---|---|---|---|---|
+| 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
+| 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
+| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Fixes applied 2026-12-11 (moves 1514–1517); custodian reviewing | former chapter: "this chapter" / "Chapter scope" residue |
+| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
+| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
+| 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
+| 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Not checked |  |
+| 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Not checked |  |
+| 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Not checked |  |
+| 10 | 3-J | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Not checked | Large: check in cluster chunks |
+| 11 | 3-K | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Not checked | Large: check in cluster chunks |
+| 12 | 3-L | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
+| 13 | 3-M | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
+| 14 | 3-N | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Not checked | Large: check in cluster chunks |
+| 15 | 3-O | [subcore_03.095_band_performance.md](../../subcore_03.095_band_performance.md) | Not checked |  |
+| 16 | 4-A | [subcore_04.070_data_types.md](../../subcore_04.070_data_types.md) | Checked 2026-12-11 (data type pass, moves 1500–1502) |  |
+| 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Not checked |  |
+| 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Not checked |  |
+| 19 | 6-A | [subcore_06.010_constitutional_lanes.md](../../subcore_06.010_constitutional_lanes.md) | Not checked |  |
+| 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Not checked |  |
+| 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Not checked |  |
+| 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Not checked |  |
+| 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Not checked |  |
+| 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Not checked |  |
+| 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Not checked |  |
+| 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Not checked |  |
+| 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Not checked |  |
+| 28 | 7-I | [subcore_07.090_public_disclosure_office.md](../../subcore_07.090_public_disclosure_office.md) | Not checked |  |
+| 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Not checked |  |
+| 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
+| 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
+| 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Not checked |  |
+| 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
+| 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Not checked |  |
+| 35 | 8-D | [subcore_08.040_system_alignment_certification_forum_process_outcomes.md](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
+| 36 | 8-E | [subcore_08.050_system_certification_record_contents.md](../../subcore_08.050_system_certification_record_contents.md) | Not checked |  |
+| 37 | 8-F | [subcore_08.060_system_alignment_certification_records_recertification.md](../../subcore_08.060_system_alignment_certification_records_recertification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
+| 38 | 9-A | [subcore_09.010_institution_class_evaluation_items.md](../../subcore_09.010_institution_class_evaluation_items.md) | Not checked |  |
+| 39 | 9-B | [subcore_09.020_institutional_alignment_certification_evaluation.md](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | Not checked | Compare with twin 8-B; former chapter: "this chapter" / "Chapter scope" residue |
+| 40 | 9-C | [subcore_09.030_institutional_certification_seats_sequence_readiness.md](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | Not checked |  |
+| 41 | 9-D | [subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | Not checked | Compare with twin 8-D; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 42 | 9-E | [subcore_09.050_new_material_authority_system_reopening.md](../../subcore_09.050_new_material_authority_system_reopening.md) | Not checked |  |
+| 43 | 9-F | [subcore_09.060_institutional_alignment_certification_records_recertification.md](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | Not checked | Compare with twin 8-F; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 44 | 10-A | [subcore_10.010_standing_record_event_types_fields_custody.md](../../subcore_10.010_standing_record_event_types_fields_custody.md) | Not checked |  |
+| 45 | 10-B | [subcore_10.020_standing_assessment.md](../../subcore_10.020_standing_assessment.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 46 | 10-C | [subcore_10.030_route_descriptor_constitutional_input_tables.md](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | Not checked |  |
+| 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 48 | 10-E | [subcore_10.050_integration_record_processing_order.md](../../subcore_10.050_integration_record_processing_order.md) | Not checked |  |
+| 49 | 10-F | [subcore_10.060_standing_integration.md](../../subcore_10.060_standing_integration.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Not checked |  |
+| 51 | 12-A | [subcore_12.010_special_locks.md](../../subcore_12.010_special_locks.md) | Not checked |  |
+| 52 | 12-B | [subcore_12.020_protective_containment_and_stasis.md](../../subcore_12.020_protective_containment_and_stasis.md) | Not checked |  |
+| 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Not checked |  |
+| 54 | 14-A | [subcore_14.010_misconduct_pattern_applications.md](../../subcore_14.010_misconduct_pattern_applications.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
+| 55 | 16-A | [subcore_16.010_forum_intake_default_venue.md](../../subcore_16.010_forum_intake_default_venue.md) | Not checked |  |
+| 56 | 16-B | [subcore_16.020_forum_case_seats_contest_routing.md](../../subcore_16.020_forum_case_seats_contest_routing.md) | Not checked |  |
+| 57 | 18-A | [subcore_18.010_taxation.md](../../subcore_18.010_taxation.md) | Not checked |  |
+| 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Not checked |  |
+| 60 | 19-C | [subcore_19.030_domestic_violence_and_coercive_control.md](../../subcore_19.030_domestic_violence_and_coercive_control.md) | Not checked | placement block lacks Upstream/Downstream lines |
+| 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Not checked | placement block lacks Upstream/Downstream lines |
+| 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Not checked |  |
+| 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Not checked |  |
+| 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Not checked |  |
+| 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Not checked |  |
+| 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Not checked |  |
+| 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Not checked |  |
+| 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Not checked |  |
+
+## Phase 2 (optional): implementation corpora
+
+CJS, CS, CI, and CF files (80), after the subcore pass. Not yet listed file by file.
+
+## Open findings by file
+
+### 3-A Definition structure (checked 2026-12-11)
+
+All recommended fixes applied in move 1503; long lists, topic paragraph, and Implementation line in moves 1504–1505. Left for the 3-B review: the circular ownership of "evasion is non-compliance" (3-B §4 and the Non-Compliance definition in 3-L). Left for the band-file checks: 23 definitions with variant O labels ("In scope — X:", "Protection level:").
+
+### 3-B Definition integrity (checked 2026-12-11)
+
+Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-L (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
+
+Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit (§4 Trace Downstream, §4.1 fake-measures items, §5 Trace Downstream, §5.3 link types); the CJS-3.105 pointer in the §5 Trace Downstream list belongs in an Implementation line.
+
+Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
+
+### 3-C Burden, traceability, verification (checked 2026-12-11; all fixes applied in moves 1514–1515)
+
+Gaps, most important first:
+1. Stale section numbers from the 2026-11-20 insertion of §2 (cleanup, but it decides what the exclusive pathway covers): §3 says the exclusive enforcement pathway and the one pipeline are "sections 1 through 6", which now leaves out §7 *Compliance Evidence Standard*, though §3's own five-step table runs §3–§7; §8 repeats "sections 1 through 6"; §4 says "sections 5 through 6" twice (should take in §7); §1 Role and the reader guidance send readers to "section 7" for the certification relationship, which is §8.
+2. Stale chapter references from the reorganization: reader guidance says Chapter Fourteen owns Standing Records and verified input (it is Chapter Ten and Subcore 10-B; Chapter Fourteen is misconduct); §8 says Subcore 8-B supplies a "verified-input bridge to Chapter Fourteen" and calls 8-B "Chapters Eight through Thirteen"; §8 plain terms says "a free pass around Two through Four" (Subcores 3-A to 3-C); "those chapters", "Chapters Three and 4".
+3. §8 covers only system certification. Institutional certification (Chapter Nine, Subcore 9-B) is not named, and §8 credits Subcore 8-B with "System and Institutional Certification Record duties" (records live in 8-E/8-F and 9-F). Wiring fix: name Chapter Nine alongside Chapter Eight.
+4. §8 is labeled non-operative, yet holds "Readers must not treat…" rules (a certification does not lower the standards, and verified non-compliance can reopen certification). Meaning choice: make those three lines operative, or point to where they bind (Subcore 8-D §4).
+5. Broken Trace links: §7 Upstream "Chapter Three, including its subcore" and §8 "Chapters Three and 4" both link to this file's own §3; §7 labels 3-B §4.5 as "§4.6"; one §7 Read-with item is split across two list items.
+6. Stale Foreseeability labels ("Chapter Three Clustered Definitions (Foreseeability)") in §§5–6 Traces, with a duplicated Read-with line in §5; "Chapter Three Truth/Safety" labels should name Subcores 3-M and 3-K.
+7. Placement block Upstream names Subcores 3-A and 3-B instead of Chapter Three.
+8. Former-chapter residue: "this chapter" (10), "Chapter scope", "The chapter covers/leaves".
+
+Layout: 5 lists flagged by LONG-LIST-01 (§1 Scope, §4 trace-map list, three in §7); the §6 Trace Downstream names CS-4.305 and CS-4.340, which belong in an Implementation widget for §6 (the §6 body duty naming CS-4.305 stays); no buried topic paragraphs found.
+
+What works: the burden sits on the one claiming compliance and matches Chapter Three §5 and the Chapter One register; the five-step table is clear; §6's security limits (least restrictive, time-limited, independently verifiable, non-pretextual) are strong; §7's uncertainty line defers to 3-B §4.5 correctly; scientific-integrity duties for empirical claims are well placed.
+
+### 4-A Data types (checked 2026-12-11)
+
+Fixes applied in moves 1500–1502. No open items from that pass.

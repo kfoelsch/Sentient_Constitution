@@ -112,6 +112,11 @@ def opening_stack(lines: list[str], heading_index: int) -> tuple[list[tuple[int,
             i += 1
             after = i
             continue
+        # An inline Definition line is part of the stack (rule 12 spacer treats it as a stacked widget).
+        if stripped.startswith('<strong><span style="color: #2563eb;">Definition:</span></strong>'):
+            i += 1
+            after = i
+            continue
         if stripped == "<details>":
             end = next((k for k in range(i, len(lines)) if lines[k].strip() == "</details>"), None)
             if end is None:

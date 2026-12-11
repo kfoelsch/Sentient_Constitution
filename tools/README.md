@@ -86,6 +86,8 @@ Chapter Three and CJS-3.105, CJS-3.110, CJS-3.115, CJS-3.120, CJS-3.125, CJS-3.1
 
 `reference_audit.py` builds the **canonical Chapter Four map** from merged `### Article …:` headings in `core_06.0*_rights_part_*.md` (falling back across part files as needed). If a citation fails the audit, fix the citing file or the heading—not the audit script.
 
+`data_type_description_audit.py` (DATA-TYPE-DESCRIPTION-01; `make data-type-description-audit`) scans the binding corpus for retired Type H/I titles and known ambiguous pre-migration mappings of personal data. It also compares recognized exhaustive type-count phrases and immediately following bullet inventories against the Type headings in Subcore 4-A; marked Mermaid `TypeGrid` diagrams in the binding corpus and guides are also checked for every canonical type and named Public/Private subtype. Partial or unmarked lists and diagrams still require contextual review. Its tests cover the old and current descriptions. It is a targeted text check, not a general semantic consistency check; review other type claims when meanings change.
+
 `section_label_anchor_audit.py` checks three things: `§N` (and dotted-only `[4.1]`) link text must match the resolved heading number or a dotted parent/child, and the fragment must exist; related cites must use a current-numbering fragment prefix (`54-` or `5-4-`); numbered ATX siblings in `core_*.md` must not duplicate or skip. Named fragments without a numeric id prefix are not compared to the `§` label. `implementation/` and `evaluation/` sources are out of scope for the cite checks.
 
 `section_cite_name_audit.py` requires a human-readable title on body-prose `§` / `§§` cites (title in the link text, immediately after an unlinked token, or a following capitalized `(*Title*)` gloss). A lowercase note such as `(*remedy and correction*)` describes a cite but does not name it, so put the title in the link text and keep the note after it. Table rows are scanned too: a cite in a table cell needs its title. `section_cite_name_table_baseline.json` can grandfather older table cites (a row edit changes its fingerprint, so the row must then be named; `--write-baseline` rewrites the file and refuses while prose cites are unnamed); it is currently empty. It does not replace `section_label_anchor_audit.py`. `make section-cite-name-audit` uses `--changed-only`; omit the flag for a full binding-corpus scan.
@@ -142,7 +144,7 @@ For **current** article numbers and titles, use `make reference-audit` or read C
 python3 tools/section_migration.py --root . --spec /tmp/section-move.json --report /tmp/section-move-report.json
 ```
 
-A spec lists all part files of the chapter, the top-level section numbers to change, and any blocks to relocate. `start`, `end`, and `before` must each be an exact, unique line; the end line is excluded from the moved block. For example:
+A spec lists all part files of the chapter, the section or subsection numbers to change (the longest matching number takes precedence), and any blocks to relocate. `start`, `end`, and `before` must each be an exact, unique line; the end line is excluded from the moved block. For example:
 
 ```json
 {
@@ -153,8 +155,12 @@ A spec lists all part files of the chapter, the top-level section numbers to cha
 }
 ```
 
-The tool inventories numbered headings and adjacent explicit anchors by source file, rewrites resolvable Markdown links and matching §-prefixed section-number labels, and relocates the specified block. It reports unlinked citations and ranges in chapter files or lines matching `review_pattern`, plus unresolved local links inside moved blocks. Optional `aliases` maps `file#old-anchor` to a new anchor where a heading's adjacent explicit anchor cannot be derived. Translations, translation drafts, archived and dated evidence, and generated indexes are excluded. After reviewing the plan, `--write` applies it only when tracked files are clean.
+A subsection rule may set `heading_level` (3–6) to promote a bold numbered subsection to a Markdown heading. The tool inventories numbered Markdown headings and bold numbered subsection headings, plus explicit anchors separated from them only by blank lines by source file, rewrites resolvable Markdown links and matching §-prefixed section-number labels, and relocates the specified block. It reports unlinked citations and ranges in chapter files or lines matching `review_pattern`, plus unresolved local links inside moved blocks. Optional `aliases` maps `file#old-anchor` to a new anchor where a heading's adjacent explicit anchor cannot be derived. Translations, translation drafts, archived and dated evidence, and generated indexes are excluded. After reviewing the plan, `--write` applies it only when tracked files are clean.
 
 The report is a review queue, not proof of completeness. Check bare numbered link labels, unlinked references, non-Markdown data and tool constants, other anchor aliases, section ranges, Mermaid diagrams, reader maps, and front doors manually; regenerate derived files and run the applicable audits. The section-label audit does not check citation sources under `implementation/` or `evaluation/`. Compare operative text before and after with an appropriate obligation inventory or inverse mapping. Run the focused tool checks with `python3 tools/test_section_migration.py`.
 
 The example spec in `tools/section_migration_specs/chapter_two_2026_11_26.json` records the Chapter Two move against its pre-move tree; use a fresh spec for a later move.
+
+### Find long bullet lists
+
+Run `python3 tools/find_long_bullet_lists.py subcore_04.070_data_types.md` to identify unordered lists with at least five sibling bullets. Nested lists are counted separately. Omit the path to scan the binding corpus, or pass `--minimum` to choose another threshold. This is an advisory review tool; it does not change files. `make long-bullet-list-audit` scans the entire binding corpus and reports an advisory total. To fail only on findings in the file you are working on, run `LONG_LIST_FOCUS=subcore_04.070_data_types.md make long-bullet-list-audit` (or set the same variable when running `make audit-report`). The audit still scans the entire corpus. The editor does not supply the active filename automatically.

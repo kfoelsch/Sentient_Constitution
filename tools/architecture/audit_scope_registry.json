@@ -960,6 +960,12 @@
     },
     "spelling-us-audit": {
       "scope": "corpus"
+    },
+    "long-bullet-list-audit": {
+      "scope": "corpus"
+    },
+    "data-type-description-audit": {
+      "scope": "corpus"
     }
   }
 }

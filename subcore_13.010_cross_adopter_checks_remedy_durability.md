@@ -77,7 +77,7 @@ This section sets out how a gatekeeper check crosses from one adopter to another
 
 **Keys and escape:**
 
-- **Keys and merging:** Each adopter keeps its own data stack and encryption keys at every level of trust below the joint level ([Subcore 4-A §6 Cross-Domain Governance Principles](subcore_04.070_data_types.md#6-cross-domain-governance-principles), protective storage and key custody). Moving to the joint level is a deliberate transfer and is never a default.
+- **Keys and merging:** Each adopter keeps its own data stack and encryption keys at every level of trust below the joint level ([Subcore 4-A §6.2 Protective storage, transmission, and key custody](subcore_04.070_data_types.md#62-protective-storage-transmission-and-key-custody), protective storage and key custody). Moving to the joint level is a deliberate transfer and is never a default.
 - **No relationship, no escape:** Where two adopters have only the public level, a verified lock, remedy, safeguard, or review obligation still binds across the boundary under Chapter Thirteen §5.3 Cross-Jurisdiction Continuity. The absence of a lookup route is not a reason to disregard it.
 
 <a id="4-remedy-system-durability-and-parity"></a>
