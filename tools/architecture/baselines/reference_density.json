@@ -1607,12 +1607,20 @@
       "snippet": "- What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional"
     },
     {
+      "key": "subcore_03.075_band_continuity.md::0dab3be1a5df",
+      "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where the"
+    },
+    {
       "key": "subcore_03.075_band_continuity.md::0e6e7a331b29",
       "snippet": "- Canonical type inventory, handling posture, disclosure, challenge, and retyping are stated in Subcore 4-A (*Data Types*); incorporation into System Certificat"
     },
     {
       "key": "subcore_03.075_band_continuity.md::1d4bbbaea00e",
       "snippet": "- The System Certification Record entry is stated in [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-ou"
+    },
+    {
+      "key": "subcore_03.075_band_continuity.md::1fdeddb4c339",
+      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A). Depiction "
     },
     {
       "key": "subcore_03.075_band_continuity.md::263eb374e706",
@@ -1671,24 +1679,16 @@
       "snippet": "- **Canonical owner:** process, record contents, supervisory sequence, contestability chain, and the Standing-Record bridge are stated in [Subcore 8-B](subcore_"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::bc09504fabf1",
-      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A). Depiction "
+      "key": "subcore_03.075_band_continuity.md::cf823663bc65",
+      "snippet": "- **Data types:** Covered interaction-derived information is [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where it concerns"
     },
     {
       "key": "subcore_03.075_band_continuity.md::cfbc361971f4",
       "snippet": "- **Owner floor:** implements [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, "
     },
     {
-      "key": "subcore_03.075_band_continuity.md::dec40143b2ad",
-      "snippet": "- **Data types:** Covered interaction-derived information is [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) where it concerns"
-    },
-    {
       "key": "subcore_03.075_band_continuity.md::e3a9db7100f6",
       "snippet": "- **Owner floor:** implements [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preco"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::fcc8a60cdee0",
-      "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) where the"
     },
     {
       "key": "subcore_03.075_band_continuity.md::fe0cbea43b53",
@@ -1775,12 +1775,12 @@
       "snippet": "- Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecyc"
     },
     {
-      "key": "subcore_03.090_band_participation.md::88ed707ba169",
-      "snippet": "- **Out of scope:** ordinary calendar time, informal \"years of life\" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The ["
+      "key": "subcore_03.090_band_participation.md::742c356ad711",
+      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data)"
     },
     {
-      "key": "subcore_03.090_band_participation.md::ac769ba73643",
-      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](subcore_04.070_data_types.md#125-type-i-personal-data)"
+      "key": "subcore_03.090_band_participation.md::88ed707ba169",
+      "snippet": "- **Out of scope:** ordinary calendar time, informal \"years of life\" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The ["
     },
     {
       "key": "subcore_03.090_band_participation.md::b356e13419a5",
@@ -1795,7 +1795,7 @@
       "snippet": "- **Primary failure:** Denial of equal standing or degradation of dignity where **Articles VI-A** (*Dignity and Equal Moral Standing*), **I-B** (*Ecological Foo"
     },
     {
-      "key": "subcore_04.070_data_types.md::3782de5f018a",
+      "key": "subcore_04.070_data_types.md::230cfc2100f3",
       "snippet": "The rights end with the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*"
     },
     {
@@ -1859,28 +1859,32 @@
       "snippet": "Under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) and CS-8.305 (*System classification machinery*) and Subcore"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::0fb436bf16ae",
-      "snippet": "- certification defects under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-D §4 Certification Outcomes]"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::06a4b959545d",
+      "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#129-type-s-safety-security-a"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::14468ef051af",
-      "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::0fb436bf16ae",
+      "snippet": "- certification defects under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-D §4 Certification Outcomes]"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::331db7a45e25",
       "snippet": "This must work for sentients as they are now, including those who cannot easily answer or get through a long process ([Chapter Two §3.1.5 Present Capability and"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::34c3b8599ccf",
-      "snippet": "- [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data und"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::429c986af0ba",
+      "snippet": "- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for health, bio"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::46592f0c4a7a",
-      "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#127-type-s-safety-security-a"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::476b08121e34",
+      "snippet": "- [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#1210-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b."
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::4e1c06759d34",
-      "snippet": "- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data) (Subcore 4"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::4f5c2277babc",
+      "snippet": "- [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data und"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::59abdb28ba1d",
+      "snippet": "- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::617612355ae8",
@@ -1907,16 +1911,12 @@
       "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §3.5]"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::98a84e302ec6",
-      "snippet": "- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) for health, bio"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::9a6c1863b78e",
+      "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
       "snippet": "- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certificat"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::e9680bb6978e",
-      "snippet": "- [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#128-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.m"
     },
     {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::0dc5393ac2c1",

@@ -155,7 +155,7 @@ Data classification under this Subcore is binding across all systems, processes,
   - **rely** on intermediate systems, agents, or third parties to perform actions that would be prohibited if performed directly
 - **De-anonymization and commercial grants:**
   - **de-anonymize** anonymized data except under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), with such actions **fully documented and auditable**
-  - **license, assign, or place under any commercial grant** data that is not a work eligible under [§12.13.1](#12131-what-can-be-granted) (*What Can Be Granted*), or use a grant to escape the audit, accessibility, or disclosure duties of any type
+  - **license, assign, or place under any commercial grant** data that is not a work eligible under [§12.15.1](#12151-what-can-be-granted) (*What Can Be Granted*), or use a grant to escape the audit, accessibility, or disclosure duties of any type
 - **Misuse of classification and Type O:**
   - **use** classification to **evade** constitutional requirements, **justify unnecessary** restriction of participation or access, **conceal** systemic risk or harm, or **create artificial barriers** to audit, verification, or accountability
   - **treat** restricted source data (including **Type F**, **Type H**, **Type I**, **Private K**, **Type N**, **Type S**, **Type Y**, **Type U**, or **Type T**) as reclassified to **Type O** merely because a system is Class A/B/C or merely by copying that data, without meeting the substitute, reclassification, or release requirements in §10 (*Type O Baseline for Class A/B/C Systems*) and [§12 Data Classifications](#12-data-classifications)
@@ -194,8 +194,8 @@ The following rules apply to each access-posture band:
     - **create persistent tracking** across unrelated contexts **by default** — any cross-context aggregation or linkage requires explicit justification under **CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*), including demonstration that it does **not** materially undermine autonomy or create **coercive power asymmetries**
   - **Non-accessible by default:** Maximum restriction. No access, inference, reconstruction, or exposure without consent or justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 - **Creator release and commercial grants:**
-  - **Public by creator release:** Openness exists only by the creator's choice and only for viewing. The creator's withdrawal or deletion request is **not** a restriction subject to [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access), and systems must carry it out under [§12.9](#129-type-w-works-published) (*Type W: Works, Published*).
-  - **Licensed or assigned:** Commercial use by a licensee or rights-holder is lawful only within a grant recorded and made under [§12.13](#1213-commercial-grants) (*Commercial Grants*). A grant binds the creator for its term, but never reaches the creator's reserved rights, and never lets data other than eligible works be sold or licensed through these types.
+  - **Public by creator release:** Openness exists only by the creator's choice and only for viewing. The creator's withdrawal or deletion request is **not** a restriction subject to [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access), and systems must carry it out under [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*).
+  - **Licensed or assigned:** Commercial use by a licensee or rights-holder is lawful only within a grant recorded and made under [§12.15](#1215-commercial-grants) (*Commercial Grants*). A grant binds the creator for its term, but never reaches the creator's reserved rights, and never lets data other than eligible works be sold or licensed through these types.
 
 **Privacy in the restricted and non-accessible bands.** The privacy rules in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) apply most directly to data in the **restricted by default** and **non-accessible by default** bands. For information covered by those rules, systems must:
 
@@ -226,7 +226,7 @@ Systems holding data in the **restricted by default** or **non-accessible by def
 These requirements have four limits:
 - **Owner's own copy:** It does not require encrypting a copy the data's owner chooses to keep under their own control — the creator for **Type Y**, the sentient the data concerns for **Type I**, **Type N**, and its own **Private K** credentials. That choice must meet the [shared consent-integrity standard](#64-shared-consent-integrity), must not come from defaults or pressure, and cannot remove another party's protection in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)). **Type S** has no owner exception.
 - **Keys, access, and deletion:**
-  - **Keys are protected material:** Keys and other cryptographic material that protect this data are handled as **Type S** under [§12.7](#127-type-s-safety-security-and-restricted-investigation-data) (*Type S: Safety, Security, and Restricted Investigation Data*) where that entry applies.
+  - **Keys are protected material:** Keys and other cryptographic material that protect this data are handled as **Type S** under [§12.9](#129-type-s-safety-security-and-restricted-investigation-data) (*Type S: Safety, Security, and Restricted Investigation Data*) where that entry applies.
   - **No lock-out:** Encryption, key rotation, and key loss must not defeat export under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability) or access-control integrity under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access).
   - **Key destruction and deletion:** Destroying the only keys to encrypted data counts as deletion only when it is irreversible and no copy of the keys survives. **Article II-E** (*Data Handling and Network Dependency*) still applies: hiding data is not deletion.
 
@@ -269,13 +269,13 @@ When a system uses typed data for security, intelligence, restricting eligibilit
 
 *In plain terms: information about you cannot be sold as a product or used to build a data-broker stock. You can direct its use and sharing. It can also be shared for care, services, oversight, or other purposes when the Constitution authorizes that use, with limits that follow the data.*
 
-This rule applies to all **Type I personal data** in [§12.5 Type I](#125-type-i-personal-data): information about an identified or reasonably identifiable sentient, including information that can reasonably be linked back to that sentient by itself or with other reasonably available information. It applies wherever the data came from, including public records, directories, scraping, and earlier publication. See [§3 Determination of Classification](#3-determination-of-classification) and [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification). Pseudonymity or removing a name does not end this protection while re-identification remains reasonably possible.
+This rule applies to all **Type I personal data** in [§12.6 Type I](#126-type-i-personal-data): information about an identified or reasonably identifiable sentient, including information that can reasonably be linked back to that sentient by itself or with other reasonably available information. It applies wherever the data came from, including public records, directories, scraping, and earlier publication. See [§3 Determination of Classification](#3-determination-of-classification) and [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification). Pseudonymity or removing a name does not end this protection while re-identification remains reasonably possible.
 
 ##### 6.6.1 What a holder may not do
 
 The following prohibitions apply:
 
-- **No sale or trade:** No holder may sell, license, trade, or exchange Type I personal data for money, services, or any other value. [§12.13.1 What Can Be Granted](#12131-what-can-be-granted) already keeps it out of a commercial grant. This rule closes every other route to sale. Payment for an authorized service or a work is not itself a sale of personal data, and a grant over a work does not grant a separate right to extract, sell as data, or use the personal data inside it for an unrelated purpose.
+- **No sale or trade:** No holder may sell, license, trade, or exchange Type I personal data for money, services, or any other value. [§12.15.1 What Can Be Granted](#12151-what-can-be-granted) already keeps it out of a commercial grant. This rule closes every other route to sale. Payment for an authorized service or a work is not itself a sale of personal data, and a grant over a work does not grant a separate right to extract, sell as data, or use the personal data inside it for an unrelated purpose.
 - **No acquisition for resale or brokerage:** No system may acquire, collect, or hold Type I personal data to sell, license, or trade it, or to compile it into a stock or profile for brokerage or exploitation by others. Necessary, authorized compilation for care, a requested service, verification, research, audit, or custody of required official materials is not brokerage merely because the information concerns more than one sentient; that handling remains limited by its lawful purpose and every applicable protection.
 - **No transfer as an asset:** Type I personal data does not pass as a business asset. A merger, acquisition, reorganization, sale of a business, or insolvency sale does not itself move it to the successor or buyer. A successor may receive only what it needs to keep serving a sentient who stays with it, after notice and a fair chance to leave and have the data deleted, subject to applicable preservation duties, or what must be transferred to meet applicable constitutional record-custody or evidence-preservation duties. Information not needed for those purposes is deleted or returned to the sentient, subject to applicable preservation duties. A successor or custodian receives it under every limit that bound the previous holder and may not sell it or use it for an unrelated purpose.
 
@@ -313,7 +313,7 @@ The following rules set what this rule reaches:
 - **No workaround:** Intermediaries, affiliates, subsidiaries, and data that has been de-identified but can be re-identified do not escape this rule ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification); the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle)).
 - **Aggregates:** Statistics and counts are not Type I personal data where no sentient can reasonably be identified from them alone or with other reasonably available information. Data that can reasonably be re-identified remains Type I.
 - **What it does not bar:** Disclosure to a forum, auditor, or authority under a justified, documented override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), and the handling each type already allows for its own justified purpose. An override never authorizes sale or compilation for brokerage or exploitation.
-- **Limits of this rule:** It binds adopters and the systems within their reach. It cannot recall data already released, and it cannot reach actors outside the adopters. The most dependable protection is a sentient's own practice of keeping a public contact point, which may be listed, and separate private contact points given only to those it chooses. Systems must support that practice under [§12.5](#125-type-i-personal-data) (*Public and private contact points*).
+- **Limits of this rule:** It binds adopters and the systems within their reach. It cannot recall data already released, and it cannot reach actors outside the adopters. The most dependable protection is a sentient's own practice of keeping a public contact point, which may be listed, and separate private contact points given only to those it chooses. Systems must support that practice under [§12.6](#126-type-i-personal-data) (*Public and private contact points*).
 
 ##### 6.6.4 Biography and historical use
 
@@ -783,9 +783,9 @@ These type letters name different kinds of data and how they are usually shared 
 
 **Licensed or assigned** — commercial use by another party under a recorded grant; the creator keeps reserved rights ([§6 Access-posture bands](#6-access-posture-bands)):
 - **Type U** — Use-licensed: Type Y or Type W works the creator has licensed to one named party for commercial use, for a fixed term; the license cannot be passed on, and the work returns to the creator when it ends.
-- **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [§12.12.1](#12121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
+- **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [§12.14.1](#12141-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
 
-**Shared works** made of more than one contributor's **Type Y** or **Type W** data are governed by [§12.10](#1210-shared-works) (*Shared Works*). **Commercial grants** of either kind are governed by [§12.13](#1213-commercial-grants) (*Commercial Grants*).
+**Shared works** made of more than one contributor's **Type Y** or **Type W** data are governed by [§12.12](#1212-shared-works) (*Shared Works*). **Commercial grants** of either kind are governed by [§12.15](#1215-commercial-grants) (*Commercial Grants*).
 
 **Non-accessible by default** — consent or justified override only ([§6 Access-posture bands](#6-access-posture-bands)):
 - **Type N** — Neurocognitive and internal data: thoughts, feelings, and other inner states, including reconstructions or inferences of them; non-accessible by default.
@@ -1021,7 +1021,38 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - label restricted source data **Type O** without lawful substitute, reclassification, or release discipline
 
 
-#### 12.4 Type H: Non-Personal System and Operational History
+#### 12.4 Type F: Confidential Business and Functional Information
+
+*In plain terms: some internal business information needs limited access, such as an unannounced pricing plan or a confidential supplier negotiation. The system must explain why the restriction is needed. A proprietary label cannot hide risks, defeat audit or required disclosure, or give anyone an exclusion right the Constitution does not grant.*
+
+**Accessibility posture:** Restricted by default under [§6 Access-posture bands](#6-access-posture-bands), subject to the justification and disclosure rules below.
+
+**Definition:** Non-public business or functional information whose disclosure or use would cause a material harm to a legitimate confidentiality interest, where restricting access is justified under **CJS-3.125 §12** (*burden-of-justification and constraint terms*). Examples may include internal pricing plans, supplier negotiations, commercial strategies, and confidential technical or functional details. Whether information qualifies depends on its content, context, and the harm shown; a proprietary label, internal status, or preference for secrecy alone does not establish **Type F**.
+
+##### 12.4.1 Type F Access and Handling Duties
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity).
+- Topic routing (mandatory read-with): [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance)–[§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access) (*review of restrictions; audit access*).
+- Read with: [§12.2 Type G](#122-type-g-governance-and-operational-source-data); [§12.3 Type O](#123-type-o-open-public-oversight-baseline-disclosure-data); [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
+
+</details>
+
+<br>
+
+*In plain terms: explain and review every restriction, keep it open to audit, publish what must be published, and never use confidentiality to claim rights the Constitution does not give.*
+
+**Handling and review:** Systems holding **Type F** data must:
+- document the specific reason and scope for restriction, limit access and use to justified purposes, and review the restriction under [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance)
+- provide effective structured or qualified audit access where required under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access), using protective handling consistent with the applicable access rules
+- meet required public disclosure and provide lawful substitutes where the applicable rule permits them; **Type F** does not displace **Type O** publication or **Type E** accessibility duties
+- apply the protections of every other applicable type under [§3 Determination of Classification](#3-determination-of-classification), including **Type G** for governance and operational source records, **Type Y** or other applicable work types for a sentient creator's work, and personal-data types where implicated
+
+**No new exclusion right:** **Type F** limits handling of qualifying information; it does not itself create or extend ownership, a commercial grant, an exclusion right, or a right to prevent repair, interoperability, truthful scrutiny, or required disclosure. Claims over works and functional information remain governed by [**Article XXIII-D**](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and the applicable provisions that follow it.
+
+#### 12.5 Type H: Non-Personal System and Operational History
 
 *In plain terms: Type H covers system histories that are not personal data, such as machine logs and resource-use records. Keep only what is needed, keep it open to audit, and treat it as personal data the moment it can identify a sentient.*
 
@@ -1030,28 +1061,28 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 **Privacy homes:**
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging and monitoring, so that non-personal system records do not become a means of tracking sentients
 
-Type H is non-personal, so the personal-data privacy homes do not attach to it as such. They attach as soon as information, alone or combined with other reasonably available information, concerns an identifiable sentient, because that information is then **Type I** ([§12.5 Type I](#125-type-i-personal-data)).
+Type H is non-personal, so the personal-data privacy homes do not attach to it as such. They attach as soon as information, alone or combined with other reasonably available information, concerns an identifiable sentient, because that information is then **Type I** ([§12.6 Type I](#126-type-i-personal-data)).
 
 **Definition:** Historical, transactional, participation, or operational information that is not about an identified or reasonably identifiable sentient. Examples include non-personal dependency and interoperability events, system-operation logs, and resource-use histories. Where information can reasonably identify a sentient, including by combining or reconstructing it with other reasonably available information, it is **Type I**; an unlabeled or pseudonymous record does not avoid that classification. A mixed record carries the applicable protections for each part and for what its parts enable together.
 
 **Type H and Type G:** Where non-personal operational history is a source record needed for oversight, audit, reconstruction, or constitutional accountability, it is **also Type G** ([§12.2 Type G](#122-type-g-governance-and-operational-source-data)). Its Type H restriction limits who else may see it; it never narrows the structured or qualified audit access that Type G requires.
 
-**Personal histories:** Purchase and payment, browsing and reading, viewing and listening, location and movement, contact-list and social-graph, and device and app histories about an identified or reasonably identifiable sentient are **Type I**, as are their identifiable inferences, scores, classifications, and audience segments. The purpose, access, retention, anti-profiling, and anti-circumvention protections applicable to those histories are stated under [§12.5 Type I](#125-type-i-personal-data).
+**Personal histories:** Purchase and payment, browsing and reading, viewing and listening, location and movement, contact-list and social-graph, and device and app histories about an identified or reasonably identifiable sentient are **Type I**, as are their identifiable inferences, scores, classifications, and audience segments. The purpose, access, retention, anti-profiling, and anti-circumvention protections applicable to those histories are stated under [§12.6 Type I](#126-type-i-personal-data).
 
 **Works and grants:** A work is handled under **Type Y**, **Type W**, **Type U**, or **Type T** as applicable. Non-personal events about it may be Type H; personal information about its creators, recipients, or other sentients is Type I. A commercial grant does not convey the personal data inside a work or its related grant and activity information.
 
 **Disclosure posture:** **Restricted by default** under the **restricted by default** band ([§6 Access-posture bands](#6-access-posture-bands)).
-- Access is allowed to the extent necessary for **system operation**, **accountability**, **dispute resolution**, and **audit**. A sentient’s access to information about its own activity is a **Type I** right under [§12.5 Type I](#125-type-i-personal-data).
+- Access is allowed to the extent necessary for **system operation**, **accountability**, **dispute resolution**, and **audit**. A sentient’s access to information about its own activity is a **Type I** right under [§12.6 Type I](#126-type-i-personal-data).
 - **Public transparency** is allowed for aggregated or de-identified data only where re-identification or reconstruction is not reasonably possible. That test is set by [Derived Information](subcore_03.080_band_integrative.md#derived-information) and the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle). The party relying on the aggregate or de-identified label carries that showing. Release scope scales with impact under **CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*).
 
-##### 12.4.1 Type H Access and Handling Duties
+##### 12.5.1 Type H Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
 - Topic routing (mandatory read-with): [§7 Proportional access and handling](#7-proportional-access-and-handling)–[§8.5 Proportional attribution and retention](#85-proportional-attribution-and-retention) (*proportional access, fidelity, retention / reversibility*).
-- Read with: [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data); [§12.5 Type I](#125-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); **CJS-3.130 §20** (*reversibility and containment terms*).
+- Read with: [§12.8 Type N](#128-type-n-neurocognitive-and-internal-data); [§12.6 Type I](#126-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); **CJS-3.130 §20** (*reversibility and containment terms*).
 
 </details>
 
@@ -1073,13 +1104,13 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 **Re-identification limit.** Where aggregation, analysis, or linkage of **Type H** would make a sentient reasonably identifiable, or would enable inference of internal states, the resulting data is **Type I** or **Type N** under [§3 Determination of Classification](#3-determination-of-classification), and it must meet that type's requirements before that use begins. Systems managing **Type H** data must **not**:
 - **Reconstruction and profiling:**
   - expose, combine, or retain **Type H** in ways that create **latent reconstruction** of **Type I** or **Type N** data
-  - use **Type H** to single out, profile, score, or track sentients; such use makes the data **Type I**, subject to the personal-history safeguards in [§12.5 Type I](#125-type-i-personal-data)
+  - use **Type H** to single out, profile, score, or track sentients; such use makes the data **Type I**, subject to the personal-history safeguards in [§12.6 Type I](#126-type-i-personal-data)
 - **Power and evasion:**
   - create **asymmetric informational advantages** that materially impair affected sentients’ ability to understand, challenge, or respond to decisions affecting them
   - use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
 
 
-#### 12.5 Type I: Personal Data
+#### 12.6 Type I: Personal Data
 
 *In plain terms: Type I is information about you, including your health, identity, activity, and personal history. It stays protected even if someone removes your name but can still reasonably work out who you are.*
 
@@ -1093,7 +1124,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — a sentient's own interaction-derived data
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging, monitoring, and activity tracking of sentients
 
-**Definition:** Information about an identified or reasonably identifiable sentient, including a deceased sentient, and information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Identity and verification material in the examples below, such as credentials, keys, signatures, and identifiers, is **also Type K** where it performs an identification or authentication function ([§12.15 Type K](#1215-type-k-key--identity-and-verification-data)). Examples include:
+**Definition:** Information about an identified or reasonably identifiable sentient, including a deceased sentient, and information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Identity and verification material in the examples below, such as credentials, keys, signatures, and identifiers, is **also Type K** where it performs an identification or authentication function ([§12.7 Type K](#127-type-k-key--identity-and-verification-data)). Examples include:
 - **Credentials and identifiers:**
   - **identity credentials, keys, signatures**, or equivalent verification mechanisms
   - **identifiers** (persistent or contextual), including **persistent device and advertising identifiers** that single out a sentient across contexts
@@ -1102,7 +1133,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
   - **system-level identifiers** linking actions to an identified or reasonably identifiable sentient
   - **persistent pseudonyms** when they function as identity in a health or wellbeing context
 - **Authorship and participation:**
-  - **authorship, ownership, and action-attribution** records, including the authorship and chain-of-title content of grant records for **Type U** and **Type T** works ([§12.13.4](#12134-the-grant-record) (*The Grant Record*))
+  - **authorship, ownership, and action-attribution** records, including the authorship and chain-of-title content of grant records for **Type U** and **Type T** works ([§12.15.4](#12154-the-grant-record) (*The Grant Record*))
   - **identity-sensitive participation and consent** records — where the official record itself establishes, verifies, or binds to a sentient’s identity
 - **Health and financial information:**
   - **personal health, clinical, wellness, and genomic** records when they identify a sentient, including allergy, dietary, and medication profiles
@@ -1137,14 +1168,14 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 **Disclosure posture:** **High restriction** under the **restricted by default** band ([§6 Access-posture bands](#6-access-posture-bands)).
 - No system may require **global, persistent, or unified** identity across all contexts without **justified necessity** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 
-##### 12.5.1 Type I Access and Handling Duties
+##### 12.6.1 Type I Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Topic routing (mandatory read-with): [§11.1](#111-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
-- Read with: [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
+- Read with: [§12.8 Type N](#128-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 </details>
 
@@ -1155,7 +1186,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 **Core duty.** Personal data must serve the purpose for which it was collected or authorized, such as care, a requested service, verification, attribution, or accountability, without exposing sentients to unnecessary risk, coercion, or loss of autonomy.
 
 **Access.** Systems must:
-- limit access to what is necessary for the authorized purpose, including audit, adjudication, and system integrity; when verifying **identity, authorship, or ownership**, also apply the **Type K** integrity duties in [§12.15 Type K](#1215-type-k-key--identity-and-verification-data)
+- limit access to what is necessary for the authorized purpose, including audit, adjudication, and system integrity; when verifying **identity, authorship, or ownership**, also apply the **Type K** integrity duties in [§12.7 Type K](#127-type-k-key--identity-and-verification-data)
 - for disclosure beyond that purpose and beyond the authorized routes in [§6.6.2 Disclosure, consent, and sharing](#662-disclosure-consent-and-sharing), require one of the following:
   - consent meeting the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands)
   - a **justified, documented override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
@@ -1165,7 +1196,49 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 **Handling — prohibited.** Shared Type H, Type I, and Type K anti-capture limits — including centralization and security- or intelligence-system watchlisting, cross-context tracking, and belief-linked profiling — are in [§6 Access-posture bands](#6-access-posture-bands). The ban on selling, trading, buying for resale, or compiling **Type I personal data** for brokerage or exploitation is in the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data) in the same section.
 
 
-#### 12.6 Type N: Neurocognitive and Internal Data
+#### 12.7 Type K: Key — Identity and Verification Data
+
+*In plain terms: Type K covers information used to identify or verify a sentient, system, or institution. A public identifier and a secret credential both need trustworthy handling, but they do not need the same access.*
+
+**Accessibility posture:** By subtype: **Public K** is open / accessible by default for its authorized purpose; **Private K** is restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
+
+**Privacy homes:** [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) apply where Type K information concerns a sentient.
+
+**Definition:** Information used to establish, verify, or link an identity, or to authenticate an action or authority, for a sentient, system, or institution. It includes identifiers, identity bindings, verification material, credentials, and authentication keys where they perform those functions. A cryptographic key used only to encrypt other data is handled under its applicable type and [§6.2 Protective storage, transmission, and key custody](#62-protective-storage-transmission-and-key-custody); calling it a key does not by itself make it Type K.
+
+**Two access subtypes:**
+- **Public K** — information authorized or required to be public for identification or verification. It belongs to the **open / accessible by default** band for that purpose, subject to every applicable protection. Examples may include an authorized public system identifier or public verification key.
+- **Private K** — identity or authentication information not authorized or required to be public, including a secret credential. It belongs to the **restricted by default** band. Where authorization for public release is uncertain, use Private K until the question is resolved under [§3 Determination of Classification](#3-determination-of-classification).
+
+Being discoverable, leaked, copied, or previously exposed does not by itself authorize public use or change Private K to Public K. A change of subtype requires lawful authority, reassessment of function and risk, and the documentation, audit, and challenge rules in [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance).
+
+##### 12.7.1 Type K Access and Handling Duties
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Topic routing (mandatory read-with): [§11.1](#111-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
+- Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — open and restricted by default; protective storage and key custody; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
+- Read with: [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance); [§12.6 Type I](#126-type-i-personal-data); [§12.9 Type S](#129-type-s-safety-security-and-restricted-investigation-data).
+
+</details>
+
+<br>
+
+*In plain terms: keep identity bindings accurate, let compromised credentials be revoked and replaced, and remember that a sentient's identifier is personal data even when it is public.*
+
+**Common integrity duties.** Systems handling Type K must, as applicable to the identity or credential:
+- maintain accurate, verifiable bindings and attribution; correct errors and prevent impersonation or misleading substitution
+- support revocation, rotation or replacement, and recovery when credentials or bindings are compromised, inaccurate, or no longer authorized
+- preserve auditability and continuity without creating unnecessary or irreversible identity linkage
+
+**Overlap and sentient rights:**
+- Type K information about an identified or reasonably identifiable sentient is **also Type I**. Public K does not waive consent, privacy, the anti-sale and anti-brokerage floor, or other Type I protections; apply the lawful biography and historical-use routes where they fit.
+- **Public K and Type I together:** Where information is both Public K and Type I, the authority that makes it Public K, such as the sentient's own informed choice to publish an identifier or a constitutional rule that requires it to be public, is the authorized Type I disclosure for that identification or verification purpose. The most-protective rule in [§3 Determination of Classification](#3-determination-of-classification) does not block that authorized publication. Every other Type I limit still applies: the information may not be compiled, profiled, sold, or brokered, or used to reach or identify the sentient in an unrelated context.
+- Type K material is **also Type S** where it meets that type’s security-risk definition, and **Type G**, **Type H**, or another type where that type fits. A public label cannot override a more protective applicable duty or make private authentication material safe to disclose.
+- Sentient self-ownership, separation, revocation, and recovery remain governed by [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability). Classifying a system or institution as Type K does not give it a sentient’s rights.
+
+#### 12.8 Type N: Neurocognitive and Internal Data
 
 *In plain terms: thoughts, feelings, and other inner states — off-limits without real consent, or a narrowly justified override that can be checked.*
 
@@ -1189,7 +1262,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 **Disclosure posture:** **Maximum restriction** under the **non-accessible by default** band ([§6 Access-posture bands](#6-access-posture-bands)).
 - Access is permitted only through **explicit, informed, freely given consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 
-##### 12.6.1 Type N Access and Handling Duties
+##### 12.8.1 Type N Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1234,7 +1307,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 Shared consent-integrity and security-/intelligence-use record duties are in [§6 Access-posture bands](#6-access-posture-bands).
 
 
-#### 12.7 Type S: Safety, Security, and Restricted Investigation Data
+#### 12.9 Type S: Safety, Security, and Restricted Investigation Data
 
 *In plain terms: temporary security and investigation secrets — allowed only while needed to prevent serious harm, with a clock and review, not a permanent black box.*
 
@@ -1278,7 +1351,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
   - the **scope** of restriction
   - **affected systems or stakeholders**
 
-##### 12.7.1 Type S Access and Handling Duties
+##### 12.9.1 Type S Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1328,7 +1401,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - **collect or generate** restricted data beyond what is necessary for justified risk mitigation, investigation, or response
 
 
-#### 12.8 Type Y: Yours
+#### 12.10 Type Y: Yours
 
 *In plain terms: things sentients make — writing, pictures, recordings, code, designs — stay under the creator's direction. By default they are private. The creator decides who sees them, whether they are published, and how long they are kept. Systems may use them only to do what the creator asked. Once the creator makes a work public, it becomes Type W.*
 
@@ -1364,15 +1437,15 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
   - The creator may set a work's **release scope**:
     - **private**;
     - **shared** with named sentients, groups, or systems.
-  - When the creator releases a work **publicly**, it becomes **Type W** under [§12.9](#129-type-w-works-published) (*Type W: Works, Published*). If the creator withdraws public release without requesting deletion, it returns to **Type Y**.
-  - When the creator licenses a work to one party for commercial use, it becomes **Type U** under [§12.11](#1211-type-u-use-licensed) (*Type U: Use-Licensed*); when the creator assigns its commercial rights, it becomes **Type T** under [§12.12](#1212-type-t-transferred) (*Type T: Transferred*). It returns to **Type Y** or **Type W** when the grant ends.
+  - When the creator releases a work **publicly**, it becomes **Type W** under [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*). If the creator withdraws public release without requesting deletion, it returns to **Type Y**.
+  - When the creator licenses a work to one party for commercial use, it becomes **Type U** under [§12.13](#1213-type-u-use-licensed) (*Type U: Use-Licensed*); when the creator assigns its commercial rights, it becomes **Type T** under [§12.14](#1214-type-t-transferred) (*Type T: Transferred*). It returns to **Type Y** or **Type W** when the grant ends.
 - **Consent and creator choices:**
   - Release is consent under the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands): explicit, informed, specific to scope, and revocable where technically feasible.
   - The creator may elect **stronger** handling — including handling a work as **Type I** when binding it to a verified identity or authorship claim. No election may lower a work's protection below what functional typing requires under [§3 Determination of Classification](#3-determination-of-classification).
-  - Works with **more than one contributor** — threads, co-written works, compilations, and works built on other works — are governed by [§12.10](#1210-shared-works) (*Shared Works*).
+  - Works with **more than one contributor** — threads, co-written works, compilations, and works built on other works — are governed by [§12.12](#1212-shared-works) (*Shared Works*).
 
 
-##### 12.8.1 Type Y Access and Handling Duties
+##### 12.10.1 Type Y Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1380,7 +1453,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared consent integrity).
 - Topic routing (mandatory read-with): [§11.2](#112-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*).
 - Topic routing (mandatory read-with): [§3](#3-determination-of-classification) (*Determination of classification* — most-restrictive applicable protections).
-- Read with: [§12.4 Type H](#124-type-h-non-personal-system-and-operational-history); [§12.5 Type I](#125-type-i-personal-data); [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data);
+- Read with: [§12.5 Type H](#125-type-h-non-personal-system-and-operational-history); [§12.6 Type I](#126-type-i-personal-data); [§12.8 Type N](#128-type-n-neurocognitive-and-internal-data);
   - **Likeness and creative work:**
     - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
     - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*);
@@ -1406,7 +1479,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
   - obtain fresh consent under the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands) for **any other use**, including:
     - training-data use under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*);
     - analysis, profiling, or inference beyond the requested service;
-    - sale, licensing, or transfer to third parties — which, for commercial use, takes the form of a **Type U** license or **Type T** assignment under [§12.13](#1213-commercial-grants) (*Commercial Grants*);
+    - sale, licensing, or transfer to third parties — which, for commercial use, takes the form of a **Type U** license or **Type T** assignment under [§12.15](#1215-commercial-grants) (*Commercial Grants*);
     - reuse for new purposes
 - **Retention and access:**
   - follow the creator's direction on **retention and deletion** — **Type H** or **Type I** retention-minimization duties do **not** authorize deleting works the creator has chosen to keep
@@ -1415,7 +1488,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
     - **Article XXIV** (*Interoperability, Portability, and Exit Integrity*)
     - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
 - **Recipients and attribution:**
-  - let **recipients** keep and carry copies of works released to them, within the scope of that release and subject to [§12.10](#1210-shared-works) (*Shared Works*)
+  - let **recipients** keep and carry copies of works released to them, within the scope of that release and subject to [§12.12](#1212-shared-works) (*Shared Works*)
   - preserve creator **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*)
 
 **Handling — prohibited.** Systems managing **Type Y** data must **not:**
@@ -1428,7 +1501,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
   - relabel a work as **Type H**, **Type O**, or any other type to escape these duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification))
 
 
-#### 12.9 Type W: Works, Published
+#### 12.11 Type W: Works, Published
 
 *In plain terms: when you make something you created public, it is still yours. Anyone may see it while you keep it public, but you stay in control: you can take it down or have it deleted, and the system must do it.*
 
@@ -1438,8 +1511,8 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 
 **Relationship to other types:**
 - **Type W** is **not** **Type O**. Public availability by creator choice does not make a work [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and **Type O** publication duties do not attach to it.
-- The **Relationship to other types** rules for **Type Y** in [§12.8](#128-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
-- A **Type W** work that the creator licenses to one party for commercial use becomes **Type U**, and one whose commercial rights the creator assigns becomes **Type T** ([§12.11](#1211-type-u-use-licensed) (*Type U: Use-Licensed*); [§12.12](#1212-type-t-transferred) (*Type T: Transferred*)). A work made public by a licensee or rights-holder under a grant stays **Type U** or **Type T** while the grant lasts.
+- The **Relationship to other types** rules for **Type Y** in [§12.10](#1210-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
+- A **Type W** work that the creator licenses to one party for commercial use becomes **Type U**, and one whose commercial rights the creator assigns becomes **Type T** ([§12.13](#1213-type-u-use-licensed) (*Type U: Use-Licensed*); [§12.14](#1214-type-t-transferred) (*Type T: Transferred*)). A work made public by a licensee or rights-holder under a grant stays **Type U** or **Type T** while the grant lasts.
 - Other sentients' independent works that quote, cite, review, or report on a **Type W** work are **their** works, governed by their own types and by **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*).
 
 **Disclosure posture:** **Open while the creator keeps it public**, on these terms:
@@ -1451,12 +1524,12 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 - The creator's withdrawal or deletion request is **not** a restriction subject to the hold-back limits in [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access).
 
 
-##### 12.9.1 Type W Access and Handling Duties
+##### 12.11.1 Type W Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§12.8](#128-type-y-yours) (*Type Y: Yours*) and [§12.8.1 Type Y Access and Handling Duties](#1281-type-y-access-and-handling-duties) — all Type Y duties apply except the viewing restriction.
+- Topic routing (mandatory read-with): [§12.10](#1210-type-y-yours) (*Type Y: Yours*) and [§12.10.1 Type Y Access and Handling Duties](#12101-type-y-access-and-handling-duties) — all Type Y duties apply except the viewing restriction.
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — public by creator release; shared consent integrity).
 - Read with:
   - **Publication and creative work:**
@@ -1474,7 +1547,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 
 *In plain terms: a public work is still the creator's. Showing it to the public is the only new permission. When the creator asks for deletion, the system deletes it, tells the systems it passed it to, and stops any further use.*
 
-**Core duty.** **Type W** data remains under the **creator's direction**. All **Type Y** access and handling duties in [§12.8.1](#1281-type-y-access-and-handling-duties) (*Type Y Access and Handling Duties*) apply, except that anyone may view the work while the creator keeps it public.
+**Core duty.** **Type W** data remains under the **creator's direction**. All **Type Y** access and handling duties in [§12.10.1](#12101-type-y-access-and-handling-duties) (*Type Y Access and Handling Duties*) apply, except that anyone may view the work while the creator keeps it public.
 
 **Withdrawal and deletion.** On the creator's request, systems must:
 - **Withdrawal or deletion:**
@@ -1486,7 +1559,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
   - **stop** any consented reuse going forward; where the work was used as training data, follow the revocation pathway required by **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*)
   - confirm to the creator when withdrawal or deletion is complete
 
-For works with more than one contributor, the takedown and deletion rules in [§12.10](#1210-shared-works) (*Shared Works*) apply.
+For works with more than one contributor, the takedown and deletion rules in [§12.12](#1212-shared-works) (*Shared Works*) apply.
 
 **Limits on deletion.** A deletion request may be delayed or narrowed **only** where:
 - a justified hold under **Type S** or **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*) requires keeping the work as evidence — time-bound, review-bound, and disclosed to the creator wherever that disclosure does not itself create material risk; or
@@ -1501,11 +1574,11 @@ Information **about** the work (Type I for personal information and Type H for n
 - relabel a **Type W** work as **Type O**, **Type E**, or any other open type to defeat the creator's control
 
 
-#### 12.10 Shared Works
+#### 12.12 Shared Works
 
 *In plain terms: a shared work is a bundle of individual works, not a new owner. Each contributor keeps control of their own part. What happens to the whole — who can take it down, whether contributions can be withdrawn, what happens to copies others received — depends on the kind of shared work and on terms the contributors chose, clearly and in advance.*
 
-**Applies to:** **Type Y** and **Type W** works with more than one contributor ([§12.8](#128-type-y-yours) (*Type Y: Yours*); [§12.9](#129-type-w-works-published) (*Type W: Works, Published*)).
+**Applies to:** **Type Y** and **Type W** works with more than one contributor ([§12.10](#1210-type-y-yours) (*Type Y: Yours*); [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*)).
 
 **Core rule.** Each contribution to a shared work keeps its own type and its own creator. A shared work does **not** create a new owner:
 - no contributor controls another contributor's part;
@@ -1515,7 +1588,7 @@ Information **about** the work (Type I for personal information and Type H for n
 **Appearing is not contributing.** A sentient shown or described in a work, or a sentient who receives a message, is not a contributor by that fact alone. Their protections come from their own data types and from **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
 
 
-##### 12.10.1 Kinds of Shared Work
+##### 12.12.1 Kinds of Shared Work
 
 **Separable works** — each contribution can be identified and removed on its own; for example, a conversation, a comment thread, an anthology, or a codebase with attributed changes:
 - each contributor controls their own contribution;
@@ -1535,7 +1608,7 @@ Information **about** the work (Type I for personal information and Type H for n
 - when an incorporated work is deleted, wholesale reproductions and embeds of it must be removed, while quotation, commentary, and reporting remain the maker's own work.
 
 
-##### 12.10.2 Publication Choices for Blended Works
+##### 12.12.2 Publication Choices for Blended Works
 
 Before a blended work is released as **Type W**, its contributors must choose, and the system must record with the work, one **takedown rule**:
 - **Joint takedown** — the work stays public unless the contributors agree to take it down. Any contributor may still remove their attribution and, where possible, their contribution.
@@ -1544,7 +1617,7 @@ Before a blended work is released as **Type W**, its contributors must choose, a
 The system must present both options on equal terms, without defaults, bundling, or pressure. If a blended work was published without a recorded choice, **joint takedown** applies, and any contributor may still remove their attribution and, where possible, their contribution. Deletion of a blended work in full requires the agreement of every contributor whose share is material.
 
 
-##### 12.10.3 Permanent Contributions to Collective Projects
+##### 12.12.3 Permanent Contributions to Collective Projects
 
 A contributor may agree that a contribution to a **collective project** — for example, an open-source codebase, a shared reference work, or a public archive — stays in the project and cannot later be withdrawn or deleted. Such an agreement is valid **only** where:
 - it meets the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands), except that it need not be revocable;
@@ -1558,7 +1631,7 @@ Even under a permanent-contribution agreement:
 - the agreement covers only the contribution as made, not other works by the same contributor.
 
 
-##### 12.10.4 Copies Held by Recipients
+##### 12.12.4 Copies Held by Recipients
 
 When a contributor deletes a work or contribution that was shared with specific recipients:
 - the system must remove it from every **shared space** it controls — conversations, threads, shared folders, and feeds; and
@@ -1571,7 +1644,7 @@ Deletion may also reach recipients' saved copies held within the system's contro
 Extenuating-circumstance deletion must **not** be used to destroy evidence of harm, coercion, or abuse by the contributor, including in the relationships covered by **[CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing)** (*Relational coercive control, intimate power, and anti-domination routing*). Where evidence is at stake, the review must preserve it under restricted handling rather than delete it.
 
 
-##### 12.10.5 Unreachable and Deceased Contributors, and Disputes
+##### 12.12.5 Unreachable and Deceased Contributors, and Disputes
 
 These rules cover contributors who cannot act and contributors who disagree:
 - Where a contributor whose direction is required cannot be reached, the work's release scope may be **narrowed** but not **widened**.
@@ -1580,13 +1653,13 @@ These rules cover contributors who cannot act and contributors who disagree:
 - Every contributor keeps their **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed.
 
 
-#### 12.11 Type U: Use-Licensed
+#### 12.13 Type U: Use-Licensed
 
 *In plain terms: a creator can let one named party use a work to make money — publish it, sell copies, build it into a product — for an agreed time and on agreed terms. The creator still owns the work. The licensee cannot sell, sublicense, or hand the right to anyone else, and when the time is up the work goes back to the creator as Type Y or Type W.*
 
 **Accessibility posture:** Licensed or assigned; **not transferable** ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
-**Definition:** A **Type Y** or **Type W** work whose creator has granted a named party — the **licensee** — defined rights to use the work for commercial or for-profit purposes, under a recorded **commercial grant** ([§12.13](#1213-commercial-grants) (*Commercial Grants*)) that the licensee may not transfer. Examples include:
+**Definition:** A **Type Y** or **Type W** work whose creator has granted a named party — the **licensee** — defined rights to use the work for commercial or for-profit purposes, under a recorded **commercial grant** ([§12.15](#1215-commercial-grants) (*Commercial Grants*)) that the licensee may not transfer. Examples include:
 - **Publishing and images:**
   - a writer licensing a publisher to print and sell a book for a fixed term;
   - a photographer licensing a company to use an image in its advertising;
@@ -1598,8 +1671,8 @@ These rules cover contributors who cannot act and contributors who disagree:
 **Relationship to other types:**
 - **Creator, works, and grants:**
   - The **creator** remains the owner of the work. The licensee holds only the rights the grant names.
-  - The **Relationship to other types** rules for **Type Y** in [§12.8](#128-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
-  - Records **about** the grant and its use — sales, payments, and distribution events — are **Type I** where they concern a reasonably identifiable sentient, and **Type H** for non-personal system history. The grant record that names the creator and licensee is **Type I** ([§12.13](#1213-commercial-grants) (*Commercial Grants*)).
+  - The **Relationship to other types** rules for **Type Y** in [§12.10](#1210-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
+  - Records **about** the grant and its use — sales, payments, and distribution events — are **Type I** where they concern a reasonably identifiable sentient, and **Type H** for non-personal system history. The grant record that names the creator and licensee is **Type I** ([§12.15](#1215-commercial-grants) (*Commercial Grants*)).
 - **Transfers, public licenses, and other types:**
   - A grant that in practice lets the licensee pass the work on is handled as **Type T**, with all of Type T's duties to the creator, not as **Type U** ([§3 Determination of Classification](#3-determination-of-classification) — *same outcome, same type*).
   - A **public license** — a creator's standing permission to everyone, such as an open-source or open-content license — is not a commercial grant. The work stays **Type Y** or **Type W**, and the license is recorded with it as the creator's consent.
@@ -1611,13 +1684,13 @@ These rules cover contributors who cannot act and contributors who disagree:
 - Uses the grant does not name stay under the creator's direction, as for **Type Y** or **Type W**.
 
 
-##### 12.11.1 Type U Access and Handling Duties
+##### 12.13.1 Type U Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§12.13](#1213-commercial-grants) (*Commercial grants* — grant record, consent, compensation, reserved rights, and purchasers' copies).
-- Topic routing (mandatory read-with): [§12.8](#128-type-y-yours) (*Type Y: Yours*) and [§12.9](#129-type-w-works-published) (*Type W: Works, Published*) — every duty not displaced by the grant still applies.
+- Topic routing (mandatory read-with): [§12.15](#1215-commercial-grants) (*Commercial grants* — grant record, consent, compensation, reserved rights, and purchasers' copies).
+- Topic routing (mandatory read-with): [§12.10](#1210-type-y-yours) (*Type Y: Yours*) and [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*) — every duty not displaced by the grant still applies.
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — licensed or assigned; shared consent integrity).
 - Read with:
   - **Creator and innovation rules:**
@@ -1634,15 +1707,15 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 *In plain terms: the licensee may do what the grant says, for as long as it says, and nothing more. It cannot pass the right on, and a company that buys the licensee does not get it automatically. The creator cannot cancel a fair deal partway through, but can end it if the licensee breaks it. When the grant ends, the work goes back to the creator.*
 
-**Core duty.** A **Type U** work remains the **creator's** work. Systems may use it for commercial purposes only within the grant's recorded scope, term, and conditions, and only by the named licensee. Every other use follows the creator's direction under [§12.8](#128-type-y-yours) (*Type Y: Yours*) and [§12.9](#129-type-w-works-published) (*Type W: Works, Published*).
+**Core duty.** A **Type U** work remains the **creator's** work. Systems may use it for commercial purposes only within the grant's recorded scope, term, and conditions, and only by the named licensee. Every other use follows the creator's direction under [§12.10](#1210-type-y-yours) (*Type Y: Yours*) and [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*).
 
 **Access.** Systems must:
 - **Grant and term:**
   - let the licensee exercise the grant in full for its whole term, including through hosts, contractors, and distributors acting **on the licensee's behalf** and under its responsibility — this is not a transfer;
-  - keep the grant **fixed for its term**: the creator may not revoke it partway through, except for the licensee's material violation, through an accessible and timely dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), or under the reserved rights in [§12.13](#1213-commercial-grants) (*Commercial Grants*);
-  - end the grant at the end of its term, or on termination for violation, and return the work to **Type Y** or **Type W** under the release scope the creator has set; the licensee must then stop using the work and delete or return its copies, apart from purchasers' copies under [§12.13](#1213-commercial-grants) (*Commercial Grants*) and records it must keep under **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*);
+  - keep the grant **fixed for its term**: the creator may not revoke it partway through, except for the licensee's material violation, through an accessible and timely dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), or under the reserved rights in [§12.15](#1215-commercial-grants) (*Commercial Grants*);
+  - end the grant at the end of its term, or on termination for violation, and return the work to **Type Y** or **Type W** under the release scope the creator has set; the licensee must then stop using the work and delete or return its copies, apart from purchasers' copies under [§12.15](#1215-commercial-grants) (*Commercial Grants*) and records it must keep under **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*);
 - **Creator directions and accounting:**
-  - carry out the creator's directions on release, withdrawal, and deletion under [§12.8](#128-type-y-yours) (*Type Y: Yours*) and [§12.9](#129-type-w-works-published) (*Type W: Works, Published*) for every copy **outside** the grant, while the licensee keeps the copies it needs to exercise the grant until the grant ends; and
+  - carry out the creator's directions on release, withdrawal, and deletion under [§12.10](#1210-type-y-yours) (*Type Y: Yours*) and [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*) for every copy **outside** the grant, while the licensee keeps the copies it needs to exercise the grant until the grant ends; and
   - give the creator, on request, a timely account of how the work is being used under the grant, including sales and payments owed.
 
 **Change of licensee.** If the licensee is merged, acquired, or reorganized, or transfers the business that uses the work, the grant does **not** pass to the successor unless the creator consents under the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands). The successor may finish delivering copies and services already sold under the grant, and must then stop.
@@ -1651,19 +1724,19 @@ These rules cover contributors who cannot act and contributors who disagree:
 - **Transfers and authorized use:**
   - **sell, assign, sublicense, pledge, or otherwise pass** the grant or the work to any other party, whether directly, through an affiliate, or through a change of control;
   - use the work beyond the grant's recorded scope, term, territory, or medium;
-  - treat the grant as consent to training-data use, profiling, or any other use the grant does not name ([§12.13](#1213-commercial-grants) (*Commercial Grants*));
+  - treat the grant as consent to training-data use, profiling, or any other use the grant does not name ([§12.15](#1215-commercial-grants) (*Commercial Grants*));
 - **Term and classification:**
   - extend the term by renewal the creator has not freshly agreed to; or
   - relabel a **Type T** arrangement as **Type U**, or a **Type U** grant as a public license, to avoid either type's duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)).
 
 
-#### 12.12 Type T: Transferred
+#### 12.14 Type T: Transferred
 
 *In plain terms: a creator can sell the commercial rights in a work. The buyer — the rights-holder — controls those rights within their lawful scope and can sell them again. The creator keeps attribution and protections for identity, likeness, inner life, and training use. Rights last only for the applicable term; for a functional work, the exclusive phase is followed by an open-licensing phase. A buyer who sits on a work without using it can lose the rights.*
 
 **Accessibility posture:** Licensed or assigned; **transferable** ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
-**Definition:** A work whose commercial rights, in whole or in a recorded part, the creator has assigned to another party, the **rights-holder**, under a recorded commercial grant ([§12.13](#1213-commercial-grants) (*Commercial Grants*)) that the rights-holder may transfer onward. The commercial rights are:
+**Definition:** A work whose commercial rights, in whole or in a recorded part, the creator has assigned to another party, the **rights-holder**, under a recorded commercial grant ([§12.15](#1215-commercial-grants) (*Commercial Grants*)) that the rights-holder may transfer onward. The commercial rights are:
 
 - the copyright-like rights under **Article XXIII-E** (*Creative and Expressive Works*); or
 - the invention rights under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
@@ -1672,15 +1745,15 @@ Examples include:
 - **Songs, books, and designs:**
   - a songwriter selling the rights in a song to a music publisher;
   - an author selling the rights in a novel, or the film rights to it, to a studio;
-  - a designer's work assigned to an employer under an explicit work agreement ([§12.13](#1213-commercial-grants) (*Commercial Grants*));
+  - a designer's work assigned to an employer under an explicit work agreement ([§12.15](#1215-commercial-grants) (*Commercial Grants*));
 - **Code and inventions:**
   - a startup selling the rights in its founders' code to an acquiring company; and
   - an inventor selling a patent-like right during its term under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
 
 **Relationship to other types:**
-- The **rights-holder** controls the commercial rights. The **creator** remains the creator and keeps the **reserved rights** in [§12.13](#1213-commercial-grants) (*Commercial Grants*), which cannot be assigned.
-- The **Relationship to other types** rules for **Type Y** in [§12.8](#128-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
-- The chain of title for a **Type T** work — its creator and every assignment — is a **Type I** attribution record; payment and transfer events are **Type I** where they concern an identifiable sentient and **Type H** where they are non-personal ([§12.13](#1213-commercial-grants) (*Commercial Grants*)).
+- The **rights-holder** controls the commercial rights. The **creator** remains the creator and keeps the **reserved rights** in [§12.15](#1215-commercial-grants) (*Commercial Grants*), which cannot be assigned.
+- The **Relationship to other types** rules for **Type Y** in [§12.10](#1210-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
+- The chain of title for a **Type T** work — its creator and every assignment — is a **Type I** attribution record; payment and transfer events are **Type I** where they concern an identifiable sentient and **Type H** where they are non-personal ([§12.15](#1215-commercial-grants) (*Commercial Grants*)).
 - Assigning a work never makes it **Type O** or **Type E**, and never removes the duties of any type that also applies.
 
 **Disclosure posture:** Under the **licensed or assigned** band ([§6 Access-posture bands](#6-access-posture-bands)), on these terms:
@@ -1690,12 +1763,12 @@ Examples include:
 - Before an assignment, the system must tell the creator in plain terms that they are giving up control of the work's release, withdrawal, and deletion for the rest of the term, apart from the reserved rights.
 
 
-##### 12.12.1 Type T Access and Handling Duties
+##### 12.14.1 Type T Access and Handling Duties
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§12.13](#1213-commercial-grants) (*Commercial grants* — grant record, consent, compensation, reserved rights, and purchasers' copies).
+- Topic routing (mandatory read-with): [§12.15](#1215-commercial-grants) (*Commercial grants* — grant record, consent, compensation, reserved rights, and purchasers' copies).
 - Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — licensed or assigned; shared consent integrity).
 - Topic routing (mandatory read-with): [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) — temporary, reviewable exclusivity and no durable enclosure; [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for the terms.
 - Read with:
@@ -1716,7 +1789,7 @@ Examples include:
 **Core duty.** A **Type T** work is under the **rights-holder's direction** for the commercial rights assigned. That direction:
 
 - lasts no longer than the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*); and
-- is always subject to the creator's reserved rights in [§12.13](#1213-commercial-grants) (*Commercial Grants*).
+- is always subject to the creator's reserved rights in [§12.15](#1215-commercial-grants) (*Commercial Grants*).
 
 **Access.** Systems must:
 - let the rights-holder exercise, divide, license, or transfer the assigned rights, provided that each transfer or division is entered on the chain-of-title record before it takes effect and carries every condition of the original assignment with it;
@@ -1724,14 +1797,14 @@ Examples include:
 - keep both of these free of the rights-holder's control:
   - the **always-open uses** under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) — repair, safety work, interoperability, archiving, research, education, and migration; and
   - lawful quotation, criticism, and reporting under **Article XXIII-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
-- honor the creator's reserved rights in [§12.13](#1213-commercial-grants) (*Commercial Grants*) whoever holds the work.
+- honor the creator's reserved rights in [§12.15](#1215-commercial-grants) (*Commercial Grants*) whoever holds the work.
 
 **Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 
 **End of the term.** When the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) ends, or is shortened under those Articles:
 - the rights-holder's control ends, and the work leaves **Type T**;
 - a work that was publicly released may then be freely copied, used, and built on by anyone. The creator's attribution and other reserved rights continue, and systems hosting the work may keep offering it;
-- a work that was publicly released returns to the creator as **Type W** for copies the creator holds or a system holds on the creator's behalf, but the creator's deletion right under [§12.9](#129-type-w-works-published) (*Type W: Works, Published*) does **not** reach copies others lawfully made; and
+- a work that was publicly released returns to the creator as **Type W** for copies the creator holds or a system holds on the creator's behalf, but the creator's deletion right under [§12.11](#1211-type-w-works-published) (*Type W: Works, Published*) does **not** reach copies others lawfully made; and
 - a work that was never publicly released returns to the creator as **Type Y**.
 
 **Handling — prohibited.** Systems managing **Type T** data must **not:**
@@ -1743,32 +1816,32 @@ Examples include:
   - acquire or hold rights in order to suppress, shelve, or withhold a work, or to keep it from competing with another work;
   - assemble rights in works into holdings that cross the market-concentration threshold under [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (*Market Concentration Threshold Mechanism (Adopter-Tunable)*) without the review that mechanism requires; or
 - **Reserved rights:**
-  - treat the assignment as covering any reserved right in [§12.13](#1213-commercial-grants) (*Commercial Grants*).
+  - treat the assignment as covering any reserved right in [§12.15](#1215-commercial-grants) (*Commercial Grants*).
 
 
-#### 12.13 Commercial Grants
+#### 12.15 Commercial Grants
 
 *In plain terms: these rules apply to every license and every sale of rights. Only works sentients make can be licensed or sold this way — never personal records, identity data, or inner states. The deal must be clear, freely made, written down, and fairly paid. Some rights always stay with the creator. And sentients who bought copies keep them.*
 
-**Applies to:** **Type U** and **Type T** works ([§12.11](#1211-type-u-use-licensed) (*Type U: Use-Licensed*); [§12.12](#1212-type-t-transferred) (*Type T: Transferred*)).
+**Applies to:** **Type U** and **Type T** works ([§12.13](#1213-type-u-use-licensed) (*Type U: Use-Licensed*); [§12.14](#1214-type-t-transferred) (*Type T: Transferred*)).
 
 **Core rule.** A **commercial grant** is a creator's recorded permission for another party to use a work for commercial or for-profit purposes — as a non-transferable license (**Type U**) or a transferable assignment (**Type T**). A grant covers only the rights it names. Anything it does not name stays with the creator.
 
 
-##### 12.13.1 What Can Be Granted
+##### 12.15.1 What Can Be Granted
 
 A commercial grant may cover only **works** that are **Type Y** or **Type W** when the grant is made. In particular:
 - **Data excluded from commercial grants:**
-  - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history, personal data, identity and verification data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([§6 Access-posture bands](#6-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned and distributed within the grant where its embedded information may lawfully be disclosed under [§6.6.4 Biography and historical use](#664-biography-and-historical-use) or other applicable authority. The data inside it keeps its own type and protections ([§12.8](#128-type-y-yours) (*Type Y: Yours*)); the grant gives no separate right to extract or broker it;
+  - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history, personal data, identity and verification data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([§6 Access-posture bands](#6-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned and distributed within the grant where its embedded information may lawfully be disclosed under [§6.6.4 Biography and historical use](#664-biography-and-historical-use) or other applicable authority. The data inside it keeps its own type and protections ([§12.10](#1210-type-y-yours) (*Type Y: Yours*)); the grant gives no separate right to extract or broker it;
   - **Type G**, **Type E**, and **Type O** data — governance records, survival-coordination data, and public oversight disclosure — can **never** be licensed or assigned to escape audit, accessibility, or disclosure duties ([§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification));
 - **Creators and hosting:**
   - an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
-  - rights a system needs only to host, store, display, or deliver a work at the creator's request are **not** a commercial grant. They are service use under [§12.8](#128-type-y-yours) (*Type Y: Yours*), and a system may not enlarge them into a grant; and
+  - rights a system needs only to host, store, display, or deliver a work at the creator's request are **not** a commercial grant. They are service use under [§12.10](#1210-type-y-yours) (*Type Y: Yours*), and a system may not enlarge them into a grant; and
 - **Multiple contributors:**
-  - in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share is material, unless they agreed otherwise in advance ([§12.10](#1210-shared-works) (*Shared Works*)).
+  - in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share is material, unless they agreed otherwise in advance ([§12.12](#1212-shared-works) (*Shared Works*)).
 
 
-##### 12.13.2 Making a Grant
+##### 12.15.2 Making a Grant
 
 A grant is valid only where it meets the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands), except that it need not be revocable during its term, and where:
 - **Grant terms:**
@@ -1782,7 +1855,7 @@ A grant is valid only where it meets the shared consent-integrity standard in [�
 **Work agreements.** An employer or commissioning party may obtain a grant over works made in the course of a work or commission agreement only where that agreement meets the conditions above, names the kinds of works covered, and is limited to works made within the agreed duties. No grant arises by default, and works a sentient makes outside those duties stay theirs.
 
 
-##### 12.13.3 Reserved Rights
+##### 12.15.3 Reserved Rights
 
 These rights stay with the creator under every **Type U** license and every **Type T** assignment. They cannot be licensed, assigned, or waived in advance, and they travel with the work to every later licensee or rights-holder:
 - **Attribution and integrity:**
@@ -1791,13 +1864,13 @@ These rights stay with the creator under every **Type U** license and every **Ty
 - **Identity, training, and protection:**
   - **Identity, likeness, and inner life:** where a work also carries **Type I** or **Type N** data or the creator's likeness, those protections and **Article IX-A** (*Self-Ownership of Likeness and Reputation*) continue in full, including the creator's right to have such content withdrawn or removed under the applicable type's rules;
   - **Training-data use:** use of the work as training data needs the creator's own consent under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), given specifically for that use and with the revocation pathway that Article requires. A general license or assignment does not include it;
-  - **Protection from targeted harm:** content that creates material risk of targeted harm to the creator may be withdrawn through documented, independent, timely review under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), on the same terms as [§12.10.4](#12104-copies-held-by-recipients) (*Copies Held by Recipients*);
+  - **Protection from targeted harm:** content that creates material risk of targeted harm to the creator may be withdrawn through documented, independent, timely review under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), on the same terms as [§12.12.4](#12124-copies-held-by-recipients) (*Copies Held by Recipients*);
 - **Copy and reclaim:**
   - **A personal copy:** the creator may keep a full-fidelity copy for their own personal records, and export it under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability), but may not use it to compete with the grant; and
-  - **Use it or return it:** the reclaim right under [§12.12.1](#12121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
+  - **Use it or return it:** the reclaim right under [§12.14.1](#12141-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
 
 
-##### 12.13.4 The Grant Record
+##### 12.15.4 The Grant Record
 
 Systems that hold, distribute, or sell **Type U** or **Type T** works must keep a **grant record** for each work that states:
 - **Creator and grants:**
@@ -1815,64 +1888,21 @@ The grant record is **Type I** for personal authorship, attribution, payment, an
 - preserved through transfers, shutdown, and migration under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability).
 
 
-##### 12.13.5 Purchasers' Copies
+##### 12.15.5 Purchasers' Copies
 
 A sentient who bought or lawfully received a copy of a **Type U** or **Type T** work under a grant keeps that copy when the grant ends, is terminated, or changes hands, and when the work is withdrawn or deleted. In particular:
-- systems must not remotely delete, disable, or degrade purchased copies, except through the extenuating-circumstance review in [§12.10.4](#12104-copies-held-by-recipients) (*Copies Held by Recipients*);
+- systems must not remotely delete, disable, or degrade purchased copies, except through the extenuating-circumstance review in [§12.12.4](#12124-copies-held-by-recipients) (*Copies Held by Recipients*);
 - purchased copies may be kept and moved between systems under **Article XXIV** (*Interoperability, Portability, and Exit Integrity*); and
 - a purchaser may not republish a copy, or widen its release scope, beyond what the grant or the always-open uses allow.
 
 
-##### 12.13.6 Disputes and Succession
+##### 12.15.6 Disputes and Succession
 
 The following rules complete the commercial-grant framework:
 - Disputes over a grant's scope, violation, termination, reclaim, or reserved rights must have an accessible, timely path to resolution under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). While a dispute is open, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm.
 - A grant continues on a creator's death for its remaining term. The deceased creator's reserved rights are handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
-- Where a licensee or rights-holder ceases to exist without a successor permitted under [§12.11.1](#12111-type-u-access-and-handling-duties) (*Type U Access and Handling Duties*) or [§12.12.1](#12121-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*), the grant ends and the work returns to the creator under the end-of-grant rules for its type.
+- Where a licensee or rights-holder ceases to exist without a successor permitted under [§12.13.1](#12131-type-u-access-and-handling-duties) (*Type U Access and Handling Duties*) or [§12.14.1](#12141-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*), the grant ends and the work returns to the creator under the end-of-grant rules for its type.
 
-
-#### 12.14 Type F: Confidential Business and Functional Information
-
-*In plain terms: some internal business information needs limited access, such as an unannounced pricing plan or a confidential supplier negotiation. The system must explain why the restriction is needed. A proprietary label cannot hide risks, defeat audit or required disclosure, or give anyone an exclusion right the Constitution does not grant.*
-
-**Accessibility posture:** Restricted by default under [§6 Access-posture bands](#6-access-posture-bands), subject to the justification and disclosure rules below.
-
-**Definition:** Non-public business or functional information whose disclosure or use would cause a material harm to a legitimate confidentiality interest, where restricting access is justified under **CJS-3.125 §12** (*burden-of-justification and constraint terms*). Examples may include internal pricing plans, supplier negotiations, commercial strategies, and confidential technical or functional details. Whether information qualifies depends on its content, context, and the harm shown; a proprietary label, internal status, or preference for secrecy alone does not establish **Type F**.
-
-**Handling and review:** Systems holding **Type F** data must:
-- document the specific reason and scope for restriction, limit access and use to justified purposes, and review the restriction under [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance)
-- provide effective structured or qualified audit access where required under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access), using protective handling consistent with the applicable access rules
-- meet required public disclosure and provide lawful substitutes where the applicable rule permits them; **Type F** does not displace **Type O** publication or **Type E** accessibility duties
-- apply the protections of every other applicable type under [§3 Determination of Classification](#3-determination-of-classification), including **Type G** for governance and operational source records, **Type Y** or other applicable work types for a sentient creator's work, and personal-data types where implicated
-
-**No new exclusion right:** **Type F** limits handling of qualifying information; it does not itself create or extend ownership, a commercial grant, an exclusion right, or a right to prevent repair, interoperability, truthful scrutiny, or required disclosure. Claims over works and functional information remain governed by [**Article XXIII-D**](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) and the applicable provisions that follow it.
-
-#### 12.15 Type K: Key — Identity and Verification Data
-
-*In plain terms: Type K covers information used to identify or verify a sentient, system, or institution. A public identifier and a secret credential both need trustworthy handling, but they do not need the same access.*
-
-**Accessibility posture:** By subtype: **Public K** is open / accessible by default for its authorized purpose; **Private K** is restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
-
-**Privacy homes:** [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) apply where Type K information concerns a sentient.
-
-**Definition:** Information used to establish, verify, or link an identity, or to authenticate an action or authority, for a sentient, system, or institution. It includes identifiers, identity bindings, verification material, credentials, and authentication keys where they perform those functions. A cryptographic key used only to encrypt other data is handled under its applicable type and [§6.2 Protective storage, transmission, and key custody](#62-protective-storage-transmission-and-key-custody); calling it a key does not by itself make it Type K.
-
-**Two access subtypes:**
-- **Public K** — information authorized or required to be public for identification or verification. It belongs to the **open / accessible by default** band for that purpose, subject to every applicable protection. Examples may include an authorized public system identifier or public verification key.
-- **Private K** — identity or authentication information not authorized or required to be public, including a secret credential. It belongs to the **restricted by default** band. Where authorization for public release is uncertain, use Private K until the question is resolved under [§3 Determination of Classification](#3-determination-of-classification).
-
-Being discoverable, leaked, copied, or previously exposed does not by itself authorize public use or change Private K to Public K. A change of subtype requires lawful authority, reassessment of function and risk, and the documentation, audit, and challenge rules in [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance).
-
-**Common integrity duties.** Systems handling Type K must, as applicable to the identity or credential:
-- maintain accurate, verifiable bindings and attribution; correct errors and prevent impersonation or misleading substitution
-- support revocation, rotation or replacement, and recovery when credentials or bindings are compromised, inaccurate, or no longer authorized
-- preserve auditability and continuity without creating unnecessary or irreversible identity linkage
-
-**Overlap and sentient rights:**
-- Type K information about an identified or reasonably identifiable sentient is **also Type I**. Public K does not waive consent, privacy, the anti-sale and anti-brokerage floor, or other Type I protections; apply the lawful biography and historical-use routes where they fit.
-- **Public K and Type I together:** Where information is both Public K and Type I, the authority that makes it Public K, such as the sentient's own informed choice to publish an identifier or a constitutional rule that requires it to be public, is the authorized Type I disclosure for that identification or verification purpose. The most-protective rule in [§3 Determination of Classification](#3-determination-of-classification) does not block that authorized publication. Every other Type I limit still applies: the information may not be compiled, profiled, sold, or brokered, or used to reach or identify the sentient in an unrelated context.
-- Type K material is **also Type S** where it meets that type’s security-risk definition, and **Type G**, **Type H**, or another type where that type fits. A public label cannot override a more protective applicable duty or make private authentication material safe to disclose.
-- Sentient self-ownership, separation, revocation, and recovery remain governed by [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability). Classifying a system or institution as Type K does not give it a sentient’s rights.
 
 ---
 

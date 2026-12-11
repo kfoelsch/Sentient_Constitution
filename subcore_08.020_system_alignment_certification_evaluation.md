@@ -717,10 +717,10 @@ Certification must hold data handling to the following privacy discipline:
 - *Joint invocation.* Where more than one privacy locus is implicated, [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) also applies.
 - *Labels are not enough.* A correct type label does not by itself show privacy compliance.
 - *Types W, U, and T.* For **Type W**, **Type U**, and **Type T** works, certification must verify that the creator's control is honored, including:
-  - withdrawal of a public release under [Subcore 4-A §12.9](subcore_04.070_data_types.md#129-type-w-works-published) (*Type W: Works, Published*);
-  - the limits of each recorded grant under [Subcore 4-A §12.13](subcore_04.070_data_types.md#1213-commercial-grants) (*Commercial Grants*); and
-  - the creator's reserved rights under [Subcore 4-A §12.13.3 Reserved Rights](subcore_04.070_data_types.md#12133-reserved-rights).
-- *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator. Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name. For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-A §12.13.3 Reserved Rights](subcore_04.070_data_types.md#12133-reserved-rights)).
+  - withdrawal of a public release under [Subcore 4-A §12.11](subcore_04.070_data_types.md#1211-type-w-works-published) (*Type W: Works, Published*);
+  - the limits of each recorded grant under [Subcore 4-A §12.15](subcore_04.070_data_types.md#1215-commercial-grants) (*Commercial Grants*); and
+  - the creator's reserved rights under [Subcore 4-A §12.15.3 Reserved Rights](subcore_04.070_data_types.md#12153-reserved-rights).
+- *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator. Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name. For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-A §12.15.3 Reserved Rights](subcore_04.070_data_types.md#12153-reserved-rights)).
 
 <a id="443-protective-storage-and-key-custody"></a>
 ##### 4.4.3 Protective Storage and Key Custody
@@ -835,14 +835,14 @@ When a certification matter materially implicates more than one Chapter Four pri
 
 **Cluster loci.** Distributed privacy coverage lives across the following, each with the data types it reaches:
 
-- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) for health, biometric, and substrate-linked records;
-- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference;
+- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for health, biometric, and substrate-linked records;
+- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference;
 - **Article IX** (*Likeness, Experiential Data, and Publication Rights*):
   - **Type I** for likeness and voice under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
-  - [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#125-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
-  - [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#128-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.070_data_types.md#129-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.070_data_types.md#1211-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.070_data_types.md#1212-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.070_data_types.md#12133-reserved-rights);
-- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#126-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
-- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#127-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
+  - [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
+  - [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#1210-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.070_data_types.md#1211-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.070_data_types.md#1213-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.070_data_types.md#1214-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.070_data_types.md#12153-reserved-rights);
+- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
+- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#129-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
 
 **What certification must show:**
 
