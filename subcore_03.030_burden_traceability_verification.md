@@ -90,7 +90,7 @@ This section sets out who bears the burden of proof and how this Subcore is enfo
 - **Certification does not discharge the burden:** System Alignment Certification under Chapter Eight and Institutional Alignment Certification under Chapter Nine apply Subcores 3-A to 3-C; they do not replace them:
   - a System Certification Record or Institutional Certification Record is not a substitute for meeting sections **3** through **7** whenever compliance is evaluated;
   - a certification, conditional certification, or recertification does not lower the proof, trace, or evidence standards in this Subcore; and
-  - verified non-compliance under Subcores 3-A to 3-C can reopen a certification through the reopening triggers in [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers), however long the system or institution has held it.
+  - verified non-compliance under Subcores 3-A to 3-C reopens a certification on its own, as a reopening trigger under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers), however long the system or institution has held the certification.
 
 Read in order. Each step builds on the last; skip none.
 

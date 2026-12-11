@@ -340,7 +340,7 @@ The completed System Certification Record stays as it stood ([§3 System Certifi
 
 #### 4.2 Reopening Triggers
 
-*In plain terms: a certification can reopen early, before its next scheduled date, when something material changes or goes wrong, such as concealed behavior, growing dependency, new risk, or a credible challenge.*
+*In plain terms: a certification can reopen early, before its next scheduled date, when something material changes or goes wrong, such as verified non-compliance, concealed behavior, growing dependency, new risk, or a credible challenge.*
 
 Review reopens under Chapter Sixteen and incorporated system implementation duties when any of the following is material:
 
@@ -349,6 +349,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
   - dependency growth, including growing reliance on the system and growing extraction from shared foundations, and including concentration past a threshold an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (the step-up does not wait for a threshold: [Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
   - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
 - **Something observed or reported:**
+  - verified non-compliance under Subcores 3-A to 3-C on the certified scope, which reopens review on its own ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation));
   - concealed behavior;
   - new risk;
   - incident history;

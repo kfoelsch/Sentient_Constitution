@@ -194,6 +194,7 @@ The completed Institutional Certification Record is preserved as it stood and st
 Each Institution's class sets its recertification interval under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence). Conduct an audit midway through that interval. Review also reopens when any of the following is material:
 
 - **Chapter Ten triggers,** as [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists them, applied to the Institution:
+  - verified non-compliance under Subcores 3-A to 3-C on the certified scope;
   - material change in its activity or context;
   - concealed behavior;
   - dependency growth, including a significant fall in what it puts back into shared foundations;
