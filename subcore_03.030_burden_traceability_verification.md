@@ -17,7 +17,7 @@
 > - **Tetrad map:** Burden allocation, evidence, traceability, observability, and verification implement the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** and **accountability** legs established in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements); **participation** where materially required through practical observability and independent challenge under sections **4** and **5**. Requirements scale with [material stake](core_00.000_preamble.md#material-stake).
 > - **Constitutional owner:** burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. **[Chapter Ten](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)** owns Standing Records and the verified-input gate read with this Subcore.
 > - **Implementation owner:** deployment, data-handling, and assurance mechanics in designated implementation files must remain consistent with these rules and may be stricter where the corpus already provides a [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule.
-> - **Anti-relocation rule:** this Subcore governs burden, trace, observability, security limits, and evidence only. It does not restate Chapter Three definitions, **Subcore 10-D** contribution or standing measurement, or Chapter Fourteen anti-constitutional-misconduct criteria. Verified non-compliance routing to standing is governed by [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) and [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). **Section 8** states how Subcores 3-A to 3-C differ from System Alignment Certification and Institutional Alignment Certification.
+> - **Anti-relocation rule:** this Subcore governs burden, trace, observability, security limits, and evidence only. It does not restate Chapter Three definitions, **Subcore 10-D** contribution or standing measurement, or Chapter Fourteen anti-constitutional-misconduct criteria. Verified non-compliance routing to standing is governed by [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) and [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). **Section 3** states why System Alignment Certification and Institutional Alignment Certification do not lift the burden of proof.
 
 </details>
 
@@ -39,18 +39,19 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
     - one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
     - one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O).
 - It hands those rules to Chapter Eight and Chapter Nine, where System Alignment Certification and Institutional Alignment Certification apply them, and to Subcore 10-B, where Standing Records rest on verified facts.
-- A current certification is not a way around Subcores 3-A to 3-C (**section 8**).
+- They apply whenever compliance is evaluated, with or without certification, and a current certification is not a way around them (**section 3**).
 
 **Subcore scope:** This Subcore covers:
 
-- **who proves, and how the proof is mapped:** burden allocation (**section 3**) and traceability (**section 4**);
-- **how the proof is opened to checking:** observability (**section 5**) and security-constrained verification (**section 6**);
-- **what the proof must show:** the compliance evidence standard (**section 7**); and
-- **how this Subcore relates to certification:** System Alignment Certification and Institutional Alignment Certification (**section 8**).
+- **who proves, and how the proof is mapped:** burden allocation, including why certification does not lift it (**section 3**), and traceability (**section 4**);
+- **how the proof is opened to checking:** observability (**section 5**) and security-constrained verification (**section 6**); and
+- **what the proof must show:** the compliance evidence standard (**section 7**).
 
 This Subcore leaves:
 
-- the certification processes themselves to [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation);
+- the certification processes themselves, and the Certification Records they produce:
+  - for systems, to [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing);
+  - for institutions, to [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing);
 - the meaning of each definition to Chapter Three; and
 - Standing Records and their effects to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
@@ -79,13 +80,17 @@ The sentient affected by a system usually knows least about how it works, and th
 
 ### 3. Exclusive Enforcement and Burden Allocation
 
-*In plain terms: if you claim compliance, you prove it — through one five-step check. Miss any step and the claim fails.*
+*In plain terms: if you claim compliance, you prove it — through one five-step check. Miss any step and the claim fails. A current certification does not lift that burden.*
 
 This section sets out who bears the burden of proof and how this Subcore is enforced:
 
 - **Burden on the asserter:** The burden of demonstrating compliance rests on the system or actor asserting it.
 - **Exclusive enforcement pathway:** All evaluation standards referenced elsewhere in this Subcore are enforced exclusively through sections **1** through **7** of this Subcore.
 - **Integrated pipeline:** Sections **1** through **7** implement one verification pipeline; failure in any section fails the whole.
+- **Certification does not discharge the burden:** System Alignment Certification under Chapter Eight and Institutional Alignment Certification under Chapter Nine apply Subcores 3-A to 3-C; they do not replace them:
+  - a System Certification Record or Institutional Certification Record is not a substitute for meeting sections **3** through **7** whenever compliance is evaluated;
+  - a certification, conditional certification, or recertification does not lower the proof, trace, or evidence standards in this Subcore; and
+  - verified non-compliance under Subcores 3-A to 3-C can reopen a certification through the reopening triggers in [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers), however long the system or institution has held it.
 
 Read in order. Each step builds on the last; skip none.
 
@@ -291,43 +296,6 @@ Sections **4** through **6** set trace, observability, and security limits; this
 - the evidence is not enough to meet the **Evidence must** requirements above.
 
 Where uncertainty prevents definitive demonstration of compliance for materially relevant definition components, apply [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint). Where the burden of proof is not satisfied, default to **non-compliant** status.
-
-<a id="8-relationship-to-system-alignment-certification"></a>
-<a id="8-relationship-to-system-and-institutional-alignment-certification"></a>
-### 8. Relationship to System and Institutional Alignment Certification
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Definition Structure and Component Requirements](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (S3-A); [Definition Integrity, Evasion, and Non-Compliance](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) (S3-B); [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-- Downstream: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B); [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) (S9-B); [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- Read with: [Subcore 8-D — §4 — Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) and [Subcore 9-D — §4 — Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S9-D §4) — verified non-compliance under Subcores 3-A to 3-C can reopen or defeat certification regardless of prior certification.
-
-</details>
-
-<br>
-
-*In plain terms: Subcores 3-A to 3-C set the rules every compliance claim must meet — what definitions mean, when behavior fails them, and how proof must be shown. Chapter Eight and Chapter Nine are separate forum-supervised certification processes that use those rules when a system or institution needs formal alignment certification. A current certification is not a free pass around Subcores 3-A to 3-C.*
-
-This section is **non-operative**. It states an **owner boundary** only.
-
-**Subcores 3-A, 3-B, and 3-C** supply the standing definition and verification substrate:
-- **[Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)** — how definitions are built and kept internally consistent (O/M/A/C)
-- **[Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)** — how definitions apply to real behavior, including non-compliance and evasion
-- **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)** (sections **1** through **7**) — burden of proof, trace maps, observability, security limits, and evidence standards
-
-These apply whenever compliance is evaluated — with or without certification.
-
-**Chapter Eight** and **Chapter Nine** supply the forum-supervised **certification processes**, for systems and for institutions:
-- [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) set the evaluation domains, certification outcomes, certification interval, and contestability chain;
-- System Certification Records are kept under [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), and Institutional Certification Records under [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing); and
-- verified non-compliance reaches Standing Records only through the [Subcore 10-B verified-input gate](subcore_10.020_standing_assessment.md#45-verified-input-gate).
-
-They **apply** Subcores 3-A to 3-C; they do **not** restate them.
-
-Readers must not treat any of the following as allowed. The rules that bind on these points are in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) and [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes):
-- a **System or Institutional Certification Record** as a substitute for ongoing compliance under Subcores 3-A to 3-C
-- **Chapter Eight** or **Chapter Nine** certification, conditional certification, or recertification as lowering the proof, trace, or evidence standards in this Subcore
-- **Subcores 3-A to 3-C** as optional because a system or institution was previously certified — verified non-compliance under those Subcores can reopen or defeat certification under Chapter Eight or Chapter Nine
 
 ---
 

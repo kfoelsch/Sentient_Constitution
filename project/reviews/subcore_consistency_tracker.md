@@ -26,7 +26,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 |---|---|---|---|---|
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
-| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Fixes applied 2026-12-11 (moves 1514–1515); custodian reviewing | former chapter: "this chapter" / "Chapter scope" residue |
+| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Fixes applied 2026-12-11 (moves 1514–1517); custodian reviewing | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
 | 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
