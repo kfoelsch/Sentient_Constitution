@@ -135,7 +135,9 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 
 **Other clusters that serve this aim.** They are not building blocks of Continuity, so they are not listed above. Use one only for the matters its own definition covers:
 
+- [Def.A2 *Forum Families and Dispute Routing*](subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
 - [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+- [Def.I1 *Corpus and Authority Stack*](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
 - [Def.C1 *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
 - [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
 - [Def.C4 *Trust and Trustworthiness*](subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)

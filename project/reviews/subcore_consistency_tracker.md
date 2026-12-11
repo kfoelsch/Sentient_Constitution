@@ -39,7 +39,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Done 2026-12-11 (moves 1514–1518; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Done 2026-12-11 (moves 1520–1521; custodian signed off) |  |
 | 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Done 2026-12-11 (moves 1522–1525; custodian signed off) |  |
-| 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Checked 2026-12-11; report sent |  |
+| 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Fixes applied 2026-12-11 (move 1526); custodian reviewing |  |
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Not checked |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Not checked |  |
 | 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Not checked |  |
@@ -153,3 +153,5 @@ Found in all seven files, proposed as one theme pass: §1 opens "Chapter Three, 
 ### 3-F Flourishing (checked 2026-12-11; report sent)
 
 Shared apex findings apply. File-specific: In scope defines the act of judging, not the aim (Preamble §1: sentient wellbeing sustained through truth, safety, trustworthiness, and meaningful agency); Primary measure links no measurement family; the Continuity pairing rule sits in Primary assessment but not in Primary failure (3-E now has its mirror there); Constituents bullets pack the definition and its cluster with semicolons; "Other Flourishing-primary clusters" lead-in needs the 3-E wording, and its 8 items group by band; Read-with list of 10 to group; Out of scope to match 3-E; question whether Def.I1 Corpus and Authority Stack and Def.A2 Forum Families belong among Flourishing-primary clusters.
+
+Noted for the band-file phase: cluster Constitutional frame lines call Continuity and Integrative "legs" (Def.C1 to Def.C4, Def.I1), though Continuity is an aim and Integrative a band; Def.C3 and Def.C4 are Flourishing-primary but listed among the clusters that serve Continuity in 3-E.

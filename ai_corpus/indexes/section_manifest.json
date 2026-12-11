@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T11:09:28+00:00",
+  "generated_at": "2026-12-11T12:48:48+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1038,25 +1038,25 @@
       ]
     },
     "subcore_03.045_apex_continuity_aim.md": {
-      "total_lines": 179,
+      "total_lines": 181,
       "sections": [
-        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":179,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
+        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":181,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
         {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":58,"line_end":75,"anchor":null},
         {"header":"Continuity: Head Definition","level":3,"line_start":76,"line_end":108,"anchor":null},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":109,"line_end":148,"anchor":"#continuity-aim-decomposition"},
-        {"header":"Measuring Continuity","level":3,"line_start":149,"line_end":179,"anchor":"#measuring-continuity"}
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":109,"line_end":150,"anchor":"#continuity-aim-decomposition"},
+        {"header":"Measuring Continuity","level":3,"line_start":151,"line_end":181,"anchor":"#measuring-continuity"}
       ]
     },
     "subcore_03.050_apex_flourishing_aim.md": {
-      "total_lines": 159,
+      "total_lines": 165,
       "sections": [
-        {"header":"SUBCORE 3-F: FLOURISHING (CONSTITUTIONAL AIM)","level":1,"line_start":2,"line_end":159,"anchor":"#subcore-3-f-flourishing-constitutional-aim"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":42,"line_end":47,"anchor":null},
-        {"header":"2. Why Flourishing Is a Constitutional Aim","level":3,"line_start":48,"line_end":66,"anchor":null},
-        {"header":"Flourishing: Head Definition","level":3,"line_start":67,"line_end":102,"anchor":"#flourishing-constitutional"},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":103,"line_end":130,"anchor":"#flourishing-aim-decomposition"},
-        {"header":"Measuring Flourishing (Preamble Measurement Family)","level":3,"line_start":131,"line_end":159,"anchor":"#flourishing-measurement-family"}
+        {"header":"SUBCORE 3-F: FLOURISHING (CONSTITUTIONAL AIM)","level":1,"line_start":2,"line_end":165,"anchor":"#subcore-3-f-flourishing-constitutional-aim"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":38,"line_end":51,"anchor":null},
+        {"header":"2. Why Flourishing Is a Constitutional Aim","level":3,"line_start":52,"line_end":70,"anchor":null},
+        {"header":"Flourishing: Head Definition","level":3,"line_start":71,"line_end":108,"anchor":"#flourishing-constitutional"},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":109,"line_end":134,"anchor":"#flourishing-aim-decomposition"},
+        {"header":"Measuring Flourishing","level":3,"line_start":135,"line_end":165,"anchor":"#measuring-flourishing"}
       ]
     },
     "subcore_03.055_apex_oversight_leg.md": {

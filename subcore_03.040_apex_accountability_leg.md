@@ -88,7 +88,7 @@ Every system that affects sentients holds some power over them. Accountability i
   - Hold actors answerable — the Tetrad leg this entry names.
   - **In scope:** Material decisions, failures, and behaviors can be attributed to identifiable actors, roles, or system components, who can be answered for through review, [redress](subcore_03.070_band_accountability.md#redress-and-remediation), or correction proportional to impact.
   - **Depends on:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), [Attributable Action](subcore_03.070_band_accountability.md#attributable-action), [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity), and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) — the conditions and channels this leg needs in order to work. Each term's detailed scope and how-to-measure rules live on its own definition; start from [Tetrad Leg Decomposition](#accountability-tetrad-leg-decomposition).
-  - **Out of scope:** the detailed scope, measurement layers, and implementation mechanics owned by the definitions under this leg and by the implementation files.
+  - **Out of scope:** what the other Accountability definitions set for themselves, namely the scope of each term and its measures, and how the leg is put into practice, which the implementation files set.
 <a id="accountability-m"></a>
 <a id="accountability-a"></a>
 - **How to measure and assess**
