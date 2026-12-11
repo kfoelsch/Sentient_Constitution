@@ -663,35 +663,22 @@ A dependent cluster adds a head before its members. The head says when the clust
 *In plain terms: a constitutional requirement follows the act, not its packaging. Changing the label, route, owner, forum, document, or timing of the same act does not lift the requirement. Emergency, contract, certification, and similar framings are allowed only when the step itself follows this Constitution. Whether a requirement was met is judged on checkable evidence of what the act does, not on its own label or paperwork.*
 
 - **What it is**
-  - **In scope:** A constitutional requirement attaches to the substantive act.
-    - **No escape by repackaging:** The requirement cannot be avoided by changing any of these for the same act:
-      - its label;
-      - its route;
-      - its owner, including a supplier, partner, or other system that performs or bears the act;
-      - its forum;
-      - its document; or
-      - its timing.
-      Packaging the act as a special process does not skip it either.
-    - **Judged on substance:** Whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork.
-    - **Special framings:** The following framings, and comparable ones, are allowed only if the step itself follows this Constitution:
-      - emergency designation;
-      - Adoption Transition planning;
-      - implementation detail;
-      - custody transfer;
-      - certification;
-      - contract;
-      - standing consequence;
-      - institutional restructuring;
-      - efficiency, cost, innovation, or scale justification; and
-      - administrative convenience.
-    - **What they may never bypass:** No framing may be used to bypass:
-      - Rights-Floor minimums;
-      - the rules for lawfully changing the Constitution;
-      - [Contestability](subcore_03.070_band_accountability.md#contestability);
-      - [Auditability](subcore_03.085_band_oversight.md#auditability);
-      - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); or
-      - functional independence and separation of duties.
-  - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
+  - **In scope:**
+    - **Covers:** every constitutional requirement that attaches to a substantive act.
+    - **Rule:**
+      - **the requirement stays with the act:** a constitutional requirement attaches to the substantive act;
+      - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
+      - **some requirements no framing may bypass:**
+        - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
+        - **checks:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); and
+        - **independence:** functional independence and separation of duties.
+    - **Not a defense:**
+      - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
+      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
+        - **an emergency or a transition:** declaring an emergency, or planning an Adoption Transition;
+        - **a legal or administrative label:** calling the act an implementation detail, a custody transfer, a certification, a contract, a standing consequence, or an institutional restructuring; or
+        - **a practical justification:** saying the act is needed to save time or money, to innovate, or to work at scale, or that it is simply easier to administer.
+  - **Out of scope:** everyday choices about how, through which channel, or when to do something, as long as every constitutional requirement for the act still applies.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
 
@@ -699,8 +686,8 @@ A dependent cluster adds a head before its members. The head says when the clust
 - **What must hold**
   - **Primary failure:** Any of these is non-compliant:
     - avoiding a constitutional requirement by changing the label, route, owner, forum, document, or timing of the same act;
-    - using an allowed framing whose own step does not follow this Constitution;
-    - a no-bypass statement or review step that leaves the act's actual treatment unchanged; or
+    - describing the act as an emergency, a contract, or one of the other descriptions listed under **Not a defense**, when the step taken under that description does not itself follow this Constitution;
+    - a review, or a statement that every requirement was met, that is only for show, because the act still skips the requirement it was meant to catch; or
     - accepting the actor's own label, self-report, or paperwork as proof that a requirement was met.
 <!-- ch3-example:end -->
 
