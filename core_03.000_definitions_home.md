@@ -674,10 +674,10 @@ A dependent cluster adds a head before its members. The head says when the clust
         - **independence:** functional independence and separation of duties.
     - **Not a defense:**
       - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
-      - **a special framing,** unless the step itself follows this Constitution. Comparable framings count the same way:
-        - **crisis and transition:** emergency designation and Adoption Transition planning;
-        - **legal and administrative form:** implementation detail, custody transfer, certification, contract, standing consequence, and institutional restructuring; and
-        - **justifications:** efficiency, cost, innovation, or scale justification, and administrative convenience.
+      - **calling the act something special:** describing the act in one of the ways below does not excuse it. The step is allowed only if the step itself follows this Constitution, and descriptions like these are treated the same way:
+        - **an emergency or a transition:** declaring an emergency, or planning an Adoption Transition;
+        - **a legal or administrative label:** calling the act an implementation detail, a custody transfer, a certification, a contract, a standing consequence, or an institutional restructuring; or
+        - **a reason to cut corners:** efficiency, cost, innovation, scale, or administrative convenience.
   - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
