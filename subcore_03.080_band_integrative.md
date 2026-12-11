@@ -162,7 +162,10 @@ A constitution with many parts can be played off against itself: one rule cited 
 
     **Primary assessment:**
     - Ask whether the matter is a Constitutional Contract Layer question: authorizing who governs, by what legitimacy mechanism, and on what lasting terms. That function marks this layer — not how large, loud, or widely used the system is.
-    - Check constitutional alignment of that contract: the claimed authority must match a [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism), the [political-equality floor](core_20.000_governance.md#61-entitlement-and-eligibility) where foundational choice applies, and the stewardship and Rights-Floor duties that keep governing power answerable under this Constitution ([Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement)).
+    - Check that the authority being claimed is legitimate under this Constitution. It must:
+      - come from a [documented legitimacy mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism);
+      - give every entitled sentient an equal voice where a founding choice is being made (the [political-equality floor](core_20.000_governance.md#61-entitlement-and-eligibility)); and
+      - keep governing power answerable through the stewardship and Rights-Floor duties ([Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement)).
     - Apply [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers): keep founding authorization separate from ordinary stakeholder participation inside already-authorized systems.
     - Do not treat silence, merely using a system, market presence, or branding as the Constitutional Contract or as consent to be governed.
 <a id="constitutional-contract-layer-c"></a>
