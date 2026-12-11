@@ -5,7 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from data_type_description_audit import canonical_types, findings, inventory_findings
+from data_type_description_audit import canonical_subtypes, canonical_types, diagram_findings, findings, inventory_findings
 
 
 class DataTypeDescriptionTests(unittest.TestCase):
@@ -63,6 +63,40 @@ class DataTypeDescriptionTests(unittest.TestCase):
 
     def test_partial_contextual_list_is_not_exhaustive(self):
         self.assertEqual(inventory_findings('Privacy includes Type I and Type K.', {'E', 'I', 'K'}), [])
+
+    def test_complete_diagram_includes_type_and_subtypes(self):
+        canonical = '#### 12.1 Type E: Emergency\n#### 12.2 Type K: Key\n- **Public K** — open\n- **Private K** — restricted\n'
+        types, subtypes = canonical_types(canonical), canonical_subtypes(canonical)
+        chart = '```mermaid\nflowchart TB\nsubgraph TypeGrid[" "]\nE["Type E"]\nKP["Public K"]\nKV["Private K"]\nend\n```\n'
+        self.assertEqual(diagram_findings(chart, types, subtypes), [])
+        missing_type = chart.replace('E["Type E"]\n', '')
+        self.assertIn("missing=['E']", diagram_findings(missing_type, types, subtypes)[0][1])
+        missing_subtype = chart.replace('KV["Private K"]\n', '')
+        self.assertIn("('Private', 'K')", diagram_findings(missing_subtype, types, subtypes)[0][1])
+
+    def test_partial_diagram_is_not_a_type_grid(self):
+        chart = '```mermaid\nflowchart TB\nE["Type E"]\n```\n'
+        self.assertEqual(diagram_findings(chart, {'E', 'K'}, {('Public', 'K')}), [])
+
+    def test_type_outside_grid_cannot_fill_missing_type(self):
+        chart = '```mermaid\nflowchart TB\nE["Type E"]\nsubgraph TypeGrid[" "]\nK["Type K"]\nend\n```\n'
+        result = diagram_findings(chart, {'E', 'K'}, set())
+        self.assertIn("missing=['E']", result[0][1])
+
+    def test_guide_diagram_is_scanned_by_command(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'subcore_04.070_data_types.md').write_text('#### 12.1 Type E: Emergency\n#### 12.2 Type K: Key\n- **Public K** — open\n- **Private K** — restricted\n')
+            (root / 'guides').mkdir()
+            (root / 'guides' / 'overview.md').write_text('```mermaid\nsubgraph TypeGrid[" "]\nE["Type E"]\nKP["Public K"]\nend\n```\n')
+            result = subprocess.run([sys.executable, str(Path(__file__).with_name('data_type_description_audit.py')), '--root', str(root)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 1)
+            self.assertIn('guides/overview.md:2:', result.stdout)
+            self.assertIn("('Private', 'K')", result.stdout)
+
+    def test_unclosed_grid_is_reported(self):
+        chart = '```mermaid\nsubgraph TypeGrid[" "]\nE["Type E"]\n```\n'
+        self.assertIn('unterminated', diagram_findings(chart, {'E'}, set())[0][1])
 
     def test_invalid_canonical_inventory_is_rejected(self):
         with self.assertRaises(ValueError):
