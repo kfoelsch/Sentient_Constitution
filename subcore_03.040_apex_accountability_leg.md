@@ -100,12 +100,12 @@ Every system that affects sentients holds some power over them. Accountability i
     - **attribution fails:**
       - material harm is unattributable; or
       - accountability rests on labels or ceremonies that do not actually change the governed behavior;
-    - **recourse fails:**
-      - accountability pathways are non-functional or illusory where accountability is materially required; or
-      - attribution exists in form while affected parties lack functional [Contestability](subcore_03.070_band_accountability.md#contestability) to invoke review, redress, or correction; or
-    - **a change in structure erases duties:**
-      - verified duties are extinguished by receivership, restructuring, asset transfer, dissolution, or comparable formal-structure change alone; or
-      - successor or estate arrangements leave material obligations unassigned or practically unenforceable where proportionate transfer or satisfaction was feasible.
+    - **there is no real way to hold anyone to account:**
+      - the ways to hold someone to account exist only on paper, or do not work, where accountability matters; or
+      - it is clear on paper who is responsible, but affected sentients have no working way to challenge it ([Contestability](subcore_03.070_band_accountability.md#contestability)) and get it reviewed, corrected, or put right; or
+    - **reorganizing makes duties disappear:**
+      - a verified duty is wiped out only because the party went into receivership, restructured, moved its assets, dissolved, or changed its legal form in some similar way; or
+      - when a party ends, its successors or estate leave important obligations with no one to carry them, or with no practical way to enforce them, even though a fair transfer or settlement was possible.
 
 ---
 
