@@ -623,7 +623,7 @@ Right-to-exit pathway integrity
   - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*);
   - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
   - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-- Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **N**, and **S**
+- Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
 - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
 - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -670,10 +670,10 @@ data-retention and lifecycle-integrity terms
 <a id="accountability-preserving-record-minimum"></a>
 Accountability-preserving record minimum
 
-*In plain terms: where required, retention must keep enough Type **E**, **G**, **O**, **H**, **I**, or **S** records to reconstruct material events, audit conduct, verify claims, support challenge and redress, preserve continuity, and recover from failure.*
+*In plain terms: where required, retention must keep enough Type **E**, **G**, **O**, **H**, **I**, **K**, or **S** records to reconstruct material events, audit conduct, verify claims, support challenge and redress, preserve continuity, and recover from failure.*
 
 - **What it is**
-  - **In scope:** Where required, retention must keep enough Type **E**, **G**, **O**, **H**, **I**, or **S** records to reconstruct material events, audit conduct, verify claims, support challenge and redress, preserve continuity, and recover from failure.
+  - **In scope:** Where required, retention must keep enough Type **E**, **G**, **O**, **H**, **I**, **K**, or **S** records to reconstruct material events, audit conduct, verify claims, support challenge and redress, preserve continuity, and recover from failure.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in accountability-preserving record minimum.
 <a id="accountability-preserving-record-minimum-a"></a>
 - **How to measure and assess**
@@ -687,10 +687,10 @@ Accountability-preserving record minimum
 <a id="anti-surveillance-and-anti-coercion-accumulation-limits"></a>
 Anti-surveillance and anti-coercion accumulation limits
 
-*In plain terms: retention must not become hidden surveillance, coercive leverage, or a way to reconstruct protected internal states beyond the justified scope, especially through Type **H**, **I**, or **N** data.*
+*In plain terms: retention must not become hidden surveillance, coercive leverage, or a way to reconstruct protected internal states beyond the justified scope, especially through Type **H**, **I**, **K**, or **N** data.*
 
 - **What it is**
-  - **In scope:** Retention must not become hidden surveillance, coercive leverage, or a way to reconstruct protected internal states beyond the justified scope, especially through Type **H**, **I**, or **N** data.
+  - **In scope:** Retention must not become hidden surveillance, coercive leverage, or a way to reconstruct protected internal states beyond the justified scope, especially through Type **H**, **I**, **K**, or **N** data.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in anti-surveillance and anti-coercion accumulation.
 <a id="anti-surveillance-and-anti-coercion-accumulation-limits-a"></a>
 - **How to measure and assess**

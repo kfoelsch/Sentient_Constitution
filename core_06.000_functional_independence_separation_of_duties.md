@@ -470,7 +470,7 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - hands the record seat for those acts to the holder the member names, and stays the record seat holder until the member names one, so the Act Records stay reconstructable while a challenge, correction, or remedy is open ([§9 Act Records and Attributable Handoffs](#9-act-records-and-attributable-handoffs)); and
   - keeps only what its own duties still require, such as the Act Record of an act it hosted for another member or of an act still under challenge, and only for the retention period it disclosed ([Subcore 4-A §11.3 Collection notice and deletion](subcore_04.070_data_types.md#113-collection-notice-and-deletion)).
 - **Data kept by the group:** What the group keeps is handled by data type under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications):
-  - **Identity and attribution data (Type I):** used only to verify who held each seat and who acted;
+  - **Identity and attribution data (Type K; also Type I where personal):** used only to verify who held each seat and who acted;
   - **Participation and transaction data (Type I where personal; Type H where non-personal):** used only for the official record, audit, and challenge duties of the act;
   - **Governance source data (Type G):** open to audit and not public by default;
   - **Safety, security, and investigation material (Type S):** kept only for its time-bound review; and
