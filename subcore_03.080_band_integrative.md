@@ -477,8 +477,8 @@ A constitution with many parts can be played off against itself: one rule cited 
 - **What must hold**
   - **Primary failure:** Any of these is non-compliant:
     - avoiding a constitutional requirement by changing the label, route, owner, forum, document, or timing of the same act;
-    - using an allowed framing whose own step does not follow this Constitution;
-    - a no-bypass statement or review step that leaves the act's actual treatment unchanged; or
+    - describing the act as an emergency, a contract, or one of the other descriptions listed under **Not a defense**, when the step taken under that description does not itself follow this Constitution;
+    - declaring that no requirement was bypassed, or running a review, when the act is still handled exactly as it would have been without that declaration or review; or
     - accepting the actor's own label, self-report, or paperwork as proof that a requirement was met.
 
 ---
