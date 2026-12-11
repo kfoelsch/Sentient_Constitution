@@ -1225,7 +1225,7 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 
 <br>
 
-*In plain terms: keep identity bindings accurate, let compromised credentials be revoked and replaced, and remember that a sentient's identifier is personal data even when it is public.*
+*In plain terms: keep identity bindings accurate, let compromised credentials be revoked and replaced, and remember that a sentient's identifier is personal data even when it is public. A sentient that chose to make an identifier public can take that choice back.*
 
 **Common integrity duties.** Systems handling Type K must, as applicable to the identity or credential:
 - maintain accurate, verifiable bindings and attribution; correct errors and prevent impersonation or misleading substitution
@@ -1235,6 +1235,7 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 **Overlap and sentient rights:**
 - Type K information about an identified or reasonably identifiable sentient is **also Type I**. Public K does not waive consent, privacy, the anti-sale and anti-brokerage floor, or other Type I protections; apply the lawful biography and historical-use routes where they fit.
 - **Public K and Type I together:** Where information is both Public K and Type I, the authority that makes it Public K, such as the sentient's own informed choice to publish an identifier or a constitutional rule that requires it to be public, is the authorized Type I disclosure for that identification or verification purpose. The most-protective rule in [§3 Determination of Classification](#3-determination-of-classification) does not block that authorized publication. Every other Type I limit still applies: the information may not be compiled, profiled, sold, or brokered, or used to reach or identify the sentient in an unrelated context.
+- **Revoking public status:** A sentient may revoke the public status of an identifier or verification item it chose to make public, at any time and without giving reasons. The item then returns to **Private K**: systems must make no new public display or use of it once they receive the revocation, and must support replacement under [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability). Revocation cannot recall copies already released beyond an adopter's reach. Where a constitutional rule requires the item to be public, the sentient cannot revoke that status, but may ask for a replacement identifier where the rule allows one.
 - Type K material is **also Type S** where it meets that type’s security-risk definition, and **Type G**, **Type H**, or another type where that type fits. A public label cannot override a more protective applicable duty or make private authentication material safe to disclose.
 - Sentient self-ownership, separation, revocation, and recovery remain governed by [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability). Classifying a system or institution as Type K does not give it a sentient’s rights.
 
