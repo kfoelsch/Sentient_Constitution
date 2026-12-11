@@ -21,7 +21,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 | # | Subcore | File | Status | Notes |
 |---|---|---|---|---|
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Checked 2026-12-11 | former chapter: "this chapter" / "Chapter scope" residue |
-| 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
+| 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Checked 2026-12-11 | former chapter: "this chapter" / "Chapter scope" residue |
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
 | 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
@@ -98,6 +98,12 @@ CJS, CS, CI, and CF files (80), after the subcore pass. Not yet listed file by f
 ### 3-A Definition structure (checked 2026-12-11)
 
 Reported in the project thread. Open: layer alignment between measures and failures (meaning); broken-definition fallback in §4.4 (meaning); ownership line between §4.2 and Subcore 3-B (meaning); wiring and stale pointers (cleanup).
+
+### 3-B Definition integrity (checked 2026-12-11)
+
+Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-L (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
+
+Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
 
 ### 4-A Data types (checked 2026-12-11)
 
