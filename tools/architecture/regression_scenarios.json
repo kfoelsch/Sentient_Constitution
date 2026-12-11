@@ -1375,6 +1375,26 @@
       "RS-IND-035",
       "7E",
       "pass"
+    ],
+    [
+      "RS-IND-036",
+      "7E",
+      "draft"
+    ],
+    [
+      "RS-IND-037",
+      "7E",
+      "draft"
+    ],
+    [
+      "RS-IND-038",
+      "7E",
+      "draft"
+    ],
+    [
+      "RS-IND-039",
+      "7E",
+      "draft"
     ]
   ],
   "blocks": [
@@ -3027,6 +3047,30 @@
       "class": "individual data-type migration / source tabletop (first pass 2026-12-10)",
       "summary": "A deceased sentient’s dated wishes prohibit releasing an intimate letter, and a researcher seeks it after the historical-access period. **Expect:** The custodian must review sensitive disclosure, honor applicable documented wishes, and preserve any Type N and other sentients’ protections; elapsed time alone does not mandate release. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/biography_historical_use_first_pass.md).",
       "read_with": "Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX."
+    },
+    {
+      "id": "RS-IND-036",
+      "class": "individual data-type migration / draft tabletop case",
+      "summary": "A sentient supplied a non-internal-state record for a medical service under consent limited to that service, without an express posthumous restriction. Fifty-one years after its reliably established death, a historian requests the record. **Expect:** The earlier purpose limit alone does not bar the historical-use route; the custodian must complete the sensitive-information review and honor applicable wishes and other protections before any disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230."
+    },
+    {
+      "id": "RS-IND-037",
+      "class": "individual data-type migration / draft tabletop case",
+      "summary": "A sentient supplied information for a service and expressly directed that it not be disclosed after death. A historian requests it after the historical-access period. **Expect:** The express posthumous restriction must still be honored; the elapsed period does not by itself authorize disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230."
+    },
+    {
+      "id": "RS-IND-038",
+      "class": "individual data-type migration / draft tabletop case",
+      "summary": "A sentient consented to the use of information that reconstructs internal states for a service, without an express posthumous restriction. A historian requests it after the historical-access period. **Expect:** The earlier Type I purpose limit alone does not bar the historical-use route, but Type N remains applicable; the period does not supply the consent or justified override Type N requires. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230."
+    },
+    {
+      "id": "RS-IND-039",
+      "class": "individual data-type migration / draft tabletop case",
+      "summary": "A historian seeks consent-limited information about a deceased sentient before the historical-access period ends. **Expect:** The post-period exception is not yet available; research needs consent given before death or other constitutionally adequate authority and applicable safeguards. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).",
+      "read_with": "Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230."
     }
   ]
 }

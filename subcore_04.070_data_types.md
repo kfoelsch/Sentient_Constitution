@@ -246,7 +246,7 @@ Systems must **not**:
 - use **dark patterns**, such as buried terms or a pressured checkbox, to coerce, manipulate, or deceive a sentient into giving consent
 - **infer consent from behavior**
 - assume consent through participation in unrelated systems
-- transfer or repurpose consented data without **explicit reauthorization**
+- transfer or repurpose consented data without **explicit reauthorization**, except for historical use after the historical-access period as authorized and limited by [§6.6.4 Biography and historical use](#664-biography-and-historical-use)
 
 #### 6.5 Security and intelligence use
 
@@ -327,6 +327,7 @@ The following rules set what this rule reaches:
 **Historical use after death.** The historical-access period is fifty years after a sentient’s death. After it ends, information about that sentient may be used and disclosed for historical research, biography, or comparable historical purposes under this route. The information remains **Type I**; the passage of time does not require public release, deletion, or reclassification and does not authorize sale or brokerage of the data. Before the historical-access period ends, research remains possible with consent given before death or other constitutionally adequate authority and applicable safeguards.
 
 - **Starting and checking the clock:** The historical-access period runs from the date of death, established by reliable evidence and recorded by the custodian. Where death, its date, or continued existence is materially uncertain, the custodian must not presume the period has expired; use another applicable authority or seek a determination through the applicable forum. No particular document or biological substrate is required as the sole proof.
+- **Earlier consent and posthumous restrictions:** After the historical-access period ends, an earlier consent that limited information to a particular purpose does not by itself bar historical use under this route. An express restriction that the sentient made to apply after death must still be honored, along with the sentient’s other documented posthumous wishes. This route does not infer consent to any other use or override the protections of another sentient or another applicable type.
 - **Sensitive information and review:** Before disclosing sensitive information under this route, the custodian must review the purpose, the information needed, documented wishes, foreseeable harm, and feasible limits or redactions. The review must be proportionate to the sensitivity and impact, documented, open to challenge, and capable of independent review. It must not withhold information merely because it is unfavorable or inconvenient.
 - **Other protections and sentients:** Information about another sentient in the same document keeps that sentient’s own protections, including consent or other adequate authority where required. **Type N**, likeness, protected investigation, and other applicable protections do not expire merely because the historical-access period ended. Honor documented posthumous wishes and applicable posthumous duties under **CI-4.230** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*) and **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 
