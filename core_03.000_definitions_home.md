@@ -663,34 +663,21 @@ A dependent cluster adds a head before its members. The head says when the clust
 *In plain terms: a constitutional requirement follows the act, not its packaging. Changing the label, route, owner, forum, document, or timing of the same act does not lift the requirement. Emergency, contract, certification, and similar framings are allowed only when the step itself follows this Constitution. Whether a requirement was met is judged on checkable evidence of what the act does, not on its own label or paperwork.*
 
 - **What it is**
-  - **In scope:** A constitutional requirement attaches to the substantive act.
-    - **No escape by repackaging:** The requirement cannot be avoided by changing any of these for the same act:
-      - its label;
-      - its route;
-      - its owner, including a supplier, partner, or other system that performs or bears the act;
-      - its forum;
-      - its document; or
-      - its timing.
-      Packaging the act as a special process does not skip it either.
-    - **Judged on substance:** Whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork.
-    - **Special framings:** The following framings, and comparable ones, are allowed only if the step itself follows this Constitution:
-      - emergency designation;
-      - Adoption Transition planning;
-      - implementation detail;
-      - custody transfer;
-      - certification;
-      - contract;
-      - standing consequence;
-      - institutional restructuring;
-      - efficiency, cost, innovation, or scale justification; and
-      - administrative convenience.
-    - **What they may never bypass:** No framing may be used to bypass:
-      - Rights-Floor minimums;
-      - the rules for lawfully changing the Constitution;
-      - [Contestability](subcore_03.070_band_accountability.md#contestability);
-      - [Auditability](subcore_03.085_band_oversight.md#auditability);
-      - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); or
-      - functional independence and separation of duties.
+  - **In scope:**
+    - **Covers:** every constitutional requirement that attaches to a substantive act.
+    - **Rule:**
+      - **the requirement stays with the act:** a constitutional requirement attaches to the substantive act;
+      - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
+      - **some requirements no framing may bypass:**
+        - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
+        - **checks:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); and
+        - **independence:** functional independence and separation of duties.
+    - **Not a defense:**
+      - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
+      - **a special framing,** unless the step itself follows this Constitution. Comparable framings count the same way:
+        - **crisis and transition:** emergency designation and Adoption Transition planning;
+        - **legal and administrative form:** implementation detail, custody transfer, certification, contract, standing consequence, and institutional restructuring; and
+        - **justifications:** efficiency, cost, innovation, or scale justification, and administrative convenience.
   - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.

@@ -141,16 +141,13 @@ A constitution with many parts can be played off against itself: one rule cited 
 *In plain terms: this is the layer that answers who may govern, by what legitimacy, and under what lasting terms — not ordinary consultation, usage, or branding.*
 
 - **What it is**
-  - **In scope:** The authorization layer for governing authority itself. It covers:
-    - who may govern;
-    - by what legitimacy mechanism; and
-    - under what scope and durable terms.
-
-    It includes:
-    - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-    - [documented legitimacy mechanisms](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism) under [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism);
-    - [adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [reauthorization](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) rules ([Chapter Twenty §3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](core_20.000_governance.md#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); [Chapter Twenty-Four §5 Adoption Framing and Scope of Authority](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); and
-    - the [political-equality floor](core_20.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority — entitled sentients have equal voice at that layer ([Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)).
+  - **In scope:**
+    - **Covers:** the authorization layer for governing authority itself: who may govern, by what legitimacy mechanism, and under what scope and durable terms. It includes:
+      - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+      - [documented legitimacy mechanisms](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism) under [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism);
+      - [adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [reauthorization](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) rules ([Chapter Twenty §3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](core_20.000_governance.md#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); [Chapter Twenty-Four §5 Adoption Framing and Scope of Authority](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); and
+      - the [political-equality floor](core_20.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority.
+    - **Rule:** entitled sentients have equal voice at that layer ([Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)).
   - **Out of scope:**
     - ordinary stakeholder consultation;
     - operational participation;
@@ -316,16 +313,17 @@ A constitution with many parts can be played off against itself: one rule cited 
 *In plain terms: reward real invention and useful creation — but do not let that reward harden into lasting lock-up of repair, reuse, research, or public-interest use.*
 
 - **What it is**
-  - **In scope:** The constitutional rule for rewarding invention, research, building, and creation that is materially novel and socially useful — without letting that reward become durable enclosure.
-    - Constitutional warrant: under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application), reward may legitimately track [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) and [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency); [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) guards against rewarding busywork, warehousing, or enclosure friction that serves no constitutional purpose.
-    - Reward may recognize contribution, development burden, and disclosure.
-    - It may include temporary exclusion only when that exclusion is:
-      - narrow;
-      - time-bounded;
-      - reviewable; and
-      - justified.
-    - Attribution is not exclusion; credit and source history may persist after any exclusion ends.
-    - Applies where reward structures could affect [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), or [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+  - **In scope:**
+    - **Covers:** rewarding invention, research, building, and creation that is materially novel and socially useful, without letting that reward become durable enclosure, wherever reward structures could affect:
+      - [Wellbeing](subcore_03.075_band_continuity.md#wellbeing);
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+      - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+    - **Rule:**
+      - **what reward may track:** contribution, development burden, and disclosure; under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application), it may also track [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) and [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
+      - **no reward for friction:** [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) guards against rewarding busywork, warehousing, or enclosure friction that serves no constitutional purpose;
+      - **exclusion only when narrow:** reward may include temporary exclusion only when that exclusion is narrow, time-bounded, reviewable, and justified; and
+      - **credit outlasts exclusion:** attribution is not exclusion; credit and source history may persist after any exclusion ends.
   - **Depends on:** [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) — constitutive bounds. Any exclusion must be necessity- and proportionality-justified, and control over use must not harden into:
     - permanent scarcity;
     - Systemic Lock-In; or
@@ -451,34 +449,21 @@ A constitution with many parts can be played off against itself: one rule cited 
 *In plain terms: a constitutional requirement follows the act, not its packaging. Changing the label, route, owner, forum, document, or timing of the same act does not lift the requirement. Emergency, contract, certification, and similar framings are allowed only when the step itself follows this Constitution. Whether a requirement was met is judged on checkable evidence of what the act does, not on its own label or paperwork.*
 
 - **What it is**
-  - **In scope:** A constitutional requirement attaches to the substantive act.
-    - **No escape by repackaging:** The requirement cannot be avoided by changing any of these for the same act:
-      - its label;
-      - its route;
-      - its owner, including a supplier, partner, or other system that performs or bears the act;
-      - its forum;
-      - its document; or
-      - its timing.
-      Packaging the act as a special process does not skip it either.
-    - **Judged on substance:** Whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork.
-    - **Special framings:** The following framings, and comparable ones, are allowed only if the step itself follows this Constitution:
-      - emergency designation;
-      - Adoption Transition planning;
-      - implementation detail;
-      - custody transfer;
-      - certification;
-      - contract;
-      - standing consequence;
-      - institutional restructuring;
-      - efficiency, cost, innovation, or scale justification; and
-      - administrative convenience.
-    - **What they may never bypass:** No framing may be used to bypass:
-      - Rights-Floor minimums;
-      - the rules for lawfully changing the Constitution;
-      - [Contestability](subcore_03.070_band_accountability.md#contestability);
-      - [Auditability](subcore_03.085_band_oversight.md#auditability);
-      - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); or
-      - functional independence and separation of duties.
+  - **In scope:**
+    - **Covers:** every constitutional requirement that attaches to a substantive act.
+    - **Rule:**
+      - **the requirement stays with the act:** a constitutional requirement attaches to the substantive act;
+      - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
+      - **some requirements no framing may bypass:**
+        - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
+        - **checks:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); and
+        - **independence:** functional independence and separation of duties.
+    - **Not a defense:**
+      - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
+      - **a special framing,** unless the step itself follows this Constitution. Comparable framings count the same way:
+        - **crisis and transition:** emergency designation and Adoption Transition planning;
+        - **legal and administrative form:** implementation detail, custody transfer, certification, contract, standing consequence, and institutional restructuring; and
+        - **justifications:** efficiency, cost, innovation, or scale justification, and administrative convenience.
   - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
 <a id="no-bypass-a"></a>
 - **How to measure and assess**
@@ -718,11 +703,16 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 *In plain terms: when two readings or two rules apply to the same thing, pick the one that protects sentients most when everything is taken together. Do not pick the one that only sounds harsher. This one test applies wherever the corpus chooses between readings or rules.*
 
 - **What it is**
-  - **In scope:** The standard for choosing between two or more readings of this Constitution, or between two or more incorporated or implementation rules that apply to the same materially scoped obligation or risk. The choice with the Fullest Protective Effect is the one that, taken as an integrated whole, preserves the strongest protective, safety, accountability, and traceability requirements for that obligation or risk. It governs:
-    - the ambiguity rule in [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution);
-    - the incorporation-layer rules in [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer), including the choice among incorporated texts, the clearly adopted baseline when custody records are unreliable, and the choice between adopted implementation files; and
-    - every implementation-file rule that says which of two overlapping requirements, profiles, or classes governs.
-  - **Out of scope:** [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness), which is severity with no added protection. Also out of scope are the levels of review in [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny), and the relation between this Constitution and stricter external law, which [Chapter Twenty-Three §5.2 Stricter External Protections](core_23.000_expansion_supremacy.md#52-stricter-external-protections) governs.
+  - **In scope:**
+    - **Covers:** choosing between two or more readings of this Constitution, or between two or more incorporated or implementation rules that apply to the same materially scoped obligation or risk. It governs:
+      - the ambiguity rule in [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution);
+      - the incorporation-layer rules in [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer), including the choice among incorporated texts, the clearly adopted baseline when custody records are unreliable, and the choice between adopted implementation files; and
+      - every implementation-file rule that says which of two overlapping requirements, profiles, or classes governs.
+    - **Rule:** choose the reading or rule with the Fullest Protective Effect: the one that, taken as an integrated whole, preserves the strongest protective, safety, accountability, and traceability requirements for that obligation or risk.
+  - **Out of scope:**
+    - [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness), which is severity with no added protection;
+    - the levels of review in [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny); and
+    - the relation between this Constitution and stricter external law, which [Chapter Twenty-Three §5.2 Stricter External Protections](core_23.000_expansion_supremacy.md#52-stricter-external-protections) governs.
 <a id="fullest-protective-effect-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the party who chose between readings or rules can show that the choice protects sentients most.
@@ -1337,18 +1327,18 @@ See **Anti-Segmentation Principle**.
 *In plain terms: a constitutional constraint is a binding limit that decides whether a claim, action, or practice is valid under this Constitution — not optional advice. Constraints come in ranked kinds: higher kinds control, and lower kinds must not narrow them.*
 
 - **What it is**
-  - **In scope:** A binding limit, condition, or discipline imposed by this Constitution that determines whether a constitutional claim, system action, governance act, limitation, disclosure practice, evaluation, implementation practice, or source-layer claim is valid.
-
-    Constitutional Constraints bind every system, institution, and other body, at every class and in every context, including Class P and sandboxed scope. Class scales the intensity, form, and machinery that carry a constraint (evaluation depth, record form, review cadence, whether a System Charter or Institutional Charter is published) and never whether a constraint applies.
-
-    Constitutional Constraints are classified into the following **kinds**, ordered from highest controlling force to lowest. Higher kinds control lower kinds: a lower kind may not narrow, redefine, or displace a higher kind within its valid scope. This entry classifies and routes kinds; owner-layer obligations remain on their canonical homes.
-
-    1. **Non-negotiable principle constraints** — [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) as Chapter Two's non-negotiable boundaries.
-    2. **Rights-Floor constraints** — Chapter Four minimums and non-contraction rules that prevent implementation, process, governance, emergency, Adoption Transition, or private-ordering frames from narrowing protected Rights Floors.
-    3. **Restriction and limitation constraints** — [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), least-restrictive effective selection, time-boundedness, reviewability, and burden-minimization disciplines that govern rights-affecting restrictions.
-    4. **Epistemic and disclosure constraints** — [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), disclosure limits, publication limits, protected-data and internal-state limits, and security-sensitive disclosure balance.
-    5. **Evaluation constraints** — [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), time-consistency, proxy-divergence invalidation, and Subcore 3-C burden, traceability, and verification requirements.
-    6. **Operational and implementation constraints** — capacity, feasibility, security, confidentiality, timing, technical, or resource limits recognized only within their valid adoption and source-layer scope, and only where they do not narrow higher kinds.
+  - **In scope:**
+    - **Covers:** a binding limit, condition, or discipline imposed by this Constitution that determines whether a constitutional claim, system action, governance act, limitation, disclosure practice, evaluation, implementation practice, or source-layer claim is valid.
+    - **Rule:**
+      - **binds everyone:** Constitutional Constraints bind every system, institution, and other body, at every class and in every context, including Class P and sandboxed scope;
+      - **class sets the form, never whether a constraint applies:** class scales the intensity, form, and machinery that carry a constraint (evaluation depth, record form, review cadence, whether a System Charter or Institutional Charter is published) and never whether a constraint applies; and
+      - **higher kinds control lower kinds:** a lower kind may not narrow, redefine, or displace a higher kind within its valid scope. This entry classifies and routes kinds; owner-layer obligations remain on their canonical homes. The **kinds**, ordered from highest controlling force to lowest, are:
+        1. **Non-negotiable principle constraints** — [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) as Chapter Two's non-negotiable boundaries.
+        2. **Rights-Floor constraints** — Chapter Four minimums and non-contraction rules that prevent implementation, process, governance, emergency, Adoption Transition, or private-ordering frames from narrowing protected Rights Floors.
+        3. **Restriction and limitation constraints** — [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), least-restrictive effective selection, time-boundedness, reviewability, and burden-minimization disciplines that govern rights-affecting restrictions.
+        4. **Epistemic and disclosure constraints** — [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), disclosure limits, publication limits, protected-data and internal-state limits, and security-sensitive disclosure balance.
+        5. **Evaluation constraints** — [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), time-consistency, proxy-divergence invalidation, and Subcore 3-C burden, traceability, and verification requirements.
+        6. **Operational and implementation constraints** — capacity, feasibility, security, confidentiality, timing, technical, or resource limits recognized only within their valid adoption and source-layer scope, and only where they do not narrow higher kinds.
 
   - **Depends on:** [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) — constitutive frame.
     - Constraint precedence and validity are determined under the Authority Stack, including:
