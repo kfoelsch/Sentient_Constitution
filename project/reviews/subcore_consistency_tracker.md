@@ -26,7 +26,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 |---|---|---|---|---|
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Custodian editing (from 2026-12-11) | former chapter: "this chapter" / "Chapter scope" residue |
-| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
+| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Checked 2026-12-11 (report held until 3-B is done) | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
 | 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
@@ -110,6 +110,22 @@ Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 
 Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit (§4 Trace Downstream, §4.1 fake-measures items, §5 Trace Downstream, §5.3 link types); the CJS-3.105 pointer in the §5 Trace Downstream list belongs in an Implementation line.
 
 Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
+
+### 3-C Burden, traceability, verification (checked 2026-12-11; report held)
+
+Gaps, most important first:
+1. Stale section numbers from the 2026-11-20 insertion of §2 (cleanup, but it decides what the exclusive pathway covers): §3 says the exclusive enforcement pathway and the one pipeline are "sections 1 through 6", which now leaves out §7 *Compliance Evidence Standard*, though §3's own five-step table runs §3–§7; §8 repeats "sections 1 through 6"; §4 says "sections 5 through 6" twice (should take in §7); §1 Role and the reader guidance send readers to "section 7" for the certification relationship, which is §8.
+2. Stale chapter references from the reorganization: reader guidance says Chapter Fourteen owns Standing Records and verified input (it is Chapter Ten and Subcore 10-B; Chapter Fourteen is misconduct); §8 says Subcore 8-B supplies a "verified-input bridge to Chapter Fourteen" and calls 8-B "Chapters Eight through Thirteen"; §8 plain terms says "a free pass around Two through Four" (Subcores 3-A to 3-C); "those chapters", "Chapters Three and 4".
+3. §8 covers only system certification. Institutional certification (Chapter Nine, Subcore 9-B) is not named, and §8 credits Subcore 8-B with "System and Institutional Certification Record duties" (records live in 8-E/8-F and 9-F). Wiring fix: name Chapter Nine alongside Chapter Eight.
+4. §8 is labeled non-operative, yet holds "Readers must not treat…" rules (a certification does not lower the standards, and verified non-compliance can reopen certification). Meaning choice: make those three lines operative, or point to where they bind (Subcore 8-D §4).
+5. Broken Trace links: §7 Upstream "Chapter Three, including its subcore" and §8 "Chapters Three and 4" both link to this file's own §3; §7 labels 3-B §4.5 as "§4.6"; one §7 Read-with item is split across two list items.
+6. Stale Foreseeability labels ("Chapter Three Clustered Definitions (Foreseeability)") in §§5–6 Traces, with a duplicated Read-with line in §5; "Chapter Three Truth/Safety" labels should name Subcores 3-M and 3-K.
+7. Placement block Upstream names Subcores 3-A and 3-B instead of Chapter Three.
+8. Former-chapter residue: "this chapter" (10), "Chapter scope", "The chapter covers/leaves".
+
+Layout: 5 lists flagged by LONG-LIST-01 (§1 Scope, §4 trace-map list, three in §7); the §6 Trace Downstream names CS-4.305 and CS-4.340, which belong in an Implementation widget for §6 (the §6 body duty naming CS-4.305 stays); no buried topic paragraphs found.
+
+What works: the burden sits on the one claiming compliance and matches Chapter Three §5 and the Chapter One register; the five-step table is clear; §6's security limits (least restrictive, time-limited, independently verifiable, non-pretextual) are strong; §7's uncertainty line defers to 3-B §4.5 correctly; scientific-integrity duties for empirical claims are well placed.
 
 ### 4-A Data types (checked 2026-12-11)
 
