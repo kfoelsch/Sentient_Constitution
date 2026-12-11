@@ -98,11 +98,15 @@ Systems rarely say they are ignoring a rule. More often they keep the words and 
 
 [Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints)
 
+[Finding Profiles](#55-finding-profiles)
+
 [Non-Compliance Findings, Violation Findings, and Standing](#5-non-compliance-findings-violation-findings-and-standing)
 
 [Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior)
 
 [Operational Constraints](#54-operational-constraints)
+
+[Review for Anti-Constitutional Misconduct](#56-review-for-anti-constitutional-misconduct)
 
 [Standing Effects at First Certification](#52-standing-effects-at-first-certification)
 
@@ -302,17 +306,7 @@ A **non-compliance** finding under this Subcore, or under an invoked **Chapter T
 - **Question 2 — how bad it was:** [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures the violation finding on the Violation Axis and assigns its slot from verified impact.
 - **Question 3 — what follows:** [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the measured violation finding, and remedy, correction, and locks follow under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
 
-The violation Standing Record stays separate from any contribution Standing Record, and no contribution offsets it ([Subcore 10-B §4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)). Where the non-compliance shows that a claimed contribution was not real, the linked contribution Standing Record is corrected under that section's exception, not netted against the violation finding.
-
-**Finding profiles.** A material non-compliance finding may carry a [Non-Compliance Finding Profile](subcore_03.070_band_accountability.md#non-compliance-finding-profile). The profile is orientation and routing metadata only. It:
-
-- may name which [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) leg and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) orientation best describe the failure — for example Oversight, Participation, or Accountability crossed with Flourishing or Continuity;
-- does not change whether the underlying definition is met, and does not create a second verdict label; and
-- does not supply a violation event type, set or move a Violation Axis slot (its severity level is not a slot), or decide a standing effect.
-
-Whether verified evasion is anti-constitutional misconduct is decided only under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), for a violation finding measured at Violation Axis slot 7, 8, or 9. A non-compliance finding under this Subcore can be brought to that review, but it does not make or bar an anti-constitutional-misconduct designation by itself.
-
-Who carries a violation Standing Record depends on who is being assessed and on whether the system is already certified. The subsections below set those cases.
+Who carries a violation Standing Record, and who opens and keeps it, depends on who is being assessed, on whether the system is already certified, and on the [System Charter or Institutional Charter](core_05.000_charters.md#chapter-five-system-and-institutional-charters) that covers it. **Sections 5.1** to **5.3** set those cases; **section 5.4** covers the operating rules in the joint implementation corpus, **section 5.5** finding profiles, and **section 5.6** review for anti-constitutional misconduct.
 
 #### 5.1 Standing Effects for Already-Certified Systems
 
@@ -320,8 +314,8 @@ Who carries a violation Standing Record depends on who is being assessed and on 
 
 This section applies when a system is already running under a [Subcore 8-B — system alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), whether that is a certification, a conditional certification, or a recertification that has not expired. For that system:
 
-- material verified non-compliance on its functional scope is a duty failure, and it **must** enter a violation Standing Record for **that system** under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), as an operator Standing Record ([Subcore 10-B §7.5](subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject));
-- only facts that pass the [Subcore 10-B verified-input gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) may enter;
+- material verified non-compliance on its functional scope is a duty failure, and once it passes the [Subcore 10-B verified-input gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) it **must** enter a violation Standing Record for **that system** under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+- that violation Standing Record is an operator Standing Record of the Chartered Party whose System Charter covers it ([Subcore 10-B §7.5](subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject)), and its record-opening authority, record custodian, and contest seat are the ones the System Charter's Charter Role Map names, all outside the Chartered Party's Material Control Line ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody));
 - the violation finding is measured under [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its integration and effects are applied under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
 - reopening, withdrawal, or other certification consequences stay under [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) and do not replace that system's Standing Records.
 
@@ -355,7 +349,19 @@ A sentient's standing is affected only when a verified link to that sentient is 
 
 An honest error opens no actor-specific violation record. The harm is still recorded as an event and goes to root-cause analysis; where the conditions an institution or system set made the error likely, the violation Standing Record opens on that institution or system as structural enablement ([Subcore 10-B §6.3](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records); [Subcore 10-D §4.2.2](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)).
 
-An institution's standing is affected when the institution is the subject being assessed, when the non-compliance pattern is verified as carried out through it, or when it is recorded for structural enablement. Institution records remain separately traceable from individual sentient records. Apply those cases under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). The finding profile helps route and audit. It does not itself set standing outcomes, slots, locks, gates, or remedies.
+An institution's standing is affected when:
+
+- the institution is the subject being assessed;
+- the non-compliance pattern is verified as carried out through it; or
+- it is recorded for structural enablement.
+
+An institution's violation Standing Records remain separately traceable from individual sentients' Standing Records. Who opens and keeps them follows the System Charter or Institutional Charter that covers the institution:
+
+- where an Institutional Charter or System Charter covers the institution, the seats its Charter Role Map names;
+- where that System Charter or Institutional Charter leaves a seat unnamed, [Subcore 10-B §7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed); and
+- where no System Charter or Institutional Charter reaches the Standing Record, [Subcore 10-B §7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record).
+
+Apply those cases under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). The finding profile helps route and audit. It does not itself set standing outcomes, slots, locks, gates, or remedies.
 
 #### 5.4 Operational Constraints
 
@@ -363,7 +369,23 @@ An institution's standing is affected when the institution is the subject being 
 
 *In plain terms: failing the detailed operating rules in the joint implementation corpus is also non-compliance, and that corpus suggests the labels for those findings.*
 
-A system can also be found non-compliant with the more detailed operating rules in the joint implementation corpus. For those findings, the joint implementation corpus, not this Subcore, suggests the default finding profiles (the labels that name the kind of problem) and says how they are applied.
+A system can also be found non-compliant with the more detailed operating rules in the joint implementation corpus. For those findings, the joint implementation corpus, not this Subcore, suggests the default finding profiles (the labels that name the kind of problem, **section 5.5**) and says how they are applied.
+
+#### 5.5 Finding Profiles
+
+*In plain terms: a finding profile is an optional label for routing and audit. It never decides whether a definition is met, whether there is a violation, how bad it is, or what follows.*
+
+A material non-compliance finding may carry a [Non-Compliance Finding Profile](subcore_03.070_band_accountability.md#non-compliance-finding-profile). The profile is orientation and routing metadata only. It:
+
+- may name which [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) leg and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) orientation best describe the failure — for example Oversight, Participation, or Accountability crossed with Flourishing or Continuity;
+- does not change whether the underlying definition is met, and does not create a second verdict label; and
+- does not supply a violation event type, set or move a Violation Axis slot (its severity level is not a slot), or decide a standing effect.
+
+#### 5.6 Review for Anti-Constitutional Misconduct
+
+*In plain terms: only Chapter Fourteen decides whether verified evasion is anti-constitutional misconduct, and only for the gravest violation findings.*
+
+Whether verified evasion is anti-constitutional misconduct is decided only under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), for a violation finding measured at Violation Axis slot 7, 8, or 9. A non-compliance finding under this Subcore can be brought to that review, but it does not make or bar an anti-constitutional-misconduct designation by itself.
 
 ---
 
