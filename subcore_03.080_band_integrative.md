@@ -467,7 +467,7 @@ A constitution with many parts can be played off against itself: one rule cited 
         - **an emergency or a transition:** declaring an emergency, or planning an Adoption Transition;
         - **a legal or administrative label:** calling the act an implementation detail, a custody transfer, a certification, a contract, a standing consequence, or an institutional restructuring; or
         - **a practical justification:** saying the act is needed to save time or money, to innovate, or to work at scale, or that it is simply easier to administer.
-  - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
+  - **Out of scope:** everyday choices about how, through which channel, or when to do something, as long as every constitutional requirement for the act still applies.
 <a id="no-bypass-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
