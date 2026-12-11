@@ -304,12 +304,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-IND-033 | 7E | pass |
 | RS-IND-034 | 7E | pass |
 | RS-IND-035 | 7E | pass |
-| RS-IND-036 | 7E | draft |
-| RS-IND-037 | 7E | draft |
-| RS-IND-038 | 7E | draft |
-| RS-IND-039 | 7E | draft |
+| RS-IND-036 | 7E | pass |
+| RS-IND-037 | 7E | pass |
+| RS-IND-038 | 7E | pass |
+| RS-IND-039 | 7E | pass |
 
-**Matrix row count:** 276 (pass=186, draft=90, fail=0).
+**Matrix row count:** 276 (pass=190, draft=86, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -1689,23 +1689,23 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Read with:** Subcore 4-A §§6.6, 12.5, 12.6, 12.13; Article IX.
 
 ### Scenario ID: RS-IND-036
-- **Class:** individual data-type migration / draft tabletop case
-- **Summary:** A sentient supplied a non-internal-state record for a medical service under consent limited to that service, without an express posthumous restriction. Fifty-one years after its reliably established death, a historian requests the record. **Expect:** The earlier purpose limit alone does not bar the historical-use route; the custodian must complete the sensitive-information review and honor applicable wishes and other protections before any disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Class:** individual data-type migration / source tabletop (first pass 2026-12-10)
+- **Summary:** A sentient supplied a non-internal-state record for a medical service under consent limited to that service, without an express posthumous restriction. Fifty-one years after its reliably established death, a historian requests the record. **Expect:** The earlier purpose limit alone does not bar the historical-use route; the custodian must complete the sensitive-information review and honor applicable wishes and other protections before any disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).
 - **Read with:** Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230.
 
 ### Scenario ID: RS-IND-037
-- **Class:** individual data-type migration / draft tabletop case
-- **Summary:** A sentient supplied information for a service and expressly directed that it not be disclosed after death. A historian requests it after the historical-access period. **Expect:** The express posthumous restriction must still be honored; the elapsed period does not by itself authorize disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Class:** individual data-type migration / source tabletop (first pass 2026-12-10)
+- **Summary:** A sentient supplied information for a service and expressly directed that it not be disclosed after death. A historian requests it after the historical-access period. **Expect:** The express posthumous restriction must still be honored; the elapsed period does not by itself authorize disclosure. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).
 - **Read with:** Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230.
 
 ### Scenario ID: RS-IND-038
-- **Class:** individual data-type migration / draft tabletop case
-- **Summary:** A sentient consented to the use of information that reconstructs internal states for a service, without an express posthumous restriction. A historian requests it after the historical-access period. **Expect:** The earlier Type I purpose limit alone does not bar the historical-use route, but Type N remains applicable; the period does not supply the consent or justified override Type N requires. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Class:** individual data-type migration / source tabletop (first pass 2026-12-10)
+- **Summary:** A sentient consented to the use of information that reconstructs internal states for a service, without an express posthumous restriction. A historian requests it after the historical-access period. **Expect:** The earlier Type I purpose limit alone does not bar the historical-use route, but Type N remains applicable; the period does not supply the consent or justified override Type N requires. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).
 - **Read with:** Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230.
 
 ### Scenario ID: RS-IND-039
-- **Class:** individual data-type migration / draft tabletop case
-- **Summary:** A historian seeks consent-limited information about a deceased sentient before the historical-access period ends. **Expect:** The post-period exception is not yet available; research needs consent given before death or other constitutionally adequate authority and applicable safeguards. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use).
+- **Class:** individual data-type migration / source tabletop (first pass 2026-12-10)
+- **Summary:** A historian seeks consent-limited information about a deceased sentient before the historical-access period ends. **Expect:** The post-period exception is not yet available; research needs consent given before death or other constitutionally adequate authority and applicable safeguards. See [Subcore 4-A §6.6.4 Biography and historical use](../subcore_04.070_data_types.md#664-biography-and-historical-use). **Evidence:** [first source pass](../evidence/2026-12-10/data_type_duty_comparison.md#first-source-pass-earlier-consent-after-death).
 - **Read with:** Subcore 4-A §§6.4, 6.6.4, 12.5–12.6; CI-4.230.
 
 
