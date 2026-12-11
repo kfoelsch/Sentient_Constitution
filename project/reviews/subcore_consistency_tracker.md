@@ -20,7 +20,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 
 | # | Subcore | File | Status | Notes |
 |---|---|---|---|---|
-| 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Checked 2026-12-11 | former chapter: "this chapter" / "Chapter scope" residue |
+| 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Fixes applied 2026-12-11 (move 1503); custodian editing | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Checked 2026-12-11 | former chapter: "this chapter" / "Chapter scope" residue |
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
@@ -97,7 +97,7 @@ CJS, CS, CI, and CF files (80), after the subcore pass. Not yet listed file by f
 
 ### 3-A Definition structure (checked 2026-12-11)
 
-Reported in the project thread. Open: layer alignment between measures and failures (meaning); broken-definition fallback in §4.4 (meaning); ownership line between §4.2 and Subcore 3-B (meaning); wiring and stale pointers (cleanup).
+All recommended fixes applied in move 1503. Left for the 3-B review: the circular ownership of "evasion is non-compliance" (3-B §4 and the Non-Compliance definition in 3-L). Left for the band-file checks: 23 definitions with variant O labels ("In scope — X:", "Protection level:").
 
 ### 3-B Definition integrity (checked 2026-12-11)
 

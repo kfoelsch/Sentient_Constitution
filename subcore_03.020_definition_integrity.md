@@ -129,7 +129,7 @@ This section does not define evaluation standards, evidence sufficiency, or burd
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Non-Compliance by Structural or Applied Weakening](subcore_03.010_definition_structure.md#42-non-compliance-by-structural-or-applied-weakening) (S3-A §4.2).
+- Upstream: Principles: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Weakening Defeats a Definition](subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Downstream: type catalogs in sections
   - [4.1](#41-common-evasion-patterns) through
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
@@ -148,7 +148,7 @@ This section does not define evaluation standards, evidence sufficiency, or burd
 
 <br>
 
-*In plain terms: a system is non-compliant when what it actually does or produces would violate an applicable definition — judged under full functional conditions, not only on paper. Evasion means weakening a definition when it is actually applied. That is non-compliance under Subcore 3-A §4.2 (*Non-Compliance by Structural or Applied Weakening*) — regardless of intent, awareness, or claimed purpose.*
+*In plain terms: a system is non-compliant when what it actually does or produces would violate an applicable definition — judged under full functional conditions, not only on paper. Evasion means weakening a definition when it is actually applied. That is non-compliance under Subcore 3-A §4.2 (*Weakening Defeats a Definition*) — regardless of intent, awareness, or claimed purpose.*
 
 This section defines when systems are non-compliant based on observable behavior and outcomes, including:
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T06:34:59+00:00",
+  "generated_at": "2026-12-11T07:06:58+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -972,22 +972,22 @@
       ]
     },
     "subcore_03.010_definition_structure.md": {
-      "total_lines": 309,
+      "total_lines": 319,
       "sections": [
-        {"header":"SUBCORE 3-A: DEFINITION STRUCTURE AND COMPONENT REQUIREMENTS","level":1,"line_start":2,"line_end":309,"anchor":"#subcore-3-a-definition-structure-and-component-requirements"},
+        {"header":"SUBCORE 3-A: DEFINITION STRUCTURE AND COMPONENT REQUIREMENTS","level":1,"line_start":2,"line_end":319,"anchor":"#subcore-3-a-definition-structure-and-component-requirements"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":81,"anchor":null},
-        {"header":"2. Why Definitions Need a Fixed Structure","level":3,"line_start":82,"line_end":103,"anchor":null},
-        {"header":"3. Definition Components and Joint Satisfaction","level":3,"line_start":104,"line_end":230,"anchor":null},
-        {"header":"3.1 Ontological Components (O) — What It Is","level":4,"line_start":118,"line_end":139,"anchor":null},
-        {"header":"3.2 Measurement Components (M) — How It Must Be Measured","level":4,"line_start":140,"line_end":163,"anchor":"#32-measurement-components-m--how-it-must-be-measured"},
-        {"header":"3.3 Assessment Components (A) — How It Must Be Assessed","level":4,"line_start":164,"line_end":203,"anchor":"#33-assessment-components-a--how-it-must-be-assessed"},
-        {"header":"3.4 Compliance Components (C) — What Must Be True in Practice","level":4,"line_start":204,"line_end":230,"anchor":null},
-        {"header":"4. Definition Integrity Requirement","level":3,"line_start":231,"line_end":283,"anchor":null},
-        {"header":"4.1 Core Integrity Conditions","level":4,"line_start":250,"line_end":257,"anchor":null},
-        {"header":"4.2 Non-Compliance by Structural or Applied Weakening","level":4,"line_start":258,"line_end":263,"anchor":null},
-        {"header":"4.3 Construction Constraints","level":4,"line_start":264,"line_end":270,"anchor":null},
-        {"header":"4.4 Interpretation Rule under Ambiguity","level":4,"line_start":271,"line_end":283,"anchor":null},
-        {"header":"5. Consistency across the Definition Stack","level":3,"line_start":284,"line_end":309,"anchor":null}
+        {"header":"2. Why Definitions Need a Fixed Structure","level":3,"line_start":82,"line_end":104,"anchor":null},
+        {"header":"3. Definition Components and Joint Satisfaction","level":3,"line_start":105,"line_end":233,"anchor":null},
+        {"header":"3.1 Ontological Components (O) — What It Is","level":4,"line_start":119,"line_end":140,"anchor":null},
+        {"header":"3.2 Measurement Components (M) — How It Must Be Measured","level":4,"line_start":141,"line_end":164,"anchor":"#32-measurement-components-m--how-it-must-be-measured"},
+        {"header":"3.3 Assessment Components (A) — How It Must Be Assessed","level":4,"line_start":165,"line_end":204,"anchor":"#33-assessment-components-a--how-it-must-be-assessed"},
+        {"header":"3.4 Compliance Components (C) — What Must Be True in Practice","level":4,"line_start":205,"line_end":233,"anchor":null},
+        {"header":"4. Definition Integrity Requirement","level":3,"line_start":234,"line_end":293,"anchor":null},
+        {"header":"4.1 Core Integrity Conditions","level":4,"line_start":253,"line_end":263,"anchor":null},
+        {"header":"4.2 Weakening Defeats a Definition","level":4,"line_start":264,"line_end":271,"anchor":"#42-weakening-defeats-a-definition"},
+        {"header":"4.3 Construction Constraints","level":4,"line_start":272,"line_end":278,"anchor":null},
+        {"header":"4.4 Interpretation Rule under Ambiguity","level":4,"line_start":279,"line_end":293,"anchor":null},
+        {"header":"5. Consistency across the Definition Stack","level":3,"line_start":294,"line_end":319,"anchor":null}
       ]
     },
     "subcore_03.020_definition_integrity.md": {
