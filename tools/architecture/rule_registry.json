@@ -658,7 +658,7 @@
     {
       "id": "DATA-TYPE-DESCRIPTION-01",
       "legacy_ref": "data-type migration: retired H/I descriptions",
-      "summary": "Flag retired Type H/I titles and known ambiguous mappings of personal data to the former H/I/N labels across the binding corpus.",
+      "summary": "Flag retired Type H/I descriptions and recognized exhaustive type inventories that disagree with Subcore 4-A headings across the binding corpus.",
       "make_target": "data-type-description-audit",
       "status": "blocking"
     }
