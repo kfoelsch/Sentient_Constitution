@@ -108,7 +108,7 @@ A rule is only as strong as the words it uses. If a term like *safety* or *fair 
 Every constitutional definition MUST be built from linked parts, each with exactly one job:
 - **Ontological (O)** — what the term is about.
 - **Measurement (M)** — which measure applies at each layer. Measurement routing points assessment toward the right evidence; it does not set pass/fail outcomes.
-- **Assessment (A)** — how the term must be assessed. On Chapter Three leaf definitions, the **Measurement (M)** register is woven into the **Assessment (A)** component. See [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed).
+- **Assessment (A)** — how the term must be assessed. In each definition entry in Subcores 3-D to 3-O, the **Measurement (M)** register is woven into the **Assessment (A)** component. See [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed).
 - **Compliance (C)** — what must be true in practice.
 
 Those parts MUST stay consistent within each definition. Enforcement, governance, implementation, measurement operations, audit, and classification mechanics beyond definitional scope belong in later chapters; they MUST comply with the [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint) established here.
@@ -133,7 +133,7 @@ A few things deliberately do **not** go in the O part:
 - how the term is measured or assessed — that belongs in M and A;
 - what counts as meeting or violating the term — that belongs in C, including labels or paperwork that claim satisfaction without real effect.
 
-Chapter Three leaf definitions must carry those O requirements using the Ontological component shape stated in this section.
+Each definition entry in Subcores 3-D to 3-O must carry those O requirements using the Ontological component shape stated in this section.
 
 <a id="32-measurement-components-m--how-it-must-be-measured"></a>
 
@@ -143,7 +143,7 @@ Chapter Three leaf definitions must carry those O requirements using the Ontolog
 
 The Measurement part (M) says which measure applies to a term at each layer. It points assessment toward the right evidence. It must not say what counts as passing or failing — that belongs only in the Compliance part (C).
 
-On Chapter Three leaf definitions, M is woven into the Assessment part (A) under the reader-facing header **How to measure and assess**. Each layer names its measure first, then its matching assessment on the line directly beneath. The fields work like this:
+In each definition entry in Subcores 3-D to 3-O, M is woven into the Assessment part (A) under the reader-facing header **How to measure and assess**. Each layer names its measure first, then its matching assessment on the line directly beneath. The fields work like this:
 
 - **Primary measure:** the main thing to look at first — the first evidence trail evaluators should follow for this term in this context.
 - **Secondary measure:** *(used when it applies)* additional measures that must be included alongside the primary one — not optional extras. They widen the assessment so a problem cannot hide behind a narrow slice of evidence.
@@ -157,7 +157,7 @@ A few things deliberately do **not** go in the M part:
 - what the term is about — that belongs in O;
 - the full assessment duty on its own — that belongs in A (though each measure is paired with its assessment on the line beneath it).
 
-Chapter Three leaf definitions must carry those M requirements using the Measurement component shape stated in this section.
+Each definition entry in Subcores 3-D to 3-O must carry those M requirements using the Measurement component shape stated in this section.
 
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
@@ -177,7 +177,7 @@ Chapter Three leaf definitions must carry those M requirements using the Measure
 
 The Assessment part (A) says how a definition must be assessed. It must not say what counts as passing or failing — that belongs only in the Compliance part (C).
 
-On individual term definitions in Chapter Three, measurement (M) and assessment (A) appear together in one section titled **How to measure and assess**.
+In each definition entry in Subcores 3-D to 3-O, measurement (M) and assessment (A) appear together in one section titled **How to measure and assess**.
 
 Within that section, each layer is a pair: the measure comes first, and the assessment for that measure sits on the line directly beneath it. The assessment fields are:
 
@@ -197,7 +197,7 @@ A few things deliberately do **not** go in the A part:
 - what the term is about — that belongs in O;
 - which measure applies at each layer on its own — that belongs in M (though each measure is paired with its assessment on the line beneath it).
 
-Chapter Three leaf definitions must carry those A requirements using the Assessment component shape stated in this section.
+Each definition entry in Subcores 3-D to 3-O must carry those A requirements using the Assessment component shape stated in this section.
 
 When these assessment rules are put to the test, the judgment must rest on enough real evidence — not on claims or paperwork alone — and the same rules must apply wherever the term applies.
 
@@ -207,7 +207,7 @@ When these assessment rules are put to the test, the judgment must rest on enoug
 
 The Compliance part (C) states the real-world conditions that must hold for a term to be met. It must work from observable behavior and effects — not from the system's own claims, paperwork, or stated intent.
 
-On individual term definitions in Chapter Three, the Compliance part (C) appears under the heading **What must hold**. The fields work like this:
+In each definition entry in Subcores 3-D to 3-O, the Compliance part (C) appears under the heading **What must hold**. The fields work like this:
 
 - **Primary failure:** when the term is violated at the primary layer — for example when the main measure is hollow, untraceable, or contradicted by how the system actually works.
 - **Secondary failure:** *(used when it applies)* when the term is violated at the secondary layer — for example when the primary check looks stable but something wider still defeats the term, such as a breakdown in a system it depends on or a connected system it interacts with.
@@ -228,7 +228,7 @@ A few things deliberately do **not** go in the C part:
 - what the term is about — that belongs in O;
 - which measures apply or how assessment must run — that belongs in M and A.
 
-Chapter Three leaf definitions must carry those C requirements using the Compliance component shape stated in this section.
+Each definition entry in Subcores 3-D to 3-O must carry those C requirements using the Compliance component shape stated in this section.
 
 ### 4. Definition Integrity Requirement
 <details>
