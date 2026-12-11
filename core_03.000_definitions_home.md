@@ -677,7 +677,7 @@ A dependent cluster adds a head before its members. The head says when the clust
       - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
         - **an emergency or a transition:** declaring an emergency, or planning an Adoption Transition;
         - **a legal or administrative label:** calling the act an implementation detail, a custody transfer, a certification, a contract, a standing consequence, or an institutional restructuring; or
-        - **a reason to cut corners:** efficiency, cost, innovation, scale, or administrative convenience.
+        - **a practical justification:** saying the act is needed to save time or money, to innovate, or to work at scale, or that it is simply easier to administer.
   - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.

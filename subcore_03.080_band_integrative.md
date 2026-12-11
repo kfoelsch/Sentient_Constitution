@@ -466,7 +466,7 @@ A constitution with many parts can be played off against itself: one rule cited 
       - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
         - **an emergency or a transition:** declaring an emergency, or planning an Adoption Transition;
         - **a legal or administrative label:** calling the act an implementation detail, a custody transfer, a certification, a contract, a standing consequence, or an institutional restructuring; or
-        - **a reason to cut corners:** efficiency, cost, innovation, scale, or administrative convenience.
+        - **a practical justification:** saying the act is needed to save time or money, to innovate, or to work at scale, or that it is simply easier to administer.
   - **Out of scope:** an ordinary choice of form, route, or timing that leaves every constitutional requirement for the act in force.
 <a id="no-bypass-a"></a>
 - **How to measure and assess**
