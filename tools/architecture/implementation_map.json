@@ -598,6 +598,15 @@
       "owners": [
         "CI-4.275 §6"
       ]
+    },
+    {
+      "file": "subcore_03.055_apex_oversight_leg.md",
+      "heading": "Oversight: Head Definition",
+      "owners": [
+        "CJS-3.110",
+        "CJS-3.115"
+      ],
+      "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the oversight operations and the audit process that put this leg into practice."
     }
   ]
 }

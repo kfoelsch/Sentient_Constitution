@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-G**; until 2026-11-20 it was the apex file of the Oversight Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Oversight** Tetrad leg. Read the **O/M/A/C** definition first; leaf definitions for measurement families and Oversight-band clusters live in [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 3-G**; until 2026-11-20 it was the apex file of the Oversight Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Oversight** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Oversight-band clusters, live in [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions). Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Subcore 3-F](subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim).
-> **Downstream:** [Subcore 3-H](subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg).
+> **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Downstream:** [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
 
 </details>
 
@@ -16,25 +16,24 @@
 - Upstream:
   - [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
-- Downstream: Principles:
-  - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17); Chapter Two Part B tradeoff and interpretation homes:
-  - [Chapter Two §12.1.2 Harm Minimization](core_02.020_interaction_interpretation.md#1212-harm-minimization) (2.020 §12.1.2);
-  - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
-  - [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020 §12.2);
-  - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4);
-  - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
-  - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
-  - [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition); Oversight-band leaf definitions in
-  - [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md).
-- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
+- Downstream:
+  - Chapter Two principles that apply this leg:
+    - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
+  - Chapter Two Part B tradeoff homes:
+    - [Chapter Two §12.1.2 Harm Minimization](core_02.020_interaction_interpretation.md#1212-harm-minimization) (2.020 §12.1.2);
+    - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
+  - Chapter Two interpretation homes:
+    - [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020 §12.2);
+    - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4);
+    - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
+    - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
+  - the definitions under this leg: [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) and [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
+- Sibling Tetrad legs: [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional), and [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 - Read with:
-  - [*Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity),
-  - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Transparency](subcore_03.085_band_oversight.md#transparency),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and Oversight measurement family.
+  - the definitions this leg depends on, listed under **Depends on** below;
+  - [*Materiality, Impact, Risk, and Proxy Integrity*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
+  - [Contestability](subcore_03.070_band_accountability.md#contestability) and [System Capture](subcore_03.075_band_continuity.md#system-capture); and
+  - [*Governance Architecture, Decentralization, and Concentration*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration), which reads this leg with how authority is organized.
 
 </details>
 
@@ -44,9 +43,17 @@
 
 ### 1. Purpose, Role, and Scope
 
-Chapter Three, Oversight Tetrad leg, is the constitutional owner of the **Oversight** Tetrad-leg head definition (O/M/A/C) and hierarchy map. Leaf definitions are in the [Oversight band](subcore_03.085_band_oversight.md).
-
 *In plain terms: watch systems, check them, and keep them within bounds — oversight has to be able to see problems and change outcomes, not just hold a ceremony.*
+
+**Purpose:** Subcore 3-G defines **Oversight**, the Tetrad leg that watches systems, checks them, and keeps them within bounds, and maps where the definitions under it live.
+
+**Role:** It is the constitutional owner of the Oversight head definition (O/M/A/C), its map of clusters and terms, and the Oversight measurement family. The definitions under the leg are in [Subcore 3-M — Oversight Definitions](subcore_03.085_band_oversight.md#subcore-3-m-oversight-definitions).
+
+**Subcore scope:** This Subcore covers:
+
+- the head definition ([Oversight: Head Definition](#oversight-head-definition));
+- the map of clusters and terms ([Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition)); and
+- the measurement family ([Measuring Oversight](#measuring-oversight)).
 
 ### 2. Why Oversight Is a Leg of the Tetrad
 
@@ -61,49 +68,59 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): checking from outside catches harm a system would not find in itself;
     - [Continuity](core_00.000_preamble.md#continuity): outside checks catch slow decay before it becomes failure;
-- Chapter Two principles: [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+- Chapter Two principles:
+  - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
+- [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines): no one checks their own work;
 - Chapter Four Articles:
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
+  - [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*);
+  - [Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*).
+
+---
 
 ### Oversight: Head Definition
 
 <a id="oversight-constitutional"></a>
 <a id="oversight"></a>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Oversight Leg Operations (oDef.2–oDef.6)](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-oversight-leg-operations-odef2odef6)
+- [Audit Process Home (oDef.3)](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-audit-process-home-odef3)
+
+</details>
+
+<br>
+
 - **What it is**
   - Watch systems, check them, and keep them within bounds — the Tetrad leg this entry names.
   - **In scope:**
-    - watching, checking, verifying, and constraining how systems behave, done by [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent actors, or institutions, and spread out where that is workable;
-    - purpose: catch and fix non-compliance, and support informed [Governance](subcore_03.070_band_accountability.md#governance);
-    - oversight requires [Auditability](subcore_03.085_band_oversight.md#auditability) and related audit mechanisms under **Article XVIII** (*Audit, Transparency, and Independent Verification*);
-    - how much oversight is required scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process under that requirement — not the only auditing process.
+    - **what oversight does:** watch, check, verify, and constrain how systems behave, to catch and fix non-compliance and to support informed [Governance](subcore_03.070_band_accountability.md#governance);
+    - **who does it:** [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent actors, or institutions, spread out where that is workable;
+    - **what it needs:**
+      - [Auditability](subcore_03.085_band_oversight.md#auditability) and related audit mechanisms under **Article XVIII** (*Audit, Transparency, and Independent Verification*);
+      - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit under that requirement, not the only one; and
+    - **how much is required:** scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk).
   - **Depends on:** the conditions and channels this leg needs in order to work. Each term's detailed scope and how-to-measure rules live on its own definition; start from [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition):
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - [Risk](subcore_03.075_band_continuity.md#risk);
-    - [Transparency](subcore_03.085_band_oversight.md#transparency); and
-    - [Auditability](subcore_03.085_band_oversight.md#auditability).
-  - **Out of scope:**
-    - leaf-definition details, measurement layers, and implementation mechanics owned by leaf entries and CJS; or
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) as one high-stakes audit process among others —
-    those sit under their own homes; this leg is not the leaf stack, and SAC is not the sole content of oversight.
+    - **what sets how much oversight is needed:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
+    - **what makes oversight possible:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability.md#independence).
+  - **Out of scope:** what the other Oversight definitions set for themselves, namely the scope of each term and its measures, and how the leg is put into practice, which the implementation files set.
 <a id="oversight-constitutional-m"></a>
 <a id="oversight-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** How to tell whether systems can actually be watched, checked, and kept within bounds. This entry only names what to look at; the rules for how to measure live on each linked definition. Topic map: [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition).
-  - **Primary assessment:**
-    - Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake).
-    - Ask whether oversight is real — able to see problems and change outcomes — not just ceremony.
+  - **Primary measure:** [Oversight measurement family](#measuring-oversight) — *Can sentients see, verify, and rely on what systems represent?* See also [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition). This line only points to the measures; the how-to-measure rules sit on each linked definition.
+  - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake). Ask whether oversight is real — able to see problems and change outcomes — not just ceremony.
 <a id="oversight-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - there is no real oversight path where one is materially required;
-    - oversight cannot actually change outcomes;
-    - the supervised system alone controls the oversight;
-    - labels or ceremonies with no real change to governed behavior; or
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) treated as the sole auditing process.
+    - **there is no real oversight:**
+      - there is no working oversight path where one is materially required; or
+      - oversight rests on labels or ceremonies that do not actually change the governed behavior;
+    - **oversight cannot change anything:** reviewers can find a problem but have no way to make it change outcomes;
+    - **the system checks itself:** the system being overseen, or those who run it, alone control its oversight; or
+    - **one audit stands in for all:** [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is treated as the only audit the system needs.
 
 ---
 
@@ -112,18 +129,20 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
 
 ### Tetrad Leg Decomposition
 
-*In plain terms: this map lists the Oversight clusters and topic groups; leaf definitions inherit this leg's scope unless they say otherwise.*
+*In plain terms: this map lists the Oversight clusters and topic groups and the other Tetrad legs; the definitions under this leg inherit the scope of the leg unless they say otherwise.*
 
-Leaf definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Dependent clusters** (**Def.O1–Def.O2**) — joint-invocation homes:
 
-- **Transparency, auditability, and verification** — [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
-- **Truth and epistemic integrity** — [Def.O2 *Truth and Epistemic Integrity*](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
+- [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
+- [Def.O2 *Truth and Epistemic Integrity*](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
 
-**Semi-independent topic groups** (invoke per admission scope):
+**Semi-independent topic groups** (each used only for the matters its own definition covers):
 
-- [Materiality, Impact, Risk, and Proxy Integrity](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity)
+- [*Materiality, Impact, Risk, and Proxy Integrity*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity)
+
+**Sibling Tetrad legs:** [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional), and [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 
 **Independent terms** live under [Oversight: Independent Terms](subcore_03.085_band_oversight.md#oversight-independent-terms).
 
@@ -131,35 +150,28 @@ Leaf definitions under this leg inherit this leg's scope unless they expressly n
 
 <a id="threshold-scaling-measurement-family"></a>
 <a id="oversight-measurement-family"></a>
+<a id="measuring-oversight-preamble-measurement-family"></a>
+<a id="measuring-oversight"></a>
 
-### Measuring Oversight (Preamble Measurement Family)
+### Measuring Oversight
 
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+*In plain terms: these questions ask whether sentients can see, check, and rely on what high-impact systems do and say.*
 
-- Downstream: Oversight measurement family — link-only rollup; per-term layers live on leaf definitions — see
-  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
-  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity),
-  - [Transparency](subcore_03.085_band_oversight.md#transparency),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Verifiability](subcore_03.085_band_oversight.md#verifiability),
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence),
-  - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness), and
-  - [Oversight](#oversight-constitutional) (link-only leg-head rollup).
-- Read with: **truth** and **trustworthiness** under the [Flourishing](core_00.000_preamble.md#flourishing) aim.
-
-</details>
-
-<br>
-
-*In plain terms: these questions ask whether sentients can see, verify, and rely on what high-impact systems represent. This is the Chapter Three home for the Oversight measurement family; Preamble §2 (*Measurements Overview*) keeps the plain-language category question, and the family table and definition routing live here.*
+Subcore 3-G is the home of the Oversight measurement family. [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) keeps the plain-language question in its overview table; the family table, constitutional use, and definition routing are here.
 
 *Materiality* ([Materiality](subcore_03.085_band_oversight.md#materiality)) is Integrative — not a separate measurement category; it scales how strongly this family applies under [material stake](core_00.000_preamble.md#material-stake).
 
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
+| Visibility and verification | Can independent reviewers see enough, and check it, to find problems and change outcomes? | Tests the [Primary failure](#oversight-constitutional-c) of this leg through [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability.md#independence) |
 | Truth and epistemic integrity | Are claims, records, and disclosures honest enough for safe decisions? | Protects informed participation, remedy, and correction |
 | Trustworthiness | Is reliance justified, or is trust being degraded? | Protects sentients from false confidence and misleading reliance |
+
+The detailed how-to-measure rules live on each definition:
+
+- **Visibility and verification:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Verifiability](subcore_03.085_band_oversight.md#verifiability);
+- **Truth:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence); and
+- **Reliance:** [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness).
 
 Binding reliability, audit, or review requirements arise when Chapter Four, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 
