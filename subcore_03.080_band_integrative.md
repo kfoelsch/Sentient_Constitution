@@ -98,8 +98,9 @@ A constitution with many parts can be played off against itself: one rule cited 
   - **In scope:**
     - **Covers:** the state where a definition's requirements are not met in practice. It also covers constitutional obligations outside a single definition, where Subcores 3-A to 3-C govern how they are read, evidenced, and traced.
     - **Rule:** a definition is met only when its four parts, Ontological (O), Measurement (M), Assessment (A), and Compliance (C), all hold together:
-      - for the same working system as a whole; and
-      - under the same evaluation conditions.
+      - for the same working system as a whole;
+      - under the same evaluation conditions; and
+      - over time, including through updates, new versions, retraining, and changes in where the system is used ([Subcore 3-B §4.4 Temporal Integrity and Continuity Constraint](subcore_03.020_definition_integrity.md#44-temporal-integrity-and-continuity-constraint)).
     - **Not a defense:** behavior that narrows a definition's full meaning, its assessment, or its real-world requirements. Such evasion is itself non-compliance under [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance).
   - **Out of scope:**
     - **constitutional misalignment** at the stewardship and incentive layer (Chapter Two §19 (*Incentive Alignment and System Capture*));
