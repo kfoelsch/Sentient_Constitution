@@ -287,6 +287,9 @@ def audit_one_ch5_file(path: pathlib.Path, violations: list[str]) -> None:
                 f"{path}:{idx + 2}: trace/details block must be followed by a blank line before the spacer"
             )
             continue
+        if lines[idx + 2].strip().startswith('<strong><span style="color: #2563eb;">Implementation:</span></strong>'):
+            # NAV-IMPL-WIDGET-01: an inline Implementation line ends the stack and takes the spacer's place.
+            continue
         if lines[idx + 2].strip() != "<br>":
             violations.append(
                 f"{path}:{idx + 3}: trace/details block must use exactly one '<br>' as the post-block spacer"
