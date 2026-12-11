@@ -152,7 +152,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - ordinary stakeholder consultation;
     - operational participation;
     - system use, branding, or market presence as such;
-    - ordinary domain governance after structures and processes are already authorized; and
+    - the day-to-day decisions and rule-making of a body that already holds governing authority, made within the limits and terms on which that authority was granted; and
     - ordinary [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) — giving more say to those more affected — used to set founding or reauthorization votes ([Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers)).
   - **Operative home:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
   - **Rights Floor:** [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Twenty rules must not narrow.
