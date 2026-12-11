@@ -288,7 +288,7 @@ Where uncertainty prevents definitive demonstration of compliance for materially
 
 <br>
 
-*In plain terms: a non-compliance finding says a system fails a definition. It reaches standing only as a verified violation finding: the facts are verified, they show loss, danger, or a failed duty, and they pass the verified-input gate. From there the standing pipeline takes over: a violation Standing Record (what happened), the Violation Axis (how bad it was), and integration (what follows). A finding profile is an optional label for routing and audit. It changes none of those steps.*
+*In plain terms: a non-compliance finding says a system fails a definition. It reaches standing only as a verified violation finding: the facts are verified, they show loss, danger, or a failed duty, and they pass the verified-input gate. A violation finding against a particular actor also needs fault; an honest error is recorded as an event and goes to root-cause analysis instead. From there the standing pipeline takes over: a violation Standing Record (what happened), the Violation Axis (how bad it was), and integration (what follows). A finding profile is an optional label for routing and audit. It changes none of those steps.*
 
 A **non-compliance** finding under this Subcore, or under an invoked **Chapter Three** definition, says that a system, or a definition as applied, fails. It is not by itself a **violation finding**, and it does not by itself enter standing.
 
@@ -296,7 +296,8 @@ A **non-compliance** finding under this Subcore, or under an invoked **Chapter T
 
 - **Question 1 — what happened:**
   - the facts are verified under Subcores 3-A to 3-C and show verified loss, danger, or duty failure of a kind listed in [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types);
-  - once they pass the [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), they are a verified violation finding; and
+  - once they pass the [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), they are a verified violation finding;
+  - **fault decides whose violation it is:** a violation finding against a particular actor needs verified linkage and verified fault (knowledge, intent, recklessness, or negligence) under [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records). An **honest error** opens no actor-specific violation record; the harm is still recorded as an event and goes to root-cause analysis, and where the conditions an institution or system set made the error likely, the violation Standing Record opens on that institution or system (**section 5.3**); and
   - a named record-opening authority opens or updates a **violation Standing Record** under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and [§7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 - **Question 2 — how bad it was:** [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures the violation finding on the Violation Axis and assigns its slot from verified impact.
 - **Question 3 — what follows:** [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the measured violation finding, and remedy, correction, and locks follow under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
