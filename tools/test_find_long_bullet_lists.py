@@ -6,10 +6,16 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from find_long_bullet_lists import find_lists
+from find_long_bullet_lists import find_heavy, find_lists, visible_length
 
 
 class LongBulletListsTests(unittest.TestCase):
+    def test_heavy_bullets_count_visible_text_only(self):
+        link = '[short](https://example.com/' + 'x' * 400 + ')'
+        self.assertEqual(visible_length('**Label:** ' + link), len('Label: short'))
+        text = '- ' + link + '\n- ' + 'word ' * 80 + '\n```\n- ' + 'y' * 400 + '\n```\n'
+        self.assertEqual([n for n, _ in find_heavy(text, 350)], [2])
+
     def test_siblings_and_nested_lists_are_counted_separately(self):
         text = '# Topic\n- A\n  - one\n  - two\n  - three\n  - four\n  - five\n- B\n- C\n- D\n- E\n'
         runs = find_lists(text)

@@ -16,6 +16,16 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 
 **Statuses:** Not checked · Checked · Custodian editing · Done.
 
+**Subcore 3 band-file plan (custodian approved 2026-12-11):** [Subcore 3 band files: readability and consistency plan](https://claude.ai/artifact/69J9A9Qg4nTKfg97k1p4fg). Decisions: split 3-K into 3-K1 to 3-K4, 3-J into 3-J1 to 3-J3, and 3-N into 3-N1 and 3-N2, with numbered sub-letters (3-L to 3-O keep their letters); split before the mechanical passes; In scope template labels Covers, Rule, Not a defense, Excludes, confirmed on a 3-L pilot. Phases:
+1. Apex files 3-D to 3-I and 3-O: standard check, two files per report.
+2. Template pilot: about five 3-L entries; template then written into CONSISTENCY-CHECK-01.
+3. Split 3-K, 3-J, 3-N (one move each; anchors unchanged, file paths rewritten).
+4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels.
+5. File by file: consistency check and In scope rewrite. Order: 3-L, 3-M, 3-K2, 3-K3, 3-K4, 3-N1, 3-N2, 3-J1, 3-J2, 3-J3, 3-K1.
+6. Close-out: full audit report, tracker done, merge.
+
+Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LONG_LIST_FOCUS=<file> make long-bullet-list-audit` / long lists): 3-J 61 / 188; 3-K 57 / 228; 3-L 10 / 33; 3-M 28 / 65; 3-N 27 / 159. (Counted on raw line length, links included, the heavy figures were 218, 235, 56, 100, and 159.)
+
 **Order:** numeric (the files are already in dependency order: Chapter Three's mechanics and definitions come first). Adjustments: the five large band files (3-J, 3-K, 3-L, 3-M, 3-N) are checked in cluster-sized chunks with one report each; each Chapter Nine certification file is checked against its Chapter Eight twin. The implementation corpora are a later phase, after the subcore settles.
 
 **Cross-file themes found so far** (good candidates for one theme pass rather than file by file):
@@ -26,9 +36,9 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 |---|---|---|---|---|
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
-| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Fixes applied 2026-12-11 (moves 1514–1517); custodian reviewing | former chapter: "this chapter" / "Chapter scope" residue |
-| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
-| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
+| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Done 2026-12-11 (moves 1514–1518; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
+| 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Checked 2026-12-11; report sent |  |
+| 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Checked 2026-12-11; report sent |  |
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
 | 7 | 3-G | [subcore_03.055_apex_oversight_leg.md](../../subcore_03.055_apex_oversight_leg.md) | Not checked |  |
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Not checked |  |
@@ -130,3 +140,12 @@ What works: the burden sits on the one claiming compliance and matches Chapter T
 ### 4-A Data types (checked 2026-12-11)
 
 Fixes applied in moves 1500–1502. No open items from that pass.
+
+### Apex files 3-D to 3-I and 3-O: shared findings (checked 2026-12-11)
+
+Found in all seven files, proposed as one theme pass: §1 opens "Chapter Three, X, is the constitutional owner" with no Purpose/Role/Subcore scope labels and the plain-terms line after the prose; placement Upstream/Downstream chain the files in reading order instead of naming Chapter Three and the band file; the file Trace opens "Downstream: Principles:" and splits list items mid-sentence; "leaf" appears 2 to 8 times per file; Out of scope names CJS; measurement headings mix "Measuring X" and "Measuring X (Preamble Measurement Family)"; italic housekeeping notes sit in plain-terms lines.
+
+### 3-D Accountability and 3-E Continuity (checked 2026-12-11; report sent)
+
+3-D: Primary measure links no measurement family; the Accountability family has only incentive and market rows, nothing measuring attribution and recourse, which is what its Primary failure tests (meaning); one Primary failure item breaks the "Non-compliant when" stem; Def.A1 to Def.A4 bullets repeat each name twice; Read-with labels this file's own anchor as a cluster and uses old "19.000" labels for Chapter Thirteen; 7-item measure list and 6-item failure list to group; Timeliness named as the only sibling leg.
+3-E: Trace Read-with holds a rule (short-term gains that hollow the Tetrad fail Continuity) that Chapter Two §9 already states, split across list items; "(2.010 §18)" should be 2.050; Primary failure has no "Non-compliant when" stem; In scope defines the act of judging, not the aim; CS-4.335 in the measurement Trace belongs in an Implementation widget; Def.A4 Use of Force is listed as Continuity-primary but lives in 3-J (affects the 3-J split).

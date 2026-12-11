@@ -4,6 +4,12 @@
 Without paths, scan the full binding corpus. With paths, scan the named files.
 Nested lists are counted separately from their parents. This is a review aid:
 a long list is not necessarily a defect and the command does not change files.
+
+It also counts heavy bullets: bullets whose visible text (links reduced to their
+label, emphasis markers dropped) runs past --heavy characters (default 350).
+Heavy bullets are advisory; in focus mode they fail only when
+LONG_LIST_HEAVY_GATE=1 is set (the Subcore 3 plan gates a file this way once its
+reading pass is done).
 """
 from __future__ import annotations
 
@@ -26,6 +32,45 @@ class ListRun:
     indent: int
     count: int
     heading: str
+
+
+LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
+EMPHASIS = re.compile(r"\*\*|__|(?<!\w)[*_](?!\s)|(?<!\s)[*_](?!\w)")
+TAG = re.compile(r"<[^>]+>")
+
+
+def visible_length(text: str) -> int:
+    """Length of a bullet's text as a reader sees it."""
+    text = LINK.sub(r"\1", text)
+    text = TAG.sub("", text)
+    text = EMPHASIS.sub("", text)
+    return len(text.strip())
+
+
+def find_heavy(text: str, limit: int = 350) -> list[tuple[int, int]]:
+    """Return (line number, visible length) for bullets longer than limit, outside fenced code."""
+    found: list[tuple[int, int]] = []
+    fence_char = ""
+    fence_length = 0
+    for number, original in enumerate(text.splitlines(), 1):
+        line = original.expandtabs(4)
+        fence = FENCE.match(line)
+        if fence:
+            token = fence.group(1)
+            if not fence_char:
+                fence_char, fence_length = token[0], len(token)
+            elif token[0] == fence_char and len(token) >= fence_length:
+                fence_char = ''
+            continue
+        if fence_char:
+            continue
+        match = BULLET.match(line)
+        if match:
+            body = line[match.end() - 1:]
+            size = visible_length(body)
+            if size > limit:
+                found.append((number, size))
+    return found
 
 
 def find_lists(text: str, minimum: int = 5) -> list[ListRun]:
@@ -89,6 +134,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('paths', nargs='*', type=Path, help='Markdown files (default: the full binding corpus)')
     parser.add_argument('--minimum', type=int, default=5, help='Minimum sibling bullets (default: 5)')
+    parser.add_argument('--heavy', type=int, default=350, help='Visible characters above which a bullet counts as heavy (default: 350)')
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument('--audit', action='store_true', help='Scan the full corpus and summarize findings')
     parser.add_argument('--focus', type=Path, help='With --audit, report and fail on findings in this corpus file')
@@ -110,14 +156,21 @@ def main() -> int:
             parser.error('focus must name an existing file in the binding corpus')
     paths = corpus if args.audit else (args.paths or corpus)
     total = 0
+    heavy_total = 0
     focus_findings = []
+    focus_heavy = []
     for path in paths:
         path = path if path.is_absolute() else root / path
         try:
             label = str(path.relative_to(root))
         except ValueError:
             label = str(path)
-        for run in find_lists(path.read_text(encoding='utf-8'), args.minimum):
+        text = path.read_text(encoding='utf-8')
+        heavy = find_heavy(text, args.heavy) if args.audit else []
+        heavy_total += len(heavy)
+        if focus is not None and path.resolve() == focus:
+            focus_heavy = [f'{label}:{n}: heavy bullet ({size} characters)' for n, size in heavy]
+        for run in find_lists(text, args.minimum):
             result = f'{label}:{run.start}: {run.count} bullets (indent {run.indent}) — {run.heading}'
             total += 1
             if focus is not None and path.resolve() == focus:
@@ -128,9 +181,14 @@ def main() -> int:
         for result in focus_findings:
             print(result)
         print(f"{'FAIL' if focus_findings else 'PASS'}: LONG-LIST-01: {len(focus_findings)} list(s) in {focus.relative_to(root)}; scanned {len(corpus)} corpus files ({total} total findings).")
-        return 1 if focus_findings else 0
+        gate_heavy = os.environ.get('LONG_LIST_HEAVY_GATE') == '1'
+        for result in focus_heavy:
+            print(result)
+        print(f"{'FAIL' if gate_heavy and focus_heavy else 'ADVISORY'}: HEAVY-BULLET: {len(focus_heavy)} bullet(s) over {args.heavy} visible characters in {focus.relative_to(root)} ({heavy_total} across the corpus).")
+        return 1 if focus_findings or (gate_heavy and focus_heavy) else 0
     if args.audit:
         print(f'ADVISORY: LONG-LIST-01: {total} list(s) with at least {args.minimum} sibling bullets across {len(corpus)} corpus files.')
+        print(f'ADVISORY: HEAVY-BULLET: {heavy_total} bullet(s) over {args.heavy} visible characters across {len(corpus)} corpus files.')
     else:
         print(f'{total} list(s) with at least {args.minimum} sibling bullets.')
     return 0
