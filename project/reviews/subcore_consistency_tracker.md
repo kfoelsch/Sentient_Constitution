@@ -26,7 +26,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 |---|---|---|---|---|
 | 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
 | 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Done 2026-12-11 (moves 1507–1513; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
-| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Checked 2026-12-11; report sent 2026-12-11; custodian reviewing | former chapter: "this chapter" / "Chapter scope" residue |
+| 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Fixes applied 2026-12-11 (moves 1514–1515); custodian reviewing | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
 | 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
 | 6 | 3-F | [subcore_03.050_apex_flourishing_aim.md](../../subcore_03.050_apex_flourishing_aim.md) | Not checked |  |
@@ -111,7 +111,7 @@ Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audi
 
 Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
 
-### 3-C Burden, traceability, verification (checked 2026-12-11; report sent)
+### 3-C Burden, traceability, verification (checked 2026-12-11; all fixes applied in moves 1514–1515)
 
 Gaps, most important first:
 1. Stale section numbers from the 2026-11-20 insertion of §2 (cleanup, but it decides what the exclusive pathway covers): §3 says the exclusive enforcement pathway and the one pipeline are "sections 1 through 6", which now leaves out §7 *Compliance Evidence Standard*, though §3's own five-step table runs §3–§7; §8 repeats "sections 1 through 6"; §4 says "sections 5 through 6" twice (should take in §7); §1 Role and the reader guidance send readers to "section 7" for the certification relationship, which is §8.

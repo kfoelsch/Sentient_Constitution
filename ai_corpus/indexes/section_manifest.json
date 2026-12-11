@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-11T09:08:50+00:00",
+  "generated_at": "2026-12-11T09:17:30+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1014,17 +1014,17 @@
       ]
     },
     "subcore_03.030_burden_traceability_verification.md": {
-      "total_lines": 312,
+      "total_lines": 327,
       "sections": [
-        {"header":"SUBCORE 3-C: BURDEN OF PROOF, TRACEABILITY, AND VERIFICATION","level":1,"line_start":2,"line_end":312,"anchor":"#subcore-3-c-burden-of-proof-traceability-and-verification"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":28,"line_end":59,"anchor":null},
-        {"header":"2. Why the Burden of Proof Exists","level":3,"line_start":60,"line_end":81,"anchor":null},
-        {"header":"3. Exclusive Enforcement and Burden Allocation","level":3,"line_start":82,"line_end":113,"anchor":null},
-        {"header":"4. Definition Traceability Requirement","level":3,"line_start":114,"line_end":148,"anchor":null},
-        {"header":"5. Observability of Traceability Requirement","level":3,"line_start":149,"line_end":183,"anchor":null},
-        {"header":"6. Security-Constrained Observability and Verification Rule","level":3,"line_start":184,"line_end":220,"anchor":null},
-        {"header":"7. Compliance Evidence Standard","level":3,"line_start":221,"line_end":277,"anchor":null},
-        {"header":"8. Relationship to System Alignment Certification","level":3,"line_start":278,"line_end":312,"anchor":null}
+        {"header":"SUBCORE 3-C: BURDEN OF PROOF, TRACEABILITY, AND VERIFICATION","level":1,"line_start":2,"line_end":327,"anchor":"#subcore-3-c-burden-of-proof-traceability-and-verification"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":28,"line_end":57,"anchor":null},
+        {"header":"2. Why the Burden of Proof Exists","level":3,"line_start":58,"line_end":79,"anchor":null},
+        {"header":"3. Exclusive Enforcement and Burden Allocation","level":3,"line_start":80,"line_end":111,"anchor":null},
+        {"header":"4. Definition Traceability Requirement","level":3,"line_start":112,"line_end":148,"anchor":null},
+        {"header":"5. Observability of Traceability Requirement","level":3,"line_start":149,"line_end":182,"anchor":null},
+        {"header":"6. Security-Constrained Observability and Verification Rule","level":3,"line_start":183,"line_end":228,"anchor":null},
+        {"header":"7. Compliance Evidence Standard","level":3,"line_start":229,"line_end":287,"anchor":null},
+        {"header":"8. Relationship to System and Institutional Alignment Certification","level":3,"line_start":288,"line_end":327,"anchor":"#8-relationship-to-system-and-institutional-alignment-certification"}
       ]
     },
     "subcore_03.040_apex_accountability_leg.md": {

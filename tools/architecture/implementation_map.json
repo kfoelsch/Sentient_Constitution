@@ -304,6 +304,15 @@
       "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the default finding profiles."
     },
     {
+      "file": "subcore_03.030_burden_traceability_verification.md",
+      "heading": "6. Security-Constrained Observability and Verification Rule",
+      "owners": [
+        "CS-4.305",
+        "CS-4.340"
+      ],
+      "why": "Subcore files have no Core home of their own; the systems corpus sets information-type handling, credentials, and user-facing capability surfaces under the security limits this section allows."
+    },
+    {
       "file": "subcore_08.020_system_alignment_certification_evaluation.md",
       "heading": "4.4 Data Types and Handling Evaluation",
       "owners": [
