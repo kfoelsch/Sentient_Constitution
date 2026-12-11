@@ -118,7 +118,7 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
 - **What must hold**
   - **Primary failure:** Non-compliant when:
     - **there is no real oversight:**
-      - the stakes call for oversight, but no one is actually able to carry it out; or
+      - there is no working path for oversight where it is materially required; or
       - oversight rests on labels or ceremonies that do not actually change the governed behavior;
     - **oversight cannot change anything:** reviewers can find a problem but have no way to make it change outcomes;
     - **the system checks itself:** the system being overseen, or those who run it, alone control its oversight; or
