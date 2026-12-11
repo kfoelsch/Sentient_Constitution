@@ -331,9 +331,9 @@ A constitution with many parts can be played off against itself: one rule cited 
     - permanent scarcity;
     - Systemic Lock-In; or
     - suppression of repair, interoperability, learning, safety work, truthful disclosure, or downstream experimentation.
-  - **Out of scope:**
-    - attribution, credit, or provenance alone without exclusionary control; and
-    - ordinary recognition or branding that does not restrict repair, reuse, interoperability, research, or public-interest implementation.
+  - **Out of scope:** this entry does not govern:
+    - credit that only names who made something, or records where it came from, without giving anyone the power to stop others from using it; and
+    - ordinary recognition or branding, as long as it does not stop others from repairing the work, reusing it, connecting other systems to it, researching it, or putting it to public-interest use.
 <a id="innovation-reward-and-anti-enclosure-a"></a>
 <a id="innovation-reward-and-anti-enclosure-contribution-and-necessity-assessment-a"></a>
 <a id="innovation-reward-and-anti-enclosure-class-scaled-exclusion-analysis-a"></a>
