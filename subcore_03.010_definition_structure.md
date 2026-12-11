@@ -66,7 +66,7 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
 - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
 - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of the canonical definitions. Subcores 3-D to 3-O hold them in full, written in the shape set here: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 
-**Scope:** This Subcore covers:
+**Subcore scope:** This Subcore covers:
 
 - the four kinds of component, the job of each, and the rule that all four are met together (**section 3**, including **section 3.1** to **section 3.4**);
 - the Definition Integrity Requirement (**section 4**); and
