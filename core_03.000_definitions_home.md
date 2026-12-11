@@ -674,7 +674,7 @@ A dependent cluster adds a head before its members. The head says when the clust
         - **independence:** functional independence and separation of duties.
     - **Not a defense:**
       - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
-      - **calling the act something special:** describing the act in one of the ways below does not excuse it. The step is allowed only if the step itself follows this Constitution, and descriptions like these are treated the same way:
+      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
         - **an emergency or a transition:** declaring an emergency, or planning an Adoption Transition;
         - **a legal or administrative label:** calling the act an implementation detail, a custody transfer, a certification, a contract, a standing consequence, or an institutional restructuring; or
         - **a reason to cut corners:** efficiency, cost, innovation, scale, or administrative convenience.
