@@ -12,6 +12,8 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 3. the implementation corpora (CJS, CS, CI, CF) that cite it; and
 4. house style: placement block with Upstream/Downstream lines, §1 Purpose, Role, and Scope, plain-terms lines, Trace blocks, canonical anchors.
 
+**Report timing (custodian preference, 2026-12-11):** show the custodian only the report for the file being worked on. The next file is checked ahead, but its report is held until the custodian finishes the current file.
+
 **Statuses:** Not checked · Checked · Custodian editing · Done.
 
 **Order:** numeric (the files are already in dependency order: Chapter Three's mechanics and definitions come first). Adjustments: the five large band files (3-J, 3-K, 3-L, 3-M, 3-N) are checked in cluster-sized chunks with one report each; each Chapter Nine certification file is checked against its Chapter Eight twin. The implementation corpora are a later phase, after the subcore settles.
@@ -22,8 +24,8 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 
 | # | Subcore | File | Status | Notes |
 |---|---|---|---|---|
-| 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Fixes applied 2026-12-11 (move 1503); custodian editing | former chapter: "this chapter" / "Chapter scope" residue |
-| 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Checked 2026-12-11 | former chapter: "this chapter" / "Chapter scope" residue |
+| 1 | 3-A | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | Done 2026-12-11 (moves 1503–1506; custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue |
+| 2 | 3-B | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | Custodian editing (from 2026-12-11) | former chapter: "this chapter" / "Chapter scope" residue |
 | 3 | 3-C | [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 4 | 3-D | [subcore_03.040_apex_accountability_leg.md](../../subcore_03.040_apex_accountability_leg.md) | Not checked |  |
 | 5 | 3-E | [subcore_03.045_apex_continuity_aim.md](../../subcore_03.045_apex_continuity_aim.md) | Not checked |  |
@@ -105,7 +107,7 @@ All recommended fixes applied in move 1503; long lists, topic paragraph, and Imp
 
 Reported in the project thread. Open: §5.2–§5.3 standing text omits Subcore 10-B's fault requirement and honest-error rule (meaning); circular ownership of "evasion is non-compliance" between 3-A §4.2, 3-B §4, and the Non-Compliance definition in 3-L (meaning, decide with 3-A); Chapter One promises a misconduct routing hook that 3-B lacks; placement-block Upstream names 3-A instead of Chapter Three; missing Anti-Segmentation cite; plain-terms lines missing in §§4.2–5.4; §5.4 overstates what CJS sets.
 
-Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit; buried topic paragraphs; the CJS-3.105 pointer in the §5 Trace Downstream list belongs in an Implementation line.
+Layout to fix with the cleanup: 4 lists flagged by the focused LONG-LIST-01 audit (§4 Trace Downstream, §4.1 fake-measures items, §5 Trace Downstream, §5.3 link types); the CJS-3.105 pointer in the §5 Trace Downstream list belongs in an Implementation line.
 
 Noted for later files: 3-C §7 Trace labels 3-B §4.5 as "§4.6"; the Non-Compliance Trace in 3-L calls Compliance Evidence Standard "§5" (it is §7).
 
