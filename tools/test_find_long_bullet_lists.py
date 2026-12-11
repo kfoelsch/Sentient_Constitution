@@ -6,10 +6,18 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from find_long_bullet_lists import find_heavy, find_lists, visible_length
+from find_long_bullet_lists import find_heavy, find_inline, find_lists, visible_length
 
 
 class LongBulletListsTests(unittest.TestCase):
+    def test_inline_lists_semicolons_and_link_runs(self):
+        text = ('- **Out of scope:** one thing; another thing.\n'
+                '- an item that ends a list; and\n'
+                '- Upstream: [a](x); [b](y)\n'
+                '- see [a](x), [b](y), [c](z), and [d](w).\n'
+                '- a clause (with; inside) only.\n')
+        self.assertEqual(find_inline(text), [(1, 'semicolon'), (4, 'links')])
+
     def test_heavy_bullets_count_visible_text_only(self):
         link = '[short](https://example.com/' + 'x' * 400 + ')'
         self.assertEqual(visible_length('**Label:** ' + link), len('Label: short'))

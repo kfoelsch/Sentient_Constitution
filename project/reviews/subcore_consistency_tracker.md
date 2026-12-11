@@ -20,11 +20,11 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 1. Apex files 3-D to 3-I and 3-O: standard check, one file at a time (custodian, 2026-12-11); the shared findings below are applied file by file.
 2. Template pilot: about five 3-L entries; template then written into CONSISTENCY-CHECK-01.
 3. Split 3-K, 3-J, 3-N (one move each; anchors unchanged, file paths rewritten).
-4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels.
+4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels; inline lists (each flag from the INLINE-LIST count reviewed, then split into sub-items where the semicolons or links separate real items).
 5. File by file: consistency check and In scope rewrite. Order: 3-L, 3-M, 3-K2, 3-K3, 3-K4, 3-N1, 3-N2, 3-J1, 3-J2, 3-J3, 3-K1.
 6. Close-out: full audit report, tracker done, merge.
 
-Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LONG_LIST_FOCUS=<file> make long-bullet-list-audit` / long lists): 3-J 61 / 188; 3-K 57 / 228; 3-L 10 / 33; 3-M 28 / 65; 3-N 27 / 159. (Counted on raw line length, links included, the heavy figures were 218, 235, 56, 100, and 159.)
+Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LONG_LIST_FOCUS=<file> make long-bullet-list-audit` / long lists): 3-J 61 / 188; 3-K 57 / 228; 3-L 10 / 33; 3-M 28 / 65; 3-N 27 / 159. (Counted on raw line length, links included, the heavy figures were 218, 235, 56, 100, and 159.) Inline lists (INLINE-LIST, added 2026-12-11): 3-D 3, 3-E 4, 3-F 8, 3-G 5, 3-H 5, 3-I 6, 3-J 124, 3-K 153, 3-L 25, 3-M 50, 3-N 58, 3-O 2.
 
 **Order:** numeric (the files are already in dependency order: Chapter Three's mechanics and definitions come first). Adjustments: the five large band files (3-J, 3-K, 3-L, 3-M, 3-N) are checked in cluster-sized chunks with one report each; each Chapter Nine certification file is checked against its Chapter Eight twin. The implementation corpora are a later phase, after the subcore settles.
 

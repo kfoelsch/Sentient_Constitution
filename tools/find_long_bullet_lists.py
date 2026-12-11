@@ -10,6 +10,12 @@ label, emphasis markers dropped) runs past --heavy characters (default 350).
 Heavy bullets are advisory; in focus mode they fail only when
 LONG_LIST_HEAVY_GATE=1 is set (the Subcore 3 plan gates a file this way once its
 reading pass is done).
+
+It also counts inline lists: bullets that pack several items into one line,
+either with a semicolon inside the bullet (a closing "; and" or "; or" does not
+count) or as a run of four or more comma-separated links. Trace lines (Upstream,
+Downstream, Read with) are skipped. Inline lists are advisory: a semicolon can
+also join two halves of one thought, so each flag is reviewed, not split blindly.
 """
 from __future__ import annotations
 
@@ -70,6 +76,55 @@ def find_heavy(text: str, limit: int = 350) -> list[tuple[int, int]]:
             size = visible_length(body)
             if size > limit:
                 found.append((number, size))
+    return found
+
+
+LINK_PLACEHOLDER = "\x00"
+TRACE_LABEL = re.compile(r"^(?:\*\*)?(?:Upstream|Downstream|Read with|Sibling Tetrad legs?)\b")
+LINK_RUN = re.compile("\x00(?:\\s*,\\s*(?:and |or )?\x00){3,}")
+
+
+def inline_list_kind(body: str) -> str | None:
+    """Return 'semicolon' or 'links' when a bullet holds an inline list, else None."""
+    text = LINK.sub(LINK_PLACEHOLDER, body).strip()
+    if TRACE_LABEL.match(text):
+        return None
+    if LINK_RUN.search(text):
+        return 'links'
+    text = re.sub(r";(?: (?:and|or))?$", "", text)
+    depth = 0
+    for char in text:
+        if char in "([":
+            depth += 1
+        elif char in ")]":
+            depth = max(0, depth - 1)
+        elif char == ";" and depth == 0:
+            return 'semicolon'
+    return None
+
+
+def find_inline(text: str) -> list[tuple[int, str]]:
+    """Return (line number, kind) for bullets holding inline lists, outside fenced code."""
+    found: list[tuple[int, str]] = []
+    fence_char = ""
+    fence_length = 0
+    for number, original in enumerate(text.splitlines(), 1):
+        line = original.expandtabs(4)
+        fence = FENCE.match(line)
+        if fence:
+            token = fence.group(1)
+            if not fence_char:
+                fence_char, fence_length = token[0], len(token)
+            elif token[0] == fence_char and len(token) >= fence_length:
+                fence_char = ''
+            continue
+        if fence_char:
+            continue
+        match = BULLET.match(line)
+        if match:
+            kind = inline_list_kind(line[match.end() - 1:])
+            if kind:
+                found.append((number, kind))
     return found
 
 
@@ -157,6 +212,8 @@ def main() -> int:
     paths = corpus if args.audit else (args.paths or corpus)
     total = 0
     heavy_total = 0
+    inline_total = 0
+    focus_inline = []
     focus_findings = []
     focus_heavy = []
     for path in paths:
@@ -168,6 +225,10 @@ def main() -> int:
         text = path.read_text(encoding='utf-8')
         heavy = find_heavy(text, args.heavy) if args.audit else []
         heavy_total += len(heavy)
+        inline = find_inline(text) if args.audit else []
+        inline_total += len(inline)
+        if focus is not None and path.resolve() == focus:
+            focus_inline = [f'{label}:{n}: inline list ({kind})' for n, kind in inline]
         if focus is not None and path.resolve() == focus:
             focus_heavy = [f'{label}:{n}: heavy bullet ({size} characters)' for n, size in heavy]
         for run in find_lists(text, args.minimum):
@@ -185,10 +246,14 @@ def main() -> int:
         for result in focus_heavy:
             print(result)
         print(f"{'FAIL' if gate_heavy and focus_heavy else 'ADVISORY'}: HEAVY-BULLET: {len(focus_heavy)} bullet(s) over {args.heavy} visible characters in {focus.relative_to(root)} ({heavy_total} across the corpus).")
+        for result in focus_inline:
+            print(result)
+        print(f"ADVISORY: INLINE-LIST: {len(focus_inline)} bullet(s) holding an inline list in {focus.relative_to(root)} ({inline_total} across the corpus).")
         return 1 if focus_findings or (gate_heavy and focus_heavy) else 0
     if args.audit:
         print(f'ADVISORY: LONG-LIST-01: {total} list(s) with at least {args.minimum} sibling bullets across {len(corpus)} corpus files.')
         print(f'ADVISORY: HEAVY-BULLET: {heavy_total} bullet(s) over {args.heavy} visible characters across {len(corpus)} corpus files.')
+        print(f'ADVISORY: INLINE-LIST: {inline_total} bullet(s) holding an inline list across {len(corpus)} corpus files.')
     else:
         print(f'{total} list(s) with at least {args.minimum} sibling bullets.')
     return 0
