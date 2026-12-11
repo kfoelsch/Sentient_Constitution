@@ -83,14 +83,14 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
     - **shared foundations:** [Dependency](subcore_03.075_band_continuity.md#dependency) and [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
   - **Out of scope:**
     - [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity), unless the text expressly brings it in; and
-    - the detailed scope, measurement layers, and implementation mechanics owned by the definitions under this aim and by the implementation files.
+    - what the other Continuity definitions set for themselves, namely the scope of each term and its measures, and how the aim is put into practice, which the implementation files set.
 <a id="continuity-aim-constitutional-m"></a>
 <a id="continuity-aim-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?* See also [Constitutional Aim Decomposition](#constitutional-aim-decomposition). This line only points to the measures; the how-to-measure rules sit on each linked definition.
   - **Primary assessment:** Judge under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
     - **the question:** do systems keep lasting capacity to repair, adapt, face risk honestly, and stay within ecological limits, not whether today's numbers look calm; and
-    - **the proof:** claimed continuity results are tied to the [constituent](#constitutional-aim-decomposition) conditions, under Subcore 3-C and [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline).
+    - **the proof:** whoever claims a continuity result must show which of the building blocks in the [Constitutional Aim Decomposition](#constitutional-aim-decomposition) produced it, with proof that meets Subcore 3-C and [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline).
 <a id="continuity-aim-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
@@ -133,7 +133,7 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
   - [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support)
   - **Article V-B** (*Cross-System Fairness and Sustainability*)
 
-**Other Continuity-primary clusters** (use when their admission scope applies; not listed as building-block homes above):
+**Other clusters that serve this aim.** They are not building blocks of Continuity, so they are not listed above. Use one only for the matters its own definition covers:
 
 - [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
 - [Def.C1 *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
