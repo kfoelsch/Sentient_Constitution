@@ -90,7 +90,7 @@ The System Certification Record must identify, at minimum:
 #### 3.3 System Data Types Record
 
 The System Certification Record must identify, at minimum, the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record), or its required contents under Subcore 4-A (*Data Types*), produced or verified under [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation), stating:
-- the data types materially in scope;
+- the data types materially in scope, including, for **Type K**, whether each item is **Public K** or **Private K** and the authority for any Public K designation;
 - the classification rationale for ambiguous or multi-type data;
 - the separation and cross-domain-linkage controls relied on;
 - the handling, retention, lifecycle, and infrastructure-assurance posture;

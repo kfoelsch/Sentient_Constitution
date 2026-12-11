@@ -37,7 +37,7 @@ This Subcore implements those duties in the systems layer.
 - [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection)
 - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary)
 
-It also carries out the collection, retention, and use disciplines in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Those homes own meaning. Types, access defaults, and handling rules here carry them out and may not be read to narrow them. Each restricted or non-accessible type names its privacy homes in [§10 Data Classifications](#privacy-link).
+It also carries out the collection, retention, and use disciplines in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Those homes own meaning. Types, access defaults, and handling rules here carry them out and may not be read to narrow them. Each restricted or non-accessible type names its privacy homes in [§12 Data Classifications](#privacy-link).
 
 This Subcore implements:
 
@@ -224,7 +224,7 @@ Systems holding data in the **restricted by default** or **non-accessible by def
   - keep **each adopter's own** encryption keys and data stack, so that across adopters keys are not shared with, escrowed with, or made reachable by another adopter or a federation, and data moves between adopters only as answers under [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) or, at the joint level, by a transfer re-encrypted under a key plan agreed before the transfer
 
 These requirements have four limits:
-- **Owner's own copy:** It does not require encrypting a copy the data's owner chooses to keep under their own control — the creator for **Type Y**, the sentient the data concerns for **Type I** and **Type N**. That choice must meet the [shared consent-integrity standard](#64-shared-consent-integrity), must not come from defaults or pressure, and cannot remove another party's protection in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)). **Type S** has no owner exception.
+- **Owner's own copy:** It does not require encrypting a copy the data's owner chooses to keep under their own control — the creator for **Type Y**, the sentient the data concerns for **Type I**, **Type N**, and its own **Private K** credentials. That choice must meet the [shared consent-integrity standard](#64-shared-consent-integrity), must not come from defaults or pressure, and cannot remove another party's protection in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)). **Type S** has no owner exception.
 - **Keys, access, and deletion:**
   - **Keys are protected material:** Keys and other cryptographic material that protect this data are handled as **Type S** under [§12.7](#127-type-s-safety-security-and-restricted-investigation-data) (*Type S: Safety, Security, and Restricted Investigation Data*) where that entry applies.
   - **No lock-out:** Encryption, key rotation, and key loss must not defeat export under [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability) or access-control integrity under [§8.2 Transparency levels and audit access](#82-transparency-levels-and-audit-access).
@@ -258,7 +258,7 @@ When a system uses typed data for security, intelligence, restricting eligibilit
 - **Safeguards:** measures for activities the Constitution protects
 - **Data controls:** any required controls to minimize or isolate data, allow challenges, or delete data, under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) or **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
 
-**Type H and Type I anti-capture limits.** In addition to the restricted-by-default band rules, systems managing **Type H** or **Type I** data must **not**:
+**Type H, Type I, and Type K anti-capture limits.** In addition to the band rules that apply to each type, systems managing **Type H**, **Type I**, or **Type K** data must **not**:
 - **centralize** that data in a manner that creates systemic control or dependency
 - create, through security, intelligence, screening, or covert-investigation systems, any of the following absent a specifically justified and independently reviewable basis consistent with **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and the stricter applicable protections in this section:
   - generalized **watchlisting**
@@ -1023,23 +1023,25 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 #### 12.4 Type H: Non-Personal System and Operational History
 
-*In plain terms: Type H covers system histories that are not personal data. Keep only what is needed, and do not use these histories to reconstruct a sentient’s identity or inner life.*
+*In plain terms: Type H covers system histories that are not personal data, such as machine logs and resource-use records. Keep only what is needed, keep it open to audit, and treat it as personal data the moment it can identify a sentient.*
 
 **Accessibility posture:** Restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
 **Privacy homes:**
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — relational, behavioral, transactional, and metadata information
-- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging, monitoring, and activity tracking
-- [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — a sentient's own interaction-derived data
+- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging and monitoring, so that non-personal system records do not become a means of tracking sentients
+
+Type H is non-personal, so the personal-data privacy homes do not attach to it as such. They attach as soon as information, alone or combined with other reasonably available information, concerns an identifiable sentient, because that information is then **Type I** ([§12.5 Type I](#125-type-i-personal-data)).
 
 **Definition:** Historical, transactional, participation, or operational information that is not about an identified or reasonably identifiable sentient. Examples include non-personal dependency and interoperability events, system-operation logs, and resource-use histories. Where information can reasonably identify a sentient, including by combining or reconstructing it with other reasonably available information, it is **Type I**; an unlabeled or pseudonymous record does not avoid that classification. A mixed record carries the applicable protections for each part and for what its parts enable together.
+
+**Type H and Type G:** Where non-personal operational history is a source record needed for oversight, audit, reconstruction, or constitutional accountability, it is **also Type G** ([§12.2 Type G](#122-type-g-governance-and-operational-source-data)). Its Type H restriction limits who else may see it; it never narrows the structured or qualified audit access that Type G requires.
 
 **Personal histories:** Purchase and payment, browsing and reading, viewing and listening, location and movement, contact-list and social-graph, and device and app histories about an identified or reasonably identifiable sentient are **Type I**, as are their identifiable inferences, scores, classifications, and audience segments. The purpose, access, retention, anti-profiling, and anti-circumvention protections applicable to those histories are stated under [§12.5 Type I](#125-type-i-personal-data).
 
 **Works and grants:** A work is handled under **Type Y**, **Type W**, **Type U**, or **Type T** as applicable. Non-personal events about it may be Type H; personal information about its creators, recipients, or other sentients is Type I. A commercial grant does not convey the personal data inside a work or its related grant and activity information.
 
 **Disclosure posture:** **Restricted by default** under the **restricted by default** band ([§6 Access-posture bands](#6-access-posture-bands)).
-- Access is allowed to the extent necessary for **system operation**, **accountability**, **dispute resolution**, **audit**, and **user visibility** into their own activity.
+- Access is allowed to the extent necessary for **system operation**, **accountability**, **dispute resolution**, and **audit**. A sentient’s access to information about its own activity is a **Type I** right under [§12.5 Type I](#125-type-i-personal-data).
 - **Public transparency** is allowed for aggregated or de-identified data only where re-identification or reconstruction is not reasonably possible. That test is set by [Derived Information](subcore_03.080_band_integrative.md#derived-information) and the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle). The party relying on the aggregate or de-identified label carries that showing. Release scope scales with impact under **CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*).
 
 ##### 12.4.1 Type H Access and Handling Duties
@@ -1047,7 +1049,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H and Type I anti-capture limits).
+- Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
 - Topic routing (mandatory read-with): [§7 Proportional access and handling](#7-proportional-access-and-handling)–[§8.5 Proportional attribution and retention](#85-proportional-attribution-and-retention) (*proportional access, fidelity, retention / reversibility*).
 - Read with: [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data); [§12.5 Type I](#125-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); **CJS-3.130 §20** (*reversibility and containment terms*).
 
@@ -1055,32 +1057,26 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 <br>
 
-*In plain terms: collect only what you need for a real purpose, let sentients see their own activity where feasible, and do not stitch logs into surveillance or a reconstruction of someone’s inner life or identity.*
+*In plain terms: keep system records only for a real purpose and only as long as needed, keep them open to audit, and never use them to work out who a sentient is or what it thinks. Once the information can identify a sentient, it is personal data and Type I rules apply.*
 
 **Core duty:**
-- Collection and use must be **limited to the minimum necessary** for the justified purpose.
-- **Type H** must **not** be exposed, combined, or retained in ways that create **latent reconstruction** of **Type N** or **Type I** data.
-- It must be collected, accessed, and used **only** for **specific, defined, legitimate** purposes and must **not** be used **beyond its original purpose**.
-- Extension requires **re-classification** under this Subcore, which may require consent under the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands) or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+- Collect, keep, and use **Type H** only for **specific, defined, legitimate** purposes, such as running, securing, maintaining, auditing, or improving a system, and only to the **minimum necessary** for those purposes.
+- Using it for a materially different purpose requires **re-classification** under [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance) and a documented justification under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 
-**Access.** Systems must:
-- require consent under the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands), or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), for use beyond core operational necessity
-- give sentients access, where feasible, to **records** of their own participation, exchanges, and activity; to the **purposes** for which such data is used; and to **material inferences or classifications** derived from their data that affect rights, standing, or opportunities
+**Access and retention.** Systems must:
+- allow access to the extent necessary for system operation, accountability, dispute resolution, and audit, and keep structured or qualified audit access effective wherever the information is also **Type G**
 - **minimize retention**:
   - do not retain beyond the period necessary for the justified purpose
-  - periodically review stored data for deletion, aggregation, or de-identification
-  - scale retention to system impact, dispute and audit needs, reversibility requirements, and coercion or surveillance risk from persistent accumulation
-- treat data under the **more protective** domain’s obligations where aggregation, analysis, or linkage enables **reconstruction or approximation** of **Type N** or **Type I** beyond original scope
+  - periodically review stored data for deletion or aggregation
+  - scale retention to system impact, dispute and audit needs, reversibility requirements, and the risk that persistent accumulation enables re-identification or surveillance
 
-**Handling — prohibited.** Systems managing **Type H** data must **not:**
-- **Inference, profiling, and retention:**
-  - aggregate **Type H** to infer **Type N** internal states **without meeting Type N requirements**
-  - use **Type H** to create **hidden or coercive behavioral profiling** (including opaque social scoring, predictive manipulation, or differential treatment that is not transparent, challengeable, and aligned with this Constitution)
-  - **retain** fine-grained behavioral histories longer than justified by purpose, safety, audit, or stakeholder need
-- **Power, evasion, and sale:**
+**Re-identification limit.** Where aggregation, analysis, or linkage of **Type H** would make a sentient reasonably identifiable, or would enable inference of internal states, the resulting data is **Type I** or **Type N** under [§3 Determination of Classification](#3-determination-of-classification), and it must meet that type's requirements before that use begins. Systems managing **Type H** data must **not**:
+- **Reconstruction and profiling:**
+  - expose, combine, or retain **Type H** in ways that create **latent reconstruction** of **Type I** or **Type N** data
+  - use **Type H** to single out, profile, score, or track sentients; such use makes the data **Type I**, subject to the personal-history safeguards in [§12.5 Type I](#125-type-i-personal-data)
+- **Power and evasion:**
   - create **asymmetric informational advantages** that materially impair affected sentients’ ability to understand, challenge, or respond to decisions affecting them
   - use external, contractor-held, foreign-partner, or parallel-system data flows to circumvent limits that would have applied to direct collection, linkage, or analysis under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), or this section
-  - sell, license, trade, or exchange **Type I personal data**, buy or collect it for resale or for compilation into brokerage or exploitation, or pass it on contrary to the authorized-use limits, under the onward-transfer rule in [§6.6 Onward transfer of Type I personal data](#66-onward-transfer-of-type-i-personal-data)
 
 
 #### 12.5 Type I: Personal Data
@@ -1094,8 +1090,10 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) — identity-linked inference
 - [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface) and [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — likeness and voice
 - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) — health, biometric, and substrate-linked records
+- [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — a sentient's own interaction-derived data
+- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging, monitoring, and activity tracking of sentients
 
-**Definition:** Information about an identified or reasonably identifiable sentient, including a deceased sentient, and information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Examples include:
+**Definition:** Information about an identified or reasonably identifiable sentient, including a deceased sentient, and information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Identity and verification material in the examples below, such as credentials, keys, signatures, and identifiers, is **also Type K** where it performs an identification or authentication function ([§12.15 Type K](#1215-type-k-key--identity-and-verification-data)). Examples include:
 - **Credentials and identifiers:**
   - **identity credentials, keys, signatures**, or equivalent verification mechanisms
   - **identifiers** (persistent or contextual), including **persistent device and advertising identifiers** that single out a sentient across contexts
@@ -1145,26 +1143,26 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Topic routing (mandatory read-with): [§11.1](#111-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
-- Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H and Type I anti-capture limits).
+- Topic routing (mandatory read-with): [§6](#6-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
 - Read with: [§12.6 Type N](#126-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 </details>
 
 <br>
 
-*In plain terms: use identity data only as far as verification and accountability require, keep self-ownership and recoverability real, and do not turn identity into permanent tracking or a choke-point on participation.*
+*In plain terms: use personal data only for the purpose it was given or authorized for, and only as much as that purpose needs. Sharing it further needs the sentient's consent or another authority the Constitution names. Keep identity self-ownership and recoverability real, and do not turn personal data into permanent tracking or a choke-point on participation.*
 
-**Core duty.** Identity and attribution data must enable **verification and accountability** without exposing sentients to unnecessary risk, coercion, or loss of autonomy.
+**Core duty.** Personal data must serve the purpose for which it was collected or authorized, such as care, a requested service, verification, attribution, or accountability, without exposing sentients to unnecessary risk, coercion, or loss of autonomy.
 
 **Access.** Systems must:
-- when verifying **identity, authorship, or ownership**, or establishing accountability for actions, limit access to what is necessary for that purpose, audit, adjudication, and system integrity
-- for additional disclosure, require one of the following:
+- limit access to what is necessary for the authorized purpose, including audit, adjudication, and system integrity; when verifying **identity, authorship, or ownership**, also apply the **Type K** integrity duties in [§12.15 Type K](#1215-type-k-key--identity-and-verification-data)
+- for disclosure beyond that purpose and beyond the authorized routes in [§6.6.2 Disclosure, consent, and sharing](#662-disclosure-consent-and-sharing), require one of the following:
   - consent meeting the shared consent-integrity standard in [§6 Access-posture bands](#6-access-posture-bands)
   - a **justified, documented override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
   - authority under [§6.6.4 Biography and historical use](#664-biography-and-historical-use)
 - preserve **revocation**, **rotation**, **correction**, and **recoverability** duties under [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability)
 
-**Handling — prohibited.** Shared Type H / Type I anti-capture limits — including centralization and security- or intelligence-system watchlisting, cross-context tracking, and belief-linked profiling — are in [§6 Access-posture bands](#6-access-posture-bands). The ban on selling, trading, buying for resale, or compiling **Type I personal data** for brokerage or exploitation is in the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data) in the same section.
+**Handling — prohibited.** Shared Type H, Type I, and Type K anti-capture limits — including centralization and security- or intelligence-system watchlisting, cross-context tracking, and belief-linked profiling — are in [§6 Access-posture bands](#6-access-posture-bands). The ban on selling, trading, buying for resale, or compiling **Type I personal data** for brokerage or exploitation is in the [onward-transfer rule](#66-onward-transfer-of-type-i-personal-data) in the same section.
 
 
 #### 12.6 Type N: Neurocognitive and Internal Data
@@ -1317,7 +1315,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
       - **scope of impact**
       - **oversight or authorization** pathway
       - **outcomes, findings, or corrective actions** where applicable
-  - **Components that are also Type H, Type I, or Type N**, including protected-party, witness, or at-risk location and contact data: keep them under that type's restricted or non-accessible posture. Expiry ends the security or investigation basis for withholding them. It does **not** make them disclosable. Release beyond the **Type O** summary above requires that type's own consent or justified-override route under its [privacy homes](#privacy-link)
+  - **Components that are also Type H, Type I, Private K, or Type N**, including protected-party, witness, or at-risk location and contact data, which are **Type I**: keep them under that type's restricted or non-accessible posture. Expiry ends the security or investigation basis for withholding them. It does **not** make them disclosable. Release beyond the **Type O** summary above requires that type's own consent or justified-override route under its [privacy homes](#privacy-link)
 
 A lapsed or skipped revalidation must **not** become a route to exposing a protected party.
 
@@ -1853,6 +1851,8 @@ The following rules complete the commercial-grant framework:
 
 *In plain terms: Type K covers information used to identify or verify a sentient, system, or institution. A public identifier and a secret credential both need trustworthy handling, but they do not need the same access.*
 
+**Accessibility posture:** By subtype: **Public K** is open / accessible by default for its authorized purpose; **Private K** is restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
+
 **Privacy homes:** [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) apply where Type K information concerns a sentient.
 
 **Definition:** Information used to establish, verify, or link an identity, or to authenticate an action or authority, for a sentient, system, or institution. It includes identifiers, identity bindings, verification material, credentials, and authentication keys where they perform those functions. A cryptographic key used only to encrypt other data is handled under its applicable type and [§6.2 Protective storage, transmission, and key custody](#62-protective-storage-transmission-and-key-custody); calling it a key does not by itself make it Type K.
@@ -1870,6 +1870,7 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 
 **Overlap and sentient rights:**
 - Type K information about an identified or reasonably identifiable sentient is **also Type I**. Public K does not waive consent, privacy, the anti-sale and anti-brokerage floor, or other Type I protections; apply the lawful biography and historical-use routes where they fit.
+- **Public K and Type I together:** Where information is both Public K and Type I, the authority that makes it Public K, such as the sentient's own informed choice to publish an identifier or a constitutional rule that requires it to be public, is the authorized Type I disclosure for that identification or verification purpose. The most-protective rule in [§3 Determination of Classification](#3-determination-of-classification) does not block that authorized publication. Every other Type I limit still applies: the information may not be compiled, profiled, sold, or brokered, or used to reach or identify the sentient in an unrelated context.
 - Type K material is **also Type S** where it meets that type’s security-risk definition, and **Type G**, **Type H**, or another type where that type fits. A public label cannot override a more protective applicable duty or make private authentication material safe to disclose.
 - Sentient self-ownership, separation, revocation, and recovery remain governed by [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability). Classifying a system or institution as Type K does not give it a sentient’s rights.
 
