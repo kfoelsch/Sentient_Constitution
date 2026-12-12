@@ -111,12 +111,16 @@ A constitution with many parts can be played off against itself: one rule cited 
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality — [Materiality](subcore_03.085_band_oversight.md#materiality) scales duty intensity under [material stake](core_00.000_preamble.md#material-stake); not a separate measurement category.
 
-    **Primary assessment:** Judge by:
-    - observable behavior;
-    - outcomes; and
-    - the measures that track them under full functional system conditions.
-
-    Apply all O, M, A, and C parts jointly. Names, paperwork structure, declared intent, or formal categories do not decide. Apply [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) and [§4 Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) when deciding whether behavior or evasion counts as non-compliance.
+    **Primary assessment:**
+    - **what to judge by:**
+      - observable behavior;
+      - outcomes; and
+      - the measures that track them, with the whole system working under real conditions;
+    - **how to apply the parts:** apply all four parts, O, M, A, and C, together;
+    - **what does not decide:** names, how the paperwork is structured, declared intent, or formal categories; and
+    - **deciding whether behavior or evasion is non-compliance:** apply:
+      - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints); and
+      - [Subcore 3-B §4 Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior).
 <a id="non-compliance-c"></a>
 - **What must hold**
   - **Primary failure:** treating a system, actor, or definition as compliant when:
