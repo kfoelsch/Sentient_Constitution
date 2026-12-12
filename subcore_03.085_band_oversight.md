@@ -72,25 +72,30 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: how a system behaves under pressure — when sentients game it, coordinate across accounts, run it at massive scale, or deliberately misuse it.*
 
 - **What it is**
-  - **In scope:** Operating conditions in which systems or actors behave to maximize advantage in ways that can alter [Risk](subcore_03.075_band_continuity.md#risk), [Dependency](subcore_03.075_band_continuity.md#dependency), or [System Capture](subcore_03.075_band_continuity.md#system-capture), including:
-    - abuse of system structure;
-    - coordination across instances;
-    - high-scale deployment — volume, concurrency, or reach at which behavior or effects can differ from small-scale or ideal-lab use;
-    - repeated interaction; and
-    - adaptive or intentional misuse.
-  - **Out of scope:** Ordinary benign use, ideal-lab testing, or one-off misuse anecdotes — those sit outside pressure, scale, cross-instance coordination, or deliberate exploitation.
+  - **In scope:**
+    - **Covers:** operating conditions in which systems or actors act to maximize their advantage in ways that can change [Risk](subcore_03.075_band_continuity.md#risk), [Dependency](subcore_03.075_band_continuity.md#dependency), or [System Capture](subcore_03.075_band_continuity.md#system-capture). It includes:
+      - abuse of system structure;
+      - coordination across instances;
+      - high-scale deployment: volume, concurrency, or reach at which behavior or effects can differ from small-scale or lab use;
+      - repeated interaction; and
+      - adaptive or intentional misuse.
+  - **Out of scope:** this entry does not govern:
+    - ordinary benign use;
+    - ideal-lab testing; or
+    - one-off misuse anecdotes.
 <a id="adversarial-scaled-and-exploited-conditions-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether oversight still works under gaming, scale, coordination, and deliberate misuse — not only under ordinary or ideal-lab conditions.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether oversight still works under gaming, scale, coordination, and deliberate misuse, not only under ordinary or lab conditions.
 
-    **Primary assessment:** Include plausible strategies that could reasonably emerge given system incentives, access, and capabilities, read together with [Risk](subcore_03.075_band_continuity.md#risk) and [Dependency](subcore_03.075_band_continuity.md#dependency), covering:
+    **Primary assessment:** include the strategies that could plausibly emerge given the system's incentives, access, and capabilities, read with [Risk](subcore_03.075_band_continuity.md#risk) and [Dependency](subcore_03.075_band_continuity.md#dependency), covering:
     - misuse;
     - coordination;
     - scaling; and
     - adaptive response.
 <a id="adversarial-scaled-and-exploited-conditions-c"></a>
 - **What must hold**
-  - **Primary failure:** Failure to evaluate these conditions where relevant is non-compliant, especially where it understates [Risk](subcore_03.075_band_continuity.md#risk) or masks [System Capture](subcore_03.075_band_continuity.md#system-capture) — including using any of the following as a stand-in for pressure, scale, cross-instance coordination, or deliberate exploitation:
+  - **Primary failure:** It is non-compliant to leave these conditions unevaluated where they are relevant, above all where that understates [Risk](subcore_03.075_band_continuity.md#risk) or hides [System Capture](subcore_03.075_band_continuity.md#system-capture). That includes using any of these in place of real pressure, scale, coordination, or deliberate exploitation:
     - ordinary benign use;
     - ideal-lab testing; or
     - one-off misuse anecdotes.
@@ -112,21 +117,27 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <br>
 
 - **What it is**
-  - **In scope:** A mandatory functionality that a [System](subcore_03.075_band_continuity.md#system) possesses sufficient to achieve a specified outcome, independent of implementation mechanism.
-  - **Out of scope:** optional features, aspirational roadmap items, or design preferences that are not claimed as a mandatory capability for a specified outcome.
+  - **In scope:**
+    - **Covers:** a functionality that a [System](subcore_03.075_band_continuity.md#system) must have, enough to achieve a specified outcome, whatever mechanism implements it.
+    - **Rule:** the system must show that it achieves the specified outcome in practice, within auditable [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
+  - **Out of scope:** this entry does not govern:
+    - optional features;
+    - aspirational roadmap items; or
+    - design preferences that are not claimed as a mandatory capability for a specified outcome.
 <a id="capability-requirement-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether claimed capability is demonstrated in practice — not only declared in design or documentation.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether a claimed capability is shown in practice, not only declared in design or documentation.
 
-    **Primary assessment:** Judge capability by what the system actually does — not by:
-    - design docs;
-    - plans; or
-    - intended behavior.
-    That proof must be clear enough for [Transparency](subcore_03.085_band_oversight.md#transparency) and for outsiders to evaluate [Material Impact](subcore_03.085_band_oversight.md#material-impact).
+    **Primary assessment:**
+    - **what to judge by:** what the system actually does, not:
+      - design documents;
+      - plans; or
+      - intended behavior;
+    - **how clear the proof must be:** clear enough for [Transparency](subcore_03.085_band_oversight.md#transparency), and for outsiders to evaluate [Material Impact](subcore_03.085_band_oversight.md#material-impact).
 <a id="capability-requirement-c"></a>
 - **What must hold**
-  - The system must demonstrably achieve the specified outcome in practice within auditable [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
-  - **Primary failure:** a claimed, documented, or planned capability with no demonstrated achievement of the specified outcome under the conditions in which the system is represented, authorized, or used.
+  - **Primary failure:** claiming, documenting, or planning a capability without showing that the system achieves the specified outcome under the conditions in which it is represented, authorized, or used.
 
 ---
 
@@ -150,32 +161,40 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
 
 *In plain terms: bigger stake means harder oversight — how closely a system is watched and checked must match how much it actually matters, not a convenient low label.*
 
 - **What it is**
-  - **In scope:** How hard [oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), verification, and process discipline must be — scaled to [material stake](core_00.000_preamble.md#material-stake), covering:
-    - [material impact](subcore_03.085_band_oversight.md#material-impact);
-    - [dependency](subcore_03.075_band_continuity.md#dependency); and
-    - [risk](subcore_03.075_band_continuity.md#risk).
-    The system's class under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and related rules sets that intensity.
-  - **Out of scope:**
-    - ordinary uniform process detail among systems that share the same real class under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); or
-    - implementation typing and class-assignment mechanics owned by CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) —
-    those sit under their own homes; this entry owns stake-scaled intensity, not the typing rules themselves.
+  - **In scope:**
+    - **Covers:** how strong [oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), verification, and process discipline must be, scaled to [material stake](core_00.000_preamble.md#material-stake), which takes in:
+      - [material impact](subcore_03.085_band_oversight.md#material-impact);
+      - [dependency](subcore_03.075_band_continuity.md#dependency); and
+      - [risk](subcore_03.075_band_continuity.md#risk).
+    - **Rule:** the system's class under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the related rules sets that intensity.
+  - **Out of scope:** this entry decides how intensity scales with stake, not how systems are typed. It does not govern:
+    - ordinary process detail that is the same for every system in the same real class; or
+    - how systems are typed and assigned a class, which belongs to Subcore 8-A and its implementation rules.
 <a id="classification-scaled-governance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether oversight depth and verification burden match the system's real stake, impact, dependency, and risk — not a self-assigned low class.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
 
-    **Primary assessment:** Use the real class under the implementation rules, read with [Materiality](subcore_03.085_band_oversight.md#materiality) and [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity). A self-assigned or informal low class is not enough when the system's full effects call for stronger [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) or governance. Whole-system review under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), and [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) scales by class:
-    - **Class A**, **Class B**, and **Class C** — full depth, mandatory;
-    - **Class L** — mandatory, but sized to the impact; and
-    - **Class P** — encouraged while the system is validly **Class P**.
+    **Primary assessment:**
+    - **which class counts:** the system's real class under the implementation rules, read with [Materiality](subcore_03.085_band_oversight.md#materiality) and [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity);
+    - **not enough:** a low class the system gave itself, or an informal one, when its full effects call for stronger [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) or governance;
+    - **how deep whole-system review goes, by class:**
+      - **Class A**, **Class B**, and **Class C**: full depth, mandatory;
+      - **Class L**: mandatory, but sized to the impact; and
+      - **Class P**: encouraged while the system is validly **Class P**;
+    - **where that review is set out:**
+      - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation);
+      - [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated); and
+      - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 <a id="classification-scaled-governance-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - one-size-fits-all oversight that ignores real stake differences;
+    - one-size-fits-all oversight that ignores real differences in stake;
     - a class label that understates the system's real stake, impact, dependency, or risk;
     - running or labeling a system below what its full effects warrant; or
     - skipping class-based duties when [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), or [Risk](subcore_03.075_band_continuity.md#risk) require stronger governance.
@@ -190,7 +209,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
-- Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open. Implementation detail lives in **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*).
+- Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open.
 - Read with:
   - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
@@ -199,27 +218,43 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
 <br>
 
 *In plain terms: a gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
 
 - **What it is**
-  - **In scope:** The checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption, at which the plan either meets its [Gate Criteria](#gate-criteria) and advances, or does not meet them and holds.
-  - **Out of scope:**
-    - ordinary project milestones that do not open or widen constitutional operation; and
+  - **In scope:**
+    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
+    - **Rule:** at a gate, the plan advances only if it meets its [Gate Criteria](#gate-criteria). If it does not meet them, it holds.
+  - **Out of scope:** this entry does not govern:
+    - ordinary project milestones that do not open or widen constitutional operation; or
     - approval steps decided by discretion alone, with no published criteria to meet.
 <a id="gate-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
-    **Primary assessment:** Confirm from the Act Record that the plan could not have advanced without a recorded decision against published criteria, and that the decision, its evidence, and its date are visible to those affected.
+    **Primary assessment:** confirm from the Act Record that:
+    - the plan could not have advanced without a recorded decision against published criteria; and
+    - the decision, its evidence, and its date are visible to those affected.
   - **Secondary measure:** [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Contestability](subcore_03.070_band_accountability.md#contestability).
 
-    **Secondary assessment:** When evaluating the primary trace, test whether affected stakeholders could challenge the gate decision and whether any scope of adoption widened without passing through a gate.
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - affected stakeholders could challenge the gate decision; and
+    - any scope of adoption widened without passing through a gate.
 <a id="gate-c"></a>
 - **What must hold**
-  - **Primary failure:** Treating a gate as a date or a formality: advancing because time passed, because it was convenient, or under pressure, or advancing without a recorded decision against published criteria.
-  - **Secondary failure:** Widening the scope of adoption without passing through a gate.
+  - **Primary failure:** treating a gate as a date or a formality, by advancing:
+    - because time passed;
+    - because it was convenient, or under pressure; or
+    - without a recorded decision against published criteria.
+  - **Secondary failure:** widening the scope of adoption without passing through a gate.
 
 ---
 
@@ -231,7 +266,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
-- Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan under **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*), and may not narrow this definition.
+- Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
 - Read with:
   - [Gate](subcore_03.085_band_oversight.md#gate),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
@@ -241,41 +276,57 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
 <br>
 
 *In plain terms: gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
 
 - **What it is**
-  - **In scope:** The specific, measurable conditions that an Adoption Transition plan publishes before a phase begins and that must be shown met, on verified evidence, before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
-    - what is measured;
-    - the threshold;
-    - who owns it; and
-    - who verifies it independently.
-  - **In scope:** Criteria scaled to material stake, covering as the stake warrants:
-    - continuity of critical services and survival-supporting access;
-    - readiness of oversight, audit, and contestability pathways;
-    - rollback and fallback feasibility; and
-    - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
-  - **Out of scope:**
+  - **In scope:**
+    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
+      - what is measured;
+      - the threshold;
+      - who owns it; and
+      - who verifies it independently.
+    - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
+      - continuity of critical services and survival-supporting access;
+      - readiness of oversight, audit, and contestability pathways;
+      - whether rollback and fallback are feasible; and
+      - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
+  - **Out of scope:** this entry does not govern:
     - goals or aspirations that cannot be measured;
-    - the contents of a particular plan's criteria, which stay with that plan; and
+    - the contents of a particular plan's criteria, which stay with that plan; or
     - criteria for decisions that are not Adoption Transition gates.
 <a id="gate-criteria-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
-    **Primary assessment:** Confirm from the Act Record that:
+    **Primary assessment:** confirm from the Act Record that:
     - the criteria were published before the phase began;
-    - each states its measure, threshold, owner, and independent verifying authority;
+    - each states its measure, threshold, owner, and independent verifier;
     - the evidence was verified by someone independent of the owner; and
-    - affected stakeholders could comment on the criteria before adoption and could see the evidence and the decision afterward.
+    - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
   - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
 
-    **Secondary assessment:** When evaluating the primary trace, test whether the criteria are strict enough for the class and stake of what is moving, and whether any waiver was approved independently and paired with time-bounded compensating controls.
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - the criteria are strict enough for the class and stake of what is moving; and
+    - any waiver was approved independently and paired with time-bounded compensating controls.
 <a id="gate-criteria-c"></a>
 - **What must hold**
-  - **Primary failure:** Criteria that are unpublished, vague, or unmeasurable; set or loosened after results were known; verified only by their owner; or passed on assertion rather than evidence.
-  - **Secondary failure:** A waiver without independent approval and time-bounded compensating controls, or criteria that are not scaled to the class and stake of what is moving.
+  - **Primary failure:** criteria that are:
+    - unpublished, vague, or unmeasurable;
+    - set or loosened after the results were known;
+    - verified only by their owner; or
+    - passed on assertion rather than evidence.
+  - **Secondary failure:**
+    - a waiver without independent approval and time-bounded compensating controls; or
+    - criteria that are not scaled to the class and stake of what is moving.
 
 ---
 
@@ -307,36 +358,50 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: some decisions are risky enough that the ordinary check is not enough. Heightened scrutiny is the harder check: whoever wants to go ahead must prove the case, safer options must really have been weighed, and outsiders must be able to see and challenge the reasoning. Highest scrutiny is the hardest check, kept for a few cases where a wrong call does the most damage.*
 
 - **What it is**
-  - **In scope — heightened scrutiny:** The stricter review standard that applies wherever a provision of this Constitution calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. Under it:
-    - the actor seeking to act, continue, or expand carries the burden of showing that the requirements are met;
-    - [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) are applied more strictly — materially safer alternatives that would still achieve the activity's legitimate purpose must have been genuinely considered, and any limit must be narrowly tailored to the harm addressed;
-    - review is independent of the actor and the decision is published with its reasons, open to challenge under [Contestability](subcore_03.070_band_accountability.md#contestability); and
-    - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly.
-    <a id="highest-scrutiny"></a>
-  - **In scope — highest scrutiny:** The strictest level of the same standard. It applies only where a provision expressly names it — including credible causal pathways to existential risk or irreversible loss of ecological recovery capacity under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), content-based restriction of expression under [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*) and final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*). On top of everything heightened scrutiny requires:
-    - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
-    - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
-    - reviewers must be functionally independent of the original decision and of anyone who benefits from it.
-  - **Out of scope:**
+  - **In scope:**
+    - **Covers:** one stricter review standard with two levels. **Heightened scrutiny** applies wherever a provision calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. **Highest scrutiny** applies only where a provision expressly names it.
+    - **Rule:** what each level of scrutiny requires:
+      - **heightened scrutiny:**
+        - the actor seeking to act, continue, or expand must show that the requirements are met;
+        - [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) are applied more strictly: safer alternatives that would still achieve the legitimate purpose must have been genuinely considered, and any limit must be narrowly tailored to the harm addressed;
+        - review is independent of the actor, and the decision is published with its reasons and open to challenge under [Contestability](subcore_03.070_band_accountability.md#contestability); and
+        - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly;
+        <a id="highest-scrutiny"></a>
+      - **highest scrutiny**, everything heightened scrutiny requires, plus:
+        - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
+        - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
+        - reviewers must be independent in function of the original decision and of anyone who benefits from it.
+    - **Where highest scrutiny applies:** where a provision expressly names it, including:
+      - credible causal pathways to existential risk, or irreversible loss of ecological recovery capacity, under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
+      - content-based restriction of expression under [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*); and
+      - final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*).
+  - **Out of scope:** this entry does not govern:
     - ordinary [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) review, which applies everywhere without a heightened trigger;
-    - the trigger conditions themselves, which stay with the provisions that invoke this standard;
-    - the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule for choosing among incorporated texts under [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer); and
-    - other uses of "heightened" that name a stronger safeguard, weight, priority, or control rather than a review standard (for example heightened safeguards in Chapter Fourteen or heightened priority for habitat).
+    - what triggers the standard, which stays with the provisions that call for it;
+    - the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule for choosing among incorporated texts under [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer); or
+    - other uses of "heightened" that name a stronger safeguard, weight, priority, or control rather than a review standard, such as heightened safeguards in Chapter Fourteen or heightened priority for habitat.
 <a id="heightened-scrutiny-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the harder review actually happened and can be checked by outsiders — not only whether it was announced.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the harder review actually happened and can be checked by outsiders, not only whether it was announced.
 
-    **Primary assessment:** Confirm from the Act Record that the burden sat with the actor, that the alternatives analysis was real, that review was independent, and that reasons, uncertainty, and disagreement were published in a form others can contest. For highest scrutiny, also confirm that every required element rests on clear, verified evidence and that open doubt was counted against the act under review.
+    **Primary assessment:** confirm from the Act Record that:
+    - the burden sat with the actor;
+    - the alternatives analysis was real;
+    - review was independent; and
+    - reasons, uncertainty, and disagreement were published in a form others can challenge.
+
+    For highest scrutiny, also confirm that every required element rests on clear, verified evidence, and that open doubt was counted against the act under review.
   - **Secondary measure:** [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Contestability](subcore_03.070_band_accountability.md#contestability).
 
-    **Secondary assessment:** Read those co-measures at the stricter setting this entry requires. A passing result under ordinary review does not show a passing result under heightened or highest scrutiny.
+    **Secondary assessment:** read those measures at the stricter setting this entry requires. Passing ordinary review does not show that heightened or highest scrutiny is passed.
 <a id="heightened-scrutiny-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant, where a provision calls for heightened or highest scrutiny, to:
     - shift the burden onto those affected;
     - rely on a checklist, a favorable cost-benefit estimate on paper, or short-term gain in place of the full review;
-    - skip independent review, publication of reasons, or a real chance to contest; or
-    - for highest scrutiny, proceed on unverified evidence or resolve doubt in favor of the act under review.
+    - skip independent review, publication of reasons, or a real chance to challenge; or
+    - for highest scrutiny, proceed on unverified evidence, or resolve doubt in favor of the act under review.
   - **Secondary failure:** treating an ordinary Necessity or Proportionality pass as if it met the heightened setting.
 
 ---
@@ -357,28 +422,34 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: journalism is what sentients do — gathering news, protecting sources, investigating, and publishing — not a badge, title, or press pass. Actions meant to shut that down get heightened scrutiny.*
 
 - **What it is**
-  - **In scope:** Journalistic activity that functions as journalism — judged by what sentients actually do, not by credentials or institutional status — including:
-    - newsgathering;
-    - source protection;
-    - investigation; and
-    - publication.
-    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-E](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
-  - **Out of scope:** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
+  - **In scope:**
+    - **Covers:** activity that functions as journalism, judged by what sentients actually do, not by credentials or institutional status. It includes:
+      - newsgathering;
+      - source protection;
+      - investigation; and
+      - publication.
+    - **Rule:** sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights Floor. [Article XI-E](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [heightened scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny), against state and operator actions meant to impair that activity.
+  - **Out of scope:** this entry does not govern:
+    - press credentials or institutional titles; or
+    - ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether journalistic function and press-directed impairment remain visible and contestable — not hidden behind credential, title, or institutional status.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether journalistic work, and actions aimed at impairing the press, stay visible and open to challenge, not hidden behind credentials, titles, or institutional status.
 
-    **Primary assessment:** Ask what the activity actually does — not what badge, title, org form, or institution someone holds — covering:
-    - newsgathering;
-    - source protection;
-    - investigation; or
-    - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    **Primary assessment:**
+    - **what to judge by:** what the activity actually does, not the badge, title, type of organization, or institution someone holds, covering:
+      - newsgathering;
+      - source protection;
+      - investigation; or
+      - publication that serves the information environment;
+    - **how to spot impairment:** by its real effect. An action aimed at the press is an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*);
+    - **how strict:** apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;
-  - **Secondary failure:** stretching [Good Faith](subcore_03.070_band_accountability.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so those standards block lawful critical reporting, investigative publication, or dissent;
-  - **Tertiary failure:** credentials, institutional status, or ordinary commercial speech used as the journalism test while newsgathering, investigation, or publication that functions as journalism is absent.
+  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the heightened-scrutiny test.
+  - **Secondary failure:** stretching [Good Faith](subcore_03.070_band_accountability.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
+  - **Tertiary failure:** using credentials, institutional status, or ordinary commercial speech as the test for journalism, when no newsgathering, investigation, or publication functioning as journalism is present.
 
 ---
 

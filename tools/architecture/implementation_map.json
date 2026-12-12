@@ -641,6 +641,32 @@
         "CJS-0.105"
       ],
       "why": "The joint registry and reading rules route implementation topics across the four implementation corpora once the owner home is identified."
+    },
+    {
+      "file": "subcore_03.085_band_oversight.md",
+      "heading": "Classification-Scaled Governance",
+      "owners": [
+        "CS-8.305"
+      ],
+      "why": "The systems corpus sets out the classification machinery that assigns the class which scales oversight intensity under this definition."
+    },
+    {
+      "file": "subcore_03.085_band_oversight.md",
+      "heading": "Gate",
+      "owners": [
+        "CS-4.350",
+        "CI-4.275"
+      ],
+      "why": "The systems and institutions corpora set the gate criteria, advancement rules, and Adoption Transition governance that put this definition into practice."
+    },
+    {
+      "file": "subcore_03.085_band_oversight.md",
+      "heading": "Gate Criteria",
+      "owners": [
+        "CS-4.350",
+        "CI-4.275"
+      ],
+      "why": "The systems and institutions corpora set how a plan's gate criteria are written, verified, and used to advance an Adoption Transition."
     }
   ]
 }
