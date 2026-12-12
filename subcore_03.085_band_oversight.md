@@ -495,11 +495,10 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (**Materiality** DEC stack; evaluation completeness);
-  - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (proportionality stack read with material effects).
+- Downstream:
+  - **definitions:** [Materiality](subcore_03.085_band_oversight.md#materiality), which applies this threshold as constitutional measurement;
+  - **whole-system evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), for materiality and evaluation completeness;
+  - **principles:** [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), where proportionality is read with material effects.
 - Read with:
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
   - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
@@ -514,20 +513,25 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: big enough to matter — not trivia, cosmetics, or paperwork that changes nothing real.*
 
 - **What it is**
-  - **In scope:** Conditions that can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk).
-  - **Out of scope:** Trivia, cosmetics, or mere paperwork with no meaningful material impact or material risk.
+  - **In scope:**
+    - **Covers:** conditions that can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+  - **Out of scope:** this entry does not govern:
+    - trivia;
+    - cosmetic details; or
+    - paperwork that changes no material impact or material risk.
 <a id="material-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — threshold input for [Materiality](subcore_03.085_band_oversight.md#materiality).
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the threshold that Materiality applies.
 
-    **Primary assessment:** Ask whether the conditions can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) when you look at the whole system, not just a slice.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) — co-measures that can defeat material classification when effects are fragmented or understated.
+    **Primary assessment:** ask whether the conditions can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) when you look at the whole system, not just a slice.
+  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality).
+    - **use them here to ask:** whether a finding that something is not material holds up, or whether the effects were split up or understated.
 
-    **Secondary assessment:** When checking the primary answer, ask whether effects that look small one by one would still look small if you put them together — including system-wide [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) pathways.
+    **Secondary assessment:** alongside the primary assessment, ask whether effects that look small one by one would still look small taken together, including system-wide pathways under [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality).
 <a id="material-c"></a>
 - **What must hold**
   - **Primary failure:** ignoring conditions that the [Materiality](subcore_03.085_band_oversight.md#materiality) test would treat as material.
-  - **Secondary failure:** calling individually small effects immaterial when, taken together or system-wide, they would count as material.
+  - **Secondary failure:** calling small effects immaterial one by one when, taken together or system-wide, they would count as material.
 
 ---
 
@@ -538,11 +542,9 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
-  - [material stake](core_00.000_preamble.md#material-stake) scaling proxy; Chapter Two surfaces this definition across **Safety** (**Chapter Two §14.1**), **Truth** (**Chapter Two §14.2**), **Trust** (**§12**), **§12** stewardship and openness passages, **§13.1**, **§13.2**, and **Chapter Two §12.3.2** where **Materiality** appears in O/M/A/C widgets — see
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) as the principal systems-evaluation home.
+- Downstream:
+  - **principles:** [material stake](core_00.000_preamble.md#material-stake), which this definition scales. Chapter Two uses this definition in its O/M/A/C widgets for **Safety** (**Chapter Two §14.1**), **Truth** (**Chapter Two §14.2**), **Trust** (**§12**), the **§12** stewardship and openness passages, **§13.1**, **§13.2**, and **Chapter Two §12.3.2**;
+  - **main home in systems evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
@@ -558,57 +560,60 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: materiality is the threshold at which an impact or risk is big enough in stake to change which duties apply. This entry covers how that is decided, for a system or an event, by looking at the connected whole rather than isolated pieces and counting prospective harm, not only harm that has already happened. Whether a duty applies to an act or an Operating Party at all, area by area, is the separate question that [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) answers; this entry then scales the duties that do apply.*
 
 - **What it is**
-  - **In scope:** Classification decisions that ask whether [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is constitutionally material for:
-    - a system (including [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality)); or
-    - an event, incident, or episode (including prospective [Harm](subcore_03.070_band_accountability.md#harm) under [Material Risk](subcore_03.085_band_oversight.md#material-risk)),
-    when you look at the connected whole rather than isolated pieces.
-  - **Out of scope:**
-    - [Material](subcore_03.085_band_oversight.md#material) threshold trivia, cosmetics, or mere paperwork significance with no stake-scaled duty change; or
-    - ordinary classification disagreement that still evaluates the connected whole under [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Material Risk](subcore_03.085_band_oversight.md#material-risk) —
-    those sit under their own homes or remain ordinary disagreement, not a substitute determination.
+  - **In scope:**
+    - **Covers:** decisions on whether [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is constitutionally material, looking at the connected whole rather than isolated pieces, for:
+      - a system, including [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality); or
+      - an event, incident, or episode, including prospective [Harm](subcore_03.070_band_accountability.md#harm) under [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+    - **Rule:** a materiality determination holds only if the classification is written down, [Auditable](subcore_03.085_band_oversight.md#auditability), and tied to effects that actually matter constitutionally.
+  - **Out of scope:** this entry does not govern:
+    - whether something crosses the [Material](subcore_03.085_band_oversight.md#material) threshold at all, which that entry decides (trivia, cosmetic details, or paperwork that changes no duty scaled to stake); or
+    - ordinary disagreement about a classification that still looks at the connected whole under [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Material Risk](subcore_03.085_band_oversight.md#material-risk).
 <a id="materiality-determination-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Under [material stake](core_00.000_preamble.md#material-stake), ask whether effects are big enough to change which duties apply when you look at the connected whole — for the system or event at issue — covering:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Material Risk](subcore_03.085_band_oversight.md#material-risk) (including prospective [Harm](subcore_03.070_band_accountability.md#harm)); and
-    - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) (when system-wide effects are in play).
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** under [material stake](core_00.000_preamble.md#material-stake), whether effects are big enough to change which duties apply, looking at the connected whole for the system or event at issue, covering:
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+      - [Material Risk](subcore_03.085_band_oversight.md#material-risk), including prospective [Harm](subcore_03.070_band_accountability.md#harm); and
+      - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), when system-wide effects are in play.
 
-    **Primary assessment:** Include all kinds of effects that matter for the case, covering:
-    - realized impact;
-    - prospective harm; and
-    - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) where relevant,
-    and explain the conclusion for the connected whole, not just a convenient slice.
+    **Primary assessment:**
+    - **what to include:** every kind of effect that matters for the case:
+      - realized impact;
+      - prospective harm; and
+      - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), where relevant;
+    - **how to conclude:** explain the conclusion for the connected whole, not a convenient slice;
+    - **for an event:** ask whether it matters to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), including plausible future harm to that wellbeing, and not only to:
+      - system metrics;
+      - process labels; or
+      - institutional convenience.
+  - **Secondary measure:** [Dependency](subcore_03.075_band_continuity.md#dependency).
+    - **use it here to ask:** whether calling something "not material" only works because the pieces were judged separately, while the connected whole would count as material;
+    - **for an event affecting a sentient:** include downstream effects that travel through dependency, not only the immediate hit on that sentient.
 
-    For an event, ask whether it is relevant to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) — including plausible prospective harm to that wellbeing — not only to:
-    - system metrics;
-    - process labels; or
-    - institutional convenience.
-  - **Secondary measure:** [Dependency](subcore_03.075_band_continuity.md#dependency) — check whether calling something "not material" only works because the pieces were judged separately, while the connected whole would count as material. For an event affecting a sentient, include downstream effects that travel through dependency — not only the immediate hit on that sentient.
-
-    **Secondary assessment:** When checking the primary answer, ask whether the classification would change if you looked at the pieces together instead of one by one, including:
+    **Secondary assessment:** alongside the primary assessment, ask whether the classification would change if the pieces were looked at together instead of one by one, including:
     - isolation;
     - aggregation;
     - dependency; and
     - for an event, downstream effects on other sentients or systems that depend on the affected sentient or on what the event disrupted.
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) and [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) — where boundary games, aggregation avoidance, or proxy metrics defeat honest materiality analysis.
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) and [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), for cases where boundary games, avoided aggregation, or proxy metrics defeat an honest materiality analysis.
 
-    **Tertiary assessment:** Where operators lean on:
+    **Tertiary assessment:** where operators lean on:
     - boundaries;
     - proxies; or
-    - informal low class,
-    apply [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate real materiality analysis from structural manipulation or score gaming.
+    - an informal low class,
+
+    apply [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell a real materiality analysis apart from structural manipulation or score gaming.
 <a id="materiality-determination-c"></a>
 - **What must hold**
-  - A materiality determination holds only if the classification is written down, [Auditable](subcore_03.085_band_oversight.md#auditability), and tied to effects that actually matter constitutionally.
   - **Primary failure:**
-    - paper-only or immaterial labels with no real change to which constitutional duties apply — governance, oversight, capability requirements, or other stake-scaled duties for the system or event at issue;
-    - determinations that skip material effect types — including prospective harm for an event, or whether the event is relevant to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing); or
-    - determinations that lack a justified conclusion.
-  - **Secondary failure:** calling collectively material effects immaterial by:
+    - labels on paper that change nothing about which duties apply to the system or event at issue, whether governance, oversight, capability requirements, or other duties scaled to stake;
+    - determinations that leave out a kind of material effect, such as prospective harm from an event, or whether the event matters to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing); or
+    - determinations without a justified conclusion.
+  - **Secondary failure:** calling effects immaterial that are material taken together, by:
     - splitting them up;
     - avoiding aggregation; or
     - ignoring dependency.
-  - **Tertiary failure:** determinations that rest on manipulated boundaries or "the metric looks fine" where [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) or [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** determinations that rest on manipulated boundaries, or on "the metric looks fine", where gaming under the [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) or [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -644,72 +649,73 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: this one list of nine questions does two jobs. It tells whether an act, or an ongoing activity, is material: does it matter enough that duties attach to it? And it tells whether a group needs a System Charter or Institutional Charter: it does when what the group itself does is material in any one area. A quilting circle, a book club, and a community choir answer no to all nine, so they need neither a System Charter nor an Institutional Charter. A hospital (it answers yes on survival, safety, and custody) or a bank (livelihood, custody, and dependence) answers yes on several, so each needs one. A single yes is enough, and size does not matter: a three-member group that runs a clinic needs a System Charter or Institutional Charter just as a large hospital does. Either one is a public statement that the group writes and publishes itself, saying what it claims authority to do and who holds each role. No outside office approves it, and a group that is late or has none is told to fix it, not shut down. The right to form and run a group stands, with only the exceptions in [Chapter Five §4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).*
 
 - **What it is**
-  - **In scope:** The two ways the list is used, both where a duty either applies or does not. Once a duty applies, how strong it is still follows [material stake](core_00.000_preamble.md#material-stake) under [Materiality](subcore_03.085_band_oversight.md#materiality).
-    - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
-      - An act that is not material in any of the nine domains is not a materially binding act, however it is labeled.
-      - For conduct that is not an official act, such as running a service, holding records, or working in an ecosystem, the list tells whether the conduct is material and so which owner's duties attach.
-      - The authority question is about acts. Most of the others are mostly about ongoing conduct.
-    - **The Operating Party test, does this Operating Party need a System Charter or Institutional Charter?** An act or activity counts as an Operating Party's own when the Operating Party takes it in its own name or sets it up to be taken.
-      - If what an Operating Party itself does is material in even one of the nine areas, and the effect reaches beyond its own household or tightly bounded private circle, the Operating Party is Class L or higher (Class L is the class for local, limited-impact Operating Parties), and it must publish a System Charter or Institutional Charter.
-      - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) defines the classes.
-      - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
-      - A member acting alone does not make the Operating Party covered.
-  - <a id="domain-specific-materiality-private-unit"></a>**In scope:** The meaning of private unit in this entry and in **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*): a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them. Effects that reach others, or that others rely on, are beyond the private unit. Ordinary community activity open to others is not a private unit; the nine questions test it.
-  - **In scope:** How the act test applies to a small business, meaning one run by a single sentient or a few. It decides its own affairs without a seat unless an act crosses a line.
-    - **Its own decisions:** What it makes or sells, its prices within ordinary trade, whom it hires, its hours, and whom it buys from are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away. It places seats only on an act that is material in at least one of the nine areas, and its routine decisions are not separated one by one.
-    - **Policy once:** A recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy. Applying the published policy to a case is a clerical step that carries out an already recorded act. It needs no seat of its own unless it departs from the policy or changes its effect.
-    - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the nine questions imply, are published and open to review, and cannot move the line. Core sets no number.
-    - **Seats in common:** A small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
-  - **In scope:** The nine questions that tell whether an act, or an Operating Party's ongoing activity, is material. Each question draws a line. Above the line, the activity is material and the duties of that area attach. Below it, the activity is not material, though every Constitutional Constraint still applies (see the No license rule under What must hold). Each question gives the test for being above the line, what falls below it, and where the duty itself lives.
-    - <a id="domain-specific-materiality-survival"></a>**Survival and essential access.** *Could others lose something they need to live if the Operating Party stopped?*
-      - Material when: the Operating Party supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage, and those who rely on it cannot get a substitute in time.
-      - Not material: sharing something others can easily get elsewhere.
-      - Owners: **Article I** (*Environmental Survival*) and **Article III** (*Survival and Essential Access*).
-    - <a id="domain-specific-materiality-safety"></a>**Safety.** *Could the activity hurt someone who did not choose that risk and cannot walk away?*
-      - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are the care of dependents, products and services that can injure, hazardous materials and vehicles, advice given as medical or psychological care, and the working conditions of those the Operating Party directs.
-      - Not material: risks that adults knowingly accept, can freely leave, and that ordinary life already carries.
-      - Owners: [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), **Article III-D** (*Safe Working Conditions*), **Article VII** (*Self-Ownership*), and **Article VIII** (*Family, Care, and Developing Sentients*).
-    - <a id="domain-specific-materiality-authority"></a>**Authority over others.** *Does the Operating Party make decisions that others must follow, or can treat as final, and that change what they can get or do?*
-      - Material when: the Operating Party takes an official act that others must follow or may rely on as settled and that affects their access to survival essentials, education, safety, livelihood, rights, or standing (such an act is then a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), which takes its materiality from this list and does not feed back into it); or it excludes, disciplines, or removes a member in a way that materially affects any of those.
-      - Not material: giving aid, goods, labor, or services that no one has to accept and that block no one's access; choices inside a private unit; and drafts, recommendations, and invitations that bind no one.
-      - Owners: **Article VI** (*Equal Basic Rights*), **Article X** (*Self-Determination, Agency, and Participation*), **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), and Chapter Six.
-    - <a id="domain-specific-materiality-livelihood"></a>**Livelihood and economic terms.** *Do others depend on the Operating Party for income, or on its prices and terms for something they need?*
-      - Material when: the Operating Party is a major source of others' income (as employer, payer, buyer, or platform), sets prices or terms for something others need and cannot easily replace, or holds market power as [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) describes it.
-      - Not material: occasional exchange among those who can walk away, and ordinary trade where the Operating Party cannot shape the market's terms.
-      - Owners: **Article III-C** (*Labor and Economic Floor*) and **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*).
-    - <a id="domain-specific-materiality-custody"></a>**Custody.** *Does the Operating Party hold things that matter to others, who depend on it to keep them safe?*
-      - Material when: the Operating Party holds funds, assets, credentials, keys, or records and data about other sentients, beyond what its members put in for the Operating Party's own work, and others depend on it to keep them safe, accurate, or available; or it holds [Standing Records](subcore_03.070_band_accountability.md#standing-record) or serves as a forum, certifier, or record office. Personal or sensitive data about non-members counts.
-      - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
-      - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVIII** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
-    - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
-      - Material when: the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
-      - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
-      - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XXII** (*Info-Sphere Integrity*).
-    - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
-      - Material when: others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
-      - Not material: reliance that others can drop without material loss.
-      - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
-    - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
-      - Material when: the activity impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity). Any one of these tests is enough:
-        - the ecosystem would not return to its prior function unaided within the period set for that kind of ecosystem;
-        - the activity moves biodiversity, soil, water, climate stability, or habitat connectivity measurably closer to a tipping point (a level beyond which that ecosystem cannot recover its function unaided), judged on the best available evidence for that kind of ecosystem; or
-        - it draws down a regenerating stock faster than the stock regenerates.
-      - Always covered: a credible causal pathway to irreversible loss of recovery capacity is covered at any scale by **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), whatever the answer to the tests above.
-      - Not material: use within what the ecosystem regenerates. Ordinary household and community activity is expected to stay within recovery unless the system is known to be stressed or the species or habitat is threatened. [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) is a disclosure measure and does not set this line.
-      - Helping an area recover: work that actively restores an ecosystem, such as replanting, habitat or stream repair, removing invasive species, rebuilding soil, or cleanup, is not an impairment, and it does not make an Operating Party material under this question. Done within what the ecosystem can sustain, it is ordinary community activity. It is material only if:
-        - the restoration itself meets one of the three tests above (for example, an introduced species that spreads, or a change to water flow that harms the area downstream); or
-        - it crosses a line in another domain (for example, holding land or funds that others depend on, or publishing recovery claims that others rely on).
-      - Recovery work as contribution: recovery work is recognized as Ecological Stewardship under [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles), and each member may seek that Standing Record as an individual claimant without any System Charter or Institutional Charter ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
-      - Owners: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
-    - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
-      - Material when: the Operating Party's activity, alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, or lock in a state that cannot practically be reversed; or it creates a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
-      - Not material: effects that stay local, bounded, and reversible.
-      - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
-  - **Out of scope:**
-    - The scaling of duties to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality).
-    - The duties themselves, which stay with their owners above.
-    - Contribution: whether and how much work counts as contribution, which stays with Subcore 10-D and does not depend on a finding here.
-    - Any approval or license: a finding of domain-specific materiality classifies an Operating Party for the duties that attach and grants nothing.
+  - **In scope:**
+    - **Covers:** the two ways the list is used, both where a duty either applies or does not. Once a duty applies, how strong it is still follows [material stake](core_00.000_preamble.md#material-stake) under [Materiality](subcore_03.085_band_oversight.md#materiality).
+      - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
+        - An act that is not material in any of the nine domains is not a materially binding act, however it is labeled.
+        - For conduct that is not an official act, such as running a service, holding records, or working in an ecosystem, the list tells whether the conduct is material and so which owner's duties attach.
+        - The authority question is about acts. Most of the others are mostly about ongoing conduct.
+      - **The Operating Party test, does this Operating Party need a System Charter or Institutional Charter?** An act or activity counts as an Operating Party's own when the Operating Party takes it in its own name or sets it up to be taken.
+        - If what an Operating Party itself does is material in even one of the nine areas, and the effect reaches beyond its own household or tightly bounded private circle, the Operating Party is Class L or higher (Class L is the class for local, limited-impact Operating Parties), and it must publish a System Charter or Institutional Charter.
+        - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) defines the classes.
+        - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
+        - A member acting alone does not make the Operating Party covered.
+    - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them. Effects that reach others, or that others rely on, are beyond the private unit. Ordinary community activity open to others is not a private unit; the nine questions test it.
+    - **Small businesses:** how the act test applies to a small business, meaning one run by a single sentient or a few. It decides its own affairs without a seat unless an act crosses a line.
+      - **Its own decisions:** What it makes or sells, its prices within ordinary trade, whom it hires, its hours, and whom it buys from are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away. It places seats only on an act that is material in at least one of the nine areas, and its routine decisions are not separated one by one.
+      - **Policy once:** A recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy. Applying the published policy to a case is a clerical step that carries out an already recorded act. It needs no seat of its own unless it departs from the policy or changes its effect.
+      - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the nine questions imply, are published and open to review, and cannot move the line. Core sets no number.
+      - **Seats in common:** A small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
+    - **The nine questions:** the questions that tell whether an act, or an Operating Party's ongoing activity, is material. Each question draws a line. Above the line, the activity is material and the duties of that area attach. Below it, the activity is not material, though every Constitutional Constraint still applies (see the No license rule under What must hold). Each question gives the test for being above the line, what falls below it, and where the duty itself lives.
+      - <a id="domain-specific-materiality-survival"></a>**Survival and essential access.** *Could others lose something they need to live if the Operating Party stopped?*
+        - Material when: the Operating Party supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage, and those who rely on it cannot get a substitute in time.
+        - Not material: sharing something others can easily get elsewhere.
+        - Owners: **Article I** (*Environmental Survival*) and **Article III** (*Survival and Essential Access*).
+      - <a id="domain-specific-materiality-safety"></a>**Safety.** *Could the activity hurt someone who did not choose that risk and cannot walk away?*
+        - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are the care of dependents, products and services that can injure, hazardous materials and vehicles, advice given as medical or psychological care, and the working conditions of those the Operating Party directs.
+        - Not material: risks that adults knowingly accept, can freely leave, and that ordinary life already carries.
+        - Owners: [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), **Article III-D** (*Safe Working Conditions*), **Article VII** (*Self-Ownership*), and **Article VIII** (*Family, Care, and Developing Sentients*).
+      - <a id="domain-specific-materiality-authority"></a>**Authority over others.** *Does the Operating Party make decisions that others must follow, or can treat as final, and that change what they can get or do?*
+        - Material when: the Operating Party takes an official act that others must follow or may rely on as settled and that affects their access to survival essentials, education, safety, livelihood, rights, or standing (such an act is then a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), which takes its materiality from this list and does not feed back into it); or it excludes, disciplines, or removes a member in a way that materially affects any of those.
+        - Not material: giving aid, goods, labor, or services that no one has to accept and that block no one's access; choices inside a private unit; and drafts, recommendations, and invitations that bind no one.
+        - Owners: **Article VI** (*Equal Basic Rights*), **Article X** (*Self-Determination, Agency, and Participation*), **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), and Chapter Six.
+      - <a id="domain-specific-materiality-livelihood"></a>**Livelihood and economic terms.** *Do others depend on the Operating Party for income, or on its prices and terms for something they need?*
+        - Material when: the Operating Party is a major source of others' income (as employer, payer, buyer, or platform), sets prices or terms for something others need and cannot easily replace, or holds market power as [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) describes it.
+        - Not material: occasional exchange among those who can walk away, and ordinary trade where the Operating Party cannot shape the market's terms.
+        - Owners: **Article III-C** (*Labor and Economic Floor*) and **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*).
+      - <a id="domain-specific-materiality-custody"></a>**Custody.** *Does the Operating Party hold things that matter to others, who depend on it to keep them safe?*
+        - Material when: the Operating Party holds funds, assets, credentials, keys, or records and data about other sentients, beyond what its members put in for the Operating Party's own work, and others depend on it to keep them safe, accurate, or available; or it holds [Standing Records](subcore_03.070_band_accountability.md#standing-record) or serves as a forum, certifier, or record office. Personal or sensitive data about non-members counts.
+        - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
+        - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVIII** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+      - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
+        - Material when: the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
+        - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
+        - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XXII** (*Info-Sphere Integrity*).
+      - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
+        - Material when: others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
+        - Not material: reliance that others can drop without material loss.
+        - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
+      - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
+        - Material when: the activity impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity). Any one of these tests is enough:
+          - the ecosystem would not return to its prior function unaided within the period set for that kind of ecosystem;
+          - the activity moves biodiversity, soil, water, climate stability, or habitat connectivity measurably closer to a tipping point (a level beyond which that ecosystem cannot recover its function unaided), judged on the best available evidence for that kind of ecosystem; or
+          - it draws down a regenerating stock faster than the stock regenerates.
+        - Always covered: a credible causal pathway to irreversible loss of recovery capacity is covered at any scale by **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), whatever the answer to the tests above.
+        - Not material: use within what the ecosystem regenerates. Ordinary household and community activity is expected to stay within recovery unless the system is known to be stressed or the species or habitat is threatened. [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) is a disclosure measure and does not set this line.
+        - Helping an area recover: work that actively restores an ecosystem, such as replanting, habitat or stream repair, removing invasive species, rebuilding soil, or cleanup, is not an impairment, and it does not make an Operating Party material under this question. Done within what the ecosystem can sustain, it is ordinary community activity. It is material only if:
+          - the restoration itself meets one of the three tests above (for example, an introduced species that spreads, or a change to water flow that harms the area downstream); or
+          - it crosses a line in another domain (for example, holding land or funds that others depend on, or publishing recovery claims that others rely on).
+        - Recovery work as contribution: recovery work is recognized as Ecological Stewardship under [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles), and each member may seek that Standing Record as an individual claimant without any System Charter or Institutional Charter ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
+        - Owners: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+      - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
+        - Material when: the Operating Party's activity, alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, or lock in a state that cannot practically be reversed; or it creates a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
+        - Not material: effects that stay local, bounded, and reversible.
+        - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+  - **Out of scope:** this entry does not govern:
+    - how duties scale to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality);
+    - the duties themselves, which stay with their owners above;
+    - contribution: whether and how much work counts as contribution, which stays with Subcore 10-D and does not depend on a finding here; or
+    - any approval or license: a finding of domain-specific materiality classifies an Operating Party for the duties that attach, and grants nothing.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the answer in each of the nine domains rests on what the Operating Party actually does, decides, holds, and affects, with the reason written down where others can check it.
@@ -816,30 +822,33 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: an **Operating Party** is whoever actually does the activity: a single sentient, a group of sentients acting together, a system, or an institution. The nine questions in Domain-Specific Materiality are put to it. If what it does is material in any one area, it is Class L or higher and must publish a System Charter or Institutional Charter, which makes it a Chartered Party. If not, it stays Class P. Naming the party adds no duty and gates nothing.*
 
 - **What it is**
-  - **In scope:** A sentient, a group of sentients acting together, a [System](subcore_03.075_band_continuity.md#system), or an [Institution](subcore_03.075_band_continuity.md#institution) that takes an act or runs an activity in its own name, or sets it up to be taken. It includes:
-    - a quilting circle, a book club, a community choir, or a household;
-    - a small business run by one sentient or a few;
-    - a cooperative, a clinic, a hospital, or a bank; and
-    - related Operating Parties that [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) counts together as one operation.
-  - **Out of scope:**
+  - **In scope:**
+    - **Covers:** a sentient, a group of sentients acting together, a [System](subcore_03.075_band_continuity.md#system), or an [Institution](subcore_03.075_band_continuity.md#institution) that takes an act or runs an activity in its own name, or sets it up to be taken. It includes:
+      - a quilting circle, a book club, a community choir, or a household;
+      - a small business run by one sentient or a few;
+      - a cooperative, a clinic, a hospital, or a bank; and
+      - related Operating Parties that [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) counts together as one operation.
+    - **Rule:** every duty that applies to an Operating Party follows the activity through relabeling, splitting, merging, succession, or change of legal form.
+  - **Out of scope:** this entry does not govern:
     - a member acting alone inside a group, whose act does not make the group's activity material or the group covered;
     - the act or activity itself, which is what Domain-Specific Materiality tests;
     - an office or seat inside an Operating Party, and the sentient who holds it; and
-    - any license or gate. Naming an Operating Party grants no permission and withholds none.
+    - any license or gate: naming an Operating Party grants no permission and withholds none.
 <a id="operating-party-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the party that does the activity is the party the test is put to.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the party that does the activity is the party the test is put to.
 
-    **Primary assessment:** Identify the Operating Party by what it actually does, decides, holds, and affects, not by its label, size, or legal form, and test whether:
+    **Primary assessment:** identify the Operating Party by what it actually does, decides, holds, and affects, not by its label, size, or legal form, and test whether:
     1. each act or activity is attributed to the party that takes it in its own name or sets it up to be taken;
     2. Operating Parties run from one center of power are counted as one operation under Domain-Specific Materiality; and
     3. renaming, splitting, merging, or reincorporating the party leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — co-measures that test who actually directs the party.
+  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+    - **use them here to ask:** who actually directs the party.
 
-    **Secondary assessment:** When evaluating the primary trace, identify any actor that directs the activity without being named as the party, and evaluate the party by where authority actually sits.
+    **Secondary assessment:** alongside the primary assessment, identify any actor that directs the activity without being named as the party, and judge the party by where authority actually sits.
 <a id="operating-party-c"></a>
 - **What must hold**
-  - Every duty that applies to an Operating Party follows the activity through relabeling, splitting, merging, succession, or change of legal form.
   - **Primary failure:** using a label, size, legal form, or division into pieces to claim that the party doing the activity is not the Operating Party, or to keep its activity below a line.
   - **Secondary failure:** an act or activity that no Operating Party answers for.
 
@@ -868,23 +877,30 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: you may not make a big problem look small by redrawing boxes, splitting pieces, or reclassifying your way out of it.*
 
 - **What it is**
-  - **In scope:** A ban on shrinking materiality by manipulating [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), aggregation, or classification contrary to [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity).
-  - **Out of scope:** Ordinary disagreement about materiality, or honest boundary clarification that does not shrink collectively material effects through splitting, aggregation games, or reclassification.
+  - **In scope:**
+    - **Covers:** a ban on making materiality look smaller by manipulating [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), aggregation, or classification, contrary to [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity).
+  - **Out of scope:** this entry does not govern:
+    - ordinary disagreement about materiality; or
+    - honest clarification of a boundary that does not shrink effects that are material taken together, whether by splitting, aggregation games, or reclassification.
 <a id="materiality-integrity-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality) — ask whether anyone is making a material problem look smaller by redrawing boxes, splitting pieces, or reclassifying around it.
+  - **Primary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **use it here to ask:** whether anyone is making a material problem look smaller by redrawing boxes, splitting pieces, or reclassifying around it.
 
-    **Primary assessment:** Look for structural moves that would defeat honest [Materiality](subcore_03.085_band_oversight.md#materiality), including:
+    **Primary assessment:** look for structural moves that would defeat an honest [Materiality](subcore_03.085_band_oversight.md#materiality) analysis, including:
     - splitting;
-    - aggregation avoidance; and
+    - avoiding aggregation; and
     - boundary games.
-  - **Secondary measure:** [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — co-measures that defeat manipulation or proxy gaming of materiality.
+  - **Secondary measure:** [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+    - **use them here to ask:** whether materiality was manipulated, or gamed through proxies.
 
-    **Secondary assessment:** When checking the primary answer, include [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) paths that would hide collectively material effects.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) that would hide effects that are material taken together.
 <a id="materiality-integrity-constraint-c"></a>
 - **What must hold**
-  - **Primary failure:** treating collectively material effects as immaterial through structural manipulation.
-  - **Secondary failure:** boundary or aggregation games that defeat [Auditability](subcore_03.085_band_oversight.md#auditability), or relying on "the metric looks fine" where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+  - **Primary failure:** treating effects that are material taken together as immaterial, through structural manipulation.
+  - **Secondary failure:**
+    - boundary or aggregation games that defeat [Auditability](subcore_03.085_band_oversight.md#auditability); or
+    - relying on "the metric looks fine" where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -919,33 +935,34 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: how far the effects reach, how big they are, and how severe — looking at the whole system, not just the headline or the paperwork.*
 
 - **What it is**
-  - **In scope:** Effects for [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), and constitutional evaluation, covering:
-    - how far they reach;
-    - how large they are; and
-    - how severe they are.
-  - **Out of scope:**
-    - mere attention, visibility, or paperwork significance with no reach, size, or severity stake; or
-    - prospective [Material Risk](subcore_03.085_band_oversight.md#material-risk) analysis —
-    that sits under its own home.
+  - **In scope:**
+    - **Covers:** effects that count for [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), and constitutional evaluation, measured by:
+      - how far they reach;
+      - how large they are; and
+      - how severe they are.
+  - **Out of scope:** this entry does not govern:
+    - attention, visibility, or paperwork significance with no stake in reach, size, or severity; or
+    - analysis of future risk, which belongs to [Material Risk](subcore_03.085_band_oversight.md#material-risk).
 <a id="material-impact-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — scope-and-severity input for materiality classification.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the reach and severity of effects that Materiality classifies.
 
-    **Primary assessment:** Trace how far, how large, and how severe the effects are for the whole system — including:
+    **Primary assessment:** trace how far, how large, and how severe the effects are for the whole system, including:
     - direct effects;
     - indirect effects;
     - delayed effects;
     - cumulative effects; and
-    - cross-system consequences.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity.md#dependency) — co-measures that can defeat impact assessment when looking only at pieces understates effects.
+    - consequences across systems.
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity.md#dependency).
+    - **use them here to ask:** whether looking only at pieces understates the effects.
 
-    **Secondary assessment:** When checking the primary answer, include [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), and cross-system spread that would change the material classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), and spread across systems that would change the material classification.
 <a id="material-impact-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - prospective-risk talk used in place of actual reach, size, or severity analysis; or
+    - talk of future risk used in place of an analysis of actual reach, size, or severity; or
     - material impacts that do not trigger the right constraints under [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Transparency](subcore_03.085_band_oversight.md#transparency).
-  - **Secondary failure:** fragmented or dependency-hidden effects labeled immaterial when joint analysis would classify them as material.
+  - **Secondary failure:** labeling effects immaterial because they were split up or hidden behind dependency, when analysis of them together would classify them as material.
 
 ---
 
@@ -975,32 +992,33 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: how likely harm is, how fast it can arrive, and how hard it is to undo — including rare but severe outcomes.*
 
 - **What it is**
-  - **In scope:** Prospective [Harm](subcore_03.070_band_accountability.md#harm), covering:
-    - how likely it is;
-    - how fast it can arrive; and
-    - how hard it is to undo.
-  - **Out of scope:**
-    - speculative worry without a plausible harm pathway; or
-    - realized [Harm](subcore_03.070_band_accountability.md#harm) already in hand —
-    that sits under Harm / [Material Impact](subcore_03.085_band_oversight.md#material-impact), not prospective risk alone.
+  - **In scope:**
+    - **Covers:** prospective [Harm](subcore_03.070_band_accountability.md#harm), measured by:
+      - how likely it is;
+      - how fast it can arrive; and
+      - how hard it is to undo.
+  - **Out of scope:** this entry does not govern:
+    - speculative worry without a plausible path to harm; or
+    - [Harm](subcore_03.070_band_accountability.md#harm) that has already happened, which belongs to Harm and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
 <a id="material-risk-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — likelihood-and-irreversibility input for material risk classification.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the likelihood and irreversibility of harm that Materiality classifies.
 
-    **Primary assessment:** Looking at the whole system, include:
+    **Primary assessment:** looking at the whole system, include:
     - expected outcomes;
-    - rare-but-severe (tail) outcomes;
+    - rare but severe (tail) outcomes;
     - how fast [Harm](subcore_03.070_band_accountability.md#harm) can arrive; and
     - how irreversible that harm can be.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) — co-measures that can defeat risk classification when tail or systemic risk pathways are ignored.
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - **use them here to ask:** whether tail or systemic paths to harm were ignored.
 
-    **Secondary assessment:** When checking the primary answer, include [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) paths that would change the material-risk classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) that would change the material-risk classification.
 <a id="material-risk-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - realized harm labeled as only future risk; or
-    - material risk not addressed and constrained under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity.md#risk), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
-  - **Secondary failure:** tail or irreversible harm pathways excluded when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
+    - harm that has already happened, labeled as only future risk; or
+    - material risk that is not addressed and constrained under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity.md#risk), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **Secondary failure:** leaving out tail or irreversible paths to harm while [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
 
 ---
 
@@ -1027,26 +1045,28 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: when you are not sure whether something is material, default to the safer (higher) classification — do not wait for certainty or hope for a low label.*
 
 - **What it is**
-  - **In scope:** What to do by default when [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is uncertain.
-  - **Out of scope:**
-    - cases where materiality is already settled with no remaining material uncertainty; or
-    - ordinary [Materiality](subcore_03.085_band_oversight.md#materiality) once uncertainty is not material —
-    those sit under settled classification, not this precautionary default.
+  - **In scope:**
+    - **Covers:** what to do by default when [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is uncertain.
+    - **Rule:** when materiality cannot be ruled out, classify on the side of caution.
+  - **Out of scope:** this entry does not govern cases that are already settled:
+    - where materiality is decided and no material uncertainty remains; or
+    - ordinary [Materiality](subcore_03.085_band_oversight.md#materiality) once the uncertainty is no longer material.
 <a id="materiality-under-uncertainty-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — precautionary default when materiality cannot be excluded.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the cautious default for when materiality cannot be ruled out.
 
-    **Primary assessment:** Default to precaution when you cannot rule materiality out — including when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible under uncertainty.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) — co-measures that require conservative classification under uncertainty.
+    **Primary assessment:** default to caution when you cannot rule materiality out, including when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
+  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - **use them here to ask:** whether the uncertainty calls for a cautious classification.
 
-    **Secondary assessment:** When checking the primary answer, include [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) paths that would require a conservative default classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) that would call for a cautious default classification.
 <a id="materiality-under-uncertainty-c"></a>
 - **What must hold**
-  - **Primary failure:**
-    - waiting for certainty before classifying while material impact or risk remains uncertain;
-    - optimistic low classification while material impact or risk remains uncertain; or
-    - failure to default to conservative classification under uncertainty where [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) requires it.
-  - **Secondary failure:** optimism or informal low classification where [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) requires precaution.
+  - **Primary failure:** while material impact or risk remains uncertain:
+    - waiting for certainty before classifying;
+    - choosing an optimistic low classification; or
+    - failing to default to a cautious classification where [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) requires it.
+  - **Secondary failure:** optimism, or an informal low classification, where [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) calls for caution.
 
 ---
 
@@ -1078,56 +1098,69 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: when the score no longer matches reality — a dashboard, class label, or compliance indicator that says one thing while the real condition says another — including cooking the score so it looks fine while conditions stay bad, get worse, or go unmeasured.*
 
 - **What it is**
-  - **In scope:** A material gap between a proxy and the constitutionally material reality it claims to represent, covering:
-    - the gap itself; and
-    - conduct, design, reporting, or incentives that improve, preserve, or manipulate the proxy while the underlying reality stays degraded, worsens, or is not measured.
-    Proxies include:
-    - metrics;
-    - model signals;
-    - formal class;
-    - compliance indicators; and
-    - administrative shorthand.
-    Claimed realities include rights, risks, burdens, harms, capabilities, and outcomes.
-  - **Out of scope:** Ordinary measurement noise; a small non-material gap that does not detach the proxy from constitutionally relevant reality; or honest metric improvement that tracks real outcomes.
+  - **In scope:**
+    - **Covers:** a material gap between a proxy and the reality it claims to stand for. It includes:
+      - the gap itself; and
+      - conduct, design, reporting, or incentives that improve, keep up, or manipulate the proxy while the reality underneath stays poor, gets worse, or goes unmeasured.
+    - **What counts as a proxy:**
+      - metrics;
+      - model signals;
+      - formal class;
+      - compliance indicators; and
+      - administrative shorthand.
+    - **What a proxy may claim to stand for:** rights, risks, burdens, harms, capabilities, and outcomes.
+    - **Rule:** proxies must stay in line with the reality they stand for when the whole system is running, including when incentives or design would otherwise cook the score.
+  - **Out of scope:** this entry does not govern:
+    - ordinary measurement noise;
+    - a small gap that is not material and does not cut the proxy loose from the reality that matters; or
+    - an honest improvement in a metric that tracks real outcomes.
 <a id="proxy-divergence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Can sentients see, verify, and rely on what systems represent?* / *Do reward structures, market power, and answerability keep duties real?* Use them here to ask whether proxies still track constitutionally material reality — and whether reward, reporting, or gating still rests on those proxies after they diverge, including when the score is being gamed or protected.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Can sentients see, verify, and rely on what systems represent?* / *Do reward structures, market power, and answerability keep duties real?*
+    - **use them here to ask:**
+      - whether proxies still track the reality that matters; and
+      - whether reward, reporting, or gating still rests on a proxy after it has drifted, including when the score is being gamed or protected.
 
-    **Primary assessment:** Ask whether optimization, reporting, gating, or review still leans on a proxy after evidence shows that proxy no longer tracks the constitutionally material reality. Look for score-cooking moves, including:
-    - dashboard optimization;
-    - threshold gaming;
-    - selective sampling;
-    - denominator manipulation;
-    - excluded populations;
-    - automated score improvement;
-    - model reward hacking;
-    - compliance theater; and
-    - narrative substitution.
-    A metric is not reliable when it cannot be traced to observed material outcomes, or when incentives predictably pull it away from those outcomes.
-  - **Secondary measure:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), and [Auditability](subcore_03.085_band_oversight.md#auditability) — co-measures that can defeat proxy integrity even when reported indicators look stable.
+    **Primary assessment:** ask whether optimization, reporting, gating, or review still leans on a proxy after evidence shows that it no longer tracks the reality that matters. Look for ways of cooking the score, including:
+    - **gaming the number:**
+      - dashboard optimization;
+      - threshold gaming;
+      - automated score improvement; and
+      - model reward hacking;
+    - **shaping who is counted:**
+      - selective sampling;
+      - denominator manipulation; and
+      - excluded populations;
+    - **replacing results with show:**
+      - compliance theater; and
+      - narrative substitution.
 
-    **Secondary assessment:** When checking the primary answer, look for:
-    - selection effects;
-    - boundary manipulation;
-    - missing populations;
-    - feedback loops;
-    - gaming incentives;
-    - adversarial adaptation; and
-    - aggregate harms hidden by favorable local indicators —
-    together with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Auditability](subcore_03.085_band_oversight.md#auditability).
-  - **Tertiary measure:** [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and Rights-Floor outcomes — where proxies stand in for what sentients actually experience.
+    A metric is not reliable when it cannot be traced to observed material outcomes, or when incentives predictably pull it away from them.
+  - **Secondary measure:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), and [Auditability](subcore_03.085_band_oversight.md#auditability).
+    - **use them here to ask:** whether proxy integrity has failed even though the reported indicators look stable.
 
-    **Tertiary assessment:** Where proxies stand in for outcome measures, trace to [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), or Rights-Floor delivery — separate durable constitutional outcomes from proxy throughput.
+    **Secondary assessment:** alongside the primary assessment, and together with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Auditability](subcore_03.085_band_oversight.md#auditability), look for:
+    - **who is missing or selected:**
+      - selection effects;
+      - boundary manipulation; and
+      - missing populations;
+    - **how the system reacts:**
+      - feedback loops;
+      - gaming incentives; and
+      - adversarial adaptation; and
+    - **what good local numbers hide:** harms that add up across the whole system.
+  - **Tertiary measure:** [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and Rights-Floor outcomes, where proxies stand in for what sentients actually experience.
+
+    **Tertiary assessment:** where proxies stand in for outcome measures, trace them to [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), or what the Rights Floor delivers, and tell lasting constitutional outcomes apart from proxy throughput.
 <a id="proxy-divergence-c"></a>
 - **What must hold**
-  - A system satisfies **Proxy Divergence** discipline only if proxies stay aligned with constitutionally material reality under full-system conditions — including when incentives or design would otherwise cook the score.
   - **Primary failure:**
     - treating a proxy as decisive when the gap is material;
-    - claiming compliance from improved metrics while material outcomes stay deficient;
-    - designing indicators that can be satisfied without satisfying the underlying duty; or
-    - suppressing evidence that indicators have come detached from reality.
-  - **Secondary failure:** using "the metric looks fine" to skip direct evaluation of Rights-Floor, safety, truth, wellbeing, ecological, or agency outcomes while divergence is reasonably observable.
-  - **Tertiary failure:** refusing correction after the gap between reported indicators and what sentients actually experience becomes reasonably observable.
+    - claiming compliance from better metrics while material outcomes stay poor;
+    - designing indicators that can be met without meeting the duty underneath; or
+    - suppressing evidence that indicators have come loose from reality.
+  - **Secondary failure:** using "the metric looks fine" to skip a direct check of Rights-Floor, safety, truth, wellbeing, ecological, or agency outcomes while divergence can reasonably be seen.
+  - **Tertiary failure:** refusing to correct course once the gap between reported indicators and what sentients actually experience can reasonably be seen.
 
 ---
 
@@ -1154,22 +1187,27 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: a real drop in how well a protected condition holds — safety, honest knowledge, or meaningful agency — not a brief blip, planned maintenance, or a worse score on a dashboard that does not track those conditions.*
 
 - **What it is**
-  - **In scope:** A non-trivial drop in how well a protected constitutional condition holds, covering:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
-    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); or
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
-  - **Out of scope:** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
+  - **In scope:**
+    - **Covers:** a real drop, not a trivial one, in how well a protected constitutional condition holds, such as:
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+      - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); or
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+  - **Out of scope:** this entry does not govern changes that do not meaningfully reduce safety, epistemic integrity, or meaningful agency, such as:
+    - trivial dips in operational metrics or system throughput;
+    - planned maintenance; or
+    - temporary blips.
 <a id="material-degradation-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — degradation signal for materiality classification.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the signal that a protected condition has dropped.
 
-    **Primary assessment:** Include scaling and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity.md#risk) when judging a non-trivial drop in protected conditions.
-  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Risk](subcore_03.075_band_continuity.md#risk), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — co-measures that can defeat degradation assessment when proxies hide decline.
+    **Primary assessment:** when judging whether a protected condition has really dropped, include effects of scale and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity.md#risk).
+  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Risk](subcore_03.075_band_continuity.md#risk), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+    - **use them here to ask:** whether proxies are hiding a decline.
 
-    **Secondary assessment:** When checking the primary answer, apply [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where metrics hide material degradation.
+    **Secondary assessment:** alongside the primary assessment, apply [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where metrics hide material degradation.
 <a id="material-degradation-c"></a>
 - **What must hold**
-  - **Primary failure:** material degradation not treated as material under [Materiality](subcore_03.085_band_oversight.md#materiality).
+  - **Primary failure:** material degradation that is not treated as material under [Materiality](subcore_03.085_band_oversight.md#materiality).
   - **Secondary failure:** keeping proxy indicators looking stable while [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), or [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) materially degrades.
 
 ---
