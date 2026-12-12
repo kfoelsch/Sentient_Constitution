@@ -1566,7 +1566,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:** this entry does not govern:
     - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) itself, the duty to evaluate systemic risk;
     - the broader public baseline floor under [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure); or
-    - where certification findings are recorded, which is on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), not on a separate record type beside the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record).
+    - where certification findings are recorded, which is on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), not as a third record kind beside the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record).
 <a id="risk-disclosure-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
