@@ -127,7 +127,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - any required O, M, A, or C part fails;
     - evasion narrows the definition; or
     - declared structure or intent is preferred over observable behavior and effects.
-  - **Secondary failure:** defaulting to compliant status where [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) burden of proof or evidence sufficiency is not met.
+  - **Secondary failure:** treating a system or actor as compliant by default when it has not proved compliance. Under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation), whoever claims compliance must prove it, with enough evidence to meet the Subcore 3-C standard; a missing or weak showing does not count as compliance.
 
 ---
 
