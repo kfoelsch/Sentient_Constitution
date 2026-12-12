@@ -348,7 +348,11 @@ A constitution with many parts can be played off against itself: one rule cited 
       - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
     - **Rule:**
-      - **what reward may track:** contribution, development burden, and disclosure; under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application), it may also track [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) and [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
+      - **what reward may track:**
+        - the contribution itself, the burden of developing it, and how fully it is disclosed; and
+        - under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application), gains in:
+          - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity); and
+          - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
       - **no reward for friction:** [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) guards against rewarding busywork, warehousing, or enclosure friction that serves no constitutional purpose;
       - **exclusion only when narrow:** reward may include temporary exclusion only when that exclusion is narrow, time-bounded, reviewable, and justified; and
       - **credit outlasts exclusion:** attribution is not exclusion; credit and source history may persist after any exclusion ends.
