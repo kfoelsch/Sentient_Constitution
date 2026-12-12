@@ -645,6 +645,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary);
     - [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection);
     - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary);
+  - how its data type is set: [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types);
   - related tests:
     - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact);
     - [No-Bypass](subcore_03.080_band_integrative.md#no-bypass).
@@ -658,10 +659,15 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 - **What it is**
   - **In scope:**
     - **Covers:** information produced by aggregating, combining, linking, inferring from, modeling, transforming, or de-identifying other information, including scores, profiles, model outputs, and aggregate or de-identified releases.
-    - **Rule:** derived information is protected by what it can do, not by how harmless its inputs looked. It is covered when any of these holds:
-      - **effect:** it reveals, reconstructs, approximates, or re-identifies something protected (the main test);
-      - **use:** it is used to do any of those things; or
-      - **capability:** the holder, or a recipient with means reasonably at hand, could readily use it to do any of those things.
+    - **Rule:**
+      - **when it is covered:** derived information is protected by what it can do, not by how harmless its inputs looked. It is covered when any of these holds:
+        - **effect:** it reveals, reconstructs, approximates, or re-identifies something protected (the main test);
+        - **use:** it is used to do any of those things; or
+        - **capability:** the holder, or a recipient with means reasonably at hand, could readily use it to do any of those things; and
+      - **which data type it takes:** derived information takes the data type, under [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types), of the most sensitive thing it reveals or can rebuild, not the type of its inputs:
+        - **typed by result:** data that can be rebuilt, transformed, or combined into something more sensitive is handled under that more sensitive type ([Subcore 4-A §3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification));
+        - **retyped after a change:** when combining, rebuilding, or aggregating changes what the data enables, how it can be used, or how sensitive it is, the result is evaluated and typed again ([Subcore 4-A §8 Cross-Domain Governance Principles](subcore_04.070_data_types.md#8-cross-domain-governance-principles)); and
+        - **inferences about the mind:** inferences about a sentient's beliefs, intent, or cognition are Type N data ([Subcore 4-A §9.1 Separation of Data Domains](subcore_04.070_data_types.md#91-separation-of-data-domains)).
     - **Not a defense:** that no one meant to reveal anything.
   - **Depends on:** [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary) (the protections its output may engage).
   - **Out of scope:** ordinary operational aggregates, such as anonymous traffic or sales totals, that are not traced to specific sentients and cannot reasonably be used to re-identify or reconstruct anything protected.
@@ -671,7 +677,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
     **Primary assessment:** For each derivation that is material under [Materiality](subcore_03.085_band_oversight.md#materiality), check:
     - what the output reveals, reconstructs, approximates, or enables, taken together with other information reasonably available to the holder and recipients;
-    - whether it was handled at the protection level of that result and not of its inputs; and
+    - whether it was typed and handled at the protection level of that result, and not of its inputs; and
     - for any de-identified, aggregate, or pooled release, whether re-identification or reconstruction is reasonably possible.
 <a id="derived-information-c"></a>
 - **What must hold**
