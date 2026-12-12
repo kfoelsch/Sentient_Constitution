@@ -1305,12 +1305,15 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the paired rule that first decides which kind of source is speaking across the operative [Corpus](subcore_03.080_band_integrative.md#corpus), and whether it binds, and only then, if a real conflict remains inside the binding Constitution, how to resolve it. The source layers are:
-      - **binding constitutional sources** — the [Preamble](core_00.000_preamble.md), [Chapter Two](core_02.000_values_principles.md), the other numbered chapters of this Constitution, and the [subcore](subcore_03.080_band_integrative.md#subcore) files each chapter lists, read together as one text;
-      - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge); and
-      - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
+    - **Covers:** the two rules that settle which text controls when a question turns on the [Corpus](subcore_03.080_band_integrative.md#corpus), applied in this order:
+      - **the Authority Stack** sorts any text someone relies on into one of the three source layers below, and says whether it binds;
+      - **the Internal Hierarchy** applies only after that, and only to a conflict between binding constitutional provisions that still remains once they are read together as one text; and
+      - **the three source layers:**
+        - **binding constitutional sources** — the [Preamble](core_00.000_preamble.md), [Chapter Two](core_02.000_values_principles.md), the other numbered chapters of this Constitution, and the [subcore](subcore_03.080_band_integrative.md#subcore) files each chapter lists, read together as one text;
+        - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge); and
+        - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
 
-    - **Rule:** the two halves of the pair work in order:
+    - **Rule:** how each of the two rules works:
       - **Authority Stack:** the ordered framework of sources of authority. It decides which source layer is speaking, and whether that layer is binding, incorporated, or support only, for reading this Constitution, for the effect of adoption, and for the status of each layer;
       - **Internal Hierarchy:** the last-resort ordering rule. It applies only when, after integrated reading under [Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), a real conflict still remains inside the binding constitutional text. Within that text:
         - Chapter Two principles govern high-level constitutional direction;
