@@ -1344,7 +1344,12 @@ See **Anti-Segmentation Principle**.
     <a id="supremacy-and-enforceability"></a>
     <a id="supremacy-and-enforceability-a"></a>
     <a id="supremacy-and-enforceability-c"></a>
-    - **Supremacy:** Binding corpus obligations prevail within their valid source, adoption, and governance-layer scope. That supremacy effect is the outcome of applying this entry together with the operative [Corpus](subcore_03.080_band_integrative.md#corpus) and the applicable adoption or incorporation document — including [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms) supremacy relative to other norms and [Chapter Twenty-Three §7 Relation to Applicable External Law](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law) non-displacement of applicable external law. Implementation, support text, private ordering, emergency framing, or operational practice must not narrow those binding obligations within their valid scope.
+    - **Supremacy:**
+      - **what prevails:** binding corpus obligations prevail within the limits of their valid source, of what was adopted, and of their governance layer;
+      - **where that comes from:** the effect follows from reading this entry together with the operative [Corpus](subcore_03.080_band_integrative.md#corpus) and the adoption or incorporation document that applies, including:
+        - [Chapter Twenty-Three §5 Supremacy Relative to Other Binding Norms](core_23.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms); and
+        - [Chapter Twenty-Three §7 Relation to Applicable External Law](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law), which leaves applicable external law in place; and
+      - **what cannot narrow it:** implementation text, support text, private arrangements, a declared emergency, or operational practice may not narrow those binding obligations within their valid limits.
 
     Practical enforceability of binding claims — observable, contestable compliance rather than paper promises — is assessed under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer).
 
