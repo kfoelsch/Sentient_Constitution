@@ -615,7 +615,10 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a collision resolution can be understood, contested, and independently reconstructed.
 
     **Primary assessment:** For each material Constitutional Collision resolution, check:
-    - that all five required elements are present, with non-action among the alternatives and review triggers set;
+    - that the Collision Record holds every element listed under **Covers** above:
+      - **the basis:** the rule that applied, the facts that triggered it, and the evidence, with how uncertainty was handled;
+      - **the choice:** the alternatives considered, with doing nothing among them, the reasons each was rejected, and why the chosen option was selected; and
+      - **what comes next:** what will trigger a review, with those triggers actually set;
     - that evidence and uncertainty treatment scale with expected harm severity, irreversibility, dependency concentration, and uncertainty;
     - that the Constitutional Collision Record links to the Act Record of the resolving act and resolves to the same act; and
     - that an affected party or independent reviewer with lawful access can reconstruct the decision from the official record path, without relying on the decider's later account.
