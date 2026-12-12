@@ -136,6 +136,7 @@ def title_for_details(lines: list[str], details_idx: int) -> tuple[int, str] | N
 _NONENTRY_WIDGET_MARKERS = (
     "Corpus placement (non-operative):",
     "Reader guidance (non-operative):",
+    "Implementation (non-operative)",
 )
 
 
@@ -289,6 +290,9 @@ def audit_one_ch5_file(path: pathlib.Path, violations: list[str]) -> None:
             continue
         if lines[idx + 2].strip().startswith('<strong><span style="color: #2563eb;">Implementation:</span></strong>'):
             # NAV-IMPL-WIDGET-01: an inline Implementation line ends the stack and takes the spacer's place.
+            continue
+        if idx + 2 in nonentry_open and "Implementation (non-operative)" in lines[idx + 3]:
+            # NAV-IMPL-WIDGET-01: an Implementation widget stacked under the Trace block carries the spacer.
             continue
         if lines[idx + 2].strip() != "<br>":
             violations.append(

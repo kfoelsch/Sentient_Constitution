@@ -624,6 +624,23 @@
         "CF-16.445"
       ],
       "why": "Subcore files have no Core home of their own; the forum corpus sets the performance, backlog, and publication-timeliness requirements that put this leg into practice."
+    },
+    {
+      "file": "subcore_03.080_band_integrative.md",
+      "heading": "Incentive Alignment",
+      "owners": [
+        "CS-20.305",
+        "CI-4.215"
+      ],
+      "why": "The systems and institutions corpora set the operational expectations for incentive-scaled governance and institutional incentive integrity that put this definition into practice."
+    },
+    {
+      "file": "subcore_03.080_band_integrative.md",
+      "heading": "Authority Stack and Internal Hierarchy",
+      "owners": [
+        "CJS-0.105"
+      ],
+      "why": "The joint registry and reading rules route implementation topics across the four implementation corpora once the owner home is identified."
     }
   ]
 }
