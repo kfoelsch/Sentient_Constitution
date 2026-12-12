@@ -118,7 +118,7 @@ A constitution with many parts can be played off against itself: one rule cited 
       - the measures that track them, with the whole system working under real conditions;
     - **how to apply the parts:** apply all four parts, O, M, A, and C, together;
     - **what does not decide:** names, how the paperwork is structured, declared intent, or formal categories; and
-    - **deciding whether behavior or evasion is non-compliance:** apply:
+    - **when behavior or evasion is in question:** Subcore 3-B decides whether it counts as non-compliance, under:
       - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints); and
       - [Subcore 3-B §4 Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior).
 <a id="non-compliance-c"></a>
