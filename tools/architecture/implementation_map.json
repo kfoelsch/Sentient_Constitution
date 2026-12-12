@@ -667,6 +667,14 @@
         "CI-4.275"
       ],
       "why": "The systems and institutions corpora set how a plan's gate criteria are written, verified, and used to advance an Adoption Transition."
+    },
+    {
+      "file": "subcore_03.085_band_oversight.md",
+      "heading": "Security-Sensitive Disclosure Balance",
+      "owners": [
+        "CJS-3.135"
+      ],
+      "why": "The joint implementation corpus sets the constrained-secrecy and protected-investigation terms that govern deferred disclosure of security-sensitive detail."
     }
   ]
 }

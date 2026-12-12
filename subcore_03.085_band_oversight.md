@@ -1982,28 +1982,33 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 *In plain terms: if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **What it is**
-  - **In scope:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
-  - **Out of scope:**
-    - opinion, commentary, or satire that is not presented as a factual assertion; and
-    - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
+  - **In scope:**
+    - **Covers:** limits on what may be published or communicated as a statement of fact within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
+    - **Rule:** good-faith publication of observations, evidence, and bounded interpretations is governed by the Chapter Four Articles that apply, and must meet this sub-block together with [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity). The Articles are:
+      - **Article IX** (*Likeness, Experiential Data, and Publication Rights*);
+      - **Article XVII** (*Right to Reliable and Trustworthy Systems*);
+      - **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*); and
+      - **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*).
+  - **Out of scope:** this entry does not govern:
+    - opinion, commentary, or satire that is not presented as a statement of fact; or
+    - good-faith error that is neither knowing falsehood nor reckless disregard for accuracy, uncertainty, context, or material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Here, ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation. Tell knowing falsehood or reckless disregard apart from good-faith observation.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
 
-    **Primary assessment:** Separate knowing falsity, or reckless disregard for:
+    **Primary assessment:** under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith), separate good-faith observation and bounded interpretation from knowing falsehood, or reckless disregard for:
     - accuracy;
     - uncertainty;
     - context; or
-    - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith).
+    - material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **What must hold**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-One **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
-  - **Primary failure:** knowingly false publication, or publication made with reckless disregard for:
+  - **Primary failure:** publishing something knowingly false, or publishing with reckless disregard for:
     - accuracy;
     - uncertainty;
     - context; or
-    - material interpretive limits.
+    - material limits of interpretation.
 
 <a id="protected-data-and-internal-state-publication-constraint"></a>
 
@@ -2012,16 +2017,27 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 *In plain terms: do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **What it is**
-  - **In scope:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
-  - **Out of scope:** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
+  - **In scope:**
+    - **Covers:** limits on publishing, within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere), content that breaks restricted-data rules or exposes protected internal states.
+    - **Rule:** except where this Constitution expressly permits it, publication must not reconstruct, infer, or expose another sentient's protected internal cognitive or emotional states.
+  - **Out of scope:** this entry does not govern:
+    - ordinary public facts or lawfully released information; or
+    - publication limited because of systemic harm, rather than because of protected data or exposure of internal states.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether publication respects restricted-data rules and protected internal-state boundaries — not reconstructing or exposing protected cognitive or emotional states.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether publication respects restricted-data rules and the boundary around protected internal states, without reconstructing or exposing protected cognitive or emotional states.
 
-    **Primary assessment:** Publication must not bypass **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational), [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary), or **Type N** handling. Except where this Constitution explicitly permits, publication must not reconstruct, infer, or expose another sentient’s protected internal cognitive or emotional states.
+    **Primary assessment:** publication must not bypass:
+    - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including **Type N** handling;
+    - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational); or
+    - the [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary).
 <a id="protected-data-and-internal-state-publication-constraint-c"></a>
 - **What must hold**
-  - **Primary failure:** publication that violates restricted-data rules, bypasses Subcore 4-A (*Data Types*) handling, or exposes protected internal states contrary to [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary).
+  - **Primary failure:** publication that, contrary to [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and the [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary):
+    - breaks restricted-data rules;
+    - bypasses Subcore 4-A (*Data Types*) handling; or
+    - exposes protected internal states.
 
 <a id="high-impact-and-systemic-harm-publication-constraint"></a>
 
@@ -2030,56 +2046,73 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 *In plain terms: even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **What it is**
-  - **In scope:** Publication that goes out through channels that can broadly affect the shared information environment ([Info-Sphere](subcore_03.090_band_participation.md#info-sphere)), cause [Harm](subcore_03.070_band_accountability.md#harm), or shape how sentients coordinate.
-  - **Out of scope:** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
+  - **In scope:**
+    - **Covers:** publication through channels that can broadly affect the shared information environment ([Info-Sphere](subcore_03.090_band_participation.md#info-sphere)), cause [Harm](subcore_03.070_band_accountability.md#harm), or shape how sentients coordinate.
+    - **Rule:**
+      - **even true publication is limited** where its primary or [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effect is to enable:
+        - targeted [Harm](subcore_03.070_band_accountability.md#harm);
+        - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
+        - harmful coordination at large scale;
+        - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); or
+        - patterns that materially degrade [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); and
+      - **Class A and Class B systems** under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) face stricter proportional limits on how they distribute content, and stronger safeguards.
+  - **Out of scope:** this entry does not govern:
+    - ordinary true reporting with no foreseeable path to systemic harm or harmful coordination; or
+    - ordinary disputes about truthfulness, which the [Publication Truthfulness and Recklessness Floor](subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor) covers.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether publication's primary or foreseeable effects on coordination, safety, and info-sphere integrity stay within proportional distribution constraints.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
 
-    **Primary assessment:** Consider primary and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effects on:
+    **Primary assessment:** consider the primary and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effects on:
     - coordination;
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
     - exploitation of vulnerabilities; and
-    - [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) integrity.
+    - the integrity of the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **What must hold**
-  - Even factually accurate publication is constrained where its primary or [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effect is to enable:
-    - targeted [Harm](subcore_03.070_band_accountability.md#harm);
-    - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
-    - large-scale harmful coordination;
-    - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); or
-    - patterns that materially degrade [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
-  - **Class A** and **Class B** systems under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, trigger heightened proportional constraints on distribution mechanics and safeguards.
-  - **Primary failure:** publishing without the proportional distribution constraints and safeguards required for these primary or reasonably foreseeable effects, including the heightened constraints for **Class A** and **Class B** systems.
+  - **Primary failure:** publishing without the proportional limits on distribution and the safeguards that these primary or reasonably foreseeable effects require, including the stricter limits for **Class A** and **Class B** systems.
 
 <a id="security-sensitive-disclosure-balance"></a>
 
 ##### Security-Sensitive Disclosure Balance
 
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+
 *In plain terms: weigh the benefit of disclosure against the risk that it helps someone break safeguards or game the system — give good-faith security researchers (white hats) a real route to publish low-risk findings, and wait to publish exploit-enabling detail until the fix is in place.*
 
 - **What it is**
-  - **In scope:** Disclosure that can enable exploitation of safeguards, including how good-faith security researchers publish findings.
-  - **Out of scope:** Blanket secrecy with no exploitation tradeoff; ordinary transparency disclosure that does not enable circumvention of safeguards; or permanent hold-back of low-risk researcher publication after mitigation is complete.
+  - **In scope:**
+    - **Covers:** disclosure that can enable someone to exploit safeguards, including how good-faith security researchers publish their findings.
+    - **Rule:**
+      - **a real route for researchers:** good-faith security researchers must have a usable route, free of retaliation, to publish low-risk information, including notice that a flaw exists and detail that does not enable an exploit. Publication by researchers is not itself prohibited disclosure; and
+      - **dangerous detail waits:** detail that enables an exploit, or is otherwise high-risk, must wait until the fix is complete, or until the justification for a **Type S** (or equivalent) restriction ends under the Subcore 4-A (*Data Types*) **Type O** summary rules.
+  - **Out of scope:** this entry does not govern:
+    - blanket secrecy with no trade-off against exploitation;
+    - ordinary transparency disclosure that does not help anyone get around safeguards; or
+    - permanently holding back low-risk publication by researchers after the fix is complete.
 <a id="security-sensitive-disclosure-balance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether disclosure benefits outweigh foreseeable exploitation, circumvention, or adversarial-manipulation risks.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the benefits of disclosure outweigh the foreseeable risks of exploitation, circumvention, or adversarial manipulation.
 
-    **Primary assessment:** Balance disclosure benefits against foreseeable risks under [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), consistent with Subcores 3-A to 3-C and Chapter Two, covering:
+    **Primary assessment:** weigh the benefits of disclosure against the foreseeable risks of:
     - exploitation;
     - circumvention; or
-    - adversarial manipulation.
-  - **Secondary measure:** Good-faith researcher publication routes and deferred exploit-detail timing — co-measures under **Type S** deferred disclosure and **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*).
+    - adversarial manipulation,
 
-    **Secondary assessment:** Assess whether low-risk findings can be published through a usable route, and whether exploit-enabling detail is deferred until security mitigation is complete, consistent with **Type S** deferred disclosure under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*).
+    under [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), consistent with Subcores 3-A to 3-C and Chapter Two.
+  - **Secondary measure:** the routes for good-faith researchers to publish, and the timing of deferred exploit detail, under **Type S** deferred disclosure.
+
+    **Secondary assessment:** assess whether:
+    - low-risk findings can be published through a usable route; and
+    - detail that enables an exploit waits until the fix is complete, consistent with **Type S** deferred disclosure under [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*).
 <a id="security-sensitive-disclosure-balance-c"></a>
 - **What must hold**
-  - Good-faith security researchers must have a usable, non-retaliatory route to publish low-risk information — including existence notice and non-exploit-enabling detail — without treating researcher publication itself as prohibited disclosure.
-  - Exploit-enabling or otherwise high-risk security detail must be deferred until security mitigation is complete, or until **Type S** (or equivalent) restriction justification ends under Subcore 4-A (*Data Types*) **Type O** summary rules.
-  - **Primary failure:** consistent with **Subcores 3-A to 3-C**, **Chapter Two**, [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions):
-    - publication that materially enables circumvention of safeguards or adversarial manipulation where those risks outweigh the benefits of disclosure;
-    - suppressing low-risk good-faith researcher publication; or
-    - indefinite hold-back of discloseable detail after mitigation without a still-justified **Type S** (or equivalent) restriction.
+  - **Primary failure:** consistent with Subcores 3-A to 3-C, Chapter Two, [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions):
+    - publication that materially helps someone get around safeguards or manipulate a system, where those risks outweigh the benefits of disclosure;
+    - suppressing low-risk publication by good-faith researchers; or
+    - holding back detail that can be disclosed, indefinitely after the fix, without a **Type S** (or equivalent) restriction that is still justified.
 
 <a id="truth-constitutional-constraint"></a>
 
@@ -2089,37 +2122,44 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 <a id="truth-constitutional-constraint-o"></a>
 - **What it is**
-  - **In scope:** A non-negotiable constraint on how systems internally operate and externally communicate where materially decision-relevant claims, representations, risk communications, or compliance assertions are at stake. It requires:
-    - honest treatment of what is known, unknown, and uncertain;
-    - resistance to deception, distortion, and structurally misleading presentation; and
-    - assessment methods sized to the stakes under Subcores 3-A to 3-C.
-  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) — paired non-negotiable constraint under [Chapter Two §2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); truth duties include honest risk and uncertainty communication where safety is materially at stake.
-  - **Out of scope:**
-    - polite tone or procedural courtesy alone; or
-    - market prices or odds as ordinary economic signals outside rights, safety, or governance truth determinations —
-    those are not this constraint by themselves.
+  - **In scope:**
+    - **Covers:** a non-negotiable constraint on how systems operate inside and communicate outside, wherever claims, representations, risk communications, or compliance assertions that matter to decisions are at stake.
+    - **Rule:** it requires:
+      - honest treatment of what is known, unknown, and uncertain;
+      - resistance to deception, distortion, and presentation that misleads by its structure; and
+      - methods of assessment sized to the stakes under Subcores 3-A to 3-C.
+  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), its paired non-negotiable constraint under [Chapter Two §2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth). Where safety is materially at stake, truth duties include honest communication of risk and uncertainty.
+  - **Out of scope:** none of these is this constraint by itself, and this entry does not govern:
+    - polite tone or procedural courtesy on its own; or
+    - market prices or odds as ordinary economic signals, outside decisions about what is true for rights, safety, or governance.
 <a id="truth-constitutional-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether materially decision-relevant claims stay honest about what is known, unknown, and uncertain — resisting deception, distortion, and structurally misleading presentation.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether claims that matter to decisions stay honest about what is known, unknown, and uncertain, and resist deception, distortion, and presentation that misleads by its structure.
 
-    **Primary assessment:** Judge the real effect on informed decision-making and auditability — scale scrutiny with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); require honest methods, honest uncertainty treatment, and revision when evidence disconfirms prior conclusions.
-  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Materiality](subcore_03.085_band_oversight.md#materiality) — co-measures that can defeat truth even when formal disclosure exists.
+    **Primary assessment:**
+    - **what to judge:** the real effect on informed decision-making and on auditability;
+    - **how hard to look:** scale scrutiny with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
+    - **what to require:** honest methods, honest treatment of uncertainty, and revision when evidence contradicts earlier conclusions.
+  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **use them here to ask:** whether truth fails even though formal disclosure exists.
 
-    **Secondary assessment:** When checking the primary answer, include [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Transparency](subcore_03.085_band_oversight.md#transparency) paths that would defeat honest interpretation or verification.
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where metrics, market signals, or institutional assertion stand in for honest constitutional evaluation.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Transparency](subcore_03.085_band_oversight.md#transparency) that would defeat honest interpretation or verification.
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where metrics, market signals, or institutional assertion stand in for honest constitutional evaluation.
 
-    **Tertiary assessment:** Where operators lean on proxies, odds, prices, or compliance indicators, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate durable truth from proxy throughput or institutional assertion.
+    **Tertiary assessment:** where operators lean on proxies, odds, prices, or compliance indicators, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell lasting truth apart from proxy throughput or institutional assertion.
 <a id="truth-constitutional-constraint-c"></a>
 - **What must hold**
-  - **Primary failure:** material degradation of reliable interpretation or auditable integrity through:
-    - deception;
-    - distortion;
-    - suppression;
-    - selective disclosure; or
-    - structurally misleading presentation —
-    including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **Secondary failure:** jargon, stacked complexity, or procedural opacity used to defeat [Contestability](subcore_03.070_band_accountability.md#contestability) or [Auditability](subcore_03.085_band_oversight.md#auditability) where materially relevant.
-  - **Tertiary failure:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where Chapter Two forbids that substitution, or refusal of correction after [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+  - **Primary failure:** materially degrading reliable interpretation or auditable integrity through:
+    - deception or distortion;
+    - suppression or selective disclosure; or
+    - presentation that misleads by its structure.
+
+    This includes using polite tone or procedural form in place of honest treatment of what is known, unknown, and uncertain.
+  - **Secondary failure:** using jargon, stacked complexity, or procedural opacity to defeat [Contestability](subcore_03.070_band_accountability.md#contestability) or [Auditability](subcore_03.085_band_oversight.md#auditability) where they materially matter.
+  - **Tertiary failure:**
+    - treating prices, odds, or market resolution sources as enough to decide what is true for rights, safety, or governance, where Chapter Two forbids that; or
+    - refusing to correct course once [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 <a id="epistemic-integrity"></a>
 
@@ -2129,40 +2169,44 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 <a id="epistemic-integrity-o"></a>
 - **What it is**
-  - **In scope:** Integrity of methods, evidence bases, and communications for constitutionally relevant evaluation — including clarity about:
-    - limits;
-    - uncertainties;
-    - conflicts of evidence; and
-    - contestable inference steps —
-    so [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) cannot be bypassed through procedural form, model opacity, or non-auditable inference.
-  - **Out of scope:**
-    - method documentation alone;
-    - institutional prestige rankings; or
-    - ordinary stylistic polish without a constitutionally relevant evaluation stake —
-    those are not epistemic integrity by themselves.
+  - **In scope:**
+    - **Covers:** the integrity of methods, evidence, and communications used in constitutionally relevant evaluation, including clarity about:
+      - limits;
+      - uncertainties;
+      - conflicts in the evidence; and
+      - steps of inference that can be challenged.
+    - **Rule:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) cannot be bypassed through procedural form, model opacity, or inference that cannot be audited.
+  - **Out of scope:** none of these is epistemic integrity by itself, and this entry does not govern:
+    - documentation of methods on its own;
+    - rankings of institutional prestige; or
+    - ordinary stylistic polish, where no constitutionally relevant evaluation is at stake.
 <a id="epistemic-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the methods, evidence, and challengeable reasoning stay honest and checkable — so paperwork, black-box opacity, or prestige cannot stand in for truth.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the methods, evidence, and challengeable reasoning stay honest and checkable, so that paperwork, black-box opacity, or prestige cannot stand in for truth.
 
-    **Primary assessment:** Require enough openness about methods to match the stakes, within safety and security limits — and watch for any of the following standing in for real integrity:
+    **Primary assessment:** require openness about methods that matches the stakes, within safety and security limits, and watch for any of these standing in for real integrity:
     - authority;
     - prestige;
     - scale; or
     - complexity.
-  - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Contestability](subcore_03.070_band_accountability.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **use them here to ask:** whether integrity fails even though methods are formally documented.
 
-    **Secondary assessment:** When checking the primary answer, also check [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Contestability](subcore_03.070_band_accountability.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
+    **Secondary assessment:** alongside the primary assessment, also check [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Contestability](subcore_03.070_band_accountability.md#contestability) wherever they matter, and include testing for foreseeable misuse and adversarial use under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where authority, prestige, scale, or complexity stands in for integrity that can be shown.
 
-    **Tertiary assessment:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate durable epistemic integrity from procedural form.
+    **Tertiary assessment:** where operators lean on authority, model opacity, or assertions no one can check, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell lasting epistemic integrity apart from procedural form.
 <a id="epistemic-integrity-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - a truthful-sounding claim without honest treatment of methods, limits, and contestable inference;
-    - evaluation or communication practices that defeat honest uncertainty treatment; or
-    - non-auditable inference where audit is materially required.
-  - **Secondary failure:** methodological choices that foreseeably prevent verification or meaningful challenge; integrity claims that rest on unverifiable assertion where observable evidence is reasonably achievable.
-  - **Tertiary failure:** formal method documentation or institutional prestige treated as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+    - a claim that sounds truthful without honest treatment of methods, limits, and inference that can be challenged;
+    - evaluation or communication practices that defeat honest treatment of uncertainty; or
+    - inference that cannot be audited, where audit is materially required.
+  - **Secondary failure:**
+    - choices of method that foreseeably prevent verification or meaningful challenge; or
+    - claims of integrity that rest on assertions no one can check, where observable evidence could reasonably be had.
+  - **Tertiary failure:** treating formal documentation of methods, or institutional prestige, as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -2220,59 +2264,53 @@ See **Anti-Segmentation Principle**.
 *In plain terms: do a reasonable analysis sized to the impact — dig deeper when stakes are high, cover the required boundaries (including interactions, dependency, and adversarial use), and if you claim something was unforeseeable, justify that claim. Assertion and checkboxes are not enough.*
 
 - **What it is**
-  - **In scope:** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and [Dependency](subcore_03.075_band_continuity.md#dependency) under [Proportionality](subcore_03.070_band_accountability.md#proportionality);
-    - required evaluation boundaries, including:
-      - interactions;
-      - dependency;
-      - adversarial use; and
-      - relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
-    - the duty to actually perform that evaluation; and
-    - responsibility for justifying non-foreseeability claims under [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable).
-  - **Out of scope:**
-    - outcomes that remain unforeseeable after required diligence;
-    - unbounded speculative review of every conceivable outcome — that sits under [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) exclusions; or
-    - flat-maximal analysis demanded for every low-stakes case — depth scales with impact; it is not unbounded maximalism.
+  - **In scope:**
+    - **Covers:** a standard of reasonable analysis, sized to impact.
+    - **Rule:**
+      - **depth scales with stakes:** how deep the analysis goes scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and [Dependency](subcore_03.075_band_continuity.md#dependency) under [Proportionality](subcore_03.070_band_accountability.md#proportionality). It is neither maximal for every low-stakes case nor shallow despite high impact;
+      - **required boundaries:** the evaluation must take in:
+        - interactions;
+        - [Dependency](subcore_03.075_band_continuity.md#dependency);
+        - adversarial use; and
+        - the relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+      - **it must be done:** the evaluation must actually be carried out; and
+      - **"unforeseeable" must be shown:** a claim that something could not be foreseen needs justification that can be audited under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable). Saying so is not enough.
+  - **Out of scope:** this entry does not govern:
+    - outcomes that remain unforeseeable after the required diligence;
+    - open-ended speculative review of every conceivable outcome, which [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) excludes; or
+    - maximal analysis demanded for every low-stakes case, since depth scales with impact.
 <a id="foreseeability-burden-a"></a>
 <a id="foreseeability-failure-a"></a>
 <a id="foreseeability-scaling-a"></a>
 <a id="foreseeability-scope-a"></a>
 <a id="foreseeability-diligence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether analysis depth matches impact, risk, and dependency; whether required boundaries were covered; whether the evaluation was actually performed; and whether non-foreseeability claims have audit-compatible justification.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:**
+      - whether the depth of analysis matches the impact, risk, and dependency;
+      - whether the required boundaries were covered;
+      - whether the evaluation was actually carried out; and
+      - whether claims that something was unforeseeable have justification that can be audited.
 
-    **Primary assessment:** Include known methods and patterns for what is [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable), scaled to:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Risk](subcore_03.075_band_continuity.md#risk); and
-    - [Dependency](subcore_03.075_band_continuity.md#dependency).
-    Include evaluation boundaries covering:
-    - interactions;
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - adversarial use; and
-    - relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
-    Include [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible justification for non-foreseeability claims. Spot incompleteness that defeats diligence, [Risk](subcore_03.075_band_continuity.md#risk) evaluation, or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    **Primary assessment:**
+    - **methods:** include the known methods and patterns for what is [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable), scaled to [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - **boundaries:** include evaluation boundaries that cover interactions, [Dependency](subcore_03.075_band_continuity.md#dependency), adversarial use, and the relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+    - **justification:** include justification that can be audited, under [Auditability](subcore_03.085_band_oversight.md#auditability), for any claim that something was unforeseeable; and
+    - **gaps:** spot gaps that defeat diligence, the evaluation of [Risk](subcore_03.075_band_continuity.md#risk), or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
 <a id="foreseeability-burden-c"></a>
 <a id="foreseeability-failure-c"></a>
 <a id="foreseeability-scaling-c"></a>
 <a id="foreseeability-scope-c"></a>
 <a id="foreseeability-diligence-c"></a>
 - **What must hold**
-  - Analysis depth must scale with [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Risk](subcore_03.075_band_continuity.md#risk) — neither flat-maximal for every low-stakes case nor superficial despite high impact.
-  - Evaluation boundaries must include:
-    - interactions;
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - adversarial use; and
-    - relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
-  - Non-foreseeability claims require [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible justification — assertion alone is not enough.
   - **Primary failure:**
-    - checkbox analysis with no real foreseeability evaluation;
-    - mere assertion that something was unforeseeable, without audit-compatible justification;
-    - self-serving exclusions that shrink below the required evaluation boundaries;
-    - failure to meet this standard or to perform required foreseeability evaluation;
-    - superficial analysis despite high impact;
-    - scope limitation below required boundaries;
-    - insufficient justification for a non-foreseeability claim; or
-    - incompleteness that defeats [Foreseeability](subcore_03.085_band_oversight.md#foreseeability), [Risk](subcore_03.075_band_continuity.md#risk) evaluation, or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - **no real analysis:**
+      - checkbox analysis with no real evaluation of what could be foreseen;
+      - not meeting this standard, or not carrying out the required evaluation; or
+      - shallow analysis despite high impact;
+    - **boundaries drawn too small:** self-serving exclusions, or limits on scope, that shrink the evaluation below the required boundaries;
+    - **"unforeseeable" without proof:** a bare assertion that something could not be foreseen, or not enough justification for that claim; or
+    - **gaps that defeat the purpose:** gaps that defeat [Foreseeability](subcore_03.085_band_oversight.md#foreseeability), the evaluation of [Risk](subcore_03.075_band_continuity.md#risk), or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
 
 <a id="reasonably-foreseeable"></a>
 
@@ -2281,16 +2319,21 @@ See **Anti-Segmentation Principle**.
 *In plain terms: outcomes a careful analyst using known methods could identify before acting — including under adversarial and scaled conditions — not every conceivable outcome or pure hindsight.*
 
 - **What it is**
-  - **In scope:** Outcomes identifiable using domain knowledge and analytical methods under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
-  - **Out of scope:** Every conceivable outcome, pure hindsight, or results knowable only with knowledge or methods beyond reasonable diligence.
+  - **In scope:**
+    - **Covers:** outcomes that can be identified with domain knowledge and analytical methods under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+  - **Out of scope:** this entry does not govern:
+    - every conceivable outcome;
+    - pure hindsight; or
+    - results knowable only with knowledge or methods beyond reasonable diligence.
 <a id="reasonably-foreseeable-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether identifiable outcomes under reasonable diligence are included — including adversarial and scaled conditions — not excluded by hindsight games or best-case-only framing.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether outcomes that reasonable diligence would identify are included, under adversarial and scaled conditions too, and not excluded by hindsight games or by looking only at the best case.
 
-    **Primary assessment:** Include adversarial and scaled conditions, including [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+    **Primary assessment:** include adversarial and scaled conditions, including [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 <a id="reasonably-foreseeable-c"></a>
 - **What must hold**
-  - **Primary failure:** exclusion of such outcomes.
+  - **Primary failure:** leaving out outcomes that are reasonably foreseeable.
 
 ---
 

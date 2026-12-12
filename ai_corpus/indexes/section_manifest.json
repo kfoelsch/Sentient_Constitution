@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-12T13:29:16+00:00",
+  "generated_at": "2026-12-12T13:34:44+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1395,9 +1395,9 @@
       ]
     },
     "subcore_03.085_band_oversight.md": {
-      "total_lines": 2299,
+      "total_lines": 2342,
       "sections": [
-        {"header":"SUBCORE 3-N: OVERSIGHT DEFINITIONS","level":1,"line_start":3,"line_end":2299,"anchor":"#subcore-3-n-oversight-definitions"},
+        {"header":"SUBCORE 3-N: OVERSIGHT DEFINITIONS","level":1,"line_start":3,"line_end":2342,"anchor":"#subcore-3-n-oversight-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":27,"line_end":34,"anchor":null},
         {"header":"2. Why These Oversight Terms Are Defined","level":3,"line_start":35,"line_end":56,"anchor":null},
         {"header":"Oversight: Independent Terms","level":3,"line_start":57,"line_end":455,"anchor":"#oversight-independent-terms"},
@@ -1420,7 +1420,7 @@
         {"header":"Materiality under Uncertainty","level":4,"line_start":1093,"line_end":1140,"anchor":"#materiality-under-uncertainty"},
         {"header":"Proxy Divergence","level":4,"line_start":1141,"line_end":1234,"anchor":"#proxy-divergence"},
         {"header":"Material Degradation","level":4,"line_start":1235,"line_end":1282,"anchor":"#material-degradation"},
-        {"header":"Oversight: Dependent Clusters","level":3,"line_start":1283,"line_end":2299,"anchor":"#movement-refuge-semi-independent"},
+        {"header":"Oversight: Dependent Clusters","level":3,"line_start":1283,"line_end":2342,"anchor":"#movement-refuge-semi-independent"},
         {"header":"Def.O1 Transparency, Auditability, and Verification","level":4,"line_start":1288,"line_end":1912,"anchor":"#transparency-auditability-and-verification-cluster"},
         {"header":"Transparency","level":5,"line_start":1354,"line_end":1425,"anchor":"#transparency"},
         {"header":"Public Oversight Baseline Disclosure","level":5,"line_start":1426,"line_end":1532,"anchor":"#public-oversight-baseline-disclosure"},
@@ -1429,17 +1429,17 @@
         {"header":"Evidence Preservation","level":5,"line_start":1680,"line_end":1740,"anchor":"#evidence-preservation"},
         {"header":"Evaluation Completeness Constraint","level":5,"line_start":1741,"line_end":1827,"anchor":"#evaluation-completeness-constraint"},
         {"header":"Verifiability","level":5,"line_start":1828,"line_end":1912,"anchor":"#verifiability"},
-        {"header":"Def.O2 Truth and Epistemic Integrity","level":4,"line_start":1913,"line_end":2299,"anchor":"#truth-and-epistemic-integrity-cluster"},
+        {"header":"Def.O2 Truth and Epistemic Integrity","level":4,"line_start":1913,"line_end":2342,"anchor":"#truth-and-epistemic-integrity-cluster"},
         {"header":"Publication and High-Impact Communication","level":5,"line_start":1967,"line_end":1979,"anchor":"#publication-and-high-impact-communication"},
-        {"header":"Publication Truthfulness and Recklessness Floor","level":5,"line_start":1980,"line_end":2009,"anchor":"#publication-truthfulness-and-recklessness-floor"},
-        {"header":"Protected Data and Internal-State Publication Constraint","level":5,"line_start":2010,"line_end":2027,"anchor":"#protected-data-and-internal-state-publication-constraint"},
-        {"header":"High-Impact and Systemic Harm Publication Constraint","level":5,"line_start":2028,"line_end":2056,"anchor":"#high-impact-and-systemic-harm-publication-constraint"},
-        {"header":"Security-Sensitive Disclosure Balance","level":5,"line_start":2057,"line_end":2085,"anchor":"#security-sensitive-disclosure-balance"},
-        {"header":"Truth (Constitutional Constraint)","level":5,"line_start":2086,"line_end":2125,"anchor":"#truth-constitutional-constraint"},
-        {"header":"Epistemic Integrity","level":5,"line_start":2126,"line_end":2170,"anchor":"#epistemic-integrity"},
-        {"header":"Foreseeability and Reasonably Foreseeable","level":5,"line_start":2171,"line_end":2217,"anchor":"#foreseeability-diligence-and-reasonably-foreseeable"},
-        {"header":"Foreseeability","level":5,"line_start":2218,"line_end":2278,"anchor":"#foreseeability-diligence"},
-        {"header":"Reasonably Foreseeable","level":5,"line_start":2279,"line_end":2299,"anchor":"#reasonably-foreseeable"}
+        {"header":"Publication Truthfulness and Recklessness Floor","level":5,"line_start":1980,"line_end":2014,"anchor":"#publication-truthfulness-and-recklessness-floor"},
+        {"header":"Protected Data and Internal-State Publication Constraint","level":5,"line_start":2015,"line_end":2043,"anchor":"#protected-data-and-internal-state-publication-constraint"},
+        {"header":"High-Impact and Systemic Harm Publication Constraint","level":5,"line_start":2044,"line_end":2077,"anchor":"#high-impact-and-systemic-harm-publication-constraint"},
+        {"header":"Security-Sensitive Disclosure Balance","level":5,"line_start":2078,"line_end":2118,"anchor":"#security-sensitive-disclosure-balance"},
+        {"header":"Truth (Constitutional Constraint)","level":5,"line_start":2119,"line_end":2165,"anchor":"#truth-constitutional-constraint"},
+        {"header":"Epistemic Integrity","level":5,"line_start":2166,"line_end":2214,"anchor":"#epistemic-integrity"},
+        {"header":"Foreseeability and Reasonably Foreseeable","level":5,"line_start":2215,"line_end":2261,"anchor":"#foreseeability-diligence-and-reasonably-foreseeable"},
+        {"header":"Foreseeability","level":5,"line_start":2262,"line_end":2316,"anchor":"#foreseeability-diligence"},
+        {"header":"Reasonably Foreseeable","level":5,"line_start":2317,"line_end":2342,"anchor":"#reasonably-foreseeable"}
       ]
     },
     "subcore_03.090_band_participation.md": {
