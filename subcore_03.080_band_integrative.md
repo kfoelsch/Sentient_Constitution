@@ -1000,7 +1000,9 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
     **Primary assessment:** Such systems must satisfy [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), including:
     - **what may be bet on:** apply [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) to the underlying events sentients may bet on or settle against;
-    - **how outcomes are settled:** keep the settling of outcomes fair and independent, use more than one source where feasible, and keep dispute paths open to challenge; treat prices and odds as market signals only, not by themselves as proof of truth or compliance, and use the same evidence standards as other high-impact decisions; and
+    - **how outcomes are settled:**
+      - **fair settlement:** keep the settling of outcomes fair and independent, use more than one source where feasible, and keep dispute paths open to challenge; and
+      - **evidence, not odds:** treat prices and odds as market signals only, not by themselves as proof of truth or compliance, and use the same evidence standards as other high-impact decisions; and
     - **limits on exposure and misuse:** limit how much concentration, leverage, and exposure any actor can take on, scaled to how vulnerable sentients and the wider system are, and check for misuse under coordination and at high scale.
   - **Secondary measure:** [Risk](subcore_03.075_band_continuity.md#risk), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) — integrity overlays that can defeat contingent-settlement alignment even when the [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) design controls look satisfied.
 
