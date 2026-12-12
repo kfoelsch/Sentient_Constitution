@@ -1254,9 +1254,12 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Do sentients have clarity about the boundaries of authorized constitutional texts?*
 
-    **Primary assessment:** Ask whether the claimed binding text is the real, versioned Corpus — not an unofficial copy, draft, or process note treated as law. For compliance and adoption claims, identify the operative corpus edition and custody chain under the applicable [Corpus and Authority Stack cluster](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack). Then:
-    - distinguish incorporated binding text from explanatory or process artifacts; and
-    - apply Chapter Twenty-Two adoption conditions, Chapter Twenty-Three supremacy, and [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation and custody controls.
+    **Primary assessment:**
+    - **Is it the real text?** Check that the text someone says is binding is the official, versioned Corpus, and not an unofficial copy, a draft, or a process note being treated as law.
+    - **Which edition, and whose copy?** When someone claims to comply or to have adopted this Constitution, find out which edition of the Corpus is in force for them, and trace who has held the official copy, under the [Corpus and Authority Stack cluster](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack).
+    - **Then:**
+      - separate binding text that was validly incorporated from explanatory notes and process records; and
+      - apply the adoption conditions in Chapter Twenty-Two, the supremacy rules in Chapter Twenty-Three, and the incorporation and custody rules in [Chapter Twenty-Four](core_24.000_incorporation.md).
 <a id="corpus-c"></a>
 - **What must hold**
   - **Primary failure:**
