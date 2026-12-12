@@ -3172,4 +3172,6 @@ Committed on `work`.
 
 **One thousand five hundred and forty-fifth move (Everyday reader improvements and comparative trials, 2026-12-12, planning only, committed).** Custodian request in session. Put quick editorial work in the [open backlog](TODO.md#everyday-reader-improvements) and the remaining proposals in a [draft project plan](project/plans/everyday_life_and_adoption_2026-12-12.md). The custodian expects fewer avoidable failures to save time and reduce intrusion. Compare present practice with a constitutional trial, including routine work, prevented failures, and costs shifted to others. No change to duties, audits, or evaluation scores.
 
+**One thousand five hundred and forty-sixth move (Virtual implementation and partial use, 2026-12-12, planning only, committed).** Custodian request in session to write up the implementation proposals. The [draft plan](project/plans/virtual_implementation_and_partial_use_2026-12-12.md) maps functions to existing resources, starts with a project decision, and links the comparative burden study from move 1545. It leaves the reach of Chapter Seven under scoped adoption open for source review and custodian decision. No change to duties, adoption conditions, or audits.
+
 **Next file:** [README.md](README.md)
