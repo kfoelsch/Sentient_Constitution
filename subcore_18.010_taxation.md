@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 18-A**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 18-A**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*); Subcore 7-C (*Public Stewardship Office*) for the strategic-development list that bounds tax incentives.
 > **Downstream:** [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*) for user fees and charges; adopted implementation text that names an adopter's taxes, rates, and revenue office.

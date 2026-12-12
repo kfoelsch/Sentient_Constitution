@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 21-A**. It was added on 2026-11-23 and holds detail that was in Chapter Twenty-One §3, §4, §6, and §7 until then.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 21-A**. It was added on 2026-11-23 and holds detail that was in Chapter Twenty-One §3, §4, §6, and §7 until then.
 >
 > **Upstream:** [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), which keeps the non-regression floor, Substantive Test 1, and the anti-evasion clause whole, and one line for each rule in this file.
 > **Downstream:** [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (*Procedural Tests 2 to 4, provisional effect, and invalid-change handling*).

@@ -260,7 +260,7 @@ def render_classes(rows: list[dict], edition: str, effective: str) -> str:
         "",
         f"Corpus edition: `{edition}` · effective **{effective}**",
         "",
-        "> **Reader guidance (non-operative).** Production agents may use these **classes** (refuse / log / certify / contest / remedy / emergency / proceed and siblings) with the matching steward door. This table is **not** the operator gold key and does not map evaluation-pack fact patterns to answers. Binding owner, forbidden-move, and clock text stay in the boxed operative steward statements. If this page and a numbered `core_*` file disagree, the `core_*` file wins.",
+        "> **Reader guidance (non-operative).** Production agents may use these **classes** (refuse / log / certify / contest / remedy / emergency / proceed and siblings) with the matching steward door. This table is **not** the operator gold key and does not map evaluation-pack fact patterns to answers. Binding owner, forbidden-move, and clock text stay in the boxed operative steward statements. If this page and the core disagree, the core wins.",
         "",
         "| Card | Class | Door |",
         "|---|---|---|",

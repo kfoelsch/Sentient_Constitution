@@ -5,7 +5,7 @@
 
 > Widgets marked **non-operative** (corpus placement, reader guidance, reader maps) are orientation only. They add, remove, or narrow no binding obligation, in their own file or in any other.
 >
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains the **Preamble** (foundational requirements). Reading order and edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains the **Preamble** (foundational requirements). Reading order and edition metadata are maintained in [README.md](README.md).
 >
 > **Next:** [core_01.000_constitutional_map.md](core_01.000_constitutional_map.md) (Chapter One, Constitutional Map).
 

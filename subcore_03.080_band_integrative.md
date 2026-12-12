@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. Until 2026-11-20 it was the Integrative band file in the core. It contains **Subcore 3-M**: the full Independent, Semi-independent, and Dependent cluster definitions of the **Integrative** constitutional band. Chapter Three lists each term by name in its [alphabetical directory](core_03.000_definitions_home.md#definitions-a-z); there is no short form of any definition, and the full text here controls.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was the Integrative band file in the core. It contains **Subcore 3-M**: the full Independent, Semi-independent, and Dependent cluster definitions of the **Integrative** constitutional band. Chapter Three lists each term by name in its [alphabetical directory](core_03.000_definitions_home.md#definitions-a-z); there is no short form of any definition, and the full text here controls.
 >
 > **Upstream:** [Subcore 3-L](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions).
 > **Downstream:** [Subcore 3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions).
@@ -1233,13 +1233,13 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** the official, integrated set of binding constitutional sources:
-      - the numbered `core_*` Sentient Constitution files, read as one text;
+      - the core: the Preamble and the numbered chapters, read as one text;
       - the subcore;
       - any valid compatibility wrappers during a transition; and
       - adopted implementation text.
 
     <a id="subcore"></a>
-    - **Subcore:** binding constitutional text kept outside the `core_*` files, in `subcore_*` files, so the chapters stay readable. The subcore works as follows:
+    - **Subcore:** binding constitutional text kept outside the core, in separate files, so the chapters stay readable. The subcore works as follows:
       - **Part of this Constitution:** Each subcore file belongs to one numbered chapter, which lists it. It has the same force as that chapter and binds every adopter without separate incorporation.
       - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), including heightened review under its section 4 for a change that affects rights.
       - **Details, never narrows:** The chapter states each guarantee at least in one plain line; its subcore file gives the full rule and procedure. A subcore file may not narrow its chapter. Where a chapter and its subcore file seem to differ, the reading more protective of the affected sentient controls, and the difference is corrected by amendment.
@@ -1278,7 +1278,7 @@ See **Anti-Segmentation Principle**.
   - [Chapter Two §14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*single conflict procedure, including incorporation layer*);
   - [Chapter Twenty-Three — Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (30.000);
   - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (31.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
-- Downstream: [Chapter Four — Owner Non-Relocation](core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty-One §7 Work This Chapter Leaves to Other Chapters](core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (28.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the numbered `core_*` text.
+- Downstream: [Chapter Four — Owner Non-Relocation](core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty-One §7 Work This Chapter Leaves to Other Chapters](core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (28.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the core.
 - Read with:
   - which text and which owner:
     - [Corpus](subcore_03.080_band_integrative.md#corpus);

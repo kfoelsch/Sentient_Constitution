@@ -192,7 +192,7 @@ If any of these disagree, **the Constitution text wins**.
 <a id="adopted-implementation-corpus"></a>
 ### Implementation Files
 
-The numbered `core_*` files state **why** and **what**. The implementation files state **how** — taxonomies, protocols, institutions, forum operations, and joint interlocks. They **apply** Chapter Three terms; they do not redefine them or invent parallel rights. Designated obligations in these files are **binding implementation text incorporated by reference** under valid adoption. They do **not** create a second constitutional source.
+The core states **why** and **what**. The implementation files state **how** — taxonomies, protocols, institutions, forum operations, and joint interlocks. They **apply** Chapter Three terms; they do not redefine them or invent parallel rights. Designated obligations in these files are **binding implementation text incorporated by reference** under valid adoption. They do **not** create a second constitutional source.
 
 - [corpus_joint_structure.md](corpus_joint_structure.md): cross-implementation joint structure (CJS-24.110 interlocks, CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*) operational cluster library, CJS-0.105 §1 topic router)
 - [corpus_systems.md](corpus_systems.md): systems implementation (Subcore 4-A information types, CS-8.305 and Subcore 8-A system classification, CS-20.305 critical stewardship, named protocols)

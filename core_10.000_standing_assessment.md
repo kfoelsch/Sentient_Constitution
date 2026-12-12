@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It explains the three questions of standing assessment. The detailed rules in Subcores 10-A through 10-F bind with this chapter.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It explains the three questions of standing assessment. The detailed rules in Subcores 10-A through 10-F bind with this chapter.
 
 </details>
 

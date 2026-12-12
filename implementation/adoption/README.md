@@ -6,7 +6,7 @@
 
 The folder is named `adoption` so operators can find it. Opening a file here is not adoption. A fitness sitting, an own-conduct declaration, an *n*-party operations-guide file, a Chapter Three Institutional Charter draft, and a CF-16.405 §4 map draft are not a Chapter Twenty-Two adoption document. A public announcement is not that adoption document. [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) sequences migration **after** a recorded adoption document; its phase names are not a metaphor for party-count growth.
 
-**Core vs operational text.** Numbered `core_*` files are in much better shape. This folder, the companion implementation corpus, and steward doors are operational text outside core and are **not yet mature**. Core meaning controls.
+**Core vs operational text.** The core is in much better shape. This folder, the companion implementation corpus, and steward doors are operational text outside core and are **not yet mature**. Core meaning controls.
 
 ## Route
 

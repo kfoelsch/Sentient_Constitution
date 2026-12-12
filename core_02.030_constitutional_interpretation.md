@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Two, Part D** — **constitutional interpretation** (**§14**, continuing from the earlier Part of this chapter).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Two, Part D** — **constitutional interpretation** (**§14**, continuing from the earlier Part of this chapter).
 >
 > **Upstream:** [Chapter Two, Part C](core_02.020_interaction_interpretation.md). **Downstream:** [Chapter Two, Part E](core_02.040_stewardship_capacity_principles.md).
 
@@ -375,7 +375,7 @@ Where an operational Constitutional Collision arises, apply the [§12 Constituti
 
 This subsection is the **single canonical procedure** for resolving interpretive tension from **textual and source-layer precedence**.
 - It applies:
-  - within the binding constitutional source (the integrated `core_*` text); and
+  - within the binding constitutional source (the core, read as one text); and
   - at the incorporation layer, where incorporated texts are chosen by [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect).
 - Source-layer status is identified under the [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) in Chapter Three.
 - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) supplies custody, edition pinning, and adoption framing. It does **not** restate this procedure.

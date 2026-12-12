@@ -37,7 +37,7 @@ Three boundaries prevent common misunderstandings:
 
 - **Authorization and participation:** authorization asks who may govern and on what terms; participation gives affected sentients voice inside systems that are already authorized; neither substitutes for the other.
 - **Separate standing tracks:** contribution and violation are measured separately; good conduct does not cancel verified harm.
-- **Source and adoption:** numbered `core_*` files are the binding source; incorporated adopted implementation text implements that source only within valid scope; reading or publishing the Constitution is not adoption.
+- **Source and adoption:** the core is the binding source; incorporated adopted implementation text implements that source only within valid scope; reading or publishing the Constitution is not adoption.
 
 Measurement turns those ideas into practical questions:
 
