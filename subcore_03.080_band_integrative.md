@@ -1259,7 +1259,10 @@ See **Anti-Segmentation Principle**.
     - **Which edition, and whose copy?** When someone claims to comply or to have adopted this Constitution, find out which edition of the Corpus is in force for them, and trace who has held the official copy, under the [Corpus and Authority Stack cluster](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack).
     - **Then:**
       - separate binding text that was validly incorporated from explanatory notes and process records; and
-      - apply the adoption conditions in Chapter Twenty-Two, the supremacy rules in Chapter Twenty-Three, and the incorporation and custody rules in [Chapter Twenty-Four](core_24.000_incorporation.md).
+      - apply the rules on:
+        - **adoption:** [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption);
+        - **supremacy:** [Chapter Twenty-Three §5 Supremacy Relative to Other Binding Norms](core_23.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms); and
+        - **incorporation and custody:** [Chapter Twenty-Four §3 Custody, Editions, and Operative Effect](core_24.000_incorporation.md#3-custody-editions-and-operative-effect).
 <a id="corpus-c"></a>
 - **What must hold**
   - **Primary failure:**
