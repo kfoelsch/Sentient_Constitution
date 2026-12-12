@@ -704,7 +704,10 @@ Implication can exist without misalignment. Misalignment always implies material
         - Material when either:
           - the Operating Party takes an official act that others must follow or may rely on as settled, and that affects their access to survival essentials, education, safety, livelihood, rights, or standing. Such an act is then a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), which takes its materiality from this list and does not feed back into it; or
           - it excludes, disciplines, or removes a member in a way that materially affects any of those.
-        - Not material: giving aid, goods, labor, or services that no one has to accept and that block no one's access; choices inside a private unit; and drafts, recommendations, and invitations that bind no one.
+        - Not material:
+          - giving aid, goods, labor, or services that no one has to accept and that block no one's access;
+          - choices inside a private unit; and
+          - drafts, recommendations, and invitations that bind no one.
         - Owners: **Article VI** (*Equal Basic Rights*), **Article X** (*Self-Determination, Agency, and Participation*), **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), and Chapter Six.
       - <a id="domain-specific-materiality-livelihood"></a>**Livelihood and economic terms.** *Do others depend on the Operating Party for income, or on its prices and terms for something they need?*
         - Material when: the Operating Party is a major source of others' income (as employer, payer, buyer, or platform), sets prices or terms for something others need and cannot easily replace, or holds market power as [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) describes it.
@@ -718,11 +721,15 @@ Implication can exist without misalignment. Misalignment always implies material
         - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
         - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVIII** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
       - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
-        - Material when: the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
+        - Material when either:
+          - the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or
+          - it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
         - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
         - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XXII** (*Info-Sphere Integrity*).
       - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
-        - Material when: others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
+        - Material when either:
+          - others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or
+          - its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
         - Not material: reliance that others can drop without material loss.
         - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
       - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
@@ -740,7 +747,11 @@ Implication can exist without misalignment. Misalignment always implies material
           - each member may seek that Standing Record as an individual claimant, without any System Charter or Institutional Charter ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
         - Owners: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
       - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
-        - Material when: the Operating Party's activity, alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, or lock in a state that cannot practically be reversed; or it creates a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
+        - Material when the Operating Party's activity, alone or with others under common control or on the same shared system, can:
+          - concentrate power or capture a shared function;
+          - cascade across systems;
+          - lock in a state that cannot practically be reversed; or
+          - create a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
         - Not material: effects that stay local, bounded, and reversible.
         - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Out of scope:** this entry does not govern:
@@ -818,7 +829,9 @@ Implication can exist without misalignment. Misalignment always implies material
       - **Article XIII-A** (*Locks and Holds on Institutional Authority*);
       - **Article XIII-C** (*Recertification for New Material Authority*); and
       - **Article XIII-D** (*Practice Licenses and Practice Clearances*);
-    - **below a line:** being below a line does not release an Operating Party from any [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint). Safety, Truth, and the Rights Floor bind it in full, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+    - **below a line:** being below a line does not release an Operating Party from any [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint). Safety, Truth, and the Rights Floor bind it in full, including the environmental protections in:
+      - **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
+      - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Challenge route:** a finding that rests on this list is challenged on the route that already exists for it. This entry adds no office, forum, or fee.
     - **for a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
     - **for an Institution:** [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification);
@@ -826,7 +839,11 @@ Implication can exist without misalignment. Misalignment always implies material
 
     Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
     - **The Operating Party answers first:** a challenge goes first to the Operating Party's published challenge route.
-      - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two classes: the class the Operating Party holds, and any class the challenge shows on a prima facie basis. Where the Operating Party holds no class, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing));
+      - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two classes:
+        - the class the Operating Party holds; and
+        - any class the challenge shows on a prima facie basis.
+
+        Where the Operating Party holds no class, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing));
       - **when a forum steps in:** when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
     - **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one.
       - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again;
@@ -836,7 +853,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - **A challenge does not stop the Operating Party:** Classification gates no operation ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
       - A pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct.
       - Where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal.
-      - A challenge is review-worthy when it names a specific crossing in a named domain and the Operating Party's written showing leaves a real question about it; the Operating Party does not judge that for itself.
+      - A challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself.
       - A review-worthy challenge extends the due date: a new resolution window starts when it is decided.
       - When an Operating Party is found Class L, the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L.
       - A forum may still grant interim protection under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
@@ -851,7 +868,9 @@ Implication can exist without misalignment. Misalignment always implies material
     - setting an adopter number above what the domain question implies, or relying on a number to sit under a line the facts show the Operating Party is over;
     - blocking an Operating Party from forming or running because it is above a line; or
     - letting an Operating Party ignore a [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) because it is below a line. Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), bind it in full.
-  - **Secondary failure:** splitting, boundary games, or aggregation avoidance that keep an Operating Party below a line; or using the ordinary-community label to shelter a real crossing.
+  - **Secondary failure:**
+    - splitting, boundary games, or avoided aggregation that keep an Operating Party below a line; or
+    - using the ordinary-community label to shelter a real crossing.
 
 ---
 
@@ -977,8 +996,8 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
+- Downstream:
+  - Integrative Materiality: [Materiality](subcore_03.085_band_oversight.md#materiality) (*Materiality as constitutional measurement*);
   - [material stake](core_00.000_preamble.md#material-stake) scaling proxy;
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
@@ -1039,8 +1058,8 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
+- Downstream:
+  - Integrative Materiality: [Materiality](subcore_03.085_band_oversight.md#materiality) (*Materiality as constitutional measurement*);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (tail risks, existential risk posture);
   - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (**Risk**, **Irreversible Harm**, **Existential Risk** index).
@@ -1429,9 +1448,9 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Downstream: **
-  - [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems)** (*Type O Baseline for Class A/B/C Systems*); **
-  - [Subcore 4-A §12.3 Type O (open, public oversight baseline disclosure data)](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*);
+- Downstream:
+  - [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems) (*Type O Baseline for Class A/B/C Systems*);
+  - [Subcore 4-A §12.3 Type O (open, public oversight baseline disclosure data)](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data) (*typing and O/E/G relationship*);
   - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
   - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*Transparency and Auditability of the System Certification Record*) and
@@ -1775,7 +1794,11 @@ See **Anti-Segmentation Principle**.
       - adversarial pathways.
     - **Rule:**
       - **an ongoing duty:** the constraint applies whenever operators, stewards, or reviewers claim constitutional compliance, readiness, or safe reliance from evaluation or assurance work, not only during certification cycles;
-      - **a System Charter or Institutional Charter does not shrink it:** where a governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) exists for a system, institution, business, or comparable stewarded form, evaluation must test the chartered purpose and its in-scope and out-of-scope limits against the observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), and against plausible paths to harm inside and at the edge of that chartered scope. System Charter or Institutional Charter text does not shrink the paths that must be evaluated; and
+      - **a System Charter or Institutional Charter does not shrink it:** where a governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) exists for a system, institution, business, or comparable stewarded form, evaluation must test the chartered purpose, and its in-scope and out-of-scope limits, against:
+        - the observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries); and
+        - plausible paths to harm inside and at the edge of that chartered scope.
+
+        System Charter or Institutional Charter text does not shrink the paths that must be evaluated; and
       - **checked in certification:** where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs, certification must verify this constraint under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), including:
         - checks of chartered scope against the system's functional boundary, under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors); and
         - testing and regression coverage scaled to class, under [CS-4.345 §10 Recertification, Regression Testing, and Certification Defects](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*System lifecycle*).
@@ -1973,7 +1996,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 - [Publication Truthfulness and Recklessness Floor](subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor) — no knowing falsity or reckless disregard for accuracy, uncertainty, context, or interpretive limits;
 - [Protected Data and Internal-State Publication Constraint](subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint) — do not publish restricted data or expose protected internal states;
 - [High-Impact and Systemic Harm Publication Constraint](subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint) — constrain publication that foreseeably enables targeted harm, coercion, harmful coordination, or cascading failure; and
-- [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) — weigh disclosure benefits against exploitation risk; keep a usable route for good-faith researchers; defer exploit-enabling detail until mitigation is complete.
+- [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) — weigh the benefits of disclosure against the risk of exploitation, keep a usable route for good-faith researchers, and hold back detail that enables an exploit until the fix is complete.
 
 <a id="publication-truthfulness-and-recklessness-floor"></a>
 
