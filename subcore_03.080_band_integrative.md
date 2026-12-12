@@ -247,7 +247,7 @@ A constitution with many parts can be played off against itself: one rule cited 
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** treating a founding question as a high-impact weighted choice under the [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules, so that sentients lose their equal voice in setting up governing authority.
+  - **Primary failure:** deciding a founding question, such as who governs or on what lasting terms, by a vote weighted by how much each stakeholder is affected, instead of by an equal vote for every entitled sentient. Weighted votes belong to ordinary decisions inside already-authorized systems, under the [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules; using them for a founding question takes away the equal voice every entitled sentient has there.
   - **Secondary failure:** building weighting by impact into the design of a legitimacy mechanism, so that the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
     - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Twenty §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen finding of anti-constitutional misconduct, until full restitution is made; or
@@ -348,7 +348,11 @@ A constitution with many parts can be played off against itself: one rule cited 
       - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
     - **Rule:**
-      - **what reward may track:** contribution, development burden, and disclosure; under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application), it may also track [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) and [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
+      - **what reward may track:**
+        - the contribution itself, the burden of developing it, and how fully it is disclosed; and
+        - under [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application), gains in:
+          - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity); and
+          - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
       - **no reward for friction:** [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) guards against rewarding busywork, warehousing, or enclosure friction that serves no constitutional purpose;
       - **exclusion only when narrow:** reward may include temporary exclusion only when that exclusion is narrow, time-bounded, reviewable, and justified; and
       - **credit outlasts exclusion:** attribution is not exclusion; credit and source history may persist after any exclusion ends.
@@ -611,7 +615,10 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a collision resolution can be understood, contested, and independently reconstructed.
 
     **Primary assessment:** For each material Constitutional Collision resolution, check:
-    - that all five required elements are present, with non-action among the alternatives and review triggers set;
+    - that the Collision Record holds every element listed under **Covers** above:
+      - **the basis:** the rule that applied, the facts that triggered it, and the evidence, with how uncertainty was handled;
+      - **the choice:** the alternatives considered, with doing nothing among them, the reasons each was rejected, and why the chosen option was selected; and
+      - **what comes next:** what will trigger a review, with those triggers actually set;
     - that evidence and uncertainty treatment scale with expected harm severity, irreversibility, dependency concentration, and uncertainty;
     - that the Constitutional Collision Record links to the Act Record of the resolving act and resolves to the same act; and
     - that an affected party or independent reviewer with lawful access can reconstruct the decision from the official record path, without relying on the decider's later account.
