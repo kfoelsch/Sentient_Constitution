@@ -913,7 +913,11 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - **In scope:**
     - **Covers:** incentive structures acting on stewards, operators, or the parts of a system, such as reward paths, targets, and governance signals, that predictably shape behavior through delayed and combined effects.
     - **Rule:** those incentives stay aligned, over time and not only in the short term, with Safety, Truth, Trust, and Meaningful Agency.
-  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Trust](subcore_03.075_band_continuity.md#trust), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — constitutive alignment targets. Incentive structures must align with these bounds and with systemic stability conducive to justified [Trust](subcore_03.075_band_continuity.md#trust).
+  - **Depends on:** the four terms incentives must stay aligned with, each defined in its own entry:
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
+    - [Trust](subcore_03.075_band_continuity.md#trust), including the stability of the wider system that lets sentients trust it with good reason; and
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
   - **Out of scope:** short-term, local tuning of rewards that does not push delayed or combined behavior against Safety, Truth, Trust, or Meaningful Agency.
   - **Read with:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where scores or metrics can mask real outcomes against those bounds — owned on the [Incentive Alignment](#incentive-alignment) tertiary layer.
 - **How to measure and assess**
