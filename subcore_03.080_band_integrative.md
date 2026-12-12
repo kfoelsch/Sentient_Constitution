@@ -845,18 +845,18 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
 <br>
 
-*In plain terms: rewards, targets, and governance signals must push agents and systems toward real constitutional outcomes — not toward proxies, loopholes, or capture.*
+*In plain terms: rewards, targets, and governance signals must push stewards and systems toward real constitutional outcomes — not toward proxies, loopholes, or capture.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** incentive structures acting on agents, operators, or the parts of a system. This is the Accountability measurement family's main home for checking that incentives stay aligned and proxies stay honest. It includes:
+    - **Covers:** incentive structures acting on stewards, operators, or the parts of a system. This is the Accountability measurement family's main home for checking that incentives stay aligned and proxies stay honest. It includes:
       - reward paths;
       - targets;
       - governance signals; and
       - other mechanisms that work the same way.
     - **Rule:** incentives must push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture. The full system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-Two and incorporated through [Chapter Twenty-Four](core_24.000_incorporation.md); this entry links compliance findings to them and does not restate them.
     - **Not a defense:** meeting a proxy score or compliance indicator while the incentives still undermine constitutional outcomes.
-  - **Out of scope:** ordinary pay or targets that do not predictably shape how agents, operators, or system parts behave.
+  - **Out of scope:** ordinary pay or targets that do not predictably shape how stewards, operators, or system parts behave.
 <a id="incentive-alignment-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether payoffs, targets, and governance signals still push toward real constitutional outcomes — not toward proxy scores, loopholes, or capture. This is the measurement form of the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](core_00.000_preamble.md#what-systems-reward)).
@@ -911,7 +911,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
 - **What it is**
   - **In scope:**
-    - **Covers:** incentive structures acting on agents, operators, or the parts of a system, such as reward paths, targets, and governance signals, that predictably shape behavior through delayed and combined effects.
+    - **Covers:** incentive structures acting on stewards, operators, or the parts of a system, such as reward paths, targets, and governance signals, that predictably shape behavior through delayed and combined effects.
     - **Rule:** those incentives stay aligned, over time and not only in the short term, with Safety, Truth, Trust, and Meaningful Agency.
   - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Trust](subcore_03.075_band_continuity.md#trust), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — constitutive alignment targets. Incentive structures must align with these bounds and with systemic stability conducive to justified [Trust](subcore_03.075_band_continuity.md#trust).
   - **Out of scope:** short-term, local tuning of rewards that does not push delayed or combined behavior against Safety, Truth, Trust, or Meaningful Agency.
