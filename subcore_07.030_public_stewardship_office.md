@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).

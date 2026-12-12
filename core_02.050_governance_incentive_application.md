@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Two, Part F** — **governance under stewardship discipline**, **systemic evaluation**, **incentive alignment and system capture**, and **integrated application** (**§17–§20**, continuing from the earlier Part of this chapter).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Two, Part F** — **governance under stewardship discipline**, **systemic evaluation**, **incentive alignment and system capture**, and **integrated application** (**§17–§20**, continuing from the earlier Part of this chapter).
 >
 > **Upstream:** [Chapter Two, Part E](core_02.040_stewardship_capacity_principles.md). **Downstream:** [Subcore 3-A](subcore_03.010_definition_structure.md).
 

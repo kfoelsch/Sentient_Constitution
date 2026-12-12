@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 20-B §3](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) (*Disclosure Register and Protected-Identity Route*); [Subcore 20-D §6](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) (*Lot Drawn from an Elected Pool*); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.

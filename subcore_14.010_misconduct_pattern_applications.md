@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files and subcores read as one text. It contains **Subcore 14-A** — named pattern applications and criteria routing for recurring anti-constitutional misconduct patterns. **Chapter Fourteen** — anti-constitutional-misconduct designation (ACMD) decision framework, criteria set, designation attachment, and due-process safeguards — is in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 14-A** — named pattern applications and criteria routing for recurring anti-constitutional misconduct patterns. **Chapter Fourteen** — anti-constitutional-misconduct designation (ACMD) decision framework, criteria set, designation attachment, and due-process safeguards — is in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 >
 > - **Constitutional owner (joint with Chapter Fourteen):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Subcore 14-A routes named patterns into Chapter Fourteen §§5–7; it does **not** add designation criteria or Chapter Ten lock types.
 > - **Anti-relocation rule:** Subcore 14-A does not restate Chapter Fourteen ACMD criteria, attachment rules, or due-process safeguards. Operational forum, systems, and institutional mechanics remain in their owner chapters.

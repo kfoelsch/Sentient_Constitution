@@ -1,6 +1,6 @@
 # Everyday questions
 
-**Status:** Process / handbook support — **not** binding constitutional or incorporated text. This page **cannot narrow core**. If this page and a numbered `core_*` file disagree, the `core_*` file wins.  
+**Status:** Process / handbook support — **not** binding constitutional or incorporated text. This page **cannot narrow core**. If this page and the core disagree, the core wins.  
 **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../README.md)).  
 **Job:** Ten questions people actually ask. Each answer ends at a real home. This page is not a second morals stack.
 
@@ -39,7 +39,7 @@ See: [G01 — Challenge, review, and being made whole](adoption/easy_entry/G01_c
 
 ### 6. Why are there so many files?
 
-Numbered `core_*` files are the binding source. Companions spell out how to carry out what those files already require; they may not shrink those duties. Maps and briefs point; they are not a second constitution.
+The core is the binding source. Companions spell out how to carry out what those files already require; they may not shrink those duties. Maps and briefs point; they are not a second constitution.
 
 See: [README — What counts as the Constitution](../README.md#binding-vs-support); [Chapter One §11 Adopted Implementation Corpus](../core_01.000_constitutional_map.md#11-adopted-implementation-corpus).
 

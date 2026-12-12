@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Two, Part B** — the **Continuity Aim** (shared-system capacity, resilience, and market structure) (**§8–§11**, continuing from the earlier Part of this chapter).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Two, Part B** — the **Continuity Aim** (shared-system capacity, resilience, and market structure) (**§8–§11**, continuing from the earlier Part of this chapter).
 >
 > **Upstream:** [Chapter Two, Part A](core_02.000_values_principles.md). **Downstream:** [Chapter Two, Part C](core_02.020_interaction_interpretation.md).
 

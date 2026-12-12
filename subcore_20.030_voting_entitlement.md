@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. It is **Subcore 20-C**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §6.1 (*Entitlement and Eligibility*), and on 2026-11-22 the rest of the full text of §6.1 moved here, leaving one line for each guarantee in the chapter.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-C**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §6.1 (*Entitlement and Eligibility*), and on 2026-11-22 the rest of the full text of §6.1 moved here, leaving one line for each guarantee in the chapter.
 >
 > **Upstream:** [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and [Chapter Sixteen](core_16.000_forum.md) for restitution findings and the reviewable official record.

@@ -6,7 +6,7 @@
 
 ## Doors
 
-Open these first. They point; they do not replace the numbered `core_*` files.
+Open these first. They point; they do not replace the core.
 
 - [README.md](../README.md) — how to read the Constitution, and common lookups
 - [Chapter One §8 Key Practical Process Pipelines](../core_01.000_constitutional_map.md#8-key-practical-process-pipelines) — what each chapter in this chain owns and produces

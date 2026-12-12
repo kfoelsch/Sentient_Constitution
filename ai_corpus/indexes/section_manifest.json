@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-12T01:42:13+00:00",
+  "generated_at": "2026-12-12T12:24:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 191,
@@ -1360,12 +1360,12 @@
       ]
     },
     "subcore_03.080_band_integrative.md": {
-      "total_lines": 1436,
+      "total_lines": 1477,
       "sections": [
-        {"header":"SUBCORE 3-M: INTEGRATIVE DEFINITIONS","level":1,"line_start":3,"line_end":1436,"anchor":"#subcore-3-m-integrative-definitions"},
+        {"header":"SUBCORE 3-M: INTEGRATIVE DEFINITIONS","level":1,"line_start":3,"line_end":1477,"anchor":"#subcore-3-m-integrative-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":27,"line_end":44,"anchor":null},
         {"header":"2. Why These Integrative Terms Are Defined","level":3,"line_start":45,"line_end":73,"anchor":null},
-        {"header":"Integrative: Independent Terms","level":3,"line_start":74,"line_end":772,"anchor":"#non-compliance"},
+        {"header":"Integrative: Independent Terms","level":3,"line_start":74,"line_end":778,"anchor":"#non-compliance"},
         {"header":"Non-Compliance","level":4,"line_start":78,"line_end":135,"anchor":null},
         {"header":"Constitutional Contract Layer","level":4,"line_start":136,"line_end":200,"anchor":"#constitutional-contract-layer"},
         {"header":"Foundational Constitutional Choice","level":4,"line_start":201,"line_end":259,"anchor":"#foundational-constitutional-choice"},
@@ -1375,23 +1375,23 @@
         {"header":"No-Bypass","level":4,"line_start":454,"line_end":505,"anchor":"#no-bypass"},
         {"header":"Constitutional Collision","level":4,"line_start":506,"line_end":568,"anchor":"#constitutional-collision"},
         {"header":"Constitutional Collision Record","level":4,"line_start":569,"line_end":635,"anchor":"#constitutional-collision-record"},
-        {"header":"Derived Information","level":4,"line_start":636,"line_end":687,"anchor":"#derived-information"},
-        {"header":"Abstract Strictness","level":4,"line_start":688,"line_end":729,"anchor":"#abstract-strictness"},
-        {"header":"Fullest Protective Effect","level":4,"line_start":730,"line_end":772,"anchor":"#fullest-protective-effect"},
-        {"header":"Integrative: Semi-Independent Terms","level":3,"line_start":773,"line_end":1133,"anchor":"#fullest-protective-effect-c"},
-        {"header":"Incentive Alignment, Proxy Integrity, and Contingent Settlement","level":4,"line_start":778,"line_end":1133,"anchor":"#incentive-alignment-proxy-integrity-and-contingent-settlement"},
-        {"header":"Incentive Alignment","level":5,"line_start":803,"line_end":891,"anchor":"#incentive-alignment"},
-        {"header":"Incentive Alignment — Baseline Constitutional Alignment","level":5,"line_start":892,"line_end":923,"anchor":"#incentive-alignment-baseline-constitutional-alignment"},
-        {"header":"Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation","level":5,"line_start":924,"line_end":959,"anchor":"#incentive-alignment-strategic-scaled-and-adversarial-evaluation"},
-        {"header":"Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets","level":5,"line_start":960,"line_end":1010,"anchor":"#incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets"},
-        {"header":"Misalignment Detection","level":5,"line_start":1011,"line_end":1055,"anchor":"#misalignment-detection"},
-        {"header":"Open Systems, Data, and Auditing","level":5,"line_start":1056,"line_end":1098,"anchor":"#open-systems-data-and-auditing"},
-        {"header":"Misaligned Reward Correction","level":5,"line_start":1099,"line_end":1133,"anchor":"#misaligned-reward-correction"},
-        {"header":"Integrative: Dependent Clusters","level":3,"line_start":1134,"line_end":1436,"anchor":"#misaligned-reward-correction-c"},
-        {"header":"Def.I1 Corpus and Authority Stack","level":4,"line_start":1139,"line_end":1436,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
-        {"header":"Corpus","level":5,"line_start":1195,"line_end":1251,"anchor":"#corpus"},
-        {"header":"Authority Stack and Internal Hierarchy","level":5,"line_start":1252,"line_end":1363,"anchor":"#authority-stack"},
-        {"header":"Constitutional Constraint","level":5,"line_start":1364,"line_end":1436,"anchor":"#constitutional-constraint"}
+        {"header":"Derived Information","level":4,"line_start":636,"line_end":693,"anchor":"#derived-information"},
+        {"header":"Abstract Strictness","level":4,"line_start":694,"line_end":735,"anchor":"#abstract-strictness"},
+        {"header":"Fullest Protective Effect","level":4,"line_start":736,"line_end":778,"anchor":"#fullest-protective-effect"},
+        {"header":"Integrative: Semi-Independent Terms","level":3,"line_start":779,"line_end":1151,"anchor":"#fullest-protective-effect-c"},
+        {"header":"Incentive Alignment, Proxy Integrity, and Contingent Settlement","level":4,"line_start":784,"line_end":1151,"anchor":"#incentive-alignment-proxy-integrity-and-contingent-settlement"},
+        {"header":"Incentive Alignment","level":5,"line_start":809,"line_end":897,"anchor":"#incentive-alignment"},
+        {"header":"Incentive Alignment — Baseline Constitutional Alignment","level":5,"line_start":898,"line_end":933,"anchor":"#incentive-alignment-baseline-constitutional-alignment"},
+        {"header":"Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation","level":5,"line_start":934,"line_end":969,"anchor":"#incentive-alignment-strategic-scaled-and-adversarial-evaluation"},
+        {"header":"Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets","level":5,"line_start":970,"line_end":1028,"anchor":"#incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets"},
+        {"header":"Misalignment Detection","level":5,"line_start":1029,"line_end":1073,"anchor":"#misalignment-detection"},
+        {"header":"Open Systems, Data, and Auditing","level":5,"line_start":1074,"line_end":1116,"anchor":"#open-systems-data-and-auditing"},
+        {"header":"Misaligned Reward Correction","level":5,"line_start":1117,"line_end":1151,"anchor":"#misaligned-reward-correction"},
+        {"header":"Integrative: Dependent Clusters","level":3,"line_start":1152,"line_end":1477,"anchor":"#misaligned-reward-correction-c"},
+        {"header":"Def.I1 Corpus and Authority Stack","level":4,"line_start":1157,"line_end":1477,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
+        {"header":"Corpus","level":5,"line_start":1213,"line_end":1275,"anchor":"#corpus"},
+        {"header":"Authority Stack and Internal Hierarchy","level":5,"line_start":1276,"line_end":1400,"anchor":"#authority-stack"},
+        {"header":"Constitutional Constraint","level":5,"line_start":1401,"line_end":1477,"anchor":"#constitutional-constraint"}
       ]
     },
     "subcore_03.085_band_oversight.md": {

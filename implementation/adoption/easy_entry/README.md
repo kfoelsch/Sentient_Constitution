@@ -3,11 +3,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This page is a **reader handbook**. These briefs are **not** the Constitution itself and **cannot change** numbered `core_*` files. They do not add duties, new legal types, or a second morals stack that sorts readers into types. Reading a brief is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption), not bringing it into a body's own rules ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)), and not an official record of verified help or harm.
+> This page is a **reader handbook**. These briefs are **not** the Constitution itself and **cannot change** the core. They do not add duties, new legal types, or a second morals stack that sorts readers into types. Reading a brief is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption), not bringing it into a body's own rules ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)), and not an official record of verified help or harm.
 >
 > **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../../../README.md)). This corpus is **pre-release**. Pin the current edition; do not treat heading ids as frozen across later cuts.
 >
-> **Pre-release.** Does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). Core text controls: if a brief and a numbered `core_*` file disagree, the `core_*` file wins.
+> **Pre-release.** Does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). Core text controls: if a brief and the core disagree, the core wins.
 >
 > Public door: [`../../../README.md`](../../../README.md). Using or adopting it: [`../../../START_HERE.md`](../../../START_HERE.md). Fit map: [`../FIT_SITUATIONS.md`](../FIT_SITUATIONS.md). Lived-situation sitting (separate; sitters do not use these briefs as an answer key): [`../../../evaluation/lived_situations/`](../../../evaluation/lived_situations).
 
@@ -147,7 +147,7 @@ Each brief opens with a thesis headline, then three figures. The figures are app
 <a id="do-not-use-in-these-briefs"></a>
 ## Do not use in these briefs
 
-These pages are for a first-time reader. Keep house terms out of the body. Official names may appear **inside markdown links**. Keep **Sentient Constitution** and **Rights Floor** as names. Do not apply this table to numbered `core_*` files.
+These pages are for a first-time reader. Keep house terms out of the body. Official names may appear **inside markdown links**. Keep **Sentient Constitution** and **Rights Floor** as names. Do not apply this table to the core.
 
 | Do not use | Use instead |
 |---|---|

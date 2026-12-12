@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Twenty-Two**: amendment, ratification, and procedural validity (Procedural Tests 2–4). **Chapter Twenty-One** is in [`core_21.000_non_regression.md`](core_21.000_non_regression.md). **Chapter Twenty-Three** is in [`core_23.000_expansion_supremacy.md`](core_23.000_expansion_supremacy.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-Two**: amendment, ratification, and procedural validity (Procedural Tests 2–4). **Chapter Twenty-One** is in [`core_21.000_non_regression.md`](core_21.000_non_regression.md). **Chapter Twenty-Three** is in [`core_23.000_expansion_supremacy.md`](core_23.000_expansion_supremacy.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
@@ -135,7 +135,7 @@ This section sets what the procedure covers (§3.1 *Scope of the Procedure*), ho
 
 This procedure amends every tier of this Constitution and its [Corpus](subcore_03.080_band_integrative.md#corpus):
 
-- **Core files:** a change to a numbered `core_*` file is an amendment of this Constitution.
+- **Core files:** a change to the core is an amendment of this Constitution.
 - **Subcore files:** a change to a [subcore](subcore_03.080_band_integrative.md#subcore) file is an amendment of this Constitution.
 - **Implementation text:** an implementation text file listed in the Corpus is amended by the same procedure.
 

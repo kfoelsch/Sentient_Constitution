@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Two, Part C** (§§12–13: Constitutional Collision Resolution Process and prohibition on absolute override) — the part that keeps the Constitutional Tetrad intact when principles collide and when the Constitution is read.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Two, Part C** (§§12–13: Constitutional Collision Resolution Process and prohibition on absolute override) — the part that keeps the Constitutional Tetrad intact when principles collide and when the Constitution is read.
 >
 > **Upstream:** [core_02.010_values_principles_continuity_aim.md](core_02.010_values_principles_continuity_aim.md) (Chapter Two, Part B — §§8–11, the Continuity aim)
 > **Next:** [core_02.030_constitutional_interpretation.md](core_02.030_constitutional_interpretation.md) (Chapter Two, Part D — §14 Constitutional Interpretation).

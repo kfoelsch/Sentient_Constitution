@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the other numbered `core_*` files read as one text. It contains **Chapter Two, Part A** (§§1–7: purpose and role, and the Flourishing aim developed through wellbeing, Safety, Truth, Trust, and Freedom).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Two, Part A** (§§1–7: purpose and role, and the Flourishing aim developed through wellbeing, Safety, Truth, Trust, and Freedom).
 >
 > **Upstream:** [core_00.000_preamble.md](core_00.000_preamble.md)
 > **Next:** [core_02.010_values_principles_continuity_aim.md](core_02.010_values_principles_continuity_aim.md) (Chapter Two, Part B — §§8–11, the Continuity aim).
