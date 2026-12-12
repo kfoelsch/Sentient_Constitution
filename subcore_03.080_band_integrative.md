@@ -106,7 +106,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - **constitutional misalignment** at the stewardship and incentive layer (Chapter Two §19 (*Incentive Alignment and System Capture*));
     - [Residual Risk / Misalignment](subcore_03.075_band_continuity.md#residual-risk--misalignment) as a bounded risk state after mitigation;
     - system alignment certification status under Chapter Eight; and
-    - Subcore 10-D violation-axis slot labels (those classify verified violation findings and do not redefine whether a definition is met).
+    - how serious a verified violation is, which [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) rates on its Violation Axis. That rating comes after a finding of non-compliance and does not decide it.
 <a id="non-compliance-a"></a>
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality — [Materiality](subcore_03.085_band_oversight.md#materiality) scales duty intensity under [material stake](core_00.000_preamble.md#material-stake); not a separate measurement category.
