@@ -1197,10 +1197,10 @@ When any of those questions is in play, read the cluster members together rather
 
 [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) lives in this section as a supporting definition read with the cluster; it is not an additional joint-invocation member unless independently required. The positive owner register of which chapter owns which substantive domain lives in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11). Owner non-relocation and supremacy effect are stated under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy). Practical enforceability of binding claims routes under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer).
 
-**Anti-bypass.** Compartments: labeling, process-artifact, edition-display, and interpretive-gloss. Separating them is non-compliant where it:
+**Anti-bypass.** A question about which text binds may not be broken into separate pieces so that no one answers it as a whole. The pieces include how a text is labeled, what a process record says, which edition is displayed, and how an explanatory note reads it. Breaking the question up this way is non-compliant where it:
 
-- treats non-binding material as operative corpus; or
-- inverts supremacy ordering without a valid adoption path.
+- treats material that does not bind as if it were binding constitutional text; or
+- puts a lower source above a higher one when no valid adoption has changed their order.
 
 See **Anti-Segmentation Principle**.
 
