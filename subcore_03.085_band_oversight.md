@@ -543,7 +543,12 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - **principles:** [material stake](core_00.000_preamble.md#material-stake), which this definition scales. Chapter Two uses this definition in its O/M/A/C widgets for **Safety** (**Chapter Two §14.1**), **Truth** (**Chapter Two §14.2**), **Trust** (**§12**), the **§12** stewardship and openness passages, **§13.1**, **§13.2**, and **Chapter Two §12.3.2**;
+  - **principles:** [material stake](core_00.000_preamble.md#material-stake), which this definition scales;
+  - **where Chapter Two uses it** in its O/M/A/C widgets:
+    - [Chapter Two §4 Safety (Harm Constraint)](core_02.000_values_principles.md#4-safety-harm-constraint);
+    - [Chapter Two §5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+    - [Chapter Two §6 Trust and Trustworthiness (Coordination Integrity)](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity); and
+    - the **§12** stewardship and openness passages, **§13.1**, **§13.2**, and **Chapter Two §12.3.2**;
   - **main home in systems evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
