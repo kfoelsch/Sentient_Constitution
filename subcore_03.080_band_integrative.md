@@ -1460,7 +1460,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:** It is non-compliant to:
     - **blur which constraint applies:**
       - invoke "constraints" generically to hide which kind applies or which owner layer supplies it;
-      - treat a kind label as a substitute for the specific O/M/A/C entry, Rights-Floor article, or owner-layer rule that governs the decision;
+      - name only the kind of constraint (for example, "this is an evaluation constraint") instead of citing the specific rule that governs the decision: the O/M/A/C entry, the Rights Floor article, or the owner-layer rule;
       - treat a paperwork-only violation (or bounded residual risk after mitigation that is not itself constraint degradation) as if it answered whether Safety, Truth, or another binding requirement was materially degraded;
     - **put a lower kind above a higher one:**
       - use a lower kind, including operational, implementation, source-layer, emergency, Adoption Transition, confidentiality, security, or feasibility constraints, to narrow a higher kind, including:
