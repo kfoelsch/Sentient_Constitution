@@ -1004,7 +1004,10 @@ The short form for **Constitutional Collision Record** in this Constitution is *
       - **fair settlement:** keep the settling of outcomes fair and independent, use more than one source where feasible, and keep dispute paths open to challenge; and
       - **evidence, not odds:** treat prices and odds as market signals only, not by themselves as proof of truth or compliance, and use the same evidence standards as other high-impact decisions; and
     - **limits on exposure and misuse:** limit how much concentration, leverage, and exposure any actor can take on, scaled to how vulnerable sentients and the wider system are, and check for misuse under coordination and at high scale.
-  - **Secondary measure:** [Risk](subcore_03.075_band_continuity.md#risk), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) — integrity overlays that can defeat contingent-settlement alignment even when the [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) design controls look satisfied.
+  - **Secondary measure:** three further checks on fair play. Any of them can show that settlement is still misaligned, even when the design controls in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) look satisfied:
+    - [Risk](subcore_03.075_band_continuity.md#risk);
+    - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways); and
+    - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage).
 
     **Secondary assessment:** When checking the primary measure, ask whether these overlays still show misalignment:
     - outcome-manipulation [Risk](subcore_03.075_band_continuity.md#risk);
@@ -1013,7 +1016,10 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when settlement structures within [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim), [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance), or [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market):
-    - predictably reward unlawful harm, corrupt advantage drawn from non-public power, or material distortion of fiduciary or public decisions, without proportionate mitigation; or
+    - predictably reward any of these, without proportionate mitigation:
+      - unlawful harm;
+      - corrupt advantage drawn from non-public power; or
+      - material distortion of fiduciary or public decisions; or
     - treat settlement prices or odds alone as proof of what is true or of whether a rule was met.
 
 ---
