@@ -1420,8 +1420,12 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** a binding limit, condition, or discipline imposed by this Constitution that determines whether a constitutional claim, system action, governance act, limitation, disclosure practice, evaluation, implementation practice, or source-layer claim is valid.
     - **Rule:**
-      - **binds everyone:** Constitutional Constraints bind every system, institution, and other body, at every class and in every context, including Class P and sandboxed scope;
-      - **class sets the form, never whether a constraint applies:** class scales the intensity, form, and machinery that carry a constraint (evaluation depth, record form, review cadence, whether a System Charter or Institutional Charter is published) and never whether a constraint applies; and
+      - **binds everyone:** Constitutional Constraints bind every system, institution, and other body, at every system class and institution class and in every context, including Class P and sandboxed use;
+      - **class sets the form, never whether a constraint applies:** a system's class under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), or an institution's class under [Subcore 9-A — Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items), never decides whether a constraint applies. It only scales how intensely the constraint is carried out, and in what form, such as:
+        - how deep the evaluation goes;
+        - what form its official records take;
+        - how often reviews happen; and
+        - whether a System Charter or Institutional Charter is published; and
       - **higher kinds control lower kinds:** a lower kind may not narrow, redefine, or displace a higher kind within its valid scope. This entry classifies and routes kinds; owner-layer obligations remain on their canonical homes. The **kinds**, ordered from highest controlling force to lowest, are:
         1. **Non-negotiable principle constraints** — [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) as Chapter Two's non-negotiable boundaries.
         2. **Rights-Floor constraints** — Chapter Four minimums and non-contraction rules that prevent implementation, process, governance, emergency, Adoption Transition, or private-ordering frames from narrowing protected Rights Floors.

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-12T11:23:06+00:00",
+  "generated_at": "2026-12-12T12:24:31+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -655,7 +655,7 @@
     {"term":"Constitutional Collision","file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-collision","line_start":506,"line_end":568},
     {"term":"Constitutional Collision Record","file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-collision-record","line_start":569,"line_end":635},
     {"term":"Constitutional Community","file":"subcore_03.090_band_participation.md","anchor":"#constitutional-community","line_start":139,"line_end":167},
-    {"term":"Constitutional Constraint","file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-constraint","line_start":1401,"line_end":1473},
+    {"term":"Constitutional Constraint","file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-constraint","line_start":1401,"line_end":1477},
     {"term":"Constitutional Contract Layer","file":"subcore_03.080_band_integrative.md","anchor":"#constitutional-contract-layer","line_start":136,"line_end":200},
     {"term":"Constitutional Efficiency","file":"subcore_03.075_band_continuity.md","anchor":"#constitutional-efficiency","line_start":2969,"line_end":3052},
     {"term":"Constitutional Emergency and Contingency","file":"subcore_03.075_band_continuity.md","anchor":"#constitutional-emergency-and-contingency","line_start":3804,"line_end":3858},
