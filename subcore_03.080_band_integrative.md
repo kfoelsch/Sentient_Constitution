@@ -1314,7 +1314,12 @@ See **Anti-Segmentation Principle**.
         - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
 
     - **Rule:** how each of the two rules works:
-      - **Authority Stack:** the ordered framework of sources of authority. It decides which source layer is speaking, and whether that layer is binding, incorporated, or support only, for reading this Constitution, for the effect of adoption, and for the status of each layer;
+      - **Authority Stack:** the three source layers, in order of authority. For any text someone relies on, it decides which of the three layers the text belongs to, and so whether it:
+        - binds as constitutional text;
+        - binds only as incorporated implementation text, within what was validly adopted; or
+        - is support material that does not bind.
+
+        That answer governs how the text is read, what effect adoption gives it, and what status it has;
       - **Internal Hierarchy:** the last-resort ordering rule. It applies only when, after integrated reading under [Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), a real conflict still remains inside the binding constitutional text. Within that text:
         - Chapter Two principles govern high-level constitutional direction;
         - article-level obligations and Rights Floors govern specific operative requirements;
