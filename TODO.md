@@ -39,6 +39,19 @@
 - [ ] Write the corpus-institutions files that the Public Policy Office (Subcore 7-B) and Public Stewardship Office (Subcore 7-C) point to for their templates, including the form of the strategic-development list (carried 2026-11-24 from the closed core-reorganization item, 974th move).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
+### Everyday reader improvements
+
+Quick editorial tasks from December 12, 2026. See the [draft plan for everyday life and adoption](project/plans/everyday_life_and_adoption_2026-12-12.md) for the examples and trials.
+
+- [ ] Put [help finding a challenge route](implementation/adoption/easy_entry/E15_cannot_find_the_door.md) in the opening [README](README.md) navigation, visible without expanding Quick Find. Keep the adoption caveat clear.
+- [ ] Add a five-minute reading path and time it with a new reader.
+- [ ] Explain which rights nobody has to earn, linking to [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
+- [ ] Expand the [FAQ](implementation/FAQ.md) on social credit and on living without a Standing Record. Answer each question separately.
+- [ ] Explain in the FAQ how someone can oppose the Constitution and seek peaceful replacement, and who reviews the overseers.
+- [ ] Answer the FAQ question about bureaucracy with the existing safeguards, actual costs where known, and what remains untested.
+- [ ] Give the two E19 guides distinct identifiers in the [reader roster](implementation/adoption/easy_entry/README.md) and update references to both.
+- [ ] Correct subject agreement in the [forum routing paragraph](subcore_16.010_forum_intake_default_venue.md#4-routing-sequence-at-filing) to “Chapter Ten tells” and “It does.”
+
 ### Process, system, and institution — potential follow-ups
 
 These remain optional planning questions, not decisions. The prior notes are in [TODO_SNAPSHOT_2026-10-21.md](archive/TODO_SNAPSHOT_2026-10-21.md); the crosswalk has since been reconciled to current headings.
