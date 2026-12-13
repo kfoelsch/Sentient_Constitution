@@ -29,7 +29,7 @@
 **Subcore scope:**
 
 - **Safety reports and statistics:**
-  - The office collects incident, injury, near-miss, and outcome reports across the fields listed below (§4 *Collecting Safety Data*).
+  - The office collects incident, injury, near-miss, and outcome reports across the fields that §4 (*Collecting Safety Data*) names.
   - The office runs a public incident-reporting route open to any sentient, with protection for those who report (§5 *Public Incident Reporting*).
   - The office holds identifiable reports itself and shares them only under published rules (§6 *Protecting and Sharing Safety Data*).
   - The office publishes safety statistics (§7 *Safety Statistics*).
@@ -38,28 +38,7 @@
   - The office works with the other offices without being under any of them (§9 *Working with the Other Offices*).
   - The office keeps a public trail of its work and can be audited and challenged (§10 *Records, Audit, and Challenge*).
 
-**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, and every one that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality):
-
-- **Always named:** these fields are always covered and reported on by name:
-  - licensed and cleared work, and workplaces;
-  - buildings and fire, and public spaces;
-  - food, products, and transport; and
-  - health and care services, energy, and systems whose failure can cause physical harm.
-- **Harm whatever the cause:** the office also counts deaths and harm that no single industry carries:
-  - **Violence and abuse:**
-    - homicide, assault, and sexual assault;
-    - domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), hate crime, and stalking and harassment, including online;
-    - abuse and neglect of any sentient, including those in another's care; and
-    - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
-  - **Preventable deaths:**
-    - deaths from preventable diseases, overdose, and suicide;
-    - maternal and infant deaths;
-    - drowning, falls, poisoning, and deaths from cold and exposure among sentients without shelter; and
-    - excess deaths during pandemics, heat waves, and other emergencies.
-  - **Property crime, fraud, and cybercrime:** theft and other property crime, fraud, and cybercrime, whether or not anyone is injured.
-  - **Harm by public bodies:** deaths in custody, use of force by enforcers, and deaths and serious harm in public care, which the bodies involved are the worst placed to count.
-- **Unreported harm:** the office counts from reports and from a regular victimization survey, because most crime and abuse is never reported.
-- **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered. The office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
+**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. §4 (*Collecting Safety Data*) names the fields in detail, and none may be removed.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
 
@@ -124,7 +103,30 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data
 
-*In plain terms: the office gathers reports of what went wrong, what nearly went wrong, and how things turned out, from the public and from the larger bodies that see them.*
+*In plain terms: the office covers every industry where sentients can be hurt, and deaths, violence, abuse, and crime whatever their cause. It gathers reports of what went wrong, what nearly went wrong, and how things turned out, from the public and from the larger bodies that see them.*
+
+**What it covers:** the fields of §1 (*Purpose, Role, and Scope*), in detail:
+
+- **Always named:** these fields are always covered and reported on by name:
+  - licensed and cleared work, and workplaces;
+  - buildings and fire, and public spaces;
+  - food, products, and transport; and
+  - health and care services, energy, and systems whose failure can cause physical harm.
+- **Harm whatever the cause:** the office also counts deaths and harm that no single industry carries:
+  - **Violence and abuse:**
+    - homicide, assault, and sexual assault;
+    - domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), hate crime, and stalking and harassment, including online;
+    - abuse and neglect of any sentient, including those in another's care; and
+    - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
+  - **Preventable deaths:**
+    - deaths from preventable diseases, overdose, and suicide;
+    - maternal and infant deaths;
+    - drowning, falls, poisoning, and deaths from cold and exposure among sentients without shelter; and
+    - excess deaths during pandemics, heat waves, and other emergencies.
+  - **Property crime, fraud, and cybercrime:** theft and other property crime, fraud, and cybercrime, whether or not anyone is injured.
+  - **Harm by public bodies:** deaths in custody, use of force by enforcers, and deaths and serious harm in public care, which the bodies involved are the worst placed to count.
+- **Unreported harm:** the office counts from reports and from a regular victimization survey, because most crime and abuse is never reported.
+- **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered. The office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
 **What it collects:**
 
@@ -136,7 +138,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 **Where its data comes from:**
 
 - **The public:** any sentient may report through the route in §5 (*Public Incident Reporting*).
-- **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office the serious incidents, injuries, and near misses in the fields above that its own safety records show, on a published schedule. A missed report is logged as a defect for that body's certifier.
+- **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office the serious incidents, injuries, and near misses in the fields under *What it covers* that its own safety records show, on a published schedule. A missed report is logged as a defect for that body's certifier.
 - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
 - **Its own access:** it may obtain other information its duties need under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*).
 
