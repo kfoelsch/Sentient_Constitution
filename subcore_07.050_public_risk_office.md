@@ -145,7 +145,10 @@ The office watches these risks:
 
 Each assessment follows these rules:
 
-- **One measure of risk:** it assesses risk as [Risk](subcore_03.075_band_continuity.md#risk) defines it, naming who would bear the risk and whether they accepted it, and states the size of the risk in Lifespan Equivalent Units, as [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) measures it, wherever the shared standards allow.
+- **One measure of risk:** the office assesses each risk the same way:
+  - **What counts:** it assesses risk as [Risk](subcore_03.075_band_continuity.md#risk) defines it;
+  - **Who bears it:** it names who would bear the risk and whether they accepted it; and
+  - **How large:** wherever the shared standards allow, it states the size of the risk in Lifespan Equivalent Units, as [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) measures it.
 - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under §6 (*Referral*).
 - **Both sides:** each assessment weighs the risks of restricting, delaying, and not acting with the risks of acting, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Weighing both sides*) requires, and names the lightest measure it knows of that would answer the risk.
 - **How sure it is:** each finding carries a rung of the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), applied under its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
