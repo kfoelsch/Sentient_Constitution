@@ -1,0 +1,162 @@
+<a id="subcore-7-m-public-backup-office"></a>
+# SUBCORE 7-M: PUBLIC BACKUP OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
+>
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+> **Read with:** [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*), [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+> **Downstream:** adopted implementation text that sets the reserve corps size, the training curricula, the lending forms, and the cost schedules.
+
+</details>
+
+<br>
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+*In plain terms: public institutions sometimes fall behind, lose their staff, or cannot act fairly. An independent office keeps trained sentients ready to step in, lends them where they are needed, and runs open training so that sentients can learn the work of many institutions. It decides nothing for the institutions it helps.*
+
+**Purpose:** The Public Backup Office keeps general reserve capacity for public institutions, so that a public function keeps running when the institution that holds it cannot, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) requires, and runs cross-training open to any sentient who meets its entry bar.
+
+**Role:** Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-training program**, and the **public handover register**. Where it sits:
+
+- [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*) sets when work is handed over and on what terms. This office is a step in every handover line and keeps the register of handovers.
+- Each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.
+- Forums keep their own reserve and succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). This office may lend them staff, but never decides a case.
+
+**Subcore scope:** The office:
+
+- **Its work:**
+  - keeps a reserve corps and lends it to public institutions (§4 *General Reserve Capacity*);
+  - runs open cross-training (§5 *Cross-Training*); and
+  - helps institutions keep their handover lines ready (§6 *Readiness Support*);
+- **Its bounds:**
+  - works within firm limits on its power (§7 *Limits on Its Power*);
+  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+
+**Out of scope:** The office does not decide whether a handover is needed, decide any case, exercise enforcement or impose or lift a standing lock, or direct any institution it helps.
+
+<a id="2-why-the-public-backup-office-exists"></a>
+### 2. Why the Public Backup Office Exists
+
+*In plain terms: spare capacity is cheapest when it is shared and ready before a crisis. And sentients who know the work of several institutions make every one of them harder to break.*
+
+Every institution could keep its own spare staff, but most would keep too few, and the spares would sit idle in good years and be missing in bad ones. A shared reserve can be sized to the risk across all institutions at once. Because its members train across many institutions, it also spreads competence: when an institution is captured, starved, or overwhelmed, there are sentients outside it who already know how to do its work. Open cross-training also lets any sentient learn how public institutions work from the inside, which widens the pool for every competency gate.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): capacity is ready before it is needed;
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
+    - [Participation](subcore_03.060_apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
+- Chapter Two principles:
+  - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
+  - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
+- Chapter Four Articles:
+  - [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+*In plain terms: the office meets every test for an Independent Body, and those it lends out take no orders from it, or from those who pay, about the work they do.*
+
+The Public Backup Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+
+- **Lent staff answer to the work:** a member lent to an institution works under the rules that govern that institution's function and its independence. Neither the office, nor the institution that pays, nor the governing authority directs their findings or decisions.
+- **No stake:** no member is lent to an institution in which they hold a [material stake](core_00.000_preamble.md#material-stake), or to a matter in which they have a conflict under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- **No reward from failure:** the office's funding floor does not grow with the number of handovers, and no decision-maker or staff member is paid or ranked by them, so the office never gains when others fail.
+
+<a id="4-general-reserve-capacity"></a>
+### 4. General Reserve Capacity
+
+*In plain terms: the office keeps a corps of trained sentients ready, lends them to institutions that need help, and in limited cases does the work itself.*
+
+The office keeps a **reserve corps**: sentients who have passed its training in the work of one or more kinds of public institution, sized by a published method to the risk of breakdowns across the institutions it serves.
+
+**How the corps helps:**
+
+- **Lending staff:** the office lends members to an institution that is over capacity or in handover, to work inside that institution under its rules.
+- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Membership in the corps gives no seat by itself.
+- **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 20-G §8 The Receiving Body](subcore_20.070_public_function_handover.md#8-the-receiving-body).
+
+**What it never takes on:** the office never decides a forum case, never exercises enforcement, never imposes or lifts a standing lock, and never takes on a function that checks, funds, or measures the office itself.
+
+**When it is full:** the office publishes its capacity. When it is past that capacity, a handover line skips it under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover), and it reports the shortfall to the governing authority that funds it.
+
+<a id="5-cross-training"></a>
+### 5. Cross-Training
+
+*In plain terms: any sentient who meets the entry bar can train in the work of public institutions, rotate through them, and join the reserve if they choose. Joining and answering a call are always voluntary.*
+
+**Who may train:**
+
+- **Open entry:** any sentient who meets the published entry bar for a course may join it. Staff of public institutions, former members, and members of the public train on the same terms.
+- **No fee barrier:** training is free to the trainee, or carries only a fee that the office waives for anyone who cannot pay.
+- **Accessible:** courses are offered in accessible forms and in the languages the adopter's sentients use.
+
+**How it works:**
+
+- **Rotations:** with the agreement of host institutions, trainees rotate through their work under supervision, in roles that are not decision seats.
+- **Competence recorded:** the office records what each trainee has shown under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), so it counts toward the competency gates of any institution.
+- **Kept current:** members of the reserve corps refresh their training on a published cycle, so that their recency meets the roles they may be called to.
+
+**Joining the reserve:**
+
+- **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
+- **Paid fairly:** a member who answers a call is paid on a published scale for the work.
+
+<a id="6-readiness-support"></a>
+### 6. Readiness Support
+
+*In plain terms: the office helps institutions plan and test where their work would go, and keeps the public list of every handover.*
+
+The office supports readiness in three ways:
+
+- **Handover lines:** the office helps each public institution draw up and test its handover line under [Subcore 20-G §3 The Handover Line](subcore_20.070_public_function_handover.md#3-the-handover-line), and takes part in the tests where it is named.
+- **Standing agreements:** it keeps model standing handover agreements, including agreements with other adopters, for institutions to adopt.
+- **Public handover register:** it keeps the public register of handovers under [Subcore 20-G §10 Records and Publication](subcore_20.070_public_function_handover.md#10-records-and-publication), and publishes each year the patterns it shows: which functions are handed over most, why, and for how long.
+
+<a id="7-limits-on-its-power"></a>
+### 7. Limits on Its Power
+
+*In plain terms: the office supplies help. It decides nothing about the institutions it helps and cannot take over their work on its own say-so.*
+
+The office's power is limited as follows:
+
+- **No ordering of handovers:** the office does not decide whether a handover is needed or who receives the work. That follows the handover line and the backup's order under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
+- **No direction:** it gives no instruction to any institution it helps, or to its own members about their findings or decisions there.
+- **No holding on:** it hands work back when the handover ends under [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover), and may not keep a function past that date.
+- **No adjudication or enforcement:** as §4 (*General Reserve Capacity*) states.
+
+<a id="8-working-with-other-bodies"></a>
+### 8. Working with Other Bodies
+
+*In plain terms: the office works for every public institution and is under none of them.*
+
+The office works with other bodies as follows:
+
+- **The institutions it helps:** they pay for the help they receive, under [Subcore 20-G §7 Resources Follow the Work](subcore_20.070_public_function_handover.md#7-resources-follow-the-work). The payment never buys direction.
+- **The Public Audit Office:** the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies the office's cost figures and capacity figures where they are disputed.
+- **Other adopters' Backup Offices:** the office may make standing agreements with them to lend and borrow capacity, under the same terms as any standing handover agreement.
+
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
+
+*In plain terms: the office shows what it did, what it cost, and how ready it is, and anyone affected can challenge it.*
+
+**Records:** the office publishes its capacity, its reserve corps size by field, its lending and handovers, their costs, its training numbers and results, and the results of independent audits, without identifying any sentient. It reports each year.
+
+**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An institution, a trainee, or any sentient affected by the office's acts may challenge them before a forum that is not the office.
+
+**Scaling:** a small adopter may share a Public Backup Office with other adopters, or use another adopter's office, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections or a sentient's route to challenge.
+
+---
+
+**Previous file:** [subcore_07.120_public_remedy_and_restoration_office.md](subcore_07.120_public_remedy_and_restoration_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)

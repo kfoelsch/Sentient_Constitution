@@ -65,6 +65,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Not checked |  |
 | 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
 | 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
+| 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Not checked | New 2026-12-12 (move 1553) |
 | 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Not checked |  |
 | 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Not checked |  |
@@ -101,6 +102,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Not checked |  |
 | 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Not checked |  |
 | 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Not checked |  |
+| 67a | 20-G | [subcore_20.070_public_function_handover.md](../../subcore_20.070_public_function_handover.md) | Not checked | New 2026-12-12 (move 1553) |
 | 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Not checked |  |
 
 ## Phase 2 (optional): implementation corpora
