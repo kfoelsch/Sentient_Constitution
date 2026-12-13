@@ -1190,9 +1190,10 @@ All three are layout only and change no meaning. They go in with the file's othe
 
 1. the outcome in a line or two;
 2. **What works**, briefly;
-3. **Gaps, most important first**, each with its fix, and each fix marked either *changes meaning* or cleanup;
-4. slips noticed in other files (core included), listed separately; and
-5. what the custodian needs to decide.
+3. **Decisions**: each gap that *changes meaning*, most important first, with the recommended fix;
+4. **Cleanup**: the number of cleanup fixes only, not the list (custodian decision, 2026-12-13: "It's the decisions I need to engage with");
+5. slips noticed in other files (core included), listed separately; and
+6. what the custodian needs to decide.
 
 **Meaning versus cleanup.** A fix *changes meaning* when it would change a duty, authority, threshold, clock, or scope, or move which file owns a rule (the line AUDIT-AUTOFIX-01 and EDIT-LIVE-01 draw). Those wait for the custodian's sign-off. Everything else is cleanup or wiring: links, anchors, labels, stale pointers, house style, list grouping, topic-paragraph promotion, and relocating implementation pointers. Cleanup is applied after the custodian says go.
 
@@ -3278,5 +3279,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 - **Wider scope:** protection now covers everyone the data identifies, not only the giver, and binds every holder and recipient.
 - **New Chapter Three entry:** [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule), with a directory row and measurement seed.
 - **Matching edits:** the Chapter Seven §4 Public Information Office entry, Subcore 7-E §2, and Subcore 7-F §2 now cite the term instead of restating the rule.
+
+**One thousand five hundred and sixty-sixth move (Subcore 4-B consistency check; report format gives cleanup as a count; 2026-12-13; one clarification that changes how an exception reads, plus cleanup; committed).** Decision (custodian, in session: finish the consistency checks on every subcore file before more custodian editing, one file at a time; "Apply all please"; future reports give cleanup as a total, with detail only for decisions). **Effect on rules:** the [CONSISTENCY-CHECK-01](#consistency-check-before-editing-consistency-check-01) report format now lists decisions (meaning changes) in full and cleanup as a count only. **Change to how an exception reads:** in [Subcore 4-B §6](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), *What is not a gift* (family and close-friend gifts, equal-terms refreshments, public awards, the body's own pay) no longer reads as a list of carve-outs from Article XVI-B: these are benefits that could not reasonably be seen as given to influence, and only while that holds in the case at hand, which is Article XVI-B's own test. **Cleanup (19 items):** the gift-aggregation period now cites Article XVI-B (the cite was garbled as "Article XIV … -D"); each of §§1–8 gets a Trace block; Grounded in adds Chapter Two §5 Truth, §17, and §19.1.2; Chapter Seven §3 (*Information handling and privacy*) is linked; four heavy bullets and one inline list are split; five long lists are grouped (the generated Implementation widget list in §4 stays as generated). The [subcore tracker](project/reviews/subcore_consistency_tracker.md) marks 4-B done.
 
 **Next file:** [README.md](README.md)
