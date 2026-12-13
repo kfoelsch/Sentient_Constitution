@@ -3178,4 +3178,6 @@ Committed on `work`.
 
 **One thousand five hundred and forty-eighth move (README motivation, 2026-12-12, explanatory wording only, committed).** Custodian request in session. After the four duties, [What Is This?](README.md#what-is-this) explains why eliminating unnecessary obligations, burdens, and expenditures motivates the project. The opening sentence links to the [Preamble](core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) so readers can see how those gains could arise and why they need measurement. No change to duties or scope.
 
+**One thousand five hundred and forty-ninth move (Deming and practical results, 2026-12-12, historical context only, committed).** Custodian suggestion in session. [What Is This?](README.md#what-is-this) links Deming’s 1950 address and Marty Laurent’s account of improved output and quality at a General Motors plant. The example illustrates achievable gains in manufacturing while leaving the governance claim open to measurement. No change to duties or scope.
+
 **Next file:** [README.md](README.md)
