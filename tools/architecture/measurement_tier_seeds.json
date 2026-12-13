@@ -44,6 +44,11 @@
       "tier_depth": "full",
       "status": "approved"
     },
+    "One-Way Statistics Rule": {
+      "ch00_category": "3.5 Oversight",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
     "Misalignment Detection": {
       "ch00_category": "3.5 Oversight",
       "tier_depth": "primary_only",

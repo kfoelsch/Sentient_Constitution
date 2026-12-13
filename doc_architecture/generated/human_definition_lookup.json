@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 330,
+  "term_count": 332,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -981,6 +981,13 @@
       "href": "../../subcore_03.080_band_integrative.md#fullest-protective-effect"
     },
     {
+      "term": "Funding Cycle",
+      "file": "subcore_03.075_band_continuity.md",
+      "anchor": "#funding-cycle",
+      "plain_terms": null,
+      "href": "../../subcore_03.075_band_continuity.md#funding-cycle"
+    },
+    {
       "term": "Game of Chance",
       "file": "subcore_03.070_band_accountability.md",
       "anchor": "#game-of-chance",
@@ -1567,6 +1574,13 @@
       "anchor": "#one-system-evaluation",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity.md#one-system-evaluation"
+    },
+    {
+      "term": "One-Way Statistics Rule",
+      "file": "subcore_03.085_band_oversight.md",
+      "anchor": "#one-way-statistics-rule",
+      "plain_terms": null,
+      "href": "../../subcore_03.085_band_oversight.md#one-way-statistics-rule"
     },
     {
       "term": "Open Systems, Data, and Auditing",

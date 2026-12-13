@@ -465,6 +465,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness)
 - [Occupancy Continuity](subcore_03.075_band_continuity.md#occupancy-continuity)
 - [One-System Evaluation](subcore_03.075_band_continuity.md#one-system-evaluation)
+- [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule)
 - [Open Systems, Data, and Auditing](subcore_03.080_band_integrative.md#open-systems-data-and-auditing)
 - [Openness Aspiration](subcore_03.075_band_continuity.md#openness-aspiration)
 - [Operating Party](subcore_03.085_band_oversight.md#operating-party)

@@ -29,7 +29,7 @@
 **Subcore scope:**
 
 - **Safety reports and statistics:**
-  - The office collects incident, injury, near-miss, and outcome reports across the fields listed below (§4 *Collecting Safety Data*).
+  - The office collects incident, injury, near-miss, and outcome reports across the fields that §4 (*Collecting Safety Data*) names.
   - The office runs a public incident-reporting route open to any sentient, with protection for those who report (§5 *Public Incident Reporting*).
   - The office holds identifiable reports itself and shares them only under published rules (§6 *Protecting and Sharing Safety Data*).
   - The office publishes safety statistics (§7 *Safety Statistics*).
@@ -38,7 +38,7 @@
   - The office works with the other offices without being under any of them (§9 *Working with the Other Offices*).
   - The office keeps a public trail of its work and can be audited and challenged (§10 *Records, Audit, and Challenge*).
 
-**Fields:** licensed and cleared work; workplaces; buildings and fire; food; products; transport; and public spaces. Implementation text may add fields. It may not remove one.
+**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. §4 (*Collecting Safety Data*) names the fields in detail, and none may be removed.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
 
@@ -57,7 +57,7 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 **Why apart from the Public Risk Office and the Public Information Office:**
 
 - **Counting apart from judging:** the office that counts outcomes is kept apart from the office whose warnings are scored against outcomes, so that neither can shape the numbers by which it is judged.
-- **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Data given for statistics is never used against the sentient who gave it, so this office holds its identifiable reports apart from the Public Information Office.
+- **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Under the [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
 - **No single office of evidence:** one office holding the safety data, the risk warnings, and the official statistics would be the most valuable target for capture in the Constitution.
 
 **Grounded in:**
@@ -103,7 +103,30 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data
 
-*In plain terms: the office gathers reports of what went wrong, what nearly went wrong, and how things turned out, from the public and from the larger bodies that see them.*
+*In plain terms: the office covers every industry where sentients can be hurt, and deaths, violence, abuse, and crime whatever their cause. It gathers reports of what went wrong, what nearly went wrong, and how things turned out, from the public and from the larger bodies that see them.*
+
+**What it covers:** the fields of §1 (*Purpose, Role, and Scope*), in detail:
+
+- **Always named:** these fields are always covered and reported on by name:
+  - licensed and cleared work, and workplaces;
+  - buildings and fire, and public spaces;
+  - food, products, and transport; and
+  - health and care services, energy, and systems whose failure can cause physical harm.
+- **Harm whatever the cause:** the office also counts deaths and harm that no single industry carries:
+  - **Violence and abuse:**
+    - homicide, assault, and sexual assault;
+    - domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), hate crime, and stalking and harassment, including online;
+    - abuse and neglect of any sentient, including those in another's care; and
+    - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
+  - **Preventable deaths:**
+    - deaths from preventable diseases, overdose, and suicide;
+    - maternal and infant deaths;
+    - drowning, falls, poisoning, and deaths from cold and exposure among sentients without shelter; and
+    - excess deaths during pandemics, heat waves, and other emergencies.
+  - **Property crime, fraud, and cybercrime:** theft and other property crime, fraud, and cybercrime, whether or not anyone is injured.
+  - **Harm by public bodies:** deaths in custody, use of force by enforcers, and deaths and serious harm in public care, which the bodies involved are the worst placed to count.
+- **Unreported harm:** the office counts from reports and from a regular victimization survey, because most crime and abuse is never reported.
+- **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered. The office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
 **What it collects:**
 
@@ -115,7 +138,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 **Where its data comes from:**
 
 - **The public:** any sentient may report through the route in §5 (*Public Incident Reporting*).
-- **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office the serious incidents, injuries, and near misses in the fields above that its own safety records show, on a published schedule. A missed report is logged as a defect for that body's certifier.
+- **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office the serious incidents, injuries, and near misses in the fields under *What it covers* that its own safety records show, on a published schedule. A missed report is logged as a defect for that body's certifier.
 - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
 - **Its own access:** it may obtain other information its duties need under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*).
 
@@ -193,6 +216,14 @@ The office works with each of the other bodies as follows:
   - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*Reviewed regularly*).
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
 - **The Public Information Office:** it may use this office's published safety statistics. Neither office passes the other identifiable data.
+- **Research requests:** where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**:
+  - **What it holds:** the pattern, the data behind it in totals, why the deaths or harm may be preventable, and the questions research would need to answer;
+  - **Where it goes:**
+    - to the Public Risk Office;
+    - to the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)), where published claims about the cause need evaluation or replication; and
+    - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) where the question is basic;
+  - **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
+  - **Data for the research:** researchers on a funded study may receive this office's data under §6 (*Protecting and Sharing Safety Data*).
 - **Forums and certifiers:** this office refers to a forum, or to the body that certifies a system or Institution, a pattern its safety records show, in totals, and a named safety record only under §6 (*Protecting and Sharing Safety Data*).
 
 <a id="10-records-audit-and-challenge"></a>

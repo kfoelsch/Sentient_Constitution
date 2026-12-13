@@ -1844,6 +1844,45 @@ See **Anti-Segmentation Principle**.
 
 ---
 
+<a id="one-way-statistics-rule"></a>
+
+#### One-Way Statistics Rule
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Information handling and privacy*).
+- Cluster component: none.
+- Read with:
+  - [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*),
+  - [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), and
+  - [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*).
+
+</details>
+
+<br>
+
+*In plain terms: data flows into statistics from anywhere, including violations, so that they are counted. It never flows back out to be used against anyone it describes. Whoever wants to act on a violation works from the original case file, not from the statistics.*
+
+- **What it is**
+  - **In scope:** The rule that any source, including violation findings and case files, may be counted in statistics, research, or measurement, and that data held for those purposes is never used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any body that holds or receives it, unless the sentient concerned consents.
+  - **Out of scope:**
+    - the uses that an original record, such as a violation finding or a case file, keeps under its own duties and review routes;
+    - published totals that identify no sentient, and totals about a named body acted on through that body's ordinary routes —
+    those sit under their own homes, not under this entry.
+  - **Depends on:** none.
+  - The rule is stated in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*); this entry is the Chapter Three meaning only.
+<a id="one-way-statistics-rule-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+
+    **Primary assessment:** Evaluate whether data held for statistics, research, or measurement is kept apart from decisions about the sentients it identifies, whether every transfer of it is logged, and whether actions against a sentient rest on original records rather than statistical copies.
+<a id="one-way-statistics-rule-c"></a>
+- **What must hold**
+  - **Primary failure:** using statistical, research, or measurement data to decide about or act against a sentient it identifies, passing it to a body that does so, or overriding the rule by order without the sentient's consent.
+
+---
+
 <a id="observability"></a>
 <a id="verification"></a>
 <a id="verification-accessibility"></a>

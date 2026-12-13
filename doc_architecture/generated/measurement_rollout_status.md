@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-13T04:33:10+00:00
+Generated: 2026-12-13T21:10:16+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **330/330** terms pass tier audit.
+Approved progress: **331/331** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -225,6 +225,7 @@ Approved progress: **330/330** terms pass tier audit.
 | Materiality Integrity Constraint | approved | primary_secondary | cluster_member | `subcore_03.085_band_oversight.md` | yes | pass |
 | Materiality under Uncertainty | approved | primary_secondary | cluster_member | `subcore_03.085_band_oversight.md` | yes | pass |
 | Misalignment Detection | approved | primary_only | cluster_member | `subcore_03.080_band_integrative.md` | yes | pass |
+| One-Way Statistics Rule | approved | primary_only | cluster_member | `subcore_03.085_band_oversight.md` | yes | pass |
 | Open Systems, Data, and Auditing | approved | primary_only | cluster_member | `subcore_03.080_band_integrative.md` | yes | pass |
 | Operating Party | approved | primary_secondary | cluster_member | `subcore_03.085_band_oversight.md` | yes | pass |
 | Oversight | approved | primary_only | tetrad_leg_head | `subcore_03.055_apex_oversight_leg.md` | yes | pass |
