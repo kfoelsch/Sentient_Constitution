@@ -3176,4 +3176,6 @@ Committed on `work`.
 
 **One thousand five hundred and forty-seventh move (The practical promise of constitutional alignment, 2026-12-12, explanatory text and layout, committed).** Custodian request in session. The [Preamble](core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) now explains how preventing avoidable work could improve quality, cost, and speed together. The closing paragraph pairs the potential gains with the need to measure them. The consistency pass grouped the second question's examples and split packed sentences on oversight and accountability. No new duty, threshold, or guarantee.
 
+**One thousand five hundred and forty-eighth move (README motivation, 2026-12-12, explanatory wording only, committed).** Custodian request in session. After the four duties, [What Is This?](README.md#what-is-this) explains why eliminating unnecessary obligations, burdens, and expenditures motivates the project. The opening sentence links to the [Preamble](core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) so readers can see how those gains could arise and why they need measurement. No change to duties or scope.
+
 **Next file:** [README.md](README.md)
