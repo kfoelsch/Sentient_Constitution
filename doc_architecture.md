@@ -160,6 +160,12 @@ Gate: manual. Pairs with MOVE-LOG-AUTO-01 and GIT-LOCAL-SYNC-01.
 
 **Authority stack:** (1) numbered `core_*` constitutional source; (2) incorporated implementation within adoption scope; (3) this map and process docs unless explicitly adopted; (4) Sentient Constitution meaning controls operational layers — see [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
 
+### Project trial records (TRIAL-RECORD-01)
+
+Keep a [project trial register](project/trials/README.md) for live project pilots and scenario tests run with the custodian. File each test in the same sitting. Give it the next unused ID from that register, link the case, and link follow-ups in both directions. Preserve the original result when later assumptions or evidence change. A routine edit counts only when being tested as a pilot.
+
+Use the register's short template. Distinguish observed work, role-play, and hypothetical decisions. Record the source revision, actual authority, burden, reader response, evidence, gaps, and next test. Link existing evidence instead of copying private conversations or sensitive case material. A trial entry confers no authority, adoption, certification, or standing effect. It cannot substitute for independent review or a verified event in a separate evaluation protocol. The move log tracks project changes and points to the filed tests.
+
 ---
 
 ## 3. Boundary rules
@@ -3257,5 +3263,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand five hundred and fifty-ninth move (Who handles complexity and who gets time back, 2026-12-13, design principle and measurement, committed).** Custodian approved both measures in session. [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) and [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) add a should for systems to absorb complexity responsibly while preserving accountability and challenge. The [Preamble](core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) asks how much time sentients regain for their own choices. [Subcore 3-J](subcore_03.068_apex_constitutional_performance.md#measuring-constitutional-performance), [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency-a), and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden-a) require distinguishing task savings from time under a sentient's control and accounting for shifted work. [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) and the [internal pilot](project/plans/internal_implementation_pilot_2026-12-12.md) apply the comparison. No new clock, numerical target, or audit gate.
 
 **One thousand five hundred and sixtieth move (How the three offices work together, 2026-12-13, wording only, committed).** Reader request in the internal pilot. [Subcore 7-F §1](subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) follows safety evidence from the office that records events to the offices that assess risk and measure results. The links now follow the explanation so readers can finish it without stopping for subcore numbers. No change to duties, independence, or data access.
+
+**One thousand five hundred and sixty-first move (Project trial register and first cases, 2026-12-13, project workflow, committed).** Custodian request in session. [TRIAL-RECORD-01](#project-trial-records-trial-record-01) requires recording live pilots and scenario tests as they occur. The [register](project/trials/README.md) files the two Subcore 7-F reader edits, the fictional manufacturer's objection, and its repeated-filing continuation separately. The last exercise distinguishes the effect of a pending challenge from verified obstruction. No constitutional duty or audit changed.
 
 **Next file:** [README.md](README.md)
