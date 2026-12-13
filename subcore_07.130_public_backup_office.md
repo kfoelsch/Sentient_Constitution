@@ -108,7 +108,7 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 **Joining the reserve:**
 
 - **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
-- **Paid fairly:** a member who answers a call is paid on a published scale for the work.
+- **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*).
 
 <a id="6-readiness-support"></a>
 ### 6. Readiness Support
@@ -160,4 +160,4 @@ The office works with other bodies as follows:
 
 **Previous file:** [subcore_07.120_public_remedy_and_restoration_office.md](subcore_07.120_public_remedy_and_restoration_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.140_public_compensation_office.md](subcore_07.140_public_compensation_office.md)
