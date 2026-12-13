@@ -381,6 +381,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Fresh Review](subcore_03.075_band_continuity.md#fresh-review)
 - [Full Certification](subcore_03.075_band_continuity.md#full-certification)
 - [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect)
+- [Funding Cycle](subcore_03.075_band_continuity.md#funding-cycle)
 - [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance)
 - [Gate](subcore_03.085_band_oversight.md#gate)
 - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria)

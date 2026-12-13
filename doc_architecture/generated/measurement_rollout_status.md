@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-12T10:59:42+00:00
+Generated: 2026-12-13T04:33:10+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **329/329** terms pass tier audit.
+Approved progress: **330/330** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -76,6 +76,7 @@ Approved progress: **329/329** terms pass tier audit.
 | Existential Risk | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Fresh Review | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Full Certification | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
+| Funding Cycle | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Go-Live | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Governance Violation | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |
 | Indigenous Continuity | approved | primary_only | cluster_member | `subcore_03.075_band_continuity.md` | yes | pass |

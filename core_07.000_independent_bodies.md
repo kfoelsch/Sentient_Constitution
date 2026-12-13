@@ -132,7 +132,7 @@ Where an official's decision can be overturned by a phone call, the public gets 
 - **Protected funding:** its funding is adequate to its duties and is protected so that whoever pays it cannot steer it:
   - **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the bodies it serves, funds, checks, or measures;
   - **Not set by those it checks:** no body it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding, and where two Independent Bodies check or fund each other, neither sets the other's floor;
-  - **Cycle protection:** its floor may not be reduced during a funding cycle except under a published shortfall rule that applies to every funded body alike, and a change to the formula takes effect no earlier than the next cycle;
+  - **Cycle protection:** its floor may not be reduced during a [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) except under a published shortfall rule that applies to every funded body alike, and a change to the formula takes effect no earlier than the next cycle;
   - **Reserve:** it has a reserve, held in an account in its name by the body itself or by the office that pays it, with a published target (by default, one quarter of its floor for a funding cycle). The reserve:
     - may be drawn only to keep the body's floor paid during a shortfall, a sudden rise in its workload, or a late budget;
     - may not be lent, pledged as security, used to reward or penalize anyone, or moved to any other purpose;

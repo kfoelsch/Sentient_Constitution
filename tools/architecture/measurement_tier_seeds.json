@@ -1613,6 +1613,11 @@
       "tier_depth": "primary_only",
       "status": "approved"
     },
+    "Funding Cycle": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
     "Urgent Protection": {
       "ch00_category": "3.3 Continuity",
       "tier_depth": "primary_only",

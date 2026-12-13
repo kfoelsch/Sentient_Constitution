@@ -6,11 +6,11 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Seventeen](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **514** of **792** headings carry a gloss (65%).
+Coverage: **515** of **794** headings carry a gloss (65%).
 
 ## Contents
 
-- [PREAMBLE / FOUNDATIONAL REQUIREMENTS](#preamble--foundational-requirements) — `core_00.000_preamble.md` (7/11 glossed)
+- [PREAMBLE / FOUNDATIONAL REQUIREMENTS](#preamble--foundational-requirements) — `core_00.000_preamble.md` (7/12 glossed)
 - [CHAPTER ONE: CONSTITUTIONAL MAP](#chapter-one-constitutional-map) — `core_01.000_constitutional_map.md` (10/21 glossed)
 - [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](#chapter-02-part-a-purpose-and-the-flourishing-aim) — `core_02.000_values_principles.md` (22/39 glossed)
 - [CHAPTER 02, PART B: THE CONTINUITY AIM](#chapter-02-part-b-the-continuity-aim) — `core_02.010_values_principles_continuity_aim.md` (17/18 glossed)
@@ -40,7 +40,7 @@ Coverage: **514** of **792** headings carry a gloss (65%).
 - [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/27 glossed)
 - [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (10/15 glossed)
 - [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (8/9 glossed)
-- [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (15/32 glossed)
+- [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (16/33 glossed)
 - [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-one-non-regression-and-substantive-amendment-validity) — `core_21.000_non_regression.md` (7/8 glossed)
 - [CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](#chapter-twenty-two-amendment-ratification-and-procedural-validity) — `core_22.000_amendment_ratification.md` (23/34 glossed)
 - [CHAPTER TWENTY-THREE: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) — `core_23.000_expansion_supremacy.md` (13/15 glossed)
@@ -48,13 +48,19 @@ Coverage: **514** of **792** headings carry a gloss (65%).
 
 ## PREAMBLE / FOUNDATIONAL REQUIREMENTS
 
-Source file: [`core_00.000_preamble.md`](../../core_00.000_preamble.md) · 7/11 headings glossed
+Source file: [`core_00.000_preamble.md`](../../core_00.000_preamble.md) · 7/12 headings glossed
 
 #### What Systems Reward
 
 a system gets more of whatever it pays for, whether in money, status, access, protection, or silence. So the test of a system is not what it says it values but what it rewards. If harming others pays, or telling the truth costs, the system is failing, however good its stated aims.
 
 [Source](../../core_00.000_preamble.md#what-systems-reward)
+
+#### The Practical Promise of Constitutional Alignment
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment)
 
 #### 1. The Model
 
@@ -938,7 +944,7 @@ this principle is a pointer. Whole-system evaluation must look beyond immediate 
 
 #### 19. Incentive Alignment and System Capture
 
-governance that keeps hitting quarterly targets while hollowing out safety, truth, participation, or the future is not "working governance." It is a defect this Constitution names and corrects through the incentive and capture discipline below. Rewards for operators, agents, and system components, including pay, promotion, and equity, must pull toward constitutional outcomes. They may not quietly reward behavior that undermines Safety, Truth, rights, stability, or meaningful agency. That holds whether the reward comes directly, through delay, through aggregation, or through arrangements that depend on misconduct or its concealment.
+governance that keeps hitting quarterly targets while hollowing out safety, truth, participation, or the future is not "working governance." It is a defect this Constitution names and corrects through the incentive and capture discipline below. Rewards for operators, stewards, and system components, including pay, promotion, and equity, must pull toward constitutional outcomes. They may not quietly reward behavior that undermines Safety, Truth, rights, stability, or meaningful agency. That holds whether the reward comes directly, through delay, through aggregation, or through arrangements that depend on misconduct or its concealment.
 
 [Source](../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)
 
@@ -4122,7 +4128,7 @@ freezing or seizing money or property, anything that could turn violent, and fix
 
 ## CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP
 
-Source file: [`core_20.000_governance.md`](../../core_20.000_governance.md) · 15/32 headings glossed
+Source file: [`core_20.000_governance.md`](../../core_20.000_governance.md) · 16/33 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4309,6 +4315,12 @@ power must sit with **stewards** and **officers** who can actually do the job �
 *(no plain-terms gloss in source)*
 
 [Source](../../core_20.000_governance.md#76-related-rules)
+
+#### 8. Continuity of Public Functions and Handover
+
+a public function never stops because the body that holds it cannot do its work. Each public institution says in advance who takes its work if it fails, the work moves there on its own without anyone having to order it, the case files and the sentients waiting move with the work and lose nothing, the institution whose work it is pays, and the work comes back once the cause has ended. A forum steps in only to settle disputes, and an Integrity Forum only when handovers become chronic. This holds for every public institution, between adopters as well as inside one.
+
+[Source](../../core_20.000_governance.md#8-continuity-of-public-functions-and-handover)
 
 ## CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY
 
