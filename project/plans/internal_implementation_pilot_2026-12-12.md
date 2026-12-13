@@ -8,6 +8,14 @@ The [gap analysis](../analysis/faster_cheaper_better_gap_analysis_2026-12-12.md)
 
 **Scope.** This is a proposed experiment in operations-guide use. It creates no new merge gate, binding authority, adoption claim, certification, or standing effect. Existing editorial decisions, safeguards, and permissions stay in force. The [individual stewardship exercise](../../evaluation/self_application/README.md) remains separate. Use the [non-adoption banner](../../implementation/adoption/FIRST_ADOPTER_KIT.md#6-non-adoption-banner) if participants document a cooperation agreement.
 
+### Start with the reader's actual edit
+
+**Current draft.** An ordinary wording request can start the pilot directly. Use the reader's words as the report. Check the source, make a meaning-preserving edit in the draft, run the usual checks, and show the exact replacement. Ask for a decision if the change would alter meaning. Let the reader continue in the same conversation. The rehearsal below is optional for this case.
+
+**After adoption.** Record the applicable edition and the reported problem. Keep the proposed wording separate from the authoritative text while the adopter follows the [Chapter Twenty-Two amendment procedure](../../core_22.000_amendment_ratification.md#3-amendment-procedure-requirements). A repository edit alone cannot amend an adopted text.
+
+**First live case, December 13, 2026.** The custodian found the [Public Safety Office purpose](../../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) hard to read. Move 1558 records the draft edit. The reader supplied one passage and one request. No second filing or rehearsal was needed. The reader test is whether someone can tell what the office protects, what it publishes, and why. Reader confirmation and independent review remain open. No comparison of time or cost was made.
+
 ## 1. First working session
 
 Reserve an hour for a rehearsal. Use public examples and a private scratch copy. Do not file a fictional complaint in a live queue. A real problem discovered during the exercise goes through the ordinary correction process without waiting for the experiment.
@@ -86,6 +94,10 @@ For a first comparison, select two similar low-risk tasks before work begins. Us
 
 Record one ordinary week as well as the disputed cases. Count routine review, setup, maintenance, and interruptions. A fall in complaint volume could reflect prevention or loss of access. Check unsuccessful attempts before claiming savings. Keep possible savings from avoided incidents separate from observed time saved.
 
+**Who handled the complexity?** Trace one step the reader used to perform. Check whether it disappeared, moved to a tool, or fell to another sentient. Include any time spent supervising the tool or fixing its errors. Check that the reader can still find the decision-maker and challenge the answer.
+
+**Who got the time back?** Ask whether the reader and anyone doing the work gained time they could use as they chose. No account of private activities is needed. If a reader saves 20 minutes and a helper takes on 10 minutes of work, show both effects. The reader may regain 20 minutes even though total effort fell by only 10. If control over the saved time is unknown, leave it unknown.
+
 **Copy once into the existing working record.** Link to evidence already available. Omit personal details and sensitive prompts. Use “unknown” for missing observations. Store only an agreed, de-identified summary in the public repository.
 
 | Observation | Usual process | Trial process |
@@ -93,6 +105,8 @@ Record one ordinary week as well as the disputed cases. Count routine review, se
 | Task, revision, expected result, owner, reviewer, and conflicts | | |
 | First attempt → useful help → delivered result → confirmation | | |
 | Active minutes for reader, helpers, maintainer, and reviewer separately | | |
+| Steps absorbed by the system and work transferred to others | | |
+| By role, time saved on tasks, required replacement work, and time regained for free choice | | |
 | Setup, recurring expense, tool use, and minutes spent measuring | | |
 | Transfers, repeated work, wrong answers, and privacy or access costs | | |
 | Source check, reader outcome, objection, and unresolved gaps | | |

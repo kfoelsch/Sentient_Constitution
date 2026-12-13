@@ -3045,6 +3045,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Trace claimed efficiency to underlying constitutional outcomes under Subcore 3-C. Distinguish constitutional efficiency from avoidable-burden reduction:
     - constitutional efficiency is outcome-per-resource;
     - cutting [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) removes resource costs that serve no constitutional purpose.
+
+    **Time returned:** Distinguish time saved on a task from time the sentient regains control over. Count only the latter as time returned. If other required work fills all the time saved, the sentient regains no time for their own use. Where control over the time is unknown, report it as unknown.
   - **Secondary measure:** co-measures that can defeat efficiency even when throughput or utilization metrics improve:
     - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity);
     - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden);
@@ -3210,6 +3212,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
       - [Contestability](subcore_03.070_band_accountability.md#contestability); or
       - participation.
+
+    **Who carries the work:** Compare what the system handles with what each affected sentient must do before and after the change. Include work transferred to other sentients, including unpaid helpers. Account separately for the materials, infrastructure, and energy used. A transfer alone does not establish a reduction in [Avoidable Burden](#avoidable-burden).
   - **Secondary measure:** other measures that distinguish required cost from avoidable cost:
     - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
     - [Necessity](subcore_03.070_band_accountability.md#necessity);
