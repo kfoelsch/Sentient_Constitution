@@ -206,6 +206,14 @@ The office works with each of the other bodies as follows:
   - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*Reviewed regularly*).
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
 - **The Public Information Office:** it may use this office's published safety statistics. Neither office passes the other identifiable data.
+- **Research requests:** where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**:
+  - **What it holds:** the pattern, the data behind it in totals, why the deaths or harm may be preventable, and the questions research would need to answer;
+  - **Where it goes:**
+    - to the Public Risk Office;
+    - to the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)), where published claims about the cause need evaluation or replication; and
+    - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) where the question is basic;
+  - **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
+  - **Data for the research:** researchers on a funded study may receive this office's data under §6 (*Protecting and Sharing Safety Data*).
 - **Forums and certifiers:** this office refers to a forum, or to the body that certifies a system or Institution, a pattern its safety records show, in totals, and a named safety record only under §6 (*Protecting and Sharing Safety Data*).
 
 <a id="10-records-audit-and-challenge"></a>

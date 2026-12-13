@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T09:16:54+00:00",
+  "generated_at": "2026-12-13T09:30:27+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1743,9 +1743,9 @@
       ]
     },
     "subcore_07.060_public_safety_office.md": {
-      "total_lines": 229,
+      "total_lines": 237,
       "sections": [
-        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":229,"anchor":"#subcore-7-f-public-safety-office"},
+        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":237,"anchor":"#subcore-7-f-public-safety-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":58,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":59,"line_end":91,"anchor":"#2-why-the-public-safety-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":92,"line_end":116,"anchor":"#3-independence-and-placement"},
@@ -1754,8 +1754,8 @@
         {"header":"6. Protecting and Sharing Safety Data","level":3,"line_start":150,"line_end":168,"anchor":"#6-protecting-and-sharing-safety-data"},
         {"header":"7. Safety Statistics","level":3,"line_start":169,"line_end":180,"anchor":"#7-safety-statistics"},
         {"header":"8. Limits on Its Power","level":3,"line_start":181,"line_end":197,"anchor":"#8-limits-on-its-power"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":198,"line_end":211,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":212,"line_end":229,"anchor":"#10-records-audit-and-challenge"}
+        {"header":"9. Working with the Other Offices","level":3,"line_start":198,"line_end":219,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":220,"line_end":237,"anchor":"#10-records-audit-and-challenge"}
       ]
     },
     "subcore_07.070_public_audit_office.md": {
@@ -1817,18 +1817,18 @@
       ]
     },
     "subcore_07.100_public_research_evaluation_office.md": {
-      "total_lines": 164,
+      "total_lines": 167,
       "sections": [
-        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":164,"anchor":"#subcore-7-j-public-research-evaluation-office"},
+        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":167,"anchor":"#subcore-7-j-public-research-evaluation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":43,"line_end":69,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":70,"line_end":81,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Evaluating Research Claims","level":3,"line_start":82,"line_end":98,"anchor":"#4-evaluating-research-claims"},
-        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":99,"line_end":111,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
-        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":112,"line_end":123,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":124,"line_end":135,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":136,"line_end":147,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":148,"line_end":164,"anchor":"#9-records-track-record-audit-and-challenge"}
+        {"header":"4. Evaluating Research Claims","level":3,"line_start":82,"line_end":101,"anchor":"#4-evaluating-research-claims"},
+        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":102,"line_end":114,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
+        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":115,"line_end":126,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":127,"line_end":138,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":139,"line_end":150,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":151,"line_end":167,"anchor":"#9-records-track-record-audit-and-challenge"}
       ]
     },
     "subcore_07.110_public_creation_and_invention_office.md": {

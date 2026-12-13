@@ -87,7 +87,10 @@ The office evaluates external scientific and empirical claims under these rules:
 
 - **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](subcore_03.085_band_oversight.md#material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
   - a public body, Independent Body, or forum proposing to rely on a claim for a materially consequential decision;
-  - a request from the [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) or [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*); or
+  - a request from one of these offices:
+    - the [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*);
+    - the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*); or
+    - the [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), on a research request under [Subcore 7-F §9 Working with the Other Offices](subcore_07.060_public_safety_office.md#9-working-with-the-other-offices); or
   - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
 - **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 - **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated; a low rung reflects the current state of evidence, never a finding of misconduct or violation.
