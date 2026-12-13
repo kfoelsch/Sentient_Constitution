@@ -94,6 +94,10 @@ For a first comparison, select two similar low-risk tasks before work begins. Us
 
 Record one ordinary week as well as the disputed cases. Count routine review, setup, maintenance, and interruptions. A fall in complaint volume could reflect prevention or loss of access. Check unsuccessful attempts before claiming savings. Keep possible savings from avoided incidents separate from observed time saved.
 
+**Who handled the complexity?** Trace one step the reader used to perform. Check whether it disappeared, moved to a tool, or fell to another sentient. Include any time spent supervising the tool or fixing its errors. Check that the reader can still find the decision-maker and challenge the answer.
+
+**Who got the time back?** Ask whether the reader and anyone doing the work gained time they could use as they chose. No account of private activities is needed. If a reader saves 20 minutes and a helper takes on 10 minutes of work, show both effects. The reader may regain 20 minutes even though total effort fell by only 10. If control over the saved time is unknown, leave it unknown.
+
 **Copy once into the existing working record.** Link to evidence already available. Omit personal details and sensitive prompts. Use “unknown” for missing observations. Store only an agreed, de-identified summary in the public repository.
 
 | Observation | Usual process | Trial process |
@@ -101,6 +105,8 @@ Record one ordinary week as well as the disputed cases. Count routine review, se
 | Task, revision, expected result, owner, reviewer, and conflicts | | |
 | First attempt → useful help → delivered result → confirmation | | |
 | Active minutes for reader, helpers, maintainer, and reviewer separately | | |
+| Steps absorbed by the system and work transferred to others | | |
+| By role, time saved on tasks, required replacement work, and time regained for free choice | | |
 | Setup, recurring expense, tool use, and minutes spent measuring | | |
 | Transfers, repeated work, wrong answers, and privacy or access costs | | |
 | Source check, reader outcome, objection, and unresolved gaps | | |

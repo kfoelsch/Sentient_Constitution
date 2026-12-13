@@ -1029,6 +1029,8 @@ A correction counts only if it is on the official record:
 
 Where multiple options satisfy Safety, Truth, the Rights Floor in **Chapter Four**, [§12.1 Core Tradeoff Principles](#121-core-tradeoff-principles), [§12.2 Epistemic Disclosure Constraints](#122-epistemic-disclosure-constraints), [§12.1.5 Rights-Collision Procedure](#1215-rights-collision-decision-test), **and the other applicable** [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint), systems must prefer the option that imposes the **least avoidable burden** on sentient time, attention, effort, materials, infrastructure, and energy.
 
+**Allocation of complexity:** A system should absorb complexity wherever it can do so responsibly, rather than impose that complexity on the sentients it serves. It can do this by automating routine steps, delegating work, coordinating across offices, or sharing infrastructure. Check who takes on the work and what resources it consumes. Delegation leaves responsibility with the accountable role. The safeguards in [§15.5 Automation](core_02.040_stewardship_capacity_principles.md#155-automation) still apply to stewardship.
+
 Where an avoidable burden can be corrected by simplifying, consolidating, automating, clarifying, or removing unnecessary steps, that correction is the preferred remedy unless it would materially weaken Safety, Truth, Rights-Floor protection, auditability, contestability, due process, or retrospective review. For stewardship processes, [§15.5 Automation](core_02.040_stewardship_capacity_principles.md#155-automation) sets out when the system does routine, determinate work and the safeguards that apply.
 
 For this section:

@@ -74,6 +74,10 @@ Subcore 3-J is the home of the Constitutional Performance measurement family. [P
 | Avoidable burden | Is the system wasting sentient time, effort, materials, infrastructure, or energy? | Reduces unnecessary friction |
 | Productive capacity | Can sentients and systems keep producing aligned outcomes? | Protects durable capability without ecological burden-shifting |
 
+**Time returned to sentients:** Assess the time, attention, and effort that sentients regain through better design, prevention of harm, elimination of unnecessary work, and responsible delegation. Who takes on any remaining work? How much of the time saved can each affected sentient genuinely use as they choose?
+
+Apply these questions together when assessing [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency-a) and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden-a). A system can produce more in the same hours while leaving sentients with no more time of their own.
+
 The detailed how-to-measure rules live on each definition:
 
 - **Delivery:** [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
