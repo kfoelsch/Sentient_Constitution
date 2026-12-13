@@ -22,7 +22,7 @@
 
 **Role:** [Subcore 7-F](#subcore-7-f-public-safety-office) is the constitutional owner of the **Public Safety Record**, the **public incident-reporting route**, and **safety statistics**. Where it sits:
 
-- **Counting, not judging:** this office records what happened. The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) judges what may happen and warns. The [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*) keeps the general official statistics and measures constitutional results.
+- **How the offices work together:** The Public Safety Office records what happened. The Public Risk Office uses that evidence to assess risks and issue early warnings. The Public Information Office compiles general official statistics and measures how well the Constitution’s principles work in practice. See [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 - **Feeding risk findings:** the Public Risk Office's findings and reviews, including those on which a practice license or practice clearance may be required under [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), draw on this office's data.
 - **Each actor still keeps its own safety records:** a body's duty to record and answer for its own incidents under its own governing text is unchanged. This office gathers across bodies and fields.
 
