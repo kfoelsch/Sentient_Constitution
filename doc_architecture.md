@@ -3180,4 +3180,6 @@ Committed on `work`.
 
 **One thousand five hundred and forty-ninth move (Deming and practical results, 2026-12-12, historical context only, committed).** Custodian suggestion in session. [What Is This?](README.md#what-is-this) links Deming’s 1950 address and Marty Laurent’s account of improved output and quality at a General Motors plant. The example illustrates achievable gains in manufacturing while leaving the governance claim open to measurement. No change to duties or scope.
 
+**One thousand five hundred and fiftieth move (Nine mechanisms and observed gaps, 2026-12-12, draft analysis only, committed).** Custodian request in session. The [gap analysis](project/analysis/faster_cheaper_better_gap_analysis_2026-12-12.md) compares expected gains in speed, cost, and quality with routing probes, ten merged pull requests, the Pages deployment gate, and the available trial records. It identifies what to verify next before claiming savings. No change to duties, tools, or audits.
+
 **Next file:** [README.md](README.md)
