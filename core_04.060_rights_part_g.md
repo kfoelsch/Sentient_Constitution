@@ -575,6 +575,16 @@ The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Right
   - Staging of scopes and contest procedure are governed by [**CI-4.275 §4.4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-44-enforcement-readiness-declarations) (*Enforcement-readiness declarations*).
 - **No narrowing:** Once an enforceability scope is declared enforceable it stays enforceable. Loss of capacity afterward is an institutional failure handled under **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) and the forum-continuity rules, not a quiet withdrawal of the right.
 
+**Staffing during the transition:**
+
+- **Provisional competency clearances:** Until an adopter can test a role's full [Competency Bar](subcore_03.070_band_accountability.md#competency-bar), it may issue a provisional [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) for that role on verified legacy credentials or demonstrated competence, so that essential roles are not left empty. Every provisional clearance:
+  - **ends on a date:** it carries a published expiry date tied to the Adoption Transition plan and the reauthorization discipline of **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*);
+  - **says what it is:** it is marked provisional on the official record and is never presented as a full clearance;
+  - **converts only after a bridging check:** it becomes a full clearance only when the holder passes a bridging check on the constitutional duties the legacy training did not test; and
+  - **can be withdrawn for cause:** it can be suspended or revoked at once for verified misconduct, an undisclosed conflict, or shown incompetence.
+
+  A provisional clearance never lowers the Competency Bar itself, and it lapses when the Adoption Transition closes. [Subcore 4-C §5](subcore_04.090_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles) sets out how it is used.
+
 <a id="article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement"></a>
 #### Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement
 <details>

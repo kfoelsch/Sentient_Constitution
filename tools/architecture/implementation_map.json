@@ -675,6 +675,15 @@
         "CJS-3.135"
       ],
       "why": "The joint implementation corpus sets the constrained-secrecy and protected-investigation terms that govern deferred disclosure of security-sensitive detail."
+    },
+    {
+      "file": "subcore_04.090_adoption_transition_architecture.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CI-4.275",
+        "CS-4.350"
+      ],
+      "why": "Subcore files have no Core home of their own; institutional custody of the Adoption Transition and system migration governance are carried out in the institutions and systems implementation files."
     }
   ]
 }
