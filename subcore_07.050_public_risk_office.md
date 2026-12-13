@@ -113,7 +113,19 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 *In plain terms: the office looks for risks that others may not see or may not want seen, weighs the risks of acting against the risks of restricting, and says how sure it is.*
 
-**What it watches:**
+This section has four parts:
+
+- [§4.1 What It Watches](#41-what-it-watches);
+- [§4.2 How It Assesses Risk](#42-how-it-assesses-risk);
+- [§4.3 Practice License and Clearance Findings](#43-practice-license-and-clearance-findings); and
+- [§4.4 Where Its Information Comes From](#44-where-its-information-comes-from).
+
+<a id="41-what-it-watches"></a>
+#### 4.1 What It Watches
+
+*In plain terms: the office watches risks that fall on others, especially risks that build across many bodies, and looks first at public bodies and the largest systems and Institutions. Certification already plans for risk; the office adds an outside view.*
+
+The office watches these risks:
 
 - **Material risks to others:** risks that are material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and fall on sentients who did not accept them, in any field.
 - **Risks across bodies:** risks that build across many bodies at once, such as shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
@@ -126,24 +138,39 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
   - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
   - risk to an authority's convenience, reputation, or control, which is not a risk to sentients.
 
-**How it assesses:**
+<a id="42-how-it-assesses-risk"></a>
+#### 4.2 How It Assesses Risk
+
+*In plain terms: the office measures risk the same way everyone else must, uses the shared standards, weighs the costs of restricting as well as of acting, and says how sure it is.*
+
+Each assessment follows these rules:
 
 - **One measure of risk:** it assesses risk as [Risk](subcore_03.075_band_continuity.md#risk) defines it, naming who would bear the risk and whether they accepted it, and states the size of the risk in Lifespan Equivalent Units, as [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) measures it, wherever the shared standards allow.
 - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under §6 (*Referral*).
 - **Both sides:** each assessment weighs the risks of restricting, delaying, and not acting with the risks of acting, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Weighing both sides*) requires, and names the lightest measure it knows of that would answer the risk.
 - **How sure it is:** each finding carries a rung of the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), applied under its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
 
-**Practice license and clearance findings:** the office makes the risk finding on which a practice license or practice clearance may be required, under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) and [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances). A Technical Forum Domain, not the office, sets the competence and the practice level.
+<a id="43-practice-license-and-clearance-findings"></a>
+#### 4.3 Practice License and Clearance Findings
+
+*In plain terms: a practice license or practice clearance may be required only where this office has found a real risk to those who cannot protect themselves. The office says what the risk is and whether something lighter would do, and reviews its finding on a fixed clock.*
+
+The office makes the risk finding on which a practice license or practice clearance may be required, under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) and [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances). A Technical Forum Domain, not the office, sets the competence and the practice level.
 
 - **What a finding states:** for a named family of acts:
   - the credible causal pathway to harm to a sentient who cannot judge or avoid the risk;
   - how serious that harm is; and
   - for each listed act and practice level, whether a lighter measure would protect those at risk: disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners.
-- **How it is made:** the office applies the measurement standards the Technical Forum Domains keep and states its confidence as above.
+- **How it is made:** the office applies the measurement standards the Technical Forum Domains keep and states its confidence as §4.2 (*How It Assesses Risk*) requires.
 - **Review:** each finding carries a review date within the practice review interval, no more than three years after it for a license and five years for a clearance. The office reviews it by then, and sooner when new evidence suggests the risk has changed or any sentient asks.
 - **Missed review:** a missed review leaves the requirement as it stands and is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). The backup forum then orders the office to finish the review by a new date, or has another Public Risk Office do it, as Subcore 11-A §4.5 (*Missed review*) sets out.
 
-**Where its information comes from:**
+<a id="44-where-its-information-comes-from"></a>
+#### 4.4 Where Its Information Comes From
+
+*In plain terms: the office can ask for the facts it needs, any sentient can report a risk to it safely, and it uses the published official statistics.*
+
+The office's information comes from three sources:
 
 - **Its own access:** it may obtain the information its duties need under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*), from public bodies and from any body whose risk to others it is assessing.
 - **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.

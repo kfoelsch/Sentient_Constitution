@@ -1049,7 +1049,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2);
   - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards;
   - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) for the competence and the practice level; and
-  - [Subcore 7-E §4 Watching and Assessing Risk](subcore_07.050_public_risk_office.md#4-watching-and-assessing-risk) (S7-E §4) for the risk finding.
+  - [Subcore 7-E §4.3 Practice License and Clearance Findings](subcore_07.050_public_risk_office.md#43-practice-license-and-clearance-findings) (S7-E §4.3) for the risk finding.
 - Downstream: **CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
 </details>
 
