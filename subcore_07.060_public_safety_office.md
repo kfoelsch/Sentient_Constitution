@@ -46,10 +46,10 @@
   - food, products, and transport; and
   - health and care services, energy, and systems whose failure can cause physical harm.
 - **Deaths and serious harm, whatever the cause:** the office also counts avoidable deaths and serious harm that no single industry carries, including:
-  - homicides and other violence;
-  - deaths from preventable diseases;
-  - excess deaths during pandemics, heat waves, and other emergencies; and
-  - deaths from overdose and suicide.
+  - homicides, domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), and other violence;
+  - abuse and neglect of any sentient, including those in another's care;
+  - deaths from preventable diseases, overdose, and suicide; and
+  - excess deaths during pandemics, heat waves, and other emergencies.
 - **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered.
 - **New fields:** the office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
