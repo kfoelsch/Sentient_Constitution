@@ -16,6 +16,16 @@
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+
+</details>
+
+<br>
+
 *In plain terms: many rules in this Constitution switch on when a number crosses a line: a backlog, a reserve, a missed deadline. Whoever reports a number that triggers something has a reason to bend it. An independent office checks those numbers before they count, and audits where no one else can. It cannot order, sanction, or decide anything.*
 
 **Purpose:** The Public Audit Office makes sure that the figures this Constitution attaches consequences to are true, so that no body can start, stop, or avoid a duty by misstating its own numbers.
@@ -26,20 +36,37 @@
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.
 - **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
 
-**Chapter scope:** The office:
+**Scope:** The office:
 
-- verifies the figures listed in §4 (*What It Verifies*), and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort;
-- audits as auditor of last resort (§5 *Audit of Last Resort*);
-- deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
-- publishes what it finds and refers matters to forums (§7 *Publication and Referral*);
-- works within firm limits on its power (§8 *Limits on Its Power*);
-- works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
-- is itself audited and can be challenged (§10 *Records, Audit of the Auditor, and Challenge*).
+- **Checking:**
+  - verifies the figures listed in §4 (*What It Verifies*), and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort;
+  - audits as auditor of last resort (§5 *Audit of Last Resort*);
+  - deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
+- **Reporting:**
+  - publishes what it finds and refers matters to forums (§7 *Publication and Referral*);
+- **Its limits and links:**
+  - works within firm limits on its power (§8 *Limits on Its Power*);
+  - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
+- **Its own accountability:**
+  - is itself audited and can be challenged (§10 *Records, Audit of the Auditor, and Challenge*).
 
-**Out of scope:** The office does not order, lock, halt, sanction, fine, or punish anyone. It does not decide cases, set thresholds, set budgets or taxes, or produce the official statistics.
+**Out of scope:** The office does not:
+
+- **Act on what it finds:** order, lock, halt, sanction, fine, or punish anyone, or decide cases; or
+- **Set the numbers:** set thresholds, budgets, or taxes, or produce the official statistics.
 
 <a id="2-why-the-public-audit-office-exists"></a>
 ### 2. Why the Public Audit Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Read with: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+
+</details>
+
+<br>
 
 *In plain terms: when a number decides what happens, the one who reports it has every reason to shade it. Someone with no stake in the result has to check it.*
 
@@ -69,42 +96,81 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
 *In plain terms: the office meets every test for an Independent Body. Its members hold no stake in the bodies whose figures they check, and it is not paid by them.*
 
 The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
 
-- **Separate decision-makers:** under Chapter Two §17.8 (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, and never in a body whose figures it verifies.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose figures the office is verifying.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
-- **Not paid by those it checks:** no part of the office's funding comes from fees, charges, or gifts from a body whose figures it verifies.
-- **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
-- **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A finding that a body dislikes is never a cause.
+- **No stake in what it checks:**
+  - **Separate decision-makers:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, and never in a body whose figures it verifies.
+  - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose figures the office is verifying.
+  - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
+  - **Not paid by those it checks:** no part of the office's funding comes from fees, charges, or gifts from a body whose figures it verifies.
+- **Skills:**
+  - **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
+- **Removal:**
+  - **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A finding that a body dislikes is never a cause.
 
 <a id="4-what-it-verifies"></a>
 ### 4. What It Verifies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+
+</details>
+
+<br>
 
 *In plain terms: the office checks every number that switches a rule on or off, before it counts.*
 
 The office verifies these figures:
 
-- **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under Chapter Seven §3 (*Emergency capacity and surge*) and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (where the Public Audit Office itself is surging, an independent backup auditor verifies its figures);
-- **Emergency capacity reserves:** their balances, draws, and restoration across all Independent Bodies and forums;
-- **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
-- **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
-- **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
-- **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
-- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
+- **Capacity:**
+  - **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under Chapter Seven §3 (*Emergency capacity and surge*) and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+      - **Its own figures:** where the Public Audit Office itself is surging, an independent backup auditor verifies its figures;
+  - **Emergency capacity reserves:** their balances, draws, and restoration across all Independent Bodies and forums;
+- **Money and deadlines:**
+  - **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
+  - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
+  - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
+  - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay);
+- **Certification and disclosures:**
+  - **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
+  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.
 
 **How it verifies:**
 
+- **Before it counts:** a figure on the list above takes effect only once the office has verified it. Until then it is read as [§6 Figures It Cannot Verify](#6-figures-it-cannot-verify) provides.
 - **Access:** it may obtain the documents and data its verification needs under Chapter Seven §3 (*Access to information*).
 - **In time:** it checks a figure that triggers a consequence within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and other figures on a published calendar.
 - **How sure:** each verified figure states its method and how sure the office is, on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
 
 <a id="5-audit-of-last-resort"></a>
 ### 5. Audit of Last Resort
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Read with: [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal).
+
+</details>
+
+<br>
 
 *In plain terms: where an audit is required and no one else can do it honestly, this office does it.*
 
@@ -118,6 +184,16 @@ Where this Constitution or adopted implementation requires an independent audit 
 <a id="6-figures-it-cannot-verify"></a>
 ### 6. Figures It Cannot Verify
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+
+</details>
+
+<br>
+
 *In plain terms: a number that cannot be checked is not trusted. Until it is, the rule reads it the way that best protects those who are waiting.*
 
 Where the office cannot verify a figure, because records are missing, refused, or unreliable, it flags the figure in public, and these rules apply until it is verified:
@@ -129,6 +205,16 @@ Where the office cannot verify a figure, because records are missing, refused, o
 <a id="7-publication-and-referral"></a>
 ### 7. Publication and Referral
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+
+</details>
+
+<br>
+
 *In plain terms: every verified figure, every correction, and every flag is public. Where the office finds a figure was misstated, it sends the matter to a forum.*
 
 The office publishes and refers as follows:
@@ -139,6 +225,16 @@ The office publishes and refers as follows:
 
 <a id="8-limits-on-its-power"></a>
 ### 8. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+
+</details>
+
+<br>
 
 *In plain terms: the office checks and publishes. Only a forum can act on what it finds.*
 
@@ -156,6 +252,16 @@ The office publishes and refers as follows:
 <a id="9-working-with-the-other-offices"></a>
 ### 9. Working with the Other Offices
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+
+</details>
+
+<br>
+
 *In plain terms: the other offices produce figures; this office checks the ones that trigger consequences. None is under another.*
 
 The office works with the other bodies as follows:
@@ -167,6 +273,16 @@ The office works with the other bodies as follows:
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>
 ### 10. Records, Audit of the Auditor, and Challenge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+
+</details>
+
+<br>
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, is itself audited by someone it does not choose, and can be challenged by anyone its work affects.*
 

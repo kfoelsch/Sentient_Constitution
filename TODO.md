@@ -36,7 +36,7 @@
 - [ ] Restore `project/translation_drafts/2026-11-11/ch12-standing-measurement/` from the custodian's backup; translations remain paused and this recovery is separate from English edits.
 
 - [ ] Write the corpus-institutions files that the Public Policy Office (Subcore 7-B) and Public Stewardship Office (Subcore 7-C) point to for their templates, including the form of the strategic-development list (carried 2026-11-24 from the closed core-reorganization item, 974th move).
-- [ ] Decide whether the "burden" in Article XIII-D and Subcore 11-A §4.5 also covers cost (fees). The 1289th move left this choice of meaning open; the move is now archived in [archive/DOC_ARCHITECTURE_MOVES_1109-1523_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1523_ARCHIVED_2026-12-13.md).
+- [ ] Decide whether the "burden" in Article XIII-D and Subcore 11-A §4.5 also covers cost (fees). The 1289th move left this choice of meaning open; the move is now archived in [archive/DOC_ARCHITECTURE_MOVES_1109-1524_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1524_ARCHIVED_2026-12-13.md).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
 ### Everyday reader improvements
