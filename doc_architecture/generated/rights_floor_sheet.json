@@ -809,7 +809,7 @@
       "title": "Article XX-B: Complexity Audit and Modularity Requirements",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xx-b-complexity-audit-and-modularity-requirements",
-      "line": 1030,
+      "line": 1033,
       "plain_terms": "complexity cannot be used — technically, organizationally, contractually, or procedurally — as a wall against audit, contest, or correction.",
       "href": "../../core_04.030_rights_part_d.md#article-xx-b-complexity-audit-and-modularity-requirements"
     },
@@ -817,7 +817,7 @@
       "title": "Article XXI: Root Cause Analysis and Adaptive Response",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxi-root-cause-analysis-and-adaptive-response",
-      "line": 1072,
+      "line": 1075,
       "plain_terms": "**Article XXI** (*Root Cause Analysis and Adaptive Response*) is the find-the-real-problem-and-fix-it-right floor. When something breaks, degrades, or keeps failing, you are entitled to more than a press release or a band-aid. Systems must figure out what actually caused the harm — including causes that show up late or build up over time — address those causes where they can, and leave an official record others can check and challenge. Quick containment is allowed; permanent fixes without honest diagnosis are not.",
       "href": "../../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response"
     },
@@ -825,7 +825,7 @@
       "title": "Article XXI-A: Diagnostic Rigor and Causal Attribution",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxi-a-diagnostic-rigor-and-causal-attribution",
-      "line": 1154,
+      "line": 1157,
       "plain_terms": "root-cause findings must be written down, open to challenge, and open to correction — not sealed behind authority.",
       "href": "../../core_04.030_rights_part_d.md#article-xxi-a-diagnostic-rigor-and-causal-attribution"
     },
@@ -833,7 +833,7 @@
       "title": "Article XXI-B: Auditability, Challenge, and Reversibility Preference",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxi-b-auditability-challenge-and-reversibility-preference",
-      "line": 1192,
+      "line": 1195,
       "plain_terms": "when you are not sure, pick the fix you can walk back. Uncertainty cannot be used as a reason to freeze protection or to pretend permanent measures are certain.",
       "href": "../../core_04.030_rights_part_d.md#article-xxi-b-auditability-challenge-and-reversibility-preference"
     },
@@ -841,7 +841,7 @@
       "title": "Article XXII: Info-Sphere Integrity",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xix-sandboxed-innovation-experimentation-and-creative-freedom",
-      "line": 1228,
+      "line": 1231,
       "plain_terms": "**Article XXII** (*Info-Sphere Integrity*) is the information-integrity Rights Floor — the shared environment where we learn, coordinate, and decide must stay honest, plural, and open to challenge. No one gets to own the pipeline of truth. Rankings, summaries, and gatekeepers have to show their work, and you must be able to compare other views and push back when information misleads you. Science, as the main way we check what is true together, must stay open to publication, replication, and correction (**Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*)).",
       "href": "../../core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity"
     },
@@ -849,7 +849,7 @@
       "title": "Article XXII-A: Info-Sphere Plurality and Anti-Monopoly",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxii-a-info-sphere-plurality-and-anti-monopoly",
-      "line": 1291,
+      "line": 1294,
       "plain_terms": "no one may monopolize the mediation of truth. Ranking, summarization, and mediation systems must stay open to alternative interpretation, and market prices or betting odds cannot be used as a shortcut for deciding what is true.",
       "href": "../../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly"
     },
@@ -857,7 +857,7 @@
       "title": "Article XXII-B: Transparency, Auditability, and Contestability",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxii-b-transparency-auditability-and-contestability",
-      "line": 1325,
+      "line": 1328,
       "plain_terms": "information that materially affects decisions or reliance must disclose its sources, methods, and limits, and sentients must have a real ability to compare alternative interpretations and contest misleading outputs.",
       "href": "../../core_04.030_rights_part_d.md#article-xxii-b-transparency-auditability-and-contestability"
     },
@@ -865,7 +865,7 @@
       "title": "Article XXII-C: Validation, Reporting, and Epistemic Stewardship",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxii-c-validation-reporting-and-epistemic-stewardship",
-      "line": 1359,
+      "line": 1362,
       "plain_terms": "public-facing information with material external impact must correct errors, show where it came from, and not be sliced or suppressed to mislead. Ecological-footprint reporting must be accessible and decision-usable.",
       "href": "../../core_04.030_rights_part_d.md#article-xxii-c-validation-reporting-and-epistemic-stewardship"
     },
@@ -873,7 +873,7 @@
       "title": "Article XXII-D: Scientific Publication, Review, and Replication Integrity",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xix-e-scientific-publication-review-and-replication-integrity",
-      "line": 1398,
+      "line": 1401,
       "plain_terms": "science is public verification infrastructure. Evidence, replication, and correction must matter more than journal brand — and correcting an error must always be easier than hiding one.",
       "href": "../../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity"
     },
@@ -881,7 +881,7 @@
       "title": "Article XXIII: Innovation, Experimentation, and Creative Freedom",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-innovation-experimentation-and-creative-freedom",
-      "line": 1451,
+      "line": 1454,
       "plain_terms": "you are free to experiment, invent, and create. Projects that affect only you and others who chose to take part may run under lighter rules — but calling something a \"sandbox\" does not make it one. Once a project starts affecting others, or others start depending on it, the full rules apply. Inventors and creators can be rewarded for their work, but only in ways that are narrow and temporary, and never by locking up knowledge, tools, or infrastructure that others need to live, learn, repair, or check the facts.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom"
     },
@@ -889,7 +889,7 @@
       "title": "Article XXIII-A: Sandboxed Scope",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-a-sandboxed-scope",
-      "line": 1511,
+      "line": 1514,
       "plain_terms": "experimentation and creative work can operate under lighter rules — but only when real external impact is either absent or demonstrably contained. The \"sandbox\" label alone is not enough.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope"
     },
@@ -897,7 +897,7 @@
       "title": "Article XXIII-B: Containment, Disclosure, and Opt-In",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-b-containment-disclosure-and-opt-in",
-      "line": 1546,
+      "line": 1549,
       "plain_terms": "experimental systems must be honest about being experimental, must not dump risk onto outsiders, and must not conscript non-participants through design defaults or hidden dependencies.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-b-containment-disclosure-and-opt-in"
     },
@@ -905,7 +905,7 @@
       "title": "Article XXIII-C: Step-Up to Higher-Obligation Regimes",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-c-step-up-to-higher-obligation-regimes",
-      "line": 1578,
+      "line": 1581,
       "plain_terms": "once a sandbox system starts mattering in the real world, it must graduate to real-world obligations within the outer bound of the tier that matches the system's class, from 7 days to 90, not at the operator's convenience.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-c-step-up-to-higher-obligation-regimes"
     },
@@ -913,7 +913,7 @@
       "title": "Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure",
-      "line": 1609,
+      "line": 1612,
       "plain_terms": "inventors and creators can be rewarded, but any control they get must be narrow, temporary, and open to review, and it may never lock up what others need. This subsection sets the rules shared by every kind of work, and says how to tell a creative work (**Article XXIII-E** (*Creative and Expressive Works*)) from a working invention (**Article XXIII-F** (*Inventions, Processes, and Functional Systems*)). Game rules and mechanics belong to everyone and cannot be owned.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure"
     },
@@ -921,7 +921,7 @@
       "title": "Article XXIII-E: Creative and Expressive Works",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-e-creative-and-expressive-works",
-      "line": 1659,
+      "line": 1662,
       "plain_terms": "creators get a limited exclusivity term of control over copying, sharing, and selling their work — at most the lesser of 100 years after publication or 70 years after the creator's death, an outer limit that an adopter may set lower — and credit that never expires. The 100-year exclusivity term cap keeps protection bounded for institutional or long-lived creators, and drafts or delays cannot be used to stretch it.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works"
     },
@@ -929,7 +929,7 @@
       "title": "Article XXIII-F: Inventions, Processes, and Functional Systems",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-f-inventions-processes-and-functional-systems",
-      "line": 1696,
+      "line": 1699,
       "plain_terms": "inventors must explain an invention well enough for others to rebuild it, and cannot claim anything already known or obvious — including traditional or community-held knowledge. In return they get an exclusivity term of at most 15 years of exclusive control, then at most 15 more years in which anyone may use the invention for a fee set under the next subarticle. Those terms are outer limits that an adopter may set lower. Medicines, critical infrastructure, standards, and the systems many depend on get shorter terms or open access. No invention right may be used to block repair, safety work, research, or switching providers.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems"
     },
@@ -937,7 +937,7 @@
       "title": "Article XXIII-G: Open-Licensing Fees for Functional Works",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiii-g-open-licensing-fees-for-functional-works",
-      "line": 1768,
+      "line": 1771,
       "plain_terms": "during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half share is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works"
     },
@@ -945,7 +945,7 @@
       "title": "Article XXIV: Interoperability, Portability, and Exit Integrity",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiv-interoperability-portability-and-exit-integrity",
-      "line": 1810,
+      "line": 1813,
       "plain_terms": "**Article XXIV** (*Interoperability, Portability, and Exit Integrity*) is the systems-exit Rights Floor — you should be able to leave a system that no longer serves you, take your data, identity, and working state with you, and connect to alternatives without being trapped. Exit on paper is not enough: portability and notice must work in practice. Tricks that make leaving costly, confusing, or impossible — opaque formats, surprise rule changes, coercive terms, endless paperwork — are violations, not normal business. Moving between places and regimes, seeking refuge, and never being left stateless are covered by **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*).",
       "href": "../../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity"
     },
@@ -953,7 +953,7 @@
       "title": "Article XXIV-A: Portability Rights",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiv-a-portability-rights",
-      "line": 1882,
+      "line": 1885,
       "plain_terms": "data, identity, and operational state must be practically movable — formats, delays, and retaliatory terms cannot be used to trap users.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiv-a-portability-rights"
     },
@@ -961,7 +961,7 @@
       "title": "Article XXIV-B: Reciprocal Interoperability Boundaries",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiv-b-reciprocal-interoperability-boundaries",
-      "line": 1915,
+      "line": 1918,
       "plain_terms": "systems that others depend on must publish their integration terms and give real notice before narrowing them.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiv-b-reciprocal-interoperability-boundaries"
     },
@@ -969,7 +969,7 @@
       "title": "Article XXIV-C: Anti-Lock-In Rule",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiv-c-anti-lock-in-rule",
-      "line": 1944,
+      "line": 1947,
       "plain_terms": "\"features\" that exist mainly to make leaving difficult are violations, not business strategy.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule"
     },
@@ -977,7 +977,7 @@
       "title": "Article XXIV-D: Open Formats and Standards",
       "file": "core_04.030_rights_part_d.md",
       "anchor": "article-xxiv-d-open-formats-and-standards",
-      "line": 1978,
+      "line": 1981,
       "plain_terms": "systems should use open formats and standards — ones anyone can read and build on without permission or fees — unless no open option does the job. The way out must always include an open format when one works. This binds systems, not individuals choosing formats for their own work, and open formats never mean open content.",
       "href": "../../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards"
     },

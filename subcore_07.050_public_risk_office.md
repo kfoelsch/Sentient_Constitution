@@ -53,7 +53,7 @@
 **Why apart from the Public Information Office:**
 
 - **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the bodies that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
-- **Statistics are never turned on those who gave them:** data that sentients give for statistics is never used against them. An office that watches named bodies for risk must not hold that data. Keeping the two offices apart keeps that line firm.
+- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule) of [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), data held for statistics is never used against anyone it identifies. An office that watches named bodies for risk must not hold that data. Keeping the two offices apart keeps that line firm.
 - **Each tests the other:** the Public Information Office publishes the outcome data against which this office's past warnings are scored, and this office may question whether a statistic captures a risk. Neither can do that to itself.
 - **No single office of official truth:** one office holding both the official numbers and the official warnings would be the most valuable target for capture in the Constitution.
 

@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **330** registry terms carry a source gloss.
+Coverage: **0** of **332** registry terms carry a source gloss.
 
 ## Start here
 
@@ -156,6 +156,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Fresh Review | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#fresh-review) |
 | Full Certification | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#full-certification) |
 | Fullest Protective Effect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#fullest-protective-effect) |
+| Funding Cycle | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#funding-cycle) |
 | Game of Chance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#game-of-chance) |
 | Gate | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#gate) |
 | Gate Criteria | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#gate-criteria) |
@@ -240,6 +241,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Non-Statelessness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-statelessness) |
 | Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#occupancy-continuity) |
 | One-System Evaluation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#one-system-evaluation) |
+| One-Way Statistics Rule | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#one-way-statistics-rule) |
 | Open Systems, Data, and Auditing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#open-systems-data-and-auditing) |
 | Openness Aspiration | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#openness-aspiration) |
 | Operating Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#operating-party) |

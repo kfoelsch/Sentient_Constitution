@@ -57,7 +57,7 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 **Why apart from the Public Risk Office and the Public Information Office:**
 
 - **Counting apart from judging:** the office that counts outcomes is kept apart from the office whose warnings are scored against outcomes, so that neither can shape the numbers by which it is judged.
-- **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Data given for statistics is never used against the sentient who gave it, so this office holds its identifiable reports apart from the Public Information Office.
+- **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Under the [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
 - **No single office of evidence:** one office holding the safety data, the risk warnings, and the official statistics would be the most valuable target for capture in the Constitution.
 
 **Grounded in:**
