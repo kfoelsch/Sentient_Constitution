@@ -60,6 +60,7 @@ This section sets out the official record, gate, and method-neutrality requireme
   - electorate or weighting model; and
   - quorum or threshold logic.
   They should identify the method for recording assent before the decision event where feasible.
+- **Voting areas:** Where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Subcore 7-A §5 Running and Counting Votes](subcore_07.010_electoral_office.md#5-running-and-counting-votes); no candidate, party, assembly, or executive that competes in the vote draws them.
 - **Integrity and verifiability requirement:** Outcome records must support independent verification proportionate to impact. Material integrity defects must trigger review under Chapter Four and owner-layer procedures. Those defects include:
   - eligibility;
   - custody;

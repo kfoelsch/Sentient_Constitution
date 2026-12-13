@@ -514,6 +514,7 @@ This subsection implements **Chapter Four**, **Article X-B** (*Governance Partic
 This subsection sets the requirements for the outcome records, gates, and methods of governance mechanisms. Their full text is in [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality). Every sentient is guaranteed the following:
 
 - **Rules in advance:** the scope of the decision, the electorate or weighting model, and the quorum or threshold logic are published before the decision.
+- **Voting areas:** where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Subcore 7-A §5 Running and Counting Votes](subcore_07.010_electoral_office.md#5-running-and-counting-votes); no one who competes in the vote draws them.
 - **Verifiable outcomes:** outcome records support independent verification in proportion to impact, and a material integrity defect triggers review.
 - **Binding gate:** no materially high-impact collective choice binds unless its legitimacy gates, dissent and alternative recording, and contest routes are satisfied.
 - **Method neutrality:** any common voting method, such as single-mark, ranked, approval, or score voting, is allowed if it is proportionate, transparent, preserves meaningful agency, and is open to challenge.

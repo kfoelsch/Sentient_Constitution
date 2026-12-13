@@ -53,7 +53,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Done 2026-12-13 (move 1566; custodian signed off) |  |
 | 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Done 2026-12-13 (move 1567; custodian signed off) |  |
 | 19 | 6-A | [subcore_06.010_constitutional_lanes.md](../../subcore_06.010_constitutional_lanes.md) | Done 2026-12-13 (move 1568; custodian signed off) |  |
-| 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Not checked |  |
+| 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Done 2026-12-13 (move 1569; custodian signed off) |  |
 | 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Not checked |  |
 | 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Not checked |  |
 | 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Not checked |  |
