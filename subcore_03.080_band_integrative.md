@@ -177,7 +177,12 @@ A constitution with many parts can be played off against itself: one rule cited 
   - **Rights Floor:** [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Twenty rules must not narrow.
 <a id="constitutional-contract-layer-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether claimed governing power rests on a real Constitutional Contract — documented legitimacy, equal founding voice, and lasting terms that stay aligned with this Constitution — not size, popularity, or market reach alone.
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
+    - **use it here to ask:** whether claimed governing power rests on a real Constitutional Contract, with:
+      - documented legitimacy;
+      - an equal founding voice; and
+      - lasting terms that stay aligned with this Constitution;
+    - **not enough on its own:** size, popularity, or market reach.
 
     **Primary assessment:**
     - Ask whether the matter is a Constitutional Contract Layer question: authorizing who governs, by what legitimacy mechanism, and on what lasting terms. That function marks this layer — not how large, loud, or widely used the system is.
@@ -230,7 +235,9 @@ A constitution with many parts can be played off against itself: one rule cited 
       - **the political-equality floor:** [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility); and
       - **the matching right:** [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
   - **Out of scope:** this entry does not govern:
-    - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, through [Stakeholder](subcore_03.090_band_participation.md#stakeholder) identification and [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight), within the limits of **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), not by one-sentient-one-vote founding rules; and
+    - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, not by one-sentient-one-vote founding rules:
+      - **who counts and how much:** through [Stakeholder](subcore_03.090_band_participation.md#stakeholder) identification and [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight);
+      - **limits:** within **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); and
     - routine operating or policy choices that neither set up that authority nor change it in a lasting way.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -247,7 +254,9 @@ A constitution with many parts can be played off against itself: one rule cited 
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** deciding a founding question, such as who governs or on what lasting terms, by a vote weighted by how much each stakeholder is affected, instead of by an equal vote for every entitled sentient. Weighted votes belong to ordinary decisions inside already-authorized systems, under the [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules; using them for a founding question takes away the equal voice every entitled sentient has there.
+  - **Primary failure:** deciding a founding question, such as who governs or on what lasting terms, by a vote weighted by how much each stakeholder is affected, instead of by an equal vote for every entitled sentient.
+    - **where weighted votes belong:** ordinary decisions inside already-authorized systems, under the [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules;
+    - **why it fails:** using them for a founding question takes away the equal voice every entitled sentient has there.
   - **Secondary failure:** building weighting by impact into the design of a legitimacy mechanism, so that the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
     - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Twenty §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen finding of anti-constitutional misconduct, until full restitution is made; or
@@ -426,7 +435,9 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** all knowledge, techniques, designs, implementations, publications, uses, or disclosures that anyone could reach anywhere before a claimant publicly disclosed a functional work under [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*). It includes written, digital, physical, oral, traditional, Indigenous, and community-held knowledge and practices, whatever their format, language, institutional prestige, or location.
+    - **Covers:** all knowledge, techniques, designs, implementations, publications, uses, or disclosures that anyone could reach anywhere before a claimant publicly disclosed a functional work under [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
+      - **every kind of knowledge:** written, digital, physical, oral, traditional, Indigenous, and community-held knowledge and practices;
+      - **wherever it comes from:** whatever its format, language, institutional prestige, or location.
     - **Rule:** no one may claim prior art as their own invention, and no one may claim a trivial or obvious variation of it that adds nothing materially new.
   - **Depends on:** [Innovation Reward and Anti-Enclosure](#innovation-reward-and-anti-enclosure) and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) — exclusion is warranted only for genuine, verifiable new contribution, never for enclosing shared or pre-existing knowledge.
   - **Out of scope:** this entry does not govern:
@@ -600,7 +611,11 @@ The short form for **Constitutional Collision Record** in this Constitution is *
       - **what comes next:** what will trigger a review.
     - **Rule:**
       - **kept as an Essential Record:** each Collision Record is an [Essential Record](subcore_03.070_band_accountability.md#essential-record), so its required elements and links are kept in the Essential Record backups, under the access limits that apply;
-      - **no extra filing:** it may sit inside the official record the process already keeps, such as a Forum Case Record, a Standing Record, a System Certification Record, or a [Stakeholder Rights-Collision Record](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice). No separate copy is needed as long as the required elements stay identifiable, linked, versioned, preserved, and reachable through the official record; and
+      - **no extra filing:** it may sit inside the official record the process already keeps, such as:
+        - a Forum Case Record, a Standing Record, or a System Certification Record; or
+        - a [Stakeholder Rights-Collision Record](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice).
+
+        No separate copy is needed as long as the required elements stay identifiable, linked, versioned, preserved, and reachable through the official record; and
       - **confidentiality:** limits on disclosure follow [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints): disclose as much as can be disclosed, and give independent reviewers access.
     - **Not a defense:** none of these is a Collision Record:
       - a bare conclusion;
@@ -854,12 +869,16 @@ The short form for **Constitutional Collision Record** in this Constitution is *
       - targets;
       - governance signals; and
       - other mechanisms that work the same way.
-    - **Rule:** incentives must push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture. The full system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-Two and incorporated through [Chapter Twenty-Four](core_24.000_incorporation.md); this entry links compliance findings to them and does not restate them.
+    - **Rule:** incentives must push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture.
+      - **the full analysis:** the system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-Two and incorporated through [Chapter Twenty-Four](core_24.000_incorporation.md);
+      - **this entry's job:** it links compliance findings to those requirements and does not restate them.
     - **Not a defense:** meeting a proxy score or compliance indicator while the incentives still undermine constitutional outcomes.
   - **Out of scope:** ordinary pay or targets that do not predictably shape how stewards, operators, or system parts behave.
 <a id="incentive-alignment-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether payoffs, targets, and governance signals still push toward real constitutional outcomes — not toward proxy scores, loopholes, or capture. This is the measurement form of the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](core_00.000_preamble.md#what-systems-reward)).
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
+    - **use it here to ask:** whether payoffs, targets, and governance signals still push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture;
+    - **why it matters:** this is the measurement form of the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](core_00.000_preamble.md#what-systems-reward)).
 
     **Primary assessment:** Assess alignment across delayed and aggregated effects, not only immediate or local outputs — including effects on:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
@@ -1361,7 +1380,12 @@ See **Anti-Segmentation Principle**.
     - optional guidance that does not claim to reorder which sources take precedence or to displace binding obligations.
 <a id="authority-stack-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients tell which source layer is speaking, whether it binds, which chapter owns the topic, whether binding duties prevail in scope, and how real conflicts inside the binding Constitution are resolved?* [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — supporting measure for owner-boundary and supremacy-effect claims.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). Can sentients tell:
+    - which source layer is speaking, and whether it binds;
+    - which chapter owns the topic;
+    - whether binding duties prevail within their valid source and adoption scope; and
+    - how real conflicts inside the binding Constitution are resolved?
+  - **Supporting measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability), for claims about who owns a topic and what supremacy does.
 
     **Primary assessment:**
     - **Work in this order:**
@@ -1432,7 +1456,9 @@ See **Anti-Segmentation Principle**.
         3. **Restriction and limitation constraints** — [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), least-restrictive effective selection, time-boundedness, reviewability, and burden-minimization disciplines that govern rights-affecting restrictions.
         4. **Epistemic and disclosure constraints** — [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), disclosure limits, publication limits, protected-data and internal-state limits, and security-sensitive disclosure balance.
         5. **Evaluation constraints** — [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), time-consistency, proxy-divergence invalidation, and Subcore 3-C burden, traceability, and verification requirements.
-        6. **Operational and implementation constraints** — practical limits of capacity, feasibility, security, confidentiality, timing, technology, or resources. Such a limit counts only if it was validly adopted and stays within its own source layer. It can never be used to weaken any of the five kinds above, for example by cutting short an evaluation or shrinking a Rights Floor because resources are tight.
+        6. **Operational and implementation constraints** — practical limits of capacity, feasibility, security, confidentiality, timing, technology, or resources:
+           - **when it counts:** only if it was validly adopted and stays within its own source layer;
+           - **what it can never do:** weaken any of the five kinds above, for example by cutting short an evaluation or shrinking a Rights Floor because resources are tight.
 
   - **Depends on:** [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) — constitutive frame.
     - **which constraint wins, and whether it is valid:** the Authority Stack decides which constraint controls when two conflict, and whether a claimed constraint is valid at all. Its rules for this cover:

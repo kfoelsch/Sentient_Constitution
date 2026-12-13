@@ -775,13 +775,13 @@ That Chapter Eight process:
 
 <br>
 
-*In plain terms: governance that keeps hitting quarterly targets while hollowing out safety, truth, participation, or the future is not "working governance." It is a defect this Constitution names and corrects through the incentive and capture discipline below. Rewards for operators, agents, and system components, including pay, promotion, and equity, must pull toward constitutional outcomes. They may not quietly reward behavior that undermines Safety, Truth, rights, stability, or meaningful agency. That holds whether the reward comes directly, through delay, through aggregation, or through arrangements that depend on misconduct or its concealment.*
+*In plain terms: governance that keeps hitting quarterly targets while hollowing out safety, truth, participation, or the future is not "working governance." It is a defect this Constitution names and corrects through the incentive and capture discipline below. Rewards for operators, stewards, and system components, including pay, promotion, and equity, must pull toward constitutional outcomes. They may not quietly reward behavior that undermines Safety, Truth, rights, stability, or meaningful agency. That holds whether the reward comes directly, through delay, through aggregation, or through arrangements that depend on misconduct or its concealment.*
 
 The Preamble states this chapter's incentive discipline as the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](core_00.000_preamble.md#what-systems-reward)). [§19.1.1 What Incentives Must Do](#1911-what-incentives-must-do) is the rule behind the first, and [§19.1.2 What Incentives Must Not Do](#1912-what-incentives-must-not-do) is the rule behind the second.
 
 **Systems must:**
 
-- align incentive structures acting on agents, operators, or constituent components with the values and constraints defined in this Constitution;
+- align incentive structures acting on stewards, operators, or constituent components with the values and constraints defined in this Constitution;
 - ensure those structures do not systematically undermine those values and constraints or capture, hollow, or misalign the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) below what [material stake](core_00.000_preamble.md#material-stake) requires; and
 - detect, disclose, and correct [short-horizon governance failures](subcore_03.075_band_continuity.md#short-horizon-governance-failure) through [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) and contestable oversight.
 
@@ -828,7 +828,7 @@ The Preamble states this chapter's incentive discipline as the [Two Fundamental 
 
 <br>
 
-Incentive structures acting on agents, operators, or constituent components must align with the values and constraints defined in this Constitution.
+Incentive structures acting on stewards, operators, or constituent components must align with the values and constraints defined in this Constitution.
 
 <a id="1911-what-incentives-must-do"></a>
 ##### 19.1.1 What Incentives Must Do

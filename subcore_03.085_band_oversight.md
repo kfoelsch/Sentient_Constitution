@@ -72,25 +72,30 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: how a system behaves under pressure — when sentients game it, coordinate across accounts, run it at massive scale, or deliberately misuse it.*
 
 - **What it is**
-  - **In scope:** Operating conditions in which systems or actors behave to maximize advantage in ways that can alter [Risk](subcore_03.075_band_continuity.md#risk), [Dependency](subcore_03.075_band_continuity.md#dependency), or [System Capture](subcore_03.075_band_continuity.md#system-capture), including:
-    - abuse of system structure;
-    - coordination across instances;
-    - high-scale deployment — volume, concurrency, or reach at which behavior or effects can differ from small-scale or ideal-lab use;
-    - repeated interaction; and
-    - adaptive or intentional misuse.
-  - **Out of scope:** Ordinary benign use, ideal-lab testing, or one-off misuse anecdotes — those sit outside pressure, scale, cross-instance coordination, or deliberate exploitation.
+  - **In scope:**
+    - **Covers:** operating conditions in which systems or actors act to maximize their advantage in ways that can change [Risk](subcore_03.075_band_continuity.md#risk), [Dependency](subcore_03.075_band_continuity.md#dependency), or [System Capture](subcore_03.075_band_continuity.md#system-capture). It includes:
+      - abuse of system structure;
+      - coordination across instances;
+      - high-scale deployment: volume, concurrency, or reach at which behavior or effects can differ from small-scale or lab use;
+      - repeated interaction; and
+      - adaptive or intentional misuse.
+  - **Out of scope:** this entry does not govern:
+    - ordinary benign use;
+    - ideal-lab testing; or
+    - one-off misuse anecdotes.
 <a id="adversarial-scaled-and-exploited-conditions-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether oversight still works under gaming, scale, coordination, and deliberate misuse — not only under ordinary or ideal-lab conditions.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether oversight still works under gaming, scale, coordination, and deliberate misuse, not only under ordinary or lab conditions.
 
-    **Primary assessment:** Include plausible strategies that could reasonably emerge given system incentives, access, and capabilities, read together with [Risk](subcore_03.075_band_continuity.md#risk) and [Dependency](subcore_03.075_band_continuity.md#dependency), covering:
+    **Primary assessment:** include the strategies that could plausibly emerge given the system's incentives, access, and capabilities, read with [Risk](subcore_03.075_band_continuity.md#risk) and [Dependency](subcore_03.075_band_continuity.md#dependency), covering:
     - misuse;
     - coordination;
     - scaling; and
     - adaptive response.
 <a id="adversarial-scaled-and-exploited-conditions-c"></a>
 - **What must hold**
-  - **Primary failure:** Failure to evaluate these conditions where relevant is non-compliant, especially where it understates [Risk](subcore_03.075_band_continuity.md#risk) or masks [System Capture](subcore_03.075_band_continuity.md#system-capture) — including using any of the following as a stand-in for pressure, scale, cross-instance coordination, or deliberate exploitation:
+  - **Primary failure:** It is non-compliant to leave these conditions unevaluated where they are relevant, above all where that understates [Risk](subcore_03.075_band_continuity.md#risk) or hides [System Capture](subcore_03.075_band_continuity.md#system-capture). That includes using any of these in place of real pressure, scale, coordination, or deliberate exploitation:
     - ordinary benign use;
     - ideal-lab testing; or
     - one-off misuse anecdotes.
@@ -112,21 +117,27 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <br>
 
 - **What it is**
-  - **In scope:** A mandatory functionality that a [System](subcore_03.075_band_continuity.md#system) possesses sufficient to achieve a specified outcome, independent of implementation mechanism.
-  - **Out of scope:** optional features, aspirational roadmap items, or design preferences that are not claimed as a mandatory capability for a specified outcome.
+  - **In scope:**
+    - **Covers:** a functionality that a [System](subcore_03.075_band_continuity.md#system) must have, enough to achieve a specified outcome, whatever mechanism implements it.
+    - **Rule:** the system must show that it achieves the specified outcome in practice, within auditable [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
+  - **Out of scope:** this entry does not govern:
+    - optional features;
+    - aspirational roadmap items; or
+    - design preferences that are not claimed as a mandatory capability for a specified outcome.
 <a id="capability-requirement-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether claimed capability is demonstrated in practice — not only declared in design or documentation.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether a claimed capability is shown in practice, not only declared in design or documentation.
 
-    **Primary assessment:** Judge capability by what the system actually does — not by:
-    - design docs;
-    - plans; or
-    - intended behavior.
-    That proof must be clear enough for [Transparency](subcore_03.085_band_oversight.md#transparency) and for outsiders to evaluate [Material Impact](subcore_03.085_band_oversight.md#material-impact).
+    **Primary assessment:**
+    - **what to judge by:** what the system actually does, not:
+      - design documents;
+      - plans; or
+      - intended behavior;
+    - **how clear the proof must be:** clear enough for [Transparency](subcore_03.085_band_oversight.md#transparency), and for outsiders to evaluate [Material Impact](subcore_03.085_band_oversight.md#material-impact).
 <a id="capability-requirement-c"></a>
 - **What must hold**
-  - The system must demonstrably achieve the specified outcome in practice within auditable [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
-  - **Primary failure:** a claimed, documented, or planned capability with no demonstrated achievement of the specified outcome under the conditions in which the system is represented, authorized, or used.
+  - **Primary failure:** claiming, documenting, or planning a capability without showing that the system achieves the specified outcome under the conditions in which it is represented, authorized, or used.
 
 ---
 
@@ -150,32 +161,40 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 </details>
 
-<br>
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
 
 *In plain terms: bigger stake means harder oversight — how closely a system is watched and checked must match how much it actually matters, not a convenient low label.*
 
 - **What it is**
-  - **In scope:** How hard [oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), verification, and process discipline must be — scaled to [material stake](core_00.000_preamble.md#material-stake), covering:
-    - [material impact](subcore_03.085_band_oversight.md#material-impact);
-    - [dependency](subcore_03.075_band_continuity.md#dependency); and
-    - [risk](subcore_03.075_band_continuity.md#risk).
-    The system's class under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and related rules sets that intensity.
-  - **Out of scope:**
-    - ordinary uniform process detail among systems that share the same real class under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); or
-    - implementation typing and class-assignment mechanics owned by CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) —
-    those sit under their own homes; this entry owns stake-scaled intensity, not the typing rules themselves.
+  - **In scope:**
+    - **Covers:** how strong [oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), verification, and process discipline must be, scaled to [material stake](core_00.000_preamble.md#material-stake), which takes in:
+      - [material impact](subcore_03.085_band_oversight.md#material-impact);
+      - [dependency](subcore_03.075_band_continuity.md#dependency); and
+      - [risk](subcore_03.075_band_continuity.md#risk).
+    - **Rule:** the system's class under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the related rules sets that intensity.
+  - **Out of scope:** this entry decides how intensity scales with stake, not how systems are typed. It does not govern:
+    - ordinary process detail that is the same for every system in the same real class; or
+    - how systems are typed and assigned a class, which belongs to Subcore 8-A and its implementation rules.
 <a id="classification-scaled-governance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether oversight depth and verification burden match the system's real stake, impact, dependency, and risk — not a self-assigned low class.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
 
-    **Primary assessment:** Use the real class under the implementation rules, read with [Materiality](subcore_03.085_band_oversight.md#materiality) and [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity). A self-assigned or informal low class is not enough when the system's full effects call for stronger [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) or governance. Whole-system review under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), and [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) scales by class:
-    - **Class A**, **Class B**, and **Class C** — full depth, mandatory;
-    - **Class L** — mandatory, but sized to the impact; and
-    - **Class P** — encouraged while the system is validly **Class P**.
+    **Primary assessment:**
+    - **which class counts:** the system's real class under the implementation rules, read with [Materiality](subcore_03.085_band_oversight.md#materiality) and [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity);
+    - **not enough:** a low class the system gave itself, or an informal one, when its full effects call for stronger [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) or governance;
+    - **how deep whole-system review goes, by class:**
+      - **Class A**, **Class B**, and **Class C**: full depth, mandatory;
+      - **Class L**: mandatory, but sized to the impact; and
+      - **Class P**: encouraged while the system is validly **Class P**;
+    - **where that review is set out:**
+      - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation);
+      - [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated); and
+      - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 <a id="classification-scaled-governance-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - one-size-fits-all oversight that ignores real stake differences;
+    - one-size-fits-all oversight that ignores real differences in stake;
     - a class label that understates the system's real stake, impact, dependency, or risk;
     - running or labeling a system below what its full effects warrant; or
     - skipping class-based duties when [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), or [Risk](subcore_03.075_band_continuity.md#risk) require stronger governance.
@@ -190,7 +209,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
-- Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open. Implementation detail lives in **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*).
+- Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open.
 - Read with:
   - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
@@ -199,27 +218,43 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
 <br>
 
 *In plain terms: a gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
 
 - **What it is**
-  - **In scope:** The checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption, at which the plan either meets its [Gate Criteria](#gate-criteria) and advances, or does not meet them and holds.
-  - **Out of scope:**
-    - ordinary project milestones that do not open or widen constitutional operation; and
+  - **In scope:**
+    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
+    - **Rule:** at a gate, the plan advances only if it meets its [Gate Criteria](#gate-criteria). If it does not meet them, it holds.
+  - **Out of scope:** this entry does not govern:
+    - ordinary project milestones that do not open or widen constitutional operation; or
     - approval steps decided by discretion alone, with no published criteria to meet.
 <a id="gate-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
-    **Primary assessment:** Confirm from the Act Record that the plan could not have advanced without a recorded decision against published criteria, and that the decision, its evidence, and its date are visible to those affected.
+    **Primary assessment:** confirm from the Act Record that:
+    - the plan could not have advanced without a recorded decision against published criteria; and
+    - the decision, its evidence, and its date are visible to those affected.
   - **Secondary measure:** [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Contestability](subcore_03.070_band_accountability.md#contestability).
 
-    **Secondary assessment:** When evaluating the primary trace, test whether affected stakeholders could challenge the gate decision and whether any scope of adoption widened without passing through a gate.
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - affected stakeholders could challenge the gate decision; and
+    - any scope of adoption widened without passing through a gate.
 <a id="gate-c"></a>
 - **What must hold**
-  - **Primary failure:** Treating a gate as a date or a formality: advancing because time passed, because it was convenient, or under pressure, or advancing without a recorded decision against published criteria.
-  - **Secondary failure:** Widening the scope of adoption without passing through a gate.
+  - **Primary failure:** treating a gate as a date or a formality, by advancing:
+    - because time passed;
+    - because it was convenient, or under pressure; or
+    - without a recorded decision against published criteria.
+  - **Secondary failure:** widening the scope of adoption without passing through a gate.
 
 ---
 
@@ -231,7 +266,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
-- Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan under **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) and **CI-4.275** (*Adoption Transition governance and institutional evolution*), and may not narrow this definition.
+- Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
 - Read with:
   - [Gate](subcore_03.085_band_oversight.md#gate),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
@@ -241,41 +276,57 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
 <br>
 
 *In plain terms: gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
 
 - **What it is**
-  - **In scope:** The specific, measurable conditions that an Adoption Transition plan publishes before a phase begins and that must be shown met, on verified evidence, before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
-    - what is measured;
-    - the threshold;
-    - who owns it; and
-    - who verifies it independently.
-  - **In scope:** Criteria scaled to material stake, covering as the stake warrants:
-    - continuity of critical services and survival-supporting access;
-    - readiness of oversight, audit, and contestability pathways;
-    - rollback and fallback feasibility; and
-    - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
-  - **Out of scope:**
+  - **In scope:**
+    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
+      - what is measured;
+      - the threshold;
+      - who owns it; and
+      - who verifies it independently.
+    - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
+      - continuity of critical services and survival-supporting access;
+      - readiness of oversight, audit, and contestability pathways;
+      - whether rollback and fallback are feasible; and
+      - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
+  - **Out of scope:** this entry does not govern:
     - goals or aspirations that cannot be measured;
-    - the contents of a particular plan's criteria, which stay with that plan; and
+    - the contents of a particular plan's criteria, which stay with that plan; or
     - criteria for decisions that are not Adoption Transition gates.
 <a id="gate-criteria-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
-    **Primary assessment:** Confirm from the Act Record that:
+    **Primary assessment:** confirm from the Act Record that:
     - the criteria were published before the phase began;
-    - each states its measure, threshold, owner, and independent verifying authority;
+    - each states its measure, threshold, owner, and independent verifier;
     - the evidence was verified by someone independent of the owner; and
-    - affected stakeholders could comment on the criteria before adoption and could see the evidence and the decision afterward.
+    - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
   - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
 
-    **Secondary assessment:** When evaluating the primary trace, test whether the criteria are strict enough for the class and stake of what is moving, and whether any waiver was approved independently and paired with time-bounded compensating controls.
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - the criteria are strict enough for the class and stake of what is moving; and
+    - any waiver was approved independently and paired with time-bounded compensating controls.
 <a id="gate-criteria-c"></a>
 - **What must hold**
-  - **Primary failure:** Criteria that are unpublished, vague, or unmeasurable; set or loosened after results were known; verified only by their owner; or passed on assertion rather than evidence.
-  - **Secondary failure:** A waiver without independent approval and time-bounded compensating controls, or criteria that are not scaled to the class and stake of what is moving.
+  - **Primary failure:** criteria that are:
+    - unpublished, vague, or unmeasurable;
+    - set or loosened after the results were known;
+    - verified only by their owner; or
+    - passed on assertion rather than evidence.
+  - **Secondary failure:**
+    - a waiver without independent approval and time-bounded compensating controls; or
+    - criteria that are not scaled to the class and stake of what is moving.
 
 ---
 
@@ -307,36 +358,50 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: some decisions are risky enough that the ordinary check is not enough. Heightened scrutiny is the harder check: whoever wants to go ahead must prove the case, safer options must really have been weighed, and outsiders must be able to see and challenge the reasoning. Highest scrutiny is the hardest check, kept for a few cases where a wrong call does the most damage.*
 
 - **What it is**
-  - **In scope — heightened scrutiny:** The stricter review standard that applies wherever a provision of this Constitution calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. Under it:
-    - the actor seeking to act, continue, or expand carries the burden of showing that the requirements are met;
-    - [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) are applied more strictly — materially safer alternatives that would still achieve the activity's legitimate purpose must have been genuinely considered, and any limit must be narrowly tailored to the harm addressed;
-    - review is independent of the actor and the decision is published with its reasons, open to challenge under [Contestability](subcore_03.070_band_accountability.md#contestability); and
-    - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly.
-    <a id="highest-scrutiny"></a>
-  - **In scope — highest scrutiny:** The strictest level of the same standard. It applies only where a provision expressly names it — including credible causal pathways to existential risk or irreversible loss of ecological recovery capacity under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), content-based restriction of expression under [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*) and final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*). On top of everything heightened scrutiny requires:
-    - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
-    - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
-    - reviewers must be functionally independent of the original decision and of anyone who benefits from it.
-  - **Out of scope:**
+  - **In scope:**
+    - **Covers:** one stricter review standard with two levels. **Heightened scrutiny** applies wherever a provision calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. **Highest scrutiny** applies only where a provision expressly names it.
+    - **Rule:** what each level of scrutiny requires:
+      - **heightened scrutiny:**
+        - the actor seeking to act, continue, or expand must show that the requirements are met;
+        - [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) are applied more strictly: safer alternatives that would still achieve the legitimate purpose must have been genuinely considered, and any limit must be narrowly tailored to the harm addressed;
+        - review is independent of the actor, and the decision is published with its reasons and open to challenge under [Contestability](subcore_03.070_band_accountability.md#contestability); and
+        - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly;
+        <a id="highest-scrutiny"></a>
+      - **highest scrutiny**, everything heightened scrutiny requires, plus:
+        - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
+        - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
+        - reviewers must be independent in function of the original decision and of anyone who benefits from it.
+    - **Where highest scrutiny applies:** where a provision expressly names it, including:
+      - credible causal pathways to existential risk, or irreversible loss of ecological recovery capacity, under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
+      - content-based restriction of expression under [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*); and
+      - final anti-constitutional misconduct designation under [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*).
+  - **Out of scope:** this entry does not govern:
     - ordinary [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) review, which applies everywhere without a heightened trigger;
-    - the trigger conditions themselves, which stay with the provisions that invoke this standard;
-    - the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule for choosing among incorporated texts under [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer); and
-    - other uses of "heightened" that name a stronger safeguard, weight, priority, or control rather than a review standard (for example heightened safeguards in Chapter Fourteen or heightened priority for habitat).
+    - what triggers the standard, which stays with the provisions that call for it;
+    - the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule for choosing among incorporated texts under [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer); or
+    - other uses of "heightened" that name a stronger safeguard, weight, priority, or control rather than a review standard, such as heightened safeguards in Chapter Fourteen or heightened priority for habitat.
 <a id="heightened-scrutiny-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the harder review actually happened and can be checked by outsiders — not only whether it was announced.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the harder review actually happened and can be checked by outsiders, not only whether it was announced.
 
-    **Primary assessment:** Confirm from the Act Record that the burden sat with the actor, that the alternatives analysis was real, that review was independent, and that reasons, uncertainty, and disagreement were published in a form others can contest. For highest scrutiny, also confirm that every required element rests on clear, verified evidence and that open doubt was counted against the act under review.
+    **Primary assessment:** confirm from the Act Record that:
+    - the burden sat with the actor;
+    - the alternatives analysis was real;
+    - review was independent; and
+    - reasons, uncertainty, and disagreement were published in a form others can challenge.
+
+    For highest scrutiny, also confirm that every required element rests on clear, verified evidence, and that open doubt was counted against the act under review.
   - **Secondary measure:** [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Contestability](subcore_03.070_band_accountability.md#contestability).
 
-    **Secondary assessment:** Read those co-measures at the stricter setting this entry requires. A passing result under ordinary review does not show a passing result under heightened or highest scrutiny.
+    **Secondary assessment:** read those measures at the stricter setting this entry requires. Passing ordinary review does not show that heightened or highest scrutiny is passed.
 <a id="heightened-scrutiny-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant, where a provision calls for heightened or highest scrutiny, to:
     - shift the burden onto those affected;
     - rely on a checklist, a favorable cost-benefit estimate on paper, or short-term gain in place of the full review;
-    - skip independent review, publication of reasons, or a real chance to contest; or
-    - for highest scrutiny, proceed on unverified evidence or resolve doubt in favor of the act under review.
+    - skip independent review, publication of reasons, or a real chance to challenge; or
+    - for highest scrutiny, proceed on unverified evidence, or resolve doubt in favor of the act under review.
   - **Secondary failure:** treating an ordinary Necessity or Proportionality pass as if it met the heightened setting.
 
 ---
@@ -357,28 +422,34 @@ An audit that can choose what to look at, or a system that can decide what is ma
 *In plain terms: journalism is what sentients do — gathering news, protecting sources, investigating, and publishing — not a badge, title, or press pass. Actions meant to shut that down get heightened scrutiny.*
 
 - **What it is**
-  - **In scope:** Journalistic activity that functions as journalism — judged by what sentients actually do, not by credentials or institutional status — including:
-    - newsgathering;
-    - source protection;
-    - investigation; and
-    - publication.
-    Sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights-Floor, with [heightened-scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) protection under [Article XI-E](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) against state and operator actions meant to impair that activity.
-  - **Out of scope:** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
+  - **In scope:**
+    - **Covers:** activity that functions as journalism, judged by what sentients actually do, not by credentials or institutional status. It includes:
+      - newsgathering;
+      - source protection;
+      - investigation; and
+      - publication.
+    - **Rule:** sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights Floor. [Article XI-E](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [heightened scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny), against state and operator actions meant to impair that activity.
+  - **Out of scope:** this entry does not govern:
+    - press credentials or institutional titles; or
+    - ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether journalistic function and press-directed impairment remain visible and contestable — not hidden behind credential, title, or institutional status.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether journalistic work, and actions aimed at impairing the press, stay visible and open to challenge, not hidden behind credentials, titles, or institutional status.
 
-    **Primary assessment:** Ask what the activity actually does — not what badge, title, org form, or institution someone holds — covering:
-    - newsgathering;
-    - source protection;
-    - investigation; or
-    - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*). Apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    **Primary assessment:**
+    - **what to judge by:** what the activity actually does, not the badge, title, type of organization, or institution someone holds, covering:
+      - newsgathering;
+      - source protection;
+      - investigation; or
+      - publication that serves the information environment;
+    - **how to spot impairment:** by its real effect. An action aimed at the press is an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*);
+    - **how strict:** apply heightened [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;
-  - **Secondary failure:** stretching [Good Faith](subcore_03.070_band_accountability.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so those standards block lawful critical reporting, investigative publication, or dissent;
-  - **Tertiary failure:** credentials, institutional status, or ordinary commercial speech used as the journalism test while newsgathering, investigation, or publication that functions as journalism is absent.
+  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the heightened-scrutiny test.
+  - **Secondary failure:** stretching [Good Faith](subcore_03.070_band_accountability.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
+  - **Tertiary failure:** using credentials, institutional status, or ordinary commercial speech as the test for journalism, when no newsgathering, investigation, or publication functioning as journalism is present.
 
 ---
 
@@ -424,11 +495,10 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (**Materiality** DEC stack; evaluation completeness);
-  - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (proportionality stack read with material effects).
+- Downstream:
+  - **definitions:** [Materiality](subcore_03.085_band_oversight.md#materiality), which applies this threshold as constitutional measurement;
+  - **whole-system evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), for materiality and evaluation completeness;
+  - **principles:** [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), where proportionality is read with material effects.
 - Read with:
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
   - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
@@ -443,20 +513,25 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: big enough to matter — not trivia, cosmetics, or paperwork that changes nothing real.*
 
 - **What it is**
-  - **In scope:** Conditions that can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk).
-  - **Out of scope:** Trivia, cosmetics, or mere paperwork with no meaningful material impact or material risk.
+  - **In scope:**
+    - **Covers:** conditions that can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+  - **Out of scope:** this entry does not govern:
+    - trivia;
+    - cosmetic details; or
+    - paperwork that changes no material impact or material risk.
 <a id="material-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — threshold input for [Materiality](subcore_03.085_band_oversight.md#materiality).
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the threshold that Materiality applies.
 
-    **Primary assessment:** Ask whether the conditions can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) when you look at the whole system, not just a slice.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) — co-measures that can defeat material classification when effects are fragmented or understated.
+    **Primary assessment:** ask whether the conditions can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) when you look at the whole system, not just a slice.
+  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality).
+    - **use them here to ask:** whether a finding that something is not material holds up, or whether the effects were split up or understated.
 
-    **Secondary assessment:** When checking the primary answer, ask whether effects that look small one by one would still look small if you put them together — including system-wide [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) pathways.
+    **Secondary assessment:** alongside the primary assessment, ask whether effects that look small one by one would still look small taken together, including system-wide pathways under [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality).
 <a id="material-c"></a>
 - **What must hold**
   - **Primary failure:** ignoring conditions that the [Materiality](subcore_03.085_band_oversight.md#materiality) test would treat as material.
-  - **Secondary failure:** calling individually small effects immaterial when, taken together or system-wide, they would count as material.
+  - **Secondary failure:** calling small effects immaterial one by one when, taken together or system-wide, they would count as material.
 
 ---
 
@@ -467,11 +542,14 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
-  - [material stake](core_00.000_preamble.md#material-stake) scaling proxy; Chapter Two surfaces this definition across **Safety** (**Chapter Two §14.1**), **Truth** (**Chapter Two §14.2**), **Trust** (**§12**), **§12** stewardship and openness passages, **§13.1**, **§13.2**, and **Chapter Two §12.3.2** where **Materiality** appears in O/M/A/C widgets — see
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) as the principal systems-evaluation home.
+- Downstream:
+  - **principles:** [material stake](core_00.000_preamble.md#material-stake), which this definition scales;
+  - **where Chapter Two uses it** in its O/M/A/C widgets:
+    - [Chapter Two §4 Safety (Harm Constraint)](core_02.000_values_principles.md#4-safety-harm-constraint);
+    - [Chapter Two §5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+    - [Chapter Two §6 Trust and Trustworthiness (Coordination Integrity)](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity); and
+    - the **§12** stewardship and openness passages, **§13.1**, **§13.2**, and **Chapter Two §12.3.2**;
+  - **main home in systems evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
@@ -487,57 +565,60 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: materiality is the threshold at which an impact or risk is big enough in stake to change which duties apply. This entry covers how that is decided, for a system or an event, by looking at the connected whole rather than isolated pieces and counting prospective harm, not only harm that has already happened. Whether a duty applies to an act or an Operating Party at all, area by area, is the separate question that [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) answers; this entry then scales the duties that do apply.*
 
 - **What it is**
-  - **In scope:** Classification decisions that ask whether [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is constitutionally material for:
-    - a system (including [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality)); or
-    - an event, incident, or episode (including prospective [Harm](subcore_03.070_band_accountability.md#harm) under [Material Risk](subcore_03.085_band_oversight.md#material-risk)),
-    when you look at the connected whole rather than isolated pieces.
-  - **Out of scope:**
-    - [Material](subcore_03.085_band_oversight.md#material) threshold trivia, cosmetics, or mere paperwork significance with no stake-scaled duty change; or
-    - ordinary classification disagreement that still evaluates the connected whole under [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Material Risk](subcore_03.085_band_oversight.md#material-risk) —
-    those sit under their own homes or remain ordinary disagreement, not a substitute determination.
+  - **In scope:**
+    - **Covers:** decisions on whether [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is constitutionally material, looking at the connected whole rather than isolated pieces, for:
+      - a system, including [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality); or
+      - an event, incident, or episode, including prospective [Harm](subcore_03.070_band_accountability.md#harm) under [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+    - **Rule:** a materiality determination holds only if the classification is written down, [Auditable](subcore_03.085_band_oversight.md#auditability), and tied to effects that actually matter constitutionally.
+  - **Out of scope:** this entry does not govern:
+    - whether something crosses the [Material](subcore_03.085_band_oversight.md#material) threshold at all, which that entry decides (trivia, cosmetic details, or paperwork that changes no duty scaled to stake); or
+    - ordinary disagreement about a classification that still looks at the connected whole under [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Material Risk](subcore_03.085_band_oversight.md#material-risk).
 <a id="materiality-determination-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Under [material stake](core_00.000_preamble.md#material-stake), ask whether effects are big enough to change which duties apply when you look at the connected whole — for the system or event at issue — covering:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Material Risk](subcore_03.085_band_oversight.md#material-risk) (including prospective [Harm](subcore_03.070_band_accountability.md#harm)); and
-    - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) (when system-wide effects are in play).
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** under [material stake](core_00.000_preamble.md#material-stake), whether effects are big enough to change which duties apply, looking at the connected whole for the system or event at issue, covering:
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+      - [Material Risk](subcore_03.085_band_oversight.md#material-risk), including prospective [Harm](subcore_03.070_band_accountability.md#harm); and
+      - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), when system-wide effects are in play.
 
-    **Primary assessment:** Include all kinds of effects that matter for the case, covering:
-    - realized impact;
-    - prospective harm; and
-    - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) where relevant,
-    and explain the conclusion for the connected whole, not just a convenient slice.
+    **Primary assessment:**
+    - **what to include:** every kind of effect that matters for the case:
+      - realized impact;
+      - prospective harm; and
+      - [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), where relevant;
+    - **how to conclude:** explain the conclusion for the connected whole, not a convenient slice;
+    - **for an event:** ask whether it matters to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), including plausible future harm to that wellbeing, and not only to:
+      - system metrics;
+      - process labels; or
+      - institutional convenience.
+  - **Secondary measure:** [Dependency](subcore_03.075_band_continuity.md#dependency).
+    - **use it here to ask:** whether calling something "not material" only works because the pieces were judged separately, while the connected whole would count as material;
+    - **for an event affecting a sentient:** include downstream effects that travel through dependency, not only the immediate hit on that sentient.
 
-    For an event, ask whether it is relevant to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) — including plausible prospective harm to that wellbeing — not only to:
-    - system metrics;
-    - process labels; or
-    - institutional convenience.
-  - **Secondary measure:** [Dependency](subcore_03.075_band_continuity.md#dependency) — check whether calling something "not material" only works because the pieces were judged separately, while the connected whole would count as material. For an event affecting a sentient, include downstream effects that travel through dependency — not only the immediate hit on that sentient.
-
-    **Secondary assessment:** When checking the primary answer, ask whether the classification would change if you looked at the pieces together instead of one by one, including:
+    **Secondary assessment:** alongside the primary assessment, ask whether the classification would change if the pieces were looked at together instead of one by one, including:
     - isolation;
     - aggregation;
     - dependency; and
     - for an event, downstream effects on other sentients or systems that depend on the affected sentient or on what the event disrupted.
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) and [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) — where boundary games, aggregation avoidance, or proxy metrics defeat honest materiality analysis.
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) and [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), for cases where boundary games, avoided aggregation, or proxy metrics defeat an honest materiality analysis.
 
-    **Tertiary assessment:** Where operators lean on:
+    **Tertiary assessment:** where operators lean on:
     - boundaries;
     - proxies; or
-    - informal low class,
-    apply [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate real materiality analysis from structural manipulation or score gaming.
+    - an informal low class,
+
+    apply [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell a real materiality analysis apart from structural manipulation or score gaming.
 <a id="materiality-determination-c"></a>
 - **What must hold**
-  - A materiality determination holds only if the classification is written down, [Auditable](subcore_03.085_band_oversight.md#auditability), and tied to effects that actually matter constitutionally.
   - **Primary failure:**
-    - paper-only or immaterial labels with no real change to which constitutional duties apply — governance, oversight, capability requirements, or other stake-scaled duties for the system or event at issue;
-    - determinations that skip material effect types — including prospective harm for an event, or whether the event is relevant to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing); or
-    - determinations that lack a justified conclusion.
-  - **Secondary failure:** calling collectively material effects immaterial by:
+    - labels on paper that change nothing about which duties apply to the system or event at issue, whether governance, oversight, capability requirements, or other duties scaled to stake;
+    - determinations that leave out a kind of material effect, such as prospective harm from an event, or whether the event matters to a sentient's [Wellbeing](subcore_03.075_band_continuity.md#wellbeing); or
+    - determinations without a justified conclusion.
+  - **Secondary failure:** calling effects immaterial that are material taken together, by:
     - splitting them up;
     - avoiding aggregation; or
     - ignoring dependency.
-  - **Tertiary failure:** determinations that rest on manipulated boundaries or "the metric looks fine" where [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) or [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** determinations that rest on manipulated boundaries, or on "the metric looks fine", where gaming under the [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) or [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -548,8 +629,14 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: this entry. [Materiality](subcore_03.085_band_oversight.md#materiality) keeps the method that scales duties to [material stake](core_00.000_preamble.md#material-stake). This entry answers a different question: in each main area of life, when does an act, or an Operating Party's ongoing activity, matter enough that a duty applies at all? It does two jobs from one list: it tests whether an act is material, and it tests whether an Operating Party needs a System Charter or Institutional Charter.
-- Downstream: [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) (the test of whether its effect is material); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3); [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1); **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), Class P retention and the P-to-L reclassification edge.
+- Canonical owner: this entry. It answers a different question from [Materiality](subcore_03.085_band_oversight.md#materiality), which keeps the method that scales duties to [material stake](core_00.000_preamble.md#material-stake):
+  - **the question:** in each main area of life, when does an act, or an Operating Party's ongoing activity, matter enough that a duty applies at all?
+  - **two jobs from one list:** it tests whether an act is material, and whether an Operating Party needs a System Charter or Institutional Charter.
+- Downstream:
+  - [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) (the test of whether its effect is material);
+  - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3);
+  - [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1); and
+  - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*): keeping Class P, and the move from Class P to Class L.
 - Read with:
   - [Material](subcore_03.085_band_oversight.md#material),
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
@@ -573,72 +660,110 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: this one list of nine questions does two jobs. It tells whether an act, or an ongoing activity, is material: does it matter enough that duties attach to it? And it tells whether a group needs a System Charter or Institutional Charter: it does when what the group itself does is material in any one area. A quilting circle, a book club, and a community choir answer no to all nine, so they need neither a System Charter nor an Institutional Charter. A hospital (it answers yes on survival, safety, and custody) or a bank (livelihood, custody, and dependence) answers yes on several, so each needs one. A single yes is enough, and size does not matter: a three-member group that runs a clinic needs a System Charter or Institutional Charter just as a large hospital does. Either one is a public statement that the group writes and publishes itself, saying what it claims authority to do and who holds each role. No outside office approves it, and a group that is late or has none is told to fix it, not shut down. The right to form and run a group stands, with only the exceptions in [Chapter Five §4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).*
 
 - **What it is**
-  - **In scope:** The two ways the list is used, both where a duty either applies or does not. Once a duty applies, how strong it is still follows [material stake](core_00.000_preamble.md#material-stake) under [Materiality](subcore_03.085_band_oversight.md#materiality).
-    - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
-      - An act that is not material in any of the nine domains is not a materially binding act, however it is labeled.
-      - For conduct that is not an official act, such as running a service, holding records, or working in an ecosystem, the list tells whether the conduct is material and so which owner's duties attach.
-      - The authority question is about acts. Most of the others are mostly about ongoing conduct.
-    - **The Operating Party test, does this Operating Party need a System Charter or Institutional Charter?** An act or activity counts as an Operating Party's own when the Operating Party takes it in its own name or sets it up to be taken.
-      - If what an Operating Party itself does is material in even one of the nine areas, and the effect reaches beyond its own household or tightly bounded private circle, the Operating Party is Class L or higher (Class L is the class for local, limited-impact Operating Parties), and it must publish a System Charter or Institutional Charter.
-      - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) defines the classes.
-      - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
-      - A member acting alone does not make the Operating Party covered.
-  - <a id="domain-specific-materiality-private-unit"></a>**In scope:** The meaning of private unit in this entry and in **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*): a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them. Effects that reach others, or that others rely on, are beyond the private unit. Ordinary community activity open to others is not a private unit; the nine questions test it.
-  - **In scope:** How the act test applies to a small business, meaning one run by a single sentient or a few. It decides its own affairs without a seat unless an act crosses a line.
-    - **Its own decisions:** What it makes or sells, its prices within ordinary trade, whom it hires, its hours, and whom it buys from are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away. It places seats only on an act that is material in at least one of the nine areas, and its routine decisions are not separated one by one.
-    - **Policy once:** A recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy. Applying the published policy to a case is a clerical step that carries out an already recorded act. It needs no seat of its own unless it departs from the policy or changes its effect.
-    - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the nine questions imply, are published and open to review, and cannot move the line. Core sets no number.
-    - **Seats in common:** A small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
-  - **In scope:** The nine questions that tell whether an act, or an Operating Party's ongoing activity, is material. Each question draws a line. Above the line, the activity is material and the duties of that area attach. Below it, the activity is not material, though every Constitutional Constraint still applies (see the No license rule under What must hold). Each question gives the test for being above the line, what falls below it, and where the duty itself lives.
-    - <a id="domain-specific-materiality-survival"></a>**Survival and essential access.** *Could others lose something they need to live if the Operating Party stopped?*
-      - Material when: the Operating Party supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage, and those who rely on it cannot get a substitute in time.
-      - Not material: sharing something others can easily get elsewhere.
-      - Owners: **Article I** (*Environmental Survival*) and **Article III** (*Survival and Essential Access*).
-    - <a id="domain-specific-materiality-safety"></a>**Safety.** *Could the activity hurt someone who did not choose that risk and cannot walk away?*
-      - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are the care of dependents, products and services that can injure, hazardous materials and vehicles, advice given as medical or psychological care, and the working conditions of those the Operating Party directs.
-      - Not material: risks that adults knowingly accept, can freely leave, and that ordinary life already carries.
-      - Owners: [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), **Article III-D** (*Safe Working Conditions*), **Article VII** (*Self-Ownership*), and **Article VIII** (*Family, Care, and Developing Sentients*).
-    - <a id="domain-specific-materiality-authority"></a>**Authority over others.** *Does the Operating Party make decisions that others must follow, or can treat as final, and that change what they can get or do?*
-      - Material when: the Operating Party takes an official act that others must follow or may rely on as settled and that affects their access to survival essentials, education, safety, livelihood, rights, or standing (such an act is then a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), which takes its materiality from this list and does not feed back into it); or it excludes, disciplines, or removes a member in a way that materially affects any of those.
-      - Not material: giving aid, goods, labor, or services that no one has to accept and that block no one's access; choices inside a private unit; and drafts, recommendations, and invitations that bind no one.
-      - Owners: **Article VI** (*Equal Basic Rights*), **Article X** (*Self-Determination, Agency, and Participation*), **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), and Chapter Six.
-    - <a id="domain-specific-materiality-livelihood"></a>**Livelihood and economic terms.** *Do others depend on the Operating Party for income, or on its prices and terms for something they need?*
-      - Material when: the Operating Party is a major source of others' income (as employer, payer, buyer, or platform), sets prices or terms for something others need and cannot easily replace, or holds market power as [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) describes it.
-      - Not material: occasional exchange among those who can walk away, and ordinary trade where the Operating Party cannot shape the market's terms.
-      - Owners: **Article III-C** (*Labor and Economic Floor*) and **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*).
-    - <a id="domain-specific-materiality-custody"></a>**Custody.** *Does the Operating Party hold things that matter to others, who depend on it to keep them safe?*
-      - Material when: the Operating Party holds funds, assets, credentials, keys, or records and data about other sentients, beyond what its members put in for the Operating Party's own work, and others depend on it to keep them safe, accurate, or available; or it holds [Standing Records](subcore_03.070_band_accountability.md#standing-record) or serves as a forum, certifier, or record office. Personal or sensitive data about non-members counts.
-      - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
-      - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVIII** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
-    - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
-      - Material when: the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
-      - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
-      - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XXII** (*Info-Sphere Integrity*).
-    - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
-      - Material when: others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
-      - Not material: reliance that others can drop without material loss.
-      - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
-    - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
-      - Material when: the activity impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity). Any one of these tests is enough:
-        - the ecosystem would not return to its prior function unaided within the period set for that kind of ecosystem;
-        - the activity moves biodiversity, soil, water, climate stability, or habitat connectivity measurably closer to a tipping point (a level beyond which that ecosystem cannot recover its function unaided), judged on the best available evidence for that kind of ecosystem; or
-        - it draws down a regenerating stock faster than the stock regenerates.
-      - Always covered: a credible causal pathway to irreversible loss of recovery capacity is covered at any scale by **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), whatever the answer to the tests above.
-      - Not material: use within what the ecosystem regenerates. Ordinary household and community activity is expected to stay within recovery unless the system is known to be stressed or the species or habitat is threatened. [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) is a disclosure measure and does not set this line.
-      - Helping an area recover: work that actively restores an ecosystem, such as replanting, habitat or stream repair, removing invasive species, rebuilding soil, or cleanup, is not an impairment, and it does not make an Operating Party material under this question. Done within what the ecosystem can sustain, it is ordinary community activity. It is material only if:
-        - the restoration itself meets one of the three tests above (for example, an introduced species that spreads, or a change to water flow that harms the area downstream); or
-        - it crosses a line in another domain (for example, holding land or funds that others depend on, or publishing recovery claims that others rely on).
-      - Recovery work as contribution: recovery work is recognized as Ecological Stewardship under [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles), and each member may seek that Standing Record as an individual claimant without any System Charter or Institutional Charter ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
-      - Owners: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
-    - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
-      - Material when: the Operating Party's activity, alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, or lock in a state that cannot practically be reversed; or it creates a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
-      - Not material: effects that stay local, bounded, and reversible.
-      - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
-  - **Out of scope:**
-    - The scaling of duties to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality).
-    - The duties themselves, which stay with their owners above.
-    - Contribution: whether and how much work counts as contribution, which stays with Subcore 10-D and does not depend on a finding here.
-    - Any approval or license: a finding of domain-specific materiality classifies an Operating Party for the duties that attach and grants nothing.
+  - **In scope:**
+    - **Covers:** the two ways the list is used, both where a duty either applies or does not. Once a duty applies, how strong it is still follows [material stake](core_00.000_preamble.md#material-stake) under [Materiality](subcore_03.085_band_oversight.md#materiality).
+      - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
+        - An act that is not material in any of the nine domains is not a materially binding act, however it is labeled.
+        - For conduct that is not an official act, such as running a service, holding records, or working in an ecosystem, the list tells whether the conduct is material and so which owner's duties attach.
+        - The authority question is about acts. Most of the others are mostly about ongoing conduct.
+      - **The Operating Party test, does this Operating Party need a System Charter or Institutional Charter?** An act or activity counts as an Operating Party's own when the Operating Party takes it in its own name or sets it up to be taken.
+        - If what an Operating Party itself does is material in even one of the nine areas, and the effect reaches beyond its own household or tightly bounded private circle, the Operating Party is Class L or higher (Class L is the class for local, limited-impact Operating Parties), and it must publish a System Charter or Institutional Charter.
+        - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) defines the classes.
+        - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
+        - A member acting alone does not make the Operating Party covered.
+    - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them.
+      - **beyond it:** effects that reach others, or that others rely on; and
+      - **not a private unit:** ordinary community activity open to others, which the nine questions test.
+    - **Small businesses:** how the act test applies to a small business, meaning one run by a single sentient or a few. It decides its own affairs without a seat unless an act crosses a line.
+      - **Its own decisions:** these are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away:
+        - what it makes or sells;
+        - its prices within ordinary trade;
+        - whom it hires, and its hours; and
+        - whom it buys from.
+
+        It places seats only on an act that is material in at least one of the nine areas, and its routine decisions are not split off one by one.
+      - **Policy once:** a recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy.
+        - **applying it:** applying the published policy to a case is a clerical step that carries out an act already recorded; and
+        - **no seat of its own:** that step needs none, unless it departs from the policy or changes its effect.
+      - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the nine questions imply, are published and open to review, and cannot move the line. Core sets no number.
+      - **Seats in common:** A small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
+    - **The nine questions:** each question tells whether an act, or an Operating Party's ongoing activity, is material in one area. Each gives the test for being above its line, what falls below it, and where the duty itself lives:
+      - **above the line:** the activity is material, and the duties of that area attach; and
+      - **below the line:** the activity is not material, though every Constitutional Constraint still applies (see *No gate* under What must hold).
+
+      The nine questions are:
+      - <a id="domain-specific-materiality-survival"></a>**Survival and essential access.** *Could others lose something they need to live if the Operating Party stopped?*
+        - Material when: the Operating Party supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage, and those who rely on it cannot get a substitute in time.
+        - Not material: sharing something others can easily get elsewhere.
+        - Owners: **Article I** (*Environmental Survival*) and **Article III** (*Survival and Essential Access*).
+      - <a id="domain-specific-materiality-safety"></a>**Safety.** *Could the activity hurt someone who did not choose that risk and cannot walk away?*
+        - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are:
+          - the care of dependents;
+          - products and services that can injure;
+          - hazardous materials and vehicles;
+          - advice given as medical or psychological care; and
+          - the working conditions of those the Operating Party directs.
+        - Not material: risks that adults knowingly accept, can freely leave, and that ordinary life already carries.
+        - Owners: [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), **Article III-D** (*Safe Working Conditions*), **Article VII** (*Self-Ownership*), and **Article VIII** (*Family, Care, and Developing Sentients*).
+      - <a id="domain-specific-materiality-authority"></a>**Authority over others.** *Does the Operating Party make decisions that others must follow, or can treat as final, and that change what they can get or do?*
+        - Material when either:
+          - the Operating Party takes an official act that others must follow or may rely on as settled, and that affects their access to survival essentials, education, safety, livelihood, rights, or standing. Such an act is then a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), which takes its materiality from this list and does not feed back into it; or
+          - it excludes, disciplines, or removes a member in a way that materially affects any of those.
+        - Not material:
+          - giving aid, goods, labor, or services that no one has to accept and that block no one's access;
+          - choices inside a private unit; and
+          - drafts, recommendations, and invitations that bind no one.
+        - Owners: **Article VI** (*Equal Basic Rights*), **Article X** (*Self-Determination, Agency, and Participation*), **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), and Chapter Six.
+      - <a id="domain-specific-materiality-livelihood"></a>**Livelihood and economic terms.** *Do others depend on the Operating Party for income, or on its prices and terms for something they need?*
+        - Material when: the Operating Party is a major source of others' income (as employer, payer, buyer, or platform), sets prices or terms for something others need and cannot easily replace, or holds market power as [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) describes it.
+        - Not material: occasional exchange among those who can walk away, and ordinary trade where the Operating Party cannot shape the market's terms.
+        - Owners: **Article III-C** (*Labor and Economic Floor*) and **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*).
+      - <a id="domain-specific-materiality-custody"></a>**Custody.** *Does the Operating Party hold things that matter to others, who depend on it to keep them safe?*
+        - Material when any of these is true:
+          - the Operating Party holds funds, assets, credentials, keys, or records and data about other sentients, beyond what its members put in for its own work, and others depend on it to keep them safe, accurate, or available. Personal or sensitive data about non-members counts;
+          - it holds [Standing Records](subcore_03.070_band_accountability.md#standing-record); or
+          - it serves as a forum, certifier, or record office.
+        - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
+        - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVIII** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+      - <a id="domain-specific-materiality-information"></a>**Information and truth.** *Will others rely on what the Operating Party says as true when they decide about safety, money, health, rights, or standing?*
+        - Material when either:
+          - the Operating Party states, publishes, rates, or certifies something that others will foreseeably rely on as true for those decisions, at a reach beyond those who know the source; or
+          - it runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure, such as a platform, index, or rating, that others use to find or judge information.
+        - Not material: opinion, art, personal accounts, and correspondence presented as such, and accurate sharing among those who know the source.
+        - Owners: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*), and **Article XXII** (*Info-Sphere Integrity*).
+      - <a id="domain-specific-materiality-dependence"></a>**Dependence and exit.** *Would others lose something real if they left the Operating Party, replaced it, or it failed?*
+        - Material when either:
+          - others have come to rely on the Operating Party so that declining, replacing, or leaving it would cost them materially (access, data, income, community, or time they cannot easily recover); or
+          - its failure or withdrawal would spread to others ([Dependency](subcore_03.075_band_continuity.md#dependency), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)).
+        - Not material: reliance that others can drop without material loss.
+        - Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **Article II-F** (*Continuity and Operator Shutdown*).
+      - <a id="domain-specific-materiality-ecology"></a>**Ecology.** *If the activity stopped today, would the ecosystem recover on its own? And the flipside: is the Operating Party helping an area recover?*
+        - Material when: the activity impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity). Any one of these tests is enough:
+          - the ecosystem would not return to its prior function unaided within the period set for that kind of ecosystem;
+          - the activity moves biodiversity, soil, water, climate stability, or habitat connectivity measurably closer to a tipping point (a level beyond which that ecosystem cannot recover its function unaided), judged on the best available evidence for that kind of ecosystem; or
+          - it draws down a regenerating stock faster than the stock regenerates.
+        - Always covered: a credible causal pathway to irreversible loss of recovery capacity is covered at any scale by **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), whatever the answer to the tests above.
+        - Not material: use within what the ecosystem regenerates. Ordinary household and community activity is expected to stay within recovery unless the system is known to be stressed or the species or habitat is threatened. [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) is a disclosure measure and does not set this line.
+        - Helping an area recover: work that actively restores an ecosystem (such as replanting, habitat or stream repair, removing invasive species, rebuilding soil, or cleanup) is not an impairment. Done within what the ecosystem can sustain, it is ordinary community activity and does not make an Operating Party material here. It is material only if:
+          - the restoration itself meets one of the three tests above (for example, an introduced species that spreads, or a change to water flow that harms the area downstream); or
+          - it crosses a line in another domain (for example, holding land or funds that others depend on, or publishing recovery claims that others rely on).
+        - Recovery work as contribution:
+          - recovery work is recognized as Ecological Stewardship under [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles); and
+          - each member may seek that Standing Record as an individual claimant, without any System Charter or Institutional Charter ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
+        - Owners: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+      - <a id="domain-specific-materiality-systemic"></a>**Systemic and irreversible effects.** *Could the activity, alone or with others, concentrate power, capture something shared, spread a failure, or lock in something that cannot be undone?*
+        - Material when the Operating Party's activity, alone or with others under common control or on the same shared system, can:
+          - concentrate power or capture a shared function;
+          - cascade across systems;
+          - lock in a state that cannot practically be reversed; or
+          - create a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
+        - Not material: effects that stay local, bounded, and reversible.
+        - Owners: [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), **Article XV-A** (*Non-Capture Structure*), **Article XIX** (*System Lifecycle, Environments, and Reversibility*), and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+  - **Out of scope:** this entry does not govern:
+    - how duties scale to material stake, which stays with [Materiality](subcore_03.085_band_oversight.md#materiality);
+    - the duties themselves, which stay with their owners above;
+    - contribution: whether and how much work counts as contribution, which stays with Subcore 10-D and does not depend on a finding here; or
+    - any approval or license: a finding of domain-specific materiality classifies an Operating Party for the duties that attach, and grants nothing.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the answer in each of the nine domains rests on what the Operating Party actually does, decides, holds, and affects, with the reason written down where others can check it.
@@ -647,7 +772,10 @@ Implication can exist without misalignment. Misalignment always implies material
 
     Apply the nine questions together under these rules:
     - **One yes is enough:** An Operating Party is covered when any one question gets a yes. A no in one domain does not cancel a yes in another.
-    - **A practice license settles Safety:** a technical forum finding that names a practice license for an act (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety, so an Operating Party that performs a licensed act for others is at least Class L. A practice clearance does not by itself make one Class L: its class is decided here as for any Operating Party. Being Class L never requires a license or clearance.
+    - **A practice license settles Safety:**
+      - **a license makes the act material:** a technical forum finding that names a practice license for an act (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety. An Operating Party that performs a licensed act for others is therefore at least Class L;
+      - **a clearance does not:** a practice clearance does not by itself make an Operating Party Class L. Its class is decided here, as for any Operating Party; and
+      - **no license needed:** being Class L never requires a license or clearance.
     - **Count related Operating Parties together:** Add up the activity of Operating Parties that are really one operation. This applies in two cases:
       - **Operating Parties run from one center of power:** Operating Parties are one operation when either of these is true:
         - the same sentients, office, or Operating Party can direct or override what each does (what it provides, to whom, on what terms, or whether it continues); or
@@ -662,7 +790,9 @@ Implication can exist without misalignment. Misalignment always implies material
         - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
 
         A funder is part of the operation only if its funding gives it power to direct or override the activity.
-      - **Operating Parties pressing on a stressed shared system:** where many Operating Parties draw on or load the same river, market, or network and it is already under strain, each Operating Party is judged by the part it adds to the total strain, not in isolation. An Operating Party that adds a meaningful part is material. An Operating Party that adds only a trivial part is not, even though the system as a whole is over its line.
+      - **Operating Parties pressing on a stressed shared system:** where many Operating Parties draw on or load the same river, market, or network and it is already under strain, each is judged by the part it adds to the total strain, not in isolation:
+        - an Operating Party that adds a meaningful part is material; and
+        - one that adds only a trivial part is not, even though the system as a whole is over its line.
 
       Splitting an Operating Party into pieces to stay below a line is a boundary game under [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint).
     - **Lower the line for the vulnerable:** Each line sits lower where those affected are developing, dependent, or unable to protect themselves or to leave.
@@ -674,7 +804,8 @@ Implication can exist without misalignment. Misalignment always implies material
       - Size, headcount, regular meetings, and being valued by those served are not crossings.
       - Where a named crossing is still in doubt after the Operating Party's showing, [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) applies.
       - Some kinds of activity are presumptively material under other rules, such as matching in-person personal services or running event markets (**CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) §6.2 (*Ordinary application examples*)), and for those the showing must answer that presumption.
-      - Being below the line says only that the Operating Party needs no System Charter or Institutional Charter and takes on no added duty. It does not set the line for contribution: giving, making, teaching, caring, hosting, and sharing can be recognized as contribution whether or not they are material here ([Subcore 10-D §4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions)).
+      - Being below the line says only that the Operating Party needs no System Charter or Institutional Charter and takes on no added duty. It does not set the line for contribution:
+        - giving, making, teaching, caring, hosting, and sharing can be recognized as contribution whether or not they are material here ([Subcore 10-D §4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions)).
     - **Those inside report a crossing:** Anyone inside an Operating Party that is below every line who notices it crossing a line has a duty to report the crossing:
       - **Who and what:** A member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
       - **Where it goes:** The route in *Challenge route* below. Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar (**CF-16.415 §7** (*Institutional and Local Registrars*)).
@@ -683,24 +814,51 @@ Implication can exist without misalignment. Misalignment always implies material
       - **A crossing is not a wrong:** Crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
       - **Suppression:** Suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)).
       - **Contribution:** A report made in good faith may be recognized as contribution under the Constitutional Alignment descriptor ([Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)). A report that turns out not to show a crossing is not a mark against the reporter.
-      - **Limits:** The duty does not require anyone to act against their own safety or the Rights Floor. A sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty. Silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group, and is never a ground for punishing a sentient who was dependent or afraid. The duty reaches the lines in this entry, which separate Class P from Class L. Moves between higher classes stay with **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*).
+      - **Limits:**
+        - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;
+        - **the vulnerable:** a sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty;
+        - **judging silence:** silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group. It is never a ground for punishing a sentient who was dependent or afraid; and
+        - **which lines:** the duty reaches the lines in this entry, which separate Class P from Class L. Moves between higher classes stay with **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*).
       - **The burden stays:** The duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
-    - **Core sets no numbers; adopter numbers are guides only:** An adopting document may publish amounts as a guide to where a line falls, such as a ceiling on funds held or the recovery period for a kind of ecosystem. Each number is published with its reason. A number may only restate what the domain question implies for that kind of activity and is never set above it. An Operating Party that meets a "Material when" test is over the line whatever a number says. A number is evidence in a showing, not a substitute for it, and it cannot move a line or settle a challenge.
+    - **Core sets no numbers; adopter numbers are guides only:** an adopting document may publish amounts as a guide to where a line falls, such as a ceiling on funds held or the recovery period for a kind of ecosystem.
+      - **with reasons:** each number is published with its reason;
+      - **never above the question:** a number may only restate what the domain question implies for that kind of activity, and is never set above it. An Operating Party that meets a "Material when" test is over the line, whatever a number says; and
+      - **evidence only:** a number is evidence in a showing, not a substitute for it. It cannot move a line or settle a challenge.
   - **Secondary measure:** [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) and [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) — check whether a "below the line" answer holds only because the activity was split across Operating Parties, or judged apart from the shared system it presses on.
 
     **Secondary assessment:** Ask whether the same activity, counted with Operating Parties under common control and with others on the same shared system, would cross a line.
 <a id="domain-specific-materiality-c"></a>
 - **What must hold**
-  - **No gate:** Being above a line starts the duties that attach to it. It never gates forming or operating an Operating Party, apart from the narrow limits in **Articles XIII-A** (*Locks and Holds on Institutional Authority*), **XIII-C** (*Recertification for New Material Authority*), and **XIII-D** (*Practice Licenses and Practice Clearances*), which include the recertification wait for new material authority. Being below a line does not release an Operating Party from any [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint). Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), bind it in full.
-  - **Challenge route:** A finding that rests on this list is challenged on the route that already exists for it, and this entry adds no office, forum, or fee. For a System, that is [§7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability). For an Institution, it is [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification). The challenger names a specific crossing, and the Operating Party answers with its written showing and reasons. Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
-    - **The Operating Party answers first:** A challenge goes first to the Operating Party's published challenge route, and the answer is due inside the **response window**, counted from the challenge. It takes the intake target of the Tier that matches the more critical of the class the Operating Party holds and any class the challenge shows on a prima facie basis, or Tier C where it holds none or holds Class P ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)). A forum is reached when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
-    - **A challenge that names no crossing is returned, not decided:** The Operating Party asks the challenger to name one. That is a completeness step and not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again. At a forum, such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes) and is not refused at intake.
+  - **No gate:**
+    - **above a line:** being above a line starts the duties that attach to it. It never gates forming or operating an Operating Party, apart from these narrow limits, which include the recertification wait for new material authority:
+      - **Article XIII-A** (*Locks and Holds on Institutional Authority*);
+      - **Article XIII-C** (*Recertification for New Material Authority*); and
+      - **Article XIII-D** (*Practice Licenses and Practice Clearances*);
+    - **below a line:** being below a line does not release an Operating Party from any [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint). Safety, Truth, and the Rights Floor bind it in full, including the environmental protections in:
+      - **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
+      - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
+  - **Challenge route:** a finding that rests on this list is challenged on the route that already exists for it. This entry adds no office, forum, or fee.
+    - **for a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
+    - **for an Institution:** [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification);
+    - **how it runs:** the challenger names a specific crossing, and the Operating Party answers with its written showing and reasons.
+
+    Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
+    - **The Operating Party answers first:** a challenge goes first to the Operating Party's published challenge route.
+      - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two classes:
+        - the class the Operating Party holds; and
+        - any class the challenge shows on a prima facie basis.
+
+        Where the Operating Party holds no class, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing));
+      - **when a forum steps in:** when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
+    - **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one.
+      - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again;
+      - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes), and is not refused at intake.
     - **Related challenges are heard once:** Challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under this entry, are heard as one matter under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
     - **A finding stands until something changes:** A finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as the reopening triggers of [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describe. A repeat challenge with neither is answered by pointing to the finding.
     - **A challenge does not stop the Operating Party:** Classification gates no operation ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
       - A pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct.
       - Where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal.
-      - A challenge is review-worthy when it names a specific crossing in a named domain and the Operating Party's written showing leaves a real question about it; the Operating Party does not judge that for itself.
+      - A challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself.
       - A review-worthy challenge extends the due date: a new resolution window starts when it is decided.
       - When an Operating Party is found Class L, the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L.
       - A forum may still grant interim protection under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
@@ -715,7 +873,9 @@ Implication can exist without misalignment. Misalignment always implies material
     - setting an adopter number above what the domain question implies, or relying on a number to sit under a line the facts show the Operating Party is over;
     - blocking an Operating Party from forming or running because it is above a line; or
     - letting an Operating Party ignore a [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) because it is below a line. Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), bind it in full.
-  - **Secondary failure:** splitting, boundary games, or aggregation avoidance that keep an Operating Party below a line; or using the ordinary-community label to shelter a real crossing.
+  - **Secondary failure:**
+    - splitting, boundary games, or avoided aggregation that keep an Operating Party below a line; or
+    - using the ordinary-community label to shelter a real crossing.
 
 ---
 
@@ -727,7 +887,11 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](core_00.000_preamble.md#material-stake).
-- Downstream: [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (*the nine questions are put to an Operating Party*); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*whether an Operating Party must publish a System Charter or Institutional Charter*); **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) (*its class*); [Chartered Party](subcore_03.075_band_continuity.md#chartered-party) (*an Operating Party that has published a System Charter or Institutional Charter, or must*).
+- Downstream:
+  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (*the nine questions are put to an Operating Party*);
+  - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*whether an Operating Party must publish a System Charter or Institutional Charter*);
+  - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) (*its class*); and
+  - [Chartered Party](subcore_03.075_band_continuity.md#chartered-party) (*an Operating Party that has published a System Charter or Institutional Charter, or must*).
 - Read with:
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
   - [Chartered Party](subcore_03.075_band_continuity.md#chartered-party),
@@ -736,7 +900,10 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
   - [Governance](subcore_03.070_band_accountability.md#governance), and
   - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint).
-- Distinguish: an Operating Party is whoever the nine questions of Domain-Specific Materiality are put to, before it is known whether it is a System, an Institution, or a smaller group. It is wider than a System or an Institution and wider than a [Chartered Party](subcore_03.075_band_continuity.md#chartered-party). Every Chartered Party is an Operating Party, and a Class P Operating Party that has not published a System Charter or Institutional Charter is not a Chartered Party. The test, the aggregation rule, and the challenge route live in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), not in this entry. Naming an Operating Party adds no duty, no class, and no gate.
+- Distinguish:
+  - **who it is:** an Operating Party is whoever the nine questions of Domain-Specific Materiality are put to, before it is known whether it is a System, an Institution, or a smaller group;
+  - **wider than a Chartered Party:** it is wider than a System or an Institution, and wider than a [Chartered Party](subcore_03.075_band_continuity.md#chartered-party). Every Chartered Party is an Operating Party, but a Class P Operating Party that has not published a System Charter or Institutional Charter is not a Chartered Party;
+  - **where the rules live:** the test, the rule for counting related parties together, and the challenge route live in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), not in this entry. Naming an Operating Party adds no duty, no class, and no gate.
 
 </details>
 
@@ -745,30 +912,33 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: an **Operating Party** is whoever actually does the activity: a single sentient, a group of sentients acting together, a system, or an institution. The nine questions in Domain-Specific Materiality are put to it. If what it does is material in any one area, it is Class L or higher and must publish a System Charter or Institutional Charter, which makes it a Chartered Party. If not, it stays Class P. Naming the party adds no duty and gates nothing.*
 
 - **What it is**
-  - **In scope:** A sentient, a group of sentients acting together, a [System](subcore_03.075_band_continuity.md#system), or an [Institution](subcore_03.075_band_continuity.md#institution) that takes an act or runs an activity in its own name, or sets it up to be taken. It includes:
-    - a quilting circle, a book club, a community choir, or a household;
-    - a small business run by one sentient or a few;
-    - a cooperative, a clinic, a hospital, or a bank; and
-    - related Operating Parties that [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) counts together as one operation.
-  - **Out of scope:**
+  - **In scope:**
+    - **Covers:** a sentient, a group of sentients acting together, a [System](subcore_03.075_band_continuity.md#system), or an [Institution](subcore_03.075_band_continuity.md#institution) that takes an act or runs an activity in its own name, or sets it up to be taken. It includes:
+      - a quilting circle, a book club, a community choir, or a household;
+      - a small business run by one sentient or a few;
+      - a cooperative, a clinic, a hospital, or a bank; and
+      - related Operating Parties that [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) counts together as one operation.
+    - **Rule:** every duty that applies to an Operating Party follows the activity through relabeling, splitting, merging, succession, or change of legal form.
+  - **Out of scope:** this entry does not govern:
     - a member acting alone inside a group, whose act does not make the group's activity material or the group covered;
     - the act or activity itself, which is what Domain-Specific Materiality tests;
     - an office or seat inside an Operating Party, and the sentient who holds it; and
-    - any license or gate. Naming an Operating Party grants no permission and withholds none.
+    - any license or gate: naming an Operating Party grants no permission and withholds none.
 <a id="operating-party-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the party that does the activity is the party the test is put to.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the party that does the activity is the party the test is put to.
 
-    **Primary assessment:** Identify the Operating Party by what it actually does, decides, holds, and affects, not by its label, size, or legal form, and test whether:
+    **Primary assessment:** identify the Operating Party by what it actually does, decides, holds, and affects, not by its label, size, or legal form, and test whether:
     1. each act or activity is attributed to the party that takes it in its own name or sets it up to be taken;
     2. Operating Parties run from one center of power are counted as one operation under Domain-Specific Materiality; and
     3. renaming, splitting, merging, or reincorporating the party leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — co-measures that test who actually directs the party.
+  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+    - **use them here to ask:** who actually directs the party.
 
-    **Secondary assessment:** When evaluating the primary trace, identify any actor that directs the activity without being named as the party, and evaluate the party by where authority actually sits.
+    **Secondary assessment:** alongside the primary assessment, identify any actor that directs the activity without being named as the party, and judge the party by where authority actually sits.
 <a id="operating-party-c"></a>
 - **What must hold**
-  - Every duty that applies to an Operating Party follows the activity through relabeling, splitting, merging, succession, or change of legal form.
   - **Primary failure:** using a label, size, legal form, or division into pieces to claim that the party doing the activity is not the Operating Party, or to keep its activity below a line.
   - **Secondary failure:** an act or activity that no Operating Party answers for.
 
@@ -797,23 +967,30 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: you may not make a big problem look small by redrawing boxes, splitting pieces, or reclassifying your way out of it.*
 
 - **What it is**
-  - **In scope:** A ban on shrinking materiality by manipulating [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), aggregation, or classification contrary to [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity).
-  - **Out of scope:** Ordinary disagreement about materiality, or honest boundary clarification that does not shrink collectively material effects through splitting, aggregation games, or reclassification.
+  - **In scope:**
+    - **Covers:** a ban on making materiality look smaller by manipulating [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), aggregation, or classification, contrary to [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity).
+  - **Out of scope:** this entry does not govern:
+    - ordinary disagreement about materiality; or
+    - honest clarification of a boundary that does not shrink effects that are material taken together, whether by splitting, aggregation games, or reclassification.
 <a id="materiality-integrity-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality) — ask whether anyone is making a material problem look smaller by redrawing boxes, splitting pieces, or reclassifying around it.
+  - **Primary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **use it here to ask:** whether anyone is making a material problem look smaller by redrawing boxes, splitting pieces, or reclassifying around it.
 
-    **Primary assessment:** Look for structural moves that would defeat honest [Materiality](subcore_03.085_band_oversight.md#materiality), including:
+    **Primary assessment:** look for structural moves that would defeat an honest [Materiality](subcore_03.085_band_oversight.md#materiality) analysis, including:
     - splitting;
-    - aggregation avoidance; and
+    - avoiding aggregation; and
     - boundary games.
-  - **Secondary measure:** [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — co-measures that defeat manipulation or proxy gaming of materiality.
+  - **Secondary measure:** [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+    - **use them here to ask:** whether materiality was manipulated, or gamed through proxies.
 
-    **Secondary assessment:** When checking the primary answer, include [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) paths that would hide collectively material effects.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) that would hide effects that are material taken together.
 <a id="materiality-integrity-constraint-c"></a>
 - **What must hold**
-  - **Primary failure:** treating collectively material effects as immaterial through structural manipulation.
-  - **Secondary failure:** boundary or aggregation games that defeat [Auditability](subcore_03.085_band_oversight.md#auditability), or relying on "the metric looks fine" where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+  - **Primary failure:** treating effects that are material taken together as immaterial, through structural manipulation.
+  - **Secondary failure:**
+    - boundary or aggregation games that defeat [Auditability](subcore_03.085_band_oversight.md#auditability); or
+    - relying on "the metric looks fine" where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -824,8 +1001,8 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
+- Downstream:
+  - Integrative Materiality: [Materiality](subcore_03.085_band_oversight.md#materiality) (*Materiality as constitutional measurement*);
   - [material stake](core_00.000_preamble.md#material-stake) scaling proxy;
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
@@ -848,33 +1025,34 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: how far the effects reach, how big they are, and how severe — looking at the whole system, not just the headline or the paperwork.*
 
 - **What it is**
-  - **In scope:** Effects for [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), and constitutional evaluation, covering:
-    - how far they reach;
-    - how large they are; and
-    - how severe they are.
-  - **Out of scope:**
-    - mere attention, visibility, or paperwork significance with no reach, size, or severity stake; or
-    - prospective [Material Risk](subcore_03.085_band_oversight.md#material-risk) analysis —
-    that sits under its own home.
+  - **In scope:**
+    - **Covers:** effects that count for [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), and constitutional evaluation, measured by:
+      - how far they reach;
+      - how large they are; and
+      - how severe they are.
+  - **Out of scope:** this entry does not govern:
+    - attention, visibility, or paperwork significance with no stake in reach, size, or severity; or
+    - analysis of future risk, which belongs to [Material Risk](subcore_03.085_band_oversight.md#material-risk).
 <a id="material-impact-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — scope-and-severity input for materiality classification.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the reach and severity of effects that Materiality classifies.
 
-    **Primary assessment:** Trace how far, how large, and how severe the effects are for the whole system — including:
+    **Primary assessment:** trace how far, how large, and how severe the effects are for the whole system, including:
     - direct effects;
     - indirect effects;
     - delayed effects;
     - cumulative effects; and
-    - cross-system consequences.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity.md#dependency) — co-measures that can defeat impact assessment when looking only at pieces understates effects.
+    - consequences across systems.
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity.md#dependency).
+    - **use them here to ask:** whether looking only at pieces understates the effects.
 
-    **Secondary assessment:** When checking the primary answer, include [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), and cross-system spread that would change the material classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), and spread across systems that would change the material classification.
 <a id="material-impact-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - prospective-risk talk used in place of actual reach, size, or severity analysis; or
+    - talk of future risk used in place of an analysis of actual reach, size, or severity; or
     - material impacts that do not trigger the right constraints under [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Transparency](subcore_03.085_band_oversight.md#transparency).
-  - **Secondary failure:** fragmented or dependency-hidden effects labeled immaterial when joint analysis would classify them as material.
+  - **Secondary failure:** labeling effects immaterial because they were split up or hidden behind dependency, when analysis of them together would classify them as material.
 
 ---
 
@@ -885,8 +1063,8 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality as constitutional measurement*); Principles:
+- Downstream:
+  - Integrative Materiality: [Materiality](subcore_03.085_band_oversight.md#materiality) (*Materiality as constitutional measurement*);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (tail risks, existential risk posture);
   - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (**Risk**, **Irreversible Harm**, **Existential Risk** index).
@@ -904,32 +1082,33 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: how likely harm is, how fast it can arrive, and how hard it is to undo — including rare but severe outcomes.*
 
 - **What it is**
-  - **In scope:** Prospective [Harm](subcore_03.070_band_accountability.md#harm), covering:
-    - how likely it is;
-    - how fast it can arrive; and
-    - how hard it is to undo.
-  - **Out of scope:**
-    - speculative worry without a plausible harm pathway; or
-    - realized [Harm](subcore_03.070_band_accountability.md#harm) already in hand —
-    that sits under Harm / [Material Impact](subcore_03.085_band_oversight.md#material-impact), not prospective risk alone.
+  - **In scope:**
+    - **Covers:** prospective [Harm](subcore_03.070_band_accountability.md#harm), measured by:
+      - how likely it is;
+      - how fast it can arrive; and
+      - how hard it is to undo.
+  - **Out of scope:** this entry does not govern:
+    - speculative worry without a plausible path to harm; or
+    - [Harm](subcore_03.070_band_accountability.md#harm) that has already happened, which belongs to Harm and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
 <a id="material-risk-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — likelihood-and-irreversibility input for material risk classification.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the likelihood and irreversibility of harm that Materiality classifies.
 
-    **Primary assessment:** Looking at the whole system, include:
+    **Primary assessment:** looking at the whole system, include:
     - expected outcomes;
-    - rare-but-severe (tail) outcomes;
+    - rare but severe (tail) outcomes;
     - how fast [Harm](subcore_03.070_band_accountability.md#harm) can arrive; and
     - how irreversible that harm can be.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) — co-measures that can defeat risk classification when tail or systemic risk pathways are ignored.
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - **use them here to ask:** whether tail or systemic paths to harm were ignored.
 
-    **Secondary assessment:** When checking the primary answer, include [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) paths that would change the material-risk classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) that would change the material-risk classification.
 <a id="material-risk-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - realized harm labeled as only future risk; or
-    - material risk not addressed and constrained under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity.md#risk), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
-  - **Secondary failure:** tail or irreversible harm pathways excluded when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
+    - harm that has already happened, labeled as only future risk; or
+    - material risk that is not addressed and constrained under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity.md#risk), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **Secondary failure:** leaving out tail or irreversible paths to harm while [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
 
 ---
 
@@ -956,26 +1135,28 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: when you are not sure whether something is material, default to the safer (higher) classification — do not wait for certainty or hope for a low label.*
 
 - **What it is**
-  - **In scope:** What to do by default when [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is uncertain.
-  - **Out of scope:**
-    - cases where materiality is already settled with no remaining material uncertainty; or
-    - ordinary [Materiality](subcore_03.085_band_oversight.md#materiality) once uncertainty is not material —
-    those sit under settled classification, not this precautionary default.
+  - **In scope:**
+    - **Covers:** what to do by default when [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is uncertain.
+    - **Rule:** when materiality cannot be ruled out, classify on the side of caution.
+  - **Out of scope:** this entry does not govern cases that are already settled:
+    - where materiality is decided and no material uncertainty remains; or
+    - ordinary [Materiality](subcore_03.085_band_oversight.md#materiality) once the uncertainty is no longer material.
 <a id="materiality-under-uncertainty-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — precautionary default when materiality cannot be excluded.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the cautious default for when materiality cannot be ruled out.
 
-    **Primary assessment:** Default to precaution when you cannot rule materiality out — including when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible under uncertainty.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) — co-measures that require conservative classification under uncertainty.
+    **Primary assessment:** default to caution when you cannot rule materiality out, including when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
+  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - **use them here to ask:** whether the uncertainty calls for a cautious classification.
 
-    **Secondary assessment:** When checking the primary answer, include [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) paths that would require a conservative default classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) that would call for a cautious default classification.
 <a id="materiality-under-uncertainty-c"></a>
 - **What must hold**
-  - **Primary failure:**
-    - waiting for certainty before classifying while material impact or risk remains uncertain;
-    - optimistic low classification while material impact or risk remains uncertain; or
-    - failure to default to conservative classification under uncertainty where [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) requires it.
-  - **Secondary failure:** optimism or informal low classification where [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) requires precaution.
+  - **Primary failure:** while material impact or risk remains uncertain:
+    - waiting for certainty before classifying;
+    - choosing an optimistic low classification; or
+    - failing to default to a cautious classification where [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) requires it.
+  - **Secondary failure:** optimism, or an informal low classification, where [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) calls for caution.
 
 ---
 
@@ -1007,56 +1188,69 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: when the score no longer matches reality — a dashboard, class label, or compliance indicator that says one thing while the real condition says another — including cooking the score so it looks fine while conditions stay bad, get worse, or go unmeasured.*
 
 - **What it is**
-  - **In scope:** A material gap between a proxy and the constitutionally material reality it claims to represent, covering:
-    - the gap itself; and
-    - conduct, design, reporting, or incentives that improve, preserve, or manipulate the proxy while the underlying reality stays degraded, worsens, or is not measured.
-    Proxies include:
-    - metrics;
-    - model signals;
-    - formal class;
-    - compliance indicators; and
-    - administrative shorthand.
-    Claimed realities include rights, risks, burdens, harms, capabilities, and outcomes.
-  - **Out of scope:** Ordinary measurement noise; a small non-material gap that does not detach the proxy from constitutionally relevant reality; or honest metric improvement that tracks real outcomes.
+  - **In scope:**
+    - **Covers:** a material gap between a proxy and the reality it claims to stand for. It includes:
+      - the gap itself; and
+      - conduct, design, reporting, or incentives that improve, keep up, or manipulate the proxy while the reality underneath stays poor, gets worse, or goes unmeasured.
+    - **What counts as a proxy:**
+      - metrics;
+      - model signals;
+      - formal class;
+      - compliance indicators; and
+      - administrative shorthand.
+    - **What a proxy may claim to stand for:** rights, risks, burdens, harms, capabilities, and outcomes.
+    - **Rule:** proxies must stay in line with the reality they stand for when the whole system is running, including when incentives or design would otherwise cook the score.
+  - **Out of scope:** this entry does not govern:
+    - ordinary measurement noise;
+    - a small gap that is not material and does not cut the proxy loose from the reality that matters; or
+    - an honest improvement in a metric that tracks real outcomes.
 <a id="proxy-divergence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Can sentients see, verify, and rely on what systems represent?* / *Do reward structures, market power, and answerability keep duties real?* Use them here to ask whether proxies still track constitutionally material reality — and whether reward, reporting, or gating still rests on those proxies after they diverge, including when the score is being gamed or protected.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Can sentients see, verify, and rely on what systems represent?* / *Do reward structures, market power, and answerability keep duties real?*
+    - **use them here to ask:**
+      - whether proxies still track the reality that matters; and
+      - whether reward, reporting, or gating still rests on a proxy after it has drifted, including when the score is being gamed or protected.
 
-    **Primary assessment:** Ask whether optimization, reporting, gating, or review still leans on a proxy after evidence shows that proxy no longer tracks the constitutionally material reality. Look for score-cooking moves, including:
-    - dashboard optimization;
-    - threshold gaming;
-    - selective sampling;
-    - denominator manipulation;
-    - excluded populations;
-    - automated score improvement;
-    - model reward hacking;
-    - compliance theater; and
-    - narrative substitution.
-    A metric is not reliable when it cannot be traced to observed material outcomes, or when incentives predictably pull it away from those outcomes.
-  - **Secondary measure:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), and [Auditability](subcore_03.085_band_oversight.md#auditability) — co-measures that can defeat proxy integrity even when reported indicators look stable.
+    **Primary assessment:** ask whether optimization, reporting, gating, or review still leans on a proxy after evidence shows that it no longer tracks the reality that matters. Look for ways of cooking the score, including:
+    - **gaming the number:**
+      - dashboard optimization;
+      - threshold gaming;
+      - automated score improvement; and
+      - model reward hacking;
+    - **shaping who is counted:**
+      - selective sampling;
+      - denominator manipulation; and
+      - excluded populations;
+    - **replacing results with show:**
+      - compliance theater; and
+      - narrative substitution.
 
-    **Secondary assessment:** When checking the primary answer, look for:
-    - selection effects;
-    - boundary manipulation;
-    - missing populations;
-    - feedback loops;
-    - gaming incentives;
-    - adversarial adaptation; and
-    - aggregate harms hidden by favorable local indicators —
-    together with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Auditability](subcore_03.085_band_oversight.md#auditability).
-  - **Tertiary measure:** [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and Rights-Floor outcomes — where proxies stand in for what sentients actually experience.
+    A metric is not reliable when it cannot be traced to observed material outcomes, or when incentives predictably pull it away from them.
+  - **Secondary measure:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), and [Auditability](subcore_03.085_band_oversight.md#auditability).
+    - **use them here to ask:** whether proxy integrity has failed even though the reported indicators look stable.
 
-    **Tertiary assessment:** Where proxies stand in for outcome measures, trace to [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), or Rights-Floor delivery — separate durable constitutional outcomes from proxy throughput.
+    **Secondary assessment:** alongside the primary assessment, and together with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Auditability](subcore_03.085_band_oversight.md#auditability), look for:
+    - **who is missing or selected:**
+      - selection effects;
+      - boundary manipulation; and
+      - missing populations;
+    - **how the system reacts:**
+      - feedback loops;
+      - gaming incentives; and
+      - adversarial adaptation; and
+    - **what good local numbers hide:** harms that add up across the whole system.
+  - **Tertiary measure:** [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and Rights-Floor outcomes, where proxies stand in for what sentients actually experience.
+
+    **Tertiary assessment:** where proxies stand in for outcome measures, trace them to [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), or what the Rights Floor delivers, and tell lasting constitutional outcomes apart from proxy throughput.
 <a id="proxy-divergence-c"></a>
 - **What must hold**
-  - A system satisfies **Proxy Divergence** discipline only if proxies stay aligned with constitutionally material reality under full-system conditions — including when incentives or design would otherwise cook the score.
   - **Primary failure:**
     - treating a proxy as decisive when the gap is material;
-    - claiming compliance from improved metrics while material outcomes stay deficient;
-    - designing indicators that can be satisfied without satisfying the underlying duty; or
-    - suppressing evidence that indicators have come detached from reality.
-  - **Secondary failure:** using "the metric looks fine" to skip direct evaluation of Rights-Floor, safety, truth, wellbeing, ecological, or agency outcomes while divergence is reasonably observable.
-  - **Tertiary failure:** refusing correction after the gap between reported indicators and what sentients actually experience becomes reasonably observable.
+    - claiming compliance from better metrics while material outcomes stay poor;
+    - designing indicators that can be met without meeting the duty underneath; or
+    - suppressing evidence that indicators have come loose from reality.
+  - **Secondary failure:** using "the metric looks fine" to skip a direct check of Rights-Floor, safety, truth, wellbeing, ecological, or agency outcomes while divergence can reasonably be seen.
+  - **Tertiary failure:** refusing to correct course once the gap between reported indicators and what sentients actually experience can reasonably be seen.
 
 ---
 
@@ -1083,22 +1277,27 @@ Implication can exist without misalignment. Misalignment always implies material
 *In plain terms: a real drop in how well a protected condition holds — safety, honest knowledge, or meaningful agency — not a brief blip, planned maintenance, or a worse score on a dashboard that does not track those conditions.*
 
 - **What it is**
-  - **In scope:** A non-trivial drop in how well a protected constitutional condition holds, covering:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
-    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); or
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
-  - **Out of scope:** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
+  - **In scope:**
+    - **Covers:** a real drop, not a trivial one, in how well a protected constitutional condition holds, such as:
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+      - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); or
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+  - **Out of scope:** this entry does not govern changes that do not meaningfully reduce safety, epistemic integrity, or meaningful agency, such as:
+    - trivial dips in operational metrics or system throughput;
+    - planned maintenance; or
+    - temporary blips.
 <a id="material-degradation-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality ([Materiality](subcore_03.085_band_oversight.md#materiality)) — degradation signal for materiality classification.
+  - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the signal that a protected condition has dropped.
 
-    **Primary assessment:** Include scaling and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity.md#risk) when judging a non-trivial drop in protected conditions.
-  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Risk](subcore_03.075_band_continuity.md#risk), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — co-measures that can defeat degradation assessment when proxies hide decline.
+    **Primary assessment:** when judging whether a protected condition has really dropped, include effects of scale and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity.md#risk).
+  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality), [Risk](subcore_03.075_band_continuity.md#risk), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+    - **use them here to ask:** whether proxies are hiding a decline.
 
-    **Secondary assessment:** When checking the primary answer, apply [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where metrics hide material degradation.
+    **Secondary assessment:** alongside the primary assessment, apply [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where metrics hide material degradation.
 <a id="material-degradation-c"></a>
 - **What must hold**
-  - **Primary failure:** material degradation not treated as material under [Materiality](subcore_03.085_band_oversight.md#materiality).
+  - **Primary failure:** material degradation that is not treated as material under [Materiality](subcore_03.085_band_oversight.md#materiality).
   - **Secondary failure:** keeping proxy indicators looking stable while [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), or [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) materially degrades.
 
 ---
@@ -1200,45 +1399,49 @@ See **Anti-Segmentation Principle**.
 *In plain terms: telling affected sentients enough about how a system works, its limits, and its risks that they can genuinely understand and question it — not burying them in noise.*
 
 - **What it is**
-  - **In scope:** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, and what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) and [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-    - If a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its class requires — not behind a paywall or available only to insiders — wherever [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) applies.
-    - If publishing the raw material would violate lawful protections, the owner must still publish the strongest public substitute reasonably possible online, without gutting accountability or [Contestability](subcore_03.070_band_accountability.md#contestability) — for example:
-      - aggregation;
-      - de-identification;
-      - summary disclosure;
-      - delayed disclosure; or
-      - qualified audit access.
-  - **Out of scope:**
-    - [Auditability](subcore_03.085_band_oversight.md#auditability) reconstruction channels alone;
-    - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) Type O floor mechanics as such; or
-    - ordinary commercial marketing that is not decision-relevant disclosure to affected parties —
-    those sit under their own homes or ordinary commercial speech.
+  - **In scope:**
+    - **Covers:** giving affected sentients enough information about how a system behaves outwardly, its limits and uncertainties, and what depends on it, that they can understand what it does and what risks it creates.
+    - **Rule:**
+      - **limits still apply:** legitimate safety and security limits still apply, consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) and [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
+      - **free to the public:** wherever [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) applies and a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its class requires, not behind a paywall or open only to insiders; and
+      - **substitutes when raw material is protected:** if publishing the raw material would violate lawful protections, the owner must still publish online the strongest public substitute reasonably possible, without gutting accountability or [Contestability](subcore_03.070_band_accountability.md#contestability), such as:
+        - aggregation;
+        - de-identification;
+        - summary disclosure;
+        - delayed disclosure; or
+        - qualified audit access.
+  - **Out of scope:** this entry does not govern:
+    - the reconstruction channels of [Auditability](subcore_03.085_band_oversight.md#auditability) on their own;
+    - the mechanics of the Type O floor under [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) as such; or
+    - ordinary commercial marketing that is not decision-relevant disclosure to affected parties.
 <a id="transparency-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether affected parties get decision-relevant clarity about function, limits, and risk — not volume, noise, or insider-only access.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether affected parties get decision-relevant clarity about function, limits, and risk, not volume, noise, or insider-only access.
 
-    **Primary assessment:** Compare what is disclosed to [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity.md#dependency).
-  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Verifiability](subcore_03.085_band_oversight.md#verifiability) — co-measures that can defeat transparency even when disclosure volume is high.
+    **Primary assessment:** compare what is disclosed with [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity.md#dependency).
+  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Verifiability](subcore_03.085_band_oversight.md#verifiability).
+    - **use them here to ask:** whether transparency fails even though a lot is disclosed.
 
-    **Secondary assessment:** When checking the primary answer:
+    **Secondary assessment:** alongside the primary assessment:
     - spot volume, obscurity, or formatting standing in for decision-relevant clarity; and
-    - apply safety- and security-justified limits consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+    - apply limits justified by safety and security, consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
 
-    Decision-relevant disclosure fails in practice when it cannot be checked — do not treat unverifiable disclosure as decision-relevant clarity. [Verifiability](subcore_03.085_band_oversight.md#verifiability) owns those verification conditions, including:
+    Disclosure that cannot be checked is not decision-relevant clarity. [Verifiability](subcore_03.085_band_oversight.md#verifiability) owns the conditions for checking it, including:
     - practical access;
-    - independence from operator self-assertion;
+    - independence from the operator's own word;
     - proportionate burden; and
     - reliability under stress, misuse, and adversarial pressure.
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where volume, formatting, or procedural opacity stands in for decision-relevant clarity.
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where volume, formatting, or procedural opacity stands in for decision-relevant clarity.
 
-    **Tertiary assessment:** Where operators lean on disclosure volume or formatting, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate real transparency from burying sentients in volume.
+    **Tertiary assessment:** where operators lean on disclosure volume or formatting, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell real transparency apart from burying sentients in volume.
 <a id="transparency-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - a data dump, mountain of documents, paywall, or insider-only access with no real decision-relevant clarity about function and risk for affected sentients; or
-    - material omissions or disclosures that foreseeably block informed participation or [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) where required.
-  - **Secondary failure:** safety- or security-framed limits that defeat materially required clarity without satisfying [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
-  - **Tertiary failure:** disclosure volume or formatting treated as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+    - a data dump, a mountain of documents, a paywall, or insider-only access that gives affected sentients no real decision-relevant clarity about function and risk; or
+    - material omissions or disclosures that foreseeably block informed participation or [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) where it is required.
+  - **Secondary failure:** limits described as safety or security measures that defeat clarity the stakes require, without satisfying [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+  - **Tertiary failure:** treating disclosure volume or formatting as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -1250,9 +1453,9 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Downstream: **
-  - [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems)** (*Type O Baseline for Class A/B/C Systems*); **
-  - [Subcore 4-A §12.3 Type O (open, public oversight baseline disclosure data)](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*);
+- Downstream:
+  - [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems) (*Type O Baseline for Class A/B/C Systems*);
+  - [Subcore 4-A §12.3 Type O (open, public oversight baseline disclosure data)](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data) (*typing and O/E/G relationship*);
   - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
   - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*Transparency and Auditability of the System Certification Record*) and
@@ -1278,67 +1481,74 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the minimum public disclosure high-impact systems must publish so sentients can understand, oversee, and challenge them — including purpose, class, dependencies, status, risk, performance, failures, governance, stakeholder effects, constitutional alignment, and the public face of the System Charter, classification, data-typing, and System Certification Records — with a strong public substitute when raw private or non-baseline records cannot be released.*
 
 - **What it is**
-  - **In scope:** The required public disclosure floor so sentients can oversee and challenge materially impactful systems — especially **Class A**, **Class B**, and **Class C** under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. Coverage follows the governing [System Charter](subcore_03.075_band_continuity.md#system-charter), assigned class, and observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries). It includes what sentients need to understand:
-    - purpose and what the system does;
-    - how it is classified;
-    - dependency structure and what depends on it;
-    - operational status and how it is running;
-    - material risks, performance, and failures;
-    - how it is governed, including who holds material authority and answers for what, and the incentives and reward structures behind it;
-    - material audit outcomes;
-    - stakeholder effects; and
-    - how aligned it is with this Constitution.
-  - **Class A/B/C Type O publications:** Where the **Type O** baseline applies for **Class A**, **Class B**, or **Class C**, that floor includes — at public-baseline fidelity, including lawful substitutes — publication or a usable public view of:
-    - the governing [System Charter](subcore_03.075_band_continuity.md#system-charter);
-    - the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record);
-    - the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record); and
-    - the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) produced by [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification), including material governance and audit outcomes required for baseline visibility.
-  - **Certification data, all classes:** The published content of every [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O** for every system class, at public-baseline fidelity including lawful substitutes. This does not extend the full disclosure floor above to Class L or Class P systems.
-  - **Topic satisfaction:** Baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be satisfied through those System Classification, System Data Types, and System Certification Records, [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) where systemic risk is in scope, and other lawful **Type O** summaries or substitutes — not by omitting the topics.
-  - **Lawful substitutes:** Stay in scope where **Type G**, **Type E**, or other source records stay non-public, non-baseline, or otherwise restricted, including:
-    - aggregation;
-    - de-identification;
-    - summary or delayed disclosure; and
-    - comparable artifacts.
-  - **Type O / Type E / Type G relationship:**
-    - This disclosure floor is typed and handled as **Type O**.
-    - **Type E** holds survival- and coordination-critical content streams; **Type G** holds audit-accessible governance and operational source that is not public by default.
-    - Neither **Type E** nor **Type G** is itself the public floor.
-    - Published baseline artifacts drawn from them — including substitutes — are **Type O**; underlying streams may remain under their original type.
-    - Systems-layer typing, substitute mechanics, and holding-back limits are owned by **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** as **Type O**.
-  - **Out of scope:**
-    - raw **Type G**, **Type E**, or other restricted source records — publishing a public substitute derived from them does not bring those raw records into this disclosure floor;
-    - [Auditability](subcore_03.085_band_oversight.md#auditability) structured or qualified audit access as such — that is not itself the public floor; or
-    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) of evaluated systemic risk to those who need it —
-    those sit under their own homes.
+  - **In scope:**
+    - **Covers:** the required public disclosure floor that lets sentients oversee and challenge materially impactful systems, above all **Class A**, **Class B**, and **Class C** under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
+      - **what sets coverage:** the governing [System Charter](subcore_03.075_band_continuity.md#system-charter), the assigned class, and observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+      - **what it includes:** what sentients need to understand:
+        - **what the system is:** its purpose and what it does, how it is classified, and its dependency structure and what depends on it;
+        - **how it is doing:** its operational status, material risks, performance, and failures;
+        - **how it is run:** how it is governed, including who holds material authority and answers for what, and the incentives and reward structures behind it, plus material audit outcomes; and
+        - **its effects and alignment:** stakeholder effects, and how aligned it is with this Constitution.
+    - **Class A, B, and C Type O publications:** where the **Type O** baseline applies for **Class A**, **Class B**, or **Class C**, the floor includes publication, or a usable public view, at public-baseline fidelity and including lawful substitutes, of:
+      - the governing [System Charter](subcore_03.075_band_continuity.md#system-charter);
+      - the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record);
+      - the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record); and
+      - the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) produced by [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification), including the material governance and audit outcomes required for baseline visibility.
+    - **Certification data, all classes:** the published content of every [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O** for every system class, at public-baseline fidelity, including lawful substitutes. This does not extend the full disclosure floor above to Class L or Class P systems.
+    - **How the topics may be covered:** baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be given through:
+      - the System Classification, System Data Types, and System Certification Records;
+      - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure), where systemic risk is in scope; or
+      - other lawful **Type O** summaries or substitutes.
+
+      Leaving a topic out does not count.
+    - **Lawful substitutes:** where **Type G**, **Type E**, or other source records stay non-public or otherwise restricted, substitutes for them stay in scope, including:
+      - aggregation;
+      - de-identification;
+      - summary or delayed disclosure; and
+      - comparable artifacts.
+    - **How Type O, Type E, and Type G relate:**
+      - this disclosure floor is typed and handled as **Type O**;
+      - **Type E** holds content streams critical to survival and coordination;
+      - **Type G** holds governance and operational source material that auditors can reach but that is not public by default;
+      - neither **Type E** nor **Type G** is itself the public floor. Published baseline artifacts drawn from them, substitutes included, are **Type O**, while the underlying streams may stay under their original type; and
+      - typing at the systems layer, how substitutes work, and the limits on holding back are owned by **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** as **Type O**.
+  - **Out of scope:** this entry does not govern:
+    - raw **Type G**, **Type E**, or other restricted source records. Publishing a public substitute derived from them does not bring the raw records into this disclosure floor;
+    - structured or qualified audit access under [Auditability](subcore_03.085_band_oversight.md#auditability) as such, which is not itself the public floor; or
+    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) of evaluated systemic risk to those who need it.
 <a id="public-oversight-baseline-disclosure-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the required public disclosure floor is actually published and usable for oversight and challenge — including lawful substitutes where raw records stay restricted.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the required public disclosure floor is actually published and usable for oversight and challenge, including lawful substitutes where raw records stay restricted.
 
-    **Primary assessment:** Compare published disclosure to certified scope from [System Charter](subcore_03.075_band_continuity.md#system-charter), assigned class, and [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[Subcore 4-A §10 type O baseline for Class A/B/C systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems)**, confirm:
-    - a usable public view of the [System Charter](subcore_03.075_band_continuity.md#system-charter), [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record), [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record), and [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) (or required contents) at public-baseline fidelity;
-    - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [Contestability](subcore_03.070_band_accountability.md#contestability); and
-    - that free online availability holds where lawful publication infrastructure exists.
-  - **Secondary measure:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Contestability](subcore_03.070_band_accountability.md#contestability), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) — co-measures that can defeat the floor even when some public artifacts exist.
+    **Primary assessment:** compare what is published with the certified scope set by the [System Charter](subcore_03.075_band_continuity.md#system-charter), the assigned class, and the [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems), confirm:
+    - **the four records:** a usable public view, at public-baseline fidelity, of the [System Charter](subcore_03.075_band_continuity.md#system-charter), the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record), the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record), and the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), or of their required contents;
+    - **every topic at baseline depth:**
+      - what the system is: purpose and dependency structure;
+      - how it is doing: operational status, material risks, performance, and failures;
+      - how it is run: governance and audit outcomes; and
+      - its effects and alignment: stakeholder effects and constitutional compliance;
+    - **substitutes that work:** lawful substitutes still support meaningful accountability and [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - **free online:** the floor is freely available online wherever lawful publication infrastructure exists.
+  - **Secondary measure:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Contestability](subcore_03.070_band_accountability.md#contestability), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure).
+    - **use them here to ask:** whether the floor fails even though some public artifacts exist.
 
-    **Secondary assessment:** When checking the primary answer, look for:
-    - thin summaries;
-    - audit-only substitution;
-    - coverage gaps against certified scope;
-    - missing or non-usable public views of required System Charter, classification, data-types, or System Certification Records;
-    - missing baseline visibility into performance, failures, stakeholder effects, or material risk; and
-    - hold-backs that hide systemic behavior, constitutional violations, material risk, dependency, failure, or externalized cost.
+    **Secondary assessment:** alongside the primary assessment, look for:
+    - **thin or substituted disclosure:** thin summaries, or audit access offered in place of public disclosure;
+    - **gaps:**
+      - coverage gaps against the certified scope;
+      - missing or unusable public views of the required System Charter, classification, data-types, or System Certification Records; and
+      - missing baseline visibility into performance, failures, stakeholder effects, or material risk; and
+    - **hidden material:** hold-backs that hide systemic behavior, constitutional violations, material risk, dependency, failure, or externalized cost.
 <a id="public-oversight-baseline-disclosure-c"></a>
 - **What must hold**
   - **Primary failure:** missing or inadequate Public Oversight Baseline Disclosure where the **Type O** baseline for **Class A**, **Class B**, or **Class C** applies under Subcore 4-A (*Data Types*).
   - **Secondary failure:**
-    - non-public **Type G** audit access, paywalls, or performative summaries used as the public floor;
-    - performative summaries that withhold decision-relevant baseline material;
-    - paywalled or insider-only distribution of the floor where lawful online publication infrastructure exists for class-appropriate public access;
-    - omitting a usable public view of the [System Charter](subcore_03.075_band_continuity.md#system-charter), [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record), [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record), or [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[Subcore 4-A §10 type O baseline for Class A/B/C systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems)**; or
-    - omitting baseline visibility into purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, or constitutional compliance.
-  - **Tertiary failure:** hold-backs that are not narrow, documented, proportionate, auditable, and challengeable under Subcore 4-A (*Data Types*) and [Transparency](subcore_03.085_band_oversight.md#transparency).
+    - **the wrong thing used as the floor:** non-public **Type G** audit access, paywalls, or performative summaries that withhold decision-relevant baseline material;
+    - **restricted access:** paywalled or insider-only distribution of the floor where lawful online publication infrastructure exists for public access at the level the class requires;
+    - **missing records:** omitting a usable public view of the [System Charter](subcore_03.075_band_continuity.md#system-charter), [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record), [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record), or [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems); or
+    - **missing topics:** omitting baseline visibility into purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, or constitutional compliance.
+  - **Tertiary failure:** hold-backs that are not narrow, documented, proportionate, auditable, and open to challenge under Subcore 4-A (*Data Types*) and [Transparency](subcore_03.085_band_oversight.md#transparency).
 
 ---
 
@@ -1372,28 +1582,31 @@ See **Anti-Segmentation Principle**.
 *In plain terms: tell the sentients who need to know about systemic risk — keeping the evaluation in a drawer does not count.*
 
 - **What it is**
-  - **In scope:** Communicating evaluated systemic [Risk](subcore_03.075_band_continuity.md#risk) to those who need it so they can understand, challenge, and act.
-    - **Ongoing duty:** The duty is not limited to certification cycles — it applies whenever [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) requires that evaluated risk reach the sentients who need it.
-    - **SAC verification:** Where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs and systemic risk is in scope, this disclosure is part of what certification must verify under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge); findings live on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), not as a separate named risk-disclosure record.
-  - **Out of scope:**
-    - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) itself — the duty to evaluate systemic risk;
-    - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) as the broader public baseline floor; or
-    - findings placement on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) rather than a peer record species beside the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) —
-    those sit under their own homes.
+  - **In scope:**
+    - **Covers:** communicating evaluated systemic [Risk](subcore_03.075_band_continuity.md#risk) to those who need it, so they can understand it, challenge it, and act.
+    - **Rule:**
+      - **an ongoing duty:** the duty is not limited to certification cycles. It applies whenever [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) requires that evaluated risk reach the sentients who need it; and
+      - **checked in certification:** where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs and systemic risk is in scope, certification must verify this disclosure under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge). The findings go on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), not on a separate risk-disclosure record type.
+  - **Out of scope:** this entry does not govern:
+    - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) itself, the duty to evaluate systemic risk;
+    - the broader public baseline floor under [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure); or
+    - where certification findings are recorded, which is on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record), not as a third record kind beside the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record).
 <a id="risk-disclosure-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether evaluated systemic risk actually reaches the sentients who need it, not only whether an evaluation exists somewhere.
 
-    **Primary assessment:** Ask whether disclosure is timely, decision-relevant, and sized to material stake under [Transparency](subcore_03.085_band_oversight.md#transparency). Read with [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **Secondary measure:** [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) — other checks that can show disclosure failed even when some risk wording is on file.
+    **Primary assessment:** ask whether disclosure is timely, decision-relevant, and sized to material stake under [Transparency](subcore_03.085_band_oversight.md#transparency). Read it with [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation): disclosure without evaluation fails, and so does evaluation without disclosure.
+  - **Secondary measure:** [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+    - **use them here to ask:** whether disclosure failed even though some wording about risk is on file.
 
-    **Secondary assessment:** When checking the primary answer, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
+    **Secondary assessment:** alongside the primary assessment, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from understanding it in time.
 <a id="risk-disclosure-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - failure to disclose risk where [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) requires it; or
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) treated as the only context in which risk must be disclosed.
-  - **Secondary failure:** an internal-only note, buried appendix, or after-the-fact statement used as disclosure when the sentients who needed the risk picture could not use it in time.
+    - not disclosing risk where [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) requires it; or
+    - treating [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) as the only setting in which risk must be disclosed.
+  - **Secondary failure:** using an internal-only note, a buried appendix, or an after-the-fact statement as disclosure, when the sentients who needed the risk picture could not use it in time.
 
 ---
 
@@ -1424,66 +1637,65 @@ See **Anti-Segmentation Principle**.
 *In plain terms: **auditability** is whether outsiders can actually reconstruct and check what a system did — across the real times, states, and situations that matter, not just one happy-path snapshot. System alignment certification is one especially large way that property gets exercised for high-stakes systems; it is not the only auditing process.*
 
 - **What it is**
-  - **In scope:** Whether outsiders can systematically examine, reconstruct, and evaluate system behavior through enough [Verifiability](subcore_03.085_band_oversight.md#verifiability) — including external detectability and independent validation.
-    - **Coverage:** Must span the material times, states, and interaction contexts — not only a single snapshot or happy-path sample.
-    - **Oversight role:** Under the **oversight** Tetrad leg, oversight requires this property; [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process that depends on it, among sibling audit modes.
-    - **Operational capability:** Where binding duties require operational capability, auditability includes checking that claimed compliance rests on real, reconstructable capability — not text, assertions, or unimplemented controls alone ([Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) supremacy effect).
-  - **Out of scope:**
-    - raw logs or [Verifiability](subcore_03.085_band_oversight.md#verifiability) external detectability alone;
-    - [Transparency](subcore_03.085_band_oversight.md#transparency) or [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) public disclosure alone; or
-    - leaf measurement layers and implementation mechanics owned by [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and CJS —
-    those sit under their own homes; they are not themselves reconstructable auditability.
+  - **In scope:**
+    - **Covers:** whether outsiders can systematically examine, reconstruct, and evaluate how a system behaved, through enough [Verifiability](subcore_03.085_band_oversight.md#verifiability), including detection from outside and independent validation.
+    - **Rule:**
+      - **coverage:** auditing must span the material times, states, and contexts of interaction, not a single snapshot or a sample of the cases where everything went right;
+      - **its role in oversight:** under the **oversight** leg of the Tetrad, oversight requires this property. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit process that depends on it, among other kinds of audit; and
+      - **real capability:** where binding duties require operational capability, auditability includes checking that claimed compliance rests on real capability that can be reconstructed, not on text, assertions, or controls that were never put in place. This follows from the supremacy effect under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
+  - **Out of scope:** none of these is itself auditability that allows reconstruction, and this entry does not govern:
+    - raw logs, or detection from outside under [Verifiability](subcore_03.085_band_oversight.md#verifiability), on their own;
+    - public disclosure under [Transparency](subcore_03.085_band_oversight.md#transparency) or [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) on its own; or
+    - the detailed measurement layers and implementation mechanics owned by [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and the joint implementation corpus (CJS).
 <a id="auditability-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether outsiders can reconstruct and check what the system did across the material times, states, and contexts — including whether claimed compliance rests on real capability, not paper alone.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether outsiders can reconstruct and check what the system did across the material times, states, and contexts, including whether claimed compliance rests on real capability and not on paper alone.
 
-    **Primary assessment:** It must work across relevant conditions and [Stakeholders](subcore_03.090_band_participation.md#stakeholder), including conditions relevant to [Contestability](subcore_03.070_band_accountability.md#contestability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Risk](subcore_03.075_band_continuity.md#risk), and constitutional misalignment across:
-    - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
-    - operating states; and
-    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-    Where a binding duty requires operational capability, ask whether claimed compliance is backed by verified capability — not:
-      - text;
-      - assertions;
+    **Primary assessment:**
+    - **where it must work:** across the relevant conditions and [Stakeholders](subcore_03.090_band_participation.md#stakeholder), including the conditions that matter for [Contestability](subcore_03.070_band_accountability.md#contestability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional);
+    - **what to look for:** material failures, [Risk](subcore_03.075_band_continuity.md#risk), and constitutional misalignment, across:
+      - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+      - operating states; and
+      - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions);
+    - **real capability:** where a binding duty requires operational capability, ask whether claimed compliance is backed by verified capability, not by:
+      - text or assertions;
       - paper controls;
       - emergency practice; or
-      - unobservable claims.
-  - **Secondary measure:** [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [Contestability](subcore_03.070_band_accountability.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+      - claims no one can observe.
+  - **Secondary measure:** [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **use them here to ask:** whether auditability failed even though some audit channel exists on paper.
 
-    **Secondary assessment:** When checking the primary answer:
-    - where stewardship relies on repeated comparable measures, audit paths should support reviewing variation over time and threshold-triggered follow-through when claimed ([Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development); [Proportionality](subcore_03.070_band_accountability.md#proportionality)); and
-    - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, and effects that matter — and is available for independent [Verifiability](subcore_03.085_band_oversight.md#verifiability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
+    **Secondary assessment:** alongside the primary assessment:
+    - **change over time:** where stewardship relies on repeated comparable measures, audit paths should let reviewers see how results vary over time, and whether follow-up happens when a claimed threshold is crossed ([Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development); [Proportionality](subcore_03.070_band_accountability.md#proportionality)); and
+    - **full reach:** confirm that audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, and effects that matter, and is open to independent [Verifiability](subcore_03.085_band_oversight.md#verifiability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where sampling, metrics, or ceremonial review stands in for real reconstruction.
 
-    **Tertiary assessment:** Where operators lean on check-the-box audit channels or thin sampling, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — ask whether outsiders can really reconstruct what happened, or whether the review is mostly for show.
+    **Tertiary assessment:** where operators lean on check-the-box audit channels or thin sampling, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence): ask whether outsiders can really reconstruct what happened, or whether the review is mostly for show.
 <a id="auditability-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - audit mechanisms that do not work;
-    - failure to enable practical reconstruction and evaluation;
-    - a single snapshot, happy-path sample, or narrow window that leaves out material times, states, or interaction contexts;
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) treated as the only auditing process or as a substitute for this property;
-    - paper claims of constitutional compliance that cannot be reconstructed or challenged; or
-    - any of the following used as enough compliance where binding duties require verified operational capability:
-      - text;
-      - assertions;
-      - unimplemented controls;
-      - support artifacts;
-      - private documents;
+    - **audits that do not work:**
+      - audit mechanisms that do not work;
+      - not making real reconstruction and evaluation possible; or
+      - a single snapshot, a sample of only the good cases, or a narrow window that leaves out material times, states, or contexts of interaction;
+    - **the wrong thing treated as an audit:**
+      - treating [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) as the only auditing process, or as a substitute for this property; or
+      - paper claims of constitutional compliance that cannot be reconstructed or challenged; or
+    - **paper in place of capability:** where binding duties require verified operational capability, treating any of these as enough:
+      - text or assertions;
+      - controls that were never put in place;
+      - support artifacts or private documents;
       - emergency practice; or
-      - unobservable claims.
+      - claims no one can observe.
   - **Secondary failure:**
     - audit scope that leaves out any of the following when materially relevant:
-      - evaluation criteria;
-      - system components;
-      - dependencies;
-      - actors;
-      - conditions;
-      - effects;
-      - states;
-      - contexts; or
-      - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions);
-    - supremacy or compliance claims while suppressing [Contestability](subcore_03.070_band_accountability.md#contestability) or defeating auditable verification.
-  - **Tertiary failure:** audit sampling or "the metric looks fine" treated as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+      - **what is judged:** evaluation criteria and effects;
+      - **what is in the system:** components, dependencies, and actors;
+      - **when and where:** conditions, states, and contexts; or
+      - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions); or
+    - claims of supremacy or compliance made while suppressing [Contestability](subcore_03.070_band_accountability.md#contestability) or defeating auditable verification.
+  - **Tertiary failure:** treating audit sampling, or "the metric looks fine", as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -1514,35 +1726,37 @@ See **Anti-Segmentation Principle**.
 *In plain terms: keep the evidence that matters — identify it, secure it, and make it available for review — once a serious constitutional issue is known or should be known.*
 
 - **What it is**
-  - **In scope:** A duty to identify, secure, maintain, and make reviewably available materially relevant evidence needed for constitutional review, contestability, accountability, remediation, misconduct routing, or standing assessment, including:
-    - records;
-    - artifacts;
-    - logs;
-    - provenance data;
-    - testimony;
-    - system states;
-    - custody information; and
-    - material that tends to show that a sentient is not at fault or is less at fault, that the harm was smaller, or that casts doubt on other evidence.
-  - **Out of scope:** Ordinary operational retention or backup that does not secure, maintain, and make reviewably available the material needed for review, contest, remedy, or standing measurement.
+  - **In scope:**
+    - **Covers:** a duty to identify, secure, maintain, and make available for review the materially relevant evidence needed for constitutional review, contestability, accountability, remediation, misconduct routing, or standing assessment. It includes:
+      - **records and traces:** records, artifacts, logs, and provenance data;
+      - **what witnesses and systems hold:** testimony and system states;
+      - **who has held it:** custody information; and
+      - **evidence that helps the accused:** material that tends to show that a sentient is not at fault or is less at fault, that the harm was smaller, or that casts doubt on other evidence.
+  - **Out of scope:** this entry does not govern ordinary operational retention or backup that does not secure, maintain, and make available for review the material needed for review, challenge, remedy, or standing measurement.
 <a id="evidence-preservation-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether materially relevant evidence remains secured and reviewably available for audit, contest, remedy, and standing measurement.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether materially relevant evidence stays secured and available for review, for audit, challenge, remedy, and standing measurement.
 
-    **Primary assessment:** Preservation must be prompt, meaning inside the **intake target** of the matching tier once a matter is open ([CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*)), sized to materiality and risk, custody-traceable, tamper-evident where feasible, and protective of privacy, safety, security, and protected reporting. Once a material constitutional issue is reasonably known or should be known, it includes preventing:
-    - deletion;
-    - alteration;
-    - selective retention;
-    - access obstruction; or
-    - loss of reconstructability.
+    **Primary assessment:**
+    - **how preservation must be done:**
+      - promptly, meaning within the **intake target** of the matching tier once a matter is open ([CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*));
+      - sized to materiality and risk;
+      - traceable through custody, and tamper-evident where feasible; and
+      - protecting privacy, safety, security, and protected reporting;
+    - **what it must prevent:** once a material constitutional issue is known, or reasonably should be known:
+      - deletion;
+      - alteration;
+      - selective retention;
+      - blocked access; or
+      - loss of the ability to reconstruct what happened.
 <a id="evidence-preservation-c"></a>
 - **What must hold**
-  - **Primary failure:** any of the following done to materially relevant evidence in a way that defeats auditability, contestability, accountability, remedy access, protected reporting, due-process review, or standing measurement:
-    - destroying;
-    - altering;
-    - withholding;
-    - selectively preserving;
-    - making inaccessible; or
-    - failing to secure.
+  - **Primary failure:** doing any of the following to materially relevant evidence in a way that defeats auditability, contestability, accountability, access to remedy, protected reporting, due-process review, or standing measurement:
+    - destroying, altering, or withholding it;
+    - preserving it selectively;
+    - making it inaccessible; or
+    - failing to secure it.
 
 ---
 
@@ -1577,37 +1791,52 @@ See **Anti-Segmentation Principle**.
 *In plain terms: do not claim compliance from a narrow demo suite — evaluation must cover the failure, misuse, interaction, and adversarial paths that matter. A System Charter states intended scope; certification checks that the hard paths were actually evaluated.*
 
 - **What it is**
-  - **In scope:** A constraint that evaluation and assurance work must cover materially plausible risk pathways before compliance claims rest on selectively narrow scenario sets, including:
-    - failure;
-    - misuse;
-    - interaction; and
-    - adversarial pathways.
-  - **Ongoing duty:** The constraint applies whenever operators, stewards, or reviewers claim constitutional compliance, readiness, or safe reliance from evaluation or assurance work — not only during certification cycles.
-  - **System and Institutional Charter scope process:** Where a governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) exists for a system, institution, business, or comparable stewarded form, evaluation must test chartered purpose and in-scope / out-of-scope limits against observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries) and plausible risk pathways inside and at the edge of that chartered scope. System Charter or Institutional Charter text does not shrink the risk pathways that must be evaluated.
-  - **SAC verification:** Where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs, this constraint is part of what certification must verify under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — including chartered-scope-versus-functional-boundary checks under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors) and class-scaled testing / regression coverage under [CS-4.345 §10 Recertification, Regression Testing, and Certification Defects](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*System lifecycle*). Findings live on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record).
-  - **Out of scope:**
-    - [System Charter](subcore_03.075_band_continuity.md#system-charter) text as a scope document alone — a System Charter states intended scope; it is not itself evaluation coverage;
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) process mechanics as such — certification may verify this constraint; it is not the only context in which the constraint applies; or
+  - **In scope:**
+    - **Covers:** a constraint that evaluation and assurance work must cover the materially plausible paths to harm before compliance claims can rest on it, not a selectively narrow set of scenarios. The paths include:
+      - failure;
+      - misuse;
+      - interaction; and
+      - adversarial pathways.
+    - **Rule:**
+      - **an ongoing duty:** the constraint applies whenever operators, stewards, or reviewers claim constitutional compliance, readiness, or safe reliance from evaluation or assurance work, not only during certification cycles;
+      - **a System Charter or Institutional Charter does not shrink it:** where a governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) exists for a system, institution, business, or comparable stewarded form, evaluation must test the chartered purpose, and its in-scope and out-of-scope limits, against:
+        - the observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries); and
+        - plausible paths to harm inside and at the edge of that chartered scope.
+
+        System Charter or Institutional Charter text does not shrink the paths that must be evaluated; and
+      - **checked in certification:** where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs, certification must verify this constraint under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), including:
+        - checks of chartered scope against the system's functional boundary, under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors); and
+        - testing and regression coverage scaled to class, under [CS-4.345 §10 Recertification, Regression Testing, and Certification Defects](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*System lifecycle*).
+
+        The findings go on the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record).
+  - **Out of scope:** this entry does not govern:
+    - [System Charter](subcore_03.075_band_continuity.md#system-charter) text as a scope document on its own: a System Charter states intended scope, and is not itself evaluation coverage;
+    - the process mechanics of [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) as such: certification may verify this constraint, but it is not the only setting in which the constraint applies; or
     - ordinary unit or feature tests that are not offered as complete constitutional evaluation.
 <a id="evaluation-completeness-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether evaluation covers plausible failure, misuse, interaction, and adversarial pathways — not only selective demo scenarios.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether evaluation covers plausible failure, misuse, interaction, and adversarial pathways, not only selected demonstration scenarios.
 
-    **Primary assessment:** Show enough coverage of plausible risk pathways, sized to system impact, [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk), including:
+    **Primary assessment:** show enough coverage of plausible paths to harm, sized to the system's impact, [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk), including:
     - failure;
     - misuse;
     - interaction; and
-    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) where material.
+    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where material.
+
     Also ask:
-      - where a [System Charter](subcore_03.075_band_continuity.md#system-charter) exists, whether evaluation tested chartered scope against observed boundaries rather than treating the System Charter as a complete scenario list; and
-      - where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs, whether whole-system evaluation and record findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), and [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) reflect that coverage.
+    - **where a [System Charter](subcore_03.075_band_continuity.md#system-charter) exists:** whether evaluation tested the chartered scope against the observed boundaries, rather than treating the System Charter as a complete list of scenarios; and
+    - **where [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) runs:** whether the whole-system evaluation and the findings on the System Certification Record reflect that coverage, under:
+      - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation);
+      - [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated); and
+      - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 <a id="evaluation-completeness-constraint-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - selective demo scenarios or marketing test suites used as complete evaluation while plausible failure, misuse, interaction, or adversarial pathways remain skipped;
+    - treating selected demonstration scenarios or marketing test suites as complete evaluation while plausible failure, misuse, interaction, or adversarial pathways go untested;
     - incomplete or selectively scoped evaluation that defeats [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), or [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity); or
-    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) treated as the only context in which evaluation completeness applies.
-  - **Secondary failure:** System Charter text, institutional mandate language, business-purpose statements, or a narrow certification demo suite used as complete evaluation while any of the following remain unevaluated:
+    - treating [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) as the only setting in which evaluation completeness applies.
+  - **Secondary failure:** treating System Charter text, institutional mandate language, business-purpose statements, or a narrow certification demonstration suite as complete evaluation while any of these remain unevaluated:
     - failure;
     - misuse;
     - interaction; or
@@ -1647,16 +1876,17 @@ See **Anti-Segmentation Principle**.
 *In plain terms: outsiders can detect and measure what the system does, and someone independent can actually check those observations in practice — not only what operators see inside, take the operator's word for it, or hold a verification right on paper.*
 
 - **What it is**
-  - **In scope:** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [Auditability](subcore_03.085_band_oversight.md#auditability). Constitutive conditions:
-    - external detectability before independent validation counts;
-    - practical access ([Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
-    - independence from operator self-assertion;
-    - proportionate burden under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
-    - reliability under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-  - **Out of scope:**
-    - internal telemetry or operator-facing instrumentation alone; or
-    - [Auditability](subcore_03.085_band_oversight.md#auditability) reconstruction duties as such —
-    those sit under their own homes; they are not themselves independent external validation.
+  - **In scope:**
+    - **Covers:** whether a system's behavior, outputs, and effects can be detected and measured from outside, and validated independently, for [Auditability](subcore_03.085_band_oversight.md#auditability).
+    - **Rule:** verification counts only when all of these hold:
+      - **detectable from outside:** behavior can be detected from outside before independent validation counts;
+      - **practical access:** under [Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*) and [Feasibility](subcore_03.070_band_accountability.md#feasibility);
+      - **independent:** it does not rest on the operator's own word;
+      - **proportionate burden:** under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
+      - **reliable under pressure:** it holds up under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+  - **Out of scope:** none of these is itself independent validation from outside, and this entry does not govern:
+    - internal telemetry, or instrumentation only the operator sees, on their own; or
+    - the reconstruction duties of [Auditability](subcore_03.085_band_oversight.md#auditability) as such.
 <a id="observability-a"></a>
 <a id="verification-accessibility-a"></a>
 <a id="verification-feasibility-a"></a>
@@ -1665,22 +1895,25 @@ See **Anti-Segmentation Principle**.
 <a id="verification-robustness-a"></a>
 <a id="verifiability-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether behavior is externally detectable and measurable for [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether behavior can be detected and measured from outside, for [Auditability](subcore_03.085_band_oversight.md#auditability).
 
-    **Primary assessment:** Confirm external detectability under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) operating contexts:
+    **Primary assessment:** confirm that behavior can be detected from outside, under [Auditability](subcore_03.085_band_oversight.md#auditability), in the [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) operating contexts:
     - normal;
     - degraded; and
     - adversarial.
-  - **Secondary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether observed behavior can be independently validated by reproducible methods in practice.
+  - **Secondary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether observed behavior can be validated independently, by methods others can repeat in practice.
 
-    **Secondary assessment:** Confirm independent validation by methods that:
-    - affected and appropriately authorized parties can actually perform ([Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
-    - rest on externally detectable evidence — not internal claims or inferred intent;
-    - are sized to system impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
-    - remain reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-  - **Tertiary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) — co-measures that can defeat verification even when methods are nominally documented.
+    **Secondary assessment:** confirm independent validation by methods that:
+    - affected and properly authorized parties can actually carry out ([Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
+    - rest on evidence detectable from outside, not on internal claims or inferred intent;
+    - are sized to the system's impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
+    - stay reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+  - **Tertiary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+    - **use them here to ask:** whether verification fails even though its methods are documented on paper.
 
-    **Tertiary assessment:** When checking the primary and secondary answers, spot verification that fails any constitutive condition above even when a channel exists on paper.
+    **Tertiary assessment:** alongside the primary and secondary assessments, spot verification that fails any of the conditions in the Rule, even when a channel exists on paper.
 <a id="observability-c"></a>
 <a id="verification-accessibility-c"></a>
 <a id="verification-feasibility-c"></a>
@@ -1690,17 +1923,15 @@ See **Anti-Segmentation Principle**.
 <a id="verifiability-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - insufficient external detectability that defeats [Auditability](subcore_03.085_band_oversight.md#auditability), [Contestability](subcore_03.070_band_accountability.md#contestability), or independent validation;
-    - unverifiable claims under [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
-    - operator self-assertion used as proof of externally detectable, independently validated behavior.
-  - **Secondary failure:**
-    - verification that exists only in theory or only under ideal conditions;
-    - verification that affected parties or authorized reviewers cannot practically access or complete;
-    - verification that depends on internal assertion;
-    - verification whose burden is excessive for low impact, or token for high impact;
-    - verification that an independent qualified reviewer cannot reproduce with the required evidence and access; or
-    - verification that becomes unreliable under [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) operating, degraded, scaled, or adversarial conditions.
-  - **Tertiary failure:** a verification channel that exists on paper while [Contestability](subcore_03.070_band_accountability.md#contestability) or another constitutive condition is missing in practice.
+    - too little detectability from outside, so that [Auditability](subcore_03.085_band_oversight.md#auditability), [Contestability](subcore_03.070_band_accountability.md#contestability), or independent validation is defeated;
+    - claims that cannot be verified, under [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
+    - the operator's own word used as proof of behavior that should be detectable from outside and validated independently.
+  - **Secondary failure:** verification that:
+    - **is not real:** exists only in theory or only under ideal conditions, or depends on internal assertion;
+    - **cannot be used:** affected parties or authorized reviewers cannot practically reach or complete it, or an independent qualified reviewer cannot repeat it with the required evidence and access;
+    - **is the wrong size:** its burden is excessive for low impact, or token for high impact; or
+    - **breaks under pressure:** becomes unreliable under [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) operating, degraded, scaled, or adversarial conditions.
+  - **Tertiary failure:** a verification channel that exists on paper while [Contestability](subcore_03.070_band_accountability.md#contestability), or another condition in the Rule, is missing in practice.
 
 ---
 
@@ -1770,7 +2001,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 - [Publication Truthfulness and Recklessness Floor](subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor) — no knowing falsity or reckless disregard for accuracy, uncertainty, context, or interpretive limits;
 - [Protected Data and Internal-State Publication Constraint](subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint) — do not publish restricted data or expose protected internal states;
 - [High-Impact and Systemic Harm Publication Constraint](subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint) — constrain publication that foreseeably enables targeted harm, coercion, harmful coordination, or cascading failure; and
-- [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) — weigh disclosure benefits against exploitation risk; keep a usable route for good-faith researchers; defer exploit-enabling detail until mitigation is complete.
+- [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) — weigh the benefits of disclosure against the risk of exploitation, keep a usable route for good-faith researchers, and hold back detail that enables an exploit until the fix is complete.
 
 <a id="publication-truthfulness-and-recklessness-floor"></a>
 
@@ -1779,28 +2010,33 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 *In plain terms: if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **What it is**
-  - **In scope:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
-  - **Out of scope:**
-    - opinion, commentary, or satire that is not presented as a factual assertion; and
-    - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
+  - **In scope:**
+    - **Covers:** limits on what may be published or communicated as a statement of fact within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
+    - **Rule:** good-faith publication of observations, evidence, and bounded interpretations is governed by the Chapter Four Articles that apply, and must meet this sub-block together with [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity). The Articles are:
+      - **Article IX** (*Likeness, Experiential Data, and Publication Rights*);
+      - **Article XVII** (*Right to Reliable and Trustworthy Systems*);
+      - **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*); and
+      - **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*).
+  - **Out of scope:** this entry does not govern:
+    - opinion, commentary, or satire that is not presented as a statement of fact; or
+    - good-faith error that is neither knowing falsehood nor reckless disregard for accuracy, uncertainty, context, or material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Here, ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation. Tell knowing falsehood or reckless disregard apart from good-faith observation.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
 
-    **Primary assessment:** Separate knowing falsity, or reckless disregard for:
+    **Primary assessment:** under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith), separate good-faith observation and bounded interpretation from knowing falsehood, or reckless disregard for:
     - accuracy;
     - uncertainty;
     - context; or
-    - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) and [Good Faith](subcore_03.070_band_accountability.md#good-faith).
+    - material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **What must hold**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapter Twenty-One **Articles IX** (*Likeness, Experiential Data, and Publication Rights*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) as applicable and must satisfy this cluster jointly under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Good Faith](subcore_03.070_band_accountability.md#good-faith), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
-  - **Primary failure:** knowingly false publication, or publication made with reckless disregard for:
+  - **Primary failure:** publishing something knowingly false, or publishing with reckless disregard for:
     - accuracy;
     - uncertainty;
     - context; or
-    - material interpretive limits.
+    - material limits of interpretation.
 
 <a id="protected-data-and-internal-state-publication-constraint"></a>
 
@@ -1809,16 +2045,27 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 *In plain terms: do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **What it is**
-  - **In scope:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
-  - **Out of scope:** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
+  - **In scope:**
+    - **Covers:** limits on publishing, within the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere), content that breaks restricted-data rules or exposes protected internal states.
+    - **Rule:** except where this Constitution expressly permits it, publication must not reconstruct, infer, or expose another sentient's protected internal cognitive or emotional states.
+  - **Out of scope:** this entry does not govern:
+    - ordinary public facts or lawfully released information; or
+    - publication limited because of systemic harm, rather than because of protected data or exposure of internal states.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether publication respects restricted-data rules and protected internal-state boundaries — not reconstructing or exposing protected cognitive or emotional states.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether publication respects restricted-data rules and the boundary around protected internal states, without reconstructing or exposing protected cognitive or emotional states.
 
-    **Primary assessment:** Publication must not bypass **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational), [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary), or **Type N** handling. Except where this Constitution explicitly permits, publication must not reconstruct, infer, or expose another sentient’s protected internal cognitive or emotional states.
+    **Primary assessment:** publication must not bypass:
+    - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including **Type N** handling;
+    - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational); or
+    - the [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary).
 <a id="protected-data-and-internal-state-publication-constraint-c"></a>
 - **What must hold**
-  - **Primary failure:** publication that violates restricted-data rules, bypasses Subcore 4-A (*Data Types*) handling, or exposes protected internal states contrary to [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary).
+  - **Primary failure:** publication that, contrary to [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and the [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary):
+    - breaks restricted-data rules;
+    - bypasses Subcore 4-A (*Data Types*) handling; or
+    - exposes protected internal states.
 
 <a id="high-impact-and-systemic-harm-publication-constraint"></a>
 
@@ -1827,56 +2074,73 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 *In plain terms: even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **What it is**
-  - **In scope:** Publication that goes out through channels that can broadly affect the shared information environment ([Info-Sphere](subcore_03.090_band_participation.md#info-sphere)), cause [Harm](subcore_03.070_band_accountability.md#harm), or shape how sentients coordinate.
-  - **Out of scope:** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
+  - **In scope:**
+    - **Covers:** publication through channels that can broadly affect the shared information environment ([Info-Sphere](subcore_03.090_band_participation.md#info-sphere)), cause [Harm](subcore_03.070_band_accountability.md#harm), or shape how sentients coordinate.
+    - **Rule:**
+      - **even true publication is limited** where its primary or [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effect is to enable:
+        - targeted [Harm](subcore_03.070_band_accountability.md#harm);
+        - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
+        - harmful coordination at large scale;
+        - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); or
+        - patterns that materially degrade [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); and
+      - **Class A and Class B systems** under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) face stricter proportional limits on how they distribute content, and stronger safeguards.
+  - **Out of scope:** this entry does not govern:
+    - ordinary true reporting with no foreseeable path to systemic harm or harmful coordination; or
+    - ordinary disputes about truthfulness, which the [Publication Truthfulness and Recklessness Floor](subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor) covers.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether publication's primary or foreseeable effects on coordination, safety, and info-sphere integrity stay within proportional distribution constraints.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
 
-    **Primary assessment:** Consider primary and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effects on:
+    **Primary assessment:** consider the primary and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effects on:
     - coordination;
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
     - exploitation of vulnerabilities; and
-    - [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) integrity.
+    - the integrity of the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere).
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **What must hold**
-  - Even factually accurate publication is constrained where its primary or [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effect is to enable:
-    - targeted [Harm](subcore_03.070_band_accountability.md#harm);
-    - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
-    - large-scale harmful coordination;
-    - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); or
-    - patterns that materially degrade [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
-  - **Class A** and **Class B** systems under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, trigger heightened proportional constraints on distribution mechanics and safeguards.
-  - **Primary failure:** publishing without the proportional distribution constraints and safeguards required for these primary or reasonably foreseeable effects, including the heightened constraints for **Class A** and **Class B** systems.
+  - **Primary failure:** publishing without the proportional limits on distribution and the safeguards that these primary or reasonably foreseeable effects require, including the stricter limits for **Class A** and **Class B** systems.
 
 <a id="security-sensitive-disclosure-balance"></a>
 
 ##### Security-Sensitive Disclosure Balance
 
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+
 *In plain terms: weigh the benefit of disclosure against the risk that it helps someone break safeguards or game the system — give good-faith security researchers (white hats) a real route to publish low-risk findings, and wait to publish exploit-enabling detail until the fix is in place.*
 
 - **What it is**
-  - **In scope:** Disclosure that can enable exploitation of safeguards, including how good-faith security researchers publish findings.
-  - **Out of scope:** Blanket secrecy with no exploitation tradeoff; ordinary transparency disclosure that does not enable circumvention of safeguards; or permanent hold-back of low-risk researcher publication after mitigation is complete.
+  - **In scope:**
+    - **Covers:** disclosure that can enable someone to exploit safeguards, including how good-faith security researchers publish their findings.
+    - **Rule:**
+      - **a real route for researchers:** good-faith security researchers must have a usable route, free of retaliation, to publish low-risk information, including notice that a flaw exists and detail that does not enable an exploit. Publication by researchers is not itself prohibited disclosure; and
+      - **dangerous detail waits:** detail that enables an exploit, or is otherwise high-risk, must wait until the fix is complete, or until the justification for a **Type S** (or equivalent) restriction ends under the Subcore 4-A (*Data Types*) **Type O** summary rules.
+  - **Out of scope:** this entry does not govern:
+    - blanket secrecy with no trade-off against exploitation;
+    - ordinary transparency disclosure that does not help anyone get around safeguards; or
+    - permanently holding back low-risk publication by researchers after the fix is complete.
 <a id="security-sensitive-disclosure-balance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether disclosure benefits outweigh foreseeable exploitation, circumvention, or adversarial-manipulation risks.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the benefits of disclosure outweigh the foreseeable risks of exploitation, circumvention, or adversarial manipulation.
 
-    **Primary assessment:** Balance disclosure benefits against foreseeable risks under [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), consistent with Subcores 3-A to 3-C and Chapter Two, covering:
+    **Primary assessment:** weigh the benefits of disclosure against the foreseeable risks of:
     - exploitation;
     - circumvention; or
-    - adversarial manipulation.
-  - **Secondary measure:** Good-faith researcher publication routes and deferred exploit-detail timing — co-measures under **Type S** deferred disclosure and **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*).
+    - adversarial manipulation,
 
-    **Secondary assessment:** Assess whether low-risk findings can be published through a usable route, and whether exploit-enabling detail is deferred until security mitigation is complete, consistent with **Type S** deferred disclosure under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **CJS-3.135 §22** (*constrained-secrecy and protected-investigation terms*).
+    under [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), consistent with Subcores 3-A to 3-C and Chapter Two.
+  - **Secondary measure:** the routes for good-faith researchers to publish, and the timing of deferred exploit detail, under **Type S** deferred disclosure.
+
+    **Secondary assessment:** assess whether:
+    - low-risk findings can be published through a usable route; and
+    - detail that enables an exploit waits until the fix is complete, consistent with **Type S** deferred disclosure under [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*).
 <a id="security-sensitive-disclosure-balance-c"></a>
 - **What must hold**
-  - Good-faith security researchers must have a usable, non-retaliatory route to publish low-risk information — including existence notice and non-exploit-enabling detail — without treating researcher publication itself as prohibited disclosure.
-  - Exploit-enabling or otherwise high-risk security detail must be deferred until security mitigation is complete, or until **Type S** (or equivalent) restriction justification ends under Subcore 4-A (*Data Types*) **Type O** summary rules.
-  - **Primary failure:** consistent with **Subcores 3-A to 3-C**, **Chapter Two**, [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions):
-    - publication that materially enables circumvention of safeguards or adversarial manipulation where those risks outweigh the benefits of disclosure;
-    - suppressing low-risk good-faith researcher publication; or
-    - indefinite hold-back of discloseable detail after mitigation without a still-justified **Type S** (or equivalent) restriction.
+  - **Primary failure:** consistent with Subcores 3-A to 3-C, Chapter Two, [Risk](subcore_03.075_band_continuity.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions):
+    - publication that materially helps someone get around safeguards or manipulate a system, where those risks outweigh the benefits of disclosure;
+    - suppressing low-risk publication by good-faith researchers; or
+    - holding back detail that can be disclosed, indefinitely after the fix, without a **Type S** (or equivalent) restriction that is still justified.
 
 <a id="truth-constitutional-constraint"></a>
 
@@ -1886,37 +2150,44 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 <a id="truth-constitutional-constraint-o"></a>
 - **What it is**
-  - **In scope:** A non-negotiable constraint on how systems internally operate and externally communicate where materially decision-relevant claims, representations, risk communications, or compliance assertions are at stake. It requires:
-    - honest treatment of what is known, unknown, and uncertain;
-    - resistance to deception, distortion, and structurally misleading presentation; and
-    - assessment methods sized to the stakes under Subcores 3-A to 3-C.
-  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) — paired non-negotiable constraint under [Chapter Two §2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); truth duties include honest risk and uncertainty communication where safety is materially at stake.
-  - **Out of scope:**
-    - polite tone or procedural courtesy alone; or
-    - market prices or odds as ordinary economic signals outside rights, safety, or governance truth determinations —
-    those are not this constraint by themselves.
+  - **In scope:**
+    - **Covers:** a non-negotiable constraint on how systems operate inside and communicate outside, wherever claims, representations, risk communications, or compliance assertions that matter to decisions are at stake.
+    - **Rule:** it requires:
+      - honest treatment of what is known, unknown, and uncertain;
+      - resistance to deception, distortion, and presentation that misleads by its structure; and
+      - methods of assessment sized to the stakes under Subcores 3-A to 3-C.
+  - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), its paired non-negotiable constraint under [Chapter Two §2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth). Where safety is materially at stake, truth duties include honest communication of risk and uncertainty.
+  - **Out of scope:** none of these is this constraint by itself, and this entry does not govern:
+    - polite tone or procedural courtesy on its own; or
+    - market prices or odds as ordinary economic signals, outside decisions about what is true for rights, safety, or governance.
 <a id="truth-constitutional-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether materially decision-relevant claims stay honest about what is known, unknown, and uncertain — resisting deception, distortion, and structurally misleading presentation.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether claims that matter to decisions stay honest about what is known, unknown, and uncertain, and resist deception, distortion, and presentation that misleads by its structure.
 
-    **Primary assessment:** Judge the real effect on informed decision-making and auditability — scale scrutiny with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); require honest methods, honest uncertainty treatment, and revision when evidence disconfirms prior conclusions.
-  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Materiality](subcore_03.085_band_oversight.md#materiality) — co-measures that can defeat truth even when formal disclosure exists.
+    **Primary assessment:**
+    - **what to judge:** the real effect on informed decision-making and on auditability;
+    - **how hard to look:** scale scrutiny with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
+    - **what to require:** honest methods, honest treatment of uncertainty, and revision when evidence contradicts earlier conclusions.
+  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **use them here to ask:** whether truth fails even though formal disclosure exists.
 
-    **Secondary assessment:** When checking the primary answer, include [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Transparency](subcore_03.085_band_oversight.md#transparency) paths that would defeat honest interpretation or verification.
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where metrics, market signals, or institutional assertion stand in for honest constitutional evaluation.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Transparency](subcore_03.085_band_oversight.md#transparency) that would defeat honest interpretation or verification.
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where metrics, market signals, or institutional assertion stand in for honest constitutional evaluation.
 
-    **Tertiary assessment:** Where operators lean on proxies, odds, prices, or compliance indicators, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate durable truth from proxy throughput or institutional assertion.
+    **Tertiary assessment:** where operators lean on proxies, odds, prices, or compliance indicators, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell lasting truth apart from proxy throughput or institutional assertion.
 <a id="truth-constitutional-constraint-c"></a>
 - **What must hold**
-  - **Primary failure:** material degradation of reliable interpretation or auditable integrity through:
-    - deception;
-    - distortion;
-    - suppression;
-    - selective disclosure; or
-    - structurally misleading presentation —
-    including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **Secondary failure:** jargon, stacked complexity, or procedural opacity used to defeat [Contestability](subcore_03.070_band_accountability.md#contestability) or [Auditability](subcore_03.085_band_oversight.md#auditability) where materially relevant.
-  - **Tertiary failure:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where Chapter Two forbids that substitution, or refusal of correction after [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+  - **Primary failure:** materially degrading reliable interpretation or auditable integrity through:
+    - deception or distortion;
+    - suppression or selective disclosure; or
+    - presentation that misleads by its structure.
+
+    This includes using polite tone or procedural form in place of honest treatment of what is known, unknown, and uncertain.
+  - **Secondary failure:** using jargon, stacked complexity, or procedural opacity to defeat [Contestability](subcore_03.070_band_accountability.md#contestability) or [Auditability](subcore_03.085_band_oversight.md#auditability) where they materially matter.
+  - **Tertiary failure:**
+    - treating prices, odds, or market resolution sources as enough to decide what is true for rights, safety, or governance, where Chapter Two forbids that; or
+    - refusing to correct course once [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 <a id="epistemic-integrity"></a>
 
@@ -1926,40 +2197,44 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 <a id="epistemic-integrity-o"></a>
 - **What it is**
-  - **In scope:** Integrity of methods, evidence bases, and communications for constitutionally relevant evaluation — including clarity about:
-    - limits;
-    - uncertainties;
-    - conflicts of evidence; and
-    - contestable inference steps —
-    so [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) cannot be bypassed through procedural form, model opacity, or non-auditable inference.
-  - **Out of scope:**
-    - method documentation alone;
-    - institutional prestige rankings; or
-    - ordinary stylistic polish without a constitutionally relevant evaluation stake —
-    those are not epistemic integrity by themselves.
+  - **In scope:**
+    - **Covers:** the integrity of methods, evidence, and communications used in constitutionally relevant evaluation, including clarity about:
+      - limits;
+      - uncertainties;
+      - conflicts in the evidence; and
+      - steps of inference that can be challenged.
+    - **Rule:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) cannot be bypassed through procedural form, model opacity, or inference that cannot be audited.
+  - **Out of scope:** none of these is epistemic integrity by itself, and this entry does not govern:
+    - documentation of methods on its own;
+    - rankings of institutional prestige; or
+    - ordinary stylistic polish, where no constitutionally relevant evaluation is at stake.
 <a id="epistemic-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the methods, evidence, and challengeable reasoning stay honest and checkable — so paperwork, black-box opacity, or prestige cannot stand in for truth.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether the methods, evidence, and challengeable reasoning stay honest and checkable, so that paperwork, black-box opacity, or prestige cannot stand in for truth.
 
-    **Primary assessment:** Require enough openness about methods to match the stakes, within safety and security limits — and watch for any of the following standing in for real integrity:
+    **Primary assessment:** require openness about methods that matches the stakes, within safety and security limits, and watch for any of these standing in for real integrity:
     - authority;
     - prestige;
     - scale; or
     - complexity.
-  - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Contestability](subcore_03.070_band_accountability.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **use them here to ask:** whether integrity fails even though methods are formally documented.
 
-    **Secondary assessment:** When checking the primary answer, also check [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Contestability](subcore_03.070_band_accountability.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
+    **Secondary assessment:** alongside the primary assessment, also check [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Contestability](subcore_03.070_band_accountability.md#contestability) wherever they matter, and include testing for foreseeable misuse and adversarial use under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+  - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where authority, prestige, scale, or complexity stands in for integrity that can be shown.
 
-    **Tertiary assessment:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — separate durable epistemic integrity from procedural form.
+    **Tertiary assessment:** where operators lean on authority, model opacity, or assertions no one can check, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) to tell lasting epistemic integrity apart from procedural form.
 <a id="epistemic-integrity-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - a truthful-sounding claim without honest treatment of methods, limits, and contestable inference;
-    - evaluation or communication practices that defeat honest uncertainty treatment; or
-    - non-auditable inference where audit is materially required.
-  - **Secondary failure:** methodological choices that foreseeably prevent verification or meaningful challenge; integrity claims that rest on unverifiable assertion where observable evidence is reasonably achievable.
-  - **Tertiary failure:** formal method documentation or institutional prestige treated as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
+    - a claim that sounds truthful without honest treatment of methods, limits, and inference that can be challenged;
+    - evaluation or communication practices that defeat honest treatment of uncertainty; or
+    - inference that cannot be audited, where audit is materially required.
+  - **Secondary failure:**
+    - choices of method that foreseeably prevent verification or meaningful challenge; or
+    - claims of integrity that rest on assertions no one can check, where observable evidence could reasonably be had.
+  - **Tertiary failure:** treating formal documentation of methods, or institutional prestige, as decisive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) can reasonably be seen.
 
 ---
 
@@ -2017,59 +2292,53 @@ See **Anti-Segmentation Principle**.
 *In plain terms: do a reasonable analysis sized to the impact — dig deeper when stakes are high, cover the required boundaries (including interactions, dependency, and adversarial use), and if you claim something was unforeseeable, justify that claim. Assertion and checkboxes are not enough.*
 
 - **What it is**
-  - **In scope:** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and [Dependency](subcore_03.075_band_continuity.md#dependency) under [Proportionality](subcore_03.070_band_accountability.md#proportionality);
-    - required evaluation boundaries, including:
-      - interactions;
-      - dependency;
-      - adversarial use; and
-      - relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
-    - the duty to actually perform that evaluation; and
-    - responsibility for justifying non-foreseeability claims under [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable).
-  - **Out of scope:**
-    - outcomes that remain unforeseeable after required diligence;
-    - unbounded speculative review of every conceivable outcome — that sits under [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) exclusions; or
-    - flat-maximal analysis demanded for every low-stakes case — depth scales with impact; it is not unbounded maximalism.
+  - **In scope:**
+    - **Covers:** a standard of reasonable analysis, sized to impact.
+    - **Rule:**
+      - **depth scales with stakes:** how deep the analysis goes scales with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and [Dependency](subcore_03.075_band_continuity.md#dependency) under [Proportionality](subcore_03.070_band_accountability.md#proportionality). It is neither maximal for every low-stakes case nor shallow despite high impact;
+      - **required boundaries:** the evaluation must take in:
+        - interactions;
+        - [Dependency](subcore_03.075_band_continuity.md#dependency);
+        - adversarial use; and
+        - the relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+      - **it must be done:** the evaluation must actually be carried out; and
+      - **"unforeseeable" must be shown:** a claim that something could not be foreseen needs justification that can be audited under [Auditability](subcore_03.085_band_oversight.md#auditability) and [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable). Saying so is not enough.
+  - **Out of scope:** this entry does not govern:
+    - outcomes that remain unforeseeable after the required diligence;
+    - open-ended speculative review of every conceivable outcome, which [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) excludes; or
+    - maximal analysis demanded for every low-stakes case, since depth scales with impact.
 <a id="foreseeability-burden-a"></a>
 <a id="foreseeability-failure-a"></a>
 <a id="foreseeability-scaling-a"></a>
 <a id="foreseeability-scope-a"></a>
 <a id="foreseeability-diligence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether analysis depth matches impact, risk, and dependency; whether required boundaries were covered; whether the evaluation was actually performed; and whether non-foreseeability claims have audit-compatible justification.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:**
+      - whether the depth of analysis matches the impact, risk, and dependency;
+      - whether the required boundaries were covered;
+      - whether the evaluation was actually carried out; and
+      - whether claims that something was unforeseeable have justification that can be audited.
 
-    **Primary assessment:** Include known methods and patterns for what is [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable), scaled to:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Risk](subcore_03.075_band_continuity.md#risk); and
-    - [Dependency](subcore_03.075_band_continuity.md#dependency).
-    Include evaluation boundaries covering:
-    - interactions;
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - adversarial use; and
-    - relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
-    Include [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible justification for non-foreseeability claims. Spot incompleteness that defeats diligence, [Risk](subcore_03.075_band_continuity.md#risk) evaluation, or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    **Primary assessment:**
+    - **methods:** include the known methods and patterns for what is [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable), scaled to [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - **boundaries:** include evaluation boundaries that cover interactions, [Dependency](subcore_03.075_band_continuity.md#dependency), adversarial use, and the relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+    - **justification:** include justification that can be audited, under [Auditability](subcore_03.085_band_oversight.md#auditability), for any claim that something was unforeseeable; and
+    - **gaps:** spot gaps that defeat diligence, the evaluation of [Risk](subcore_03.075_band_continuity.md#risk), or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
 <a id="foreseeability-burden-c"></a>
 <a id="foreseeability-failure-c"></a>
 <a id="foreseeability-scaling-c"></a>
 <a id="foreseeability-scope-c"></a>
 <a id="foreseeability-diligence-c"></a>
 - **What must hold**
-  - Analysis depth must scale with [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Risk](subcore_03.075_band_continuity.md#risk) — neither flat-maximal for every low-stakes case nor superficial despite high impact.
-  - Evaluation boundaries must include:
-    - interactions;
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - adversarial use; and
-    - relevant [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
-  - Non-foreseeability claims require [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible justification — assertion alone is not enough.
   - **Primary failure:**
-    - checkbox analysis with no real foreseeability evaluation;
-    - mere assertion that something was unforeseeable, without audit-compatible justification;
-    - self-serving exclusions that shrink below the required evaluation boundaries;
-    - failure to meet this standard or to perform required foreseeability evaluation;
-    - superficial analysis despite high impact;
-    - scope limitation below required boundaries;
-    - insufficient justification for a non-foreseeability claim; or
-    - incompleteness that defeats [Foreseeability](subcore_03.085_band_oversight.md#foreseeability), [Risk](subcore_03.075_band_continuity.md#risk) evaluation, or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
+    - **no real analysis:**
+      - checkbox analysis with no real evaluation of what could be foreseen;
+      - not meeting this standard, or not carrying out the required evaluation; or
+      - shallow analysis despite high impact;
+    - **boundaries drawn too small:** self-serving exclusions, or limits on scope, that shrink the evaluation below the required boundaries;
+    - **"unforeseeable" without proof:** a bare assertion that something could not be foreseen, or not enough justification for that claim; or
+    - **gaps that defeat the purpose:** gaps that defeat [Foreseeability](subcore_03.085_band_oversight.md#foreseeability), the evaluation of [Risk](subcore_03.075_band_continuity.md#risk), or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint).
 
 <a id="reasonably-foreseeable"></a>
 
@@ -2078,16 +2347,21 @@ See **Anti-Segmentation Principle**.
 *In plain terms: outcomes a careful analyst using known methods could identify before acting — including under adversarial and scaled conditions — not every conceivable outcome or pure hindsight.*
 
 - **What it is**
-  - **In scope:** Outcomes identifiable using domain knowledge and analytical methods under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
-  - **Out of scope:** Every conceivable outcome, pure hindsight, or results knowable only with knowledge or methods beyond reasonable diligence.
+  - **In scope:**
+    - **Covers:** outcomes that can be identified with domain knowledge and analytical methods under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+  - **Out of scope:** this entry does not govern:
+    - every conceivable outcome;
+    - pure hindsight; or
+    - results knowable only with knowledge or methods beyond reasonable diligence.
 <a id="reasonably-foreseeable-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether identifiable outcomes under reasonable diligence are included — including adversarial and scaled conditions — not excluded by hindsight games or best-case-only framing.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether outcomes that reasonable diligence would identify are included, under adversarial and scaled conditions too, and not excluded by hindsight games or by looking only at the best case.
 
-    **Primary assessment:** Include adversarial and scaled conditions, including [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+    **Primary assessment:** include adversarial and scaled conditions, including [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 <a id="reasonably-foreseeable-c"></a>
 - **What must hold**
-  - **Primary failure:** exclusion of such outcomes.
+  - **Primary failure:** leaving out outcomes that are reasonably foreseeable.
 
 ---
 
