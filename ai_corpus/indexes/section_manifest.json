@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T01:38:37+00:00",
+  "generated_at": "2026-12-13T01:49:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 203,
@@ -1722,18 +1722,18 @@
       ]
     },
     "subcore_07.050_public_risk_office.md": {
-      "total_lines": 258,
+      "total_lines": 260,
       "sections": [
-        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":258,"anchor":"#subcore-7-e-public-risk-office"},
+        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":260,"anchor":"#subcore-7-e-public-risk-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":46,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":47,"line_end":79,"anchor":"#2-why-the-public-risk-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":80,"line_end":109,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Watching and Assessing Risk","level":3,"line_start":110,"line_end":146,"anchor":"#4-watching-and-assessing-risk"},
-        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":147,"line_end":167,"anchor":"#5-the-public-risk-register-and-warnings"},
-        {"header":"6. Referral","level":3,"line_start":168,"line_end":193,"anchor":"#6-referral"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":194,"line_end":216,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":217,"line_end":239,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":240,"line_end":258,"anchor":"#9-records-audit-and-challenge"}
+        {"header":"3. Independence and Placement","level":3,"line_start":80,"line_end":111,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Watching and Assessing Risk","level":3,"line_start":112,"line_end":148,"anchor":"#4-watching-and-assessing-risk"},
+        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":149,"line_end":169,"anchor":"#5-the-public-risk-register-and-warnings"},
+        {"header":"6. Referral","level":3,"line_start":170,"line_end":195,"anchor":"#6-referral"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":196,"line_end":218,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":219,"line_end":241,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":242,"line_end":260,"anchor":"#9-records-audit-and-challenge"}
       ]
     },
     "subcore_07.060_public_safety_office.md": {

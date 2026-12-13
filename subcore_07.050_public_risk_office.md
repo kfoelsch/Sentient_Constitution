@@ -87,7 +87,9 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 - **Seats and money:**
   - **Separate decision-makers:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Information Office. Each office has its own competency gate, pool, and draw.
-  - **Separate money:** each office has its own funding floor and reserve. Neither sets, reduces, or conditions the other's funding.
+  - **Separate money:** each office is paid on its own track, as [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Protected funding*) requires:
+    - **Its own budget and reserve:** each office has its own funding floor, the guaranteed minimum budget set by a published formula tied to its duties, and its own reserve to cover shortfalls.
+    - **No hand on the other's budget:** neither office may set, cut, or attach conditions to the other's funding, so neither can use money to pressure the other's warnings or statistics.
   - **No direction either way:** neither office directs the other's methods, findings, warnings, or release.
 - **Data and shared resources:**
   - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*).
