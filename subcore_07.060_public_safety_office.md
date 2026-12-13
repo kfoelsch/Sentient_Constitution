@@ -50,8 +50,12 @@
   - abuse and neglect of any sentient, including those in another's care;
   - deaths from preventable diseases, overdose, and suicide; and
   - excess deaths during pandemics, heat waves, and other emergencies.
-- **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered.
-- **New fields:** the office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
+- **Crime against sentients:** the office also counts crime that harms sentients, whether or not anyone is injured, including:
+  - assault;
+  - theft and other property crime;
+  - fraud; and
+  - cybercrime.
+- **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered. The office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
 
