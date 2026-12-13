@@ -664,6 +664,8 @@ This section is read with the following:
 
 A public function never lapses because the institution that holds it cannot carry it out. A **public institution** here is any body that holds a duty or power on behalf of the public under this Constitution or adopted implementation: a governing authority, a public body, an Independent Body, including a forum, and a public issuer of last resort. When one of them cannot do its work in time or fairly, the work is handed over under this section. The full rules are in [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*), and the Public Backup Office of [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*) keeps general reserve capacity for it.
 
+**Funding cycle:** every public institution's [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) is one year, the adopter's fiscal year, counted under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Counting months and years*). Every rule that counts in funding cycles, in this chapter or elsewhere, uses that year.
+
 **When a handover happens:** a handover happens automatically, with no order needed, where a public institution misses a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), passes its published capacity, cannot act because of recusal, conflict, or credibly alleged capture, or stops before its work is done because it is dissolved, suspended, or loses its adopter.
 
 **The floor every handover meets:**

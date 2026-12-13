@@ -797,6 +797,44 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 ---
 
+<a id="funding-cycle"></a>
+
+#### Funding Cycle
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (20.000 §8) (*funding cycle of public institutions*).
+- Cluster component: none.
+- Read with:
+  - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Money*), and
+  - [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*).
+
+</details>
+
+<br>
+
+*In plain terms: a **funding cycle** is one year, the adopter's fiscal year. Budgets, reserves, and the clocks that count in funding cycles all use that same year, so they are easy to follow.*
+
+- **What it is**
+  - **In scope:** The one-year period, the adopter's fiscal year, over which a public institution is funded, and by which rules that count in funding cycles are measured.
+  - **Out of scope:**
+    - the start date of the fiscal year, which adopted implementation text sets;
+    - the amount of any funding floor or reserve, which [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and adopted text set —
+    those sit under their own homes, not under this entry.
+  - **Depends on:** none.
+  - The rule is stated in [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three meaning only.
+<a id="funding-cycle-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether every rule that counts in funding cycles uses the one-year fiscal year, and whether budgets, reserve targets, and handover clocks are stated against that same year.
+<a id="funding-cycle-c"></a>
+- **What must hold**
+  - **Primary failure:** a funding cycle set longer or shorter than one year, or different cycles used for one institution's budget and its clocks, so that a clock can be stretched or a protection avoided.
+
+---
+
 <a id="go-live"></a>
 
 #### Go-Live

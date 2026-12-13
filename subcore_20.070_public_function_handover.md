@@ -47,7 +47,7 @@
 - whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets.
 
-**Funding cycle:** in this Subcore the **funding cycle** is a fixed period of one year, counted from the start of the institution's budget year, so that every clock here is easy to follow.
+**Funding cycle:** every clock in this Subcore counted in funding cycles uses the one-year [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) of [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 <a id="2-why-public-function-handover-exists"></a>
 ### 2. Why Public Function Handover Exists
