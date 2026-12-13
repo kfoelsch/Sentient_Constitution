@@ -8,6 +8,14 @@ The [gap analysis](../analysis/faster_cheaper_better_gap_analysis_2026-12-12.md)
 
 **Scope.** This is a proposed experiment in operations-guide use. It creates no new merge gate, binding authority, adoption claim, certification, or standing effect. Existing editorial decisions, safeguards, and permissions stay in force. The [individual stewardship exercise](../../evaluation/self_application/README.md) remains separate. Use the [non-adoption banner](../../implementation/adoption/FIRST_ADOPTER_KIT.md#6-non-adoption-banner) if participants document a cooperation agreement.
 
+### Start with the reader's actual edit
+
+**Current draft.** An ordinary wording request can start the pilot directly. Use the reader's words as the report. Check the source, make a meaning-preserving edit in the draft, run the usual checks, and show the exact replacement. Ask for a decision if the change would alter meaning. Let the reader continue in the same conversation. The rehearsal below is optional for this case.
+
+**After adoption.** Record the applicable edition and the reported problem. Keep the proposed wording separate from the authoritative text while the adopter follows the [Chapter Twenty-Two amendment procedure](../../core_22.000_amendment_ratification.md#3-amendment-procedure-requirements). A repository edit alone cannot amend an adopted text.
+
+**First live case, December 13, 2026.** The custodian found the [Public Safety Office purpose](../../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) hard to read. Move 1558 records the draft edit. The reader supplied one passage and one request. No second filing or rehearsal was needed. The reader test is whether someone can tell what the office protects, what it publishes, and why. Reader confirmation and independent review remain open. No comparison of time or cost was made.
+
 ## 1. First working session
 
 Reserve an hour for a rehearsal. Use public examples and a private scratch copy. Do not file a fictional complaint in a live queue. A real problem discovered during the exercise goes through the ordinary correction process without waiting for the experiment.
