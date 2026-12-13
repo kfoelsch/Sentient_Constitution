@@ -57,7 +57,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Not checked |  |
 | 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Not checked |  |
 | 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Not checked |  |
-| 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Checked 2026-12-12; fixes applied in move 1551 (custodian approved) |  |
+| 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Done 2026-12-13 (moves 1551, 1553–1555; custodian signed off) |  |
 | 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Not checked |  |
 | 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Not checked |  |
 | 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Not checked |  |

@@ -3250,4 +3250,6 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 - **Unchanged:** assembly pay under Chapter Eighteen §10, Stewardship Fund awards, the Public Creation and Invention Office registries, funding floors, and private pay (model designs only).
 - **Matching edits:** Chapter Seven attached-subcore lists and a §4 entry with four guarantees; Subcore 7-M §5 (*Paid fairly*) now points to the public pay schedule; chain footers (`subcore_07.130` → `subcore_07.140` → `core_08.000`); README chapter row; `tools/footer_audit.py`; `tools/architecture/chapter_numbers.json` (SUB-07140, S7-N); consistency tracker row 31b.
 
+**One thousand five hundred and fifty-seventh move (Subcore 7-E signed off, 2026-12-13, tracker only, committed).** Custodian sign-off in session on the Public Risk Office file after moves 1551 and 1553 to 1555. The consistency tracker row for 7-E now reads Done. No corpus text changed.
+
 **Next file:** [README.md](README.md)
