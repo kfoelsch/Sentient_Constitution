@@ -29,3 +29,5 @@ You can challenge the evidence and ask for independent review. Filing again does
 The rules reviewed do not supply a universal objection limit or a complete local duplicate-handling procedure. A proposed desk practice is to link submissions to the existing case, identify the earlier ruling, separately flag new grounds and urgency, and give a short explanation with a route to contest classification. Use consolidation only where authorized. Reuse the evidence already held so a community need not answer the same assertion repeatedly.
 
 **Next test.** Give a second reviewer a synthetic queue with repeated claims, one genuinely new measurement, and an unrelated urgent complaint. Check whether the new evidence and urgent matter reach review in time while enforcement follows the actual order. Compare reviewer effort, claimant time regained, and costs shifted to third parties. All remain unmeasured.
+
+**Follow-up, December 13, 2026.** [Trial 005](005_repeated_filings_retest.md) exercises the subsequent draft procedure on synthetic inputs. The gap described above records the position before that change.

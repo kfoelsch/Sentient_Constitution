@@ -10,6 +10,7 @@ These records show what the project tried, what happened, and what still needs t
 | [002](pilot/002_three_offices.md) | 2026-12-13 | Live draft edit with role-play | Can a reader follow the three offices' roles? | Reader confirmed. Access for a stranger remains untested. |
 | [003](pilot/003_manufacturer_challenge.md) | 2026-12-13 | Simulation | Manufacturer contests proposed transition shutdown | Intake rehearsed. No evidence finding or shutdown order. |
 | [004](pilot/004_repeated_objections.md) | 2026-12-13 | Simulation extending 003 | Can endless objections block enforcement? | Tested the decision rules on paper. No live capacity test. |
+| [005](pilot/005_repeated_filings_retest.md) | 2026-12-13 | Synthetic retest of 004 | Can a new finding get through a flood of repeats? | Eight checks passed. Varied copies still require comparison capacity. |
 
 ## Earlier work
 
