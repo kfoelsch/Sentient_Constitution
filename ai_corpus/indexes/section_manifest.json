@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T03:13:55+00:00",
+  "generated_at": "2026-12-13T03:22:21+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 203,
@@ -2700,8 +2700,8 @@
         {"header":"8. The Receiving Body","level":3,"line_start":193,"line_end":204,"anchor":"#8-the-receiving-body"},
         {"header":"9. Ending a Handover","level":3,"line_start":205,"line_end":217,"anchor":"#9-ending-a-handover"},
         {"header":"10. Watching Handover Patterns","level":3,"line_start":218,"line_end":275,"anchor":"#10-watching-handover-patterns"},
-        {"header":"10.1 The Handover Charts","level":4,"line_start":228,"line_end":240,"anchor":"#101-the-handover-charts"},
-        {"header":"10.2 Reading the Charts","level":4,"line_start":241,"line_end":255,"anchor":"#102-reading-the-charts"},
+        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":228,"line_end":240,"anchor":"#101-handover-measures-and-tolerances"},
+        {"header":"10.2 Reading the Measures","level":4,"line_start":241,"line_end":255,"anchor":"#102-reading-the-measures"},
         {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":256,"line_end":275,"anchor":"#103-when-handovers-are-chronic"},
         {"header":"11. Records and Publication","level":3,"line_start":276,"line_end":290,"anchor":"#11-records-and-publication"}
       ]

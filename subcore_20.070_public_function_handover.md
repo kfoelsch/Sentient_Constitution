@@ -217,40 +217,40 @@ The receiving body works on these terms:
 <a id="10-watching-handover-patterns"></a>
 ### 10. Watching Handover Patterns
 
-*In plain terms: one handover is routine. To tell when handovers have become a habit, the Public Backup Office charts them over time, the way a well-run plant watches a production line. Ordinary ups and downs are left alone. A clear signal is looked into by the institution itself. An Integrity Forum steps in only when handovers stay too high, keep coming back, or are left unexplained.*
+*In plain terms: one handover is routine. To tell when handovers have become a habit, each public institution's handovers are tracked with measures that show, with statistical confidence, whether the way it works is steady and within tolerance. Ordinary ups and downs are left alone. A clear signal is looked into by the institution itself. An Integrity Forum steps in only when handovers stay out of tolerance, keep coming back, or are left unexplained. Over time the tolerances tighten, toward six sigma.*
 
-This section applies **statistical process control** to handovers. [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) names it as one well-known way to watch variation over time, not a requirement everywhere. It is required here because every public institution counts handovers the same way, and the count shows whether a function is carried as it is meant to be. It separates two kinds of variation:
+This section applies **statistical process control** to handovers. [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) names it as one well-known way to watch variation over time, not a requirement everywhere. It is required here because every public institution counts handovers the same way, and the count shows whether a function is carried as it is meant to be. This section sets the frame. The methods, limits, and figures are published by those named below and may change as the practice matures. The frame separates two kinds of variation:
 
-- **Common-cause variation:** the ordinary ups and downs that any stable way of working produces. Only those who set the way of working can change it.
+- **Common-cause variation:** the ordinary ups and downs that any steady way of working produces. Only those who set the way of working can change it.
 - **Special-cause variation:** a change that stands out from that pattern and has a specific cause that can be found and fixed.
 
-<a id="101-the-handover-charts"></a>
-#### 10.1 The Handover Charts
+<a id="101-handover-measures-and-tolerances"></a>
+#### 10.1 Handover Measures and Tolerances
 
-*In plain terms: for each institution and each function it hands over, the Public Backup Office publishes a chart with limits drawn from that institution's own history.*
+*In plain terms: each institution's handovers are measured against a published tolerance, by a published statistical method that the Public Audit Office checks.*
 
-The Public Backup Office keeps a public control chart for each public institution and each function it hands over:
+The Public Backup Office publishes key performance indicators for the handovers of each public institution and each function it hands over:
 
-- **What is charted:** two measures, the number of handovers that start in each period, and how long each handover lasts.
-- **Periods:** a published method sets the length of a period, short enough that each funding cycle holds at least twelve periods.
-- **Center line and limits:** the center line and the upper limit, the natural process limit, are computed by the published method from the institution's own recent results, by default its last twenty periods.
-- **Thin data:** until the institution has enough periods of its own, its limits come from comparable institutions at the same adopter or under standing agreements. Where neither exists, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
-- **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own chart.
+- **What is measured:** at least how often handovers start, and how long they last.
+- **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts. The Public Backup Office proposes the tolerances from its register, and they are reviewed once per funding cycle.
+- **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
+- **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
+- **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own figures.
 
-<a id="102-reading-the-charts"></a>
-#### 10.2 Reading the Charts
+<a id="102-reading-the-measures"></a>
+#### 10.2 Reading the Measures
 
-*In plain terms: a chart says one of three things: leave it alone, look into it, or fix the system.*
+*In plain terms: two questions are asked: is the way of working steady, and is it within tolerance? The answers say whether to leave it alone, look into it, or fix the system.*
 
-A chart gives one of three readings:
+Each reading answers two questions, whether the process is **in control** and whether it is **in tolerance**:
 
-- **Ordinary variation:** points within the limits, with no run, need no action. Reacting to them as if each were a signal makes the process worse. They never count against an individual role holder, and no chart is used to rank, reward, or blame individual staff.
-- **Special-cause signal:** a point above the upper limit, or eight periods in a row above the center line, shows that something specific changed:
+- **Ordinary variation:** results within the control limits, with no special-cause signal, need no action. Reacting to them as if each were a signal makes the process worse. They never count against an individual role holder, and no measure under this section is used to rank, reward, or blame individual staff.
+- **Special-cause signal:** the method finds, at the stated confidence, that something specific changed:
   - **The institution fixes it:** it investigates, finds the cause, and publishes the cause and its fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle.
   - **No forum:** no forum is involved unless the signal makes handovers chronic under §10.3 (*When Handovers Are Chronic*).
-- **Stable but too high:** the chart shows no signal, but the center line is above the **handover ceiling** for that kind of function. Nothing went wrong in any one period: the way the function is staffed, funded, or run produces too many handovers, or handovers that last too long. Only the institution's leadership, or the governing authority that funds it, can fix that.
+- **In control but out of tolerance:** the process is steady, but the method finds, at the stated confidence, that it does not stay within tolerance. Nothing went wrong in any one period: the way the function is staffed, funded, or run produces too many handovers, or handovers that last too long. Only the institution's leadership, or the governing authority that funds it, can fix that.
 
-**Handover ceiling:** each governing authority publishes, for each kind of public function, the highest handover rate and the longest time in handover it accepts from a stable process. The Public Backup Office proposes the ceilings from its register, and they are reviewed once per funding cycle.
+**Toward six sigma:** the aim is continuing improvement. As processes improve, tolerances tighten and the share of results that must fall within them rises, with the long-term aim of six sigma capability, about 3.4 results out of tolerance per million, wherever a function can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a chronic problem.
 
 <a id="103-when-handovers-are-chronic"></a>
 #### 10.3 When Handovers Are Chronic
@@ -259,17 +259,17 @@ A chart gives one of three readings:
 
 Handovers of a function are **chronic** when any of these holds:
 
-- **Too high:** the chart is stable but above the handover ceiling (§10.2 *Reading the Charts*).
+- **Out of tolerance:** the process is in control but out of tolerance (§10.2 *Reading the Measures*).
 - **Uncorrected:** the institution has not published the cause and fix of a special-cause signal within one funding cycle.
 - **Recurring:** a special-cause signal for the same function returns within one funding cycle after its fix was published.
 
-**Count rule:** where no chart with limits yet exists under §10.1 (*The Handover Charts*), handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
+**Count rule:** where there is not yet enough data for a finding under §10.1 (*Handover Measures and Tolerances*), handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
 
 **What follows:** a forum looks at handovers only when they are chronic:
 
-- **Brought automatically:** the Public Backup Office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), with the chart. Any affected sentient may file one too.
+- **Brought automatically:** the Public Backup Office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), with its findings. Any affected sentient may file one too.
 - **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Root-cause review under [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) applies.
-- **System problems go to those who set the system:** where the chart is stable but too high, the order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
+- **System problems go to those who set the system:** where the process is in control but out of tolerance, the order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 - **Handovers go on meanwhile:** the work keeps moving down the line while the problem is fixed.
 
 <a id="11-records-and-publication"></a>
