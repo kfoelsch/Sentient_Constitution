@@ -39,6 +39,10 @@
   ],
   "fixed_periods": [
     {
+      "name": "handover payment window",
+      "owner": "Subcore 20-G §7"
+    },
+    {
       "name": "watch period",
       "owner": "CI-12.210 §3"
     },

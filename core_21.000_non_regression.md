@@ -239,6 +239,6 @@ This chapter must not absorb, restate, or relocate obligations owned by another 
 
 ---
 
-**Previous file:** [subcore_20.060_binding_collective_choice.md](subcore_20.060_binding_collective_choice.md)
+**Previous file:** [subcore_20.070_public_function_handover.md](subcore_20.070_public_function_handover.md)
 
 **Next file:** [subcore_21.010_non_regression_determinations.md](subcore_21.010_non_regression_determinations.md)

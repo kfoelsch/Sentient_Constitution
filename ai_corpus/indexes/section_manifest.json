@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T00:49:46+00:00",
+  "generated_at": "2026-12-13T02:53:23+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 203,
@@ -153,10 +153,10 @@
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {
-      "total_lines": 1490,
+      "total_lines": 1492,
       "sections": [
-        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1490,"anchor":null},
-        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":795,"anchor":"#15-stewardship-in-depth"},
+        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1492,"anchor":null},
+        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":797,"anchor":"#15-stewardship-in-depth"},
         {"header":"15.1 Distributed Understanding","level":4,"line_start":212,"line_end":286,"anchor":"#151-distributed-understanding"},
         {"header":"15.2 Institutional Development","level":4,"line_start":287,"line_end":368,"anchor":"#152-institutional-development"},
         {"header":"15.3 Openness Aspiration","level":4,"line_start":369,"line_end":439,"anchor":"#153-openness-aspiration"},
@@ -165,16 +165,16 @@
         {"header":"15.5.1 Parallelization","level":5,"line_start":577,"line_end":599,"anchor":"#1551-parallelization"},
         {"header":"15.5.2 Design for Parallelization","level":5,"line_start":600,"line_end":624,"anchor":"#1552-design-for-parallelization"},
         {"header":"15.6 Default Window","level":4,"line_start":625,"line_end":670,"anchor":"#156-default-window"},
-        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":671,"line_end":740,"anchor":"#157-missed-windows-escalate"},
-        {"header":"15.8 Emergency Reserve Roster","level":4,"line_start":741,"line_end":795,"anchor":"#158-emergency-reserve-roster"},
-        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":796,"line_end":1490,"anchor":"#16-consequential-stewardship-the-steward-role"},
-        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":906,"line_end":981,"anchor":"#161-shared-stewardship-standard"},
-        {"header":"16.2 Alignment under Pressure","level":4,"line_start":982,"line_end":1049,"anchor":"#162-alignment-under-pressure"},
-        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":1050,"line_end":1121,"anchor":"#163-role-scoped-observability"},
-        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1122,"line_end":1252,"anchor":"#164-aligned-self-organization"},
-        {"header":"16.5 Duty to Resist","level":4,"line_start":1253,"line_end":1344,"anchor":"#165-duty-to-resist"},
-        {"header":"16.6 Portable Competence","level":4,"line_start":1345,"line_end":1432,"anchor":"#166-portable-competence"},
-        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1433,"line_end":1490,"anchor":null}
+        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":671,"line_end":742,"anchor":"#157-missed-windows-escalate"},
+        {"header":"15.8 Emergency Reserve Roster","level":4,"line_start":743,"line_end":797,"anchor":"#158-emergency-reserve-roster"},
+        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":798,"line_end":1492,"anchor":"#16-consequential-stewardship-the-steward-role"},
+        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":908,"line_end":983,"anchor":"#161-shared-stewardship-standard"},
+        {"header":"16.2 Alignment under Pressure","level":4,"line_start":984,"line_end":1051,"anchor":"#162-alignment-under-pressure"},
+        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":1052,"line_end":1123,"anchor":"#163-role-scoped-observability"},
+        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1124,"line_end":1254,"anchor":"#164-aligned-self-organization"},
+        {"header":"16.5 Duty to Resist","level":4,"line_start":1255,"line_end":1346,"anchor":"#165-duty-to-resist"},
+        {"header":"16.6 Portable Competence","level":4,"line_start":1347,"line_end":1434,"anchor":"#166-portable-competence"},
+        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1435,"line_end":1492,"anchor":null}
       ]
     },
     "core_02.050_governance_incentive_application.md": {
@@ -581,13 +581,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 323,
+      "total_lines": 331,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":323,"anchor":"#chapter-seven-independent-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":58,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":59,"line_end":86,"anchor":"#2-why-independent-bodies-exist"},
-        {"header":"3. What Makes a Body Independent","level":3,"line_start":87,"line_end":219,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":220,"line_end":323,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":331,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":45,"line_end":59,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":60,"line_end":87,"anchor":"#2-why-independent-bodies-exist"},
+        {"header":"3. What Makes a Body Independent","level":3,"line_start":88,"line_end":222,"anchor":"#3-what-makes-a-body-independent"},
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":223,"line_end":331,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -779,35 +779,35 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 1065,
+      "total_lines": 1067,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1065,"anchor":null},
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1067,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":81,"line_end":109,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
-        {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":408,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
+        {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":410,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
         {"header":"3.1 Sentient Forums","level":4,"line_start":158,"line_end":183,"anchor":"#31-sentient-forums"},
         {"header":"3.2 Technical Forum Domains","level":4,"line_start":184,"line_end":221,"anchor":"#32-technical-forum-domains"},
         {"header":"3.3 Institutional Forums","level":4,"line_start":222,"line_end":256,"anchor":"#33-institutional-forums"},
         {"header":"3.4 Environment Forums","level":4,"line_start":257,"line_end":296,"anchor":"#34-environment-forums"},
-        {"header":"3.5 Integrity Forums","level":4,"line_start":297,"line_end":369,"anchor":"#35-integrity-forums"},
-        {"header":"3.6 Constitutional Forums","level":4,"line_start":370,"line_end":392,"anchor":"#36-constitutional-forums"},
-        {"header":"3.7 Provisional Implementation Operational Law","level":4,"line_start":393,"line_end":408,"anchor":"#37-provisional-implementation-operational-law"},
-        {"header":"4. Escalation and Questions for Ruling","level":3,"line_start":409,"line_end":709,"anchor":"#4-escalation-and-questions-for-ruling"},
-        {"header":"Ways a Matter Moves Between Forums","level":4,"line_start":442,"line_end":459,"anchor":null},
-        {"header":"Family-to-Family Escalation","level":4,"line_start":460,"line_end":483,"anchor":null},
-        {"header":"Existential Risk and Uncertainty on the Forum Case Record","level":4,"line_start":484,"line_end":490,"anchor":null},
-        {"header":"Sending Questions to **Constitutional** Forums for Ruling","level":4,"line_start":491,"line_end":508,"anchor":null},
-        {"header":"Technical Support and Preserved **Integrity** Escalation","level":4,"line_start":509,"line_end":521,"anchor":null},
-        {"header":"Interim Protection","level":4,"line_start":522,"line_end":535,"anchor":"#interim-protection"},
-        {"header":"Interim Hold on a Named Sentient's Pathway","level":4,"line_start":536,"line_end":606,"anchor":null},
-        {"header":"Backup Routing under the Anti-Self-Judging Rule","level":4,"line_start":607,"line_end":626,"anchor":null},
-        {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":627,"line_end":692,"anchor":null},
-        {"header":"Referral Distinguished from Expansion","level":4,"line_start":693,"line_end":700,"anchor":null},
-        {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":701,"line_end":709,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":710,"line_end":1013,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
-        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":889,"line_end":930,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":931,"line_end":1013,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1014,"line_end":1065,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"3.5 Integrity Forums","level":4,"line_start":297,"line_end":371,"anchor":"#35-integrity-forums"},
+        {"header":"3.6 Constitutional Forums","level":4,"line_start":372,"line_end":394,"anchor":"#36-constitutional-forums"},
+        {"header":"3.7 Provisional Implementation Operational Law","level":4,"line_start":395,"line_end":410,"anchor":"#37-provisional-implementation-operational-law"},
+        {"header":"4. Escalation and Questions for Ruling","level":3,"line_start":411,"line_end":711,"anchor":"#4-escalation-and-questions-for-ruling"},
+        {"header":"Ways a Matter Moves Between Forums","level":4,"line_start":444,"line_end":461,"anchor":null},
+        {"header":"Family-to-Family Escalation","level":4,"line_start":462,"line_end":485,"anchor":null},
+        {"header":"Existential Risk and Uncertainty on the Forum Case Record","level":4,"line_start":486,"line_end":492,"anchor":null},
+        {"header":"Sending Questions to **Constitutional** Forums for Ruling","level":4,"line_start":493,"line_end":510,"anchor":null},
+        {"header":"Technical Support and Preserved **Integrity** Escalation","level":4,"line_start":511,"line_end":523,"anchor":null},
+        {"header":"Interim Protection","level":4,"line_start":524,"line_end":537,"anchor":"#interim-protection"},
+        {"header":"Interim Hold on a Named Sentient's Pathway","level":4,"line_start":538,"line_end":608,"anchor":null},
+        {"header":"Backup Routing under the Anti-Self-Judging Rule","level":4,"line_start":609,"line_end":628,"anchor":null},
+        {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":629,"line_end":694,"anchor":null},
+        {"header":"Referral Distinguished from Expansion","level":4,"line_start":695,"line_end":702,"anchor":null},
+        {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":703,"line_end":711,"anchor":null},
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":712,"line_end":1015,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":891,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
+        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":1015,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1016,"line_end":1067,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -845,9 +845,9 @@
       ]
     },
     "core_20.000_governance.md": {
-      "total_lines": 648,
+      "total_lines": 692,
       "sections": [
-        {"header":"CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP","level":1,"line_start":1,"line_end":648,"anchor":null},
+        {"header":"CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP","level":1,"line_start":1,"line_end":692,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":26,"line_end":55,"anchor":null},
         {"header":"2. Why the Constitutional Contract Exists","level":3,"line_start":56,"line_end":83,"anchor":"#2-why-the-constitutional-contract-exists"},
         {"header":"3. Authorization and Legitimacy of Governing Authority","level":3,"line_start":84,"line_end":306,"anchor":null},
@@ -872,13 +872,14 @@
         {"header":"6.1 Entitlement and Eligibility","level":4,"line_start":457,"line_end":500,"anchor":null},
         {"header":"6.2 Records, Gates, and Method Neutrality","level":4,"line_start":501,"line_end":521,"anchor":null},
         {"header":"6.3 Decision-Resolution Requirements for Binding Stakeholder Choice","level":4,"line_start":522,"line_end":550,"anchor":"#63-decision-resolution-requirements-for-binding-stakeholder-choice"},
-        {"header":"7. Authorized Roles, Competency Development, and Contribution","level":3,"line_start":551,"line_end":648,"anchor":null},
+        {"header":"7. Authorized Roles, Competency Development, and Contribution","level":3,"line_start":551,"line_end":644,"anchor":null},
         {"header":"7.1 Authorized Roles and Competency","level":4,"line_start":587,"line_end":607,"anchor":"#71-authorized-roles-and-competency"},
         {"header":"7.2 Development Pathways and Incentives","level":4,"line_start":608,"line_end":613,"anchor":"#72-development-pathways-and-incentives"},
         {"header":"7.3 Real Authority, Not Symbols","level":4,"line_start":614,"line_end":619,"anchor":"#73-real-authority-not-symbols"},
         {"header":"7.4 Portable Competence","level":4,"line_start":620,"line_end":625,"anchor":"#74-portable-competence"},
         {"header":"7.5 One Standard for Every Steward","level":4,"line_start":626,"line_end":631,"anchor":"#75-one-standard-for-every-steward"},
-        {"header":"7.6 Related Rules","level":4,"line_start":632,"line_end":648,"anchor":"#76-related-rules"}
+        {"header":"7.6 Related Rules","level":4,"line_start":632,"line_end":644,"anchor":"#76-related-rules"},
+        {"header":"8. Continuity of Public Functions and Handover","level":3,"line_start":645,"line_end":692,"anchor":"#8-continuity-of-public-functions-and-handover"}
       ]
     },
     "core_21.000_non_regression.md": {
@@ -1722,18 +1723,22 @@
       ]
     },
     "subcore_07.050_public_risk_office.md": {
-      "total_lines": 221,
+      "total_lines": 298,
       "sections": [
-        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":221,"anchor":"#subcore-7-e-public-risk-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":40,"line_end":70,"anchor":"#2-why-the-public-risk-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":71,"line_end":96,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Watching and Assessing Risk","level":3,"line_start":97,"line_end":123,"anchor":"#4-watching-and-assessing-risk"},
-        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":124,"line_end":142,"anchor":"#5-the-public-risk-register-and-warnings"},
-        {"header":"6. Referral","level":3,"line_start":143,"line_end":163,"anchor":"#6-referral"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":164,"line_end":181,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":182,"line_end":202,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":203,"line_end":221,"anchor":"#9-records-audit-and-challenge"}
+        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":298,"anchor":"#subcore-7-e-public-risk-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":46,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":47,"line_end":79,"anchor":"#2-why-the-public-risk-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":80,"line_end":111,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Watching and Assessing Risk","level":3,"line_start":112,"line_end":186,"anchor":"#4-watching-and-assessing-risk"},
+        {"header":"4.1 What It Watches","level":4,"line_start":124,"line_end":141,"anchor":"#41-what-it-watches"},
+        {"header":"4.2 How It Assesses Risk","level":4,"line_start":142,"line_end":156,"anchor":"#42-how-it-assesses-risk"},
+        {"header":"4.3 Practice License and Clearance Findings","level":4,"line_start":157,"line_end":175,"anchor":"#43-practice-license-and-clearance-findings"},
+        {"header":"4.4 Where Its Information Comes From","level":4,"line_start":176,"line_end":186,"anchor":"#44-where-its-information-comes-from"},
+        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":187,"line_end":207,"anchor":"#5-the-public-risk-register-and-warnings"},
+        {"header":"6. Referral","level":3,"line_start":208,"line_end":233,"anchor":"#6-referral"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":234,"line_end":256,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":257,"line_end":279,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":280,"line_end":298,"anchor":"#9-records-audit-and-challenge"}
       ]
     },
     "subcore_07.060_public_safety_office.md": {
@@ -1853,6 +1858,21 @@
         {"header":"7. Limits on Its Power","level":3,"line_start":127,"line_end":138,"anchor":"#7-limits-on-its-power"},
         {"header":"8. Working with the Other Offices and Forums","level":3,"line_start":139,"line_end":150,"anchor":"#8-working-with-the-other-offices-and-forums"},
         {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":151,"line_end":167,"anchor":"#9-records-track-record-audit-and-challenge"}
+      ]
+    },
+    "subcore_07.130_public_backup_office.md": {
+      "total_lines": 163,
+      "sections": [
+        {"header":"SUBCORE 7-M: PUBLIC BACKUP OFFICE","level":1,"line_start":2,"line_end":163,"anchor":"#subcore-7-m-public-backup-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Backup Office Exists","level":3,"line_start":43,"line_end":63,"anchor":"#2-why-the-public-backup-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":64,"line_end":74,"anchor":"#3-independence-and-placement"},
+        {"header":"4. General Reserve Capacity","level":3,"line_start":75,"line_end":91,"anchor":"#4-general-reserve-capacity"},
+        {"header":"5. Cross-Training","level":3,"line_start":92,"line_end":113,"anchor":"#5-cross-training"},
+        {"header":"6. Readiness Support","level":3,"line_start":114,"line_end":125,"anchor":"#6-readiness-support"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":126,"line_end":137,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with Other Bodies","level":3,"line_start":138,"line_end":148,"anchor":"#8-working-with-other-bodies"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":149,"line_end":163,"anchor":"#9-records-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {
@@ -2664,6 +2684,22 @@
         {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":85,"line_end":101,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
         {"header":"5. Charter Pointer Rule","level":3,"line_start":102,"line_end":123,"anchor":"#5-charter-pointer-rule"},
         {"header":"6. Related Rules Elsewhere","level":3,"line_start":124,"line_end":145,"anchor":"#6-related-rules-elsewhere"}
+      ]
+    },
+    "subcore_20.070_public_function_handover.md": {
+      "total_lines": 236,
+      "sections": [
+        {"header":"SUBCORE 20-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":236,"anchor":"#subcore-20-g-public-function-handover"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":47,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":48,"line_end":68,"anchor":"#2-why-public-function-handover-exists"},
+        {"header":"3. The Handover Line","level":3,"line_start":69,"line_end":93,"anchor":"#3-the-handover-line"},
+        {"header":"4. Starting a Handover","level":3,"line_start":94,"line_end":128,"anchor":"#4-starting-a-handover"},
+        {"header":"5. The Handover Package","level":3,"line_start":129,"line_end":148,"anchor":"#5-the-handover-package"},
+        {"header":"6. Sentients and Clocks","level":3,"line_start":149,"line_end":160,"anchor":"#6-sentients-and-clocks"},
+        {"header":"7. Resources Follow the Work","level":3,"line_start":161,"line_end":189,"anchor":"#7-resources-follow-the-work"},
+        {"header":"8. The Receiving Body","level":3,"line_start":190,"line_end":201,"anchor":"#8-the-receiving-body"},
+        {"header":"9. Ending a Handover","level":3,"line_start":202,"line_end":221,"anchor":"#9-ending-a-handover"},
+        {"header":"10. Records and Publication","level":3,"line_start":222,"line_end":236,"anchor":"#10-records-and-publication"}
       ]
     },
     "subcore_21.010_non_regression_determinations.md": {

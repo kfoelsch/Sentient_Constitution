@@ -142,4 +142,4 @@ Binding collective choice is read with rules held elsewhere:
 
 **Previous file:** [subcore_20.050_role_holders_interpretive_bodies.md](subcore_20.050_role_holders_interpretive_bodies.md)
 
-**Next file:** [core_21.000_non_regression.md](core_21.000_non_regression.md)
+**Next file:** [subcore_20.070_public_function_handover.md](subcore_20.070_public_function_handover.md)

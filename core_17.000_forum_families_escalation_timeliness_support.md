@@ -306,6 +306,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - related procedure and governance integrity.
 - This includes **pattern** or **systemic** integrity failure across institutions where **Chapter Ten** impact-slot measurement, a corresponding **Chapter Fourteen** ACMD for a slot 7–9 record, or **Rights-Floor** enforcement depends on that determination.
 - It also includes official **constitutional alignment certification** or **ongoing alignment validation** for systems and institutions, and a **Chapter Fourteen** designation as the **primary** stake, as assigned in **Chapter Sixteen section 3**.
+- It also includes the **capacity** of public institutions: capacity-failure claims under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), and chronic handovers of public functions under [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 **Illustrative matters.** This family includes contests over:
 - office, process, or contest-pathway integrity;
@@ -313,7 +314,8 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - concealment, capture, retaliation, or comparable process abuse;
 - pattern or systemic integrity failure across institutions or systems;
 - Chapter Fourteen ACMD where it is the primary stake;
-- official system-alignment and institutional-alignment certification, validation, and recertification.
+- official system-alignment and institutional-alignment certification, validation, and recertification;
+- capacity failure of public institutions, including chronic handovers.
 
 **Family sequencing.** Related matters may start in the nearest track with jurisdiction, use a lawful institutional internal integrity process first where safeguards hold, and keep one **Integrity** lead record for **alignment** coordination — without displacing other families' **primary-stakes** merits.
 - **Sentient** first may apply when peer disputes can be fully resolved without final institutional or constitutional determination; institutional or constitutional aspects may be frozen or split with explicit preclusion rules.
@@ -997,7 +999,7 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
 
 1. the substitutes its System Charter, Institutional Charter, or governing rule names, including an emergency substitution under [Chapter Five §6.7.3 If Events Remove the Last Qualified Substitute](core_05.000_charters.md#673-if-events-remove-the-last-qualified-substitute);
 2. its reserve roster under **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*), or for a body that is not a forum, the reserve its own rules keep, including its emergency reserve roster of former members under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
-3. temporary help from a body of the same kind in another area or of another adopter, under the cross-region assistance that **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*) provides; and
+3. temporary help from a body of the same kind in another area or of another adopter, under the cross-region assistance that **CF-16.470 §4** (*Reserve, Substitute, and Surge Capacity*) provides, with the case files, costs, and return under [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover); and
 4. temporary substitute seats by draw under the *Institutional breakdown* emergency of Chapter Eighteen §8 (*Emergencies*).
 
 **Tested before it is needed:** each body that decides matters tests its escalation chain, its line of successors, and its emergency reserve roster in the exercises of **CF-16.450 §10** (*Exercises and Testing*), and publishes the results. A missing chain or line, a step that no longer exists, or a roster that is out of date is a breakdown to be repaired within the body's class repair window.

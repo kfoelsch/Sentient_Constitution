@@ -3180,4 +3180,47 @@ Committed on `work`.
 
 **One thousand five hundred and forty-ninth move (Deming and practical results, 2026-12-12, historical context only, committed).** Custodian suggestion in session. [What Is This?](README.md#what-is-this) links Deming’s 1950 address and Marty Laurent’s account of improved output and quality at a General Motors plant. The example illustrates achievable gains in manufacturing while leaving the governance claim open to measurement. No change to duties or scope.
 
+**One thousand five hundred and fiftieth move (Nine mechanisms and observed gaps, 2026-12-12, draft analysis only, committed).** Custodian request in session. The [gap analysis](project/analysis/faster_cheaper_better_gap_analysis_2026-12-12.md) compares expected gains in speed, cost, and quality with routing probes, ten merged pull requests, the Pages deployment gate, and the available trial records. It identifies what to verify next before claiming savings. No change to duties, tools, or audits.
+
+**One thousand five hundred and fifty-first move (Subcore 7-E consistency check, 2026-12-12, two meaning fixes plus wiring and layout, committed).** Custodian decisions in session, after the CONSISTENCY-CHECK-01 report on [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*). Two meaning changes the custodian approved:
+- **Naming a sentient:** §5 keeps the exception that lets a warning name a sentient who alone runs an activity carrying a material risk at scale to others. It now calls that a published lawful exception under Chapter Seven §3 (*Information handling and privacy*), and §7 (*Proportion*) allows it, so the two sections no longer conflict.
+- **Self-accepted risk:** the §4 "Not watched" exclusion now follows Chapter Two §4.1. Risk accepted by a Developing Sentient, or by a sentient without present capacity to accept it, stays watched.
+
+Wiring and cleanup:
+- **Missing links to other files:**
+  - §6 adds the Subcore 9-E §3.5 readiness referral;
+  - §8 adds the Public Research Evaluation Office (Subcore 7-J);
+  - §3 states the separation from the Public Safety Office that Chapter Seven §4 requires;
+  - §4 points to the Subcore 11-A §4.5 route for a missed review;
+  - §5 links Article XVIII-D for required responses.
+- **Ownership and grounding:** §1 Role names the practice-license risk finding (Article XIII-D). *Grounded in* adds Article XIII-D and the Timeliness leg, and quotes the Two Fundamental Questions in full ("unrewarded or is penalized").
+- **House style:**
+  - "Chapter scope" becomes "Subcore scope";
+  - fourteen cites to Chapter Seven §3, Chapter Two §§4.1 and 17.8, and Subcore 7-C §4 are linked;
+  - LEQU is spelled out;
+  - LONG-LIST-01 now passes;
+  - the heavy bullets, the inline list, and the practice-license paragraph are split into labeled sub-items.
+
+Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Separate money* now says what a funding floor is, links Chapter Seven §3 (*Protected funding*), and explains why neither office may touch the other's budget. At the custodian's request, §4 *Where it looks first* now notes that certification already plans for risk (Subcore 8-B §4.2.1 for systems; Subcore 9-B §4 and 9-E §3.4.1 for Institutions), and that the office adds an outside view and refers what it finds to the certifier. At the custodian's request, §4 is split into numbered subsections, each with a plain-terms line: §4.1 *What It Watches*, §4.2 *How It Assesses Risk*, §4.3 *Practice License and Clearance Findings*, and §4.4 *Where Its Information Comes From*. Article XIII-D's Trace and the practice-license regression scenarios (catalog and generated file) now cite §4.3. §4.2 *One measure of risk* is split into sub-items (what counts, who bears it, how large), wording only. No change to the office's powers, clocks, or thresholds. AI corpus indexes regenerated.
+
+**One thousand five hundred and fifty-second move (Internal implementation pilot, 2026-12-12, draft plan only, committed).** Custodian request in session to try the project's own methods on its work. The [draft pilot](project/plans/internal_implementation_pilot_2026-12-12.md) turns the nine mechanisms from move 1550 into exercises that follow a reader's report from first attempt through challenge and verified delivery. It reuses existing records and counts the cost of measurement itself. No new duty, gate, or adoption claim.
+
+**One thousand five hundred and fifty-third move (Public function handover and the Public Backup Office, 2026-12-12, CHANGE IN MEANING, committed).** Custodian decision in session: during the Subcore 7-E review the custodian asked for a general handover framework for public institutions, including resource allocation, that works between federated adopters ("All public institutions: Ch 20" on the decision card), and for a Public Backup Office that carries general reserve capacity and runs cross-training. **Effect on a rule:**
+- **New core section:** [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) is the floor. Every public institution must publish and test a handover line. A handover goes to the first receiver in the line with capacity and no conflict. Records and sentients' protections move with the work. The institution whose function it is pays the receiver from its own funding, then its reserve, then the governing authority that funds it. The receiver stays independent, and the work returns once the cause is fixed. At the custodian's further request, the forum overflow rules of Chapter Seventeen §5.2 are generalized to every handover line: measured and verified capacity, skipping a full receiver, counting shared pools as one, declaring before overload spreads, and an automatic capacity emergency that allows only preliminary and protective steps, ends on its own, and becomes a capacity failure if it lasts too long. Follow-up wording, same sitting, at the custodian's request: Subcore 7-E §4.3 (*Missed review*) now follows the Subcore 20-G order: the office asks for a handover early where it can, and once the date is missed the backup forum either sets a new date or hands the review down the office's handover line. Then, at the custodian's further request (the custodian asked that forums take part only when capacity problems are chronic, that this apply to all public institutions, and that capacity issues sit with the Integrity Forums), handovers became automatic: **effect on a rule:**
+- **No order needed:** a trigger moves the work down the handover line at once.
+- **Chapter Two §15.7 (*Escalated at once*):** a late public institution's work moves automatically down its handover line. The backup-forum route remains for other late bodies.
+- **Windows and return:** the receiving body's window is counted afresh from when the handover package arrives, and new work returns automatically once the trigger has ended.
+- **Forums:** a forum takes part only to settle a dispute about a handover. Chronic handovers (two of the same function in a funding cycle, or handover beyond one funding cycle) go to an Integrity Forum on a capacity-failure claim that the Public Backup Office files automatically, and that forum finds the problem and orders it fixed.
+- **Integrity Forums:** Chapter Seventeen §3.5 now lists the capacity of public institutions, including chronic handovers, among their primary stakes and illustrative matters.
+- **Matching edits:** Chapter Twenty §8, Subcore 20-G §§4, 6, 9, Subcore 7-E §4.3, Subcore 11-A §4.5, and Subcore 7-M §§6–7.
+- **New subcore files:**
+  - [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*) holds the full rules. It adds new defaults for sign-off: handover packages within the Tier A intake target, a thirty-day handover payment window, a test once per funding cycle, and a root-cause review after two handovers of one function in a funding cycle.
+  - [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*) is a new Independent Body with a reserve corps, open cross-training, and the public handover register. It decides no case and exercises no enforcement, and decision seats are still filled by lot.
+- **Matching edits:**
+  - Chapter Seven: the attached-subcore lists, a §4 entry with five guarantees, and a pointer after *Scaling*;
+  - Chapter Two §15.7 and Chapter Seventeen §5.2 point to Chapter Twenty §8;
+  - Subcore 11-A §4.5 (*Missed review*) now hands the review over under Chapter Twenty §8 instead of only to a shared Public Risk Office;
+  - Subcore 7-E §4.3 (*Missed review*) now sets out the backup forum, handover, cost, and return;
+  - chain footers (`subcore_07.120` → `subcore_07.130` → `core_08.000`; `subcore_20.060` → `subcore_20.070` → `core_21.000`), README chapter rows, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and the subcore tracker are updated, and generated indexes are regenerated.
+
 **Next file:** [README.md](README.md)

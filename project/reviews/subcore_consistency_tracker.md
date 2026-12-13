@@ -57,7 +57,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Not checked |  |
 | 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Not checked |  |
 | 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Not checked |  |
-| 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Not checked |  |
+| 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Checked 2026-12-12; fixes applied in move 1551 (custodian approved) |  |
 | 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Not checked |  |
 | 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Not checked |  |
 | 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Not checked |  |
@@ -65,6 +65,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Not checked |  |
 | 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
 | 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
+| 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Not checked | New 2026-12-12 (move 1553) |
 | 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Not checked |  |
 | 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Not checked |  |
@@ -101,6 +102,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Not checked |  |
 | 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Not checked |  |
 | 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Not checked |  |
+| 67a | 20-G | [subcore_20.070_public_function_handover.md](../../subcore_20.070_public_function_handover.md) | Not checked | New 2026-12-12 (move 1553) |
 | 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Not checked |  |
 
 ## Phase 2 (optional): implementation corpora
@@ -149,6 +151,14 @@ Found in all seven files, proposed as one theme pass: §1 opens "Chapter Three, 
 
 3-D: Primary measure links no measurement family; the Accountability family has only incentive and market rows, nothing measuring attribution and recourse, which is what its Primary failure tests (meaning); one Primary failure item breaks the "Non-compliant when" stem; Def.A1 to Def.A4 bullets repeat each name twice; Read-with labels this file's own anchor as a cluster and uses old "19.000" labels for Chapter Thirteen; 7-item measure list and 6-item failure list to group; Timeliness named as the only sibling leg.
 3-E: Trace Read-with holds a rule (short-term gains that hollow the Tetrad fail Continuity) that Chapter Two §9 already states, split across list items; "(2.010 §18)" should be 2.050; Primary failure has no "Non-compliant when" stem; In scope defines the act of judging, not the aim; CS-4.335 in the measurement Trace belongs in an Implementation widget; Def.A4 Use of Force is listed as Continuity-primary but lives in 3-K (affects the 3-K split).
+
+### 7-E Public Risk Office (checked 2026-12-12; fixes applied in move 1551)
+
+Custodian decisions: keep the exception for naming a sentient who alone runs the activity, and reconcile §5 with §7; add the Chapter Two §4.1 exceptions (Developing Sentients, no present capacity) to "Not watched"; add Timeliness to *Grounded in*; apply all wiring and cleanup. No open items in the file.
+
+Noted for other files:
+- All twelve Chapter Seven office files use **Chapter scope:**, have no Trace blocks, and give an unlinked Downstream line; 7-E's label is fixed, and the rest suit one theme pass.
+- The same body is called "Technical Forum Domain" (Chapter Seventeen §3.2), "technical forum" (Subcore 11-A §4.5), and "technical specialist forum" (Article XIII-D): one corpus-wide name to choose.
 
 ### 3-F Flourishing (checked 2026-12-11; report sent)
 
