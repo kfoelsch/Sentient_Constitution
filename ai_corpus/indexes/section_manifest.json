@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T22:10:35+00:00",
+  "generated_at": "2026-12-13T22:13:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1651,29 +1651,29 @@
       ]
     },
     "subcore_07.020_public_policy_office.md": {
-      "total_lines": 358,
+      "total_lines": 515,
       "sections": [
-        {"header":"SUBCORE 7-B: PUBLIC POLICY OFFICE — KNOWING WHAT A POLICY WILL DO","level":1,"line_start":2,"line_end":358,"anchor":"#subcore-7-b-public-policy-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":50,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Policy Office Exists","level":3,"line_start":51,"line_end":75,"anchor":"#2-why-the-public-policy-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":76,"line_end":94,"anchor":"#3-independence-and-placement"},
-        {"header":"4. What Must Be Evaluated","level":3,"line_start":95,"line_end":213,"anchor":"#4-what-must-be-evaluated"},
-        {"header":"4.1 The Materiality Threshold","level":4,"line_start":103,"line_end":114,"anchor":"#41-the-materiality-threshold"},
-        {"header":"4.2 Evaluation on Request","level":4,"line_start":115,"line_end":125,"anchor":"#42-evaluation-on-request"},
-        {"header":"4.3 Gap Questions","level":4,"line_start":126,"line_end":136,"anchor":"#43-gap-questions"},
-        {"header":"4.4 Emergency Measures","level":4,"line_start":137,"line_end":154,"anchor":"#44-emergency-measures"},
-        {"header":"4.5 Evaluation at Cost","level":4,"line_start":155,"line_end":168,"anchor":"#45-evaluation-at-cost"},
-        {"header":"4.6 Constitutional Alignment Screen","level":4,"line_start":169,"line_end":201,"anchor":"#46-constitutional-alignment-screen"},
-        {"header":"4.7 Proposed Amendments","level":4,"line_start":202,"line_end":213,"anchor":"#47-proposed-amendments"},
-        {"header":"5. What an Evaluation Contains","level":3,"line_start":214,"line_end":252,"anchor":"#5-what-an-evaluation-contains"},
-        {"header":"5.1 Contents","level":4,"line_start":222,"line_end":240,"anchor":"#51-contents"},
-        {"header":"5.2 The Sponsor's Impact Statement","level":4,"line_start":241,"line_end":252,"anchor":"#52-the-sponsors-impact-statement"},
-        {"header":"6. Timing, Response, and No Veto","level":3,"line_start":253,"line_end":269,"anchor":"#6-timing-response-and-no-veto"},
-        {"header":"7. Review After Adoption","level":3,"line_start":270,"line_end":282,"anchor":"#7-review-after-adoption"},
-        {"header":"8. Even-Handedness and No Steering","level":3,"line_start":283,"line_end":305,"anchor":"#8-even-handedness-and-no-steering"},
-        {"header":"9. Open Decision-Making Models","level":3,"line_start":306,"line_end":329,"anchor":"#9-open-decision-making-models"},
-        {"header":"10. Records, Accuracy, and Challenge","level":3,"line_start":330,"line_end":342,"anchor":"#10-records-accuracy-and-challenge"},
-        {"header":"11. Proportional Scaling","level":3,"line_start":343,"line_end":358,"anchor":"#11-proportional-scaling"}
+        {"header":"SUBCORE 7-B: PUBLIC POLICY OFFICE — KNOWING WHAT A POLICY WILL DO","level":1,"line_start":2,"line_end":515,"anchor":"#subcore-7-b-public-policy-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":68,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Policy Office Exists","level":3,"line_start":69,"line_end":103,"anchor":"#2-why-the-public-policy-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":104,"line_end":138,"anchor":"#3-independence-and-placement"},
+        {"header":"4. What Must Be Evaluated","level":3,"line_start":139,"line_end":277,"anchor":"#4-what-must-be-evaluated"},
+        {"header":"4.1 The Materiality Threshold","level":4,"line_start":157,"line_end":170,"anchor":"#41-the-materiality-threshold"},
+        {"header":"4.2 Evaluation on Request","level":4,"line_start":171,"line_end":181,"anchor":"#42-evaluation-on-request"},
+        {"header":"4.3 Gap Questions","level":4,"line_start":182,"line_end":192,"anchor":"#43-gap-questions"},
+        {"header":"4.4 Emergency Measures","level":4,"line_start":193,"line_end":212,"anchor":"#44-emergency-measures"},
+        {"header":"4.5 Evaluation at Cost","level":4,"line_start":213,"line_end":230,"anchor":"#45-evaluation-at-cost"},
+        {"header":"4.6 Constitutional Alignment Screen","level":4,"line_start":231,"line_end":263,"anchor":"#46-constitutional-alignment-screen"},
+        {"header":"4.7 Proposed Amendments","level":4,"line_start":264,"line_end":277,"anchor":"#47-proposed-amendments"},
+        {"header":"5. What an Evaluation Contains","level":3,"line_start":278,"line_end":331,"anchor":"#5-what-an-evaluation-contains"},
+        {"header":"5.1 Contents","level":4,"line_start":296,"line_end":316,"anchor":"#51-contents"},
+        {"header":"5.2 The Sponsor's Impact Statement","level":4,"line_start":317,"line_end":331,"anchor":"#52-the-sponsors-impact-statement"},
+        {"header":"6. Timing, Response, and No Veto","level":3,"line_start":332,"line_end":367,"anchor":"#6-timing-response-and-no-veto"},
+        {"header":"7. Review After Adoption","level":3,"line_start":368,"line_end":390,"anchor":"#7-review-after-adoption"},
+        {"header":"8. Even-Handedness and No Steering","level":3,"line_start":391,"line_end":425,"anchor":"#8-even-handedness-and-no-steering"},
+        {"header":"9. Open Decision-Making Models","level":3,"line_start":426,"line_end":462,"anchor":"#9-open-decision-making-models"},
+        {"header":"10. Records, Accuracy, and Challenge","level":3,"line_start":463,"line_end":489,"anchor":"#10-records-accuracy-and-challenge"},
+        {"header":"11. Proportional Scaling","level":3,"line_start":490,"line_end":515,"anchor":"#11-proportional-scaling"}
       ]
     },
     "subcore_07.030_public_stewardship_office.md": {
