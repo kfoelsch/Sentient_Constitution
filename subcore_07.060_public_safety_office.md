@@ -36,7 +36,15 @@
 - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
 - keeps a public trail of its work and can be audited and challenged (§10 *Records, Audit, and Challenge*).
 
-**Fields:** licensed and cleared work; workplaces; buildings and fire; food; products; transport; and public spaces. Implementation text may add fields. It may not remove one.
+**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, and every one that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality):
+
+- **Always named:** these fields are always covered and reported on by name:
+  - licensed and cleared work, and workplaces;
+  - buildings and fire, and public spaces;
+  - food, products, and transport; and
+  - health and care services, energy, and systems whose failure can cause physical harm.
+- **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered.
+- **New fields:** the office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
 

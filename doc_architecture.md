@@ -3252,4 +3252,6 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 
 **One thousand five hundred and fifty-seventh move (Subcore 7-E signed off, 2026-12-13, tracker only, committed).** Custodian sign-off in session on the Public Risk Office file after moves 1551 and 1553 to 1555. The consistency tracker row for 7-E now reads Done. No corpus text changed.
 
+**One thousand five hundred and fifty-eighth move (Public Safety Office fields, 2026-12-13, CHANGE IN MEANING, committed).** Custodian review of Subcore 7-F in session: the closed *Fields* list was weak and should reach any material industry, keeping the listed fields as examples. **Effect on a rule:** Subcore 7-F §1 *Fields* now covers every industry and field in which work, products, places, systems, or services can injure or kill sentients or harm their health, and every one that is material under Domain-Specific Materiality. The old fields stay named, with health and care services, energy, and systems whose failure can cause physical harm added. A field no list names is still covered, implementation text may not remove one, and the office adds a field to its published list when incidents show harm there.
+
 **Next file:** [README.md](README.md)
