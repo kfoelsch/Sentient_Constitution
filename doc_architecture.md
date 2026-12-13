@@ -3241,4 +3241,13 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 - **Subcore 7-E §3:** members serve the eight-year, non-renewable, staggered stewardship term of Subcore 7-C.
 - **Subcore 7-C §3:** notes the shared term and adds accuracy rewards for first-outlook-horizon projections on the 7-E rules.
 
+**One thousand five hundred and fifty-sixth move (Public Compensation Office, 2026-12-13, CHANGE IN MEANING, committed).** Custodian request in session: evaluate whether a Public Compensation Office is needed to determine rewards and incentives for various kinds of work; on the evaluation (public roles only, private pay left to Chapter Two §19 and the forums), the custodian asked for it to be drafted. **Effect on a rule:**
+
+- **New Independent Body:** [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*) owns the public pay schedule, outcome reward designs, and deferred reward accounts for every decision seat and staff role of a public institution.
+- **Pay schedule:** one published formula by kind of work, competency, and responsibility; base pay alone meets Fair Compensation; changes only from the next funding cycle; no body sets its own pay; no change singles out a body for its findings.
+- **Outcome rewards:** under Chapter Two §19.1.1, published measures of long-term results, proper scoring where roles forecast, a published share on top of base pay, and base pay only where outcomes cannot be measured. Never rewarded: volume of acts against others, how a case is decided, welcome findings, or measures that improve when problems go unreported. Proxy reviews retire drifting measures.
+- **Deferred rewards:** held in the role holder's own account apart from any body's budget, paid as outcomes resolve, including after service ends, reduced by published rule where outcomes turn out worse; forfeiture for misconduct stays with forums under Chapter Twelve §4.4.2.
+- **Unchanged:** assembly pay under Chapter Eighteen §10, Stewardship Fund awards, the Public Creation and Invention Office registries, funding floors, and private pay (model designs only).
+- **Matching edits:** Chapter Seven attached-subcore lists and a §4 entry with four guarantees; Subcore 7-M §5 (*Paid fairly*) now points to the public pay schedule; chain footers (`subcore_07.130` → `subcore_07.140` → `core_08.000`); README chapter row; `tools/footer_audit.py`; `tools/architecture/chapter_numbers.json` (SUB-07140, S7-N); consistency tracker row 31b.
+
 **Next file:** [README.md](README.md)

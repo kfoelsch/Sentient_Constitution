@@ -66,6 +66,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
 | 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
 | 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Not checked | New 2026-12-12 (move 1553) |
+| 31b | 7-N | [subcore_07.140_public_compensation_office.md](../../subcore_07.140_public_compensation_office.md) | Not checked | New 2026-12-13 (move 1556) |
 | 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Not checked |  |
 | 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Not checked |  |

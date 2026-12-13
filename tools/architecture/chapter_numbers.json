@@ -776,6 +776,20 @@
       "ordinal_name": "7-M"
     },
     {
+      "old_id": "Subcore 7-N",
+      "original_file": "subcore_07.140_public_compensation_office.md",
+      "machine_id": "SUB-07140",
+      "display_id": "S7-N",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-N",
+      "destination_file": "subcore_07.140_public_compensation_office.md",
+      "status": "active",
+      "machine_number": "07140",
+      "layer_digit": "0",
+      "ordinal_name": "7-N"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",
