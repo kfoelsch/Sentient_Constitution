@@ -166,13 +166,11 @@ The office makes the risk finding on which a practice license or practice cleara
   - for each listed act and practice level, whether a lighter measure would protect those at risk: disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners.
 - **How it is made:** the office applies the measurement standards the Technical Forum Domains keep and states its confidence as §4.2 (*How It Assesses Risk*) requires.
 - **Review:** each finding carries a review date within the practice review interval, no more than three years after it for a license and five years for a clearance. The office reviews it by then, and sooner when new evidence suggests the risk has changed or any sentient asks.
-- **Missed review:** a missed review never ends, lowers, or renews the requirement. It is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and the work moves under [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*):
-  - **Asking early:** where the office sees that it cannot finish a review in time or fairly, it asks for a handover before the review date, under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover). Asking early is never held against it.
-  - **Once the date is missed:** the review goes at once to the backup forum, which does one of two things:
-    - **New date:** it orders the office to finish the review by a new date within the Tier C outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); or
-    - **Handover:** it has the review handed over down this office's published handover line: another Public Risk Office at the same adopter, the Public Backup Office, or a Public Risk Office at another adopter under a standing agreement.
+- **Missed review:** a missed review never ends, lowers, or renews the requirement. The review is handed over under [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*):
+  - **Automatic:** when the office misses the review date, or sees that it will, the review moves at once down its published handover line, with no order needed: another Public Risk Office at the same adopter, the Public Backup Office, or a Public Risk Office at another adopter under a standing agreement.
   - **Cost and independence:** this office pays the receiver at the published rate, and the receiver takes no direction from this office or from whoever pays.
-  - **Return:** the review, with its case file, returns to this office once the cause of the miss is fixed and verified.
+  - **Return:** new reviews return to this office once the cause of the miss has ended.
+  - **Chronic misses:** where handovers become chronic, an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) finds where the problem lies and orders it fixed, under [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover).
 
 <a id="44-where-its-information-comes-from"></a>
 #### 4.4 Where Its Information Comes From

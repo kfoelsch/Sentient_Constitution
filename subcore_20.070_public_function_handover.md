@@ -22,7 +22,7 @@
 
 **Role:** Subcore 20-G is the constitutional owner of the **handover line**, the **standing handover agreement**, the **handover package**, and the rules on cost, independence, and return when a public function is handed over. Where it sits:
 
-- [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that a backup may have the work done by another body at the late body's cost. This Subcore says how that work moves.
+- [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This Subcore says how that work moves, automatically and without an order.
 - [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This Subcore governs the case files, costs, and return around that succession.
 - The Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
@@ -93,20 +93,21 @@ Each public institution publishes a **handover line** for each function it holds
 <a id="4-starting-a-handover"></a>
 ### 4. Starting a Handover
 
-*In plain terms: a handover starts when an institution misses a window, is overwhelmed, cannot act fairly, or stops existing. The work goes down the published line to the first receiver that can take it, and no one gets to pick a friendlier one. The overflow rules first written for forums apply to every institution: capacity is measured and checked, a full receiver is skipped, and if everyone is full an emergency starts on its own and allows only urgent, temporary steps.*
+*In plain terms: a handover starts on its own when an institution misses a window, is overwhelmed, cannot act fairly, or stops existing. No one has to order it. The work goes down the published line to the first receiver that can take it, and no one gets to pick a friendlier one. The overflow rules first written for forums apply to every institution: capacity is measured and checked, a full receiver is skipped, and if everyone is full an emergency starts on its own and allows only urgent, temporary steps.*
 
-**When a handover starts:** a handover is ordered where the institution:
+**When a handover starts:** a handover starts automatically, by rule, where the institution:
 
-- **Misses a window:** under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), when the backup has the work done by another body;
+- **Misses a window:** a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) passes without the work done;
 - **Is over capacity:** it passes its published capacity threshold, and its own reserve cannot restore its capacity in time;
 - **Cannot act fairly:** recusal, conflict, or credibly alleged capture leaves no one in the institution who may act on the matter; or
 - **Stops:** it is dissolved, suspended, or loses its adopter, through withdrawal or exit from a federation, before its work is done.
 
-**Who orders it:**
+**Automatic and seamless:**
 
-- **The backup:** the backup that the governing rule names, or, where it names none, the backup forum under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), orders a handover.
-- **The institution itself:** an institution that sees it cannot act in time or fairly asks for a handover at once and publishes the request. Asking early is never held against it.
-- **Anyone affected:** any affected sentient, and any body that oversees the institution, may bring the matter to the backup.
+- **No order needed:** when a trigger is met, the work moves to the next receiver in the handover line at once. No forum, backup, or governing authority has to order it, and no one may hold it back.
+- **Asking early:** an institution that sees it will not finish in time or fairly hands the work over before the window ends, and publishes that it has done so. Handing over early is never held against it.
+- **Anyone may point it out:** any affected sentient, and any body that oversees the institution, may tell the institution and the next receiver that a trigger is met. Where the institution disputes it, the work moves meanwhile and the dispute goes to a forum.
+- **Forums only for disputes and chronic problems:** a forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*), or, as an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), to examine an institution whose handovers have become chronic under §9 (*Ending a Handover*).
 
 **Who receives the work:** the work goes to the first receiver in the published line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body. A receiver is skipped where it has a conflict in the matter or sits in the chain where capture is credibly alleged.
 
@@ -136,7 +137,7 @@ Each public institution publishes a **handover line** for each function it holds
 - **The sentients:** who is affected, how to reach them, and any accommodation, language, or safety measure in place; and
 - **A contact:** a named role holder who answers the receiving body's questions.
 
-**When it moves:** the package is handed over within the Tier A intake target of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the sending institution cannot or will not hand it over, the backup orders the case files released from wherever they are held, and the failure is a missed window of its own.
+**When it moves:** the package is handed over within the Tier A intake target of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the sending institution cannot or will not hand it over, the receiving body asks whoever holds the case files for them, a forum orders them released if they are refused, and the failure is a missed window of its own.
 
 **How data moves:**
 
@@ -151,10 +152,10 @@ Each public institution publishes a **handover line** for each function it holds
 
 A sentient whose matter is handed over keeps these protections:
 
-- **Delay is never theirs:** time lost before and during the handover never counts against a sentient whose matter waits, and never shortens a window that sentient has. The receiving body acts by the new date the backup sets.
+- **Delay is never theirs:** time lost before and during the handover never counts against a sentient whose matter waits, and never shortens a window that sentient has. The receiving body acts within the window the governing rule sets for the work, counted afresh from when the handover package arrives.
 - **Same routes:** each sentient keeps the challenge route, privacy protections, language, and access they had where the work began. Where the receiving body is at another adopter, the sentient may still file in their own adopter, and the receiving body answers there.
 - **Told:** each sentient whose matter moves is told who now holds it, why, and how to reach them, within the same window as the handover package.
-- **May object:** a sentient may challenge the choice of receiver, for conflict or for a skipped step in the line, before the backup.
+- **May object:** a sentient may challenge the choice of receiver, for conflict or for a skipped step in the line, before a forum. The work goes on meanwhile.
 
 <a id="7-resources-follow-the-work"></a>
 ### 7. Resources Follow the Work
@@ -200,17 +201,22 @@ The receiving body works on these terms:
 <a id="9-ending-a-handover"></a>
 ### 9. Ending a Handover
 
-*In plain terms: the work goes back when the original body can do it again, and it goes back with its full history. A body that keeps needing handovers gets examined.*
+*In plain terms: the work goes back on its own once the original body can do it again, with its full history. An Integrity Forum steps in only when handovers become a habit: it finds out why and orders the problem fixed.*
 
 **When the work returns:**
 
-- **Cause fixed:** the backup finds, on verified evidence, that the cause of the handover is fixed, and sets the date of return.
-- **Matters in progress:** a matter already well under way stays with the receiving body until it is done, unless the sentient affected asks for it to return or the backup orders otherwise.
-- **No return:** where the institution is dissolved or will not return, the backup assigns the function to a lasting holder under the governing rule, and the receiving body keeps the work until then.
+- **Cause ended:** new work returns automatically once the trigger has ended: the institution's verified capacity figures are back below its lower alert threshold, the conflict no longer applies to new matters, or the institution is restored. The institution publishes the date of return.
+- **Matters in progress:** a matter already well under way stays with the receiving body until it is done, unless the sentient affected asks for it to return.
+- **No return:** where the institution is dissolved, the governing rule, or the forum that ordered the dissolution, names a lasting holder of the function, and the receiving body keeps the work until then.
 
 **How it returns:** the receiving body hands back a return package with the same contents as §5 (*The Handover Package*), including what it did and why.
 
-**Repeated handovers:** an institution that hands over the same function twice in a funding cycle, or that stays in handover beyond one funding cycle, is referred for root-cause review under [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines), and a capacity-failure claim may follow under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+**Chronic handovers:** handovers are meant to be routine and seamless, so a forum looks at them only when they become chronic:
+
+- **When they are chronic:** an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
+- **Brought automatically:** the Public Backup Office, which keeps the register of handovers, files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) when an institution crosses that line. Any affected sentient may file one too.
+- **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders the responsible institution or the governing authority that funds it to fix it by a date it sets. Root-cause review under [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) applies.
+- **Handovers go on meanwhile:** the work keeps moving down the line while the problem is fixed.
 
 <a id="10-records-and-publication"></a>
 ### 10. Records and Publication

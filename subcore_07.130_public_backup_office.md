@@ -115,11 +115,12 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 *In plain terms: the office helps institutions plan and test where their work would go, and keeps the public list of every handover.*
 
-The office supports readiness in three ways:
+The office supports readiness in four ways:
 
 - **Handover lines:** the office helps each public institution draw up and test its handover line under [Subcore 20-G §3 The Handover Line](subcore_20.070_public_function_handover.md#3-the-handover-line), and takes part in the tests where it is named.
 - **Standing agreements:** it keeps model standing handover agreements, including agreements with other adopters, for institutions to adopt.
 - **Public handover register:** it keeps the public register of handovers under [Subcore 20-G §10 Records and Publication](subcore_20.070_public_function_handover.md#10-records-and-publication), and publishes each year the patterns it shows: which functions are handed over most, why, and for how long.
+- **Chronic handovers:** when an institution's handovers become chronic, the office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover) provides.
 
 <a id="7-limits-on-its-power"></a>
 ### 7. Limits on Its Power
@@ -128,7 +129,7 @@ The office supports readiness in three ways:
 
 The office's power is limited as follows:
 
-- **No ordering of handovers:** the office does not decide whether a handover is needed or who receives the work. That follows the handover line and the backup's order under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
+- **No ordering of handovers:** the office does not decide whether a handover is needed or who receives the work. Handovers start automatically and follow the handover line under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
 - **No direction:** it gives no instruction to any institution it helps, or to its own members about their findings or decisions there.
 - **No holding on:** it hands work back when the handover ends under [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover), and may not keep a function past that date.
 - **No adjudication or enforcement:** as §4 (*General Reserve Capacity*) states.
