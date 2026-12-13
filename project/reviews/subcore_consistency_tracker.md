@@ -56,7 +56,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Done 2026-12-13 (move 1569; custodian signed off) |  |
 | 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Done 2026-12-13 (move 1570; no decisions needed) |  |
 | 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Done 2026-12-13 (move 1571; no decisions needed) |  |
-| 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Not checked |  |
+| 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Done 2026-12-13 (move 1572; custodian signed off) |  |
 | 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Done 2026-12-13 (moves 1551, 1553–1555; custodian signed off) |  |
 | 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Custodian editing | 2026-12-13. Purpose edit and readability pass (move 1558). Reader confirmation pending. |
 | 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Not checked |  |
