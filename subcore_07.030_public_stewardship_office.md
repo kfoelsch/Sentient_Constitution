@@ -51,7 +51,7 @@
 
 - **Looking ahead:**
   - publishes the Long-Term Outlook (§4 *Long-Term Outlook*) and keeps the Long-Term Risk Register (§5 *Long-Term Risk Register*);
-  - issues stewardship guidance, including the strategic-development list, and assesses the governing authority's response (§6 *Stewardship Guidance and the Governing Authority's Response*);
+  - issues stewardship guidance, including the strategic-development list and the recession test, and assesses the governing authority's response (§6 *Stewardship Guidance and the Governing Authority's Response*);
 - **Plans:**
   - requires stewardship plans and yearly progress reports from public bodies and from every system or institution of Class C or higher, public or private, and reviews and publishes them (§7 *Stewardship Plans and Progress Reports*);
 - **Money:**
@@ -239,6 +239,11 @@ The office turns the outlook into guidance, and the governing authority answers 
   - **Strategic-development list:** with the guidance, the office publishes the strategic-development list: the technologies and industries whose development the outlook shows will serve the Flourishing or Continuity aim and that markets will not develop enough without help.
       - **Its one effect:** it is the only list a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives).
       - **Entries:** Subcore 18-A §4.6 (*Tax Incentives*) sets what each entry states and how it is reviewed and withdrawn.
+  - **Recession test:** the office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession):
+      - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
+      - **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
+      - **Set in advance:** a change to the test takes effect only from the next fiscal year, so it can never be used to start or end a pause already in view; and
+      - **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
 - **Answer and follow-up:**
   - **Response:** the governing authority's published strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons.
       - **When:** the response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
@@ -624,7 +629,9 @@ The office coordinates with other bodies but directs none of them:
   - **Inside the office:** it plans and runs its own work, including the Stewardship Fund's programs.
 - **Advice, not command:**
   - An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
-  - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. The one exception is the strategic-development list, which limits what a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives). It requires no one to offer an incentive.
+  - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. There are two exceptions:
+      - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
+      - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), and requires no one to act.
   - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 
 <a id="12-records-accuracy-and-challenge"></a>
