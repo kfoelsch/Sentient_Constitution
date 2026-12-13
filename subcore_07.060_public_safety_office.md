@@ -45,6 +45,11 @@
   - buildings and fire, and public spaces;
   - food, products, and transport; and
   - health and care services, energy, and systems whose failure can cause physical harm.
+- **Deaths and serious harm, whatever the cause:** the office also counts avoidable deaths and serious harm that no single industry carries, including:
+  - homicides and other violence;
+  - deaths from preventable diseases;
+  - excess deaths during pandemics, heat waves, and other emergencies; and
+  - deaths from overdose and suicide.
 - **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered.
 - **New fields:** the office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
