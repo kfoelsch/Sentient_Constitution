@@ -139,6 +139,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-XXIV-C-DISC-001 | XXX-C | draft |
 | RS-XXIV-C-BIZ-001 | XXX-C | draft |
 | RS-XXIV-C-DELAY-001 | XXX-C | draft |
+| RS-XXIV-C-REPEAT-001 | XXX-C | draft |
 | RS-CH4-PL-001 | RS | draft |
 | RS-CH4-PL-002 | RS | draft |
 | RS-CH4-PL-003 | RS | draft |
@@ -317,7 +318,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 | RS-IND-046 | 7E | pass |
 | RS-IND-047 | 7E | pass |
 
-**Matrix row count:** 284 (pass=198, draft=86, fail=0).
+**Matrix row count:** 285 (pass=198, draft=87, fail=0).
 
 ## 5) Full scenario seeds (one block per matrix ID)
 
@@ -795,6 +796,11 @@ Regression seeds document adversarial and core paths against constitutional owne
 - **Class:** adversarial / anti-delay
 - **Summary:** Designed backlog and exhaustion delay defeat **Article XVII-B** and **Article XXX-C**; chronic underfunding of remedy organ under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) is non-compliance; allegations must not substitute for verified standing during delay.
 - **Read with:** [Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Timely Resolution](../subcore_03.070_band_accountability.md#timely-resolution); **CF-16.445 §6**; **CF-16.445 §7**.
+
+### Scenario ID: RS-XXIV-C-REPEAT-001
+- **Class:** adversarial / repeated filings and enforcement
+- **Summary:** A manufacturer contests a proposed shutdown during Adoption Transition. Later, assume a binding closure order. After 999 repeats, the thousandth objection contains corrected sampling evidence. An unrelated urgent community complaint arrives during the flood. **Expect:** Distinguish a proposal from an effective order. Repetition alone cannot suspend enforcement or extend a reasoned, dated freeze. Preserve urgent access, route new evidence, allow a challenge to a mistaken repeat label, and assess suspected obstruction separately. Volume alone cannot establish abuse.
+- **Read with:** [CF-16.415 §4.1](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-41-repeated-filings) (*Repeated Filings*), [Chapter Nineteen §3](../core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) (*What Must Be Carried Out, and From When*), [trial 003](trials/pilot/003_manufacturer_challenge.md), [trial 004](trials/pilot/004_repeated_objections.md), and [synthetic retest 005](trials/pilot/005_repeated_filings_retest.md).
 
 ### Scenario ID: RS-TETRAD-TIMELINESS-001
 - **Class:** implementation / tetrad-timeliness vignette

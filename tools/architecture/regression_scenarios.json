@@ -552,6 +552,11 @@
       "draft"
     ],
     [
+      "RS-XXIV-C-REPEAT-001",
+      "XXX-C",
+      "draft"
+    ],
+    [
       "RS-CH4-PL-001",
       "RS",
       "draft"
@@ -2007,6 +2012,12 @@
       "class": "adversarial / anti-delay",
       "summary": "Designed backlog and exhaustion delay defeat **Article XVII-B** and **Article XXX-C**; chronic underfunding of remedy organ under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) is non-compliance; allegations must not substitute for verified standing during delay.",
       "read_with": "[Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Timely Resolution](../subcore_03.070_band_accountability.md#timely-resolution); **CF-16.445 §6**; **CF-16.445 §7**."
+    },
+    {
+      "id": "RS-XXIV-C-REPEAT-001",
+      "class": "adversarial / repeated filings and enforcement",
+      "summary": "A manufacturer contests a proposed shutdown during Adoption Transition. Later, assume a binding closure order. After 999 repeats, the thousandth objection contains corrected sampling evidence. An unrelated urgent community complaint arrives during the flood. **Expect:** Distinguish a proposal from an effective order. Repetition alone cannot suspend enforcement or extend a reasoned, dated freeze. Preserve urgent access, route new evidence, allow a challenge to a mistaken repeat label, and assess suspected obstruction separately. Volume alone cannot establish abuse.",
+      "read_with": "[CF-16.415 §4.1](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-41-repeated-filings) (*Repeated Filings*), [Chapter Nineteen §3](../core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) (*What Must Be Carried Out, and From When*), [trial 003](trials/pilot/003_manufacturer_challenge.md), [trial 004](trials/pilot/004_repeated_objections.md), and [synthetic retest 005](trials/pilot/005_repeated_filings_retest.md)."
     },
     {
       "id": "RS-TETRAD-TIMELINESS-001",

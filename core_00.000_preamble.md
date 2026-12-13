@@ -79,6 +79,8 @@ Constitutional alignment can reduce these burdens. Better decisions can prevent 
 
 These benefits can reinforce one another, releasing resources for further improvement and returning time, energy, and opportunity to sentients. The extent to which these benefits are realized is a question for evidence and measurement.
 
+**How much of a sentient's finite existence can we return to them to spend as they choose?**
+
 ### 1. The Model
 
 *In plain terms: four duties — participation, oversight, accountability, and timeliness — scale with how much impact, dependence, and risk are on the line, and they serve two aims together: Flourishing and Continuity, inside a Rights Floor that does not move.*

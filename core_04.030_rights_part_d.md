@@ -1027,6 +1027,9 @@ This Article sets out the floor for proportional understandability:
   - impose material limits or conditions.
 
   That understanding must reach levels proportionate to role, classification, and risk. It must not be confined to specialist-only surfaces where broader accountability or participation is materially implicated.
+
+- **Who handles the complexity:** A system should handle its own internal steps wherever it can do so responsibly under [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (*Minimization of Avoidable Burden*). For example, a sentient asking for review should be able to describe what happened and let the system find the right office. The sentient must still be able to understand and challenge the decision and see who is responsible for it.
+
 #### Article XX-B: Complexity Audit and Modularity Requirements
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
