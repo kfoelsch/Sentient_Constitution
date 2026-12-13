@@ -3203,4 +3203,6 @@ Wiring and cleanup:
 
 No change to the office's powers, clocks, or thresholds. AI corpus indexes regenerated.
 
+**One thousand five hundred and fifty-second move (Internal implementation pilot, 2026-12-12, draft plan only, committed).** Custodian request in session to try the project's own methods on its work. The [draft pilot](project/plans/internal_implementation_pilot_2026-12-12.md) turns the nine mechanisms from move 1550 into exercises that follow a reader's report from first attempt through challenge and verified delivery. It reuses existing records and counts the cost of measurement itself. No new duty, gate, or adoption claim.
+
 **Next file:** [README.md](README.md)
