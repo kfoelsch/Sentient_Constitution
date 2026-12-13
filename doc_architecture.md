@@ -3174,4 +3174,6 @@ Committed on `work`.
 
 **One thousand five hundred and forty-sixth move (Virtual implementation and partial use, 2026-12-12, planning only, committed).** Custodian request in session to write up the implementation proposals. The [draft plan](project/plans/virtual_implementation_and_partial_use_2026-12-12.md) maps functions to existing resources, starts with a project decision, and links the comparative burden study from move 1545. It leaves the reach of Chapter Seven under scoped adoption open for source review and custodian decision. No change to duties, adoption conditions, or audits.
 
+**One thousand five hundred and forty-seventh move (The practical promise of constitutional alignment, 2026-12-12, explanatory text and layout, committed).** Custodian request in session. The [Preamble](core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) now explains how preventing avoidable work could improve quality, cost, and speed together. The closing paragraph pairs the potential gains with the need to measure them. The consistency pass grouped the second question's examples and split packed sentences on oversight and accountability. No new duty, threshold, or guarantee.
+
 **Next file:** [README.md](README.md)

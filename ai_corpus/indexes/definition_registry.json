@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-12T13:46:27+00:00",
+  "generated_at": "2026-12-13T00:49:46+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 330,
   "definitions": [
@@ -66,7 +66,7 @@
     {"term":"Constitutional Efficiency","source_file":"subcore_03.075_band_continuity.md","anchor":"#constitutional-efficiency","line_start":2969,"line_end":3052,"category":"semi_independent","cluster_membership":null},
     {"term":"Constitutional Emergency and Contingency","source_file":"subcore_03.075_band_continuity.md","anchor":"#constitutional-emergency-and-contingency","line_start":3804,"line_end":3858,"category":"semi_independent","cluster_membership":null},
     {"term":"Constitutional Library","source_file":"subcore_03.070_band_accountability.md","anchor":"#constitutional-library","line_start":4029,"line_end":4063,"category":"dependent_cluster","cluster_membership":null},
-    {"term":"Constitutional Tetrad","source_file":"core_00.000_preamble.md","anchor":"#constitutional-tetrad","line_start":74,"line_end":78,"category":"principle_layer","cluster_membership":null},
+    {"term":"Constitutional Tetrad","source_file":"core_00.000_preamble.md","anchor":"#constitutional-tetrad","line_start":86,"line_end":90,"category":"principle_layer","cluster_membership":null},
     {"term":"Contest Seat","source_file":"subcore_03.070_band_accountability.md","anchor":"#contest-seat","line_start":2650,"line_end":2697,"category":"semi_independent","cluster_membership":null},
     {"term":"Contestability","source_file":"subcore_03.070_band_accountability.md","anchor":"#contestability","line_start":809,"line_end":856,"category":"semi_independent","cluster_membership":null},
     {"term":"Contested-Sentient Life","source_file":"subcore_03.090_band_participation.md","anchor":"#contested-sentient-life-constitutional","line_start":2946,"line_end":3070,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.P1 Animal Life, Sentient Life, and Sentience Status","cluster_file":"subcore_03.090_band_participation.md","line":2630}},
@@ -186,7 +186,7 @@
     {"term":"Material Degradation","source_file":"subcore_03.085_band_oversight.md","anchor":"#material-degradation","line_start":1259,"line_end":1311,"category":"semi_independent","cluster_membership":null},
     {"term":"Material Impact","source_file":"subcore_03.085_band_oversight.md","anchor":"#material-impact","line_start":999,"line_end":1060,"category":"semi_independent","cluster_membership":null},
     {"term":"Material Risk","source_file":"subcore_03.085_band_oversight.md","anchor":"#material-risk","line_start":1061,"line_end":1116,"category":"semi_independent","cluster_membership":null},
-    {"term":"material stake","source_file":"core_00.000_preamble.md","anchor":"#material-stake","line_start":74,"line_end":74,"category":"principle_layer","cluster_membership":null},
+    {"term":"material stake","source_file":"core_00.000_preamble.md","anchor":"#material-stake","line_start":86,"line_end":86,"category":"principle_layer","cluster_membership":null},
     {"term":"Materiality","source_file":"subcore_03.085_band_oversight.md","anchor":"#materiality-determination","line_start":540,"line_end":626,"category":"semi_independent","cluster_membership":null},
     {"term":"Materiality Integrity Constraint","source_file":"subcore_03.085_band_oversight.md","anchor":"#materiality-integrity-constraint","line_start":949,"line_end":998,"category":"semi_independent","cluster_membership":null},
     {"term":"Materiality Tier","source_file":"subcore_03.075_band_continuity.md","anchor":"#materiality-tier","line_start":1218,"line_end":1260,"category":"semi_independent","cluster_membership":null},
