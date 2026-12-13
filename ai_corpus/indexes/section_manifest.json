@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T03:22:21+00:00",
+  "generated_at": "2026-12-13T03:35:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 203,
@@ -2687,23 +2687,23 @@
       ]
     },
     "subcore_20.070_public_function_handover.md": {
-      "total_lines": 290,
+      "total_lines": 292,
       "sections": [
-        {"header":"SUBCORE 20-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":290,"anchor":"#subcore-20-g-public-function-handover"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":50,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":51,"line_end":71,"anchor":"#2-why-public-function-handover-exists"},
-        {"header":"3. The Handover Line","level":3,"line_start":72,"line_end":96,"anchor":"#3-the-handover-line"},
-        {"header":"4. Starting a Handover","level":3,"line_start":97,"line_end":131,"anchor":"#4-starting-a-handover"},
-        {"header":"5. The Handover Package","level":3,"line_start":132,"line_end":151,"anchor":"#5-the-handover-package"},
-        {"header":"6. Sentients and Clocks","level":3,"line_start":152,"line_end":163,"anchor":"#6-sentients-and-clocks"},
-        {"header":"7. Resources Follow the Work","level":3,"line_start":164,"line_end":192,"anchor":"#7-resources-follow-the-work"},
-        {"header":"8. The Receiving Body","level":3,"line_start":193,"line_end":204,"anchor":"#8-the-receiving-body"},
-        {"header":"9. Ending a Handover","level":3,"line_start":205,"line_end":217,"anchor":"#9-ending-a-handover"},
-        {"header":"10. Watching Handover Patterns","level":3,"line_start":218,"line_end":275,"anchor":"#10-watching-handover-patterns"},
-        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":228,"line_end":240,"anchor":"#101-handover-measures-and-tolerances"},
-        {"header":"10.2 Reading the Measures","level":4,"line_start":241,"line_end":255,"anchor":"#102-reading-the-measures"},
-        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":256,"line_end":275,"anchor":"#103-when-handovers-are-chronic"},
-        {"header":"11. Records and Publication","level":3,"line_start":276,"line_end":290,"anchor":"#11-records-and-publication"}
+        {"header":"SUBCORE 20-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":292,"anchor":"#subcore-20-g-public-function-handover"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":52,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":53,"line_end":73,"anchor":"#2-why-public-function-handover-exists"},
+        {"header":"3. The Handover Line","level":3,"line_start":74,"line_end":98,"anchor":"#3-the-handover-line"},
+        {"header":"4. Starting a Handover","level":3,"line_start":99,"line_end":133,"anchor":"#4-starting-a-handover"},
+        {"header":"5. The Handover Package","level":3,"line_start":134,"line_end":153,"anchor":"#5-the-handover-package"},
+        {"header":"6. Sentients and Clocks","level":3,"line_start":154,"line_end":165,"anchor":"#6-sentients-and-clocks"},
+        {"header":"7. Resources Follow the Work","level":3,"line_start":166,"line_end":194,"anchor":"#7-resources-follow-the-work"},
+        {"header":"8. The Receiving Body","level":3,"line_start":195,"line_end":206,"anchor":"#8-the-receiving-body"},
+        {"header":"9. Ending a Handover","level":3,"line_start":207,"line_end":219,"anchor":"#9-ending-a-handover"},
+        {"header":"10. Watching Handover Patterns","level":3,"line_start":220,"line_end":277,"anchor":"#10-watching-handover-patterns"},
+        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":230,"line_end":242,"anchor":"#101-handover-measures-and-tolerances"},
+        {"header":"10.2 Reading the Measures","level":4,"line_start":243,"line_end":257,"anchor":"#102-reading-the-measures"},
+        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":258,"line_end":277,"anchor":"#103-when-handovers-are-chronic"},
+        {"header":"11. Records and Publication","level":3,"line_start":278,"line_end":292,"anchor":"#11-records-and-publication"}
       ]
     },
     "subcore_21.010_non_regression_determinations.md": {

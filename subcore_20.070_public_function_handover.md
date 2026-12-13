@@ -47,6 +47,8 @@
 - whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets.
 
+**Funding cycle:** in this Subcore the **funding cycle** is a fixed period of one year, counted from the start of the institution's budget year, so that every clock here is easy to follow.
+
 <a id="2-why-public-function-handover-exists"></a>
 ### 2. Why Public Function Handover Exists
 
@@ -232,7 +234,7 @@ This section applies **statistical process control** to handovers. [Chapter Two 
 The Public Backup Office publishes key performance indicators for the handovers of each public institution and each function it hands over:
 
 - **What is measured:** at least how often handovers start, and how long they last.
-- **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts. The Public Backup Office proposes the tolerances from its register, and they are reviewed once per funding cycle.
+- **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts. The Public Backup Office proposes the tolerances from its register. Tolerances are reviewed by class: at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), so that the institutions that matter most are reviewed most often.
 - **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
 - **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
 - **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own figures.
