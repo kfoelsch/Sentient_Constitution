@@ -105,6 +105,7 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Seats and removal:**
 
+- **Long, staggered terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
 - **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the security of digital systems, so that no single field sets the office's view of risk.
 - **No removal for a warning:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Issuing a warning, declining to issue one, or a warning that turned out wrong is never a cause. Careless method is answered through audit under §9 (*Records, Audit, and Challenge*).
 
@@ -251,7 +252,11 @@ The office refers a risk to the body whose duty it is to act on it:
   - **Evidence, not reasons:** its own finding is evidence for that body, never a substitute for that body's own reasons.
   - **Practice licenses and clearances:** the finding is also the outer bound of what the adopting body may require, and that body still gives its own reasons and carries the burden of justifying the requirement.
 - **Proportion:** it asks only for the information its duties need, names only those who carry a risk, and does not publish what would identify a sentient, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*), except the sole operator whom §5 (*Names what carries it*) allows it to name.
-- **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of warnings, referrals, or restrictions that follow from its work.
+- **Rewarded for accuracy, not volume:** under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*):
+  - **Accuracy:** members and staff may be rewarded for the accuracy of the forecasts they sign. Accuracy is scored by a proper scoring rule, one under which stating one's honest probability always scores best, against the outcome data of §8 (*Working with the Other Offices*). Correctly finding a risk small earns credit, and a missed risk counts against.
+  - **Deferred:** rewards are paid as forecasts resolve, including after the term ends.
+  - **Never volume:** no one is paid or ranked by the number of warnings, referrals, or restrictions that follow from the office's work, or by whether a finding is welcome to anyone, and a low score is never a cause for removal.
+  - **Checked:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the scoring method and the scores.
 
 <a id="8-working-with-the-other-offices"></a>
 ### 8. Working with the Other Offices

@@ -849,6 +849,10 @@ Incentives must favor measurable constitutional outcomes, each consistent with t
 - Reward proactive prevention most. Detecting and removing a problem before it causes harm ([§15 Pillar 2 — Proactive stewardship](core_02.040_stewardship_capacity_principles.md#15-pillar-2-proactive-stewardship)) earns more than correcting it afterward ([§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy)).
 - Never pay a prevention reward for concealing, under-reporting, or discouraging the discovery of problems. Surfacing a problem early is itself prevention.
 - Reward surfacing and reducing risks to others, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
+- Reward long-term outcomes, wherever they can be measured:
+  - pay and other rewards follow long-term outcomes and performance, not activity, volume, or short-term targets;
+  - rewards are deferred until the outcomes are known, and may be reduced if the outcomes turn out worse; and
+  - outcomes are scored so that stating the truth always pays best.
 
 <a id="1912-what-incentives-must-not-do"></a>
 ##### 19.1.2 What Incentives Must Not Do
