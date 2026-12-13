@@ -3182,4 +3182,25 @@ Committed on `work`.
 
 **One thousand five hundred and fiftieth move (Nine mechanisms and observed gaps, 2026-12-12, draft analysis only, committed).** Custodian request in session. The [gap analysis](project/analysis/faster_cheaper_better_gap_analysis_2026-12-12.md) compares expected gains in speed, cost, and quality with routing probes, ten merged pull requests, the Pages deployment gate, and the available trial records. It identifies what to verify next before claiming savings. No change to duties, tools, or audits.
 
+**One thousand five hundred and fifty-first move (Subcore 7-E consistency check, 2026-12-12, two meaning fixes plus wiring and layout, committed).** Custodian decisions in session, after the CONSISTENCY-CHECK-01 report on [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*). Two meaning changes the custodian approved:
+- **Naming a sentient:** §5 keeps the exception that lets a warning name a sentient who alone runs an activity carrying a material risk at scale to others. It now calls that a published lawful exception under Chapter Seven §3 (*Information handling and privacy*), and §7 (*Proportion*) allows it, so the two sections no longer conflict.
+- **Self-accepted risk:** the §4 "Not watched" exclusion now follows Chapter Two §4.1. Risk accepted by a Developing Sentient, or by a sentient without present capacity to accept it, stays watched.
+
+Wiring and cleanup:
+- **Missing links to other files:**
+  - §6 adds the Subcore 9-E §3.5 readiness referral;
+  - §8 adds the Public Research Evaluation Office (Subcore 7-J);
+  - §3 states the separation from the Public Safety Office that Chapter Seven §4 requires;
+  - §4 points to the Subcore 11-A §4.5 route for a missed review;
+  - §5 links Article XVIII-D for required responses.
+- **Ownership and grounding:** §1 Role names the practice-license risk finding (Article XIII-D). *Grounded in* adds Article XIII-D and the Timeliness leg, and quotes the Two Fundamental Questions in full ("unrewarded or is penalized").
+- **House style:**
+  - "Chapter scope" becomes "Subcore scope";
+  - fourteen cites to Chapter Seven §3, Chapter Two §§4.1 and 17.8, and Subcore 7-C §4 are linked;
+  - LEQU is spelled out;
+  - LONG-LIST-01 now passes;
+  - the heavy bullets, the inline list, and the practice-license paragraph are split into labeled sub-items.
+
+No change to the office's powers, clocks, or thresholds. AI corpus indexes regenerated.
+
 **Next file:** [README.md](README.md)
