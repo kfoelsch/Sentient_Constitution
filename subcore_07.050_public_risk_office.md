@@ -170,7 +170,7 @@ The office makes the risk finding on which a practice license or practice cleara
   - **Automatic:** when the office misses the review date, or sees that it will, the review moves at once down its published handover line, with no order needed: another Public Risk Office at the same adopter, the Public Backup Office, or a Public Risk Office at another adopter under a standing agreement.
   - **Cost and independence:** this office pays the receiver at the published rate, and the receiver takes no direction from this office or from whoever pays.
   - **Return:** new reviews return to this office once the cause of the miss has ended.
-  - **Chronic misses:** where handovers become chronic, an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) finds where the problem lies and orders it fixed, under [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover).
+  - **Chronic misses:** the Public Backup Office charts this office's handovers. Where the chart shows them chronic, because they stay above the published ceiling or a found cause is not fixed or keeps returning, an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) finds where the problem lies and orders it fixed, under [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns).
 
 <a id="44-where-its-information-comes-from"></a>
 #### 4.4 Where Its Information Comes From

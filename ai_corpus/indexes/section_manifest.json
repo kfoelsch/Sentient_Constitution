@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T02:53:23+00:00",
+  "generated_at": "2026-12-13T03:13:55+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 203,
@@ -845,9 +845,9 @@
       ]
     },
     "core_20.000_governance.md": {
-      "total_lines": 692,
+      "total_lines": 695,
       "sections": [
-        {"header":"CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP","level":1,"line_start":1,"line_end":692,"anchor":null},
+        {"header":"CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP","level":1,"line_start":1,"line_end":695,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":26,"line_end":55,"anchor":null},
         {"header":"2. Why the Constitutional Contract Exists","level":3,"line_start":56,"line_end":83,"anchor":"#2-why-the-constitutional-contract-exists"},
         {"header":"3. Authorization and Legitimacy of Governing Authority","level":3,"line_start":84,"line_end":306,"anchor":null},
@@ -879,7 +879,7 @@
         {"header":"7.4 Portable Competence","level":4,"line_start":620,"line_end":625,"anchor":"#74-portable-competence"},
         {"header":"7.5 One Standard for Every Steward","level":4,"line_start":626,"line_end":631,"anchor":"#75-one-standard-for-every-steward"},
         {"header":"7.6 Related Rules","level":4,"line_start":632,"line_end":644,"anchor":"#76-related-rules"},
-        {"header":"8. Continuity of Public Functions and Handover","level":3,"line_start":645,"line_end":692,"anchor":"#8-continuity-of-public-functions-and-handover"}
+        {"header":"8. Continuity of Public Functions and Handover","level":3,"line_start":645,"line_end":695,"anchor":"#8-continuity-of-public-functions-and-handover"}
       ]
     },
     "core_21.000_non_regression.md": {
@@ -2687,19 +2687,23 @@
       ]
     },
     "subcore_20.070_public_function_handover.md": {
-      "total_lines": 236,
+      "total_lines": 290,
       "sections": [
-        {"header":"SUBCORE 20-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":236,"anchor":"#subcore-20-g-public-function-handover"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":47,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":48,"line_end":68,"anchor":"#2-why-public-function-handover-exists"},
-        {"header":"3. The Handover Line","level":3,"line_start":69,"line_end":93,"anchor":"#3-the-handover-line"},
-        {"header":"4. Starting a Handover","level":3,"line_start":94,"line_end":128,"anchor":"#4-starting-a-handover"},
-        {"header":"5. The Handover Package","level":3,"line_start":129,"line_end":148,"anchor":"#5-the-handover-package"},
-        {"header":"6. Sentients and Clocks","level":3,"line_start":149,"line_end":160,"anchor":"#6-sentients-and-clocks"},
-        {"header":"7. Resources Follow the Work","level":3,"line_start":161,"line_end":189,"anchor":"#7-resources-follow-the-work"},
-        {"header":"8. The Receiving Body","level":3,"line_start":190,"line_end":201,"anchor":"#8-the-receiving-body"},
-        {"header":"9. Ending a Handover","level":3,"line_start":202,"line_end":221,"anchor":"#9-ending-a-handover"},
-        {"header":"10. Records and Publication","level":3,"line_start":222,"line_end":236,"anchor":"#10-records-and-publication"}
+        {"header":"SUBCORE 20-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":290,"anchor":"#subcore-20-g-public-function-handover"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":50,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":51,"line_end":71,"anchor":"#2-why-public-function-handover-exists"},
+        {"header":"3. The Handover Line","level":3,"line_start":72,"line_end":96,"anchor":"#3-the-handover-line"},
+        {"header":"4. Starting a Handover","level":3,"line_start":97,"line_end":131,"anchor":"#4-starting-a-handover"},
+        {"header":"5. The Handover Package","level":3,"line_start":132,"line_end":151,"anchor":"#5-the-handover-package"},
+        {"header":"6. Sentients and Clocks","level":3,"line_start":152,"line_end":163,"anchor":"#6-sentients-and-clocks"},
+        {"header":"7. Resources Follow the Work","level":3,"line_start":164,"line_end":192,"anchor":"#7-resources-follow-the-work"},
+        {"header":"8. The Receiving Body","level":3,"line_start":193,"line_end":204,"anchor":"#8-the-receiving-body"},
+        {"header":"9. Ending a Handover","level":3,"line_start":205,"line_end":217,"anchor":"#9-ending-a-handover"},
+        {"header":"10. Watching Handover Patterns","level":3,"line_start":218,"line_end":275,"anchor":"#10-watching-handover-patterns"},
+        {"header":"10.1 The Handover Charts","level":4,"line_start":228,"line_end":240,"anchor":"#101-the-handover-charts"},
+        {"header":"10.2 Reading the Charts","level":4,"line_start":241,"line_end":255,"anchor":"#102-reading-the-charts"},
+        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":256,"line_end":275,"anchor":"#103-when-handovers-are-chronic"},
+        {"header":"11. Records and Publication","level":3,"line_start":276,"line_end":290,"anchor":"#11-records-and-publication"}
       ]
     },
     "subcore_21.010_non_regression_determinations.md": {

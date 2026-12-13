@@ -35,7 +35,10 @@
   - the sentients whose matters move (§6 *Sentients and Clocks*);
   - who pays (§7 *Resources Follow the Work*); and
   - the receiving body (§8 *The Receiving Body*);
-- **After a handover:** return of the work (§9 *Ending a Handover*) and the public record (§10 *Records and Publication*).
+- **After a handover:**
+  - return of the work (§9 *Ending a Handover*);
+  - how handover patterns are watched, and when they are chronic (§10 *Watching Handover Patterns*); and
+  - the public record (§11 *Records and Publication*).
 
 **Out of scope:** this Subcore does not govern:
 
@@ -107,7 +110,7 @@ Each public institution publishes a **handover line** for each function it holds
 - **No order needed:** when a trigger is met, the work moves to the next receiver in the handover line at once. No forum, backup, or governing authority has to order it, and no one may hold it back.
 - **Asking early:** an institution that sees it will not finish in time or fairly hands the work over before the window ends, and publishes that it has done so. Handing over early is never held against it.
 - **Anyone may point it out:** any affected sentient, and any body that oversees the institution, may tell the institution and the next receiver that a trigger is met. Where the institution disputes it, the work moves meanwhile and the dispute goes to a forum.
-- **Forums only for disputes and chronic problems:** a forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*), or, as an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), to examine an institution whose handovers have become chronic under §9 (*Ending a Handover*).
+- **Forums only for disputes and chronic problems:** a forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*), or, as an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), to examine an institution whose handovers have become chronic under §10 (*Watching Handover Patterns*).
 
 **Who receives the work:** the work goes to the first receiver in the published line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body. A receiver is skipped where it has a conflict in the matter or sits in the chain where capture is credibly alleged.
 
@@ -201,7 +204,7 @@ The receiving body works on these terms:
 <a id="9-ending-a-handover"></a>
 ### 9. Ending a Handover
 
-*In plain terms: the work goes back on its own once the original body can do it again, with its full history. An Integrity Forum steps in only when handovers become a habit: it finds out why and orders the problem fixed.*
+*In plain terms: the work goes back on its own once the original body can do it again, with its full history.*
 
 **When the work returns:**
 
@@ -211,15 +214,66 @@ The receiving body works on these terms:
 
 **How it returns:** the receiving body hands back a return package with the same contents as §5 (*The Handover Package*), including what it did and why.
 
-**Chronic handovers:** handovers are meant to be routine and seamless, so a forum looks at them only when they become chronic:
+<a id="10-watching-handover-patterns"></a>
+### 10. Watching Handover Patterns
 
-- **When they are chronic:** an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
-- **Brought automatically:** the Public Backup Office, which keeps the register of handovers, files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) when an institution crosses that line. Any affected sentient may file one too.
-- **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders the responsible institution or the governing authority that funds it to fix it by a date it sets. Root-cause review under [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) applies.
+*In plain terms: one handover is routine. To tell when handovers have become a habit, the Public Backup Office charts them over time, the way a well-run plant watches a production line. Ordinary ups and downs are left alone. A clear signal is looked into by the institution itself. An Integrity Forum steps in only when handovers stay too high, keep coming back, or are left unexplained.*
+
+This section applies **statistical process control** to handovers. [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) names it as one well-known way to watch variation over time, not a requirement everywhere. It is required here because every public institution counts handovers the same way, and the count shows whether a function is carried as it is meant to be. It separates two kinds of variation:
+
+- **Common-cause variation:** the ordinary ups and downs that any stable way of working produces. Only those who set the way of working can change it.
+- **Special-cause variation:** a change that stands out from that pattern and has a specific cause that can be found and fixed.
+
+<a id="101-the-handover-charts"></a>
+#### 10.1 The Handover Charts
+
+*In plain terms: for each institution and each function it hands over, the Public Backup Office publishes a chart with limits drawn from that institution's own history.*
+
+The Public Backup Office keeps a public control chart for each public institution and each function it hands over:
+
+- **What is charted:** two measures, the number of handovers that start in each period, and how long each handover lasts.
+- **Periods:** a published method sets the length of a period, short enough that each funding cycle holds at least twelve periods.
+- **Center line and limits:** the center line and the upper limit, the natural process limit, are computed by the published method from the institution's own recent results, by default its last twenty periods.
+- **Thin data:** until the institution has enough periods of its own, its limits come from comparable institutions at the same adopter or under standing agreements. Where neither exists, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
+- **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own chart.
+
+<a id="102-reading-the-charts"></a>
+#### 10.2 Reading the Charts
+
+*In plain terms: a chart says one of three things: leave it alone, look into it, or fix the system.*
+
+A chart gives one of three readings:
+
+- **Ordinary variation:** points within the limits, with no run, need no action. Reacting to them as if each were a signal makes the process worse. They never count against an individual role holder, and no chart is used to rank, reward, or blame individual staff.
+- **Special-cause signal:** a point above the upper limit, or eight periods in a row above the center line, shows that something specific changed:
+  - **The institution fixes it:** it investigates, finds the cause, and publishes the cause and its fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle.
+  - **No forum:** no forum is involved unless the signal makes handovers chronic under §10.3 (*When Handovers Are Chronic*).
+- **Stable but too high:** the chart shows no signal, but the center line is above the **handover ceiling** for that kind of function. Nothing went wrong in any one period: the way the function is staffed, funded, or run produces too many handovers, or handovers that last too long. Only the institution's leadership, or the governing authority that funds it, can fix that.
+
+**Handover ceiling:** each governing authority publishes, for each kind of public function, the highest handover rate and the longest time in handover it accepts from a stable process. The Public Backup Office proposes the ceilings from its register, and they are reviewed once per funding cycle.
+
+<a id="103-when-handovers-are-chronic"></a>
+#### 10.3 When Handovers Are Chronic
+
+*In plain terms: handovers are chronic when the system is the problem, or when a specific problem is not fixed. Then an Integrity Forum finds out why and orders it fixed.*
+
+Handovers of a function are **chronic** when any of these holds:
+
+- **Too high:** the chart is stable but above the handover ceiling (§10.2 *Reading the Charts*).
+- **Uncorrected:** the institution has not published the cause and fix of a special-cause signal within one funding cycle.
+- **Recurring:** a special-cause signal for the same function returns within one funding cycle after its fix was published.
+
+**Count rule:** where no chart with limits yet exists under §10.1 (*The Handover Charts*), handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
+
+**What follows:** a forum looks at handovers only when they are chronic:
+
+- **Brought automatically:** the Public Backup Office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), with the chart. Any affected sentient may file one too.
+- **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Root-cause review under [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) applies.
+- **System problems go to those who set the system:** where the chart is stable but too high, the order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 - **Handovers go on meanwhile:** the work keeps moving down the line while the problem is fixed.
 
-<a id="10-records-and-publication"></a>
-### 10. Records and Publication
+<a id="11-records-and-publication"></a>
+### 11. Records and Publication
 
 *In plain terms: every handover is public: why it happened, who took the work, what it cost, and how it ended.*
 
