@@ -45,16 +45,20 @@
   - buildings and fire, and public spaces;
   - food, products, and transport; and
   - health and care services, energy, and systems whose failure can cause physical harm.
-- **Deaths and serious harm, whatever the cause:** the office also counts avoidable deaths and serious harm that no single industry carries, including:
-  - homicides, sexual assault, domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), and other violence;
-  - abuse and neglect of any sentient, including those in another's care;
-  - deaths from preventable diseases, overdose, and suicide; and
-  - excess deaths during pandemics, heat waves, and other emergencies.
-- **Crime against sentients:** the office also counts crime that harms sentients, whether or not anyone is injured, including:
-  - assault;
-  - theft and other property crime;
-  - fraud; and
-  - cybercrime.
+- **Harm whatever the cause:** the office also counts deaths and harm that no single industry carries:
+  - **Violence and abuse:**
+    - homicide, assault, and sexual assault;
+    - domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), hate crime, and stalking and harassment, including online;
+    - abuse and neglect of any sentient, including those in another's care; and
+    - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
+  - **Preventable deaths:**
+    - deaths from preventable diseases, overdose, and suicide;
+    - maternal and infant deaths;
+    - drowning, falls, poisoning, and deaths from cold and exposure among sentients without shelter; and
+    - excess deaths during pandemics, heat waves, and other emergencies.
+  - **Property crime, fraud, and cybercrime:** theft and other property crime, fraud, and cybercrime, whether or not anyone is injured.
+  - **Harm by public bodies:** deaths in custody, use of force by enforcers, and deaths and serious harm in public care, which the bodies involved are the worst placed to count.
+- **Unreported harm:** the office counts from reports and from a regular victimization survey, because most crime and abuse is never reported.
 - **No field left out:** implementation text may name more fields but may not remove one, and an industry or field that no list names is still covered. The office adds a field to its published list when incidents or reports show harm in an industry or field it does not yet report on by name.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.

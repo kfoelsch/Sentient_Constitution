@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-13T20:19:06+00:00",
+  "generated_at": "2026-12-13T20:25:12+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1743,19 +1743,19 @@
       ]
     },
     "subcore_07.060_public_safety_office.md": {
-      "total_lines": 241,
+      "total_lines": 245,
       "sections": [
-        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":241,"anchor":"#subcore-7-f-public-safety-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":62,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":63,"line_end":95,"anchor":"#2-why-the-public-safety-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":96,"line_end":120,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Collecting Safety Data","level":3,"line_start":121,"line_end":141,"anchor":"#4-collecting-safety-data"},
-        {"header":"5. Public Incident Reporting","level":3,"line_start":142,"line_end":153,"anchor":"#5-public-incident-reporting"},
-        {"header":"6. Protecting and Sharing Safety Data","level":3,"line_start":154,"line_end":172,"anchor":"#6-protecting-and-sharing-safety-data"},
-        {"header":"7. Safety Statistics","level":3,"line_start":173,"line_end":184,"anchor":"#7-safety-statistics"},
-        {"header":"8. Limits on Its Power","level":3,"line_start":185,"line_end":201,"anchor":"#8-limits-on-its-power"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":202,"line_end":223,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":224,"line_end":241,"anchor":"#10-records-audit-and-challenge"}
+        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":245,"anchor":"#subcore-7-f-public-safety-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":66,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":67,"line_end":99,"anchor":"#2-why-the-public-safety-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":100,"line_end":124,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Collecting Safety Data","level":3,"line_start":125,"line_end":145,"anchor":"#4-collecting-safety-data"},
+        {"header":"5. Public Incident Reporting","level":3,"line_start":146,"line_end":157,"anchor":"#5-public-incident-reporting"},
+        {"header":"6. Protecting and Sharing Safety Data","level":3,"line_start":158,"line_end":176,"anchor":"#6-protecting-and-sharing-safety-data"},
+        {"header":"7. Safety Statistics","level":3,"line_start":177,"line_end":188,"anchor":"#7-safety-statistics"},
+        {"header":"8. Limits on Its Power","level":3,"line_start":189,"line_end":205,"anchor":"#8-limits-on-its-power"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":206,"line_end":227,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":228,"line_end":245,"anchor":"#10-records-audit-and-challenge"}
       ]
     },
     "subcore_07.070_public_audit_office.md": {
