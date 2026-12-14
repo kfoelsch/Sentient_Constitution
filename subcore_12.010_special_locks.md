@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in Chapter Eighteen as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Eighteen keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen, now Chapter Twelve, as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
 >
 > **Upstream:** [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 > **Downstream:** [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
@@ -16,11 +16,31 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
+- Read with: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+
+</details>
+
+<br>
+
 Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point. [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Twelve says which serious violations always close a particular door, and what each lock may never take away. This file sets out each lock in full: exactly when it applies, exactly what it closes and leaves open, and exactly what it takes to lift it.*
 
 ### 2. Why the Locks Are the Same for Every Adopter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
+- Read with: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
+
+</details>
+
+<br>
 
 *In plain terms: a lock that one adopter could set tighter or looser than another would follow the sentient differently from place to place, and would invite moving to wherever it is weakest.*
 
@@ -47,6 +67,16 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 <a id="3-the-ten-special-locks"></a>
 ### 3. The Ten Special Locks
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+- Read with: [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
+
+</details>
+
+<br>
+
 *In plain terms: each lock in full, in the order Chapter Twelve lists them.*
 
 The rules common to every special lock are in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks): each is mandatory once its verified trigger is met, is recorded with the attachment fields, attaches only to a verified violation finding, and substitutes for no other lock, designation, or remedy.
@@ -62,15 +92,18 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 **What the lock closes:**
 
 - **Gated pathway:**
-  - merits;
-  - appellate;
-  - review;
-  - emergency;
-  - certifier;
-  - contested panel-coordination;
-  - reserve;
-  - substitute; and
-  - materially supporting forum roles across forum families.
+  - **Deciding roles:**
+    - merits;
+    - appellate;
+    - review;
+    - emergency;
+  - **Certifying and panel roles:**
+    - certifier;
+    - contested panel-coordination;
+  - **Backup and support roles:**
+    - reserve;
+    - substitute; and
+    - materially supporting forum roles across forum families.
 
 **Risk and protected interests:**
 
@@ -82,14 +115,16 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless the complete independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
-    - full disclosure;
-    - identification of affected matters after reasonable inquiry;
-    - feasible correction, vacatur, rehearing, notice, and evidence preservation;
-    - restitution or other practical repair;
-    - cooperation with review;
-    - role-separation and recusal requalification;
-    - a demonstrated period of compliant lower-risk service where lawful; and
-    - an independent finding that recurrence risk and public-trust injury have been materially reduced.
+    - **Disclosure and repair:**
+      - full disclosure;
+      - identification of affected matters after reasonable inquiry;
+      - feasible correction, vacatur, rehearing, notice, and evidence preservation;
+      - restitution or other practical repair;
+    - **Requalification and finding:**
+      - cooperation with review;
+      - role-separation and recusal requalification;
+      - a demonstrated period of compliant lower-risk service where lawful; and
+      - an independent finding that recurrence risk and public-trust injury have been materially reduced.
   - Expertise scarcity, staffing shortage, prior service, reputation, apology, or contribution cannot lift the lock by itself.
 - **Review route:** independent review outside the compromised forum pathway.
 - **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, or outcome-affecting failure receives heightened scrutiny. Recurrence uncertainty and isolation from forum roles, networks, and environments that recreate the impartiality risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
@@ -124,12 +159,14 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
-    - correction or withdrawal of false or inflated stake claims;
-    - remedy for affected stakeholders where owed;
-    - disclosure of conflicts and influence channels used in the abuse;
-    - structural or procedural safeguards against recurrence in the affected domain;
-    - cooperation with review; and
-    - an independent finding that stakeholder-pathway recurrence risk has been materially reduced.
+    - **Correction and remedy:**
+      - correction or withdrawal of false or inflated stake claims;
+      - remedy for affected stakeholders where owed;
+      - disclosure of conflicts and influence channels used in the abuse;
+    - **Safeguards and finding:**
+      - structural or procedural safeguards against recurrence in the affected domain;
+      - cooperation with review; and
+      - an independent finding that stakeholder-pathway recurrence risk has been materially reduced.
   - Prior contribution, reputation, stake size, operator indispensability, or apology cannot lift the lock by itself.
 - **Review route:** independent review outside the captured stakeholder-participation pathway.
 - **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, or outcome-affecting abuse receives heightened scrutiny. Recurrence uncertainty and isolation from proxy networks that recreate the capture risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
@@ -149,18 +186,21 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 **Cases that count as that kind of use:**
 
-- directing the institution or enterprise, or knowingly operating it, to carry out the violation or to get around a duty, check, remedy, certification, or forum order;
-- hiding who controls, has an interest in, or owns the institution or enterprise, through a nominee, shell, front, or relabeling, either to hold authority the subject was barred from or to defeat the [formation check](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (*Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity*);
-- knowingly making, signing, or causing a materially false statement or piece of evidence, whether or not the falsehood hides who has control:
-  - **What is false:**
-    - a formation check statement; or
-    - evidence in a System or Institutional Certification Record.
-  - **What it is for:**
-    - holding or keeping authority in the institution or enterprise; or
-    - passing the formation check or a certification;
-- retaliating, regardless of the means used, against a protected reporter or against a sentient who refused an unlawful or unconstitutional instruction, where the report or the refusal concerned that institution or enterprise;
-- suppressing, burying, or refusing to receive a [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) report made through the institution or enterprise, including an insider's report of a crossing over the line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); or
-- knowingly keeping a misaligned reward received through the institution or enterprise after notice under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
+- **Directing and hiding:**
+  - directing the institution or enterprise, or knowingly operating it, to carry out the violation or to get around a duty, check, remedy, certification, or forum order;
+  - hiding who controls, has an interest in, or owns the institution or enterprise, through a nominee, shell, front, or relabeling, either to hold authority the subject was barred from or to defeat the [formation check](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (*Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity*);
+- **False statements and retaliation:**
+  - knowingly making, signing, or causing a materially false statement or piece of evidence, whether or not the falsehood hides who has control:
+    - **What is false:**
+      - a formation check statement; or
+      - evidence in a System or Institutional Certification Record.
+    - **What it is for:**
+      - holding or keeping authority in the institution or enterprise; or
+      - passing the formation check or a certification;
+  - retaliating, regardless of the means used, against a protected reporter or against a sentient who refused an unlawful or unconstitutional instruction, where the report or the refusal concerned that institution or enterprise;
+- **Suppression and rewards:**
+  - suppressing, burying, or refusing to receive a [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) report made through the institution or enterprise, including an insider's report of a crossing over the line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); or
+  - knowingly keeping a misaligned reward received through the institution or enterprise after notice under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **What the lock closes:**
 
@@ -172,11 +212,13 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)).
   - The lock follows the authority, not the label. A change of name, form, or seat does not take the authority outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
-  - forming or leading an institution or enterprise outside the gated pathway;
-  - joining, working in, being served by, or being a [Stakeholder](subcore_03.090_band_participation.md#stakeholder) of any institution or enterprise, including the one concerned, in a role that carries no governing, controlling, or owning authority;
-  - the existence or operation of the institution or enterprise itself, which another lawful holder may lead;
-  - passive holdings that carry no control, no vote, and no say in appointments, although remedy owed from them stays collectable; or
-  - wages for work outside the verified violation, the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
+  - **Other institutions and stakeholding:**
+    - forming or leading an institution or enterprise outside the gated pathway;
+    - joining, working in, being served by, or being a [Stakeholder](subcore_03.090_band_participation.md#stakeholder) of any institution or enterprise, including the one concerned, in a role that carries no governing, controlling, or owning authority;
+  - **The institution, holdings, and floors:**
+    - the existence or operation of the institution or enterprise itself, which another lawful holder may lead;
+    - passive holdings that carry no control, no vote, and no say in appointments, although remedy owed from them stays collectable; or
+    - wages for work outside the verified violation, the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
 
 **Risk and protected interests:**
 
@@ -188,14 +230,17 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 - **Corrective conditions:**
   - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
   - Reassessment requires:
-    - correction, unwinding, or withdrawal of the wrongdoing that was carried out through the institution or enterprise;
-    - remedy for affected sentients where owed;
-    - disclosure of the control, interests, nominees, and rewards used;
-    - a changed structure — an independent seat in place, and the control or reward arrangement that enabled the wrongdoing removed;
-    - cooperation with review;
-    - a demonstrated period of compliant service without governing, controlling, or owning authority, where lawful;
-    - an independently verified authenticity finding on the four parts in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), shown in conduct, control, and rewards and not in profession of belief, where a continuing statement that others deserve harm or discriminatory treatment counts against restoration under [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line); and
-    - an independent finding that recurrence risk has been materially reduced.
+    - **Correction and remedy:**
+      - correction, unwinding, or withdrawal of the wrongdoing that was carried out through the institution or enterprise;
+      - remedy for affected sentients where owed;
+      - disclosure of the control, interests, nominees, and rewards used;
+    - **Structure and cooperation:**
+      - a changed structure — an independent seat in place, and the control or reward arrangement that enabled the wrongdoing removed;
+      - cooperation with review;
+    - **Proof of change:**
+      - a demonstrated period of compliant service without governing, controlling, or owning authority, where lawful;
+      - an independently verified authenticity finding on the four parts in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), shown in conduct, control, and rewards and not in profession of belief, where a continuing statement that others deserve harm or discriminatory treatment counts against restoration under [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line); and
+      - an independent finding that recurrence risk has been materially reduced.
   - Founder status, capital contributed, indispensability to the institution, prior contribution, reputation, or apology cannot lift the lock by itself.
 - **Review route and reassessment:**
   - **Who reviews:** an independent review, run outside the institution or enterprise concerned and outside any body whose authority the lock limits.
@@ -263,23 +308,28 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 **Correction and review:**
 
-- **Corrective conditions:**
-  - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
-  - Reassessment requires:
-    - correction of the statement on the Standing Record where it was given, with disclosure of what was false and why;
-    - identification of the affected matters and decisions after reasonable inquiry, and feasible correction, vacatur, rehearing, notice, and evidence preservation;
-    - remedy for affected sentients where owed;
-    - cooperation with review;
-    - a demonstrated period of statements that independent corroboration confirms, where lawful; and
-    - an independent finding that recurrence risk has been materially reduced.
-  - Apology, a bare retraction, prior contribution, or reputation cannot lift the lock by itself.
-- **Knowledge and correction:**
-  - A statement that is wrong without the subject's knowledge, including an honest mistake of memory and a good-faith statement in a protected report or in testimony that proves wrong, is not a trigger.
-  - Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity, or from a contradiction between two statements, alone.
-  - A subject who corrects the statement on their own, fully, before the Standing Record or a decision relied on it and before the falsity was found, triggers no lock. A correction after reliance does not remove the trigger and counts toward restoration.
-- **Review route:** independent review outside the forum, verifying authority, certifier, or record in which the statement was given.
-- **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, witness-influencing, or outcome-affecting falsity receives heightened scrutiny. Recurrence uncertainty and isolation from the networks and settings that recreate the risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
-- **No lock from doubt:** a statement that is doubted, contradicted, or unconvincing is weighed on the Standing Record and is not a violation finding ([Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to)).
+- **What lifts it:**
+  - **Corrective conditions:**
+    - The lock must not be lifted, narrowed, or suspended unless an independent restoration record is satisfied and gives reasons showing that narrower protection is sufficient.
+    - Reassessment requires:
+      - **Correction and remedy:**
+        - correction of the statement on the Standing Record where it was given, with disclosure of what was false and why;
+        - identification of the affected matters and decisions after reasonable inquiry, and feasible correction, vacatur, rehearing, notice, and evidence preservation;
+        - remedy for affected sentients where owed;
+      - **Cooperation and proof:**
+        - cooperation with review;
+        - a demonstrated period of statements that independent corroboration confirms, where lawful; and
+        - an independent finding that recurrence risk has been materially reduced.
+    - Apology, a bare retraction, prior contribution, or reputation cannot lift the lock by itself.
+  - **Knowledge and correction:**
+    - A statement that is wrong without the subject's knowledge, including an honest mistake of memory and a good-faith statement in a protected report or in testimony that proves wrong, is not a trigger.
+    - Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity, or from a contradiction between two statements, alone.
+    - A subject who corrects the statement on their own, fully, before the Standing Record or a decision relied on it and before the falsity was found, triggers no lock. A correction after reliance does not remove the trigger and counts toward restoration.
+- **Review and reassessment:**
+  - **Review route:** independent review outside the forum, verifying authority, certifier, or record in which the statement was given.
+  - **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, witness-influencing, or outcome-affecting falsity receives heightened scrutiny. Recurrence uncertainty and isolation from the networks and settings that recreate the risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
+- **What never triggers it:**
+  - **No lock from doubt:** a statement that is doubted, contradicted, or unconvincing is weighed on the Standing Record and is not a violation finding ([Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to)).
 
 <a id="35-anti-constitutional-trust-lock"></a>
 
@@ -292,18 +342,21 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 **What the lock closes:**
 
 - **Gated pathway:**
-  - Direct or indirect influence over Class A/B/C systems.
-  - Constitutional Forums.
-  - Alignment certification.
-  - Critical-system stewardship.
-  - Audit, evidence, safety, access-continuity, investigation, enforcement, restitution, and protected-reporting pathways.
-  - Appointment, budget, ownership, voting, procurement, standards, ranking, access-allocation, model-governance, or policy authority affecting those functions.
-  - Look-through coverage also reaches:
-    - shells and nominees;
-    - advisory capture and funding leverage;
-    - contractual vetoes and information chokepoints;
-    - data custody, privileged access, and comparable means of functional control.
-  - The protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) apply to this lock in full. In particular, this lock does not cut off the challenge, review, appeal, and remedy pathways that the Rights-Floor minimums require, and it adds no other limit on them.
+  - **Systems and forums:**
+    - Direct or indirect influence over Class A/B/C systems.
+    - Constitutional Forums.
+    - Alignment certification.
+    - Critical-system stewardship.
+  - **Oversight and control roles:**
+    - Audit, evidence, safety, access-continuity, investigation, enforcement, restitution, and protected-reporting pathways.
+    - Appointment, budget, ownership, voting, procurement, standards, ranking, access-allocation, model-governance, or policy authority affecting those functions.
+  - **Look-through and protections:**
+    - Look-through coverage also reaches:
+      - shells and nominees;
+      - advisory capture and funding leverage;
+      - contractual vetoes and information chokepoints;
+      - data custody, privileged access, and comparable means of functional control.
+    - The protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) apply to this lock in full. In particular, this lock does not cut off the challenge, review, appeal, and remedy pathways that the Rights-Floor minimums require, and it adds no other limit on them.
 
 **Risk and protected interests:**
 
@@ -315,12 +368,14 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - **Corrective conditions:**
   - Restoration is exceptional.
   - Restoration requires:
-    - independently verified restitution or lawful substitute restoration;
-    - structural correction of tainted governance, systems, records, and decisions;
-    - disclosure and cooperation sufficient to map dependencies;
-    - durable anti-recurrence and proxy-control safeguards;
-    - required monitoring and requalification; and
-    - a published finding that renewed influence is safer and constitutionally compatible.
+    - **Restoration and correction:**
+      - independently verified restitution or lawful substitute restoration;
+      - structural correction of tainted governance, systems, records, and decisions;
+      - disclosure and cooperation sufficient to map dependencies;
+    - **Safeguards and finding:**
+      - durable anti-recurrence and proxy-control safeguards;
+      - required monitoring and requalification; and
+      - a published finding that renewed influence is safer and constitutionally compatible.
   - For a Grave or Catastrophic designation, covered-system and forum influence remains barred unless an independent reviewer makes specific, published findings that reinstatement is:
     - necessary;
     - proportionate;
@@ -367,12 +422,15 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
     - the new one runs the same activity as the dissolved one, as parts of one service.
   - The lock follows the activity and the control, not the label. A change of name, form, seat, or holder does not take an entity outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
-  - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others, so long as it is not one of the entities above and no lock on that sentient bars it;
-  - a good-faith purchaser, an independent successor created by a structural-separation order under **CI-19.205 §3** (*Supervised Operation and Receivership*), a workers' cooperative formed by the workers, or an arm's-length buyer under the order;
-  - members, workers, and dependents of the dissolved Chartered Party joining, working in, or being served by another Operating Party;
-  - the receiver, liquidator, or successor that the dissolution order itself names to carry services, records, and challenge pathways forward;
-  - the remedy, accounting, and records duties the order sets, which outlast the dissolution; or
-  - the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
+  - **Other parties and buyers:**
+    - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others, so long as it is not one of the entities above and no lock on that sentient bars it;
+    - a good-faith purchaser, an independent successor created by a structural-separation order under **CI-19.205 §3** (*Supervised Operation and Receivership*), a workers' cooperative formed by the workers, or an arm's-length buyer under the order;
+  - **Members and named successors:**
+    - members, workers, and dependents of the dissolved Chartered Party joining, working in, or being served by another Operating Party;
+    - the receiver, liquidator, or successor that the dissolution order itself names to carry services, records, and challenge pathways forward;
+  - **Duties and floors that remain:**
+    - the remedy, accounting, and records duties the order sets, which outlast the dissolution; or
+    - the Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
 
 **Risk and protected interests:**
 
@@ -431,7 +489,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
 - **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard) governs for the dependent.
-- **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Eighteen §4.4.7 Capacity Locks applies to this lock.
+- **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Twelve §4.4.7 Capacity Locks applies to this lock.
 
 **Risk and protected interests:**
 
@@ -463,11 +521,14 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 **Kinds of conduct that count:**
 
-- taking, diverting, or misusing money, funds, or assets held for other sentients or for the public, including self-dealing and use for a purpose other than the one they were held for;
-- knowingly making, signing, or causing a materially false statement, record, account, or valuation to obtain money, funding, or a payment, or to hide a financial position, a loss, or where money went;
-- concealing, moving, or disguising money or assets that came from a verified violation, or that are owed as remedy under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction);
-- withholding, delaying past what is owed, or diverting pay, benefits, refunds, or other payments owed to other sentients; and
-- obtaining money from sentients by deception or coercion, or by exploiting a dependency or vulnerability the subject knew of.
+- **Taking and falsifying:**
+  - taking, diverting, or misusing money, funds, or assets held for other sentients or for the public, including self-dealing and use for a purpose other than the one they were held for;
+  - knowingly making, signing, or causing a materially false statement, record, account, or valuation to obtain money, funding, or a payment, or to hide a financial position, a loss, or where money went;
+- **Concealing and withholding:**
+  - concealing, moving, or disguising money or assets that came from a verified violation, or that are owed as remedy under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction);
+  - withholding, delaying past what is owed, or diverting pay, benefits, refunds, or other payments owed to other sentients; and
+- **Obtaining by deception:**
+  - obtaining money from sentients by deception or coercion, or by exploiting a dependency or vulnerability the subject knew of.
 
 The lock is mandatory once its trigger is met, and it applies on the same terms to every substrate. The scope of the lock is calibrated under [Chapter Twelve §4.2 Proportionality and Calibration](core_12.000_violation_consequences.md#42-proportionality-and-calibration). At the least it closes unsupervised control of other sentients' or the public's money. A mistake or shortfall without that knowledge or intent follows [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect).
 
@@ -478,11 +539,13 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - roles that carry unsupervised access to that money or the power to alter the records of it; and
   - lending, taking deposits or investments, or managing investments for other sentients.
 - **Does not by itself restrict:**
-  - the sentient's own earning, holding, spending, saving, or borrowing;
-  - working in or being paid by an institution or enterprise, including the one concerned, in a role that carries no financial authority;
-  - supervised roles that the reviewing forum finds safe, such as a role with dual control or a set spending limit;
-  - recovery of what is owed, which runs under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on its own route: the lock does not freeze or seize the subject's own assets; or
-  - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
+  - **Own money, ordinary work, and supervised roles:**
+    - the sentient's own earning, holding, spending, saving, or borrowing;
+    - working in or being paid by an institution or enterprise, including the one concerned, in a role that carries no financial authority;
+    - supervised roles that the reviewing forum finds safe, such as a role with dual control or a set spending limit;
+  - **Recovery and protections:**
+    - recovery of what is owed, which runs under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on its own route: the lock does not freeze or seize the subject's own assets; or
+    - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
 
 **Risk and protected interests:**
 
@@ -492,11 +555,13 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Correction and review:**
 
 - **Corrective conditions:**
-  - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
-  - a full accounting of the money and assets concerned is disclosed and independently verified;
-  - the control gap that allowed the conduct is closed, for example by an independent seat, dual control, or another safeguard;
-  - an independent finding that recurrence risk has been materially reduced; and
-  - restoration proceeds in stages, beginning with supervised authority or a set spending limit.
+  - **Remedy and accounting:**
+    - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
+    - a full accounting of the money and assets concerned is disclosed and independently verified;
+  - **Controls, finding, and stages:**
+    - the control gap that allowed the conduct is closed, for example by an independent seat, dual control, or another safeguard;
+    - an independent finding that recurrence risk has been materially reduced; and
+    - restoration proceeds in stages, beginning with supervised authority or a set spending limit.
 - **Debt and means:** Repayment alone does not lift the lock. Inability to repay alone does not keep it in place. Founder status, capital contributed, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
 - **Review route:** independent review, run outside the institution or enterprise concerned and outside any body whose authority the lock limits.
 - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
@@ -543,28 +608,34 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - **On an Operating Party:** it is carried out as a contraction order under **CI-19.205 §2** (*Contraction Order*). It reduces the activity and does not dissolve the Operating Party.
   - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way; only *Early easing, in steps* below or the end of the lock can.
 - **Does not by itself restrict:**
-  - ordinary work, or being paid for it, in a role that does not influence how material risks at scale are managed;
-  - activity whose risks to others are not material risks at scale, and anything that only reduces a risk;
-  - risks that fall only on the subject;
-  - passive holdings, such as shares, savings, and funds:
-    - **What is open:** the subject may keep and acquire them, and receive what they pay.
-    - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed or on who holds the positions that manage them, take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
-    - **Sway in practice:** a holding that gives sway in practice, such as by its size, a side agreement, a debt, or a threat to withdraw it, is not passive; or
-  - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict), including speech, petition, testimony, defense, protected reporting, and the subject's own vote.
+  - **Ordinary work and lesser risks:**
+    - ordinary work, or being paid for it, in a role that does not influence how material risks at scale are managed;
+    - activity whose risks to others are not material risks at scale, and anything that only reduces a risk;
+    - risks that fall only on the subject;
+  - **Holdings and protections:**
+    - passive holdings, such as shares, savings, and funds:
+      - **What is open:** the subject may keep and acquire them, and receive what they pay.
+      - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed or on who holds the positions that manage them, take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
+      - **Sway in practice:** a holding that gives sway in practice, such as by its size, a side agreement, a debt, or a threat to withdraw it, is not passive; or
+    - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict), including speech, petition, testimony, defense, protected reporting, and the subject's own vote.
 
 **How long it lasts:**
 
-- **The base term follows the class:** it is five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
-  - **Class A:** five Class P certification intervals;
-  - **Class B:** five Class L certification intervals;
-  - **Class C:** five Class C certification intervals;
-  - **Class L:** five Class B certification intervals; and
-  - **Class P:** five Class A certification intervals.
-- **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class C base term, whatever the class. The longer of the two is then the base term for the rules below.
-- **In proportion to the risk mismanaged:** the integration record states the term, with reasons. The forum may set it at up to twice the base term for how severe the harm or danger was, how many it reached, and how long it ran. It may not set a shorter one.
-- **Doubled after notice:** where the failure continued after notice, the term so set is doubled.
-- **Early easing, in steps:** once half of the base term has run, the forum may reopen a closed position in steps, beginning with a limited position under watch. It may do so only on an independent finding that the corrective conditions below are met for that step, shown in conduct. It may never do so where the failure continued after notice.
-- **Not on time alone:** when the term has run, the lock lifts only on the corrective conditions below.
+- **Setting the term:**
+  - **The base term follows the class:** it is five times a certification interval of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
+    - **Classes A, B, and C:**
+      - **Class A:** five Class P certification intervals;
+      - **Class B:** five Class L certification intervals;
+      - **Class C:** five Class C certification intervals;
+    - **Classes L and P:**
+      - **Class L:** five Class B certification intervals; and
+      - **Class P:** five Class A certification intervals.
+  - **Irreversible Harm:** a failure that caused Irreversible Harm, or put others in danger of it, takes at least the Class C base term, whatever the class. The longer of the two is then the base term for the rules below.
+  - **In proportion to the risk mismanaged:** the integration record states the term, with reasons. The forum may set it at up to twice the base term for how severe the harm or danger was, how many it reached, and how long it ran. It may not set a shorter one.
+  - **Doubled after notice:** where the failure continued after notice, the term so set is doubled.
+- **Easing and lifting:**
+  - **Early easing, in steps:** once half of the base term has run, the forum may reopen a closed position in steps, beginning with a limited position under watch. It may do so only on an independent finding that the corrective conditions below are met for that step, shown in conduct. It may never do so where the failure continued after notice.
+  - **Not on time alone:** when the term has run, the lock lifts only on the corrective conditions below.
 
 **Risk and protected interests:**
 

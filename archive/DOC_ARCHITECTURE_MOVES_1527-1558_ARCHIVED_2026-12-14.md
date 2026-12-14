@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1557
+# Archived doc_architecture move history: moves 1527–1558
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -121,3 +121,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 - **Matching edits:** Chapter Seven attached-subcore lists and a §4 entry with four guarantees; Subcore 7-M §5 (*Paid fairly*) now points to the public pay schedule; chain footers (`subcore_07.130` → `subcore_07.140` → `core_08.000`); README chapter row; `tools/footer_audit.py`; `tools/architecture/chapter_numbers.json` (SUB-07140, S7-N); consistency tracker row 31b.
 
 **One thousand five hundred and fifty-seventh move (Subcore 7-E signed off, 2026-12-13, tracker only, committed).** Custodian sign-off in session on the Public Risk Office file after moves 1551 and 1553 to 1555. The consistency tracker row for 7-E now reads Done. No corpus text changed.
+
+**One thousand five hundred and fifty-eighth move (Public Safety Office purpose and first draft pilot case, 2026-12-13, wording and layout only, committed).** Custodian request in session. [Subcore 7-F §1](../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) separates recordkeeping, protection, and publication so readers can tell what is kept secure and what is made public. The consistency pass groups the scope and data rules, splits the risk office handoff, and links the sources. The [pilot](../project/plans/internal_implementation_pilot_2026-12-12.md) distinguishes direct draft cleanup from amendment after adoption. The [tracker](../project/reviews/subcore_consistency_tracker.md) leaves sign-off open. No change to duties, authority, or procedure.

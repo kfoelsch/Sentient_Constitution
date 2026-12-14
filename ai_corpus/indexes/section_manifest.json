@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:51:17+00:00",
+  "generated_at": "2026-12-14T05:54:00+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2420,22 +2420,22 @@
       ]
     },
     "subcore_12.010_special_locks.md": {
-      "total_lines": 634,
+      "total_lines": 705,
       "sections": [
-        {"header":"SUBCORE 12-A: SPECIAL LOCKS IN DETAIL","level":1,"line_start":2,"line_end":634,"anchor":"#subcore-12-a-special-locks-in-detail"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Locks Are the Same for Every Adopter","level":3,"line_start":23,"line_end":47,"anchor":null},
-        {"header":"3. The Ten Special Locks","level":3,"line_start":48,"line_end":634,"anchor":"#3-the-ten-special-locks"},
-        {"header":"3.1 Forum-Service Standing Lock","level":4,"line_start":56,"line_end":98,"anchor":"#31-forum-service-standing-lock"},
-        {"header":"3.2 Stakeholder-Participation Standing Lock","level":4,"line_start":99,"line_end":139,"anchor":"#32-stakeholder-participation-standing-lock"},
-        {"header":"3.3 Institutional Authority Standing Lock","level":4,"line_start":140,"line_end":216,"anchor":"#33-institutional-authority-standing-lock"},
-        {"header":"3.4 Perjury Standing Lock","level":4,"line_start":217,"line_end":285,"anchor":"#34-perjury-standing-lock"},
-        {"header":"3.5 Anti-Constitutional Trust Lock","level":4,"line_start":286,"line_end":336,"anchor":"#35-anti-constitutional-trust-lock"},
-        {"header":"3.6 Dissolution Reformation Lock","level":4,"line_start":337,"line_end":405,"anchor":"#36-dissolution-reformation-lock"},
-        {"header":"3.7 Care and Stewardship Lock","level":4,"line_start":406,"line_end":452,"anchor":"#37-care-and-stewardship-lock"},
-        {"header":"3.8 Financial Authority Standing Lock","level":4,"line_start":453,"line_end":510,"anchor":"#38-financial-authority-standing-lock"},
-        {"header":"3.9 Risk Authority Standing Lock","level":4,"line_start":511,"line_end":593,"anchor":"#39-risk-authority-standing-lock"},
-        {"header":"3.10 Creation Lock","level":4,"line_start":594,"line_end":634,"anchor":"#310-creation-lock"}
+        {"header":"SUBCORE 12-A: SPECIAL LOCKS IN DETAIL","level":1,"line_start":2,"line_end":705,"anchor":"#subcore-12-a-special-locks-in-detail"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Locks Are the Same for Every Adopter","level":3,"line_start":33,"line_end":67,"anchor":null},
+        {"header":"3. The Ten Special Locks","level":3,"line_start":68,"line_end":705,"anchor":"#3-the-ten-special-locks"},
+        {"header":"3.1 Forum-Service Standing Lock","level":4,"line_start":86,"line_end":133,"anchor":"#31-forum-service-standing-lock"},
+        {"header":"3.2 Stakeholder-Participation Standing Lock","level":4,"line_start":134,"line_end":176,"anchor":"#32-stakeholder-participation-standing-lock"},
+        {"header":"3.3 Institutional Authority Standing Lock","level":4,"line_start":177,"line_end":261,"anchor":"#33-institutional-authority-standing-lock"},
+        {"header":"3.4 Perjury Standing Lock","level":4,"line_start":262,"line_end":335,"anchor":"#34-perjury-standing-lock"},
+        {"header":"3.5 Anti-Constitutional Trust Lock","level":4,"line_start":336,"line_end":391,"anchor":"#35-anti-constitutional-trust-lock"},
+        {"header":"3.6 Dissolution Reformation Lock","level":4,"line_start":392,"line_end":463,"anchor":"#36-dissolution-reformation-lock"},
+        {"header":"3.7 Care and Stewardship Lock","level":4,"line_start":464,"line_end":510,"anchor":"#37-care-and-stewardship-lock"},
+        {"header":"3.8 Financial Authority Standing Lock","level":4,"line_start":511,"line_end":575,"anchor":"#38-financial-authority-standing-lock"},
+        {"header":"3.9 Risk Authority Standing Lock","level":4,"line_start":576,"line_end":664,"anchor":"#39-risk-authority-standing-lock"},
+        {"header":"3.10 Creation Lock","level":4,"line_start":665,"line_end":705,"anchor":"#310-creation-lock"}
       ]
     },
     "subcore_12.020_protective_containment_and_stasis.md": {
