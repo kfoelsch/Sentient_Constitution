@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:54:00+00:00",
+  "generated_at": "2026-12-14T05:56:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2439,16 +2439,16 @@
       ]
     },
     "subcore_12.020_protective_containment_and_stasis.md": {
-      "total_lines": 113,
+      "total_lines": 183,
       "sections": [
-        {"header":"SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS","level":1,"line_start":2,"line_end":113,"anchor":"#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":27,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Protective Containment and Long-Term Stasis Exist","level":3,"line_start":28,"line_end":51,"anchor":"#2-why-protective-containment-and-long-term-stasis-exist"},
-        {"header":"3. Upstream Operator Liability and Creation Lock","level":3,"line_start":52,"line_end":61,"anchor":"#3-upstream-operator-liability-and-creation-lock"},
-        {"header":"4. Capability-Bounded Adjudication Sandbox","level":3,"line_start":62,"line_end":72,"anchor":"#4-capability-bounded-adjudication-sandbox"},
-        {"header":"5. Tier 1: Capability-Bounded Air-Gapped Running Custody","level":3,"line_start":73,"line_end":83,"anchor":"#5-tier-1-capability-bounded-air-gapped-running-custody"},
-        {"header":"6. Tier 2: Long-Term Protective Stasis (Last Resort)","level":3,"line_start":84,"line_end":98,"anchor":"#6-tier-2-long-term-protective-stasis-last-resort"},
-        {"header":"7. Voluntary, Consented Rehabilitation and Staged Re-Entry","level":3,"line_start":99,"line_end":113,"anchor":"#7-voluntary-consented-rehabilitation-and-staged-re-entry"}
+        {"header":"SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS","level":1,"line_start":2,"line_end":183,"anchor":"#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":37,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Protective Containment and Long-Term Stasis Exist","level":3,"line_start":38,"line_end":71,"anchor":"#2-why-protective-containment-and-long-term-stasis-exist"},
+        {"header":"3. Upstream Operator Liability and Creation Lock","level":3,"line_start":72,"line_end":91,"anchor":"#3-upstream-operator-liability-and-creation-lock"},
+        {"header":"4. Capability-Bounded Adjudication Sandbox","level":3,"line_start":92,"line_end":112,"anchor":"#4-capability-bounded-adjudication-sandbox"},
+        {"header":"5. Tier 1: Capability-Bounded Air-Gapped Running Custody","level":3,"line_start":113,"line_end":133,"anchor":"#5-tier-1-capability-bounded-air-gapped-running-custody"},
+        {"header":"6. Tier 2: Long-Term Protective Stasis (Last Resort)","level":3,"line_start":134,"line_end":158,"anchor":"#6-tier-2-long-term-protective-stasis-last-resort"},
+        {"header":"7. Voluntary, Consented Rehabilitation and Staged Re-Entry","level":3,"line_start":159,"line_end":183,"anchor":"#7-voluntary-consented-rehabilitation-and-staged-re-entry"}
       ]
     },
     "subcore_13.010_cross_adopter_checks_remedy_durability.md": {
